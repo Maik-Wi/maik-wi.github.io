@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>restock on maik.io</title>
+    <link>https://maik.io/tags/restock/</link>
+    <description>Recent content in restock on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Sat, 08 Mar 2025 11:20:49 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/restock/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>changedetection.io</title>
+      <link>https://maik.io/notes/2025-03-08-changedetection-io/</link>
+      <pubDate>Sat, 08 Mar 2025 11:20:49 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-03-08-changedetection-io/</guid>
+      <description>&lt;p&gt;Samstagvormittage nutze ich oft, um neue Dinge auszuprobieren und bei Bedarf hier festzuhalten. Heute habe ich einen Blick auf »&lt;a href=&#34;https://changedetection.io/&#34; title=&#34;Website change detection, monitoring, alerts, notifications, restock alerts | changedetection.io&#34; target=&#34;_blank&#34; &gt;changedetection.io&lt;/a&gt;« geworfen – eine &lt;a href=&#34;https://github.com/dgtlmoon/changedetection.io&#34; target=&#34;_blank&#34; &gt;Open-Source-Anwendung&lt;/a&gt;, mit der man Veränderungen auf Websites überwachen kann. Das wird gerne genutzt, um sich über Preisänderungen oder die Verfügbarkeit von ausverkauften Produkten benachrichtigen zu lassen.&lt;/p&gt;
+&lt;p&gt;Die Installation mit Docker ist unkompliziert und es gibt zahlreiche Beispiele sowie Tutorials, die bei der Einrichtung eines Monitors unterstützen.
+Eine nette Lösung, die sowohl funktional als auch leicht zugänglich ist.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Samstagvormittage nutze ich oft, um neue Dinge auszuprobieren und bei Bedarf hier festzuhalten. Heute habe ich einen Blick auf »<a href="https://changedetection.io/" title="Website change detection, monitoring, alerts, notifications, restock alerts | changedetection.io" target="_blank" >changedetection.io</a>« geworfen – eine <a href="https://github.com/dgtlmoon/changedetection.io" target="_blank" >Open-Source-Anwendung</a>, mit der man Veränderungen auf Websites überwachen kann. Das wird gerne genutzt, um sich über Preisänderungen oder die Verfügbarkeit von ausverkauften Produkten benachrichtigen zu lassen.</p>
+<p>Die Installation mit Docker ist unkompliziert und es gibt zahlreiche Beispiele sowie Tutorials, die bei der Einrichtung eines Monitors unterstützen.
+Eine nette Lösung, die sowohl funktional als auch leicht zugänglich ist.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

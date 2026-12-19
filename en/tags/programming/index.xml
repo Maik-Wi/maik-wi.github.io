@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>programming on maik.io</title>
+    <link>https://maik.io/en/tags/programming/</link>
+    <description>Recent content in programming on maik.io</description>
+    <generator>maik.io</generator>
+    <language>en</language>
+    <lastBuildDate>Tue, 20 Jan 2026 18:07:08 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/en/tags/programming/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Better Monospace</title>
+      <link>https://maik.io/en/notes/2026-01-20-better-monospace/</link>
+      <pubDate>Tue, 20 Jan 2026 18:07:08 +0200</pubDate>
+      <guid>https://maik.io/en/notes/2026-01-20-better-monospace/</guid>
+      <description>&lt;p&gt;A &lt;a href=&#34;https://maik.io/notes/2009-08-12-better-helvetica/&#34; title=&#34;Better Helvetica | maik.io&#34; target=&#34;_blank&#34; &gt;long time ago&lt;/a&gt;, I once noted down some CSS code that uses Helvetica or similar typefaces if they are locally available on the respective system. Recently, I needed something comparable for code—that is, typefaces with a fixed character width. After doing some research, I came up with the following code.&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-css&#34; data-lang=&#34;css&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;nt&#34;&gt;font-family&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;:&lt;/span&gt; &lt;span class=&#34;nt&#34;&gt;ui-monospace&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;nt&#34;&gt;SFMono-Regular&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;s2&#34;&gt;&amp;#34;SF Mono&amp;#34;&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;,&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;             &lt;span class=&#34;nt&#34;&gt;Menlo&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;nt&#34;&gt;Monaco&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;,&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;             &lt;span class=&#34;nt&#34;&gt;Consolas&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;s2&#34;&gt;&amp;#34;Cascadia Mono&amp;#34;&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;,&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;             &lt;span class=&#34;s2&#34;&gt;&amp;#34;Liberation Mono&amp;#34;&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;s2&#34;&gt;&amp;#34;DejaVu Sans Mono&amp;#34;&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;,&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;             &lt;span class=&#34;s2&#34;&gt;&amp;#34;Courier New&amp;#34;&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;nt&#34;&gt;monospace&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;The text was automatically translated from German into English. The German quotations were also translated in sense.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>A <a href="https://maik.io/notes/2009-08-12-better-helvetica/" title="Better Helvetica | maik.io" target="_blank" >long time ago</a>, I once noted down some CSS code that uses Helvetica or similar typefaces if they are locally available on the respective system. Recently, I needed something comparable for code—that is, typefaces with a fixed character width. After doing some research, I came up with the following code.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-css" data-lang="css"><span class="line"><span class="cl"><span class="nt">font-family</span><span class="o">:</span> <span class="nt">ui-monospace</span><span class="o">,</span> <span class="nt">SFMono-Regular</span><span class="o">,</span> <span class="s2">&#34;SF Mono&#34;</span><span class="o">,</span>
+</span></span><span class="line"><span class="cl">             <span class="nt">Menlo</span><span class="o">,</span> <span class="nt">Monaco</span><span class="o">,</span>
+</span></span><span class="line"><span class="cl">             <span class="nt">Consolas</span><span class="o">,</span> <span class="s2">&#34;Cascadia Mono&#34;</span><span class="o">,</span>
+</span></span><span class="line"><span class="cl">             <span class="s2">&#34;Liberation Mono&#34;</span><span class="o">,</span> <span class="s2">&#34;DejaVu Sans Mono&#34;</span><span class="o">,</span>
+</span></span><span class="line"><span class="cl">             <span class="s2">&#34;Courier New&#34;</span><span class="o">,</span> <span class="nt">monospace</span><span class="o">;</span>
+</span></span></code></pre></div><p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Audnexus.bundle</title>
+      <link>https://maik.io/en/notes/2024-05-23-audnexus/</link>
+      <pubDate>Thu, 23 May 2024 10:06:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2024-05-23-audnexus/</guid>
+      <description>&lt;p&gt;As an enthusiastic user of the Plex software, I find it ideal for centrally managing movies, TV shows and audiobooks on my home server. However, I run into a small problem: audiobooks aren&amp;rsquo;t indexed very well&lt;sup id=&#34;fnref:1&#34;&gt;&lt;a href=&#34;#fn:1&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;1&lt;/a&gt;&lt;/sup&gt;. But thanks to the plugin &lt;a href=&#34;https://github.com/djdembeck/Audnexus.bundle&#34; title=&#34;GitHub - djdembeck/Audnexus.bundle: An Audnexus client proof of concept for Plex, providing rich author and audiobook data. Developed in Python, offering enhanced user experiences via Plex&amp;#39;s legacy plugin agent system.&#34; target=&#34;_blank&#34; &gt;Audnexus&lt;/a&gt; I can work around this issue. It&amp;rsquo;s been running here for about six months and has been working perfectly. So it&amp;rsquo;s my clear recommendation to anyone who wants to centralize their audiobooks in a similar way.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>As an enthusiastic user of the Plex software, I find it ideal for centrally managing movies, TV shows and audiobooks on my home server. However, I run into a small problem: audiobooks aren&rsquo;t indexed very well<sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup>. But thanks to the plugin <a href="https://github.com/djdembeck/Audnexus.bundle" title="GitHub - djdembeck/Audnexus.bundle: An Audnexus client proof of concept for Plex, providing rich author and audiobook data. Developed in Python, offering enhanced user experiences via Plex&#39;s legacy plugin agent system." target="_blank" >Audnexus</a> I can work around this issue. It&rsquo;s been running here for about six months and has been working perfectly. So it&rsquo;s my clear recommendation to anyone who wants to centralize their audiobooks in a similar way.</p>
+<p>A small aside: although Plex&rsquo;s default features are perfectly adequate for enjoying audiobooks, I can&rsquo;t help but point out the charming app <a href="https://prologue.audio" title="Prologue - Audiobooks for Plex" target="_blank" >Prolog</a>. A must-have for all audiobook enthusiasts.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+<div class="footnotes" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn:1">
+<p>By the way, there&rsquo;s a good guide in the following repository <a href="https://github.com/seanap/Plex-Audiobook-Guide" target="_blank" >https://github.com/seanap/Plex-Audiobook-Guide</a>&#160;<a href="#fnref:1" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+</ol>
+</div>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Make Bookmarklets</title>
+      <link>https://maik.io/en/notes/2023-05-05-make-bookmarklets/</link>
+      <pubDate>Fri, 05 May 2023 20:01:44 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2023-05-05-make-bookmarklets/</guid>
+      <description>&lt;p&gt;The web app &lt;a href=&#34;https://make-bookmarklets.com/&#34; title=&#34;Make Bookmarklets · Make It Easey&#34; target=&#34;_blank&#34; &gt;Make Bookmarklets&lt;/a&gt; lets you turn JavaScript code into a bookmarklet in no time.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://make-bookmarklets.com/&#34; title=&#34;Make Bookmarklets · Make It Easey&#34; target=&#34;_blank&#34; &gt;Make Bookmarklets · Make It Easey&lt;/a&gt;:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;All JavaScript is wrapped in an Immediately Invoked Function Expression (IIFE) for you
+JavaScript linting
+Multiline cursor
+JavaScript IntelliSense
+Code is automatically minified and uglified
+Works great on mobile devices&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;The text was automatically translated from German into English. The German quotations were also translated in sense.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>The web app <a href="https://make-bookmarklets.com/" title="Make Bookmarklets · Make It Easey" target="_blank" >Make Bookmarklets</a> lets you turn JavaScript code into a bookmarklet in no time.</p>
+<p><a href="https://make-bookmarklets.com/" title="Make Bookmarklets · Make It Easey" target="_blank" >Make Bookmarklets · Make It Easey</a>:</p>
+<blockquote>
+<p>All JavaScript is wrapped in an Immediately Invoked Function Expression (IIFE) for you
+JavaScript linting
+Multiline cursor
+JavaScript IntelliSense
+Code is automatically minified and uglified
+Works great on mobile devices</p>
+</blockquote>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>StatiCrypt</title>
+      <link>https://maik.io/en/notes/2023-05-01-staticrypt/</link>
+      <pubDate>Mon, 01 May 2023 16:34:33 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2023-05-01-staticrypt/</guid>
+      <description>&lt;p&gt;With &lt;a href=&#34;https://robinmoisson.github.io/staticrypt&#34; target=&#34;_blank&#34; &gt;StatiCrypt&lt;/a&gt; you can encrypt static HTML pages. That way they can only be viewed after entering a password.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://robinmoisson.github.io/staticrypt&#34; target=&#34;_blank&#34; &gt;StatiCrypt - Password protect static HTML&lt;/a&gt;:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;StatiCrypt uses AES-256 with WebCrypto to encrypt your html string with your long password, in your browser (client side).
+Download your encrypted string in a HTML page with a password prompt you can upload anywhere (see example).&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;The text was automatically translated from German into English. The German quotations were also translated in sense.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>With <a href="https://robinmoisson.github.io/staticrypt" target="_blank" >StatiCrypt</a> you can encrypt static HTML pages. That way they can only be viewed after entering a password.</p>
+<p><a href="https://robinmoisson.github.io/staticrypt" target="_blank" >StatiCrypt - Password protect static HTML</a>:</p>
+<blockquote>
+<p>StatiCrypt uses AES-256 with WebCrypto to encrypt your html string with your long password, in your browser (client side).
+Download your encrypted string in a HTML page with a password prompt you can upload anywhere (see example).</p>
+</blockquote>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Ghost Bookmarklet</title>
+      <link>https://maik.io/en/notes/2021-12-23-ghost-bookmarklet/</link>
+      <pubDate>Thu, 23 Dec 2021 22:29:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2021-12-23-ghost-bookmarklet/</guid>
+      <description>&lt;p&gt;After switching from Grav to Ghost I have to tweak a few articles. To be able to quickly jump from the frontend to the backend, I wrote a super-simple bookmarklet. Just save the following code as a bookmark.&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-javascript&#34; data-lang=&#34;javascript&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;nx&#34;&gt;javascript&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;:&lt;/span&gt;&lt;span class=&#34;nb&#34;&gt;window&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;.&lt;/span&gt;&lt;span class=&#34;nx&#34;&gt;location&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;.&lt;/span&gt;&lt;span class=&#34;nx&#34;&gt;href&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;=&lt;/span&gt;&lt;span class=&#34;nb&#34;&gt;window&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;.&lt;/span&gt;&lt;span class=&#34;nx&#34;&gt;location&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;.&lt;/span&gt;&lt;span class=&#34;nx&#34;&gt;href&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;+&lt;/span&gt;&lt;span class=&#34;s1&#34;&gt;&amp;#39;/edit&amp;#39;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;After you click the bookmark, the browser will navigate to &lt;code&gt;http://DEINEBLOG.URL/edit&lt;/code&gt; and, if you&amp;rsquo;re logged in, you can edit the article directly.&lt;/p&gt;
+&lt;p&gt;The text was automatically translated from German into English. The German quotations were also translated in sense.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>After switching from Grav to Ghost I have to tweak a few articles. To be able to quickly jump from the frontend to the backend, I wrote a super-simple bookmarklet. Just save the following code as a bookmark.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-javascript" data-lang="javascript"><span class="line"><span class="cl"><span class="nx">javascript</span><span class="o">:</span><span class="nb">window</span><span class="p">.</span><span class="nx">location</span><span class="p">.</span><span class="nx">href</span><span class="o">=</span><span class="nb">window</span><span class="p">.</span><span class="nx">location</span><span class="p">.</span><span class="nx">href</span><span class="o">+</span><span class="s1">&#39;/edit&#39;</span><span class="p">;</span>
+</span></span></code></pre></div><p>After you click the bookmark, the browser will navigate to <code>http://DEINEBLOG.URL/edit</code> and, if you&rsquo;re logged in, you can edit the article directly.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Falsisign</title>
+      <link>https://maik.io/en/notes/2020-05-11-falsisign/</link>
+      <pubDate>Mon, 11 May 2020 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2020-05-11-falsisign/</guid>
+      <description>&lt;p&gt;I recently came across the script &lt;code&gt;falsisign.sh&lt;/code&gt; (&lt;a href=&#34;https://gitlab.com/edouardklein/falsisign&#34; target=&#34;_blank&#34; &gt;source code on GitLab&lt;/a&gt;) and found it interesting.&lt;/p&gt;
+&lt;p&gt;Some inflexible bureaucrats in government agencies still refuse to accept digital signatures. With the &lt;code&gt;falsisign.sh&lt;/code&gt; script, you can add a digital signature to a PDF and apply filters to make it look as if it were printed out and scanned again.&lt;/p&gt;
+&lt;p&gt;The text was automatically translated from German into English. The German quotations were also translated in sense.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>I recently came across the script <code>falsisign.sh</code> (<a href="https://gitlab.com/edouardklein/falsisign" target="_blank" >source code on GitLab</a>) and found it interesting.</p>
+<p>Some inflexible bureaucrats in government agencies still refuse to accept digital signatures. With the <code>falsisign.sh</code> script, you can add a digital signature to a PDF and apply filters to make it look as if it were printed out and scanned again.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Edit images with CSS (currently only Webkit)</title>
+      <link>https://maik.io/en/notes/2012-07-08-bilder-mit-css-bearbeiten-bisher-nur-webkit/</link>
+      <pubDate>Sun, 08 Jul 2012 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2012-07-08-bilder-mit-css-bearbeiten-bisher-nur-webkit/</guid>
+      <description>&lt;h3 id=&#34;css3-filters-altering-html-and-images-with-just-css-&#34;&gt;&lt;a href=&#34;http://www.inserthtml.com/2012/06/css-filters/&#34; target=&#34;_blank&#34; &gt;CSS3 Filters: Altering HTML and Images with just CSS →&lt;/a&gt;&lt;/h3&gt;
+&lt;blockquote&gt;
+&lt;p&gt;CSS3 Filters are a quite interesting offshoot from SVG, allowing you to modify HTML elements and images with blurs, brightness and a lot more. In this quick tutorial we’ll go over exactly how they’re going to work.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Black-and-white and blur filters should definitely be added to the HTML5 standard. They would make it possible to create some really great effects.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<h3 id="css3-filters-altering-html-and-images-with-just-css-"><a href="http://www.inserthtml.com/2012/06/css-filters/" target="_blank" >CSS3 Filters: Altering HTML and Images with just CSS →</a></h3>
+<blockquote>
+<p>CSS3 Filters are a quite interesting offshoot from SVG, allowing you to modify HTML elements and images with blurs, brightness and a lot more. In this quick tutorial we’ll go over exactly how they’re going to work.</p>
+</blockquote>
+<p>Black-and-white and blur filters should definitely be added to the HTML5 standard. They would make it possible to create some really great effects.</p>
+<p>Thank you <a href="http://tutorialzine.com/2012/06/quick-tip-css-filters/" target="_blank" >Jonathan</a></p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

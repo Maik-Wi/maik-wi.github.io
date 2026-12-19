@@ -1,0 +1,354 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>web development on maik.io</title>
+    <link>https://maik.io/tags/web-development/</link>
+    <description>Recent content in web development on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Wed, 12 Nov 2025 09:39:02 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/web-development/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Netstalker</title>
+      <link>https://maik.io/notes/2025-11-15-netstalker/</link>
+      <pubDate>Wed, 12 Nov 2025 09:39:02 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-11-15-netstalker/</guid>
+      <description>&lt;p&gt;Heute habe ich gelernt, was »Netstalking« bedeutet. Der Begriff beschreibt das gezielte Aufspüren vergessener Internetseiten und Datenbanken, die noch online sind – sei es im Original oder als Kopie.&lt;/p&gt;
+&lt;p&gt;Christian Rentrop schreibt in »&lt;a href=&#34;https://www.golem.de/news/netstalking-lost-places-im-netz-aufspueren-2511-202093.html&#34; title=&#34;NETSTALKING: Lost Places im Netz aufspüren Golem.de: IT-News für Profis&#34; target=&#34;_blank&#34; &gt;Netstalkimg: Lost Places im Netz aufspüren&lt;/a&gt;« für golem.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Im Internet gibt es inzwischen eine ähnliche Bewegung: Statt bei Kälte und Regen durch baufällige Ruinen zu stromern, können sogenannte Netstalker ihr Hobby problemlos ganz hyggelig im Pyjama und mit einer Tasse Tee vom Sofa aus betreiben: Sie suchen im Internet nach Lost Places – Inhalten jenseits des üblichen Mainstream-Drittelmixes aus Suchmaschinentreffer, News-Webseite und Social-Media-Plattform.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Heute habe ich gelernt, was »Netstalking« bedeutet. Der Begriff beschreibt das gezielte Aufspüren vergessener Internetseiten und Datenbanken, die noch online sind – sei es im Original oder als Kopie.</p>
+<p>Christian Rentrop schreibt in »<a href="https://www.golem.de/news/netstalking-lost-places-im-netz-aufspueren-2511-202093.html" title="NETSTALKING: Lost Places im Netz aufspüren Golem.de: IT-News für Profis" target="_blank" >Netstalkimg: Lost Places im Netz aufspüren</a>« für golem.de</p>
+<blockquote>
+<p>Im Internet gibt es inzwischen eine ähnliche Bewegung: Statt bei Kälte und Regen durch baufällige Ruinen zu stromern, können sogenannte Netstalker ihr Hobby problemlos ganz hyggelig im Pyjama und mit einer Tasse Tee vom Sofa aus betreiben: Sie suchen im Internet nach Lost Places – Inhalten jenseits des üblichen Mainstream-Drittelmixes aus Suchmaschinentreffer, News-Webseite und Social-Media-Plattform.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>ifconfig.me</title>
+      <link>https://maik.io/notes/2024-11-09-ifconfig-me/</link>
+      <pubDate>Sat, 09 Nov 2024 11:26:09 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-11-09-ifconfig-me/</guid>
+      <description>&lt;p&gt;Wenn man häufig auf der Kommandozeile arbeitet, kann es nützlich sein, die aktuelle externe IP-Adresse seines Rechners zu kennen. Eine unkomplizierte und zuverlässige Lösung hierfür bietet der Webdienst »&lt;a href=&#34;http://ifconfig.me/&#34; title=&#34;What Is My IP Address? - ifconfig.me&#34; target=&#34;_blank&#34; &gt;ifconfig.me&lt;/a&gt;«. Mit dem einfachen Befehl &lt;code&gt;curl&lt;/code&gt; kann man schnell seine IP-Adresse ermitteln:&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;curl ifconfig.me
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Dieser Dienst erinnert ein wenig an &lt;a href=&#34;https://github.com/chubin/wttr.in&#34; target=&#34;_blank&#34; &gt;wttr.in&lt;/a&gt;, einen bekannten Dienst zur Wetterabfrage direkt auf der Kommandozeile. Auf der Website von ifconfig.me findet man zwar weitere Befehle, die ich persönlich jedoch als nebensächlich empfinde.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Wenn man häufig auf der Kommandozeile arbeitet, kann es nützlich sein, die aktuelle externe IP-Adresse seines Rechners zu kennen. Eine unkomplizierte und zuverlässige Lösung hierfür bietet der Webdienst »<a href="http://ifconfig.me/" title="What Is My IP Address? - ifconfig.me" target="_blank" >ifconfig.me</a>«. Mit dem einfachen Befehl <code>curl</code> kann man schnell seine IP-Adresse ermitteln:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">curl ifconfig.me
+</span></span></code></pre></div><p>Dieser Dienst erinnert ein wenig an <a href="https://github.com/chubin/wttr.in" target="_blank" >wttr.in</a>, einen bekannten Dienst zur Wetterabfrage direkt auf der Kommandozeile. Auf der Website von ifconfig.me findet man zwar weitere Befehle, die ich persönlich jedoch als nebensächlich empfinde.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Yellow Lab Tools</title>
+      <link>https://maik.io/notes/2024-08-02-yellow-lab-tools/</link>
+      <pubDate>Fri, 02 Aug 2024 11:51:52 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-08-02-yellow-lab-tools/</guid>
+      <description>&lt;p&gt;Ich habe ein großartiges Tool entdeckt, mit dem sich die Geschwindigkeit von Websites messen lässt: »&lt;a href=&#34;https://yellowlab.tools/&#34; title=&#34;Yellow Lab Tools - Page Speed audit&#34; target=&#34;_blank&#34; &gt;Yellow Lab Tools&lt;/a&gt;«. Dieses Tool hebt sich durch seine Fähigkeit hervor, sogar CSS-Fehler zu finden, die andere Audit-Tools oft übersehen.
+Das Tool &lt;a href=&#34;https://github.com/YellowLabTools/YellowLabTools&#34; title=&#34;YellowLabTools on GitHub&#34; target=&#34;_blank&#34; &gt;ist Open Source&lt;/a&gt; und kann nach bedarf auch selbst gehostet werden.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Ich habe ein großartiges Tool entdeckt, mit dem sich die Geschwindigkeit von Websites messen lässt: »<a href="https://yellowlab.tools/" title="Yellow Lab Tools - Page Speed audit" target="_blank" >Yellow Lab Tools</a>«. Dieses Tool hebt sich durch seine Fähigkeit hervor, sogar CSS-Fehler zu finden, die andere Audit-Tools oft übersehen.
+Das Tool <a href="https://github.com/YellowLabTools/YellowLabTools" title="YellowLabTools on GitHub" target="_blank" >ist Open Source</a> und kann nach bedarf auch selbst gehostet werden.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Mit CSS gestalten</title>
+      <link>https://maik.io/notes/2024-07-16-mit-css-gestalten/</link>
+      <pubDate>Tue, 16 Jul 2024 13:54:15 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-07-16-mit-css-gestalten/</guid>
+      <description>&lt;p&gt;Auf dem Blog onli-blogging.de von Onli bin ich auf einen spannenden Beitrag gestoßen. Dort wird gezeigt, &lt;a href=&#34;https://www.onli-blogging.de/2384/Externe-Links-mit-CSS-kennzeichnen.html&#34; target=&#34;_blank&#34; &gt;wie man ausschließlich Links, die zu externen Seiten führen, mit CSS gestalten kann&lt;/a&gt;. Das gefällt mir, da es erneut dazu beiträgt, den Einsatz von JavaScript zu verringern.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Auf dem Blog onli-blogging.de von Onli bin ich auf einen spannenden Beitrag gestoßen. Dort wird gezeigt, <a href="https://www.onli-blogging.de/2384/Externe-Links-mit-CSS-kennzeichnen.html" target="_blank" >wie man ausschließlich Links, die zu externen Seiten führen, mit CSS gestalten kann</a>. Das gefällt mir, da es erneut dazu beiträgt, den Einsatz von JavaScript zu verringern.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>404 Designs</title>
+      <link>https://maik.io/notes/2024-05-22-404-designs/</link>
+      <pubDate>Wed, 22 May 2024 11:48:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-05-22-404-designs/</guid>
+      <description>&lt;p&gt;Dorothee Wiegand &lt;a href=&#34;https://www.heise.de/news/Web-Tipps-Fehler-bewundern-9717417.html?seite=all&#34; title=&#34;Web-Tipps: Galerie der Fehlermeldungen&#34; target=&#34;_blank&#34; &gt;empfiehlt&lt;/a&gt; heute auf heise.de die Webseite &lt;a href=&#34;https://404s.design&#34; target=&#34;_blank&#34; &gt;404s.design&lt;/a&gt;. Ergänzend dazu möchte ich noch &lt;a href=&#34;https://www.bonjour404.fr&#34; target=&#34;_blank&#34; &gt;bonjour404.fr&lt;/a&gt; ins Spiel bringen. Obwohl meine eigene 404-Fehlermeldung derzeit noch eher unspektakulär daherkommt, finde ich es inspirierend, mir 404-Seiten anderer Websites anzusehen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Dorothee Wiegand <a href="https://www.heise.de/news/Web-Tipps-Fehler-bewundern-9717417.html?seite=all" title="Web-Tipps: Galerie der Fehlermeldungen" target="_blank" >empfiehlt</a> heute auf heise.de die Webseite <a href="https://404s.design" target="_blank" >404s.design</a>. Ergänzend dazu möchte ich noch <a href="https://www.bonjour404.fr" target="_blank" >bonjour404.fr</a> ins Spiel bringen. Obwohl meine eigene 404-Fehlermeldung derzeit noch eher unspektakulär daherkommt, finde ich es inspirierend, mir 404-Seiten anderer Websites anzusehen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Lego iMac G3</title>
+      <link>https://maik.io/notes/2024-05-22-lego-imac-g3/</link>
+      <pubDate>Wed, 22 May 2024 00:23:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-05-22-lego-imac-g3/</guid>
+      <description>&lt;p&gt;Für jene, die nach einem ausgefallenen Lego-Set Ausschau halten, das sich von den Standard-Sets abhebt, könnte der &amp;ldquo;&lt;a href=&#34;https://ideas.lego.com/projects/de0eda3f-84aa-4cfa-9fab-c9eb155ada80&#34; title=&#34;iMac G3&#34; target=&#34;_blank&#34; &gt;iMac G3&lt;/a&gt;&amp;rdquo; vom User Terauma auf der Webseite ideas.lego.com genau das Richtige sein. Ein echter Geheimtipp für Apple-Nerds und Lego-Liebhaber zugleich.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Für jene, die nach einem ausgefallenen Lego-Set Ausschau halten, das sich von den Standard-Sets abhebt, könnte der &ldquo;<a href="https://ideas.lego.com/projects/de0eda3f-84aa-4cfa-9fab-c9eb155ada80" title="iMac G3" target="_blank" >iMac G3</a>&rdquo; vom User Terauma auf der Webseite ideas.lego.com genau das Richtige sein. Ein echter Geheimtipp für Apple-Nerds und Lego-Liebhaber zugleich.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Pizzerando</title>
+      <link>https://maik.io/notes/2024-05-14-pizzabombing/</link>
+      <pubDate>Tue, 14 May 2024 19:34:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-05-14-pizzabombing/</guid>
+      <description>&lt;p&gt;Belästigung und Terror durch automatisierte Bestellungen sind wahrlich unerwünscht.&lt;/p&gt;
+&lt;p&gt;Daniel Laufer berichtet in seinem Artikel »&lt;a href=&#34;https://www.tagesschau.de/investigativ/kontraste/pizzabombing-lieferando-100.html&#34; target=&#34;_blank&#34; &gt;&amp;ldquo;Pizzabombing&amp;rdquo; - Cybermobbing über Lieferando&lt;/a&gt;« auf der Webseite von Tagesschau über ein beunruhigendes Phänomen. Gemäß den Aufzeichnungen haben Mitglieder der &amp;ldquo;NWO&amp;rdquo; eine Software entwickelt, die angeblich Massenbestellungen bei &amp;ldquo;Lieferando&amp;rdquo; ermöglicht. Der Name dieser Anwendung: &amp;ldquo;Pizzerando&amp;rdquo;.&lt;/p&gt;
+&lt;p&gt;Besonders besorgniserregend ist die Haltung von Lieferando, die zwar die Plattform bereitstellen, aber keinerlei Verantwortung für solche Vorfälle übernehmen wollen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Belästigung und Terror durch automatisierte Bestellungen sind wahrlich unerwünscht.</p>
+<p>Daniel Laufer berichtet in seinem Artikel »<a href="https://www.tagesschau.de/investigativ/kontraste/pizzabombing-lieferando-100.html" target="_blank" >&ldquo;Pizzabombing&rdquo; - Cybermobbing über Lieferando</a>« auf der Webseite von Tagesschau über ein beunruhigendes Phänomen. Gemäß den Aufzeichnungen haben Mitglieder der &ldquo;NWO&rdquo; eine Software entwickelt, die angeblich Massenbestellungen bei &ldquo;Lieferando&rdquo; ermöglicht. Der Name dieser Anwendung: &ldquo;Pizzerando&rdquo;.</p>
+<p>Besonders besorgniserregend ist die Haltung von Lieferando, die zwar die Plattform bereitstellen, aber keinerlei Verantwortung für solche Vorfälle übernehmen wollen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>HugoMods</title>
+      <link>https://maik.io/notes/2024-04-22-hugomods/</link>
+      <pubDate>Mon, 22 Apr 2024 17:43:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-04-22-hugomods/</guid>
+      <description>&lt;p&gt;Wer das CMS &lt;a href=&#34;https://gohugo.io&#34; target=&#34;_blank&#34; &gt;Hugo&lt;/a&gt; einsetzt, dem sei &lt;a href=&#34;https://hugomods.com/&#34; title=&#34;HugoMods | Hugo Modules and Tools&#34; target=&#34;_blank&#34; &gt;HugoMods&lt;/a&gt; empfohlen. Hier werden Tools und Plugins für das Content-Management-System gebündelt.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Wer das CMS <a href="https://gohugo.io" target="_blank" >Hugo</a> einsetzt, dem sei <a href="https://hugomods.com/" title="HugoMods | Hugo Modules and Tools" target="_blank" >HugoMods</a> empfohlen. Hier werden Tools und Plugins für das Content-Management-System gebündelt.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>:has()</title>
+      <link>https://maik.io/notes/2024-03-26-has/</link>
+      <pubDate>Tue, 26 Mar 2024 20:22:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-03-26-has/</guid>
+      <description>&lt;p&gt;Ahmad Shadeed demonstriert in einem &lt;a href=&#34;https://ishadeed.com/article/css-has-guide&#34; title=&#34;CSS :has() Interactive Guide&#34; target=&#34;_blank&#34; &gt;interaktiven Artikel&lt;/a&gt; die Möglichkeiten des CSS &lt;code&gt;:has&lt;/code&gt; Selektors. Es ist wirklich beeindruckend zu sehen, welche fortwährend neuen Gestaltungsmöglichkeiten sich dank CSS eröffnen, die einst auf Flash oder JavaScript angewiesen waren.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Ahmad Shadeed demonstriert in einem <a href="https://ishadeed.com/article/css-has-guide" title="CSS :has() Interactive Guide" target="_blank" >interaktiven Artikel</a> die Möglichkeiten des CSS <code>:has</code> Selektors. Es ist wirklich beeindruckend zu sehen, welche fortwährend neuen Gestaltungsmöglichkeiten sich dank CSS eröffnen, die einst auf Flash oder JavaScript angewiesen waren.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Externe Umleitung in Hugo</title>
+      <link>https://maik.io/notes/2023-12-17-externe-umleitung-in-hugo/</link>
+      <pubDate>Sun, 17 Dec 2023 10:55:00 +0200</pubDate>
+      <guid>https://maik.io/notes/2023-12-17-externe-umleitung-in-hugo/</guid>
+      <description>&lt;p&gt;Als Blogger hatte ich heute den Wunsch, URLs, die auf ein Unterverzeichnis zeigen, auch extern umzuleiten.&lt;/p&gt;
+&lt;p&gt;In dem Blogpost »&lt;a href=&#34;https://dannorth.net/hugo-redirects/#the-solution&#34; title=&#34;Using Hugo as a redirect service&#34; target=&#34;_blank&#34; &gt;Using Hugo as a redirect service&lt;/a&gt;« von Daniel Terhorst-North stieß ich auf eine super schlanke Lösung.&lt;/p&gt;
+&lt;p&gt;Um dies zu erreichen, muss die folgende Datei im Theme-Ordner angelegt werden: &lt;code&gt;/layouts/redirect/single.html&lt;/code&gt;.&lt;/p&gt;
+&lt;p&gt;Der Datei muss der folgende Quellcode hinzugefügt werden:&lt;/p&gt;
+&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;{{- template &amp;#34;_internal/alias.html&amp;#34; (dict &amp;#34;Permalink&amp;#34; .Params.target) -}}
+&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;Nun kann man eine Datei erstellen und die Weiterleitung mit den folgenden vier Zeilen definieren. Dabei bestimmt der Dateiname auch das Verzeichnis der Quell-URL:&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Als Blogger hatte ich heute den Wunsch, URLs, die auf ein Unterverzeichnis zeigen, auch extern umzuleiten.</p>
+<p>In dem Blogpost »<a href="https://dannorth.net/hugo-redirects/#the-solution" title="Using Hugo as a redirect service" target="_blank" >Using Hugo as a redirect service</a>« von Daniel Terhorst-North stieß ich auf eine super schlanke Lösung.</p>
+<p>Um dies zu erreichen, muss die folgende Datei im Theme-Ordner angelegt werden: <code>/layouts/redirect/single.html</code>.</p>
+<p>Der Datei muss der folgende Quellcode hinzugefügt werden:</p>
+<pre tabindex="0"><code>{{- template &#34;_internal/alias.html&#34; (dict &#34;Permalink&#34; .Params.target) -}}
+</code></pre><p>Nun kann man eine Datei erstellen und die Weiterleitung mit den folgenden vier Zeilen definieren. Dabei bestimmt der Dateiname auch das Verzeichnis der Quell-URL:</p>
+<pre tabindex="0"><code>---
+type: redirect
+target: https://google.de
+---
+</code></pre>]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Pika</title>
+      <link>https://maik.io/notes/2023-11-17-pika/</link>
+      <pubDate>Fri, 17 Nov 2023 19:34:38 +0100</pubDate>
+      <guid>https://maik.io/notes/2023-11-17-pika/</guid>
+      <description>&lt;p&gt;Wer schnell ein schönen Screenshot einer URL teilen will, sollte sich mal »&lt;a href=&#34;https://pika.style/&#34; title=&#34;Pika – Create UI mockups and website screenshots&#34; target=&#34;_blank&#34; &gt;Pika&lt;/a&gt;« ansehen.
+Es setzt hübsche Fensterrahmen und Hintergründe um die Seite der URL.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Wer schnell ein schönen Screenshot einer URL teilen will, sollte sich mal »<a href="https://pika.style/" title="Pika – Create UI mockups and website screenshots" target="_blank" >Pika</a>« ansehen.
+Es setzt hübsche Fensterrahmen und Hintergründe um die Seite der URL.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>CSS Loaders</title>
+      <link>https://maik.io/notes/2023-11-16-css-loaders/</link>
+      <pubDate>Thu, 16 Nov 2023 07:04:34 +0100</pubDate>
+      <guid>https://maik.io/notes/2023-11-16-css-loaders/</guid>
+      <description>&lt;p&gt;&lt;a href=&#34;https://css-loaders.com/&#34; title=&#34;CSS Loaders: A collection of more than 500 loading animations&#34; target=&#34;_blank&#34; &gt;CSS Loaders&lt;/a&gt; ist eine umfangreiche Kollektion an Ladebalken die mittels CSS Animation gebaut wurden.
+Danke an &lt;a href=&#34;https://github.com/Afif13/&#34; title=&#34;GitHub-Account von Temani Afif&#34; target=&#34;_blank&#34; &gt;Temani Afif&lt;/a&gt; für die tolle Sammlung.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><a href="https://css-loaders.com/" title="CSS Loaders: A collection of more than 500 loading animations" target="_blank" >CSS Loaders</a> ist eine umfangreiche Kollektion an Ladebalken die mittels CSS Animation gebaut wurden.
+Danke an <a href="https://github.com/Afif13/" title="GitHub-Account von Temani Afif" target="_blank" >Temani Afif</a> für die tolle Sammlung.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Web Check</title>
+      <link>https://maik.io/notes/2023-07-29-web-check/</link>
+      <pubDate>Sat, 29 Jul 2023 21:12:49 +0200</pubDate>
+      <guid>https://maik.io/notes/2023-07-29-web-check/</guid>
+      <description>&lt;p&gt;&lt;a href=&#34;https://web-check.as93.net/&#34; title=&#34;Web Check&#34; target=&#34;_blank&#34; &gt;Web Check&lt;/a&gt; ist ein ziemlich gelungenes Tool um eine URL zu analysieren.
+Neben Ladegeschwindigkeiten und DNS-Einträgen gibt es noch eine ganze Menge mehr Informationen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><a href="https://web-check.as93.net/" title="Web Check" target="_blank" >Web Check</a> ist ein ziemlich gelungenes Tool um eine URL zu analysieren.
+Neben Ladegeschwindigkeiten und DNS-Einträgen gibt es noch eine ganze Menge mehr Informationen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>StatiCrypt</title>
+      <link>https://maik.io/notes/2023-05-01-staticrypt/</link>
+      <pubDate>Mon, 01 May 2023 18:34:33 +0200</pubDate>
+      <guid>https://maik.io/notes/2023-05-01-staticrypt/</guid>
+      <description>&lt;p&gt;Mit &lt;a href=&#34;https://robinmoisson.github.io/staticrypt&#34; target=&#34;_blank&#34; &gt;StatiCrypt&lt;/a&gt; verschlüsselt man statische HTML Seiten. So kann man sie nur nach Eingabe eines Kennworts besichtigen.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://robinmoisson.github.io/staticrypt&#34; target=&#34;_blank&#34; &gt;StatiCrypt - Password protect static HTML&lt;/a&gt;:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;StatiCrypt uses AES-256 with WebCrypto to encrypt your html string with your long password, in your browser (client side).
+Download your encrypted string in a HTML page with a password prompt you can upload anywhere (see example).&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Mit <a href="https://robinmoisson.github.io/staticrypt" target="_blank" >StatiCrypt</a> verschlüsselt man statische HTML Seiten. So kann man sie nur nach Eingabe eines Kennworts besichtigen.</p>
+<p><a href="https://robinmoisson.github.io/staticrypt" target="_blank" >StatiCrypt - Password protect static HTML</a>:</p>
+<blockquote>
+<p>StatiCrypt uses AES-256 with WebCrypto to encrypt your html string with your long password, in your browser (client side).
+Download your encrypted string in a HTML page with a password prompt you can upload anywhere (see example).</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>IMG Quest</title>
+      <link>https://maik.io/notes/2023-01-03-img-quest/</link>
+      <pubDate>Tue, 03 Jan 2023 11:59:02 +0200</pubDate>
+      <guid>https://maik.io/notes/2023-01-03-img-quest/</guid>
+      <description>&lt;p&gt;Hier kommt eine kleine Tool-Empfehlung. Mit &lt;a href=&#34;https://img.quest/&#34; title=&#34;IMG Quest | An open-source API to generate Open Graph images&#34; target=&#34;_blank&#34; &gt;IMG Quest&lt;/a&gt; einer Open Source API zum erstellen von Open Graph Bilder.&lt;/p&gt;
+&lt;p&gt;Per URL kann man Titel, Untertitel Farbgestaltung und ein Bild mitgeben. Die Website erklärt wie simple es ist.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Hier kommt eine kleine Tool-Empfehlung. Mit <a href="https://img.quest/" title="IMG Quest | An open-source API to generate Open Graph images" target="_blank" >IMG Quest</a> einer Open Source API zum erstellen von Open Graph Bilder.</p>
+<p>Per URL kann man Titel, Untertitel Farbgestaltung und ein Bild mitgeben. Die Website erklärt wie simple es ist.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>CSS Brighter</title>
+      <link>https://maik.io/notes/2020-08-06-css-brighter/</link>
+      <pubDate>Thu, 06 Aug 2020 03:05:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2020-08-06-css-brighter/</guid>
+      <description>&lt;p&gt;&lt;a href=&#34;https://twitter.com/missmatsuko/status/1264033342317449216&#34; target=&#34;_blank&#34; &gt;Wie Matsuko&lt;/a&gt;, finde ich Videos manchmal ebenfalls zu dunkel, wenn ich abends Netflix oder YouTube schaue. In der Regel stelle ich dann den Bildschirm heller, ich würde aber lieber nur das Video heller stellen. Mit dem folgenden Codeschnipsel kann man genau das tun.&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-css&#34; data-lang=&#34;css&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;c&#34;&gt;/* Brighter Netflix and YouTube videos */&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;nt&#34;&gt;video&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;[&lt;/span&gt;&lt;span class=&#34;nt&#34;&gt;src&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;^=&lt;/span&gt;&lt;span class=&#34;s2&#34;&gt;&amp;#34;blob:https://www.netflix.com/&amp;#34;&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;],&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;nt&#34;&gt;video&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;[&lt;/span&gt;&lt;span class=&#34;nt&#34;&gt;src&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;^=&lt;/span&gt;&lt;span class=&#34;s2&#34;&gt;&amp;#34;blob:https://www.youtube.com/&amp;#34;&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;]&lt;/span&gt; &lt;span class=&#34;p&#34;&gt;{&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;  &lt;span class=&#34;k&#34;&gt;filter&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;:&lt;/span&gt; &lt;span class=&#34;nb&#34;&gt;brightness&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;(&lt;/span&gt;&lt;span class=&#34;mf&#34;&gt;1.4&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;);&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;p&#34;&gt;}&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><a href="https://twitter.com/missmatsuko/status/1264033342317449216" target="_blank" >Wie Matsuko</a>, finde ich Videos manchmal ebenfalls zu dunkel, wenn ich abends Netflix oder YouTube schaue. In der Regel stelle ich dann den Bildschirm heller, ich würde aber lieber nur das Video heller stellen. Mit dem folgenden Codeschnipsel kann man genau das tun.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-css" data-lang="css"><span class="line"><span class="cl"><span class="c">/* Brighter Netflix and YouTube videos */</span>
+</span></span><span class="line"><span class="cl"><span class="nt">video</span><span class="o">[</span><span class="nt">src</span><span class="o">^=</span><span class="s2">&#34;blob:https://www.netflix.com/&#34;</span><span class="o">],</span>
+</span></span><span class="line"><span class="cl"><span class="nt">video</span><span class="o">[</span><span class="nt">src</span><span class="o">^=</span><span class="s2">&#34;blob:https://www.youtube.com/&#34;</span><span class="o">]</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">  <span class="k">filter</span><span class="p">:</span> <span class="nb">brightness</span><span class="p">(</span><span class="mf">1.4</span><span class="p">);</span>
+</span></span><span class="line"><span class="cl"><span class="p">}</span>
+</span></span></code></pre></div>]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Little Trick</title>
+      <link>https://maik.io/notes/2020-04-26-little-trick/</link>
+      <pubDate>Sun, 26 Apr 2020 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2020-04-26-little-trick/</guid>
+      <description>&lt;p&gt;Auf Twitter bin ich über einen cleveren Trick von &lt;a href=&#34;https://twitter.com/flaviocopes/&#34; target=&#34;_blank&#34; &gt;Flavio&lt;/a&gt; gestolpert.&lt;/p&gt;
+&lt;p&gt;Mit folgendem Quellcode kann man auch unterschiedliche Bilder beim Wechseln zwischen hellem und dunklem Modus nutzen.&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-html&#34; data-lang=&#34;html&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;p&#34;&gt;&amp;lt;&lt;/span&gt;&lt;span class=&#34;nt&#34;&gt;picture&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;&amp;gt;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;  &lt;span class=&#34;p&#34;&gt;&amp;lt;&lt;/span&gt;&lt;span class=&#34;nt&#34;&gt;source&lt;/span&gt; &lt;span class=&#34;na&#34;&gt;srcset&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;=&lt;/span&gt;&lt;span class=&#34;s&#34;&gt;&amp;#34;dank.png&amp;#34;&lt;/span&gt; &lt;span class=&#34;na&#34;&gt;media&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;=&lt;/span&gt;&lt;span class=&#34;s&#34;&gt;&amp;#34;(prefers-color-scheme: dark)&amp;#34;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;&amp;gt;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;  &lt;span class=&#34;p&#34;&gt;&amp;lt;&lt;/span&gt;&lt;span class=&#34;nt&#34;&gt;img&lt;/span&gt; &lt;span class=&#34;na&#34;&gt;src&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;=&lt;/span&gt;&lt;span class=&#34;s&#34;&gt;&amp;#34;bright.png&amp;#34;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;&amp;gt;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;p&#34;&gt;&amp;lt;/&lt;/span&gt;&lt;span class=&#34;nt&#34;&gt;picture&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;&amp;gt;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Auf Twitter bin ich über einen cleveren Trick von <a href="https://twitter.com/flaviocopes/" target="_blank" >Flavio</a> gestolpert.</p>
+<p>Mit folgendem Quellcode kann man auch unterschiedliche Bilder beim Wechseln zwischen hellem und dunklem Modus nutzen.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-html" data-lang="html"><span class="line"><span class="cl"><span class="p">&lt;</span><span class="nt">picture</span><span class="p">&gt;</span>
+</span></span><span class="line"><span class="cl">  <span class="p">&lt;</span><span class="nt">source</span> <span class="na">srcset</span><span class="o">=</span><span class="s">&#34;dank.png&#34;</span> <span class="na">media</span><span class="o">=</span><span class="s">&#34;(prefers-color-scheme: dark)&#34;</span><span class="p">&gt;</span>
+</span></span><span class="line"><span class="cl">  <span class="p">&lt;</span><span class="nt">img</span> <span class="na">src</span><span class="o">=</span><span class="s">&#34;bright.png&#34;</span><span class="p">&gt;</span>
+</span></span><span class="line"><span class="cl"><span class="p">&lt;/</span><span class="nt">picture</span><span class="p">&gt;</span>
+</span></span></code></pre></div>]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Hello Darkness</title>
+      <link>https://maik.io/notes/2020-03-31-hello-darkness/</link>
+      <pubDate>Tue, 31 Mar 2020 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2020-03-31-hello-darkness/</guid>
+      <description>&lt;p&gt;Solltet ihr ein Gerät nutzen, das einen Darkmode hat, so färbt sich dieses kleine Blog nun auch entsprechend eurer Systemeinstellung.&lt;/p&gt;
+&lt;p&gt;Mit Hilfe der &lt;a href=&#34;https://adactio.com/journal/15941&#34; target=&#34;_blank&#34; &gt;Beschreibung von Jeremy Keith&lt;/a&gt; konnte ich das ganz schnell umsetzen.&lt;/p&gt;
+&lt;p&gt;Eigentlich ist es sehr, sehr einfach. Einfach den folgenden Code in seine &lt;code&gt;style.css&lt;/code&gt; packen und die gewünschten CSS-Eigenschaften für den Darkmode hinterlegen.&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-css&#34; data-lang=&#34;css&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;p&#34;&gt;@&lt;/span&gt;&lt;span class=&#34;k&#34;&gt;media&lt;/span&gt; &lt;span class=&#34;o&#34;&gt;(&lt;/span&gt;&lt;span class=&#34;nt&#34;&gt;prefers-color-scheme&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;:&lt;/span&gt; &lt;span class=&#34;nt&#34;&gt;dark&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;)&lt;/span&gt; &lt;span class=&#34;p&#34;&gt;{&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;  &lt;span class=&#34;c&#34;&gt;/* Darkmode CSS-Eigenschaften hier */&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;p&#34;&gt;}&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Man könnte jetzt noch überlegen, ob man einen Schalter im Blog möchte, mit dem man die Einstellung überschreiben kann. Thomas Steiner beschreibt das &lt;a href=&#34;https://web.dev/prefers-color-scheme/&#34; target=&#34;_blank&#34; &gt;hier&lt;/a&gt; auch ganz gut.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Solltet ihr ein Gerät nutzen, das einen Darkmode hat, so färbt sich dieses kleine Blog nun auch entsprechend eurer Systemeinstellung.</p>
+<p>Mit Hilfe der <a href="https://adactio.com/journal/15941" target="_blank" >Beschreibung von Jeremy Keith</a> konnte ich das ganz schnell umsetzen.</p>
+<p>Eigentlich ist es sehr, sehr einfach. Einfach den folgenden Code in seine <code>style.css</code> packen und die gewünschten CSS-Eigenschaften für den Darkmode hinterlegen.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-css" data-lang="css"><span class="line"><span class="cl"><span class="p">@</span><span class="k">media</span> <span class="o">(</span><span class="nt">prefers-color-scheme</span><span class="o">:</span> <span class="nt">dark</span><span class="o">)</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">  <span class="c">/* Darkmode CSS-Eigenschaften hier */</span>
+</span></span><span class="line"><span class="cl"><span class="p">}</span>
+</span></span></code></pre></div><p>Man könnte jetzt noch überlegen, ob man einen Schalter im Blog möchte, mit dem man die Einstellung überschreiben kann. Thomas Steiner beschreibt das <a href="https://web.dev/prefers-color-scheme/" target="_blank" >hier</a> auch ganz gut.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>noindex &amp; nofollow in Grav</title>
+      <link>https://maik.io/notes/2020-03-16-noindex-nofollow-in-grav/</link>
+      <pubDate>Mon, 16 Mar 2020 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2020-03-16-noindex-nofollow-in-grav/</guid>
+      <description>&lt;p&gt;Da die Anweisungen in meiner &lt;code&gt;robots.txt&lt;/code&gt; oft ignoriert werden, wollte ich das &lt;code&gt;noindex&lt;/code&gt;-Attribut in mein kleines Blog einbauen. Ich experimentierte also mit &lt;code&gt;page.find()&lt;/code&gt;, fand nach kurzem Googeln aber eine &lt;a href=&#34;https://discourse.getgrav.org/t/no-follow-no-index/1029&#34; target=&#34;_blank&#34; &gt;schönere und viel einfachere Lösung&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Einfach folgenden Code in den Kopfteil der Seite packen.&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-twig&#34; data-lang=&#34;twig&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;cp&#34;&gt;{%&lt;/span&gt; &lt;span class=&#34;k&#34;&gt;if&lt;/span&gt; &lt;span class=&#34;nv&#34;&gt;header.robots&lt;/span&gt; &lt;span class=&#34;cp&#34;&gt;%}&lt;/span&gt;&lt;span class=&#34;x&#34;&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;x&#34;&gt;    
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;cp&#34;&gt;{%&lt;/span&gt; &lt;span class=&#34;k&#34;&gt;endif&lt;/span&gt; &lt;span class=&#34;cp&#34;&gt;%}&lt;/span&gt;&lt;span class=&#34;x&#34;&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Und für jede Seite, die vom Crawler durch Google ausgeschlossen werden soll, &lt;code&gt;robots: noindex,nofollow&lt;/code&gt; in die Markdowndatei des Blogposts schreiben.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Da die Anweisungen in meiner <code>robots.txt</code> oft ignoriert werden, wollte ich das <code>noindex</code>-Attribut in mein kleines Blog einbauen. Ich experimentierte also mit <code>page.find()</code>, fand nach kurzem Googeln aber eine <a href="https://discourse.getgrav.org/t/no-follow-no-index/1029" target="_blank" >schönere und viel einfachere Lösung</a>.</p>
+<p>Einfach folgenden Code in den Kopfteil der Seite packen.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-twig" data-lang="twig"><span class="line"><span class="cl"><span class="cp">{%</span> <span class="k">if</span> <span class="nv">header.robots</span> <span class="cp">%}</span><span class="x">
+</span></span></span><span class="line"><span class="cl"><span class="x">    
+</span></span></span><span class="line"><span class="cl"><span class="cp">{%</span> <span class="k">endif</span> <span class="cp">%}</span><span class="x">
+</span></span></span></code></pre></div><p>Und für jede Seite, die vom Crawler durch Google ausgeschlossen werden soll, <code>robots: noindex,nofollow</code> in die Markdowndatei des Blogposts schreiben.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>CSS Shadows</title>
+      <link>https://maik.io/notes/2020-01-17-css-shadows/</link>
+      <pubDate>Fri, 17 Jan 2020 23:00:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2020-01-17-css-shadows/</guid>
+      <description>&lt;p&gt;Schatten in CSS von Hand zu schreiben ist zwar möglich aber ein Krampf. Es gibt schon seit Jahren diverse Tools, um visuell schöne Schatten zu erstellen. Ein weiteres Tool ist von &lt;a href=&#34;https://brumm.af/&#34; target=&#34;_blank&#34; &gt;Philipp Brumm&lt;/a&gt;.&lt;/p&gt;
+&lt;h3 id=&#34;smooth-shadow&#34;&gt;&lt;a href=&#34;https://brumm.af/shadows&#34; title=&#34;Make a smooth css shadow&#34; target=&#34;_blank&#34; &gt;Smooth Shadow&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Für alle die nicht wissen was gemeint ist, ein simpler Schatten in CSS kann so aussehen:&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-css&#34; data-lang=&#34;css&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;nt&#34;&gt;box-shadow&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;:&lt;/span&gt; &lt;span class=&#34;nt&#34;&gt;0&lt;/span&gt; &lt;span class=&#34;nt&#34;&gt;2&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;.&lt;/span&gt;&lt;span class=&#34;nc&#34;&gt;8px&lt;/span&gt; &lt;span class=&#34;nt&#34;&gt;2&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;.&lt;/span&gt;&lt;span class=&#34;nc&#34;&gt;2px&lt;/span&gt; &lt;span class=&#34;nt&#34;&gt;rgba&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;(&lt;/span&gt;&lt;span class=&#34;nt&#34;&gt;0&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;nt&#34;&gt;0&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;nt&#34;&gt;0&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;nt&#34;&gt;0&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;.&lt;/span&gt;&lt;span class=&#34;nc&#34;&gt;02&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;),&lt;/span&gt; &lt;span class=&#34;nt&#34;&gt;0&lt;/span&gt; &lt;span class=&#34;nt&#34;&gt;6&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;.&lt;/span&gt;&lt;span class=&#34;nc&#34;&gt;7px&lt;/span&gt; &lt;span class=&#34;nt&#34;&gt;5&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;.&lt;/span&gt;&lt;span class=&#34;nc&#34;&gt;3px&lt;/span&gt; &lt;span class=&#34;nt&#34;&gt;rgba&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;(&lt;/span&gt;&lt;span class=&#34;nt&#34;&gt;0&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;nt&#34;&gt;0&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;nt&#34;&gt;0&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;nt&#34;&gt;0&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;.&lt;/span&gt;&lt;span class=&#34;nc&#34;&gt;028&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;),&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Schatten in CSS von Hand zu schreiben ist zwar möglich aber ein Krampf. Es gibt schon seit Jahren diverse Tools, um visuell schöne Schatten zu erstellen. Ein weiteres Tool ist von <a href="https://brumm.af/" target="_blank" >Philipp Brumm</a>.</p>
+<h3 id="smooth-shadow"><a href="https://brumm.af/shadows" title="Make a smooth css shadow" target="_blank" >Smooth Shadow</a></h3>
+<p>Für alle die nicht wissen was gemeint ist, ein simpler Schatten in CSS kann so aussehen:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-css" data-lang="css"><span class="line"><span class="cl"><span class="nt">box-shadow</span><span class="o">:</span> <span class="nt">0</span> <span class="nt">2</span><span class="p">.</span><span class="nc">8px</span> <span class="nt">2</span><span class="p">.</span><span class="nc">2px</span> <span class="nt">rgba</span><span class="o">(</span><span class="nt">0</span><span class="o">,</span> <span class="nt">0</span><span class="o">,</span> <span class="nt">0</span><span class="o">,</span> <span class="nt">0</span><span class="p">.</span><span class="nc">02</span><span class="o">),</span> <span class="nt">0</span> <span class="nt">6</span><span class="p">.</span><span class="nc">7px</span> <span class="nt">5</span><span class="p">.</span><span class="nc">3px</span> <span class="nt">rgba</span><span class="o">(</span><span class="nt">0</span><span class="o">,</span> <span class="nt">0</span><span class="o">,</span> <span class="nt">0</span><span class="o">,</span> <span class="nt">0</span><span class="p">.</span><span class="nc">028</span><span class="o">),</span>
+</span></span></code></pre></div>]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

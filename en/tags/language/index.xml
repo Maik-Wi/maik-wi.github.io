@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>language on maik.io</title>
+    <link>https://maik.io/en/tags/language/</link>
+    <description>Recent content in language on maik.io</description>
+    <generator>maik.io</generator>
+    <language>en</language>
+    <lastBuildDate>Sun, 12 May 2024 18:32:00 +0000</lastBuildDate>
+    <atom:link href="https://maik.io/en/tags/language/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>More data to train</title>
+      <link>https://maik.io/en/notes/2024-05-12-more-data-to-train/</link>
+      <pubDate>Sun, 12 May 2024 18:32:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2024-05-12-more-data-to-train/</guid>
+      <description>&lt;p&gt;Interesting fact: OpenAI&amp;rsquo;s Whisper was developed only because the company had already copied, analyzed, and used every usable text on the internet to train its LLM. With Whisper they were able to transcribe the audio tracks of YouTube videos and use those for training as well.&lt;/p&gt;
+&lt;p&gt;indiatimes.com writes in &amp;ldquo;&lt;a href=&#34;https://economictimes.indiatimes.com/tech/technology/how-tech-giants-cut-corners-to-harvest-data-for-ai/articleshow/109093168.cms&#34; title=&#34;How tech giants cut corners to harvest data for AI&#34; target=&#34;_blank&#34; &gt;How tech giants cut corners to harvest data for AI&lt;/a&gt;&amp;rdquo;&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;The artificial intelligence lab had exhausted every reservoir of reputable English-language text on the internet as it developed its latest AI system. It needed more data to train the next version of its technology &amp;ndash; lots more.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Interesting fact: OpenAI&rsquo;s Whisper was developed only because the company had already copied, analyzed, and used every usable text on the internet to train its LLM. With Whisper they were able to transcribe the audio tracks of YouTube videos and use those for training as well.</p>
+<p>indiatimes.com writes in &ldquo;<a href="https://economictimes.indiatimes.com/tech/technology/how-tech-giants-cut-corners-to-harvest-data-for-ai/articleshow/109093168.cms" title="How tech giants cut corners to harvest data for AI" target="_blank" >How tech giants cut corners to harvest data for AI</a>&rdquo;</p>
+<blockquote>
+<p>The artificial intelligence lab had exhausted every reservoir of reputable English-language text on the internet as it developed its latest AI system. It needed more data to train the next version of its technology &ndash; lots more.</p>
+</blockquote>
+<p>I predict: podcasts have probably already been analyzed too. Chats and data from assistants like Alexa or Siri could be next.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Nicht einfach reparieren</title>
+      <link>https://maik.io/en/notes/2024-05-02-nicht-einfach-reparieren/</link>
+      <pubDate>Thu, 02 May 2024 18:52:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2024-05-02-nicht-einfach-reparieren/</guid>
+      <description>&lt;p&gt;I learned something new! Although it&amp;rsquo;s almost obvious, it wasn&amp;rsquo;t clear to me. Right now we can&amp;rsquo;t simply fix faulty large language models when they make mistakes or spread false information. That&amp;rsquo;s because LLMs are created using neural networks. Neural networks learn on their own and build mathematical probabilities by repeatedly computing certain things with small variations. So if you want to change something in an LLM, you&amp;rsquo;d have to adjust countless such probabilities. This process is so labor-intensive that it&amp;rsquo;s easier to create a new LLM. That&amp;rsquo;s why GPTs are released as larger, major version updates.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>I learned something new! Although it&rsquo;s almost obvious, it wasn&rsquo;t clear to me. Right now we can&rsquo;t simply fix faulty large language models when they make mistakes or spread false information. That&rsquo;s because LLMs are created using neural networks. Neural networks learn on their own and build mathematical probabilities by repeatedly computing certain things with small variations. So if you want to change something in an LLM, you&rsquo;d have to adjust countless such probabilities. This process is so labor-intensive that it&rsquo;s easier to create a new LLM. That&rsquo;s why GPTs are released as larger, major version updates.</p>
+<p>On the topic, Katharine Miller wrote the interesting article &ldquo;<a href="https://hai.stanford.edu/news/how-do-we-fix-and-update-large-language-models" title="Machine Learning - How Do We Fix and Update Large Language Models?" target="_blank" >How Do We Fix and Update Large Language Models?</a>&rdquo; for stanford.edu back in February 2023.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Keine KI</title>
+      <link>https://maik.io/en/notes/2023-12-10-keine-ki/</link>
+      <pubDate>Sun, 10 Dec 2023 15:52:50 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2023-12-10-keine-ki/</guid>
+      <description>&lt;p&gt;Robbie Antenesse explains very well in his article &amp;ldquo;&lt;a href=&#34;https://robbie.antenesse.net/2023/12/09/what-chatgpt-is-and-why-it-cant-replace-you.html&#34; title=&#34;How ChatGPT Works (In Simple Terms) and Why You Still Matter&#34; target=&#34;_blank&#34; &gt;How ChatGPT Works (In Simple Terms) and Why You Still Matter&lt;/a&gt;&amp;rdquo; what Large Language Models (LLMs) and Generative Pretrained Transformers (GPTs) are and why they are not artificial intelligence (AI).&lt;/p&gt;
+&lt;p&gt;The text was automatically translated from German into English. The German quotations were also translated in sense.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Robbie Antenesse explains very well in his article &ldquo;<a href="https://robbie.antenesse.net/2023/12/09/what-chatgpt-is-and-why-it-cant-replace-you.html" title="How ChatGPT Works (In Simple Terms) and Why You Still Matter" target="_blank" >How ChatGPT Works (In Simple Terms) and Why You Still Matter</a>&rdquo; what Large Language Models (LLMs) and Generative Pretrained Transformers (GPTs) are and why they are not artificial intelligence (AI).</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

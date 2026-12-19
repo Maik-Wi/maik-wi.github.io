@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>html on maik.io</title>
+    <link>https://maik.io/en/tags/html/</link>
+    <description>Recent content in html on maik.io</description>
+    <generator>maik.io</generator>
+    <language>en</language>
+    <lastBuildDate>Tue, 27 Feb 2024 06:54:00 +0000</lastBuildDate>
+    <atom:link href="https://maik.io/en/tags/html/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Style RSS Feeds</title>
+      <link>https://maik.io/en/notes/2024-02-27-style-rss-feeds/</link>
+      <pubDate>Tue, 27 Feb 2024 06:54:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2024-02-27-style-rss-feeds/</guid>
+      <description>&lt;p&gt;In his article »&lt;a href=&#34;https://bleepbloop.studio/posts/did-you-know-you-can-style-rss-feeds&#34; title=&#34;BLEEPBLOOP.studio | Did you know, that you can style RSS Feeds?&#34; target=&#34;_blank&#34; &gt;Did you know, that you can style RSS Feeds?&lt;/a&gt;«, Nils Riedemann explains how to make your RSS feed more attractive. Although this isn&amp;rsquo;t relevant to me at the moment, I&amp;rsquo;ll note it here anyway.&lt;/p&gt;
+&lt;p&gt;The text was automatically translated from German into English. The German quotations were also translated in sense.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>In his article »<a href="https://bleepbloop.studio/posts/did-you-know-you-can-style-rss-feeds" title="BLEEPBLOOP.studio | Did you know, that you can style RSS Feeds?" target="_blank" >Did you know, that you can style RSS Feeds?</a>«, Nils Riedemann explains how to make your RSS feed more attractive. Although this isn&rsquo;t relevant to me at the moment, I&rsquo;ll note it here anyway.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>StatiCrypt</title>
+      <link>https://maik.io/en/notes/2023-05-01-staticrypt/</link>
+      <pubDate>Mon, 01 May 2023 16:34:33 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2023-05-01-staticrypt/</guid>
+      <description>&lt;p&gt;With &lt;a href=&#34;https://robinmoisson.github.io/staticrypt&#34; target=&#34;_blank&#34; &gt;StatiCrypt&lt;/a&gt; you can encrypt static HTML pages. That way they can only be viewed after entering a password.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://robinmoisson.github.io/staticrypt&#34; target=&#34;_blank&#34; &gt;StatiCrypt - Password protect static HTML&lt;/a&gt;:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;StatiCrypt uses AES-256 with WebCrypto to encrypt your html string with your long password, in your browser (client side).
+Download your encrypted string in a HTML page with a password prompt you can upload anywhere (see example).&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;The text was automatically translated from German into English. The German quotations were also translated in sense.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>With <a href="https://robinmoisson.github.io/staticrypt" target="_blank" >StatiCrypt</a> you can encrypt static HTML pages. That way they can only be viewed after entering a password.</p>
+<p><a href="https://robinmoisson.github.io/staticrypt" target="_blank" >StatiCrypt - Password protect static HTML</a>:</p>
+<blockquote>
+<p>StatiCrypt uses AES-256 with WebCrypto to encrypt your html string with your long password, in your browser (client side).
+Download your encrypted string in a HTML page with a password prompt you can upload anywhere (see example).</p>
+</blockquote>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>A Single Div</title>
+      <link>https://maik.io/en/notes/2018-01-11-a-single-div/</link>
+      <pubDate>Thu, 11 Jan 2018 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2018-01-11-a-single-div/</guid>
+      <description>&lt;p&gt;What you can do these days with pure CSS is pretty astonishing. The page &lt;a href=&#34;http://a.singlediv.com&#34; target=&#34;_blank&#34; &gt;A Single Div&lt;/a&gt; by &lt;a href=&#34;https://twitter.com/lynnandtonic&#34; target=&#34;_blank&#34; &gt;Lynn Fisher&lt;/a&gt; shows what can be packed into a single &lt;code&gt;div&lt;/code&gt;.&lt;/p&gt;
+&lt;p&gt;Everything’s there — from heads and candy to cartoon characters and lovely icons. Really an impressive bit of fun.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://eay.cc/2017/a-single-div/&#34; target=&#34;_blank&#34; &gt;Thank you Stefan&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;The text was automatically translated from German into English. The German quotations were also translated in sense.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>What you can do these days with pure CSS is pretty astonishing. The page <a href="http://a.singlediv.com" target="_blank" >A Single Div</a> by <a href="https://twitter.com/lynnandtonic" target="_blank" >Lynn Fisher</a> shows what can be packed into a single <code>div</code>.</p>
+<p>Everything’s there — from heads and candy to cartoon characters and lovely icons. Really an impressive bit of fun.</p>
+<p><a href="https://eay.cc/2017/a-single-div/" target="_blank" >Thank you Stefan</a></p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Twitter Cards in WordPress</title>
+      <link>https://maik.io/en/notes/2014-03-03-twitter-cards-in-wordpress/</link>
+      <pubDate>Mon, 03 Mar 2014 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2014-03-03-twitter-cards-in-wordpress/</guid>
+      <description>&lt;p&gt;Since around mid-2012, Twitter has supported &lt;a href=&#34;https://dev.twitter.com/docs/cards&#34; target=&#34;_blank&#34; &gt;Twitter Cards&lt;/a&gt;. Twitter Cards are meant to give Twitter users a preview of posted links. You can present video, images, or text snippets as a preview. The following code lets WordPress users optimize their theme for Twitter Cards.&lt;/p&gt;
+&lt;p&gt;First, add the following code to the &lt;code&gt;function.php&lt;/code&gt; of your WordPress theme; once you&amp;rsquo;ve done that, you still need to apply for Cards with Twitter &lt;a href=&#34;https://dev.twitter.com/docs/cards&#34; target=&#34;_blank&#34; &gt;registrieren&lt;/a&gt;.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Since around mid-2012, Twitter has supported <a href="https://dev.twitter.com/docs/cards" target="_blank" >Twitter Cards</a>. Twitter Cards are meant to give Twitter users a preview of posted links. You can present video, images, or text snippets as a preview. The following code lets WordPress users optimize their theme for Twitter Cards.</p>
+<p>First, add the following code to the <code>function.php</code> of your WordPress theme; once you&rsquo;ve done that, you still need to apply for Cards with Twitter <a href="https://dev.twitter.com/docs/cards" target="_blank" >registrieren</a>.</p>
+<p>Once Twitter has given the okay, the Twitter Cards will appear automatically when someone posts one of your articles on Twitter.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-HTML" data-lang="HTML"><span class="line"><span class="cl">//Add Twitter Cards Meta Info
+</span></span><span class="line"><span class="cl">function add_twitter_card_info() {
+</span></span><span class="line"><span class="cl">global $post;
+</span></span><span class="line"><span class="cl">if ( !is_singular())
+</span></span><span class="line"><span class="cl">return;
+</span></span><span class="line"><span class="cl">echo &#39;<span class="p">&lt;</span><span class="nt">meta</span> <span class="na">name</span><span class="o">=</span><span class="s">&#34;twitter:card&#34;</span> <span class="na">content</span><span class="o">=</span><span class="s">&#34;summary&#34;</span><span class="p">/&gt;</span>&#39;;
+</span></span><span class="line"><span class="cl">echo &#39;<span class="p">&lt;</span><span class="nt">meta</span> <span class="na">name</span><span class="o">=</span><span class="s">&#34;twitter:url&#34;</span> <span class="na">content</span><span class="o">=</span><span class="s">&#34;&#39; . get_permalink() . &#39;&#34;</span><span class="p">/&gt;</span>&#39;;
+</span></span><span class="line"><span class="cl">echo &#39;<span class="p">&lt;</span><span class="nt">meta</span> <span class="na">name</span><span class="o">=</span><span class="s">&#34;twitter:title&#34;</span> <span class="na">content</span><span class="o">=</span><span class="s">&#34;&#39; . get_the_title() . &#39;&#34;</span><span class="p">/&gt;</span>&#39;;
+</span></span><span class="line"><span class="cl">echo &#39;<span class="p">&lt;</span><span class="nt">meta</span> <span class="na">name</span><span class="o">=</span><span class="s">&#34;twitter:description&#34;</span> <span class="na">content</span><span class="o">=</span><span class="s">&#34;&#39; . get_the_excerpt() . &#39;&#34;</span><span class="p">/&gt;</span>&#39;;
+</span></span><span class="line"><span class="cl">echo &#39;<span class="p">&lt;</span><span class="nt">meta</span> <span class="na">name</span><span class="o">=</span><span class="s">&#34;twitter:site&#34;</span> <span class="na">content</span><span class="o">=</span><span class="s">&#34;SumTips&#34;</span><span class="p">/&gt;</span>&#39;; //optional: Username des Blogs
+</span></span><span class="line"><span class="cl">echo &#39;<span class="p">&lt;</span><span class="nt">meta</span> <span class="na">name</span><span class="o">=</span><span class="s">&#34;twitter:creator&#34;</span> <span class="na">content</span><span class="o">=</span><span class="s">&#34;SumTips&#34;</span><span class="p">/&gt;</span>&#39;; //optional: Username des Autors
+</span></span><span class="line"><span class="cl">if(!has_post_thumbnail( $post-&gt;ID )) { //Bild das angezeigt werden soll, wenn es kein Artikelbild gibt
+</span></span><span class="line"><span class="cl">$default_image=&#34;http://example.com/image.jpg&#34;; //gib hier die URL für das Alternativbild an
+</span></span><span class="line"><span class="cl">echo &#39;<span class="p">&lt;</span><span class="nt">meta</span> <span class="na">name</span><span class="o">=</span><span class="s">&#34;twitter:image&#34;</span> <span class="na">content</span><span class="o">=</span><span class="s">&#34;&#39; . $default_image . &#39;&#34;</span><span class="p">/&gt;</span>&#39;;
+</span></span><span class="line"><span class="cl">}
+</span></span><span class="line"><span class="cl">else{
+</span></span><span class="line"><span class="cl">$thumbnail_src = wp_get_attachment_image_src( get_post_thumbnail_id( $post-&gt;ID ), &#39;medium&#39; );
+</span></span><span class="line"><span class="cl">echo &#39;<span class="p">&lt;</span><span class="nt">meta</span> <span class="na">name</span><span class="o">=</span><span class="s">&#34;twitter:image&#34;</span> <span class="na">content</span><span class="o">=</span><span class="s">&#34;&#39; . esc_attr( $thumbnail_src[0] ) . &#39;&#34;</span><span class="p">/&gt;</span>&#39;;
+</span></span><span class="line"><span class="cl">}
+</span></span><span class="line"><span class="cl">echo &#34;n&#34;;
+</span></span><span class="line"><span class="cl">}
+</span></span><span class="line"><span class="cl">add_action( &#39;wp_head&#39;, &#39;add_twitter_card_info&#39;);
+</span></span></code></pre></div><p>One last quick summary of the code. The code takes an excerpt of your post, uses your name as the author, and uses the post’s featured image. If no featured image is present, you need to provide an alternative image in the code. The entire code is then loaded into the  of your theme when the page is requested.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Edit images with CSS (currently only Webkit)</title>
+      <link>https://maik.io/en/notes/2012-07-08-bilder-mit-css-bearbeiten-bisher-nur-webkit/</link>
+      <pubDate>Sun, 08 Jul 2012 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2012-07-08-bilder-mit-css-bearbeiten-bisher-nur-webkit/</guid>
+      <description>&lt;h3 id=&#34;css3-filters-altering-html-and-images-with-just-css-&#34;&gt;&lt;a href=&#34;http://www.inserthtml.com/2012/06/css-filters/&#34; target=&#34;_blank&#34; &gt;CSS3 Filters: Altering HTML and Images with just CSS →&lt;/a&gt;&lt;/h3&gt;
+&lt;blockquote&gt;
+&lt;p&gt;CSS3 Filters are a quite interesting offshoot from SVG, allowing you to modify HTML elements and images with blurs, brightness and a lot more. In this quick tutorial we’ll go over exactly how they’re going to work.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Black-and-white and blur filters should definitely be added to the HTML5 standard. They would make it possible to create some really great effects.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<h3 id="css3-filters-altering-html-and-images-with-just-css-"><a href="http://www.inserthtml.com/2012/06/css-filters/" target="_blank" >CSS3 Filters: Altering HTML and Images with just CSS →</a></h3>
+<blockquote>
+<p>CSS3 Filters are a quite interesting offshoot from SVG, allowing you to modify HTML elements and images with blurs, brightness and a lot more. In this quick tutorial we’ll go over exactly how they’re going to work.</p>
+</blockquote>
+<p>Black-and-white and blur filters should definitely be added to the HTML5 standard. They would make it possible to create some really great effects.</p>
+<p>Thank you <a href="http://tutorialzine.com/2012/06/quick-tip-css-filters/" target="_blank" >Jonathan</a></p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

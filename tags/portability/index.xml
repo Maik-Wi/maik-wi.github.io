@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>portability on maik.io</title>
+    <link>https://maik.io/tags/portability/</link>
+    <description>Recent content in portability on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Sun, 31 May 2026 19:34:08 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/portability/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Eine Orientierung bietet</title>
+      <link>https://maik.io/notes/2026-05-31-eine-orientierung-bietet/</link>
+      <pubDate>Sun, 31 May 2026 19:34:08 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-05-31-eine-orientierung-bietet/</guid>
+      <description>&lt;p&gt;Stefan Krempl schreibt in »&lt;a href=&#34;https://www.heise.de/news/Kritik-an-BSI-Rahmen-Scheinsouveraenitaet-fuer-die-europaeische-Cloud-11312411.html?seite=all&#34; title=&#34;Kritik an BSI-Rahmen: Scheinsouveränität für die europäische Cloud?&#34; target=&#34;_blank&#34; &gt;Kritik an BSI-Rahmen: Scheinsouveränität für die europäische Cloud?&lt;/a&gt;« für heise.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Die heise online vorliegende CISPE-Analyse macht große Schlupflöcher im C3A-Katalog aus. So sehe das Framework zwar vor, dass der primäre Cloud-Anbieter unter europäischer Kontrolle stehen müsse. Bei den weitaus wichtigeren Subunternehmern weiche das BSI diese Linie aber drastisch auf: Für sie wird lediglich eine registrierte Hauptniederlassung in Deutschland oder der EU verlangt.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Stefan Krempl schreibt in »<a href="https://www.heise.de/news/Kritik-an-BSI-Rahmen-Scheinsouveraenitaet-fuer-die-europaeische-Cloud-11312411.html?seite=all" title="Kritik an BSI-Rahmen: Scheinsouveränität für die europäische Cloud?" target="_blank" >Kritik an BSI-Rahmen: Scheinsouveränität für die europäische Cloud?</a>« für heise.de</p>
+<blockquote>
+<p>Die heise online vorliegende CISPE-Analyse macht große Schlupflöcher im C3A-Katalog aus. So sehe das Framework zwar vor, dass der primäre Cloud-Anbieter unter europäischer Kontrolle stehen müsse. Bei den weitaus wichtigeren Subunternehmern weiche das BSI diese Linie aber drastisch auf: Für sie wird lediglich eine registrierte Hauptniederlassung in Deutschland oder der EU verlangt.</p>
+</blockquote>
+<p>Anfangs habe ich den Katalog ebenfalls kritisch gesehen. Nachdem ich aber viele Definitionen und Vorgaben zur Souveränität gelesen habe, die von Akteuren aus der öffentlichen Verwaltung stammen, bin ich zu einer anderen Einschätzung gekommen. Definitionen lassen sich zwar einmal festlegen, doch der politische Diskurs entwickelt sich weiter und überholt sie. Wer zurückblickt, erkennt, dass Souveränität über die Jahre immer wieder einen anderen Schwerpunkt bekommen hat. Ich halte all diese Definitionen für sinnvoll, weil sie ein gemeinsames Ziel verfolgen. Sie sollen helfen, neues Wissen aufzubauen, bestehendes zu sichern und Entscheidungen bewusst zu treffen.</p>
+<p>Der C3A kann nur ein Leitfaden sein und keine feste Vorgabe oder Verordnung. Die Welt verändert sich zu schnell, und die Abhängigkeiten sind zu groß. Ähnlich wie bei der IT-Sicherheit können Entscheidungsträger vor allem Risiken abwägen und minimieren. Vollständige Souveränität wird es ebenso wenig geben wie vollständige Sicherheit. Aus diesem Grund halte ich den C3A als Leitfaden für gut, weil er Entscheidungsträgern eine Orientierung bietet.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Kaum außerhalb der USA und Chinas erreichen</title>
+      <link>https://maik.io/notes/2026-05-13-kaum-ausserhalb-der-usa-und-chinas-erreichen/</link>
+      <pubDate>Wed, 13 May 2026 15:29:28 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-05-13-kaum-ausserhalb-der-usa-und-chinas-erreichen/</guid>
+      <description>&lt;p&gt;Moritz Förster schreibt in »&lt;a href=&#34;https://www.heise.de/news/Gartner-Souveraene-Cloud-nur-in-USA-und-China-moeglich-11292520.html?seite=all&#34; title=&#34;Gartner: Souveräne Cloud nur in USA und China möglich&#34; target=&#34;_blank&#34; &gt;Gartner: Souveräne Cloud nur in USA und China möglich&lt;/a&gt;« für heise.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Vollständige technologische oder digitale Souveränität lässt sich nach Einschätzung von Gartner derzeit kaum außerhalb der USA und Chinas erreichen. Ursachen dafür sind die Dominanz der großen Hyperscaler sowie anhaltende Abhängigkeiten bei Infrastruktur, Plattformdiensten und Lieferketten. Darauf wies Gartner-VP-Analyst Douglas Toombs auf der Konferenz „IT Infrastructure, Operations &amp;amp; Cloud Strategies“ in Sydney hin.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Moritz Förster schreibt in »<a href="https://www.heise.de/news/Gartner-Souveraene-Cloud-nur-in-USA-und-China-moeglich-11292520.html?seite=all" title="Gartner: Souveräne Cloud nur in USA und China möglich" target="_blank" >Gartner: Souveräne Cloud nur in USA und China möglich</a>« für heise.de</p>
+<blockquote>
+<p>Vollständige technologische oder digitale Souveränität lässt sich nach Einschätzung von Gartner derzeit kaum außerhalb der USA und Chinas erreichen. Ursachen dafür sind die Dominanz der großen Hyperscaler sowie anhaltende Abhängigkeiten bei Infrastruktur, Plattformdiensten und Lieferketten. Darauf wies Gartner-VP-Analyst Douglas Toombs auf der Konferenz „IT Infrastructure, Operations &amp; Cloud Strategies“ in Sydney hin.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

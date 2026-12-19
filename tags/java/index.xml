@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>java on maik.io</title>
+    <link>https://maik.io/tags/java/</link>
+    <description>Recent content in java on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Wed, 13 May 2026 17:53:40 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/java/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Deutlich weniger Geld</title>
+      <link>https://maik.io/notes/2026-05-13-deutlich-weniger-geld/</link>
+      <pubDate>Wed, 13 May 2026 17:53:40 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-05-13-deutlich-weniger-geld/</guid>
+      <description>&lt;p&gt;Im Tagesspiegel Background hat Benjamin Hilbricht aufgearbeitet, wie stark die Kosten für Oracle gestiegen sind. Häufig wird Microsoft als Beispiel für wachsende Lizenzkosten und Lock-in-Effekte genannt. Oracle schneidet in dieser Hinsicht nur geringfügig besser ab.&lt;/p&gt;
+&lt;p&gt;Der Artikel ist hinter einer Paywall. Zwei Zitate daraus sind besonders prägnant.&lt;/p&gt;
+&lt;p&gt;Benjamin Hilbricht schreibt in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/was-die-bundeslaender-fuer-oracle-ausgegeben-haben&#34; title=&#34;Digitale Abhängigkeiten der Länder: Was die Bundesländer für Oracle ausgegeben haben - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;Digitale Abhängigkeiten der Länder: Was die Bundesländer für Oracle ausgegeben haben&lt;/a&gt;« für tagesspiegel.de:&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Im Tagesspiegel Background hat Benjamin Hilbricht aufgearbeitet, wie stark die Kosten für Oracle gestiegen sind. Häufig wird Microsoft als Beispiel für wachsende Lizenzkosten und Lock-in-Effekte genannt. Oracle schneidet in dieser Hinsicht nur geringfügig besser ab.</p>
+<p>Der Artikel ist hinter einer Paywall. Zwei Zitate daraus sind besonders prägnant.</p>
+<p>Benjamin Hilbricht schreibt in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/was-die-bundeslaender-fuer-oracle-ausgegeben-haben" title="Digitale Abhängigkeiten der Länder: Was die Bundesländer für Oracle ausgegeben haben - Tagesspiegel Background" target="_blank" >Digitale Abhängigkeiten der Länder: Was die Bundesländer für Oracle ausgegeben haben</a>« für tagesspiegel.de:</p>
+<blockquote>
+<p>So kam es zwischen 2022 und 2023 zu einem Kostensprung von 42,2 Prozent für die Länder. Danach stiegen die Kosten aber nur noch leicht und sanken 2025 sogar wieder.</p>
+</blockquote>
+<p>und</p>
+<blockquote>
+<p>Verglichen mit Microsoft zahlen die Länder noch deutlich weniger Geld für Oracle-Lizenzen. Rund 191,7 Millionen Euro waren es im vergangenen Jahr für Microsoft. Dem stehen nur 44,8 Millionen Euro für Oracle gegenüber.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Embrace, Extend and Extinguish</title>
+      <link>https://maik.io/notes/2024-12-26-embrace-extend-and-extinguish/</link>
+      <pubDate>Thu, 26 Dec 2024 18:51:04 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-12-26-embrace-extend-and-extinguish/</guid>
+      <description>&lt;p&gt;Heute habe ich gelernt, was sich hinter »&lt;a href=&#34;https://de.wikipedia.org/wiki/Embrace,_Extend_and_Extinguish&#34; title=&#34;Embrace, Extend and Extinguish&#34; target=&#34;_blank&#34; &gt;Embrace, Extend and Extinguish&lt;/a&gt;« verbirkt.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;Embrace (annehmen)&lt;/strong&gt;: Microsoft entwickelt Software, die weitgehend kompatibel zu Konkurrenzprodukten oder zu bereits etablierten offenen Standards ist.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Extend (erweitern):&lt;/strong&gt; Microsoft fügt zusätzliche Merkmale hinzu und bewirbt sie massiv, dokumentiert hingegen die Implementierung in den eigenen Produkten nicht, diese können folglich von den Konkurrenzprodukten auch nicht unterstützt werden, wodurch Interoperabilitäts-Probleme für Anwender der Konkurrenzprodukte entstehen.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Extinguish (auslöschen):&lt;/strong&gt; Microsofts Erweiterungen werden de facto Standard (durch ihre Marktdominanz), wodurch die Konkurrenz, die die Erweiterungen nicht unterstützen will oder kann, verdrängt wird und Barrieren für künftige Konkurrenten geschaffen werden.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Heute habe ich gelernt, was sich hinter »<a href="https://de.wikipedia.org/wiki/Embrace,_Extend_and_Extinguish" title="Embrace, Extend and Extinguish" target="_blank" >Embrace, Extend and Extinguish</a>« verbirkt.</p>
+<blockquote>
+<p><strong>Embrace (annehmen)</strong>: Microsoft entwickelt Software, die weitgehend kompatibel zu Konkurrenzprodukten oder zu bereits etablierten offenen Standards ist.</p>
+<p><strong>Extend (erweitern):</strong> Microsoft fügt zusätzliche Merkmale hinzu und bewirbt sie massiv, dokumentiert hingegen die Implementierung in den eigenen Produkten nicht, diese können folglich von den Konkurrenzprodukten auch nicht unterstützt werden, wodurch Interoperabilitäts-Probleme für Anwender der Konkurrenzprodukte entstehen.</p>
+<p><strong>Extinguish (auslöschen):</strong> Microsofts Erweiterungen werden de facto Standard (durch ihre Marktdominanz), wodurch die Konkurrenz, die die Erweiterungen nicht unterstützen will oder kann, verdrängt wird und Barrieren für künftige Konkurrenten geschaffen werden.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Mein Mac ist sauber</title>
+      <link>https://maik.io/notes/2012-02-26-mein-mac-ist-sauber/</link>
+      <pubDate>Sun, 26 Feb 2012 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2012-02-26-mein-mac-ist-sauber/</guid>
+      <description>&lt;p&gt;Es kommt zwar nicht oft vor, aber manchmal gibt es auch unter Mac OS X Schadsoftware. Eine aktuelle Bedrohung geht von Flashback.G aus, welches eure Passwörter haben will. Am liebsten hat es die Zugangsdaten von PayPal oder zu eurer Bank.&lt;/p&gt;
+&lt;p&gt;Zutritt verschafft sich die Software über eine Sicherheitslücke bei veralteten Java-Installationen und schreibt dann alles mit, was ihr so in eure Tastatur hämmert. Außerdem soll die Software andere Apps wie Safari, Chrome oder Skype manipulieren.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Es kommt zwar nicht oft vor, aber manchmal gibt es auch unter Mac OS X Schadsoftware. Eine aktuelle Bedrohung geht von Flashback.G aus, welches eure Passwörter haben will. Am liebsten hat es die Zugangsdaten von PayPal oder zu eurer Bank.</p>
+<p>Zutritt verschafft sich die Software über eine Sicherheitslücke bei veralteten Java-Installationen und schreibt dann alles mit, was ihr so in eure Tastatur hämmert. Außerdem soll die Software andere Apps wie Safari, Chrome oder Skype manipulieren.</p>
+<p>Keine Panik, ihr könnt ziemlich leicht herausfinden, ob ihr betroffen seid. Ladet euch einfach den kostenfreien Virenscanner „VirusBarrier Express von Intego“ aus dem Mac App Store runter und lasst eure gesamte Festplatte abscannen.</p>
+<p>Als nächstes prüft ihr, ob euer Mac alle Updates bekommen hat, die er so braucht. Klickt dazu einfach auf den Apfel links oben und auf „Softwareaktualisierung…“. Euer Mac sucht nun nach möglichen Updates und will diese im Anschluss ggf. auch installieren. Wenn das alles getan ist, seid ihr auf der sicheren Seite.</p>
+<p><strong>UPDATE:</strong> Inzwischen gibt es ein kostenfreies Tool, das es ermöglicht herauszufinden, ob man betroffen ist. Laden könnt ihr das Tool <a href="https://github.com/jils/FlashbackChecker/wiki" target="_blank" >hier</a>, der Rest erklärt sich von selbst.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

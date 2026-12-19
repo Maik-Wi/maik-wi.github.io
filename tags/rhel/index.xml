@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>rhel on maik.io</title>
+    <link>https://maik.io/tags/rhel/</link>
+    <description>Recent content in rhel on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Mon, 29 Apr 2024 19:33:00 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/rhel/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>No longer</title>
+      <link>https://maik.io/notes/2024-04-29-no-longer/</link>
+      <pubDate>Mon, 29 Apr 2024 19:33:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-04-29-no-longer/</guid>
+      <description>&lt;p&gt;Es gab bedeutende Modifikationen bei RHEL 8.10 und 9.40. Treiber für veraltete Hardware wird im Kernel ausgeschaltet. Das ist für dich erst mal unproblematisch. Aber Red Hat hat eine Anpassung implementiert, die eine spätere Reaktivierung verhindert.&lt;/p&gt;
+&lt;p&gt;ELRepo schreibt in »&lt;a href=&#34;https://elrepoproject.blogspot.com/2024/04/some-elrepo-kmod-packages-will-no.html&#34; title=&#34;Some elrepo kmod packages will no longer be available for RHEL 8.10 and 9.4&#34; target=&#34;_blank&#34; &gt;Some elrepo kmod packages will no longer be available for RHEL 8.10 and 9.4&lt;/a&gt;« auf elrepoproject.blogspot.com&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;The way that Red Hat have implemented these changes in the 8.10 and 9.4 releases means that the ELRepo Project will no longer be able to re-enable device IDs in our kmod packages for devices that have been disabled in the RHEL kernel.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Es gab bedeutende Modifikationen bei RHEL 8.10 und 9.40. Treiber für veraltete Hardware wird im Kernel ausgeschaltet. Das ist für dich erst mal unproblematisch. Aber Red Hat hat eine Anpassung implementiert, die eine spätere Reaktivierung verhindert.</p>
+<p>ELRepo schreibt in »<a href="https://elrepoproject.blogspot.com/2024/04/some-elrepo-kmod-packages-will-no.html" title="Some elrepo kmod packages will no longer be available for RHEL 8.10 and 9.4" target="_blank" >Some elrepo kmod packages will no longer be available for RHEL 8.10 and 9.4</a>« auf elrepoproject.blogspot.com</p>
+<blockquote>
+<p>The way that Red Hat have implemented these changes in the 8.10 and 9.4 releases means that the ELRepo Project will no longer be able to re-enable device IDs in our kmod packages for devices that have been disabled in the RHEL kernel.</p>
+</blockquote>
+<p>Diese Nachricht wirft Probleme auf. Dank vielfältiger Linux-Distributionen können wir funktionsfähige Hardware länger nutzen, statt sie vorzeitig zu entsorgen. Dies schont die Umwelt und ermöglicht Zugriff auf kostengünstige Hardware. Darüber hinaus verstößt Red Hat möglicherweise gegen eine der vier Open-Source-Freiheiten<sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup>. Die freie Nutzbarkeit von Software darf nicht künstlich beschränkt sein.</p>
+<div class="footnotes" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn:1">
+<p>Definition der <a href="https://fsfe.org/freesoftware/freesoftware.de.html" target="_blank" >vier Freiheiten</a> durch die FSFE.&#160;<a href="#fnref:1" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+</ol>
+</div>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

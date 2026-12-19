@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>publishing on maik.io</title>
+    <link>https://maik.io/tags/publishing/</link>
+    <description>Recent content in publishing on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Sat, 04 May 2024 10:23:00 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/publishing/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>MastoFeed</title>
+      <link>https://maik.io/notes/2024-05-04-mastofeed/</link>
+      <pubDate>Sat, 04 May 2024 10:23:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-05-04-mastofeed/</guid>
+      <description>&lt;p&gt;Wer einen Inhalte eines RSS-Feed automatisch in seinen Mastodon-Account veröffentlichen will, der schaut sich am besten mal »&lt;a href=&#34;https://mastofeed.org/&#34; title=&#34;MastoFeed - Send your RSS Feeds to Mastodon&#34; target=&#34;_blank&#34; &gt;MastoFeed&lt;/a&gt;« an. Funktioniert meiner Erfahrung nach sehr zuverlässig.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Wer einen Inhalte eines RSS-Feed automatisch in seinen Mastodon-Account veröffentlichen will, der schaut sich am besten mal »<a href="https://mastofeed.org/" title="MastoFeed - Send your RSS Feeds to Mastodon" target="_blank" >MastoFeed</a>« an. Funktioniert meiner Erfahrung nach sehr zuverlässig.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Showcode</title>
+      <link>https://maik.io/notes/2023-11-21-showcode/</link>
+      <pubDate>Tue, 21 Nov 2023 17:42:37 +0100</pubDate>
+      <guid>https://maik.io/notes/2023-11-21-showcode/</guid>
+      <description>&lt;p&gt;Wenn du schnell und einfach Code-Snippets im Bildformat teilen möchtest, empfehle ich dir, einen Blick auf »&lt;a href=&#34;https://showcode.app/&#34; title=&#34;Showcode&#34; target=&#34;_blank&#34; &gt;Showcode&lt;/a&gt;« zu werfen. Diese beeindruckende Anwendung ermöglicht es dir, attraktive Bilder zu erstellen, auf denen dein Code in einem stilvollen Terminalfenster mit herausragendem Code-Highlighting und verschiedenen coolen Farbschemata angezeigt wird. Jo&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Wenn du schnell und einfach Code-Snippets im Bildformat teilen möchtest, empfehle ich dir, einen Blick auf »<a href="https://showcode.app/" title="Showcode" target="_blank" >Showcode</a>« zu werfen. Diese beeindruckende Anwendung ermöglicht es dir, attraktive Bilder zu erstellen, auf denen dein Code in einem stilvollen Terminalfenster mit herausragendem Code-Highlighting und verschiedenen coolen Farbschemata angezeigt wird. Jo</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

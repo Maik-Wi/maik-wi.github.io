@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>labor on maik.io</title>
+    <link>https://maik.io/tags/labor/</link>
+    <description>Recent content in labor on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Sun, 20 Apr 2025 22:48:25 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/labor/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Untersuchen, abzuwandeln und ihre Nutzungsbeschränkungen zu deaktivieren</title>
+      <link>https://maik.io/notes/2025-04-20-untersuchen-abzuwandeln-und-ihre-nutzungsbeschraenkungen-zu-deaktivieren/</link>
+      <pubDate>Sun, 20 Apr 2025 22:48:25 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-04-20-untersuchen-abzuwandeln-und-ihre-nutzungsbeschraenkungen-zu-deaktivieren/</guid>
+      <description>&lt;p&gt;Cory Doctorow schreibt in »&lt;a href=&#34;https://www.zeit.de/digital/internet/2025-04/plattformverfall-enshittification-cory-doctorow-facebook-internet&#34; title=&#34;Plattformverfall: Die Verschlimmscheißerung von allem | DIE ZEIT&#34; target=&#34;_blank&#34; &gt;Plattformverfall: Die Verschlimmscheißerung von allem&lt;/a&gt;« für zeit.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Man sollte es legalisieren, amerikanische Technologieprodukte und -dienste mit reverse engineering zu untersuchen, abzuwandeln und ihre Nutzungsbeschränkungen zu deaktivieren. Statt von Facebook eine Linksteuer auf kanadische Zeitungen zu verlangen, sollte man es erlauben, die Software in Metas Apps zu knacken und die gesamte Werbung darin zu blockieren, sodass Mark Zuckerberg keinen Groschen mehr an uns verdient. Es sollte erlaubt sein, dass kanadische Mechaniker die Beschränkungen Ihres Tesla deaktivieren und jede Abonnement-Funktion wie den Autopiloten und den vollen Zugriff auf die Batterie entsperren - zu einem Preis, für immer. Sie haben dadurch mehr von Ihrem Auto, und wenn Sie es verkaufen, kann der nächste Besitzer dieselben Funktionen nutzen, weshalb er mehr für Ihren Gebrauchtwagen zahlen wird.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Cory Doctorow schreibt in »<a href="https://www.zeit.de/digital/internet/2025-04/plattformverfall-enshittification-cory-doctorow-facebook-internet" title="Plattformverfall: Die Verschlimmscheißerung von allem | DIE ZEIT" target="_blank" >Plattformverfall: Die Verschlimmscheißerung von allem</a>« für zeit.de</p>
+<blockquote>
+<p>Man sollte es legalisieren, amerikanische Technologieprodukte und -dienste mit reverse engineering zu untersuchen, abzuwandeln und ihre Nutzungsbeschränkungen zu deaktivieren. Statt von Facebook eine Linksteuer auf kanadische Zeitungen zu verlangen, sollte man es erlauben, die Software in Metas Apps zu knacken und die gesamte Werbung darin zu blockieren, sodass Mark Zuckerberg keinen Groschen mehr an uns verdient. Es sollte erlaubt sein, dass kanadische Mechaniker die Beschränkungen Ihres Tesla deaktivieren und jede Abonnement-Funktion wie den Autopiloten und den vollen Zugriff auf die Batterie entsperren - zu einem Preis, für immer. Sie haben dadurch mehr von Ihrem Auto, und wenn Sie es verkaufen, kann der nächste Besitzer dieselben Funktionen nutzen, weshalb er mehr für Ihren Gebrauchtwagen zahlen wird.</p>
+</blockquote>
+<p>Ich finde es beeindruckend, wie Cory Doctorow komplexe Themen so erklärt, dass sie für jeden verständlich sind. Sein Artikel ist wirklich großartig, auch wenn er leider nur hinter einer Bezahlschranke zugänglich ist.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Open Source Software Funding Report</title>
+      <link>https://maik.io/notes/2024-12-23-open-source-software-funding-report/</link>
+      <pubDate>Mon, 23 Dec 2024 11:13:03 +0000</pubDate>
+      <guid>https://maik.io/notes/2024-12-23-open-source-software-funding-report/</guid>
+      <description>&lt;p&gt;Am 19. November 2024 wurde der »&lt;a href=&#34;https://opensourcefundingsurvey2024.com/&#34; title=&#34;2024 Open Source Software Funding Report&#34; target=&#34;_blank&#34; &gt;Open Source Software Funding Report 2024&lt;/a&gt;« veröffentlicht und ich möchte dazu zwei Punkte festhalten.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;Scale&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Organizations contribute $7.7 billion USD annually to open source software3&lt;/li&gt;
+&lt;li&gt;The majority (86%) of contribution value is employee labor.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;Lessons learned&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Leave “fingerprints” on your organization’s OSS efforts to help managers, researchers, and other observers more easily collect this information.&lt;/li&gt;
+&lt;li&gt;Empower employees to self report contributions made under the organization’s banner.&lt;/li&gt;
+&lt;li&gt;Make OSS contribution part of your monitoring pipeline by conducting brief, regular surveys within your organization to collect key metrics.&lt;/li&gt;
+&lt;li&gt;Consider sharing data to public OSS funding index.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Am 19. November 2024 wurde der »<a href="https://opensourcefundingsurvey2024.com/" title="2024 Open Source Software Funding Report" target="_blank" >Open Source Software Funding Report 2024</a>« veröffentlicht und ich möchte dazu zwei Punkte festhalten.</p>
+<blockquote>
+<p><strong>Scale</strong></p>
+<ul>
+<li>Organizations contribute $7.7 billion USD annually to open source software3</li>
+<li>The majority (86%) of contribution value is employee labor.</li>
+</ul>
+</blockquote>
+<blockquote>
+<p><strong>Lessons learned</strong></p>
+<ul>
+<li>Leave “fingerprints” on your organization’s OSS efforts to help managers, researchers, and other observers more easily collect this information.</li>
+<li>Empower employees to self report contributions made under the organization’s banner.</li>
+<li>Make OSS contribution part of your monitoring pipeline by conducting brief, regular surveys within your organization to collect key metrics.</li>
+<li>Consider sharing data to public OSS funding index.</li>
+</ul>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Besonders hoch</title>
+      <link>https://maik.io/notes/2024-08-11-besonders-hoch/</link>
+      <pubDate>Sun, 11 Aug 2024 13:21:41 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-08-11-besonders-hoch/</guid>
+      <description>&lt;p&gt;Anika Reckeweg schreibt in »&lt;a href=&#34;https://www.heise.de/news/Studie-Fachkraeftemangel-spitzt-sich-bis-2027-zu-9830539.html?seite=all&#34; title=&#34;Studie: Fachkräftemangel spitzt sich bis 2027 zu&#34; target=&#34;_blank&#34; &gt;Studie: Fachkräftemangel spitzt sich bis 2027 zu&lt;/a&gt;« für heise.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Die Entwicklungen im IT-Arbeitsmarkt stechen in der Studie heraus: Von den größten Berufshauptgruppen steigt die relative Anzahl der Beschäftigten bis 2027 am stärksten in IT-Berufen. Zugleich ist hier die Nachfrage besonders hoch.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Das ist interessand, wo doch viel IT-Buden die stammbelegschaft reduziert haben.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Anika Reckeweg schreibt in »<a href="https://www.heise.de/news/Studie-Fachkraeftemangel-spitzt-sich-bis-2027-zu-9830539.html?seite=all" title="Studie: Fachkräftemangel spitzt sich bis 2027 zu" target="_blank" >Studie: Fachkräftemangel spitzt sich bis 2027 zu</a>« für heise.de</p>
+<blockquote>
+<p>Die Entwicklungen im IT-Arbeitsmarkt stechen in der Studie heraus: Von den größten Berufshauptgruppen steigt die relative Anzahl der Beschäftigten bis 2027 am stärksten in IT-Berufen. Zugleich ist hier die Nachfrage besonders hoch.</p>
+</blockquote>
+<p>Das ist interessand, wo doch viel IT-Buden die stammbelegschaft reduziert haben.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Recht auf Homeoffice</title>
+      <link>https://maik.io/notes/2024-08-03-recht-auf-homeoffice/</link>
+      <pubDate>Sat, 03 Aug 2024 01:18:09 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-08-03-recht-auf-homeoffice/</guid>
+      <description>&lt;p&gt;Die &lt;a href=&#34;https://www.heise.de/news/Gruene-fordern-Umsetzung-von-Recht-auf-Homeoffice-9820266.html?seite=all&#34; title=&#34;Grüne drängen auf Recht auf Homeoffice&#34; target=&#34;_blank&#34; &gt;Grünen setzen sich für ein Recht auf Homeoffice ein&lt;/a&gt;. Meiner Ansicht nach kommt dieser Vorschlag lediglich einer Handvoll privilegierter Berufsgruppen zugute und greift zu stark in die unternehmerische Freiheit ein. Ich glaube, Anreize für Unternehmen zu schaffen wäre eine bessere Lösung als Pflichten aufzuerlegen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Die <a href="https://www.heise.de/news/Gruene-fordern-Umsetzung-von-Recht-auf-Homeoffice-9820266.html?seite=all" title="Grüne drängen auf Recht auf Homeoffice" target="_blank" >Grünen setzen sich für ein Recht auf Homeoffice ein</a>. Meiner Ansicht nach kommt dieser Vorschlag lediglich einer Handvoll privilegierter Berufsgruppen zugute und greift zu stark in die unternehmerische Freiheit ein. Ich glaube, Anreize für Unternehmen zu schaffen wäre eine bessere Lösung als Pflichten aufzuerlegen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

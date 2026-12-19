@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>anonymization on maik.io</title>
+    <link>https://maik.io/tags/anonymization/</link>
+    <description>Recent content in anonymization on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Tue, 10 Dec 2024 19:29:25 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/anonymization/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Berechtigtes Interesse</title>
+      <link>https://maik.io/notes/2024-12-10-berechtigtes-interesse/</link>
+      <pubDate>Tue, 10 Dec 2024 19:29:25 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-12-10-berechtigtes-interesse/</guid>
+      <description>&lt;p&gt;Sven Festag schreibt in »&lt;a href=&#34;https://www.heise.de/news/Bitkom-will-Datenschutz-fuer-KI-Training-lockern-10193756.html?seite=all&#34; title=&#34;Bitkom will Datenschutz für KI-Training lockern&#34; target=&#34;_blank&#34; &gt;Bitkom will Datenschutz für KI-Training lockern&lt;/a&gt;« für heise.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Das Training von KI-Modellen mit personenbezogenen Daten soll als berechtigtes Interesse von Unternehmen anerkannt werden, heißt es in einem Positionspapier von Bitkom. Die Datenschutzgrundverordnung (DSGVO) erlaubt die Verarbeitung personenbezogener Daten nur unter definierten Voraussetzungen. Eine von ihnen ist die Wahrung sogenannter berechtigter Interessen. Bislang ist nicht geklärt, ob die Entwicklung und Verwendung von künstlicher Intelligenz dazu zählen. Mit der Stellungnahme des EDSA soll es diese Klarheit geben. Zwar sind diese nicht rechtlich bindend, aber der Europäische Gerichtshof und nationale Gerichte orientieren sich an ihnen.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Sven Festag schreibt in »<a href="https://www.heise.de/news/Bitkom-will-Datenschutz-fuer-KI-Training-lockern-10193756.html?seite=all" title="Bitkom will Datenschutz für KI-Training lockern" target="_blank" >Bitkom will Datenschutz für KI-Training lockern</a>« für heise.de</p>
+<blockquote>
+<p>Das Training von KI-Modellen mit personenbezogenen Daten soll als berechtigtes Interesse von Unternehmen anerkannt werden, heißt es in einem Positionspapier von Bitkom. Die Datenschutzgrundverordnung (DSGVO) erlaubt die Verarbeitung personenbezogener Daten nur unter definierten Voraussetzungen. Eine von ihnen ist die Wahrung sogenannter berechtigter Interessen. Bislang ist nicht geklärt, ob die Entwicklung und Verwendung von künstlicher Intelligenz dazu zählen. Mit der Stellungnahme des EDSA soll es diese Klarheit geben. Zwar sind diese nicht rechtlich bindend, aber der Europäische Gerichtshof und nationale Gerichte orientieren sich an ihnen.</p>
+</blockquote>
+<p>Es stimmt mich bedenklich, wenn man verlangt, unseren hohen Standart des Datenschutzes, den wir in Deutschland und generell in Europa setzen, durch aufgrund eines Hypes abzuschwächen.</p>
+<p>Das wird problematisch, da die Hersteller von KI-Modellen bislang nicht in der Lage sind, diese personenbezogenen Daten entsprechend der DSGVO Vorgaben zu löschen oder zu korrigieren.</p>
+<p>Gleichzeitig könnte es ein außerordentliches Alleinstellungsmerkmal sein, ein Modell zu entwickeln, dass das Etikett „datenschutzfreundlich“ tragen dürfte.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>With an open source sticker</title>
+      <link>https://maik.io/notes/2024-07-12-with-an-open-source-sticker/</link>
+      <pubDate>Sun, 21 Jul 2024 21:42:23 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-07-12-with-an-open-source-sticker/</guid>
+      <description>&lt;p&gt;Folgende Zusammenfassung kommt von &lt;a href=&#34;https://mstdn.social/@Lokjo/112772496939724214&#34; title=&#34;Lokjo - EU&amp;#39;s Gmaps replacement (@Lokjo@mstdn.social)&#34; target=&#34;_blank&#34; &gt;@Lokjo@mstdn.social&lt;/a&gt;&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Firefox is just another US-corporate product with an &amp;lsquo;open source&amp;rsquo; sticker on it.
+Their version 128 update has auto checked a new little privacy breach setting.
+If you still use a corporate browser, at least do some safety version! We mainly use @librewolf based on firefox. (yes, we know, a stable european or even non-US browser is still considered &amp;lsquo;futuristic&amp;rsquo; in europe)&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Folgende Zusammenfassung kommt von <a href="https://mstdn.social/@Lokjo/112772496939724214" title="Lokjo - EU&#39;s Gmaps replacement (@Lokjo@mstdn.social)" target="_blank" >@Lokjo@mstdn.social</a></p>
+<blockquote>
+<p>Firefox is just another US-corporate product with an &lsquo;open source&rsquo; sticker on it.
+Their version 128 update has auto checked a new little privacy breach setting.
+If you still use a corporate browser, at least do some safety version! We mainly use @librewolf based on firefox. (yes, we know, a stable european or even non-US browser is still considered &lsquo;futuristic&rsquo; in europe)</p>
+</blockquote>
+<p>Danke Mozilla.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

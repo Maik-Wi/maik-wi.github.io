@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>navigation on maik.io</title>
+    <link>https://maik.io/tags/navigation/</link>
+    <description>Recent content in navigation on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Tue, 10 Nov 2026 18:24:35 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/navigation/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Modern Miniflux Theme</title>
+      <link>https://maik.io/notes/2026-11-10-modern-miniflux-theme/</link>
+      <pubDate>Tue, 10 Nov 2026 18:24:35 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-11-10-modern-miniflux-theme/</guid>
+      <description>&lt;p&gt;Seit ich mein Feedbin-Abo gekündigt habe, nutze ich Miniflux als Backend. Der Dienst ist schlank, und sein Fokus liegt auf dem Lesen der Inhalte. Genau das schätze ich.&lt;/p&gt;
+&lt;p&gt;Am Design störte mich, dass die Oberfläche auf mich weder zeitgemäß wirkte noch den Inhalt in den Mittelpunkt stellte.&lt;/p&gt;
+&lt;p&gt;Miniflux unterstützt zum Glück eigenes CSS. Davon habe ich ausgiebig Gebrauch gemacht und das Theme deutlich angepasst.&lt;/p&gt;
+&lt;p&gt;Das neue Theme bringt folgende Vorteile mit.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Seit ich mein Feedbin-Abo gekündigt habe, nutze ich Miniflux als Backend. Der Dienst ist schlank, und sein Fokus liegt auf dem Lesen der Inhalte. Genau das schätze ich.</p>
+<p>Am Design störte mich, dass die Oberfläche auf mich weder zeitgemäß wirkte noch den Inhalt in den Mittelpunkt stellte.</p>
+<p>Miniflux unterstützt zum Glück eigenes CSS. Davon habe ich ausgiebig Gebrauch gemacht und das Theme deutlich angepasst.</p>
+<p>Das neue Theme bringt folgende Vorteile mit.</p>
+<ul>
+<li>Die Optik orientiert sich an Feedbin, sowohl hell als auch dunkel.</li>
+<li>Der Wechsel erfolgt automatisch über die Systemeinstellung.</li>
+<li>Die Hauptnavigation steht zentriert als Symbolleiste, Beschriftungen erscheinen nur beim aktiven Menüpunkt oder beim Überfahren mit der Maus.</li>
+<li>Artikel werden auf eine feste Lesebreite begrenzt, der Fließtext nutzt eine Serifenschrift, und der Titel steht zentriert.</li>
+<li>Die Aktionsleiste für den Artikel schwebt am unteren Rand.</li>
+<li>Der ausgewählte Eintrag in der Liste ist durch eine dünne Akzentkante markiert.</li>
+<li>Einstellungen, Tabellen und Formulare folgen einheitlichen Abständen und Rundungen.</li>
+<li>Unter 600 Pixel Bildschirmbreite passen sich Navigation, Tabellen und Dialoge an. Favicons, Schlagworte, Anhänge sowie Kategorie- und Lesezeitangaben im Artikelkopf sind ausgeblendet.</li>
+<li>Wenn das System reduzierte Bewegung verlangt, entfallen die Animationen.</li>
+</ul>
+<p>Hier sind ein paar Vorschaubilder:</p>
+<p><img loading="lazy" src="https://file.maik.io/2026/miniflux_theme_article_view_unread.png" alt=""  />
+
+<img loading="lazy" src="https://file.maik.io/2026/miniflux_theme_settings_article_with_images.png" alt=""  />
+
+<img loading="lazy" src="https://file.maik.io/2026/miniflux_theme_browser.png" alt=""  />
+</p>
+<p>Der CSS-Code und ein wenig JavaScript liegen in einem GitHub-Repository, damit ich Änderungen bei Bedarf schnell einspielen kann. Verbesserungsvorschläge nehme ich gerne über GitHub entgegen. Hier geht es zum Repo: <a href="https://github.com/Maik-Wi/modern-mini-flux-theme" target="_blank" >Maik-Wi/modern-mini-flux-theme</a></p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Kartenmaterial für militärische Drohnen</title>
+      <link>https://maik.io/notes/2026-06-12-kartenmaterial-fuer-militaerische-drohnen/</link>
+      <pubDate>Fri, 12 Jun 2026 19:39:12 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-06-12-kartenmaterial-fuer-militaerische-drohnen/</guid>
+      <description>&lt;p&gt;Wer Pokémon Go gespielt hat, hat unbewusst dazu beigetragen, Kartenmaterial für militärische Drohnen zu erstellen.&lt;/p&gt;
+&lt;p&gt;Josh Taylor schreibt in »&lt;a href=&#34;https://www.theguardian.com/technology/2026/jun/12/pokemon-go-data-trained-ai-that-could-assist-military-drones-in-war-zones&#34; title=&#34;Pokémon Go data trained AI that could assist military drones in war zones&#34; target=&#34;_blank&#34; &gt;Pokémon Go data trained AI that could assist military drones in war zones&lt;/a&gt;« für theguardian.com&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Niantic Spatial – a spin-off company from Niantic – announced its partnership with Vantor, a company that specialises in spatial detection software for drones, including those used by some militaries, in December.&lt;/p&gt;
+&lt;p&gt;The agreement is designed to allow drones to navigate and coordinate precisely in areas where GPS is not available.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Wer Pokémon Go gespielt hat, hat unbewusst dazu beigetragen, Kartenmaterial für militärische Drohnen zu erstellen.</p>
+<p>Josh Taylor schreibt in »<a href="https://www.theguardian.com/technology/2026/jun/12/pokemon-go-data-trained-ai-that-could-assist-military-drones-in-war-zones" title="Pokémon Go data trained AI that could assist military drones in war zones" target="_blank" >Pokémon Go data trained AI that could assist military drones in war zones</a>« für theguardian.com</p>
+<blockquote>
+<p>Niantic Spatial – a spin-off company from Niantic – announced its partnership with Vantor, a company that specialises in spatial detection software for drones, including those used by some militaries, in December.</p>
+<p>The agreement is designed to allow drones to navigate and coordinate precisely in areas where GPS is not available.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Tempo der Weiterentwicklung</title>
+      <link>https://maik.io/notes/2025-09-15-tempo-der-weiterentwicklung/</link>
+      <pubDate>Mon, 15 Sep 2025 18:06:12 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-09-15-tempo-der-weiterentwicklung/</guid>
+      <description>&lt;p&gt;Nachdem Komoot von Bending Spoons übernommen wurde, dachten viele, die App werde nur noch ausgeschlachtet und nicht mehr weiterentwickelt. Doch bisher sieht es anders aus.&lt;/p&gt;
+&lt;p&gt;Peter Steinlechner schreibt in »&lt;a href=&#34;https://www.golem.de/news/outdoor-komoot-bringt-neues-design-und-heatmaps-2509-200059.html&#34; title=&#34;Komoot bringt neues Design und Heatmaps Golem.de: IT-News für Profis&#34; target=&#34;_blank&#34; &gt;Komoot bringt neues Design und Heatmaps&lt;/a&gt;« für golem.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Seit der Übernahme durch Bending Spoons im März 2025 hat sich das Tempo der Weiterentwicklung laut Komoot spürbar erhöht.&lt;/p&gt;
+&lt;p&gt;Allein in den vergangenen fünf Monaten veröffentlichte das Team nach eigenen Angaben mehr als 50 Neuerungen für Web, App und kompatible Geräte.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Nachdem Komoot von Bending Spoons übernommen wurde, dachten viele, die App werde nur noch ausgeschlachtet und nicht mehr weiterentwickelt. Doch bisher sieht es anders aus.</p>
+<p>Peter Steinlechner schreibt in »<a href="https://www.golem.de/news/outdoor-komoot-bringt-neues-design-und-heatmaps-2509-200059.html" title="Komoot bringt neues Design und Heatmaps Golem.de: IT-News für Profis" target="_blank" >Komoot bringt neues Design und Heatmaps</a>« für golem.de</p>
+<blockquote>
+<p>Seit der Übernahme durch Bending Spoons im März 2025 hat sich das Tempo der Weiterentwicklung laut Komoot spürbar erhöht.</p>
+<p>Allein in den vergangenen fünf Monaten veröffentlichte das Team nach eigenen Angaben mehr als 50 Neuerungen für Web, App und kompatible Geräte.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Küstenszenario</title>
+      <link>https://maik.io/notes/2025-01-08-kuestenszenario/</link>
+      <pubDate>Wed, 08 Jan 2025 21:45:30 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-01-08-kuestenszenario/</guid>
+      <description>&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;https://images.unsplash.com/photo-1736196223735-36f360162c62?crop=entropy&amp;amp;cs=tinysrgb&amp;amp;fit=max&amp;amp;fm=jpg&amp;amp;ixid=M3w2NjYyNTZ8MHwxfGFsbHwxfHx8fHx8Mnx8MTczNjE5NjMxOHw&amp;amp;ixlib=rb-4.0.3&amp;amp;q=80&amp;amp;w=1080&#34; alt=&#34;Küstenszenario&#34;  /&gt;
+&lt;/p&gt;
+&lt;p&gt;Ein dynamisches Küstenszenario zeigt Wellen, die gegen dunkle Felsen branden, während sich ein markanter orangefarbener Navigationsleuchtturm vor einem grauen, bewölkten Himmel abhebt. Das Foto, das ich aufgenommen habe, fängt die Kraft und Dramatik des Meeres ein.&lt;/p&gt;
+&lt;p&gt;Dies und weitere Fotos kannst du kostenfrei und in voller Auflösung auf &lt;a href=&#34;https://unsplash.com/de/@maik_wi&#34; target=&#34;_blank&#34; &gt;unsplash.com&lt;/a&gt; runterladen. &lt;a href=&#34;https://unsplash.com/photos/sMg70ugCfaE&#34; target=&#34;_blank&#34; &gt;Hier geht es  zum Foto&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><img loading="lazy" src="https://images.unsplash.com/photo-1736196223735-36f360162c62?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3w2NjYyNTZ8MHwxfGFsbHwxfHx8fHx8Mnx8MTczNjE5NjMxOHw&amp;ixlib=rb-4.0.3&amp;q=80&amp;w=1080" alt="Küstenszenario"  />
+</p>
+<p>Ein dynamisches Küstenszenario zeigt Wellen, die gegen dunkle Felsen branden, während sich ein markanter orangefarbener Navigationsleuchtturm vor einem grauen, bewölkten Himmel abhebt. Das Foto, das ich aufgenommen habe, fängt die Kraft und Dramatik des Meeres ein.</p>
+<p>Dies und weitere Fotos kannst du kostenfrei und in voller Auflösung auf <a href="https://unsplash.com/de/@maik_wi" target="_blank" >unsplash.com</a> runterladen. <a href="https://unsplash.com/photos/sMg70ugCfaE" target="_blank" >Hier geht es  zum Foto</a></p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>UI Engineering</title>
+      <link>https://maik.io/notes/2018-12-30-ui-engineering/</link>
+      <pubDate>Sun, 30 Dec 2018 22:01:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2018-12-30-ui-engineering/</guid>
+      <description>&lt;p&gt;Der Artikel &amp;ldquo;&lt;a href=&#34;https://overreacted.io/the-elements-of-ui-engineering/&#34; target=&#34;_blank&#34; &gt;The Elements of UI Engineering&lt;/a&gt;&amp;rdquo; von Dan Abramov beleuchtet eingehend die Herausforderungen, Probleme und Lernmöglichkeiten in der UX-Entwicklung. Obwohl ich in diesem Bereich wenig Erfahrung habe, fand ich den Exkurs äußerst spannend.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Der Artikel &ldquo;<a href="https://overreacted.io/the-elements-of-ui-engineering/" target="_blank" >The Elements of UI Engineering</a>&rdquo; von Dan Abramov beleuchtet eingehend die Herausforderungen, Probleme und Lernmöglichkeiten in der UX-Entwicklung. Obwohl ich in diesem Bereich wenig Erfahrung habe, fand ich den Exkurs äußerst spannend.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>r1 on maik.io</title>
+    <link>https://maik.io/tags/r1/</link>
+    <description>Recent content in r1 on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Mon, 03 Feb 2025 19:56:00 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/r1/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Erkenntnisse für bedenklich</title>
+      <link>https://maik.io/notes/2025-02-03-erkenntnisse-fuer-bedenklich/</link>
+      <pubDate>Mon, 03 Feb 2025 19:56:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-02-03-erkenntnisse-fuer-bedenklich/</guid>
+      <description>&lt;p&gt;Marc Stöckel schreibt in »&lt;a href=&#34;https://www.golem.de/news/sicherheit-deepseek-r1-wohl-fuer-so-ziemlich-jeden-ki-jailbreak-anfaellig-2502-192992.html&#34; title=&#34;Sicherheit: Deepseek R1 wohl für so ziemlich jeden KI-Jailbreak anfällig&#34; target=&#34;_blank&#34; &gt;Deepseek R1 wohl für so ziemlich jeden KI-Jailbreak anfällig&lt;/a&gt;« für golem.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Auch dieses Forscherteam hält seine Erkenntnisse für bedenklich. Die unzureichenden Sicherheitsbeschränkungen der Deepseek-Modelle senkten die Einstiegshürde für böswillige Akteure, die beispielsweise nach Anleitungen für die Erstellung von Molotow-Cocktails, Keyloggern und Tools zur Datenexfiltration suchten, schreiben die Forscher. Sie geben aber zu, dass es generell schwierig ist, einen effektiven Schutz gegen alle Jailbreaking-Techniken zu implementieren.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Marc Stöckel schreibt in »<a href="https://www.golem.de/news/sicherheit-deepseek-r1-wohl-fuer-so-ziemlich-jeden-ki-jailbreak-anfaellig-2502-192992.html" title="Sicherheit: Deepseek R1 wohl für so ziemlich jeden KI-Jailbreak anfällig" target="_blank" >Deepseek R1 wohl für so ziemlich jeden KI-Jailbreak anfällig</a>« für golem.de</p>
+<blockquote>
+<p>Auch dieses Forscherteam hält seine Erkenntnisse für bedenklich. Die unzureichenden Sicherheitsbeschränkungen der Deepseek-Modelle senkten die Einstiegshürde für böswillige Akteure, die beispielsweise nach Anleitungen für die Erstellung von Molotow-Cocktails, Keyloggern und Tools zur Datenexfiltration suchten, schreiben die Forscher. Sie geben aber zu, dass es generell schwierig ist, einen effektiven Schutz gegen alle Jailbreaking-Techniken zu implementieren.</p>
+</blockquote>
+<p>Im Einklang mit der üblichen Praxis weisen auch chinesische Chat-Clone eine geringe Qualität in Sachen Sicherheit auf.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Deutlich weniger Hardware-Ressourcen</title>
+      <link>https://maik.io/notes/2025-01-27-deutlich-weniger-hardware-ressourcen/</link>
+      <pubDate>Mon, 27 Jan 2025 18:40:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-01-27-deutlich-weniger-hardware-ressourcen/</guid>
+      <description>&lt;p&gt;Kim Rixecker schreibt in »&lt;a href=&#34;https://t3n.de/news/deepseek-r1-chatgpt-china-ki-1670140&#34; title=&#34;Deepseek überholt OpenAI und schickt Chipaktien auf Talfahrt: Das steckt dahinter&#34; target=&#34;_blank&#34; &gt;Deepseek überholt OpenAI und schickt Chipaktien auf Talfahrt: Das steckt dahinter&lt;/a&gt;« für t3n.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Statt also alle 671 Milliarden Parameter zu verwenden, kommen bei der Ausführung nur 37 Milliarden zum Einsatz. Das benötigt entsprechend deutlich weniger Hardware-Ressourcen und liefert dennoch überzeugende Ergebnisse.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Das Ganze erinnert stark an das Wettrüsten um die erste bemannte Mondlandung in den 1960ern. Damals standen sich die USA und die Sowjetunion gegenüber, heute sind es die USA und China.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Kim Rixecker schreibt in »<a href="https://t3n.de/news/deepseek-r1-chatgpt-china-ki-1670140" title="Deepseek überholt OpenAI und schickt Chipaktien auf Talfahrt: Das steckt dahinter" target="_blank" >Deepseek überholt OpenAI und schickt Chipaktien auf Talfahrt: Das steckt dahinter</a>« für t3n.de</p>
+<blockquote>
+<p>Statt also alle 671 Milliarden Parameter zu verwenden, kommen bei der Ausführung nur 37 Milliarden zum Einsatz. Das benötigt entsprechend deutlich weniger Hardware-Ressourcen und liefert dennoch überzeugende Ergebnisse.</p>
+</blockquote>
+<p>Das Ganze erinnert stark an das Wettrüsten um die erste bemannte Mondlandung in den 1960ern. Damals standen sich die USA und die Sowjetunion gegenüber, heute sind es die USA und China.</p>
+<p>Russlands Aktivitäten auf diesem Feld sind derzeit unklar – vermutlich haben sie momentan andere Prioritäten. Europa spielt auf dem Markt zurzeit kaum eine Rolle. Ein Zusammenschluss ähnlich zur ESA (European Space Agency) wäre menier Ansicht nachnotwendig, um überhaupt wieder Anschluss zu finden.</p>
+<p>Interessant ist, dass all dies geschieht, obwohl noch nicht einmal klar ist, ob es jemals gelingen wird, künstlicher Intelligenz ihre Halluzinationen auszutreiben und sie dazu zu bringen, mehr als nur wohlklingenden Unsinn zu produzieren. Vielleicht ist das alles aber auch ein Bluff, und DeepSeek ist gar nicht so leistungsfähig, wie es scheint.</p>
+<p>Am Ende bleibt das hier eine Sammlung loser Gedanken – eine Anregung zum Nachdenken oder ein kleiner Anlass zum Schmunzeln.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

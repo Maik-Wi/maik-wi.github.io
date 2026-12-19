@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>katharine miller on maik.io</title>
+    <link>https://maik.io/en/tags/katharine-miller/</link>
+    <description>Recent content in katharine miller on maik.io</description>
+    <generator>maik.io</generator>
+    <language>en</language>
+    <lastBuildDate>Thu, 02 May 2024 18:52:00 +0000</lastBuildDate>
+    <atom:link href="https://maik.io/en/tags/katharine-miller/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Nicht einfach reparieren</title>
+      <link>https://maik.io/en/notes/2024-05-02-nicht-einfach-reparieren/</link>
+      <pubDate>Thu, 02 May 2024 18:52:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2024-05-02-nicht-einfach-reparieren/</guid>
+      <description>&lt;p&gt;I learned something new! Although it&amp;rsquo;s almost obvious, it wasn&amp;rsquo;t clear to me. Right now we can&amp;rsquo;t simply fix faulty large language models when they make mistakes or spread false information. That&amp;rsquo;s because LLMs are created using neural networks. Neural networks learn on their own and build mathematical probabilities by repeatedly computing certain things with small variations. So if you want to change something in an LLM, you&amp;rsquo;d have to adjust countless such probabilities. This process is so labor-intensive that it&amp;rsquo;s easier to create a new LLM. That&amp;rsquo;s why GPTs are released as larger, major version updates.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>I learned something new! Although it&rsquo;s almost obvious, it wasn&rsquo;t clear to me. Right now we can&rsquo;t simply fix faulty large language models when they make mistakes or spread false information. That&rsquo;s because LLMs are created using neural networks. Neural networks learn on their own and build mathematical probabilities by repeatedly computing certain things with small variations. So if you want to change something in an LLM, you&rsquo;d have to adjust countless such probabilities. This process is so labor-intensive that it&rsquo;s easier to create a new LLM. That&rsquo;s why GPTs are released as larger, major version updates.</p>
+<p>On the topic, Katharine Miller wrote the interesting article &ldquo;<a href="https://hai.stanford.edu/news/how-do-we-fix-and-update-large-language-models" title="Machine Learning - How Do We Fix and Update Large Language Models?" target="_blank" >How Do We Fix and Update Large Language Models?</a>&rdquo; for stanford.edu back in February 2023.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

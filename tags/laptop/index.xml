@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>laptop on maik.io</title>
+    <link>https://maik.io/tags/laptop/</link>
+    <description>Recent content in laptop on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Thu, 26 Nov 2026 08:17:51 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/laptop/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Für betriebliche Zwecke nützt</title>
+      <link>https://maik.io/notes/2026-11-26-fuer-betriebliche-zwecke-nuetzt/</link>
+      <pubDate>Thu, 26 Nov 2026 08:17:51 +0100</pubDate>
+      <guid>https://maik.io/notes/2026-11-26-fuer-betriebliche-zwecke-nuetzt/</guid>
+      <description>&lt;p&gt;Daniel AJ Sokolov schreibt in »&lt;a href=&#34;https://www.heise.de/news/Homeoffice-Oesterreichische-Arbeitgeber-muessen-fuer-Internetanschluss-zahlen-11538363.html?seite=all&#34; title=&#34;Homeoffice: Österreichische Arbeitgeber müssen für Internetanschluss zahlen&#34; target=&#34;_blank&#34; &gt;Homeoffice: Österreichische Arbeitgeber müssen für Internetanschluss zahlen&lt;/a&gt;« für heise.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Dass die Mitarbeiter sowieso ausreichende Internetzugänge haben und keine Zusatzkosten erleiden, ist unstrittig, aber unerheblich: „Es geht nicht darum, ob der Arbeitnehmer Mehrkosten zu tragen hat, sondern darum, dass der Arbeitgeber die Ressourcen des Arbeitnehmers für betriebliche Zwecke nützt und dafür Ersatz zu leisten hat”, begründet der OGH. „Erforderlichkeit liegt somit auch dann vor, wenn Arbeitnehmer die digitalen Arbeitsmittel bereits besitzen bzw über sie verfügen können.” Dass der Internetanschluss sowieso vorhanden ist, beeinflusst demnach nur die Höhe des Kostenersatzes, nämlich anteilig zur privaten Nutzung (alternativ pauschal).&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Daniel AJ Sokolov schreibt in »<a href="https://www.heise.de/news/Homeoffice-Oesterreichische-Arbeitgeber-muessen-fuer-Internetanschluss-zahlen-11538363.html?seite=all" title="Homeoffice: Österreichische Arbeitgeber müssen für Internetanschluss zahlen" target="_blank" >Homeoffice: Österreichische Arbeitgeber müssen für Internetanschluss zahlen</a>« für heise.de</p>
+<blockquote>
+<p>Dass die Mitarbeiter sowieso ausreichende Internetzugänge haben und keine Zusatzkosten erleiden, ist unstrittig, aber unerheblich: „Es geht nicht darum, ob der Arbeitnehmer Mehrkosten zu tragen hat, sondern darum, dass der Arbeitgeber die Ressourcen des Arbeitnehmers für betriebliche Zwecke nützt und dafür Ersatz zu leisten hat”, begründet der OGH. „Erforderlichkeit liegt somit auch dann vor, wenn Arbeitnehmer die digitalen Arbeitsmittel bereits besitzen bzw über sie verfügen können.” Dass der Internetanschluss sowieso vorhanden ist, beeinflusst demnach nur die Höhe des Kostenersatzes, nämlich anteilig zur privaten Nutzung (alternativ pauschal).</p>
+</blockquote>
+<p>Die Begründung finde ich interessant, weil man sie auch auf andere Dinge wie die Nutzung des Smartphones ausweiten könnte.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Don&#39;t start</title>
+      <link>https://maik.io/notes/2025-01-31-dont-start-my-macbook/</link>
+      <pubDate>Fri, 31 Jan 2025 17:27:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2025-01-31-dont-start-my-macbook/</guid>
+      <description>&lt;p&gt;Das folgende Support Dokument macht das leben für MacBook besitzer so viel besser.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://support.apple.com/de-de/120622&#34; title=&#34;Prevent a Mac laptop from turning on when opening its lid or connecting to power - Apple Support (DE)&#34; target=&#34;_blank&#34; &gt;Prevent a Mac laptop from turning on when opening its lid or connecting to power&lt;/a&gt; auf apple.com&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;To prevent startup when opening the lid or connecting to power: sudo nvram BootPreference=%00
+To prevent startup only when opening the lid: sudo nvram BootPreference=%01
+To prevent startup only when connecting to power: sudo nvram BootPreference=%02&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Das folgende Support Dokument macht das leben für MacBook besitzer so viel besser.</p>
+<p><a href="https://support.apple.com/de-de/120622" title="Prevent a Mac laptop from turning on when opening its lid or connecting to power - Apple Support (DE)" target="_blank" >Prevent a Mac laptop from turning on when opening its lid or connecting to power</a> auf apple.com</p>
+<blockquote>
+<p>To prevent startup when opening the lid or connecting to power: sudo nvram BootPreference=%00
+To prevent startup only when opening the lid: sudo nvram BootPreference=%01
+To prevent startup only when connecting to power: sudo nvram BootPreference=%02</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>MacBook Air 03/2009</title>
+      <link>https://maik.io/notes/2012-03-09-macbook-air-03-2009/</link>
+      <pubDate>Thu, 08 Mar 2012 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2012-03-09-macbook-air-03-2009/</guid>
+      <description>&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;https://file.maik.io/2012/2012-03-macbook-air-03-2009.jpg&#34; alt=&#34;&#34;  /&gt;
+&lt;/p&gt;
+&lt;p&gt;n_n&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><img loading="lazy" src="https://file.maik.io/2012/2012-03-macbook-air-03-2009.jpg" alt=""  />
+</p>
+<p>n_n</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

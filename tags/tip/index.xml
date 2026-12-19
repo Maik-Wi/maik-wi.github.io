@@ -1,0 +1,242 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>tip on maik.io</title>
+    <link>https://maik.io/tags/tip/</link>
+    <description>Recent content in tip on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Sat, 14 Sep 2024 12:16:17 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/tip/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>findPWA</title>
+      <link>https://maik.io/notes/2024-09-14-findpwa/</link>
+      <pubDate>Sat, 14 Sep 2024 12:16:17 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-09-14-findpwa/</guid>
+      <description>&lt;p&gt;»&lt;a href=&#34;https://www.findpwa.com/&#34; title=&#34;findPWA - Directory of Progressive Web Apps&#34; target=&#34;_blank&#34; &gt;findPWA&lt;/a&gt;« könnte man als App Store für Progressive Web Apps bezeichnen.&lt;/p&gt;
+&lt;p&gt;Progressive Web Apps sind Anwendungen, die mittels Browsertechnologie sowohl auf Smartphones als auch auf Desktops laufen können. Dabei wird ihnen der Zugriff auf bestimmte APIs gewährt, sodass sie beispielsweise das Mikrofon oder die Push-Benachrichtigungen des Betriebssystems nutzen können. Diese Prozesse laufen weiter, auch wenn der Desktop ausgeschaltet ist, und können deutlich ressourcenschonender sein als herkömmliche Web-Apps im Browser.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>»<a href="https://www.findpwa.com/" title="findPWA - Directory of Progressive Web Apps" target="_blank" >findPWA</a>« könnte man als App Store für Progressive Web Apps bezeichnen.</p>
+<p>Progressive Web Apps sind Anwendungen, die mittels Browsertechnologie sowohl auf Smartphones als auch auf Desktops laufen können. Dabei wird ihnen der Zugriff auf bestimmte APIs gewährt, sodass sie beispielsweise das Mikrofon oder die Push-Benachrichtigungen des Betriebssystems nutzen können. Diese Prozesse laufen weiter, auch wenn der Desktop ausgeschaltet ist, und können deutlich ressourcenschonender sein als herkömmliche Web-Apps im Browser.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Helle und dunkle Layouts</title>
+      <link>https://maik.io/notes/2024-06-23-helle-und-dunkle-layouts/</link>
+      <pubDate>Sun, 23 Jun 2024 21:33:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-06-23-helle-und-dunkle-layouts/</guid>
+      <description>&lt;p&gt;Ich habe etwas Neues gelernt: Im Repository »&lt;a href=&#34;https://github.com/scarmuega/choose-your-side&#34; title=&#34;scarmuega/choose-your-side: Example of how to use Theme-dependent images in your README&#34; target=&#34;_blank&#34; &gt;scarmuega/choose-your-side&lt;/a&gt;« wird erklärt, wie man auf GitHub Bilder unterschiedlich für helle und dunkle Layouts definieren kann.&lt;/p&gt;
+&lt;p&gt;Im Grunde genommen hängt man &lt;code&gt;?sanitize=true#gh-light-mode-only&lt;/code&gt; an die URL des Bildes für das helle Layout und &lt;code&gt;?sanitize=true#gh-dark-mode-only&lt;/code&gt; für das dunkle Layout.&lt;/p&gt;
+&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;## Light Theme
+![Yoda](https://raw.githubusercontent.com/scarmuega/choose-your-side/master/yoda.svg?sanitize=true#gh-light-mode-only)
+
+## Dark Theme
+![Vader](https://raw.githubusercontent.com/scarmuega/choose-your-side/master/vader.svg?sanitize=true#gh-dark-mode-only)
+&lt;/code&gt;&lt;/pre&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Ich habe etwas Neues gelernt: Im Repository »<a href="https://github.com/scarmuega/choose-your-side" title="scarmuega/choose-your-side: Example of how to use Theme-dependent images in your README" target="_blank" >scarmuega/choose-your-side</a>« wird erklärt, wie man auf GitHub Bilder unterschiedlich für helle und dunkle Layouts definieren kann.</p>
+<p>Im Grunde genommen hängt man <code>?sanitize=true#gh-light-mode-only</code> an die URL des Bildes für das helle Layout und <code>?sanitize=true#gh-dark-mode-only</code> für das dunkle Layout.</p>
+<pre tabindex="0"><code>## Light Theme
+![Yoda](https://raw.githubusercontent.com/scarmuega/choose-your-side/master/yoda.svg?sanitize=true#gh-light-mode-only)
+
+## Dark Theme
+![Vader](https://raw.githubusercontent.com/scarmuega/choose-your-side/master/vader.svg?sanitize=true#gh-dark-mode-only)
+</code></pre>]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>no@thankyou.com</title>
+      <link>https://maik.io/notes/2024-02-25-no-at-thankyou-com/</link>
+      <pubDate>Sun, 25 Feb 2024 22:54:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-02-25-no-at-thankyou-com/</guid>
+      <description>&lt;p&gt;&lt;a href=&#34;https://cyberplace.social/@GossiTheDog/109960821891110896&#34; title=&#34;Kevin Beaumont - @GossiTheDog@cyberplace.social&#34; target=&#34;_blank&#34; &gt;Kevin Beaumont&lt;/a&gt; auf Mastodon:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;lol, a way to bypass the Microsoft account requirement in Windows 11 - type username &lt;a href=&#34;mailto:no@thankyou.com&#34; &gt;no@thankyou.com&lt;/a&gt;, any password, and it bumps you to local account creation.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><a href="https://cyberplace.social/@GossiTheDog/109960821891110896" title="Kevin Beaumont - @GossiTheDog@cyberplace.social" target="_blank" >Kevin Beaumont</a> auf Mastodon:</p>
+<blockquote>
+<p>lol, a way to bypass the Microsoft account requirement in Windows 11 - type username <a href="mailto:no@thankyou.com" >no@thankyou.com</a>, any password, and it bumps you to local account creation.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>right ALT</title>
+      <link>https://maik.io/notes/2018-07-08-right-alt/</link>
+      <pubDate>Sun, 08 Jul 2018 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-07-08-right-alt/</guid>
+      <description>&lt;p&gt;Ich nutze Windows zwar nur an meinem Firmenrechner, aber trotzdem sehr guter Tipp.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;right ALT == left ALT + CTRL  – Martin Wolf am &lt;a href=&#34;https://martinwolf.org/2018/07/windows-quick-tip-alt-keys/&#34; target=&#34;_blank&#34; &gt;08.07.2018&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Ich nutze Windows zwar nur an meinem Firmenrechner, aber trotzdem sehr guter Tipp.</p>
+<blockquote>
+<p>right ALT == left ALT + CTRL  – Martin Wolf am <a href="https://martinwolf.org/2018/07/windows-quick-tip-alt-keys/" target="_blank" >08.07.2018</a></p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Search for matches</title>
+      <link>https://maik.io/notes/2018-04-29-search-for-matches/</link>
+      <pubDate>Sun, 29 Apr 2018 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-04-29-search-for-matches/</guid>
+      <description>&lt;p&gt;Firefox ist nicht nur quelloffen und kostenlos, er ist auch noch ein &lt;a href=&#34;https://support.mozilla.org/en-US/kb/awesome-bar-search-firefox-bookmarks-history-tabs&#34; target=&#34;_blank&#34; &gt;ziemlich mächtiger Browser&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Wer zum Beispiel in seinem Browserverlauf suchen möchte, kann das machen, indem er ein &lt;code&gt;^&lt;/code&gt; in die Adresszeile eintippt und dann den Suchbegriff anhängt.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Add &lt;code&gt;^&lt;/code&gt; to search for matches in your browsing history.&lt;/li&gt;
+&lt;li&gt;Add &lt;code&gt;*&lt;/code&gt; to search for matches in your bookmarks.&lt;/li&gt;
+&lt;li&gt;Add &lt;code&gt;+&lt;/code&gt; to search for matches in pages you’ve tagged.&lt;/li&gt;
+&lt;li&gt;Add &lt;code&gt;%&lt;/code&gt; to search for matches in your currently open tabs.&lt;/li&gt;
+&lt;li&gt;Add &lt;code&gt;~&lt;/code&gt; to search for matches in pages you’ve typed.&lt;/li&gt;
+&lt;li&gt;Add &lt;code&gt;#&lt;/code&gt; to search for matches in page titles.&lt;/li&gt;
+&lt;li&gt;Add &lt;code&gt;@&lt;/code&gt; to search for matches in web addresses (URLs).&lt;/li&gt;
+&lt;li&gt;Add &lt;code&gt;$&lt;/code&gt; to search for matches in suggestions.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Auf meinem Mac ist Safari immer noch der Standard, aber auf der Windowsbüchse greife ich lieber zu Firefox statt zu Chrome.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Firefox ist nicht nur quelloffen und kostenlos, er ist auch noch ein <a href="https://support.mozilla.org/en-US/kb/awesome-bar-search-firefox-bookmarks-history-tabs" target="_blank" >ziemlich mächtiger Browser</a>.</p>
+<p>Wer zum Beispiel in seinem Browserverlauf suchen möchte, kann das machen, indem er ein <code>^</code> in die Adresszeile eintippt und dann den Suchbegriff anhängt.</p>
+<ul>
+<li>Add <code>^</code> to search for matches in your browsing history.</li>
+<li>Add <code>*</code> to search for matches in your bookmarks.</li>
+<li>Add <code>+</code> to search for matches in pages you’ve tagged.</li>
+<li>Add <code>%</code> to search for matches in your currently open tabs.</li>
+<li>Add <code>~</code> to search for matches in pages you’ve typed.</li>
+<li>Add <code>#</code> to search for matches in page titles.</li>
+<li>Add <code>@</code> to search for matches in web addresses (URLs).</li>
+<li>Add <code>$</code> to search for matches in suggestions.</li>
+</ul>
+<p>Auf meinem Mac ist Safari immer noch der Standard, aber auf der Windowsbüchse greife ich lieber zu Firefox statt zu Chrome.</p>
+<p>Thanks <a href="https://twitter.com/asadotzler/status/991061409839562752" target="_blank" >Asa</a></p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>iCloud control</title>
+      <link>https://maik.io/notes/2018-03-11-icloud-control/</link>
+      <pubDate>Sun, 11 Mar 2018 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-03-11-icloud-control/</guid>
+      <description>&lt;p&gt;Kleiner Softwaretipp an alle, die sich ein größeres iCloud-Paket gegönnt haben und unnötige Clouddaten vom Mac entfernen möchten.&lt;/p&gt;
+&lt;p&gt;Die quelloffene Software &lt;a href=&#34;https://github.com/Obbut/iCloud-Control&#34; target=&#34;_blank&#34; &gt;iCloud Control&lt;/a&gt; integriert sich in den Finder und ermöglicht genau dies.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Adds a menu to the Finder that allows control over files stored in iCloud, allowing user-controlled selective synchronization.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Einfach die Dateien markieren, die lokal gelöscht werden sollen, auf die kleine Wolke im Finder klicken und &lt;em&gt;Remove selected item locally&lt;/em&gt; wählen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Kleiner Softwaretipp an alle, die sich ein größeres iCloud-Paket gegönnt haben und unnötige Clouddaten vom Mac entfernen möchten.</p>
+<p>Die quelloffene Software <a href="https://github.com/Obbut/iCloud-Control" target="_blank" >iCloud Control</a> integriert sich in den Finder und ermöglicht genau dies.</p>
+<blockquote>
+<p>Adds a menu to the Finder that allows control over files stored in iCloud, allowing user-controlled selective synchronization.</p>
+</blockquote>
+<p>Einfach die Dateien markieren, die lokal gelöscht werden sollen, auf die kleine Wolke im Finder klicken und <em>Remove selected item locally</em> wählen.</p>
+<p>Hier geht es <a href="https://github.com/Obbut/iCloud-Control/releases" target="_blank" >zum Download</a> der Software.</p>
+<p>Thank you <a href="https://stadt-bremerhaven.de/icloud-control-erlaubt-lokales-entfernen-von-dateien" target="_blank" >Casten</a>.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Auto-Play deaktivieren</title>
+      <link>https://maik.io/notes/2017-12-22-auto-play-deaktivieren/</link>
+      <pubDate>Fri, 22 Dec 2017 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2017-12-22-auto-play-deaktivieren/</guid>
+      <description>&lt;p&gt;Ich persönlich halte nicht viel vom Binge-Watching, da ich zu schnell die Übersicht verliere, wo ich in einer Serie stehen geblieben bin. Daher habe ich in meinem Netflix-Account das automatische Abspielen der nächsten Folge deaktiviert. Gestern habe ich mich mit meinen Kollegen mal wieder darüber ausgetauscht, welche Serien man so schauen sollte. Irgendwie kamen wir dann wieder auf das Binge-Watching-Feature zu sprechen und meine Kollegen waren verwundert, dass man das Feature deaktivieren kann.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Ich persönlich halte nicht viel vom Binge-Watching, da ich zu schnell die Übersicht verliere, wo ich in einer Serie stehen geblieben bin. Daher habe ich in meinem Netflix-Account das automatische Abspielen der nächsten Folge deaktiviert. Gestern habe ich mich mit meinen Kollegen mal wieder darüber ausgetauscht, welche Serien man so schauen sollte. Irgendwie kamen wir dann wieder auf das Binge-Watching-Feature zu sprechen und meine Kollegen waren verwundert, dass man das Feature deaktivieren kann.</p>
+<p>Zugegeben, die Einstellung dazu ist nicht einfach zu finden, da sie nicht in der jeweiligen App, sondern im Account und dann im jeweiligen Profil auf der Website abgeschaltet wird.</p>
+<p><strong>Also noch mal in Kürze</strong></p>
+<ol>
+<li>Auf <a href="https://netflix.com" target="_blank" >Netflix.com</a> einloggen</li>
+<li>Das eigene Profil auswählen</li>
+<li>Dann in die <a href="https://www.netflix.com/YourAccount?lnkctr=mhSS" target="_blank" >Kontoeinstellungen</a> einsteigen</li>
+<li>In den Reiter <a href="https://www.netflix.com/HdToggle" target="_blank" >Wiedergabeeinstellungen</a></li>
+<li>Haken bei „Nächste Folge automatisch abspielen“ rausnehmen</li>
+</ol>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Pokémon-Font</title>
+      <link>https://maik.io/notes/2017-07-24-pokemon-font/</link>
+      <pubDate>Mon, 24 Jul 2017 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2017-07-24-pokemon-font/</guid>
+      <description>&lt;p&gt;&lt;strong&gt;&lt;a href=&#34;http://t3n.de/news/gameboy-pokemon-font-841529/&#34; target=&#34;_blank&#34; &gt;Coden wie ein Pokémon-Trainer: Hier gibt es den Font aus dem klassischen Gameboy-Spiel →&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Der Pokémon-Font bringt das pixelige Gameboy-Feeling damit direkt in den Editor eurer Wahl. Der Font nutzt dem heutigen Standard entsprechend Vektorberechnungen, um die Pixel zu erzeugen. Damit er bei euch auch korrekt angezeigt wird, dürft ihr die Schriftgröße nur 8px-Schritten vergrößern. Außerdem müsstet ihr unter Umständen die Kantenglättung deaktivieren.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><strong><a href="http://t3n.de/news/gameboy-pokemon-font-841529/" target="_blank" >Coden wie ein Pokémon-Trainer: Hier gibt es den Font aus dem klassischen Gameboy-Spiel →</a></strong></p>
+<blockquote>
+<p>Der Pokémon-Font bringt das pixelige Gameboy-Feeling damit direkt in den Editor eurer Wahl. Der Font nutzt dem heutigen Standard entsprechend Vektorberechnungen, um die Pixel zu erzeugen. Damit er bei euch auch korrekt angezeigt wird, dürft ihr die Schriftgröße nur 8px-Schritten vergrößern. Außerdem müsstet ihr unter Umständen die Kantenglättung deaktivieren.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Tetra Paks</title>
+      <link>https://maik.io/notes/2014-03-02-tetra-paks/</link>
+      <pubDate>Sat, 01 Mar 2014 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2014-03-02-tetra-paks/</guid>
+      <description>&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;https://file.maik.io/2014/2014-03-tetra-paks.jpg&#34; alt=&#34;&#34;  /&gt;
+&lt;/p&gt;
+&lt;p&gt;Das Original habe ich auf &lt;a href=&#34;https://twitter.com/PorcusDivinus/status/440057666296360960&#34; target=&#34;_blank&#34; &gt;Twitter&lt;/a&gt; gefunden.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><img loading="lazy" src="https://file.maik.io/2014/2014-03-tetra-paks.jpg" alt=""  />
+</p>
+<p>Das Original habe ich auf <a href="https://twitter.com/PorcusDivinus/status/440057666296360960" target="_blank" >Twitter</a> gefunden.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Musik-Tipp: SUSANNE BLECH - Triumph der Maschine</title>
+      <link>https://maik.io/notes/2012-04-04-musik-tipp-susanne-blech-triumph-der-maschine/</link>
+      <pubDate>Wed, 04 Apr 2012 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2012-04-04-musik-tipp-susanne-blech-triumph-der-maschine/</guid>
+      <description>&lt;p&gt;&lt;a href=&#34;http://www.susanne-blech.de/&#34; target=&#34;_blank&#34; &gt;Susanne Blech&lt;/a&gt; ist nicht etwa eine dicke Frau, die Opernmusik macht, nein: Susanne Blech ist eine hippe Band aus der Hauptstadt Nordrhein-Westfalens, die coole Musik macht.&lt;/p&gt;
+&lt;p&gt;Ihr aktuelles Album heißt &lt;em&gt;Triumph der Maschine&lt;/em&gt; und ist eine Art Elektro-Pop.&lt;/p&gt;
+&lt;h3 id=&#34;youtube-nocookiecomembed88a&#34;&gt;&lt;a href=&#34;https://www.youtube-nocookie.com/embed/88AHlcJVins?controls=0&amp;amp;showinfo=0&#34; target=&#34;_blank&#34; &gt;youtube-nocookie.com/embed/88A…&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;DIE MASCHINEN LAUFEN HEISS – Original Video &lt;a href=&#34;http://www.youtube.com/user/SusanneBlechChannel/videos&#34; target=&#34;_blank&#34; &gt;mehr Videos&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://geo.itunes.apple.com/de/album/triumph-der-maschine/488096612?mt=1&amp;amp;uo=4&amp;amp;at=1l3voeU&amp;amp;ct=blog&amp;amp;app=music&#34; target=&#34;_blank&#34; &gt;iTunes&lt;/a&gt; | &lt;a href=&#34;http://www.amazon.de/Triumph-Maschine-Susanne-Blech/dp/B005W0OJV4/ref=sr_1_1?ie=UTF8&amp;amp;qid=1325171207&amp;amp;sr=8-1%3Ftag%3Damazon.de-id-21&#34; target=&#34;_blank&#34; &gt;Amazon&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><a href="http://www.susanne-blech.de/" target="_blank" >Susanne Blech</a> ist nicht etwa eine dicke Frau, die Opernmusik macht, nein: Susanne Blech ist eine hippe Band aus der Hauptstadt Nordrhein-Westfalens, die coole Musik macht.</p>
+<p>Ihr aktuelles Album heißt <em>Triumph der Maschine</em> und ist eine Art Elektro-Pop.</p>
+<h3 id="youtube-nocookiecomembed88a"><a href="https://www.youtube-nocookie.com/embed/88AHlcJVins?controls=0&amp;showinfo=0" target="_blank" >youtube-nocookie.com/embed/88A…</a></h3>
+<p>DIE MASCHINEN LAUFEN HEISS – Original Video <a href="http://www.youtube.com/user/SusanneBlechChannel/videos" target="_blank" >mehr Videos</a></p>
+<p><a href="https://geo.itunes.apple.com/de/album/triumph-der-maschine/488096612?mt=1&amp;uo=4&amp;at=1l3voeU&amp;ct=blog&amp;app=music" target="_blank" >iTunes</a> | <a href="http://www.amazon.de/Triumph-Maschine-Susanne-Blech/dp/B005W0OJV4/ref=sr_1_1?ie=UTF8&amp;qid=1325171207&amp;sr=8-1%3Ftag%3Damazon.de-id-21" target="_blank" >Amazon</a></p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Kaffee mit Zitronensaft</title>
+      <link>https://maik.io/notes/2011-08-03-kaffee-mit-zitronensaft/</link>
+      <pubDate>Wed, 03 Aug 2011 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2011-08-03-kaffee-mit-zitronensaft/</guid>
+      <description>&lt;h3 id=&#34;alternativen-zu-aspirin-paracetamol-ibuprofen-oder-sanfter-&#34;&gt;&lt;a href=&#34;https://www.medizinius.de/arznei-medikamente/alternativen-zu-aspirin/&#34; target=&#34;_blank&#34; &gt;Alternativen zu Aspirin: Paracetamol, Ibuprofen oder sanfter? →&lt;/a&gt;&lt;/h3&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Auch schwarzer Kaffee mit einem Schuss Zitronensaft gehört zu den bekannten Hausmitteln. Die Kombination von Koffein und Zitronensäure hat oft eine erstaunlich lindernde Wirkung bei leichten bis mittelstarken Kopfschmerzen. Auch eine Schläfenmassage mit japanischem Heilpflanzenöl vertreibt Kopfschmerzen häufig genauso gut wie eine Schmerztablette.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<h3 id="alternativen-zu-aspirin-paracetamol-ibuprofen-oder-sanfter-"><a href="https://www.medizinius.de/arznei-medikamente/alternativen-zu-aspirin/" target="_blank" >Alternativen zu Aspirin: Paracetamol, Ibuprofen oder sanfter? →</a></h3>
+<blockquote>
+<p>Auch schwarzer Kaffee mit einem Schuss Zitronensaft gehört zu den bekannten Hausmitteln. Die Kombination von Koffein und Zitronensäure hat oft eine erstaunlich lindernde Wirkung bei leichten bis mittelstarken Kopfschmerzen. Auch eine Schläfenmassage mit japanischem Heilpflanzenöl vertreibt Kopfschmerzen häufig genauso gut wie eine Schmerztablette.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

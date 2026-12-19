@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>public transport on maik.io</title>
+    <link>https://maik.io/tags/public-transport/</link>
+    <description>Recent content in public transport on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Sun, 12 May 2024 19:32:00 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/public-transport/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>More data to train</title>
+      <link>https://maik.io/notes/2024-05-12-more-data-to-train/</link>
+      <pubDate>Sun, 12 May 2024 19:32:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-05-12-more-data-to-train/</guid>
+      <description>&lt;p&gt;Interessanter Fakt: Whisper von OpenAI wurde nur entwickelt, weil das Unternehmen bereits alle brauchbaren Texte im Internet kopiert, analysiert und zur Schulung ihres LLM genutzt hat. Mit Whisper konnten sie die Audiospuren von YouTube-Videos transkribieren und ebenfalls für ihre Schulung nutzen.&lt;/p&gt;
+&lt;p&gt;indiatimes.com schreibt in »&lt;a href=&#34;https://economictimes.indiatimes.com/tech/technology/how-tech-giants-cut-corners-to-harvest-data-for-ai/articleshow/109093168.cms&#34; title=&#34;How tech giants cut corners to harvest data for AI&#34; target=&#34;_blank&#34; &gt;How tech giants cut corners to harvest data for AI&lt;/a&gt;«&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;The artificial intelligence lab had exhausted every reservoir of reputable English-language text on the internet as it developed its latest AI system. It needed more data to train the next version of its technology &amp;ndash; lots more.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Interessanter Fakt: Whisper von OpenAI wurde nur entwickelt, weil das Unternehmen bereits alle brauchbaren Texte im Internet kopiert, analysiert und zur Schulung ihres LLM genutzt hat. Mit Whisper konnten sie die Audiospuren von YouTube-Videos transkribieren und ebenfalls für ihre Schulung nutzen.</p>
+<p>indiatimes.com schreibt in »<a href="https://economictimes.indiatimes.com/tech/technology/how-tech-giants-cut-corners-to-harvest-data-for-ai/articleshow/109093168.cms" title="How tech giants cut corners to harvest data for AI" target="_blank" >How tech giants cut corners to harvest data for AI</a>«</p>
+<blockquote>
+<p>The artificial intelligence lab had exhausted every reservoir of reputable English-language text on the internet as it developed its latest AI system. It needed more data to train the next version of its technology &ndash; lots more.</p>
+</blockquote>
+<p>Ich sehe voraus: Podcasts wurden vermutlich auch schon analysiert. Chats und Daten von Assistenten wie Alexa oder Siri könnten folgen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Finanzierung des Netzausbaus</title>
+      <link>https://maik.io/notes/2023-10-11-finanzierung-des-netzausbaus/</link>
+      <pubDate>Wed, 11 Oct 2023 21:39:04 +0200</pubDate>
+      <guid>https://maik.io/notes/2023-10-11-finanzierung-des-netzausbaus/</guid>
+      <description>&lt;p&gt;Stefan Krempl schreibt in »&lt;a href=&#34;https://www.heise.de/news/EU-Konsultation-zu-Datenmaut-Mehrheit-gegen-Big-Tech-Kostenbeteiligung-9331827.html?seite=all&#34; title=&#34;EU-Konsultation zu Datenmaut: Mehrheit gegen Big-Tech-Kostenbeteiligung&#34; target=&#34;_blank&#34; &gt;EU-Konsultation zu Datenmaut: Mehrheit gegen Big-Tech-Kostenbeteiligung&lt;/a&gt;« für heise.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Die Mehrheit der Befragten – hauptsächlich digitale Plattformen, Anbieter von Content Delivery Networks (CDNs), Verbraucherorganisationen und Bürger – haben sich gegen einen obligatorischen Mechanismus direkter Zahlungen zur Finanzierung des Netzausbaus ausgesprochen.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Meiner Meinung nach sollten Serviceanbieter sich finanziell beteiligen. Der Vergleich zur Maut ist irreführend, ich sehe es eher als Beteiligung an der Nutzung. Das Argument, dass die Kosten durch die Grundgebühr beim Internetprovider gedeckt sind, funktioniert nur in einem Markt, in dem alle Marktteilnehmer ähnliche Voraussetzungen haben. In Deutschland ist das jedoch nicht der Fall.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Stefan Krempl schreibt in »<a href="https://www.heise.de/news/EU-Konsultation-zu-Datenmaut-Mehrheit-gegen-Big-Tech-Kostenbeteiligung-9331827.html?seite=all" title="EU-Konsultation zu Datenmaut: Mehrheit gegen Big-Tech-Kostenbeteiligung" target="_blank" >EU-Konsultation zu Datenmaut: Mehrheit gegen Big-Tech-Kostenbeteiligung</a>« für heise.de</p>
+<blockquote>
+<p>Die Mehrheit der Befragten – hauptsächlich digitale Plattformen, Anbieter von Content Delivery Networks (CDNs), Verbraucherorganisationen und Bürger – haben sich gegen einen obligatorischen Mechanismus direkter Zahlungen zur Finanzierung des Netzausbaus ausgesprochen.</p>
+</blockquote>
+<p>Meiner Meinung nach sollten Serviceanbieter sich finanziell beteiligen. Der Vergleich zur Maut ist irreführend, ich sehe es eher als Beteiligung an der Nutzung. Das Argument, dass die Kosten durch die Grundgebühr beim Internetprovider gedeckt sind, funktioniert nur in einem Markt, in dem alle Marktteilnehmer ähnliche Voraussetzungen haben. In Deutschland ist das jedoch nicht der Fall.</p>
+<p>Ich komme zu dieser Meinung, indem ich das Internet mit dem Schienennetz vergleiche. Die Bahn kann die Instandhaltung und den Ausbau durch die Fahrpreise ihrer eigenen Züge finanzieren. Wenn die Bahn jedoch dazu gezwungen wäre, auch andere Fahrgastgesellschaften über ihr Netz fahren zu lassen, würde niemand erwarten, dass dies alles kostenfrei geschehen muss. Man würde eine faire Beteiligung erwarten. Ein ähnliches Prinzip fände ich auch im Internet gerecht. Es sollte allerdings reguliert werden, wie hoch der Anteil pro durchgeleitetes Petabyte sein sollte.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Günstiger als die Bahn</title>
+      <link>https://maik.io/notes/2023-07-20-guenstiger-als-die-bahn/</link>
+      <pubDate>Thu, 20 Jul 2023 18:30:19 +0200</pubDate>
+      <guid>https://maik.io/notes/2023-07-20-guenstiger-als-die-bahn/</guid>
+      <description>&lt;p&gt;DER SPIEGEL schreibt in »&lt;a href=&#34;https://www.spiegel.de/wirtschaft/service/greenpeace-klimafreundliche-bahn-ist-meist-teurer-als-der-klimakiller-flugzeug-a-f22b08aa-62c2-4bbb-9adf-b8b7f9ded952&#34; title=&#34;Bahn laut Greenpeace-Vergleich meist teurer als Flug&#34; target=&#34;_blank&#34; &gt;Bahn laut Greenpeace-Vergleich meist teurer als Flug&lt;/a&gt;«&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Laut einer Untersuchung von Greenpeace ist das Flugzeug in 70 Prozent aller Fälle günstiger als die Bahn.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>DER SPIEGEL schreibt in »<a href="https://www.spiegel.de/wirtschaft/service/greenpeace-klimafreundliche-bahn-ist-meist-teurer-als-der-klimakiller-flugzeug-a-f22b08aa-62c2-4bbb-9adf-b8b7f9ded952" title="Bahn laut Greenpeace-Vergleich meist teurer als Flug" target="_blank" >Bahn laut Greenpeace-Vergleich meist teurer als Flug</a>«</p>
+<blockquote>
+<p>Laut einer Untersuchung von Greenpeace ist das Flugzeug in 70 Prozent aller Fälle günstiger als die Bahn.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>1er Raum</title>
+      <link>https://maik.io/notes/2023-06-16-1er-raum/</link>
+      <pubDate>Fri, 16 Jun 2023 22:19:43 +0200</pubDate>
+      <guid>https://maik.io/notes/2023-06-16-1er-raum/</guid>
+      <description>&lt;p&gt;Jörn Brien schreibt in »&lt;a href=&#34;https://t3n.de/news/buero-deutsche-bahn-einerabteil-ice-1559442/&#34; title=&#34;Büro im Zug: Deutsche Bahn überlegt Einer- und Zweierabteile im ICE&#34; target=&#34;_blank&#34; &gt;Büro im Zug: Deutsche Bahn überlegt Einer- und Zweierabteile im ICE&lt;/a&gt;« für t3n.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Wie travel-dealz.de berichtet, haben Nutzer:innen beim Buchen die Optionen „Privater 1er Raum“ und „Privater 2er Raum zur Alleinnutzung“ angezeigt bekommen. Für einen Aufpreis von 25 beziehungsweise 30 Euro sollen Reisende dabei einen Raum für sich alleine bekommen, um ungestört reisen, arbeiten und telefonieren zu können. Darüber hinaus könnten Licht, Temperatur und ein Sichtschutz zum Gang eingestellt werden.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Jörn Brien schreibt in »<a href="https://t3n.de/news/buero-deutsche-bahn-einerabteil-ice-1559442/" title="Büro im Zug: Deutsche Bahn überlegt Einer- und Zweierabteile im ICE" target="_blank" >Büro im Zug: Deutsche Bahn überlegt Einer- und Zweierabteile im ICE</a>« für t3n.de</p>
+<blockquote>
+<p>Wie travel-dealz.de berichtet, haben Nutzer:innen beim Buchen die Optionen „Privater 1er Raum“ und „Privater 2er Raum zur Alleinnutzung“ angezeigt bekommen. Für einen Aufpreis von 25 beziehungsweise 30 Euro sollen Reisende dabei einen Raum für sich alleine bekommen, um ungestört reisen, arbeiten und telefonieren zu können. Darüber hinaus könnten Licht, Temperatur und ein Sichtschutz zum Gang eingestellt werden.</p>
+</blockquote>
+<p>Ich wäre Käufer eines solchen Zugtickets.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Die Bahn-App</title>
+      <link>https://maik.io/notes/2023-05-02-die-bahn-app/</link>
+      <pubDate>Tue, 02 May 2023 00:12:53 +0200</pubDate>
+      <guid>https://maik.io/notes/2023-05-02-die-bahn-app/</guid>
+      <description>&lt;p&gt;Der &lt;a href=&#34;https://www.bahn.de/service/mobile/db-navigator&#34; title=&#34;Der DB Navigator: Immer aktuell informiert&#34; target=&#34;_blank&#34; &gt;DB Navigator&lt;/a&gt; hat zurzeit keinen Filter verlässlich nur Verbindungen, die mit dem Deutschlandticket gefahren werden würden, anzuzeigen. Die App &lt;a href=&#34;https://diebahn.app/&#34; title=&#34;Die Bahn-App | Entspannt Bahnfahren mit Deutschlands beliebtester Bahn-App&#34; target=&#34;_blank&#34; &gt;Die Bahn-App&lt;/a&gt; bietet die Funktion und ist deutlich aufgeräumter als die offizielle App der Bahn.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Der <a href="https://www.bahn.de/service/mobile/db-navigator" title="Der DB Navigator: Immer aktuell informiert" target="_blank" >DB Navigator</a> hat zurzeit keinen Filter verlässlich nur Verbindungen, die mit dem Deutschlandticket gefahren werden würden, anzuzeigen. Die App <a href="https://diebahn.app/" title="Die Bahn-App | Entspannt Bahnfahren mit Deutschlands beliebtester Bahn-App" target="_blank" >Die Bahn-App</a> bietet die Funktion und ist deutlich aufgeräumter als die offizielle App der Bahn.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Planung ist unvollständig</title>
+      <link>https://maik.io/notes/2017-11-05-planung-ist-unvollstandig/</link>
+      <pubDate>Sun, 05 Nov 2017 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2017-11-05-planung-ist-unvollstandig/</guid>
+      <description>&lt;h3 id=&#34;hamburgs-stuttgart-21-&#34;&gt;&lt;a href=&#34;http://www.spiegel.de/wirtschaft/soziales/hamburg-neuer-bahnhof-altona-bringt-viele-nachteile-a-1175156.html&#34; target=&#34;_blank&#34; &gt;Hamburgs Stuttgart 21 →&lt;/a&gt;&lt;/h3&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Die Recherche ergab: Die Begründung für das größte Bahnprojekt in Norddeutschland hält kritischen Nachfragen nicht stand, die Planung ist unvollständig. Schlimmer noch: Die Deutsche Bahn und die Stadt Hamburg machen die gleichen Fehler wie beim Horrorbahnhof Stuttgart 21.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Na, das kann ja was werden.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<h3 id="hamburgs-stuttgart-21-"><a href="http://www.spiegel.de/wirtschaft/soziales/hamburg-neuer-bahnhof-altona-bringt-viele-nachteile-a-1175156.html" target="_blank" >Hamburgs Stuttgart 21 →</a></h3>
+<blockquote>
+<p>Die Recherche ergab: Die Begründung für das größte Bahnprojekt in Norddeutschland hält kritischen Nachfragen nicht stand, die Planung ist unvollständig. Schlimmer noch: Die Deutsche Bahn und die Stadt Hamburg machen die gleichen Fehler wie beim Horrorbahnhof Stuttgart 21.</p>
+</blockquote>
+<p>Na, das kann ja was werden.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

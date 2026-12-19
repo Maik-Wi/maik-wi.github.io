@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>tech on maik.io</title>
+    <link>https://maik.io/tags/tech/</link>
+    <description>Recent content in tech on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Thu, 28 May 2026 20:00:00 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/tech/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Fake it till you make it</title>
+      <link>https://maik.io/notes/2026-05-28-fake-it-till-you-make-it/</link>
+      <pubDate>Thu, 28 May 2026 20:00:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2026-05-28-fake-it-till-you-make-it/</guid>
+      <description>Vom Selbsthilfe-Mantra der Anonymen Alkoholiker zum Marketinginstrument einer Branche. Ein paar meine losen Gedanken dazu.</description>
+      <content:encoded>
+      <![CDATA[<p>&ldquo;Fake it till you make it&rdquo; heißt übersetzt so viel wie &ldquo;Tu so, als ob, bis du es wirklich kannst.&rdquo; Der Spruch ist älter, als viele denken.</p>
+<p>Schon in den 1930er Jahren tauchte der Gedanke im <a href="https://recovery.com/resources/fake-it-till-you-make-it-helpful-aa-saying-or-dangerous-self-deception/" title="Fake it &#39;Til You Make It: Helpful AA Saying or Dangerous Self-Deception?" target="_blank" >Zwölf-Schritte-Programm der Anonymen Alkoholiker</a> auf. Mitglieder wurden ermutigt, sich nüchtern und gelassen zu verhalten, auch wenn sie sich noch nicht so fühlten. Das Verhalten sollte den inneren Zustand nach sich ziehen. Der Grundgedanke ist sogar noch älter und findet sich bei Aristoteles in der Nikomachischen Ethik und später in der <a href="https://de.wikipedia.org/wiki/Die_Philosophie_des_Als_Ob" title="Die Philosophie des Als Ob" target="_blank" >&ldquo;As-if&rdquo;-Theorie</a> des Psychologen Hans Vaihinger.</p>
+<p>In genau dieser Formulierung wurde der Spruch aber erst viel später populär. In Büchern taucht er ab den 1980er Jahren vereinzelt auf, richtig durchgesetzt hat er sich mit Web 2.0, Facebook, Instagram und der Smartphone-Ära ab Ende der 2000er Jahre.</p>
+<p>Mit der Verbreitung änderte sich auch der Kontext. Aus der psychologischen Hilfestellung wurde im Silicon Valley ein Leitspruch für Gründer und CEOs. Produkte wurden vermarktet, lange bevor sie fertig waren. In der Branche spricht man dann von Bananenprodukten, also Produkten, die beim Kunden reifen. Das bekannteste Beispiel ist Theranos. Die Gründerin Elizabeth Holmes versprach jahrelang eine revolutionäre Bluttest-Technologie, die nie funktionierte. 2022 wurde sie wegen Betrugs <a href="https://www.tagesschau.de/wirtschaft/unternehmen/theranos-holmes-urteil-101.html" target="_blank" >verurteilt</a>.</p>
+<p>Daran musste ich denken, als ich zuletzt die Nachrichten aus der KI-Branche verfolgt habe. Was als psychologische Strategie für Menschen in einer Lebenskrise begann, dient heute dazu, das Vermögen Einzelner zu mehren. Firmen wie OpenAI, Anthropic oder Perplexity kündigen in immer kürzeren Abständen Modelle an, die angeblich kurz vor allgemeiner Künstlicher Intelligenz stehen sollen.</p>
+<p>Ich halte das alles für Hype. Auch das viel beworbene Modell Mythos von Anthropic, das die Open-Source-Softwareindustrie ins Wanken bringen soll, ist am Ende nur eine verbesserte Version bestehender Modelle. Die Konkurrenz wird nachziehen, das nächste Modell wird wieder besser sein und sich neue Felder erschließen. Etwa das Finden von Sicherheitslücken nicht nur in Open-Source-Software, sondern auch in proprietären Binärdateien durch Dekompilierung.</p>
+<p>Eine ganze Branche behauptet, etwas zu können, das sie nicht vollständig halten kann. Die Versprechen von heute sind morgen schon wieder vergessen, weil das nächste Versprechen abgegeben wurde. Dieses Marketing erzeugt vor allem Aufmerksamkeit, Unruhe und Klicks. Es erinnert mich auch ein wenig an die Propaganda-Strategie „<a href="https://en.wikipedia.org/wiki/Flood_the_zone" target="_blank" >Flood the zone</a>&quot; von Steve Bannon. Aus meiner Sicht ist das alles überhöht und folgt der stetigen Weiterentwicklung.</p>
+<p>Kulturell ist interessant zu sehen, wie aus einer Methode der Selbsthilfe ein Geschäftsmodell für eine umweltzerstörende Industrie geworden ist.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Immer weniger einzusetzen</title>
+      <link>https://maik.io/notes/2026-02-03-immer-weniger-einzusetzen/</link>
+      <pubDate>Tue, 03 Feb 2026 06:58:34 +0100</pubDate>
+      <guid>https://maik.io/notes/2026-02-03-immer-weniger-einzusetzen/</guid>
+      <description>&lt;p&gt;Leonard Schulz schreibt in »&lt;a href=&#34;https://table.media/berlin/talk-of-the-town/digitale-unabhaengigkeit-wie-der-bundestag-den-absprung-von-microsoft-co-schaffen-will&#34; title=&#34;Digitale Unabhängigkeit: Wie der Bundestag den Absprung von Microsoft &amp;amp; Co. schaffen will&#34; target=&#34;_blank&#34; &gt;Digitale Unabhängigkeit: Wie der Bundestag den Absprung von Microsoft &amp;amp; Co. schaffen will&lt;/a&gt;« für table.media&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;Vieles in der Kommission deutet daraufhin, Microsoft perspektivisch immer weniger einzusetzen.&lt;/strong&gt; Derzeit stellt die Bundestagsverwaltung für mehr als 10.000 Arbeitsplätze im Parlament und in den Wahlkreisbüros standardmäßig Microsoft 365 bereit – ergänzt um eine Open-Source-Alternative, die sogenannte Phoenix-Suite. Die Suche nach einem vollwertigen Ersatz ist noch nicht abgeschlossen. Die Nutzererfahrung und die enge Verzahnung der Microsoft-Produkte gelten als hohe Hürde. Eine europäische All-in-One-Lösung, die Cloud-Infrastruktur und Arbeitsplattform nahtlos integriert, existiert bislang nicht.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Digitale Souveränität birgt damit auch das Risiko einer Fragmentierung der IT-Landschaft.&lt;/strong&gt; Intern setzen viele auf die von der SAP-Tochter Delos und Microsoft geplante Cloud-Plattform, in die Microsoft-Dienste integriert werden können. Die in Deutschland betriebene Cloud könnte als Übergangslösung dienen, um zumindest kurzfristig mehr Kontrolle zu gewinnen – und zugleich die Arbeitsfähigkeit des Parlaments ohne harten Schnitt zu sichern. „Wir müssen nach vorne schauen und gleichzeitig den laufenden Betrieb gewährleisten“, so die Vizepräsidentin. Langfristig habe man Stackit im Blick, die Cloud-Plattform der Schwarz-Gruppe.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Leonard Schulz schreibt in »<a href="https://table.media/berlin/talk-of-the-town/digitale-unabhaengigkeit-wie-der-bundestag-den-absprung-von-microsoft-co-schaffen-will" title="Digitale Unabhängigkeit: Wie der Bundestag den Absprung von Microsoft &amp; Co. schaffen will" target="_blank" >Digitale Unabhängigkeit: Wie der Bundestag den Absprung von Microsoft &amp; Co. schaffen will</a>« für table.media</p>
+<blockquote>
+<p><strong>Vieles in der Kommission deutet daraufhin, Microsoft perspektivisch immer weniger einzusetzen.</strong> Derzeit stellt die Bundestagsverwaltung für mehr als 10.000 Arbeitsplätze im Parlament und in den Wahlkreisbüros standardmäßig Microsoft 365 bereit – ergänzt um eine Open-Source-Alternative, die sogenannte Phoenix-Suite. Die Suche nach einem vollwertigen Ersatz ist noch nicht abgeschlossen. Die Nutzererfahrung und die enge Verzahnung der Microsoft-Produkte gelten als hohe Hürde. Eine europäische All-in-One-Lösung, die Cloud-Infrastruktur und Arbeitsplattform nahtlos integriert, existiert bislang nicht.</p>
+<p><strong>Digitale Souveränität birgt damit auch das Risiko einer Fragmentierung der IT-Landschaft.</strong> Intern setzen viele auf die von der SAP-Tochter Delos und Microsoft geplante Cloud-Plattform, in die Microsoft-Dienste integriert werden können. Die in Deutschland betriebene Cloud könnte als Übergangslösung dienen, um zumindest kurzfristig mehr Kontrolle zu gewinnen – und zugleich die Arbeitsfähigkeit des Parlaments ohne harten Schnitt zu sichern. „Wir müssen nach vorne schauen und gleichzeitig den laufenden Betrieb gewährleisten“, so die Vizepräsidentin. Langfristig habe man Stackit im Blick, die Cloud-Plattform der Schwarz-Gruppe.</p>
+</blockquote>
+<p>Obwohl Hoffnung die letzte ist, die stirbt, bleibe ich skeptisch.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Game Boy</title>
+      <link>https://maik.io/notes/2026-01-09-game-boy/</link>
+      <pubDate>Fri, 09 Jan 2026 08:15:46 +0100</pubDate>
+      <guid>https://maik.io/notes/2026-01-09-game-boy/</guid>
+      <description>&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;https://images.unsplash.com/photo-1742109159746-1f6732d0043d?crop=entropy&amp;amp;cs=tinysrgb&amp;amp;fit=max&amp;amp;fm=jpg&amp;amp;ixid=M3w2NjYyNTZ8MHwxfGFsbHx8fHx8fHx8fDE3NDIxMDkzMzV8&amp;amp;ixlib=rb-4.0.3&amp;amp;q=80&amp;amp;w=1080&#34; alt=&#34;game boy&#34;  /&gt;
+&lt;/p&gt;
+&lt;p&gt;Dieses Foto zeigt ein transparentes Handheld-Gaming-Gerät mit einem leuchtenden &amp;ldquo;GAME BOY&amp;rdquo;-Bildschirm. Es ist auf einer Tastatur mit blau und weiß beleuchteten Tasten platziert und vermittelt ein Retro-Tech-Gefühl.&lt;/p&gt;
+&lt;p&gt;Dies und weitere Fotos kannst du kostenfrei und in voller Auflösung auf &lt;a href=&#34;https://unsplash.com/de/@maik_wi&#34; target=&#34;_blank&#34; &gt;unsplash.com&lt;/a&gt; runterladen. &lt;a href=&#34;https://unsplash.com/photos/NYPV4YbJ3jw&#34; target=&#34;_blank&#34; &gt;Hier geht es  zum Foto&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><img loading="lazy" src="https://images.unsplash.com/photo-1742109159746-1f6732d0043d?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3w2NjYyNTZ8MHwxfGFsbHx8fHx8fHx8fDE3NDIxMDkzMzV8&amp;ixlib=rb-4.0.3&amp;q=80&amp;w=1080" alt="game boy"  />
+</p>
+<p>Dieses Foto zeigt ein transparentes Handheld-Gaming-Gerät mit einem leuchtenden &ldquo;GAME BOY&rdquo;-Bildschirm. Es ist auf einer Tastatur mit blau und weiß beleuchteten Tasten platziert und vermittelt ein Retro-Tech-Gefühl.</p>
+<p>Dies und weitere Fotos kannst du kostenfrei und in voller Auflösung auf <a href="https://unsplash.com/de/@maik_wi" target="_blank" >unsplash.com</a> runterladen. <a href="https://unsplash.com/photos/NYPV4YbJ3jw" target="_blank" >Hier geht es  zum Foto</a></p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Im Ernstfall</title>
+      <link>https://maik.io/notes/2025-09-08-im-ernstfall/</link>
+      <pubDate>Mon, 08 Sep 2025 11:00:30 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-09-08-im-ernstfall/</guid>
+      <description>&lt;p&gt;Der Artikel »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/digitale-souveraenitaet-oder-souveraenitaets-washing&#34; title=&#34;Tech-Konzerne auf dem Prüfstand: Digitale Souveränität oder Souveränitäts-Washing?&#34; target=&#34;_blank&#34; &gt;Tech-Konzerne auf dem Prüfstand: Digitale Souveränität oder Souveränitäts-Washing?&lt;/a&gt;« von Benjamin Schilz für tagesspiegel.de erklärt verständlich, welche gesetzlichen Regeln für US-Unternehmen gelten – selbst wenn sie Souveränität versprechen.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Drei US-Regularien machen im Ernstfall auch EU-Server gläsern:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;Die FISA Section 702 erlaubt US-Geheimdiensten wie NSA und FBI den Zugriff auf Kommunikationsinhalte und Metadaten, sofern diese über US-Dienste laufen oder auf deren Infrastruktur gespeichert sind. Microsoft darf betroffene Kunden über die Kooperation nicht informieren.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Der CLOUD Act (2018) verpflichtet US-Unternehmen, auf richterliche Anordnung auch Daten herauszugeben, die sich physisch außerhalb der USA befinden. Die Betroffenen erfahren nicht vom Zugriff. Ein Widerspruch zum Artikel 48 der DSGVO, der Auskünfte an Drittstaaten nur bei bilateralen Abkommen zulässt.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Der Executive Order 12333 erlaubt US-Geheimdiensten die massenhafte und anlasslose Sammlung ausländischer Kommunikationsdaten, auch wenn diese lediglich „transitieren“ – also über Backbone-Infrastruktur oder Content Delivery Networks (CDNs) der USA geleitet werden. Für den Zugriff ist keine richterliche Kontrolle erforderlich.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Der Artikel »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/digitale-souveraenitaet-oder-souveraenitaets-washing" title="Tech-Konzerne auf dem Prüfstand: Digitale Souveränität oder Souveränitäts-Washing?" target="_blank" >Tech-Konzerne auf dem Prüfstand: Digitale Souveränität oder Souveränitäts-Washing?</a>« von Benjamin Schilz für tagesspiegel.de erklärt verständlich, welche gesetzlichen Regeln für US-Unternehmen gelten – selbst wenn sie Souveränität versprechen.</p>
+<blockquote>
+<p>Drei US-Regularien machen im Ernstfall auch EU-Server gläsern:</p>
+<ul>
+<li>
+<p>Die FISA Section 702 erlaubt US-Geheimdiensten wie NSA und FBI den Zugriff auf Kommunikationsinhalte und Metadaten, sofern diese über US-Dienste laufen oder auf deren Infrastruktur gespeichert sind. Microsoft darf betroffene Kunden über die Kooperation nicht informieren.</p>
+</li>
+<li>
+<p>Der CLOUD Act (2018) verpflichtet US-Unternehmen, auf richterliche Anordnung auch Daten herauszugeben, die sich physisch außerhalb der USA befinden. Die Betroffenen erfahren nicht vom Zugriff. Ein Widerspruch zum Artikel 48 der DSGVO, der Auskünfte an Drittstaaten nur bei bilateralen Abkommen zulässt.</p>
+</li>
+<li>
+<p>Der Executive Order 12333 erlaubt US-Geheimdiensten die massenhafte und anlasslose Sammlung ausländischer Kommunikationsdaten, auch wenn diese lediglich „transitieren“ – also über Backbone-Infrastruktur oder Content Delivery Networks (CDNs) der USA geleitet werden. Für den Zugriff ist keine richterliche Kontrolle erforderlich.</p>
+</li>
+</ul>
+</blockquote>
+<p>Ebenso bringt er auf den Punkt, was echte Souveränität ausmacht.</p>
+<blockquote>
+<p>Eine souveräne Cloud-Infrastruktur setzt drei Faktoren voraus: vollständige technologische Auditierbarkeit, rechtliche Exklusivität im Geltungsbereich der EU und operative Steuerbarkeit ohne Rückkanäle in Drittstaaten.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Abstracting us from other people</title>
+      <link>https://maik.io/notes/2025-02-26-abstracting-us-from-other-people/</link>
+      <pubDate>Wed, 26 Feb 2025 22:29:39 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-02-26-abstracting-us-from-other-people/</guid>
+      <description>&lt;p&gt;Joan Westenberg schreibt in »&lt;a href=&#34;https://www.joanwestenberg.com/im-tired-of-pretending-tech-is-making-the-world-better/&#34; title=&#34;I&amp;#39;m Tired of Pretending Tech is Making the World Better&#34; target=&#34;_blank&#34; &gt;I&amp;rsquo;m Tired of Pretending Tech is Making the World Better&lt;/a&gt;« auf joanwestenberg.com&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;We keep adding layers of technology meant to reduce friction, but it just winds up abstracting us from other people, from our neighbors and communities, while forcing clunky, barely functional, and always extractive apps into every facet of our daily lives.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Joan Westenberg schreibt in »<a href="https://www.joanwestenberg.com/im-tired-of-pretending-tech-is-making-the-world-better/" title="I&#39;m Tired of Pretending Tech is Making the World Better" target="_blank" >I&rsquo;m Tired of Pretending Tech is Making the World Better</a>« auf joanwestenberg.com</p>
+<blockquote>
+<p>We keep adding layers of technology meant to reduce friction, but it just winds up abstracting us from other people, from our neighbors and communities, while forcing clunky, barely functional, and always extractive apps into every facet of our daily lives.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Datenmaut für Internet-Riesen</title>
+      <link>https://maik.io/notes/2024-10-30-datenmaut-fuer-internet-riesen/</link>
+      <pubDate>Thu, 31 Oct 2024 10:44:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-10-30-datenmaut-fuer-internet-riesen/</guid>
+      <description>&lt;p&gt;Stefan Krempl schreibt in »&lt;a href=&#34;https://www.heise.de/news/Zivilgesellschaft-Neue-Digitalkommissarin-soll-EU-Datenmaut-fallen-lassen-10000304.html?seite=all&#34; title=&#34;Zivilgesellschaft: Neue Digitalkommissarin soll EU-Datenmaut fallen lassen&#34; target=&#34;_blank&#34; &gt;Zivilgesellschaft: Neue Digitalkommissarin soll EU-Datenmaut fallen lassen&lt;/a&gt;« für heise.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Am 12. November wird das EU-Parlament als letzte Anwärterin der neuen Kommission die designierte Digitalkommissarin Henna Virkkunen in die Mangel nehmen. Mehrere zivilgesellschaftliche Organisationen wie die Internet Society, der Chaos Computer Club (CCC), die Electronic Frontier Foundation (EFF), Epicenter.works und European Digital Rights (EDRi) rufen die Finnin vorab auf, sich klar gegen Pläne zur Einführung einer Datenmaut für Internet-Riesen zu positionieren.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Stefan Krempl schreibt in »<a href="https://www.heise.de/news/Zivilgesellschaft-Neue-Digitalkommissarin-soll-EU-Datenmaut-fallen-lassen-10000304.html?seite=all" title="Zivilgesellschaft: Neue Digitalkommissarin soll EU-Datenmaut fallen lassen" target="_blank" >Zivilgesellschaft: Neue Digitalkommissarin soll EU-Datenmaut fallen lassen</a>« für heise.de</p>
+<blockquote>
+<p>Am 12. November wird das EU-Parlament als letzte Anwärterin der neuen Kommission die designierte Digitalkommissarin Henna Virkkunen in die Mangel nehmen. Mehrere zivilgesellschaftliche Organisationen wie die Internet Society, der Chaos Computer Club (CCC), die Electronic Frontier Foundation (EFF), Epicenter.works und European Digital Rights (EDRi) rufen die Finnin vorab auf, sich klar gegen Pläne zur Einführung einer Datenmaut für Internet-Riesen zu positionieren.</p>
+</blockquote>
+<p>Ich bin bei diesem Thema zwiegespalten. In der physischen Welt erheben wir Mautgebühren für die Nutzung von Straßen. Warum sollten wir dann nicht auch für Netzwerke Gebühren einführen? Eine wichtige Frage zur Diskussion wäre jedoch, wer die Einnahmen erhalten sollte. Soll die EU das Geld bekommen, oder sollten es die Länder erhalten, die den Netzausbau mit erheblichen finanziellen Mitteln unterstützen? Oder vielleicht die Telekommunikationsunternehmen, die ohnehin schon umfangreiche Förderungen erhalten? Dazu habe ich noch keine klare meinung, dentiere aber zu den Ländern oder der EU.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

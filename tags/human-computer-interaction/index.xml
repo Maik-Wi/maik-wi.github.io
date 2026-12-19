@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>human-computer interaction on maik.io</title>
+    <link>https://maik.io/tags/human-computer-interaction/</link>
+    <description>Recent content in human-computer interaction on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Wed, 18 Apr 2018 22:00:00 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/human-computer-interaction/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Don’t support further investment</title>
+      <link>https://maik.io/notes/2018-04-18-dont-support-further-investment/</link>
+      <pubDate>Wed, 18 Apr 2018 22:00:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2018-04-18-dont-support-further-investment/</guid>
+      <description>&lt;p&gt;Nach Google &lt;a href=&#34;https://www.theverge.com/2018/4/18/17255354/intel-vaunt-shut-down&#34; target=&#34;_blank&#34; &gt;gibt nun auch Intel auf&lt;/a&gt;.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Intel is continuously working on new technologies and experiences. Not all of these develop into a product we choose to take to market. The Superlight [the codename for Vaunt] project is a great example where Intel developed truly differentiated, consumer augmented reality glasses. We are going to take a disciplined approach as we keep inventing and exploring new technologies, which will sometimes require tough choices when market dynamics don’t support further investment. – Intel&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Nach Google <a href="https://www.theverge.com/2018/4/18/17255354/intel-vaunt-shut-down" target="_blank" >gibt nun auch Intel auf</a>.</p>
+<blockquote>
+<p>Intel is continuously working on new technologies and experiences. Not all of these develop into a product we choose to take to market. The Superlight [the codename for Vaunt] project is a great example where Intel developed truly differentiated, consumer augmented reality glasses. We are going to take a disciplined approach as we keep inventing and exploring new technologies, which will sometimes require tough choices when market dynamics don’t support further investment. – Intel</p>
+</blockquote>
+<p>Ich vermute eine akzeptable smarte Brille werden wir in den nächsten 5 – 10 Jahren nicht sehen. Schade eigentlich.</p>
+<p>Thanks <a href="https://stadt-bremerhaven.de/intel-streicht-seine-plaene-fuer-smart-glasses/" target="_blank" >André</a></p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>DIY: Virtual-Wall für iRobot Roomba</title>
+      <link>https://maik.io/notes/2018-02-02-diy-virtual-wall-fur-irobot-roomba/</link>
+      <pubDate>Thu, 01 Feb 2018 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-02-02-diy-virtual-wall-fur-irobot-roomba/</guid>
+      <description>&lt;p&gt;Einige unserer Türschwellen sind nicht voll Roomba-kompatibel. Der Staubsauger fährt in einer Richtung hinüber, kommt aber nicht wieder zurück, weil sich dort ein etwas steilerer Absatz befindet, der den Bumper auslöst. Die Schwelle wirkt sozusagen als Roomba-Ventil. Da bleibt einem nur, die Türen geschlossen zu halten oder der Bau einer (virtuellen) Wand.&lt;/p&gt;
+&lt;p&gt;Eine virtuelle Wand ist ein einfaches Infrarot-Signal, das dem Roomba mitteilt, dass es an dieser Stelle nicht weitergeht. Er verhält sich dann so, als würde er an einer Hardware-Wand entlangfahren.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Einige unserer Türschwellen sind nicht voll Roomba-kompatibel. Der Staubsauger fährt in einer Richtung hinüber, kommt aber nicht wieder zurück, weil sich dort ein etwas steilerer Absatz befindet, der den Bumper auslöst. Die Schwelle wirkt sozusagen als Roomba-Ventil. Da bleibt einem nur, die Türen geschlossen zu halten oder der Bau einer (virtuellen) Wand.</p>
+<p>Eine virtuelle Wand ist ein einfaches Infrarot-Signal, das dem Roomba mitteilt, dass es an dieser Stelle nicht weitergeht. Er verhält sich dann so, als würde er an einer Hardware-Wand entlangfahren.</p>
+<h4 id="benötigte-bauteile">Benötigte Bauteile</h4>
+<p>Virtuelle Wände kann man natürlich käuflich erwerben (zum Beispiel <a href="http://www.amazon.de/gp/product/B009ZC5CDY/ref=as_li_tl?ie=UTF8&amp;camp=1638&amp;creative=6742&amp;creativeASIN=B009ZC5CDY&amp;linkCode=as2&amp;tag=amazon.de-21" target="_blank" >drüben bei Amazon</a>). Ich hatte die benötigten Teile für eine Arduino-Virtual-Wall in meiner Bastelkiste rumliegen, also habe ich mir mal so eine Wand selbst gebaut. Folgende Teile habe ich für den Prototyp verwendet:</p>
+<ul>
+<li>1 Arduino (hier Arduino Nano)</li>
+<li>1 Infrarot-LED (hier TSAL5100)</li>
+<li>1 Widerstand (hier 39 Ohm)</li>
+</ul>
+<p>Alles in allem kosten diese Bauteile so ca. 5 Euro.</p>
+<p>Die TSAL5100 Infrarot-LED hat ihre Peak-Wellenlänge bei 940 nm. Das scheint für den Roomba optimal zu passen. Der Abstrahlwinkel beträgt ± 10 Grad. Gefühlt scheint mir das etwas viel zu sein. In einem Abstand von 3 Metern hat der „Strahl“ bei 20 Grad Abstrahlwinkel schon einen Durchmesser von gut einem Meter. Entsprechend abgeschwächt ist das Signal, das beim Roomba ankommt. Trotzdem erkennt er das Signal bei dieser Entfernung noch sicher.</p>
+<h4 id="schaltplan">Schaltplan</h4>
+<p><img loading="lazy" src="https://file.maik.io/2018/2018-02-diy-virtual-wall-fur-irobot-roomba.jpg" alt=""  />
+</p>
+<p>Naja, einen Schaltplan benötigt man für meine Virtual Wall eigentlich nicht. Ich habe trotzdem mal schnell einen gezeichnet. Meine Virtual Wall soll die <a href="https://github.com/z3t0/Arduino-IRremote" target="_blank" >Arduino-IRremote Library</a> verwenden. Diese Library verwendet standardmäßig den Pin D3 des Arduino. Von D3 führt der Weg also über den Vorwiderstand (39 Ohm) weiter zur IR-LED und zurück zu einem der GND-Pins des Arduino.</p>
+<h4 id="software">Software</h4>
+<p>Die Software muss wie auch bei „normalen“ Fernbedienungen ein 38kHz Träger-Signal erzeugen. Dieses Signal wird mit 1kHz moduliert. Das heißt, die 38kHz-Pulse werden in jeder Millisekunde ein- bzw. ausgeschaltet. Das ist mit dem Arduino leicht zu realisieren. Noch einfacher geht es mit der Arduino-IRremote-Library:</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>virtueller Geschmack</title>
+      <link>https://maik.io/notes/2014-02-19-virtueller-geschmack/</link>
+      <pubDate>Wed, 19 Feb 2014 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2014-02-19-virtueller-geschmack/</guid>
+      <description>&lt;h3 id=&#34;virtuelles-schmecken-strom-und-lichtfarbe-liefern-das-aroma-&#34;&gt;&lt;a href=&#34;http://www.heise.de/newsticker/meldung/Virtuelles-Schmecken-Strom-und-Lichtfarbe-liefern-das-Aroma-2117601.html&#34; target=&#34;_blank&#34; &gt;Virtuelles Schmecken: Strom und Lichtfarbe liefern das Aroma →&lt;/a&gt;&lt;/h3&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Aus diesem Glas kann einfaches Wasser süß, salzig, minzig oder gar ähnlich wie Wein schmecken. Verantwortlich dafür ist die bunte Beleuchtung des Getränks kombiniert mit einem Trinkhalm, der die Zungenspitze elektrisch stimuliert.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Scheiß auf Jesus, Wissenschaft macht Wasser zu Wein. Oder Cola. Oder Bier.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<h3 id="virtuelles-schmecken-strom-und-lichtfarbe-liefern-das-aroma-"><a href="http://www.heise.de/newsticker/meldung/Virtuelles-Schmecken-Strom-und-Lichtfarbe-liefern-das-Aroma-2117601.html" target="_blank" >Virtuelles Schmecken: Strom und Lichtfarbe liefern das Aroma →</a></h3>
+<blockquote>
+<p>Aus diesem Glas kann einfaches Wasser süß, salzig, minzig oder gar ähnlich wie Wein schmecken. Verantwortlich dafür ist die bunte Beleuchtung des Getränks kombiniert mit einem Trinkhalm, der die Zungenspitze elektrisch stimuliert.</p>
+</blockquote>
+<p>Scheiß auf Jesus, Wissenschaft macht Wasser zu Wein. Oder Cola. Oder Bier.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

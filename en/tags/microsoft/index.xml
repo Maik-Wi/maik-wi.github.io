@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>microsoft on maik.io</title>
+    <link>https://maik.io/en/tags/microsoft/</link>
+    <description>Recent content in microsoft on maik.io</description>
+    <generator>maik.io</generator>
+    <language>en</language>
+    <lastBuildDate>Tue, 30 Sep 2025 05:51:59 +0000</lastBuildDate>
+    <atom:link href="https://maik.io/en/tags/microsoft/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>148 different sub-processors</title>
+      <link>https://maik.io/en/notes/2025-09-30-148-different-sub-processors/</link>
+      <pubDate>Tue, 30 Sep 2025 05:51:59 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2025-09-30-148-different-sub-processors/</guid>
+      <description>&lt;p&gt;Sebastian Klovig Skelton writes in &amp;ldquo;&lt;a href=&#34;https://www.computerweekly.com/news/366632040/Microsoft-hides-key-data-flow-information-in-plain-sight&#34; title=&#34;Microsoft hides key data flow information in plain sight | Computer Weekly&#34; target=&#34;_blank&#34; &gt;Microsoft hides key data flow information in plain sight&lt;/a&gt;&amp;rdquo; for computerweekly.com&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;All in all, an analysis of Microsoft’s distributed documentation – conducted by independent security consultant Owen Sayers and shared with Computer Weekly – suggests that Microsoft personnel or contractors can remotely access the data from 105 different countries, using 148 different sub-processors.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Sebastian Klovig Skelton writes in &ldquo;<a href="https://www.computerweekly.com/news/366632040/Microsoft-hides-key-data-flow-information-in-plain-sight" title="Microsoft hides key data flow information in plain sight | Computer Weekly" target="_blank" >Microsoft hides key data flow information in plain sight</a>&rdquo; for computerweekly.com</p>
+<blockquote>
+<p>All in all, an analysis of Microsoft’s distributed documentation – conducted by independent security consultant Owen Sayers and shared with Computer Weekly – suggests that Microsoft personnel or contractors can remotely access the data from 105 different countries, using 148 different sub-processors.</p>
+</blockquote>
+<p>The finding is hardly surprising, but it once again highlights that Microsoft’s products cannot be run in a truly sovereign way.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Yes</title>
+      <link>https://maik.io/en/notes/2025-08-17-yes/</link>
+      <pubDate>Sun, 17 Aug 2025 16:03:52 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2025-08-17-yes/</guid>
+      <description>&lt;p&gt;Alexander Rudolph writes in »&lt;a href=&#34;https://www.digitaljournal.com/tech-science/microsoft-says-u-s-law-takes-precedence-over-canadian-data-sovereignty/article&#34; title=&#34;Microsoft says U.S. law takes precedence over Canadian data sovereignty&#34; target=&#34;_blank&#34; &gt;Microsoft says U.S. law takes precedence over Canadian data sovereignty&lt;/a&gt;« for digitaljournal.com&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;Does this affect the federal government and military?&lt;/strong&gt;
+Yes.&lt;/p&gt;
+&lt;p&gt;It appears that it does not matter if the target is an individual, organization, or government. As long as the legal request is considered valid in the United States, the target or location of the data does not matter.&lt;/p&gt;
+&lt;p&gt;As an example, the Department of National Defence and Canadian Armed Forces make significant use of Microsoft 365. They have their own defence-tailored instance called Defence 365, which serves as a common cloud infrastructure for collaboration across DND/CAF, with stakeholders and other government departments.&lt;/p&gt;
+&lt;p&gt;In theory, any data on or using Microsoft or a U.S.-based organization’s products and infrastructure which is not isolated from the Internet could be subpoenaed by the United States government.&lt;/p&gt;
+&lt;p&gt;The current United States administration has shown to base a significant amount of its foreign and economic policy on dubious or false pretenses with little basis in rational, informed evidence or reality. As a result, we cannot expect that all legal requests received by Microsoft or other tech giants will be evidence-based or rational.&lt;/p&gt;
+&lt;p&gt;Thus, this revelation represents a significant risk to the Government of Canada and its military.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Alexander Rudolph writes in »<a href="https://www.digitaljournal.com/tech-science/microsoft-says-u-s-law-takes-precedence-over-canadian-data-sovereignty/article" title="Microsoft says U.S. law takes precedence over Canadian data sovereignty" target="_blank" >Microsoft says U.S. law takes precedence over Canadian data sovereignty</a>« for digitaljournal.com</p>
+<blockquote>
+<p><strong>Does this affect the federal government and military?</strong>
+Yes.</p>
+<p>It appears that it does not matter if the target is an individual, organization, or government. As long as the legal request is considered valid in the United States, the target or location of the data does not matter.</p>
+<p>As an example, the Department of National Defence and Canadian Armed Forces make significant use of Microsoft 365. They have their own defence-tailored instance called Defence 365, which serves as a common cloud infrastructure for collaboration across DND/CAF, with stakeholders and other government departments.</p>
+<p>In theory, any data on or using Microsoft or a U.S.-based organization’s products and infrastructure which is not isolated from the Internet could be subpoenaed by the United States government.</p>
+<p>The current United States administration has shown to base a significant amount of its foreign and economic policy on dubious or false pretenses with little basis in rational, informed evidence or reality. As a result, we cannot expect that all legal requests received by Microsoft or other tech giants will be evidence-based or rational.</p>
+<p>Thus, this revelation represents a significant risk to the Government of Canada and its military.</p>
+</blockquote>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>.log</title>
+      <link>https://maik.io/en/notes/2024-08-24--log/</link>
+      <pubDate>Sat, 24 Aug 2024 09:43:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2024-08-24--log/</guid>
+      <description>&lt;p&gt;&lt;a href=&#34;https://www.youtube.com/@ThioJoe&#34; target=&#34;_blank&#34; &gt;Thio Joe&lt;/a&gt; has released a new YouTube video: &amp;ldquo;&lt;a href=&#34;https://www.youtube.com/watch?v=B5C7CH_A8Xo&#34; title=&#34;Secrets of Windows Notepad&#34; target=&#34;_blank&#34; &gt;Secrets of Windows Notepad&lt;/a&gt;&amp;rdquo;. In it he presents some lesser-known features of Microsoft&amp;rsquo;s Notepad.&lt;/p&gt;
+&lt;p&gt;For example, Notepad automatically inserts the date and time when a document that begins with &lt;code&gt;.log&lt;/code&gt; is opened. I hadn&amp;rsquo;t known about most of these features before.&lt;/p&gt;
+&lt;p&gt;The text was automatically translated from German into English. The German quotations were also translated in sense.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><a href="https://www.youtube.com/@ThioJoe" target="_blank" >Thio Joe</a> has released a new YouTube video: &ldquo;<a href="https://www.youtube.com/watch?v=B5C7CH_A8Xo" title="Secrets of Windows Notepad" target="_blank" >Secrets of Windows Notepad</a>&rdquo;. In it he presents some lesser-known features of Microsoft&rsquo;s Notepad.</p>
+<p>For example, Notepad automatically inserts the date and time when a document that begins with <code>.log</code> is opened. I hadn&rsquo;t known about most of these features before.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Security as a Core Priority</title>
+      <link>https://maik.io/en/notes/2024-08-06-security-as-a-core-priority/</link>
+      <pubDate>Tue, 06 Aug 2024 15:31:31 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2024-08-06-security-as-a-core-priority/</guid>
+      <description>&lt;p&gt;Given the numerous security issues Microsoft has faced, this at least points to an improvement in the situation. However, Kathleen Hogan will have to be held to these statements over the coming year.&lt;/p&gt;
+&lt;p&gt;Tom Warren writes in &amp;lsquo;&lt;a href=&#34;https://www.theverge.com/2024/8/5/24213774/microsoft-security-performance-reviews-employees-top-priority&#34; title=&#34;Every Microsoft employee is now being judged on their security work&#34; target=&#34;_blank&#34; &gt;Every Microsoft employee is now being judged on their security work&lt;/a&gt;&amp;rsquo; for theverge.com&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Kathleen Hogan, Microsoft’s chief people officer, has outlined what the company expects of employees in an internal memo obtained by The Verge. “Everyone at Microsoft will have security as a Core Priority,” says Hogan. “When faced with a tradeoff, the answer is clear and simple: security above all else.”&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Given the numerous security issues Microsoft has faced, this at least points to an improvement in the situation. However, Kathleen Hogan will have to be held to these statements over the coming year.</p>
+<p>Tom Warren writes in &lsquo;<a href="https://www.theverge.com/2024/8/5/24213774/microsoft-security-performance-reviews-employees-top-priority" title="Every Microsoft employee is now being judged on their security work" target="_blank" >Every Microsoft employee is now being judged on their security work</a>&rsquo; for theverge.com</p>
+<blockquote>
+<p>Kathleen Hogan, Microsoft’s chief people officer, has outlined what the company expects of employees in an internal memo obtained by The Verge. “Everyone at Microsoft will have security as a Core Priority,” says Hogan. “When faced with a tradeoff, the answer is clear and simple: security above all else.”</p>
+</blockquote>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>OFGB</title>
+      <link>https://maik.io/en/notes/2024-05-29-ofgb/</link>
+      <pubDate>Wed, 29 May 2024 20:33:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2024-05-29-ofgb/</guid>
+      <description>&lt;p&gt;For anyone using Windows 11, I&amp;rsquo;d like to recommend a useful tool.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://github.com/xM4ddy/OFGB&#34; title=&#34;GitHub - xM4ddy/OFGB: GUI Tool To Removes Ads From Various Places Around Windows 11&#34; target=&#34;_blank&#34; &gt;OFGB&lt;/a&gt;, an open-source tool, effectively removes ads from various parts of Windows 11.&lt;/p&gt;
+&lt;p&gt;Maddy Wilcox writes on &lt;a href=&#34;https://github.com/xM4ddy/OFGB&#34; title=&#34;GitHub - xM4ddy/OFGB: GUI Tool To Removes Ads From Various Places Around Windows 11&#34; target=&#34;_blank&#34; &gt;GitHub - xM4ddy/OFGB&lt;/a&gt;&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;On April 23, 2024, Microsoft released an update for Windows 11 that added ads all across the OS, including the File Explorer, Start Menu, and more. This tool changes certain keys in the Windows Registry to disable those ads. It&amp;rsquo;s written in C# and uses WPF.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>For anyone using Windows 11, I&rsquo;d like to recommend a useful tool.</p>
+<p><a href="https://github.com/xM4ddy/OFGB" title="GitHub - xM4ddy/OFGB: GUI Tool To Removes Ads From Various Places Around Windows 11" target="_blank" >OFGB</a>, an open-source tool, effectively removes ads from various parts of Windows 11.</p>
+<p>Maddy Wilcox writes on <a href="https://github.com/xM4ddy/OFGB" title="GitHub - xM4ddy/OFGB: GUI Tool To Removes Ads From Various Places Around Windows 11" target="_blank" >GitHub - xM4ddy/OFGB</a></p>
+<blockquote>
+<p>On April 23, 2024, Microsoft released an update for Windows 11 that added ads all across the OS, including the File Explorer, Start Menu, and more. This tool changes certain keys in the Windows Registry to disable those ads. It&rsquo;s written in C# and uses WPF.</p>
+</blockquote>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>no@thankyou.com</title>
+      <link>https://maik.io/en/notes/2024-02-25-no-at-thankyou-com/</link>
+      <pubDate>Sun, 25 Feb 2024 21:54:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2024-02-25-no-at-thankyou-com/</guid>
+      <description>&lt;p&gt;&lt;a href=&#34;https://cyberplace.social/@GossiTheDog/109960821891110896&#34; title=&#34;Kevin Beaumont - @GossiTheDog@cyberplace.social&#34; target=&#34;_blank&#34; &gt;Kevin Beaumont&lt;/a&gt; on Mastodon:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;lol, a way to bypass the Microsoft account requirement in Windows 11 - type username &lt;a href=&#34;mailto:no@thankyou.com&#34; &gt;no@thankyou.com&lt;/a&gt;, any password, and it bumps you to local account creation.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;The text was automatically translated from German into English. The German quotations were also translated in sense.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><a href="https://cyberplace.social/@GossiTheDog/109960821891110896" title="Kevin Beaumont - @GossiTheDog@cyberplace.social" target="_blank" >Kevin Beaumont</a> on Mastodon:</p>
+<blockquote>
+<p>lol, a way to bypass the Microsoft account requirement in Windows 11 - type username <a href="mailto:no@thankyou.com" >no@thankyou.com</a>, any password, and it bumps you to local account creation.</p>
+</blockquote>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Digitale Souveränität</title>
+      <link>https://maik.io/en/notes/2023-05-01-digitale-souveraenitaet/</link>
+      <pubDate>Sun, 30 Apr 2023 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2023-05-01-digitale-souveraenitaet/</guid>
+      <description>Was ist digitale Souveränität und was haben Verwaltungen und Open Source damit zu tun?</description>
+      <content:encoded>
+      <![CDATA[<p><img loading="lazy" src="https://images.unsplash.com/photo-1732037809399-2db97d5f6267?fm=jpg&amp;q=60&amp;w=2000&amp;&amp;ixlib=rb-4.1.0&amp;ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Digital screen displaying an article titled Digitale Souveränität"  title="The image shows a digital screen displaying an article titled Digitale Souveränität (Digital Sovereignty) in German. The screen includes a graphic of Germany connected by a network of nodes and an outline of topics in the table of contents below the title. The device is set on a wooden surface."  />
+</p>
+<p>Digital sovereignty. Two words that at first glance sound harmless, almost technocratic. But a closer look reveals they lie at the heart of a quiet power struggle. It’s about control. About independence. And ultimately about nothing less than the ability of a state and its citizens to act autonomously in a digital world.</p>
+<p>What does that mean in concrete terms? A sovereign actor decides for themselves which technologies to use, whom to trust, where their data is stored and who has access to it. A digitally sovereign state doesn’t run critical infrastructure on software from Silicon Valley, but on systems it understands, controls and can repair if necessary. No backdoors, no forced updates, no dependencies on multinationals whose main interest is hitting quarterly numbers.</p>
+<p>And this is where public administration comes in.</p>
+<p>Because there, in agencies, ministries, town halls and offices, millions of decisions are made every day, data are collected, stored and processed. They are the digital backbone of democracy. When administrations choose software, it’s not a purely technical decision; it’s a political one. Adopting Microsoft Office brings the U.S. into your institutions. Using cloud services from China hands over control. Deploying SAP, Oracle or Google doesn’t just cost license fees—it costs independence.</p>
+<p>It sounds harsh, but it’s the reality: Europe’s public institutions run on foreign operating systems, foreign software and foreign standards. Digital serfdom bought for the price of convenience.</p>
+<p>There are alternatives.</p>
+<p>Open Source is one of them. The idea behind it is as simple as it is revolutionary: software whose source code is open. Software anyone can inspect, modify and improve. Software maintained by communities, not shareholders. Open Source means transparency, adaptability, control. And yes: security too. Because many eyes see what many hands can fix.</p>
+<p>Open Source is no silver bullet. But it is a step toward independence. Many municipalities in Germany (Munich, Dortmund, Schleswig-Holstein) have recognized this and are experimenting with Linux desktops, LibreOffice, and open sector-specific applications. Some fail, others learn. It’s a stubborn path. But one that must be taken if Europe does not want to be digitally colonized in the 21st century.</p>
+<p>In the end, digital sovereignty is not a question of technology. It’s a question of political will. Those who make themselves dependent lose room to maneuver. Those who control their digital tools can shape the future. For a democracy that doesn’t rely on foreign servers but on its own strength.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>A computer in every pocket</title>
+      <link>https://maik.io/en/notes/2014-02-04-a-computer-in-every-pocket/</link>
+      <pubDate>Tue, 04 Feb 2014 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2014-02-04-a-computer-in-every-pocket/</guid>
+      <description>&lt;p&gt;&lt;a href=&#34;http://daringfireball.net/2014/02/microsoft_past_and_future&#34; target=&#34;_blank&#34; &gt;John Gruber für Daring Fireball:&lt;/a&gt;&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;What they missed was the next step from every desk and home: a computer in every pocket. It’s worse than that, though. They saw it coming, and they tried. Pocket PC, Windows CE, Windows Mobile — swings and misses at the next big thing. They weren’t even close, and worse, Steve Ballmer didn’t even seem to realize it. That’s what’s so damning about that video of him laughing at the original iPhone.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><a href="http://daringfireball.net/2014/02/microsoft_past_and_future" target="_blank" >John Gruber für Daring Fireball:</a></p>
+<blockquote>
+<p>What they missed was the next step from every desk and home: a computer in every pocket. It’s worse than that, though. They saw it coming, and they tried. Pocket PC, Windows CE, Windows Mobile — swings and misses at the next big thing. They weren’t even close, and worse, Steve Ballmer didn’t even seem to realize it. That’s what’s so damning about that video of him laughing at the original iPhone.</p>
+</blockquote>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>iCloud OS</title>
+      <link>https://maik.io/en/notes/2009-05-08-icloud-betriebssystem/</link>
+      <pubDate>Thu, 07 May 2009 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2009-05-08-icloud-betriebssystem/</guid>
+      <description>&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;https://file.maik.io/2009/2009-05-icloud1-550x344.jpg&#34; alt=&#34;Screenshot&#34;  /&gt;
+&lt;/p&gt;
+&lt;p&gt;For quite a while now there&amp;rsquo;s been the idea of being able to use your PC anytime, anywhere — whether you&amp;rsquo;re at a friend&amp;rsquo;s place or at work.&lt;/p&gt;
+&lt;p&gt;The solution is called cloud computing. The entire operating system runs in the browser. In the past I&amp;rsquo;ve already written about EyeOS.&lt;/p&gt;
+&lt;p&gt;You have to install EyeOS yourself and it offers relatively few features. Now there&amp;rsquo;s a provider that takes care of the installation for you and gives you online storage — and it&amp;rsquo;s all free.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><img loading="lazy" src="https://file.maik.io/2009/2009-05-icloud1-550x344.jpg" alt="Screenshot"  />
+</p>
+<p>For quite a while now there&rsquo;s been the idea of being able to use your PC anytime, anywhere — whether you&rsquo;re at a friend&rsquo;s place or at work.</p>
+<p>The solution is called cloud computing. The entire operating system runs in the browser. In the past I&rsquo;ve already written about EyeOS.</p>
+<p>You have to install EyeOS yourself and it offers relatively few features. Now there&rsquo;s a provider that takes care of the installation for you and gives you online storage — and it&rsquo;s all free.</p>
+<p>The provider and the operating system are called iCloud. The project is still in alpha, but it&rsquo;s intended to remain free. So far iCloud only works really well in Internet Explorer, but compatibility with other browsers is being worked on.</p>
+<p>iCloud comes with a nice sidebar and a Windows Vista–style look.<br>
+I&rsquo;m really curious to see how this develops. 😊</p>
+<p>You can find it at <a href="http://icloud.com/" target="_blank" >icloud.com</a>.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

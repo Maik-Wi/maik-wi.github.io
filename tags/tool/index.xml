@@ -1,0 +1,329 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>tool on maik.io</title>
+    <link>https://maik.io/tags/tool/</link>
+    <description>Recent content in tool on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Sun, 22 Nov 2026 20:46:04 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/tool/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Mole</title>
+      <link>https://maik.io/notes/2026-11-22-mole/</link>
+      <pubDate>Sun, 22 Nov 2026 20:46:04 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-11-22-mole/</guid>
+      <description>&lt;p&gt;»&lt;a href=&#34;https://github.com/tw93/Mole&#34; title=&#34;Mole&#34; target=&#34;_blank&#34; &gt;Mole&lt;/a&gt;« ist ein Open-Source-Kommandozeilenwerkzeug für macOS 12 oder neuer. Es entfernt unter anderem Caches, Protokolle und App-Reste, deinstalliert Anwendungen samt zugehöriger Dateien und zeigt Speicherbelegung in einer interaktiven Übersicht. Halte ich für die bessere Alternative zu Clean My Mac.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>»<a href="https://github.com/tw93/Mole" title="Mole" target="_blank" >Mole</a>« ist ein Open-Source-Kommandozeilenwerkzeug für macOS 12 oder neuer. Es entfernt unter anderem Caches, Protokolle und App-Reste, deinstalliert Anwendungen samt zugehöriger Dateien und zeigt Speicherbelegung in einer interaktiven Übersicht. Halte ich für die bessere Alternative zu Clean My Mac.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>PaperMe</title>
+      <link>https://maik.io/notes/2026-07-11-paperme/</link>
+      <pubDate>Sat, 11 Jul 2026 11:56:54 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-07-11-paperme/</guid>
+      <description>&lt;p&gt;Ich arbeite fast ausschließlich digital und verwalte auch meine Notizen am Computer. Wenn ich doch einmal Papier brauche, drucke ich mir die passenden Blätter einfach aus. Da ich liniertes oder kariertes Papier nur selten benötige, lohnt sich der Kauf von ganzen Blöcken für mich nicht.&lt;/p&gt;
+&lt;p&gt;Früher habe ich dafür einzelne PDF-Vorlagen genutzt. Heute verwende ich »&lt;a href=&#34;https://paperme.pixzens.com/de&#34; title=&#34;PaperMe&#34; target=&#34;_blank&#34; &gt;PaperMe&lt;/a&gt;«. Der Dienst bietet eine große Auswahl an gestaltbaren Papieren, ohne dass ich die Dateien selbst abspeichern muss. Eine klare Empfehlung von mir.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Ich arbeite fast ausschließlich digital und verwalte auch meine Notizen am Computer. Wenn ich doch einmal Papier brauche, drucke ich mir die passenden Blätter einfach aus. Da ich liniertes oder kariertes Papier nur selten benötige, lohnt sich der Kauf von ganzen Blöcken für mich nicht.</p>
+<p>Früher habe ich dafür einzelne PDF-Vorlagen genutzt. Heute verwende ich »<a href="https://paperme.pixzens.com/de" title="PaperMe" target="_blank" >PaperMe</a>«. Der Dienst bietet eine große Auswahl an gestaltbaren Papieren, ohne dass ich die Dateien selbst abspeichern muss. Eine klare Empfehlung von mir.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Datensouveränität</title>
+      <link>https://maik.io/notes/2025-07-29-datensouveraenitaet/</link>
+      <pubDate>Tue, 29 Jul 2025 20:54:38 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-07-29-datensouveraenitaet/</guid>
+      <description>&lt;p&gt;Sven Kummer schreibt in »&lt;a href=&#34;https://www.egovernment.de/digitale-souveraenitaet-in-der-kommunikation-a-5323455712ccd9cdd0e644348e1808c1/&#34; title=&#34;Digitale Souveränität in der Kommunikation&#34; target=&#34;_blank&#34; &gt;Digitale Souveränität in der Kommunikation&lt;/a&gt;« für egovernment.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Denn echte Datensouveränität entsteht nur dort, wo der Speicherort, der Datenfluss und die Zugriffskontrollen transparent und nachvollziehbar sind – und wo Datenschutz nicht als Pflicht, sondern als Grundhaltung verstanden wird.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Sven Kummer schreibt in »<a href="https://www.egovernment.de/digitale-souveraenitaet-in-der-kommunikation-a-5323455712ccd9cdd0e644348e1808c1/" title="Digitale Souveränität in der Kommunikation" target="_blank" >Digitale Souveränität in der Kommunikation</a>« für egovernment.de</p>
+<blockquote>
+<p>Denn echte Datensouveränität entsteht nur dort, wo der Speicherort, der Datenfluss und die Zugriffskontrollen transparent und nachvollziehbar sind – und wo Datenschutz nicht als Pflicht, sondern als Grundhaltung verstanden wird.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>statistisch am wahrscheinlichsten</title>
+      <link>https://maik.io/notes/2025-04-20-statistisch-am-wahrscheinlichsten/</link>
+      <pubDate>Sun, 20 Apr 2025 08:13:05 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-04-20-statistisch-am-wahrscheinlichsten/</guid>
+      <description>&lt;p&gt;Dieter Petereit schreibt in »&lt;a href=&#34;https://t3n.de/news/openai-o3-o4-mini-nachdenken-ki-smart-reasoning-1683718&#34; title=&#34;OpenAI o3 und o4-mini: Warum längeres Nachdenken die KI wirklich smart macht - t3n – digital pioneers&#34; target=&#34;_blank&#34; &gt;OpenAI o3 und o4-mini: Warum längeres Nachdenken die KI wirklich smart macht&lt;/a&gt;« für t3n.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Erstmals können diese Modelle agentenhaft agieren. Sie nutzen und kombinieren eigenständig alle verfügbaren Werkzeuge innerhalb von ChatGPT – von der Websuche über die Datenanalyse mit Python bis hin zur Bildanalyse und sogar Bilderzeugung. Sie entscheiden selbst, wann und wie sie diese Tools einsetzen, um komplexe, vielschichtige Probleme zu lösen. Dazu benötigen sie mehr Bedenkzeit.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Dieter Petereit schreibt in »<a href="https://t3n.de/news/openai-o3-o4-mini-nachdenken-ki-smart-reasoning-1683718" title="OpenAI o3 und o4-mini: Warum längeres Nachdenken die KI wirklich smart macht - t3n – digital pioneers" target="_blank" >OpenAI o3 und o4-mini: Warum längeres Nachdenken die KI wirklich smart macht</a>« für t3n.de</p>
+<blockquote>
+<p>Erstmals können diese Modelle agentenhaft agieren. Sie nutzen und kombinieren eigenständig alle verfügbaren Werkzeuge innerhalb von ChatGPT – von der Websuche über die Datenanalyse mit Python bis hin zur Bildanalyse und sogar Bilderzeugung. Sie entscheiden selbst, wann und wie sie diese Tools einsetzen, um komplexe, vielschichtige Probleme zu lösen. Dazu benötigen sie mehr Bedenkzeit.</p>
+</blockquote>
+<p>Ich habe das Gefühl, dass KI nicht wirklich schlauer wird. Sie wirkt nur so. In Wirklichkeit scheinen die Antworten immer ähnlicher zu werden.</p>
+<p>Warum denke ich das? Die aktuellen GPTs versuchen oft, deinen Prompt auf verschiedene Arten zu verstehen. Die „KI“ prüft, was du wahrscheinlich gemeint hast. Dabei orientiert sie sich daran, was viele andere in ähnlichen Fällen gemeint haben. Dieses Prinzip gilt auch für die Antwort. Du bekommst nicht unbedingt die beste Antwort, sondern die Antwort, die statistisch am wahrscheinlichsten passt.</p>
+<p>Das ist nicht automatisch schlecht. Es gibt Situationen, in denen genau das sinnvoll ist. Mir geht es nur darum, ein Bewusstsein dafür zu schaffen. Wer mit dem Tool arbeitet, sollte ungefähr wissen, wie es funktioniert.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>MacsyZones</title>
+      <link>https://maik.io/notes/2025-03-29-macsyzones/</link>
+      <pubDate>Sat, 29 Mar 2025 11:12:32 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-03-29-macsyzones/</guid>
+      <description>&lt;p&gt;Sollten die integrierten Funktionen für das Fenstermanagement von macOS nicht ausreichen, bietet &lt;a href=&#34;https://macsyzones.com/&#34; title=&#34;MacsyZones, FancyZones for macOS&#34; target=&#34;_blank&#34; &gt;MacsyZones&lt;/a&gt;, eine vielversprechende Alternative. Dieser Open-Source-Fenstermanager ermöglicht die Organisation von Fenstern ähnlich wie unter Windows, jedoch mit erweiterten Anpassungsmöglichkeiten. Der Quellcode ist &lt;a href=&#34;https://github.com/rohanrhu/MacsyZones&#34; target=&#34;_blank&#34; &gt;öffentlich zugänglich&lt;/a&gt;, und die Software kann erworben werden, um die Weiterentwicklung zu unterstützen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Sollten die integrierten Funktionen für das Fenstermanagement von macOS nicht ausreichen, bietet <a href="https://macsyzones.com/" title="MacsyZones, FancyZones for macOS" target="_blank" >MacsyZones</a>, eine vielversprechende Alternative. Dieser Open-Source-Fenstermanager ermöglicht die Organisation von Fenstern ähnlich wie unter Windows, jedoch mit erweiterten Anpassungsmöglichkeiten. Der Quellcode ist <a href="https://github.com/rohanrhu/MacsyZones" target="_blank" >öffentlich zugänglich</a>, und die Software kann erworben werden, um die Weiterentwicklung zu unterstützen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>PlexDBRepair</title>
+      <link>https://maik.io/notes/2025-03-22-plexdbrepair/</link>
+      <pubDate>Sat, 22 Mar 2025 18:59:27 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-03-22-plexdbrepair/</guid>
+      <description>&lt;p&gt;Seit mehreren Jahren wird Plex genutzt, zunächst auf einem Mac mini und seit einiger Zeit in einem Docker-Container betrieben. In regelmäßigen Abständen tritt ein Problem mit der Datenbank auf. Bisher war es notwendig, in Foren nach Lösungen zur Behebung einer korrupten Datenbank zu suchen. Kürzlich trat dieses Problem erneut auf, und jemand hat den Reparaturprozess durch ein automatisiertes Skript vereinfacht. Das Skript ist unter »&lt;a href=&#34;https://github.com/ChuckPa/PlexDBRepair&#34; title=&#34;ChuckPa/PlexDBRepair: Database repair utility for Plex Media Server databases&#34; target=&#34;_blank&#34; &gt;ChuckPa/PlexDBRepair&lt;/a&gt;« verfügbar. Der Ablauf ist unkompliziert: Das Repository klonen, &lt;code&gt;./DBRepair.sh&lt;/code&gt; ausführen, die Option &lt;code&gt;1&lt;/code&gt; wählen, um den Plex Media Server zu stoppen, und anschließend &lt;code&gt;2&lt;/code&gt; für die automatische Reparatur auswählen. Der Vorgang dauert nur wenige Minuten und erfordert keine weiteren Eingaben, außer am Ende die Option &lt;code&gt;7&lt;/code&gt; zu wählen, um den Plex Media Server neu zu starten.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Seit mehreren Jahren wird Plex genutzt, zunächst auf einem Mac mini und seit einiger Zeit in einem Docker-Container betrieben. In regelmäßigen Abständen tritt ein Problem mit der Datenbank auf. Bisher war es notwendig, in Foren nach Lösungen zur Behebung einer korrupten Datenbank zu suchen. Kürzlich trat dieses Problem erneut auf, und jemand hat den Reparaturprozess durch ein automatisiertes Skript vereinfacht. Das Skript ist unter »<a href="https://github.com/ChuckPa/PlexDBRepair" title="ChuckPa/PlexDBRepair: Database repair utility for Plex Media Server databases" target="_blank" >ChuckPa/PlexDBRepair</a>« verfügbar. Der Ablauf ist unkompliziert: Das Repository klonen, <code>./DBRepair.sh</code> ausführen, die Option <code>1</code> wählen, um den Plex Media Server zu stoppen, und anschließend <code>2</code> für die automatische Reparatur auswählen. Der Vorgang dauert nur wenige Minuten und erfordert keine weiteren Eingaben, außer am Ende die Option <code>7</code> zu wählen, um den Plex Media Server neu zu starten.</p>
+<p>Wunderbares Stück Software, das mir wieder eine Stunde gespart hat, die ich mit interessanteren Dingen verbinrgen konnte.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>NeoHtop</title>
+      <link>https://maik.io/notes/2025-03-15-neohtop/</link>
+      <pubDate>Sat, 15 Mar 2025 12:46:48 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-03-15-neohtop/</guid>
+      <description>&lt;p&gt;Kommandozeilenwerkzeuge wie &lt;code&gt;top&lt;/code&gt; und &lt;code&gt;htop&lt;/code&gt; ermöglichen die Überwachung von Systemressourcen wie CPU- und Speichernutzung. Als eigenständige hübsche grafische Benutzeroberfläche bietet »&lt;a href=&#34;https://abdenasser.github.io/neohtop/&#34; title=&#34;Monitor Your System With Style - A beautiful, lightning-fast cross-platform system monitor.&#34; target=&#34;_blank&#34; &gt;NeoHtop&lt;/a&gt;« eine ansprechende und informative Alternative, ähnlich den Funktionen von &lt;code&gt;htop&lt;/code&gt;.&lt;/p&gt;
+&lt;p&gt;NeoHtop ist &lt;a href=&#34;https://github.com/Abdenasser/neohtop&#34; title=&#34;Abdenasser/neohtop: 💪🏻 system monitoring on steroids&#34; target=&#34;_blank&#34; &gt;Open Source&lt;/a&gt; und kompatibel mit Unix-basierten Systemen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Kommandozeilenwerkzeuge wie <code>top</code> und <code>htop</code> ermöglichen die Überwachung von Systemressourcen wie CPU- und Speichernutzung. Als eigenständige hübsche grafische Benutzeroberfläche bietet »<a href="https://abdenasser.github.io/neohtop/" title="Monitor Your System With Style - A beautiful, lightning-fast cross-platform system monitor." target="_blank" >NeoHtop</a>« eine ansprechende und informative Alternative, ähnlich den Funktionen von <code>htop</code>.</p>
+<p>NeoHtop ist <a href="https://github.com/Abdenasser/neohtop" title="Abdenasser/neohtop: 💪🏻 system monitoring on steroids" target="_blank" >Open Source</a> und kompatibel mit Unix-basierten Systemen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>ghostty</title>
+      <link>https://maik.io/notes/2025-02-08-ghostty/</link>
+      <pubDate>Sat, 08 Feb 2025 11:50:43 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-02-08-ghostty/</guid>
+      <description>&lt;p&gt;Für alle, die gerne Tools wie &lt;code&gt;tmux&lt;/code&gt; verwenden, um ihr Terminalfenster aufzuteilen, könnte ein Blick auf den Terminalemulator »&lt;a href=&#34;https://ghostty.org&#34; target=&#34;_blank&#34; &gt;ghostty&lt;/a&gt;« interessant sein. Ghostty bietet nicht nur Tabs, sondern ermöglicht auch die Aufteilung von Fenstern direkt im Terminal.&lt;/p&gt;
+&lt;p&gt;Das ist jedoch nur eines von vielen  Features. Ghostty ist vollständig &lt;a href=&#34;https://github.com/ghostty-org/ghostty&#34; title=&#34;Releases · ghostty-org/ghostty&#34; target=&#34;_blank&#34; &gt;Open Source&lt;/a&gt; und plattformübergreifend verfügbar.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Für alle, die gerne Tools wie <code>tmux</code> verwenden, um ihr Terminalfenster aufzuteilen, könnte ein Blick auf den Terminalemulator »<a href="https://ghostty.org" target="_blank" >ghostty</a>« interessant sein. Ghostty bietet nicht nur Tabs, sondern ermöglicht auch die Aufteilung von Fenstern direkt im Terminal.</p>
+<p>Das ist jedoch nur eines von vielen  Features. Ghostty ist vollständig <a href="https://github.com/ghostty-org/ghostty" title="Releases · ghostty-org/ghostty" target="_blank" >Open Source</a> und plattformübergreifend verfügbar.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>10.000 vollständig KI-generierte Titel</title>
+      <link>https://maik.io/notes/2025-01-25-10000-vollstaendig-ki-generierte-titel/</link>
+      <pubDate>Sat, 25 Jan 2025 21:52:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-01-25-10000-vollstaendig-ki-generierte-titel/</guid>
+      <description>&lt;p&gt;Antonia Frank schreibt in »&lt;a href=&#34;https://tarnkappe.info/artikel/kuenstliche-intelligenz/ki-erkennungstool-von-deezer-identifiziert-10-000-ki-generierte-titel-pro-tag-308775.html&#34; title=&#34;KI-Erkennungstool von Deezer identifiziert 10.000 KI-generierte Titel pro Tag&#34; target=&#34;_blank&#34; &gt;KI-Erkennungstool von Deezer identifiziert 10.000 KI-generierte Titel pro Tag&lt;/a&gt;« für tarnkappe.info&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Deezer, der in Paris ansässige Musik-Streaming-Dienst, hat im vergangenen Jahr ein neues KI-Erkennungstool eingeführt. Damit ließ sich nach ca. einem Jahr Einsatz feststellen, dass täglich etwa 10.000 vollständig KI-generierte Titel auf seiner Plattform landen. Dies entspricht etwa 10 Prozent der täglich bereitgestellten Inhalte.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Antonia Frank schreibt in »<a href="https://tarnkappe.info/artikel/kuenstliche-intelligenz/ki-erkennungstool-von-deezer-identifiziert-10-000-ki-generierte-titel-pro-tag-308775.html" title="KI-Erkennungstool von Deezer identifiziert 10.000 KI-generierte Titel pro Tag" target="_blank" >KI-Erkennungstool von Deezer identifiziert 10.000 KI-generierte Titel pro Tag</a>« für tarnkappe.info</p>
+<blockquote>
+<p>Deezer, der in Paris ansässige Musik-Streaming-Dienst, hat im vergangenen Jahr ein neues KI-Erkennungstool eingeführt. Damit ließ sich nach ca. einem Jahr Einsatz feststellen, dass täglich etwa 10.000 vollständig KI-generierte Titel auf seiner Plattform landen. Dies entspricht etwa 10 Prozent der täglich bereitgestellten Inhalte.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>tldr pages</title>
+      <link>https://maik.io/notes/2025-01-25-tldr-pages/</link>
+      <pubDate>Sat, 25 Jan 2025 11:35:02 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-01-25-tldr-pages/</guid>
+      <description>&lt;p&gt;Für komplexe Kommandozeilentools sind klassische &lt;code&gt;man&lt;/code&gt;-Pages oft unverzichtbar, können aber unübersichtlich wirken, wenn es nur um eine schnelle Antwort geht. Hier setzt »&lt;a href=&#34;https://tldr.sh&#34; title=&#34;Simplified and community-driven man pages.&#34; target=&#34;_blank&#34; &gt;tldr pages&lt;/a&gt;« an: eine moderne Alternative, die die wichtigsten Befehle kompakt und verständlich darstellt. Die Inhalte werden von einer engagierten Community gepflegt und sind &lt;a href=&#34;https://github.com/tldr-pages/tldr&#34; target=&#34;_blank&#34; &gt;vollständig Open Source&lt;/a&gt;. Mit Optionen wie der &lt;a href=&#34;https://tldr.inbrowser.app/&#34; title=&#34;tldr InBrowser.App&#34; target=&#34;_blank&#34; &gt;Browser-App&lt;/a&gt; ist der Zugriff jederzeit einfach, schnell und offline möglich – ideal wenn man Browser und Terminal nebeneinander geöffnet haben möchte.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Für komplexe Kommandozeilentools sind klassische <code>man</code>-Pages oft unverzichtbar, können aber unübersichtlich wirken, wenn es nur um eine schnelle Antwort geht. Hier setzt »<a href="https://tldr.sh" title="Simplified and community-driven man pages." target="_blank" >tldr pages</a>« an: eine moderne Alternative, die die wichtigsten Befehle kompakt und verständlich darstellt. Die Inhalte werden von einer engagierten Community gepflegt und sind <a href="https://github.com/tldr-pages/tldr" target="_blank" >vollständig Open Source</a>. Mit Optionen wie der <a href="https://tldr.inbrowser.app/" title="tldr InBrowser.App" target="_blank" >Browser-App</a> ist der Zugriff jederzeit einfach, schnell und offline möglich – ideal wenn man Browser und Terminal nebeneinander geöffnet haben möchte.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Passfotogenerator.com</title>
+      <link>https://maik.io/notes/2025-01-18-passfotogenerator-com/</link>
+      <pubDate>Sat, 18 Jan 2025 11:29:59 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-01-18-passfotogenerator-com/</guid>
+      <description>&lt;p&gt;Ein Passfoto ist notwendig, jedoch der Gang zum Fotostudio nicht immer gewünscht. In diesem Fall bietet das Tool »&lt;a href=&#34;https://passfotogenerator.com/&#34; title=&#34;Passbild Generator für biometrische Passbilder - Passfotogenerator.com&#34; target=&#34;_blank&#34; &gt;Passbild Generator für biometrische Passbilder&lt;/a&gt;« eine bequeme Option. Es ermöglicht die schnelle Generierung einer Passfoto-Vorlage aus existierenden Fotos.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Ein Passfoto ist notwendig, jedoch der Gang zum Fotostudio nicht immer gewünscht. In diesem Fall bietet das Tool »<a href="https://passfotogenerator.com/" title="Passbild Generator für biometrische Passbilder - Passfotogenerator.com" target="_blank" >Passbild Generator für biometrische Passbilder</a>« eine bequeme Option. Es ermöglicht die schnelle Generierung einer Passfoto-Vorlage aus existierenden Fotos.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>markitdown</title>
+      <link>https://maik.io/notes/2024-12-14-markitdown-index/</link>
+      <pubDate>Sun, 15 Dec 2024 14:14:10 +0000</pubDate>
+      <guid>https://maik.io/notes/2024-12-14-markitdown-index/</guid>
+      <description>&lt;p&gt;Für alle, die es verpasst haben: Die Hölle hat offiziell Minusgrade erreicht – Microsoft hat tatsächlich ein Tool unter einer freien Lizenz veröffentlicht! Und nicht nur das, es ermöglicht den Export von Inhalten aus ihrem proprietären Format in die offene Syntax Markdown. Die in Python geschriebene Software heißt »&lt;a href=&#34;https://github.com/microsoft/markitdown&#34; title=&#34;markitdown&#34; target=&#34;_blank&#34; &gt;markitdown&lt;/a&gt;« und ist im &lt;a href=&#34;https://github.com/microsoft/&#34; target=&#34;_blank&#34; &gt;GitHub-Account von Microsoft&lt;/a&gt; zu finden. Das ist schon ein historischer Moment, wenn man bedenkt, wie sehr Microsoft in den letzten Jahrzehnten auf Open Source gepfiffen hat und alles daransetzte, Nutzer in ihrem goldenen Käfig (a.k.a. Login-Effekt) einzusperren. Na ja, vielleicht haben sie ja doch ein paar gute Vorsätze fürs nächste Jahr.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Für alle, die es verpasst haben: Die Hölle hat offiziell Minusgrade erreicht – Microsoft hat tatsächlich ein Tool unter einer freien Lizenz veröffentlicht! Und nicht nur das, es ermöglicht den Export von Inhalten aus ihrem proprietären Format in die offene Syntax Markdown. Die in Python geschriebene Software heißt »<a href="https://github.com/microsoft/markitdown" title="markitdown" target="_blank" >markitdown</a>« und ist im <a href="https://github.com/microsoft/" target="_blank" >GitHub-Account von Microsoft</a> zu finden. Das ist schon ein historischer Moment, wenn man bedenkt, wie sehr Microsoft in den letzten Jahrzehnten auf Open Source gepfiffen hat und alles daransetzte, Nutzer in ihrem goldenen Käfig (a.k.a. Login-Effekt) einzusperren. Na ja, vielleicht haben sie ja doch ein paar gute Vorsätze fürs nächste Jahr.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>OpenSnitch</title>
+      <link>https://maik.io/notes/2024-11-16-opensnitch/</link>
+      <pubDate>Sat, 16 Nov 2024 11:56:26 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-11-16-opensnitch/</guid>
+      <description>&lt;p&gt;&lt;a href=&#34;https://www.obdev.at/de/products/littlesnitch/index.html&#34; target=&#34;_blank&#34; &gt;Little Snitch&lt;/a&gt; ist eine seit Jahren bewährte Firewall-Lösung für macOS. Der Entwickler Simone Margaritelli ließ sich davon inspirieren und entwickelte mit »&lt;a href=&#34;https://github.com/evilsocket/opensnitch&#34; title=&#34;GitHub - evilsocket/opensnitch: OpenSnitch is a GNU/Linux interactive application firewall inspired by Little Snitch.&#34; target=&#34;_blank&#34; &gt;OpenSnitch&lt;/a&gt;« eine Open-Source-Variante für Linux-Systeme. Zwar ist sie optisch nicht ganz so ansprechend, aber ebenso funktional und nützlich.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><a href="https://www.obdev.at/de/products/littlesnitch/index.html" target="_blank" >Little Snitch</a> ist eine seit Jahren bewährte Firewall-Lösung für macOS. Der Entwickler Simone Margaritelli ließ sich davon inspirieren und entwickelte mit »<a href="https://github.com/evilsocket/opensnitch" title="GitHub - evilsocket/opensnitch: OpenSnitch is a GNU/Linux interactive application firewall inspired by Little Snitch." target="_blank" >OpenSnitch</a>« eine Open-Source-Variante für Linux-Systeme. Zwar ist sie optisch nicht ganz so ansprechend, aber ebenso funktional und nützlich.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>ifconfig.me</title>
+      <link>https://maik.io/notes/2024-11-09-ifconfig-me/</link>
+      <pubDate>Sat, 09 Nov 2024 11:26:09 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-11-09-ifconfig-me/</guid>
+      <description>&lt;p&gt;Wenn man häufig auf der Kommandozeile arbeitet, kann es nützlich sein, die aktuelle externe IP-Adresse seines Rechners zu kennen. Eine unkomplizierte und zuverlässige Lösung hierfür bietet der Webdienst »&lt;a href=&#34;http://ifconfig.me/&#34; title=&#34;What Is My IP Address? - ifconfig.me&#34; target=&#34;_blank&#34; &gt;ifconfig.me&lt;/a&gt;«. Mit dem einfachen Befehl &lt;code&gt;curl&lt;/code&gt; kann man schnell seine IP-Adresse ermitteln:&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;curl ifconfig.me
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Dieser Dienst erinnert ein wenig an &lt;a href=&#34;https://github.com/chubin/wttr.in&#34; target=&#34;_blank&#34; &gt;wttr.in&lt;/a&gt;, einen bekannten Dienst zur Wetterabfrage direkt auf der Kommandozeile. Auf der Website von ifconfig.me findet man zwar weitere Befehle, die ich persönlich jedoch als nebensächlich empfinde.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Wenn man häufig auf der Kommandozeile arbeitet, kann es nützlich sein, die aktuelle externe IP-Adresse seines Rechners zu kennen. Eine unkomplizierte und zuverlässige Lösung hierfür bietet der Webdienst »<a href="http://ifconfig.me/" title="What Is My IP Address? - ifconfig.me" target="_blank" >ifconfig.me</a>«. Mit dem einfachen Befehl <code>curl</code> kann man schnell seine IP-Adresse ermitteln:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">curl ifconfig.me
+</span></span></code></pre></div><p>Dieser Dienst erinnert ein wenig an <a href="https://github.com/chubin/wttr.in" target="_blank" >wttr.in</a>, einen bekannten Dienst zur Wetterabfrage direkt auf der Kommandozeile. Auf der Website von ifconfig.me findet man zwar weitere Befehle, die ich persönlich jedoch als nebensächlich empfinde.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Reminders MenuBar</title>
+      <link>https://maik.io/notes/2024-10-26-reminders-menubar/</link>
+      <pubDate>Sat, 26 Oct 2024 12:58:24 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-10-26-reminders-menubar/</guid>
+      <description>&lt;p&gt;Für alle, die macOS nutzen und gerne mit der Erinnerungen-App arbeiten, habe ich einen hilfreichen Tipp für eine praktische Open-Source-Anwendung:&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://github.com/DamascenoRafael/reminders-menubar&#34; target=&#34;_blank&#34; &gt;Reminders MenuBar&lt;/a&gt; ist eine einfache Menüleisten-App für macOS. Mit dieser Anwendung kannst du schnell und unkompliziert neue Erinnerungen hinzufügen oder bestehende abhaken. Entwickelt wurde sie mit SwiftUI, und sie nutzt die Apple Erinnerungen als Quelle.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Für alle, die macOS nutzen und gerne mit der Erinnerungen-App arbeiten, habe ich einen hilfreichen Tipp für eine praktische Open-Source-Anwendung:</p>
+<p><a href="https://github.com/DamascenoRafael/reminders-menubar" target="_blank" >Reminders MenuBar</a> ist eine einfache Menüleisten-App für macOS. Mit dieser Anwendung kannst du schnell und unkompliziert neue Erinnerungen hinzufügen oder bestehende abhaken. Entwickelt wurde sie mit SwiftUI, und sie nutzt die Apple Erinnerungen als Quelle.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Auto Squash in GitHub Respository</title>
+      <link>https://maik.io/notes/2024-10-25-auto-squash-in-github-respository/</link>
+      <pubDate>Fri, 25 Oct 2024 16:19:35 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-10-25-auto-squash-in-github-respository/</guid>
+      <description>&lt;p&gt;Das Blog wird mit dem CMS Hugo betrieben und die Inhalte versioniert auf GitHub abgelegt. Gelegentlich werden auf GitHub auch Dateien abgelegt, die im Blog verlinkt werden sollen. Diese Dateien befinden sich in einem anderen &lt;a href=&#34;https://github.com/Maik-Wi/maik-wi.github.io&#34; target=&#34;_blank&#34; &gt;öffentlichen Repository&lt;/a&gt;, für das eine Versionierung nicht erforderlich ist.&lt;/p&gt;
+&lt;p&gt;Um die Anzahl der Commits zu reduzieren, wurde eine Automatisierung mittels &lt;code&gt;Squash Commits&lt;/code&gt; implementiert. Dies geschieht durch den Einsatz von GitHub Actions, wodurch alle Änderungen auf einen einzigen Commit zusammengeführt werden. Im Folgenden wird der Prozess beschrieben.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Das Blog wird mit dem CMS Hugo betrieben und die Inhalte versioniert auf GitHub abgelegt. Gelegentlich werden auf GitHub auch Dateien abgelegt, die im Blog verlinkt werden sollen. Diese Dateien befinden sich in einem anderen <a href="https://github.com/Maik-Wi/maik-wi.github.io" target="_blank" >öffentlichen Repository</a>, für das eine Versionierung nicht erforderlich ist.</p>
+<p>Um die Anzahl der Commits zu reduzieren, wurde eine Automatisierung mittels <code>Squash Commits</code> implementiert. Dies geschieht durch den Einsatz von GitHub Actions, wodurch alle Änderungen auf einen einzigen Commit zusammengeführt werden. Im Folgenden wird der Prozess beschrieben.</p>
+<p>Zunächst ist der Zugriff auf die Repository-Einstellungen erforderlich. Unter dem Abschnitt „Actions&quot; findet sich die Option „Actions Permissions&quot;, mit der die Erlaubnis zur Verwendung von Actions von Drittanbietern oder aus dem GitHub Marketplace festgelegt werden kann. Diese Einstellung kann allerdings durch Organisationsrichtlinien oder Sicherheitsvorgaben eingeschränkt sein, um mögliche Sicherheitsrisiken zu minimieren.</p>
+<p>Nach erfolgreicher Konfiguration lässt sich die Funktionalität überprüfen, indem die GitHub Action getestet und in das eigene Repository integriert wird.</p>
+<p>Nachfolgend ist der Code für die GitHub Action aufgeführt.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-yaml" data-lang="yaml"><span class="line"><span class="cl"><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l">Squash Commits</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="nt">on</span><span class="p">:</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">  </span><span class="nt">push</span><span class="p">:</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">    </span><span class="nt">branches</span><span class="p">:</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">      </span>- <span class="l">main</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="nt">jobs</span><span class="p">:</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">  </span><span class="nt">squash_commits</span><span class="p">:</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">    </span><span class="nt">runs-on</span><span class="p">:</span><span class="w"> </span><span class="l">ubuntu-latest</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">    </span><span class="nt">steps</span><span class="p">:</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">      </span>- <span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l">Checkout Repository</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">        </span><span class="nt">uses</span><span class="p">:</span><span class="w"> </span><span class="l">actions/checkout@v2</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">      </span>- <span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l">Configure Git</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">        </span><span class="nt">run</span><span class="p">:</span><span class="w"> </span><span class="p">|</span><span class="sd">
+</span></span></span><span class="line"><span class="cl"><span class="sd">          git config --global user.email &#34;your-email@example.com&#34;
+</span></span></span><span class="line"><span class="cl"><span class="sd">          git config --global user.name &#34;Your Name&#34;</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">      </span>- <span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l">Squash all commits</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">        </span><span class="nt">run</span><span class="p">:</span><span class="w"> </span><span class="p">|</span><span class="sd">
+</span></span></span><span class="line"><span class="cl"><span class="sd">          git reset --soft $(git commit-tree HEAD^{tree} -m &#34;Single commit&#34;)
+</span></span></span><span class="line"><span class="cl"><span class="sd">          git commit --amend -m &#34;Squashed commit&#34;</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">      </span>- <span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l">Push changes</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">        </span><span class="nt">run</span><span class="p">:</span><span class="w"> </span><span class="p">|</span><span class="sd">
+</span></span></span><span class="line"><span class="cl"><span class="sd">          git push --force</span><span class="w">
+</span></span></span></code></pre></div>]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Phanpy</title>
+      <link>https://maik.io/notes/2024-10-12-phanpy/</link>
+      <pubDate>Sat, 12 Oct 2024 10:42:38 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-10-12-phanpy/</guid>
+      <description>&lt;p&gt;Es erscheint fast unglaublich, aber »&lt;a href=&#34;https://phanpy.social/&#34; title=&#34;Phanpy&#34; target=&#34;_blank&#34; &gt;Phanpy&lt;/a&gt;« wurde hier bisher noch nicht erwähnt. Es handelt sich um einen Mastodon-Client, der vollständig im Browser läuft und keine Installation erfordert.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://github.com/cheeaun/phanpy&#34; target=&#34;_blank&#34; &gt;Phanpy ist nicht nur Open Source&lt;/a&gt;, sondern wird auch sehr aktiv entwickelt – und das schon seit gut zwei Jahren.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Es erscheint fast unglaublich, aber »<a href="https://phanpy.social/" title="Phanpy" target="_blank" >Phanpy</a>« wurde hier bisher noch nicht erwähnt. Es handelt sich um einen Mastodon-Client, der vollständig im Browser läuft und keine Installation erfordert.</p>
+<p><a href="https://github.com/cheeaun/phanpy" target="_blank" >Phanpy ist nicht nur Open Source</a>, sondern wird auch sehr aktiv entwickelt – und das schon seit gut zwei Jahren.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>cobalt</title>
+      <link>https://maik.io/notes/2024-10-05-cobalt/</link>
+      <pubDate>Sat, 05 Oct 2024 09:10:31 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-10-05-cobalt/</guid>
+      <description>&lt;p&gt;Für das Herunterladen von Videos über den Webbrowser gibt es eine interessante Tool-Empfehlung: »&lt;a href=&#34;https://cobalt.tools/&#34; title=&#34;cobalt&#34; target=&#34;_blank&#34; &gt;cobalt&lt;/a&gt;«. Dieses Tool beschreibt sich selbst wie folgt:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;cobalt is your go-to place for downloads from social and media platforms. zero ads, trackers, or other creepy bullshit. simply paste a share link and you&amp;rsquo;re ready to rock!&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;&lt;a href=&#34;https://github.com/imputnet/cobalt&#34; target=&#34;_blank&#34; &gt;Cobalt ist Open Source&lt;/a&gt; und kann auch selbst gehostet werden. Es basiert nicht auf YouTube-dl, sondern verfolgt einen eigenen Ansatz.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Für das Herunterladen von Videos über den Webbrowser gibt es eine interessante Tool-Empfehlung: »<a href="https://cobalt.tools/" title="cobalt" target="_blank" >cobalt</a>«. Dieses Tool beschreibt sich selbst wie folgt:</p>
+<blockquote>
+<p>cobalt is your go-to place for downloads from social and media platforms. zero ads, trackers, or other creepy bullshit. simply paste a share link and you&rsquo;re ready to rock!</p>
+</blockquote>
+<p><a href="https://github.com/imputnet/cobalt" target="_blank" >Cobalt ist Open Source</a> und kann auch selbst gehostet werden. Es basiert nicht auf YouTube-dl, sondern verfolgt einen eigenen Ansatz.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Krabby-gotchi</title>
+      <link>https://maik.io/notes/2024-09-28-krabby-gotchi/</link>
+      <pubDate>Sat, 28 Sep 2024 11:30:58 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-09-28-krabby-gotchi/</guid>
+      <description>&lt;p&gt;Durch Zufall bin ich auf das Projekt »&lt;a href=&#34;https://github.com/DrCheeseFace/Krabby-gotchi&#34; title=&#34;GitHub - DrCheeseFace/Krabby-gotchi: Krab tamagotchi&#34; target=&#34;_blank&#34; &gt;Krabby-gotchi&lt;/a&gt;« von &lt;a href=&#34;https://github.com/DrCheeseFace&#34; title=&#34;GitHub - DrCheeseFace&#34; target=&#34;_blank&#34; &gt;DrCheeseFace&lt;/a&gt; gestoßen. Dabei handelt es sich um ein unterhaltsames Commandline-Tool, das mit einer Krabbe als virtuellem Begleiter auf spielerische Weise beim Erlernen der Programmiersprache Rust unterstützen soll.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Durch Zufall bin ich auf das Projekt »<a href="https://github.com/DrCheeseFace/Krabby-gotchi" title="GitHub - DrCheeseFace/Krabby-gotchi: Krab tamagotchi" target="_blank" >Krabby-gotchi</a>« von <a href="https://github.com/DrCheeseFace" title="GitHub - DrCheeseFace" target="_blank" >DrCheeseFace</a> gestoßen. Dabei handelt es sich um ein unterhaltsames Commandline-Tool, das mit einer Krabbe als virtuellem Begleiter auf spielerische Weise beim Erlernen der Programmiersprache Rust unterstützen soll.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>monolith</title>
+      <link>https://maik.io/notes/2024-09-21-monolith/</link>
+      <pubDate>Sat, 21 Sep 2024 11:03:32 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-09-21-monolith/</guid>
+      <description>&lt;p&gt;Das Command-Line-Tool »&lt;a href=&#34;https://github.com/Y2Z/monolith&#34; title=&#34;GitHub - Y2Z/monolith: CLI tool for saving complete web pages as a single HTML file vom &#34; target=&#34;_blank&#34; &gt;monolith&lt;/a&gt;« von &lt;a href=&#34;https://github.com/Y2Z/&#34; target=&#34;_blank&#34; &gt;Y2Z&lt;/a&gt; ermöglicht es, URLs als vollständige HTML-Seiten zu speichern. Dies ist besonders nützlich, wenn man Webseiten archivieren möchte. Im Gegensatz zu vielen anderen Tools, die oft nicht den gesamten vom Browser geladenen Inhalt speichern und stattdessen Inhalte beim Öffnen der Datei nachladen, speichert Monolith den gesamten Inhalt direkt. Dadurch ist dieses Tool deutlich effizienter.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Das Command-Line-Tool »<a href="https://github.com/Y2Z/monolith" title="GitHub - Y2Z/monolith: CLI tool for saving complete web pages as a single HTML file vom " target="_blank" >monolith</a>« von <a href="https://github.com/Y2Z/" target="_blank" >Y2Z</a> ermöglicht es, URLs als vollständige HTML-Seiten zu speichern. Dies ist besonders nützlich, wenn man Webseiten archivieren möchte. Im Gegensatz zu vielen anderen Tools, die oft nicht den gesamten vom Browser geladenen Inhalt speichern und stattdessen Inhalte beim Öffnen der Datei nachladen, speichert Monolith den gesamten Inhalt direkt. Dadurch ist dieses Tool deutlich effizienter.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

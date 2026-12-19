@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>computing on maik.io</title>
+    <link>https://maik.io/en/tags/computing/</link>
+    <description>Recent content in computing on maik.io</description>
+    <generator>maik.io</generator>
+    <language>en</language>
+    <lastBuildDate>Mon, 29 Apr 2024 18:33:00 +0000</lastBuildDate>
+    <atom:link href="https://maik.io/en/tags/computing/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>No longer</title>
+      <link>https://maik.io/en/notes/2024-04-29-no-longer/</link>
+      <pubDate>Mon, 29 Apr 2024 18:33:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2024-04-29-no-longer/</guid>
+      <description>&lt;p&gt;There were significant changes in RHEL 8.10 and 9.4. Drivers for legacy hardware are being disabled in the kernel. That&amp;rsquo;s not immediately a problem for you. But Red Hat has implemented a change that prevents them from being re-enabled later.&lt;/p&gt;
+&lt;p&gt;ELRepo writes in »&lt;a href=&#34;https://elrepoproject.blogspot.com/2024/04/some-elrepo-kmod-packages-will-no.html&#34; title=&#34;Some elrepo kmod packages will no longer be available for RHEL 8.10 and 9.4&#34; target=&#34;_blank&#34; &gt;Some elrepo kmod packages will no longer be available for RHEL 8.10 and 9.4&lt;/a&gt;« on elrepoproject.blogspot.com&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>There were significant changes in RHEL 8.10 and 9.4. Drivers for legacy hardware are being disabled in the kernel. That&rsquo;s not immediately a problem for you. But Red Hat has implemented a change that prevents them from being re-enabled later.</p>
+<p>ELRepo writes in »<a href="https://elrepoproject.blogspot.com/2024/04/some-elrepo-kmod-packages-will-no.html" title="Some elrepo kmod packages will no longer be available for RHEL 8.10 and 9.4" target="_blank" >Some elrepo kmod packages will no longer be available for RHEL 8.10 and 9.4</a>« on elrepoproject.blogspot.com</p>
+<blockquote>
+<p>The way that Red Hat have implemented these changes in the 8.10 and 9.4 releases means that the ELRepo Project will no longer be able to re-enable device IDs in our kmod packages for devices that have been disabled in the RHEL kernel.</p>
+</blockquote>
+<p>This announcement raises concerns. Thanks to the diversity of Linux distributions, we can keep working hardware in use longer instead of prematurely discarding it. This protects the environment and provides access to affordable hardware. Moreover, Red Hat may be violating one of the four open-source freedoms<sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup>. The freedom to use software must not be artificially restricted.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+<div class="footnotes" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn:1">
+<p>Definition of the <a href="https://fsfe.org/freesoftware/freesoftware.de.html" target="_blank" >vier Freiheiten</a> by the FSFE.&#160;<a href="#fnref:1" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+</ol>
+</div>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Have a problem</title>
+      <link>https://maik.io/en/notes/2022-08-22-have-a-problem/</link>
+      <pubDate>Tue, 22 Aug 2023 07:47:37 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2022-08-22-have-a-problem/</guid>
+      <description>&lt;p&gt;Jason Koebler in »&lt;a href=&#34;https://www.404media.co/airpods-max/&#34; title=&#34;Condensation Death&amp;#39; Is Breaking $550 AirPods Max and Driving Users Nuts&#34; target=&#34;_blank&#34; &gt;Condensation Death Is Breaking $550 AirPods Max and Driving Users Nuts&lt;/a&gt;« for 404media.co:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Apple’s $550 flagship headphones have a problem: They can malfunction, or suddenly stop working entirely, because of users’ sweat, or because of the condensation that can build up when people exercise in them or wear them for long periods of time.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;I&amp;rsquo;ve now had to buy new ear cushions for the AirPods because they&amp;rsquo;ve started to smell of sweat. I still hope the AirPods Max will last a long time.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Jason Koebler in »<a href="https://www.404media.co/airpods-max/" title="Condensation Death&#39; Is Breaking $550 AirPods Max and Driving Users Nuts" target="_blank" >Condensation Death Is Breaking $550 AirPods Max and Driving Users Nuts</a>« for 404media.co:</p>
+<blockquote>
+<p>Apple’s $550 flagship headphones have a problem: They can malfunction, or suddenly stop working entirely, because of users’ sweat, or because of the condensation that can build up when people exercise in them or wear them for long periods of time.</p>
+</blockquote>
+<p>I&rsquo;ve now had to buy new ear cushions for the AirPods because they&rsquo;ve started to smell of sweat. I still hope the AirPods Max will last a long time.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Ghost Minitaur</title>
+      <link>https://maik.io/en/notes/2017-10-19-ghost-minitaur/</link>
+      <pubDate>Thu, 19 Oct 2017 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2017-10-19-ghost-minitaur/</guid>
+      <description>&lt;h3 id=&#34;ghost-minitaur&#34;&gt;&lt;a href=&#34;https://www.youtube.com/watch?v=hM1Gd3wbA_U&#34; title=&#34;Unassuming mobile robot&#34; target=&#34;_blank&#34; &gt;Ghost Minitaur&lt;/a&gt;&lt;/h3&gt;
+&lt;blockquote&gt;
+&lt;p&gt;‘Ghost Minitaur’ is a 4-legged robot that can traverse tough terrain, jump, climb stairs, open doors, and even climb fences. The company hopes it could be used as a platform for “developing commercial unmanned ground vehicles (UGVs), advanced gait and locomotion research, and machine learning and training applications.”&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;It&amp;rsquo;s crazy how far robotics has come, and the thing is apparently powered by a Raspberry Pi &lt;em&gt;(see 0:45)&lt;/em&gt;.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<h3 id="ghost-minitaur"><a href="https://www.youtube.com/watch?v=hM1Gd3wbA_U" title="Unassuming mobile robot" target="_blank" >Ghost Minitaur</a></h3>
+<blockquote>
+<p>‘Ghost Minitaur’ is a 4-legged robot that can traverse tough terrain, jump, climb stairs, open doors, and even climb fences. The company hopes it could be used as a platform for “developing commercial unmanned ground vehicles (UGVs), advanced gait and locomotion research, and machine learning and training applications.”</p>
+</blockquote>
+<p>It&rsquo;s crazy how far robotics has come, and the thing is apparently powered by a Raspberry Pi <em>(see 0:45)</em>.</p>
+<p>Source: <a href="https://twitter.com/mashable/status/921390306611773442" target="_blank" >@mashable</a></p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>have a headphone jack</title>
+      <link>https://maik.io/en/notes/2017-09-06-have-a-headphone-jack/</link>
+      <pubDate>Wed, 06 Sep 2017 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2017-09-06-have-a-headphone-jack/</guid>
+      <description>&lt;p&gt;The iPhone 7 is the first iPhone without a headphone jack. In the first few months, there was a lot of complaining and joking in the media and on social networks. Now there is a huge selection of wireless headphones, so the lack of connectivity should no longer be a problem.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://strangeparts.com&#34; target=&#34;_blank&#34; &gt;Scotty Allen&lt;/a&gt;, an American engineer, has managed to bring back the jack.&lt;/p&gt;
+&lt;p&gt;He documented the development in the following video. I really enjoyed watching him do it.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>The iPhone 7 is the first iPhone without a headphone jack. In the first few months, there was a lot of complaining and joking in the media and on social networks. Now there is a huge selection of wireless headphones, so the lack of connectivity should no longer be a problem.</p>
+<p><a href="https://strangeparts.com" target="_blank" >Scotty Allen</a>, an American engineer, has managed to bring back the jack.</p>
+<p>He documented the development in the following video. I really enjoyed watching him do it.</p>
+<h3 id="youtubecomembedutf"><a href="https://www.youtube.com/embed/utfbE3_uAMA?controls=0&amp;showinfo=0" target="_blank" >youtube.com/embed/utf…</a></h3>
+<p>Source: <a href="https://motherboard.vice.com/en_us/article/j557j3/a-diy-hero-added-a-working-headphone-jack-to-an-iphone-7-plus" target="_blank" >Motherboard</a></p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Black MacBook Air</title>
+      <link>https://maik.io/en/notes/2014-02-18-black-macbook-air/</link>
+      <pubDate>Tue, 18 Feb 2014 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2014-02-18-black-macbook-air/</guid>
+      <description>&lt;h3 id=&#34;i-want-a-new-black-macbook-&#34;&gt;&lt;a href=&#34;http://www.tuaw.com/2014/02/18/i-want-a-new-black-macbook/&#34; target=&#34;_blank&#34; &gt;I want a new black MacBook →&lt;/a&gt;&lt;/h3&gt;
+&lt;blockquote&gt;
+&lt;p&gt;We already know Apple is fine with giving its smartphone the anodized color treatment, so why not the MacBook? In fact, I&amp;rsquo;d be happy if Apple even just offered a single additional color option for the most portable of the MacBook family, the MacBook Air. I want a black MacBook Air.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;I&amp;rsquo;d also like a black MacBook Air. I&amp;rsquo;ve always thought the black plastic MacBooks looked nicer than the more popular white ones.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<h3 id="i-want-a-new-black-macbook-"><a href="http://www.tuaw.com/2014/02/18/i-want-a-new-black-macbook/" target="_blank" >I want a new black MacBook →</a></h3>
+<blockquote>
+<p>We already know Apple is fine with giving its smartphone the anodized color treatment, so why not the MacBook? In fact, I&rsquo;d be happy if Apple even just offered a single additional color option for the most portable of the MacBook family, the MacBook Air. I want a black MacBook Air.</p>
+</blockquote>
+<p>I&rsquo;d also like a black MacBook Air. I&rsquo;ve always thought the black plastic MacBooks looked nicer than the more popular white ones.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>A computer in every pocket</title>
+      <link>https://maik.io/en/notes/2014-02-04-a-computer-in-every-pocket/</link>
+      <pubDate>Tue, 04 Feb 2014 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2014-02-04-a-computer-in-every-pocket/</guid>
+      <description>&lt;p&gt;&lt;a href=&#34;http://daringfireball.net/2014/02/microsoft_past_and_future&#34; target=&#34;_blank&#34; &gt;John Gruber für Daring Fireball:&lt;/a&gt;&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;What they missed was the next step from every desk and home: a computer in every pocket. It’s worse than that, though. They saw it coming, and they tried. Pocket PC, Windows CE, Windows Mobile — swings and misses at the next big thing. They weren’t even close, and worse, Steve Ballmer didn’t even seem to realize it. That’s what’s so damning about that video of him laughing at the original iPhone.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><a href="http://daringfireball.net/2014/02/microsoft_past_and_future" target="_blank" >John Gruber für Daring Fireball:</a></p>
+<blockquote>
+<p>What they missed was the next step from every desk and home: a computer in every pocket. It’s worse than that, though. They saw it coming, and they tried. Pocket PC, Windows CE, Windows Mobile — swings and misses at the next big thing. They weren’t even close, and worse, Steve Ballmer didn’t even seem to realize it. That’s what’s so damning about that video of him laughing at the original iPhone.</p>
+</blockquote>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Eye of the tiger on printer</title>
+      <link>https://maik.io/en/notes/2012-12-29-eye-of-the-tiger-on-printer/</link>
+      <pubDate>Sat, 29 Dec 2012 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2012-12-29-eye-of-the-tiger-on-printer/</guid>
+      <description>&lt;p&gt;&lt;em&gt;Eye of the Tiger&lt;/em&gt; played on a &lt;a href=&#34;https://vimeo.com/58200103&#34; target=&#34;_blank&#34; &gt;modifizierten&lt;/a&gt; &lt;a href=&#34;https://de.m.wikipedia.org/wiki/Matrixdrucker&#34; target=&#34;_blank&#34; &gt;Matrixdrucker&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Brilliant hack.&lt;/p&gt;
+&lt;p&gt;The text was automatically translated from German into English. The German quotations were also translated in sense.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><em>Eye of the Tiger</em> played on a <a href="https://vimeo.com/58200103" target="_blank" >modifizierten</a> <a href="https://de.m.wikipedia.org/wiki/Matrixdrucker" target="_blank" >Matrixdrucker</a>.</p>
+<p>Brilliant hack.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

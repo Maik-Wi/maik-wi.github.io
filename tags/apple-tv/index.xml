@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>apple tv on maik.io</title>
+    <link>https://maik.io/tags/apple-tv/</link>
+    <description>Recent content in apple tv on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Wed, 12 Feb 2014 23:00:00 +0000</lastBuildDate>
+    <atom:link href="https://maik.io/tags/apple-tv/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Eigene Apps auf dem Apple TV</title>
+      <link>https://maik.io/notes/2014-02-12-eigene-apps-auf-dem-apple-tv/</link>
+      <pubDate>Wed, 12 Feb 2014 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2014-02-12-eigene-apps-auf-dem-apple-tv/</guid>
+      <description>&lt;h3 id=&#34;david-schuetz-für-intrepidusgroupcom&#34;&gt;&lt;a href=&#34;https://intrepidusgroup.com/insight/2014/02/atv-cert-pinning/&#34; target=&#34;_blank&#34; &gt;David Schuetz für intrepidusgroup.com&lt;/a&gt;&lt;/h3&gt;
+&lt;blockquote&gt;
+&lt;p&gt;If your ATV is on 6.x, and it doesn’t already have the Add Site profile loaded, then you can’t add it, unless you get a profile signed by Apple. And since the Apple TV program isn’t open to the public, you can’t get that profile. So, we’re pretty much stuck.Great for Security. Lousy for DIY Apple TV hackers. Right? Well, there is one workaround: If your ATV is on 5.2 or 5.3, you can still add the profile (you just won’t see the button), and then upgrade to 6.0, and, boom!, the Add Site application is available, and fully functional.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<h3 id="david-schuetz-für-intrepidusgroupcom"><a href="https://intrepidusgroup.com/insight/2014/02/atv-cert-pinning/" target="_blank" >David Schuetz für intrepidusgroup.com</a></h3>
+<blockquote>
+<p>If your ATV is on 6.x, and it doesn’t already have the Add Site profile loaded, then you can’t add it, unless you get a profile signed by Apple. And since the Apple TV program isn’t open to the public, you can’t get that profile. So, we’re pretty much stuck.Great for Security. Lousy for DIY Apple TV hackers. Right? Well, there is one workaround: If your ATV is on 5.2 or 5.3, you can still add the profile (you just won’t see the button), and then upgrade to 6.0, and, boom!, the Add Site application is available, and fully functional.</p>
+</blockquote>
+<p>Abgesehen davon, dass ich denke, dass Apple ohnehin bald einen App Store für den Apple TV veröffentlichen wird, ist das eine sehr erfreuliche Nachricht.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

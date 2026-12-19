@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>self-hosting on maik.io</title>
+    <link>https://maik.io/tags/self-hosting/</link>
+    <description>Recent content in self-hosting on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Fri, 28 Mar 2025 08:24:31 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/self-hosting/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Fragile Lösungen</title>
+      <link>https://maik.io/notes/2025-03-28-fragile-loesungen/</link>
+      <pubDate>Fri, 28 Mar 2025 08:24:31 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-03-28-fragile-loesungen/</guid>
+      <description>&lt;p&gt;Eine Frage zum Wochenende, die zum nachdenken anregt.&lt;/p&gt;
+&lt;p&gt;Martin Thielecke schreibt in »&lt;a href=&#34;https://mthie.com/kuenstliche-fragilitaet.html&#34; title=&#34;Künstliche Fragilität&#34; target=&#34;_blank&#34; &gt;Künstliche Fragilität&lt;/a&gt;«&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Warum also halsen wir uns ständig neue fragile Lösungen auf?&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Eine Frage zum Wochenende, die zum nachdenken anregt.</p>
+<p>Martin Thielecke schreibt in »<a href="https://mthie.com/kuenstliche-fragilitaet.html" title="Künstliche Fragilität" target="_blank" >Künstliche Fragilität</a>«</p>
+<blockquote>
+<p>Warum also halsen wir uns ständig neue fragile Lösungen auf?</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>FreshRSS on fly.io</title>
+      <link>https://maik.io/notes/2023-05-07-freshrss-on-fly-io/</link>
+      <pubDate>Sun, 07 May 2023 14:52:06 +0200</pubDate>
+      <guid>https://maik.io/notes/2023-05-07-freshrss-on-fly-io/</guid>
+      <description>A free Open-Source-Feed-Reader</description>
+      <content:encoded>
+      <![CDATA[<p>In der Vergangenheit habe ich meine FreshRSS per Docker auf meinem Unraid-Server laufen lassen. Das wollte ich gerne ändern.</p>
+<p>Sathyajith Bhat beschreibt in seinem Blogpost »<em><a href="https://sathyasays.com/2022/09/05/self-hosting-freshrss-fly-io-free/" title="Self-hosting FreshRSS on Fly.io in under 10 minutes" target="_blank" >Self-hosting FreshRSS (for free) on Fly.io in under 10 minutes</a></em> « wie man <a href="https://freshrss.org" target="_blank" >FreshRSS</a> kostenfrei auf der Entwicklungsplattform <a href="https://fly.io" target="_blank" >fly.io</a> installiert. Auch im kostenfreien Tarif kann man eine eigene Domain aufschalten und sich ein SSL-Zertifikat generieren lassen. Grandios!</p>
+<p>Mein FressRSS läuft seit einigen Wochen problemlos. Ausschließlich beim Import meiner weit über 1000 abonnierten Seiten bin ich an die Grenzen des kostenfreien Tarifs gekommen. Wenn man den Import allerdings wiederholt, bekommt man auch alle Feeds importiert.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

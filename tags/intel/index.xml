@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>intel on maik.io</title>
+    <link>https://maik.io/tags/intel/</link>
+    <description>Recent content in intel on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Wed, 23 Jul 2025 10:03:10 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/intel/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Intel sein Open-Source-Engagement verringert</title>
+      <link>https://maik.io/notes/2025-07-23-intel-sein-open-source-engagement-verringert/</link>
+      <pubDate>Wed, 23 Jul 2025 10:03:10 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-07-23-intel-sein-open-source-engagement-verringert/</guid>
+      <description>&lt;p&gt;Moritz Förster schreibt in »&lt;a href=&#34;https://www.heise.de/news/Intel-legt-die-Axt-an-Clear-Linux-OS-abrupt-abgekuendigt-10496226.html?seite=all&#34; title=&#34;Intel legt die Axt an: Clear Linux OS abrupt abgekündigt | heise online&#34; target=&#34;_blank&#34; &gt;Intel legt die Axt an: Clear Linux OS abrupt abgekündigt&lt;/a&gt;« für heise.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Sicher ist allerdings, dass Intel sein Open-Source-Engagement verringert. Wie Phoronix dokumentiert hat, haben seit Jahresbeginn viele Linux-Entwickler und -Maintainer Intel verlassen. Das hat inzwischen auch technische Auswirkungen, da teils niemand mit den gleichen Kenntnissen als Ersatz zur Verfügung steht. Wie Intel künftig mit anderen Distributoren zusammenarbeitet, ist ebenfalls offen.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Moritz Förster schreibt in »<a href="https://www.heise.de/news/Intel-legt-die-Axt-an-Clear-Linux-OS-abrupt-abgekuendigt-10496226.html?seite=all" title="Intel legt die Axt an: Clear Linux OS abrupt abgekündigt | heise online" target="_blank" >Intel legt die Axt an: Clear Linux OS abrupt abgekündigt</a>« für heise.de</p>
+<blockquote>
+<p>Sicher ist allerdings, dass Intel sein Open-Source-Engagement verringert. Wie Phoronix dokumentiert hat, haben seit Jahresbeginn viele Linux-Entwickler und -Maintainer Intel verlassen. Das hat inzwischen auch technische Auswirkungen, da teils niemand mit den gleichen Kenntnissen als Ersatz zur Verfügung steht. Wie Intel künftig mit anderen Distributoren zusammenarbeitet, ist ebenfalls offen.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Faszinierend zu beobachten</title>
+      <link>https://maik.io/notes/2024-04-13-faszinierend-zu-beobachten/</link>
+      <pubDate>Sat, 13 Apr 2024 07:04:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-04-13-faszinierend-zu-beobachten/</guid>
+      <description>&lt;p&gt;Erinnert ihr euch noch an die Zeit, als es möglich war, macOS auf konventionellen Computern zu installieren? Was waren die notwendigen Schritte und wie begann überhaupt das Ganze? Christian Rentrop geht diesem nostalgischen Thema in seinem Artikel »&lt;a href=&#34;https://www.golem.de/news/macs-im-eigenbau-ein-nachruf-auf-den-hackintosh-2404-184093.html&#34; title=&#34;Golem.de: IT-News für Profis&#34; target=&#34;_blank&#34; &gt;Macs im Eigenbau: Ein Nachruf auf den Hackintosh&lt;/a&gt;« auf den Grund. Einmal wagte ich selbst den Versuch, macOS 10.4 auf einem Netbook zu installieren, allerdings mit wenig Erfolg. Seither habe ich die Entwicklung lediglich aus der Distanz verfolgt und habe keinen weiteren Versuch unternommen.
+Es war faszinierend zu beobachten, wie die Szene ständig neue Wege fand, um Unterstützung für bestimmte Komponenten zu suchen. Bei einer kleinen Google-Suche kann man beeindruckende Modifikationen entdecken, die sich in Sachen Design definitiv nicht verstecken müssen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Erinnert ihr euch noch an die Zeit, als es möglich war, macOS auf konventionellen Computern zu installieren? Was waren die notwendigen Schritte und wie begann überhaupt das Ganze? Christian Rentrop geht diesem nostalgischen Thema in seinem Artikel »<a href="https://www.golem.de/news/macs-im-eigenbau-ein-nachruf-auf-den-hackintosh-2404-184093.html" title="Golem.de: IT-News für Profis" target="_blank" >Macs im Eigenbau: Ein Nachruf auf den Hackintosh</a>« auf den Grund. Einmal wagte ich selbst den Versuch, macOS 10.4 auf einem Netbook zu installieren, allerdings mit wenig Erfolg. Seither habe ich die Entwicklung lediglich aus der Distanz verfolgt und habe keinen weiteren Versuch unternommen.
+Es war faszinierend zu beobachten, wie die Szene ständig neue Wege fand, um Unterstützung für bestimmte Komponenten zu suchen. Bei einer kleinen Google-Suche kann man beeindruckende Modifikationen entdecken, die sich in Sachen Design definitiv nicht verstecken müssen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Don’t support further investment</title>
+      <link>https://maik.io/notes/2018-04-18-dont-support-further-investment/</link>
+      <pubDate>Wed, 18 Apr 2018 22:00:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2018-04-18-dont-support-further-investment/</guid>
+      <description>&lt;p&gt;Nach Google &lt;a href=&#34;https://www.theverge.com/2018/4/18/17255354/intel-vaunt-shut-down&#34; target=&#34;_blank&#34; &gt;gibt nun auch Intel auf&lt;/a&gt;.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Intel is continuously working on new technologies and experiences. Not all of these develop into a product we choose to take to market. The Superlight [the codename for Vaunt] project is a great example where Intel developed truly differentiated, consumer augmented reality glasses. We are going to take a disciplined approach as we keep inventing and exploring new technologies, which will sometimes require tough choices when market dynamics don’t support further investment. – Intel&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Nach Google <a href="https://www.theverge.com/2018/4/18/17255354/intel-vaunt-shut-down" target="_blank" >gibt nun auch Intel auf</a>.</p>
+<blockquote>
+<p>Intel is continuously working on new technologies and experiences. Not all of these develop into a product we choose to take to market. The Superlight [the codename for Vaunt] project is a great example where Intel developed truly differentiated, consumer augmented reality glasses. We are going to take a disciplined approach as we keep inventing and exploring new technologies, which will sometimes require tough choices when market dynamics don’t support further investment. – Intel</p>
+</blockquote>
+<p>Ich vermute eine akzeptable smarte Brille werden wir in den nächsten 5 – 10 Jahren nicht sehen. Schade eigentlich.</p>
+<p>Thanks <a href="https://stadt-bremerhaven.de/intel-streicht-seine-plaene-fuer-smart-glasses/" target="_blank" >André</a></p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

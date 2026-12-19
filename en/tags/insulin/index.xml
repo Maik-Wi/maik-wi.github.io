@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>insulin on maik.io</title>
+    <link>https://maik.io/en/tags/insulin/</link>
+    <description>Recent content in insulin on maik.io</description>
+    <generator>maik.io</generator>
+    <language>en</language>
+    <lastBuildDate>Fri, 10 May 2024 09:05:39 +0000</lastBuildDate>
+    <atom:link href="https://maik.io/en/tags/insulin/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Excessive Bluetooth communication</title>
+      <link>https://maik.io/en/notes/2024-05-10-excessive-bluetooth-communication/</link>
+      <pubDate>Fri, 10 May 2024 09:05:39 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2024-05-10-excessive-bluetooth-communication/</guid>
+      <description>&lt;p&gt;Imagine a glossy future in which your survival depends on the quality of a smartphone app. In such a scenario, a small software bug would no longer be merely a security flaw but would mutate into an existential threat. Although it sounds futuristic, this is already our reality. For example, the t:connect app drained the battery of the associated insulin pump &lt;a href=&#34;https://die-clevere-insulinpumpe.de/&#34; target=&#34;_blank&#34; &gt;t:slim X2&lt;/a&gt; overnight, turning the life‑sustaining device into an almost deadly trap.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Imagine a glossy future in which your survival depends on the quality of a smartphone app. In such a scenario, a small software bug would no longer be merely a security flaw but would mutate into an existential threat. Although it sounds futuristic, this is already our reality. For example, the t:connect app drained the battery of the associated insulin pump <a href="https://die-clevere-insulinpumpe.de/" target="_blank" >t:slim X2</a> overnight, turning the life‑sustaining device into an almost deadly trap.</p>
+<p>Matt Novak writes in &ldquo;<a href="https://gizmodo.com/fda-recall-injured-faulty-diabetes-app-insulin-pump-1851467117" target="_blank" >224 Injured After Glitchy Diabetes App Drains Insulin Pump Batteries</a>&rdquo; for gizmodo.com</p>
+<blockquote>
+<p>“The reason for the recall is due to an issue with the software that may cause the mobile app to crash and be automatically relaunched by the iOS operating system,” the FDA recall explained. “This cycle intermittently repeats, which leads to excessive Bluetooth communication that may result in pump battery drain and may lead to the pump shutting down sooner than typically expected.”</p>
+</blockquote>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

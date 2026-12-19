@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>remote on maik.io</title>
+    <link>https://maik.io/en/tags/remote/</link>
+    <description>Recent content in remote on maik.io</description>
+    <generator>maik.io</generator>
+    <language>en</language>
+    <lastBuildDate>Tue, 07 May 2024 20:34:00 +0000</lastBuildDate>
+    <atom:link href="https://maik.io/en/tags/remote/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Raspberry Pi Connect</title>
+      <link>https://maik.io/en/notes/2024-05-07-raspberry-pi-connect/</link>
+      <pubDate>Tue, 07 May 2024 20:34:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2024-05-07-raspberry-pi-connect/</guid>
+      <description>&lt;p&gt;The Raspberry Pi developers will soon offer a free web-based remote desktop feature.&lt;/p&gt;
+&lt;p&gt;Gordon Hollingworth writes in »&lt;a href=&#34;https://www.raspberrypi.com/news/raspberry-pi-connect/&#34; title=&#34;Raspberry Pi Connect - Raspberry Pi&#34; target=&#34;_blank&#34; &gt;Raspberry Pi Connect&lt;/a&gt;« for raspberrypi.com&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Our intention is that Raspberry Pi Connect will remain free (as in beer) for individual users with non-relayed connections, with no limit on the number of devices. We don’t yet know how many people will need to relay their traffic through our TURN servers; we’ll keep an eye on the use of bandwidth and decide how to treat these connections in future.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>The Raspberry Pi developers will soon offer a free web-based remote desktop feature.</p>
+<p>Gordon Hollingworth writes in »<a href="https://www.raspberrypi.com/news/raspberry-pi-connect/" title="Raspberry Pi Connect - Raspberry Pi" target="_blank" >Raspberry Pi Connect</a>« for raspberrypi.com</p>
+<blockquote>
+<p>Our intention is that Raspberry Pi Connect will remain free (as in beer) for individual users with non-relayed connections, with no limit on the number of devices. We don’t yet know how many people will need to relay their traffic through our TURN servers; we’ll keep an eye on the use of bandwidth and decide how to treat these connections in future.</p>
+</blockquote>
+<p>Truly charming and innovative.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

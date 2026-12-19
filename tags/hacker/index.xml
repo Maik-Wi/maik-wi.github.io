@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>hacker on maik.io</title>
+    <link>https://maik.io/tags/hacker/</link>
+    <description>Recent content in hacker on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Fri, 13 Dec 2024 16:11:00 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/hacker/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Zugriff auf einige Daten</title>
+      <link>https://maik.io/notes/2024-12-13-zugriff-auf-einige-daten/</link>
+      <pubDate>Fri, 13 Dec 2024 16:11:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-12-13-zugriff-auf-einige-daten/</guid>
+      <description>&lt;p&gt;Oliver Nickel schreibt in »&lt;a href=&#34;https://www.golem.de/news/milliarden-deal-amazon-pausiert-microsoft-365-rollout-wegen-russischen-hacks-2412-191679.html&#34; title=&#34;Milliarden-Deal: Amazon pausiert Microsoft-365-Rollout wegen russischen Hacks&#34; target=&#34;_blank&#34; &gt;Milliarden-Deal: Amazon pausiert Microsoft-365-Rollout wegen russischen Hacks&lt;/a&gt;« für golem.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Amazon befürchtet, dass die Software nicht sicher genug ist. Microsoft entdeckte im Januar 2024 eine Sicherheitslücke in Office 365. Durch diese konnten wohl aus Russland stammende Akteure Zugriff auf einige Daten von Amazon-Angestellten erhalten.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Oliver Nickel schreibt in »<a href="https://www.golem.de/news/milliarden-deal-amazon-pausiert-microsoft-365-rollout-wegen-russischen-hacks-2412-191679.html" title="Milliarden-Deal: Amazon pausiert Microsoft-365-Rollout wegen russischen Hacks" target="_blank" >Milliarden-Deal: Amazon pausiert Microsoft-365-Rollout wegen russischen Hacks</a>« für golem.de</p>
+<blockquote>
+<p>Amazon befürchtet, dass die Software nicht sicher genug ist. Microsoft entdeckte im Januar 2024 eine Sicherheitslücke in Office 365. Durch diese konnten wohl aus Russland stammende Akteure Zugriff auf einige Daten von Amazon-Angestellten erhalten.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>RFID controlled MP3 player</title>
+      <link>https://maik.io/notes/2018-10-13-rfid-controlled-mp3-player/</link>
+      <pubDate>Sat, 13 Oct 2018 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-10-13-rfid-controlled-mp3-player/</guid>
+      <description>&lt;p&gt;Bei den Ikea-Hackern bin ich auf ein Projekt von Claus Naeveke gestoßen, der im Grunde eine &lt;a href=&#34;https://tonies.de&#34; target=&#34;_blank&#34; &gt;Toniebox&lt;/a&gt; &lt;a href=&#34;https://www.ikeahackers.net/2018/10/rfid-shelf-mp3-player.html&#34; target=&#34;_blank&#34; &gt;in ein Ikea LACK-Regal gebaut&lt;/a&gt; hat.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;My “RFID Shelf”-project is a LACK shelf which is able to play music placing RFID (Radio Frequency Identification) tags on it. Essentially, you can say it’s an RFID controlled MP3 player. The reason for this project was I wanted to enable little kids to choose their own music or fairy tale like I did by switching tapes (or even vinyls) when I was a kid. In times of MP3 and Spotify that’s kind of hard, so I created this shelf. – Claus Naeveke am &lt;a href=&#34;https://www.ikeahackers.net/2018/10/rfid-shelf-mp3-player.html&#34; target=&#34;_blank&#34; &gt;12. Oktober 2018&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Bei den Ikea-Hackern bin ich auf ein Projekt von Claus Naeveke gestoßen, der im Grunde eine <a href="https://tonies.de" target="_blank" >Toniebox</a> <a href="https://www.ikeahackers.net/2018/10/rfid-shelf-mp3-player.html" target="_blank" >in ein Ikea LACK-Regal gebaut</a> hat.</p>
+<blockquote>
+<p>My “RFID Shelf”-project is a LACK shelf which is able to play music placing RFID (Radio Frequency Identification) tags on it. Essentially, you can say it’s an RFID controlled MP3 player. The reason for this project was I wanted to enable little kids to choose their own music or fairy tale like I did by switching tapes (or even vinyls) when I was a kid. In times of MP3 and Spotify that’s kind of hard, so I created this shelf. – Claus Naeveke am <a href="https://www.ikeahackers.net/2018/10/rfid-shelf-mp3-player.html" target="_blank" >12. Oktober 2018</a></p>
+</blockquote>
+<p>Eine vollständige Anleitung und die benötigte Software gibt’s <a href="https://github.com/TheNitek/RfidShelf/blob/master/README.md" target="_blank" >auf GitHub</a>.</p>
+<p>Ziemlich cool und nicht nur für Kids interessant.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Wireless charging to an older iPhone</title>
+      <link>https://maik.io/notes/2018-08-24-wireless-charging-to-an-older-iphone/</link>
+      <pubDate>Fri, 24 Aug 2018 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-08-24-wireless-charging-to-an-older-iphone/</guid>
+      <description>&lt;p&gt;Scotty kennen wir schon aus seinem &lt;a href=&#34;__GHOST_URL__/blog/have-a-headphone-jack&#34; &gt;Heatphone-Jack-Hack&lt;/a&gt; und nun rüstet er ein iPhone 7 mit Qi Wireless Charging aus. Auch bei diesem Video hatte ich großen Spaß beim Zusehen.&lt;/p&gt;
+&lt;h3 id=&#34;youtubecomwatchvyy5r-7dg&#34;&gt;&lt;a href=&#34;https://www.youtube.com/watch?v=YY5R-7dgbEA&#34; title=&#34;How We Added Wireless Charging to an iPhone - in China&#34; target=&#34;_blank&#34; &gt;youtube.com/watch?v=YY5R-7dg…&lt;/a&gt;&lt;/h3&gt;
+&lt;blockquote&gt;
+&lt;p&gt;You guys have been asking me for a long while now – Is it possible to add wireless charging to an older iPhone? Could you add wireless charging to an iPhone 7 or even a 6s? But it sounded pretty hard, so I held off. But I recently got a twitter DM from a Chinese guy named Yeke, who said he’d designed a circuit board (flex PCB) to do just this. So of course I had to go meet him, and try it for myself, which of course started me on an unexpect journey through the cell phone world of Huaqiangbei… – Michael FK Scotty Allen am &lt;a href=&#34;https://youtube.com/watch?v=YY5R-7dgbEA&#34; target=&#34;_blank&#34; &gt;22.08.2018&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Scotty kennen wir schon aus seinem <a href="__GHOST_URL__/blog/have-a-headphone-jack" >Heatphone-Jack-Hack</a> und nun rüstet er ein iPhone 7 mit Qi Wireless Charging aus. Auch bei diesem Video hatte ich großen Spaß beim Zusehen.</p>
+<h3 id="youtubecomwatchvyy5r-7dg"><a href="https://www.youtube.com/watch?v=YY5R-7dgbEA" title="How We Added Wireless Charging to an iPhone - in China" target="_blank" >youtube.com/watch?v=YY5R-7dg…</a></h3>
+<blockquote>
+<p>You guys have been asking me for a long while now – Is it possible to add wireless charging to an older iPhone? Could you add wireless charging to an iPhone 7 or even a 6s? But it sounded pretty hard, so I held off. But I recently got a twitter DM from a Chinese guy named Yeke, who said he’d designed a circuit board (flex PCB) to do just this. So of course I had to go meet him, and try it for myself, which of course started me on an unexpect journey through the cell phone world of Huaqiangbei… – Michael FK Scotty Allen am <a href="https://youtube.com/watch?v=YY5R-7dgbEA" target="_blank" >22.08.2018</a></p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

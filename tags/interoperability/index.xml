@@ -1,0 +1,441 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>interoperability on maik.io</title>
+    <link>https://maik.io/tags/interoperability/</link>
+    <description>Recent content in interoperability on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Thu, 12 Nov 2026 06:20:21 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/interoperability/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>In Freiheit und Demokratie leben zu können</title>
+      <link>https://maik.io/notes/2026-11-12-in-freiheit-und-demokratie-leben-zu-koennen/</link>
+      <pubDate>Thu, 12 Nov 2026 06:20:21 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-11-12-in-freiheit-und-demokratie-leben-zu-koennen/</guid>
+      <description>&lt;p&gt;Daniel Zielke schreibt in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/digitale-souveraenitaet-muss-beschafft-werden&#34; title=&#34;Vergaberecht: Digitale Souveränität muss beschafft werden&#34; target=&#34;_blank&#34; &gt;Vergaberecht: Digitale Souveränität muss beschafft werden&lt;/a&gt;« für tagesspiegel.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Der Gesetzgeber und das BMDS sollten deshalb jetzt nachlegen, anstatt abzuwarten. Erstens: Öffentlich einsehbarer Quellcode, dokumentierte Schnittstellen, mehrere unabhängige Wartungsanbieter müssen als eigenständiges, prüfbares Unterkriterium etabliert und festgeschrieben werden. Zweitens: Das Bundestags-Gutachten vom März muss von allen staatlichen Ebenen in eine verbindliche Handreichung für alle Vergabestellen übersetzt werden mit Musterformulierungen für „Open Source, oder gleichwertig“. Drittens: Das BMDS sollte hier die Federführung übernehmen und ein Jahr nach Inkrafttreten öffentlich Bilanz ziehen: Wie viele Ausschreibungen haben Souveränität tatsächlich als Zuschlagskriterium berücksichtigt und wie viele davon haben Offenheit konkret eingefordert, statt nur die Herkunft des Anbieters? Ohne dieses Monitoring bleibt das Gesetz ohne wesentliche Wirkung. Und Wirkung benötigen wir in Deutschland und Europa eher heute als morgen, um dauerhaft weiterhin in Freiheit und Demokratie leben zu können.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Daniel Zielke schreibt in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/digitale-souveraenitaet-muss-beschafft-werden" title="Vergaberecht: Digitale Souveränität muss beschafft werden" target="_blank" >Vergaberecht: Digitale Souveränität muss beschafft werden</a>« für tagesspiegel.de</p>
+<blockquote>
+<p>Der Gesetzgeber und das BMDS sollten deshalb jetzt nachlegen, anstatt abzuwarten. Erstens: Öffentlich einsehbarer Quellcode, dokumentierte Schnittstellen, mehrere unabhängige Wartungsanbieter müssen als eigenständiges, prüfbares Unterkriterium etabliert und festgeschrieben werden. Zweitens: Das Bundestags-Gutachten vom März muss von allen staatlichen Ebenen in eine verbindliche Handreichung für alle Vergabestellen übersetzt werden mit Musterformulierungen für „Open Source, oder gleichwertig“. Drittens: Das BMDS sollte hier die Federführung übernehmen und ein Jahr nach Inkrafttreten öffentlich Bilanz ziehen: Wie viele Ausschreibungen haben Souveränität tatsächlich als Zuschlagskriterium berücksichtigt und wie viele davon haben Offenheit konkret eingefordert, statt nur die Herkunft des Anbieters? Ohne dieses Monitoring bleibt das Gesetz ohne wesentliche Wirkung. Und Wirkung benötigen wir in Deutschland und Europa eher heute als morgen, um dauerhaft weiterhin in Freiheit und Demokratie leben zu können.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Kategorie Hobbyentwickler</title>
+      <link>https://maik.io/notes/2026-06-07-kategorie-hobbyentwickler/</link>
+      <pubDate>Sun, 07 Jun 2026 12:42:53 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-06-07-kategorie-hobbyentwickler/</guid>
+      <description>&lt;p&gt;Falk Steiner schreibt in »&lt;a href=&#34;https://www.heise.de/hintergrund/Missing-Link-Europa-im-Souveraenitaetsdreieck-11320648.html?seite=all&#34; title=&#34;Missing Link: Europa im Souveränitätsdreieck&#34; target=&#34;_blank&#34; &gt;Missing Link: Europa im Souveränitätsdreieck&lt;/a&gt;« für heise.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Und immer wieder stellt sich heraus, dass auch Riesen auf den Schultern von Zwergen stehen. Wer sich die „Software Bill of Materials“, die Abhängigkeiten einiger bekannter Anbieter anschaut, wird erstaunt sein, wie oft Bestandteile integriert sind, die eher der Kategorie Hobbyentwickler zuzuordnen sind.&lt;/p&gt;
+&lt;p&gt;Oder von Entwicklern, die weit jenseits des eigenen Rechtskreises agieren.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Das Streben nach Souveränität lässt sich ähnlich betrachten wie das Streben nach Sicherheit. So wie Software immer Sicherheitslücken haben wird, wird es auch immer Abhängigkeiten geben. Entscheidend ist, wie man handelt, wenn solche Lücken oder kritische Abhängigkeiten bekannt werden. Bislang akzeptieren wir sie oder lassen uns von Versprechen beruhigen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Falk Steiner schreibt in »<a href="https://www.heise.de/hintergrund/Missing-Link-Europa-im-Souveraenitaetsdreieck-11320648.html?seite=all" title="Missing Link: Europa im Souveränitätsdreieck" target="_blank" >Missing Link: Europa im Souveränitätsdreieck</a>« für heise.de</p>
+<blockquote>
+<p>Und immer wieder stellt sich heraus, dass auch Riesen auf den Schultern von Zwergen stehen. Wer sich die „Software Bill of Materials“, die Abhängigkeiten einiger bekannter Anbieter anschaut, wird erstaunt sein, wie oft Bestandteile integriert sind, die eher der Kategorie Hobbyentwickler zuzuordnen sind.</p>
+<p>Oder von Entwicklern, die weit jenseits des eigenen Rechtskreises agieren.</p>
+</blockquote>
+<p>Das Streben nach Souveränität lässt sich ähnlich betrachten wie das Streben nach Sicherheit. So wie Software immer Sicherheitslücken haben wird, wird es auch immer Abhängigkeiten geben. Entscheidend ist, wie man handelt, wenn solche Lücken oder kritische Abhängigkeiten bekannt werden. Bislang akzeptieren wir sie oder lassen uns von Versprechen beruhigen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Souveränität in sechs Dimensionen</title>
+      <link>https://maik.io/notes/2026-06-03-souveranitat-in-sechs-dimensionen/</link>
+      <pubDate>Wed, 03 Jun 2026 06:50:40 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-06-03-souveranitat-in-sechs-dimensionen/</guid>
+      <description>&lt;p&gt;Tagesspiegel Background schreibt in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/bmds-definiert-souveraenitaet-in-sechs-dimensionen&#34; title=&#34;Digitale Souveränität: BMDS definiert Souveränität in sechs Dimensionen - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;Digitale Souveränität: BMDS definiert Souveränität in sechs Dimensionen&lt;/a&gt;«&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;ul&gt;
+&lt;li&gt;Durchsetzungsfähigkeit&lt;/li&gt;
+&lt;li&gt;Fähigkeit zur Entwicklung, Bereitstellung und Nutzung von Technologien&lt;/li&gt;
+&lt;li&gt;Fähigkeit und Kapazität zur wirtschaftlichen Wertschöpfung&lt;/li&gt;
+&lt;li&gt;Schutz sensibler Daten&lt;/li&gt;
+&lt;li&gt;Substituierbarkeit und Interoperabilität von Systemen&lt;/li&gt;
+&lt;li&gt;Resilienz der Infrastruktur&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Der Stand ist noch vorläufig, bietet aber interessante Einblicke.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Tagesspiegel Background schreibt in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/bmds-definiert-souveraenitaet-in-sechs-dimensionen" title="Digitale Souveränität: BMDS definiert Souveränität in sechs Dimensionen - Tagesspiegel Background" target="_blank" >Digitale Souveränität: BMDS definiert Souveränität in sechs Dimensionen</a>«</p>
+<blockquote>
+<ul>
+<li>Durchsetzungsfähigkeit</li>
+<li>Fähigkeit zur Entwicklung, Bereitstellung und Nutzung von Technologien</li>
+<li>Fähigkeit und Kapazität zur wirtschaftlichen Wertschöpfung</li>
+<li>Schutz sensibler Daten</li>
+<li>Substituierbarkeit und Interoperabilität von Systemen</li>
+<li>Resilienz der Infrastruktur</li>
+</ul>
+</blockquote>
+<p>Der Stand ist noch vorläufig, bietet aber interessante Einblicke.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Eine Orientierung bietet</title>
+      <link>https://maik.io/notes/2026-05-31-eine-orientierung-bietet/</link>
+      <pubDate>Sun, 31 May 2026 19:34:08 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-05-31-eine-orientierung-bietet/</guid>
+      <description>&lt;p&gt;Stefan Krempl schreibt in »&lt;a href=&#34;https://www.heise.de/news/Kritik-an-BSI-Rahmen-Scheinsouveraenitaet-fuer-die-europaeische-Cloud-11312411.html?seite=all&#34; title=&#34;Kritik an BSI-Rahmen: Scheinsouveränität für die europäische Cloud?&#34; target=&#34;_blank&#34; &gt;Kritik an BSI-Rahmen: Scheinsouveränität für die europäische Cloud?&lt;/a&gt;« für heise.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Die heise online vorliegende CISPE-Analyse macht große Schlupflöcher im C3A-Katalog aus. So sehe das Framework zwar vor, dass der primäre Cloud-Anbieter unter europäischer Kontrolle stehen müsse. Bei den weitaus wichtigeren Subunternehmern weiche das BSI diese Linie aber drastisch auf: Für sie wird lediglich eine registrierte Hauptniederlassung in Deutschland oder der EU verlangt.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Stefan Krempl schreibt in »<a href="https://www.heise.de/news/Kritik-an-BSI-Rahmen-Scheinsouveraenitaet-fuer-die-europaeische-Cloud-11312411.html?seite=all" title="Kritik an BSI-Rahmen: Scheinsouveränität für die europäische Cloud?" target="_blank" >Kritik an BSI-Rahmen: Scheinsouveränität für die europäische Cloud?</a>« für heise.de</p>
+<blockquote>
+<p>Die heise online vorliegende CISPE-Analyse macht große Schlupflöcher im C3A-Katalog aus. So sehe das Framework zwar vor, dass der primäre Cloud-Anbieter unter europäischer Kontrolle stehen müsse. Bei den weitaus wichtigeren Subunternehmern weiche das BSI diese Linie aber drastisch auf: Für sie wird lediglich eine registrierte Hauptniederlassung in Deutschland oder der EU verlangt.</p>
+</blockquote>
+<p>Anfangs habe ich den Katalog ebenfalls kritisch gesehen. Nachdem ich aber viele Definitionen und Vorgaben zur Souveränität gelesen habe, die von Akteuren aus der öffentlichen Verwaltung stammen, bin ich zu einer anderen Einschätzung gekommen. Definitionen lassen sich zwar einmal festlegen, doch der politische Diskurs entwickelt sich weiter und überholt sie. Wer zurückblickt, erkennt, dass Souveränität über die Jahre immer wieder einen anderen Schwerpunkt bekommen hat. Ich halte all diese Definitionen für sinnvoll, weil sie ein gemeinsames Ziel verfolgen. Sie sollen helfen, neues Wissen aufzubauen, bestehendes zu sichern und Entscheidungen bewusst zu treffen.</p>
+<p>Der C3A kann nur ein Leitfaden sein und keine feste Vorgabe oder Verordnung. Die Welt verändert sich zu schnell, und die Abhängigkeiten sind zu groß. Ähnlich wie bei der IT-Sicherheit können Entscheidungsträger vor allem Risiken abwägen und minimieren. Vollständige Souveränität wird es ebenso wenig geben wie vollständige Sicherheit. Aus diesem Grund halte ich den C3A als Leitfaden für gut, weil er Entscheidungsträgern eine Orientierung bietet.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Frei von den Fesseln</title>
+      <link>https://maik.io/notes/2026-05-12-frei-von-den-fesseln/</link>
+      <pubDate>Tue, 12 May 2026 23:13:16 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-05-12-frei-von-den-fesseln/</guid>
+      <description>&lt;p&gt;Stefan Krempl schreibt in »&lt;a href=&#34;https://www.heise.de/news/Muenchens-IT-Wende-Open-Source-ist-fuer-die-neue-Koalition-der-Normalfall-11292444.html?seite=all&#34; title=&#34;Münchens IT-Wende: Open Source ist für die neue Koalition der Normalfall&#34; target=&#34;_blank&#34; &gt;Münchens IT-Wende: Open Source ist für die neue Koalition der Normalfall&lt;/a&gt;« für heise.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Um diesen Anspruch in der komplexen Verwaltungswelt umzusetzen, soll das Anfang 2024 im Rahmen eines grün-roten 5-Punkte-Plans gegründete Open Source Program Office (OSPO) dem Vernehmen nach aufgewertet werden. Es fungiert als zentrale Steuerungseinheit, die Projekte sichtet, Zusammenarbeit mit der Community koordiniert und rechtliche Hürden bei der Veröffentlichung städtischer Eigenentwicklungen abbaut. Ziel ist eine IT-Infrastruktur, die frei von den Fesseln proprietärer Anbieter agiert und stattdessen konsequent auf offene Schnittstellen und herstellerunabhängige Standards setzt.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Stefan Krempl schreibt in »<a href="https://www.heise.de/news/Muenchens-IT-Wende-Open-Source-ist-fuer-die-neue-Koalition-der-Normalfall-11292444.html?seite=all" title="Münchens IT-Wende: Open Source ist für die neue Koalition der Normalfall" target="_blank" >Münchens IT-Wende: Open Source ist für die neue Koalition der Normalfall</a>« für heise.de</p>
+<blockquote>
+<p>Um diesen Anspruch in der komplexen Verwaltungswelt umzusetzen, soll das Anfang 2024 im Rahmen eines grün-roten 5-Punkte-Plans gegründete Open Source Program Office (OSPO) dem Vernehmen nach aufgewertet werden. Es fungiert als zentrale Steuerungseinheit, die Projekte sichtet, Zusammenarbeit mit der Community koordiniert und rechtliche Hürden bei der Veröffentlichung städtischer Eigenentwicklungen abbaut. Ziel ist eine IT-Infrastruktur, die frei von den Fesseln proprietärer Anbieter agiert und stattdessen konsequent auf offene Schnittstellen und herstellerunabhängige Standards setzt.</p>
+</blockquote>
+<p>München ist gut, Open Source in Bayern wäre noch besser.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Nachnutzung in der öffentlichen Verwaltung</title>
+      <link>https://maik.io/notes/2026-04-27-nachnutzung-in-der-offentlichen-verwaltung/</link>
+      <pubDate>Mon, 27 Apr 2026 19:13:01 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-04-27-nachnutzung-in-der-offentlichen-verwaltung/</guid>
+      <description>&lt;p&gt;Die Studie »&lt;a href=&#34;https://next-netz.de/2026/04/13/praxis-hindernisse-und-potenziale-der-wiederverwendung-und-gemeinsamen-nutzung-von-loesungen/&#34; title=&#34;Nachnutzung in der öffentlichen Verwaltung&#34; target=&#34;_blank&#34; &gt;Nachnutzung in der öffentlichen Verwaltung&lt;/a&gt;« von NExT e. V. untersucht, warum Verwaltungen bestehende digitale Lösungen übernehmen und welche Faktoren dabei ausschlaggebend sind. Zentrale Kernaussage ist, dass Nachnutzung vor allem durch Ressourcenknappheit, strategische Ziele der eigenen Organisation und rechtliche Vorgaben getrieben wird. 52 Prozent der Befragten nennen Ressourcenknappheit als wichtigen Auslöser, 51 Prozent strategische Ziele und 50 Prozent rechtliche Vorgaben. Ebenfalls relevant sind erfolgreiche Nutzung an anderer Stelle sowie gezielte Lösungssuche. Die Ergebnisse basieren auf 319 Personen mit praktischer Erfahrung in der Nachnutzung und zeigen, dass struktureller Druck und konkrete Problemlagen entscheidender sind als Innovationsimpulse von außen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Die Studie »<a href="https://next-netz.de/2026/04/13/praxis-hindernisse-und-potenziale-der-wiederverwendung-und-gemeinsamen-nutzung-von-loesungen/" title="Nachnutzung in der öffentlichen Verwaltung" target="_blank" >Nachnutzung in der öffentlichen Verwaltung</a>« von NExT e. V. untersucht, warum Verwaltungen bestehende digitale Lösungen übernehmen und welche Faktoren dabei ausschlaggebend sind. Zentrale Kernaussage ist, dass Nachnutzung vor allem durch Ressourcenknappheit, strategische Ziele der eigenen Organisation und rechtliche Vorgaben getrieben wird. 52 Prozent der Befragten nennen Ressourcenknappheit als wichtigen Auslöser, 51 Prozent strategische Ziele und 50 Prozent rechtliche Vorgaben. Ebenfalls relevant sind erfolgreiche Nutzung an anderer Stelle sowie gezielte Lösungssuche. Die Ergebnisse basieren auf 319 Personen mit praktischer Erfahrung in der Nachnutzung und zeigen, dass struktureller Druck und konkrete Problemlagen entscheidender sind als Innovationsimpulse von außen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Als verpflichtend beschlossen</title>
+      <link>https://maik.io/notes/2026-03-19-als-verpflichtend-beschlossen/</link>
+      <pubDate>Thu, 19 Mar 2026 07:05:09 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-03-19-als-verpflichtend-beschlossen/</guid>
+      <description>&lt;p&gt;Zwei Punkte sind an dem folgenden Artikel bemerkenswert.&lt;/p&gt;
+&lt;p&gt;Benjamin Hilbricht und Elena Metz schreiben in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/it-planungsrat-beschliesst-verpflichtende-standards&#34; title=&#34;Deutschland-Stack: IT-Planungsrat beschließt verpflichtende Standards - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;Deutschland-Stack: IT-Planungsrat beschließt verpflichtende Standards&lt;/a&gt;« für tagesspiegel.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Der IT-Planungsrat hat auf seiner Frühjahrssitzung einstimmig die Standards des Deutschland-Stacks als verpflichtend beschlossen.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Bemerkenswert ist vor allem, dass die Standards tatsächlich verpflichtend für neue und bestehende Verfahren beschlossen wurden. Das war so nicht unbedingt zu erwarten.&lt;/p&gt;
+&lt;p&gt;Auffällig ist auch der letzte Absatz des Artikels:&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Zwei Punkte sind an dem folgenden Artikel bemerkenswert.</p>
+<p>Benjamin Hilbricht und Elena Metz schreiben in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/it-planungsrat-beschliesst-verpflichtende-standards" title="Deutschland-Stack: IT-Planungsrat beschließt verpflichtende Standards - Tagesspiegel Background" target="_blank" >Deutschland-Stack: IT-Planungsrat beschließt verpflichtende Standards</a>« für tagesspiegel.de:</p>
+<blockquote>
+<p>Der IT-Planungsrat hat auf seiner Frühjahrssitzung einstimmig die Standards des Deutschland-Stacks als verpflichtend beschlossen.</p>
+</blockquote>
+<p>Bemerkenswert ist vor allem, dass die Standards tatsächlich verpflichtend für neue und bestehende Verfahren beschlossen wurden. Das war so nicht unbedingt zu erwarten.</p>
+<p>Auffällig ist auch der letzte Absatz des Artikels:</p>
+<blockquote>
+<p>„Der Deutschland-Stack wird mehr und mehr eine gemeinsame Sache“, sagte Anke Pörksen (SPD), Digitalstaatssekretärin in Niedersachsen. Wichtig für den Erfolg des Deutschland-Stack sei, dass „wir ganz eng miteinander arbeiten und die Kommunen mitkommen und anschlussfähig sind“, betonte sie. Kooperation müsse viel konsequenter zu Ende gedacht werden. „Wir müssen aufhören, parallel zu arbeiten und parallel zu entwickeln“, sagte Pörksen. Dazu gelte es auch, die Konkurrenz der IT-Dienstleister aufzubrechen, wie es derzeit mit einer zentralen Beschaffung von Schnittstellen für Kommunen über die Govdigital geplant ist. Dieses Thema wolle sie weiterverfolgen, wenn Niedersachsen im kommenden Jahr Vorsitzland im IT-Planungsrat ist. Der Fachkongress 2027 findet in Marburg in Hessen statt.</p>
+</blockquote>
+<p>In der Praxis entsteht Konkurrenz nach dieser Wahrnehmung weniger zwischen IT-Dienstleistern selbst. Sie handeln im Auftrag politischer Entscheidungsträger. Dort treffen unterschiedliche Vorstellungen und Prioritäten aufeinander. Die Bereitschaft, bestehende Lösungen anderer mitzunutzen und sich bei Funktionen einzuordnen, ist nach bisherigen Erfahrungen gering.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Streben die Nutzung des Deutschland-Stack an</title>
+      <link>https://maik.io/notes/2026-03-18-deutschland-stack-doch-keine-verpflichtung---tagesspiegel-background/</link>
+      <pubDate>Mon, 16 Mar 2026 07:59:41 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-03-18-deutschland-stack-doch-keine-verpflichtung---tagesspiegel-background/</guid>
+      <description>&lt;p&gt;Viola Heeger schreibt in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/doch-keine-verpflichtung&#34; title=&#34;Deutschland-Stack: Doch keine Verpflichtung - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;Deutschland-Stack: Doch keine Verpflichtung&lt;/a&gt;« für tagesspiegel.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Was bei diesem Ringen konkret herausgekommen ist, lässt sich in der Änderungshistorie des D-Stack-Steckbriefs ablesen. Nach Informationen von Tagesspiegel Background gab es in einer Runde der Länder-CIOs erheblichen Widerspruch gegen den ersten Entwurf vom 5. März, woraufhin der Text nachgebessert wurde.&lt;/p&gt;
+&lt;p&gt;Die Änderungen sind aufschlussreich: Das Wort „Governance“ verschwand aus dem Titel. Die Reihenfolge der Beschlusspunkte wurde umgestellt – weg vom Bundesanspruch auf Standardsetzung, hin zu „gemeinsamem Vorgehen“. Und die ursprünglich geplante Verpflichtung zur Nutzung des Deutschland-Stacks wurde auf eine bloße Absichtserklärung heruntergehandelt: Bund, Länder und Kommunen „streben“ die Nutzung der D-Stack-Lösungen künftig lediglich „an“.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Viola Heeger schreibt in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/doch-keine-verpflichtung" title="Deutschland-Stack: Doch keine Verpflichtung - Tagesspiegel Background" target="_blank" >Deutschland-Stack: Doch keine Verpflichtung</a>« für tagesspiegel.de</p>
+<blockquote>
+<p>Was bei diesem Ringen konkret herausgekommen ist, lässt sich in der Änderungshistorie des D-Stack-Steckbriefs ablesen. Nach Informationen von Tagesspiegel Background gab es in einer Runde der Länder-CIOs erheblichen Widerspruch gegen den ersten Entwurf vom 5. März, woraufhin der Text nachgebessert wurde.</p>
+<p>Die Änderungen sind aufschlussreich: Das Wort „Governance“ verschwand aus dem Titel. Die Reihenfolge der Beschlusspunkte wurde umgestellt – weg vom Bundesanspruch auf Standardsetzung, hin zu „gemeinsamem Vorgehen“. Und die ursprünglich geplante Verpflichtung zur Nutzung des Deutschland-Stacks wurde auf eine bloße Absichtserklärung heruntergehandelt: Bund, Länder und Kommunen „streben“ die Nutzung der D-Stack-Lösungen künftig lediglich „an“.</p>
+</blockquote>
+<p>Das erinnert stark an die Lippenbekenntnisse zur vorrangigen Beschaffung von Open-Source-Software.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Wir pilotieren gerade</title>
+      <link>https://maik.io/notes/2026-03-05-wir-pilotieren-gerade/</link>
+      <pubDate>Thu, 05 Mar 2026 07:01:19 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-03-05-wir-pilotieren-gerade/</guid>
+      <description>&lt;p&gt;Elena Metz schreibt in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/das-a-und-o-ist-die-mitnahme-der-kommunen&#34; title=&#34;Thüringens CIO Milen Starke: „Das A und O ist die Mitnahme der Kommunen“ - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;Thüringens CIO Milen Starke: „Das A und O ist die Mitnahme der Kommunen“&lt;/a&gt;« für tagesspiegel.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;Nutzen sie Open Desk des Zendis?&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Wir pilotieren gerade Open Desk in der Justizverwaltung mit ungefähr 900 Mitarbeitenden. Wir hoffen, dass wir dann innerhalb der nächsten Monate eine Entscheidung treffen können, ob Open Desk für uns tatsächlich das ist, was wir in der Landesverwaltung nutzen wollen.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Elena Metz schreibt in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/das-a-und-o-ist-die-mitnahme-der-kommunen" title="Thüringens CIO Milen Starke: „Das A und O ist die Mitnahme der Kommunen“ - Tagesspiegel Background" target="_blank" >Thüringens CIO Milen Starke: „Das A und O ist die Mitnahme der Kommunen“</a>« für tagesspiegel.de</p>
+<blockquote>
+<p><strong>Nutzen sie Open Desk des Zendis?</strong></p>
+<p>Wir pilotieren gerade Open Desk in der Justizverwaltung mit ungefähr 900 Mitarbeitenden. Wir hoffen, dass wir dann innerhalb der nächsten Monate eine Entscheidung treffen können, ob Open Desk für uns tatsächlich das ist, was wir in der Landesverwaltung nutzen wollen.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Hamburg nutzt weiterhin Microsoft-Produkte</title>
+      <link>https://maik.io/notes/2026-03-02-dmk-vorsitzender-jan-porksen-im-norden-sind-wir-in-vielen-dingen-vorn---tagesspiegel-background/</link>
+      <pubDate>Mon, 02 Mar 2026 06:27:07 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-03-02-dmk-vorsitzender-jan-porksen-im-norden-sind-wir-in-vielen-dingen-vorn---tagesspiegel-background/</guid>
+      <description>&lt;p&gt;Elena Metz und Benjamin Hilbricht schreiben in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/im-norden-sind-wir-in-vielen-dingen-vorn-1&#34; title=&#34;DMK-Vorsitzender Jan Pörksen: „Im Norden sind wir in vielen Dingen vorn“ - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;DMK-Vorsitzender Jan Pörksen: „Im Norden sind wir in vielen Dingen vorn“&lt;/a&gt;« für tagesspiegel.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;Stichwort digitale Souveränität: Open Desk setzen Sie nicht ein, wie sieht es mit digitaler Souveränität generell aus?&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Es ist ein Missverständnis zu denken, nur wer Open Desk benutzt, verwendet Open Source oder ist souverän. Wir verwenden ganz viel Open Source in zahlreichen Anwendungen. Im Moment wird in der zweifellos wichtigen Souveränitätsdebatte viel auf die Frage des Software-Einsatzes verengt. Das ergibt ein schiefes Bild.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Also bleiben Sie bei Microsoft?&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Wir werden weiterhin Microsoft-Produkte nutzen. Man muss bedenken, wir sind ein Stadtstaat. Wir sind kommunale und Landesebene gemeinschaftlich und haben daher ein viel breiteres Anwendungsspektrum. Insofern verfolgen wir eine hybride Strategie und gehen risikodiversifiziert vor.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Elena Metz und Benjamin Hilbricht schreiben in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/im-norden-sind-wir-in-vielen-dingen-vorn-1" title="DMK-Vorsitzender Jan Pörksen: „Im Norden sind wir in vielen Dingen vorn“ - Tagesspiegel Background" target="_blank" >DMK-Vorsitzender Jan Pörksen: „Im Norden sind wir in vielen Dingen vorn“</a>« für tagesspiegel.de</p>
+<blockquote>
+<p><strong>Stichwort digitale Souveränität: Open Desk setzen Sie nicht ein, wie sieht es mit digitaler Souveränität generell aus?</strong></p>
+<p>Es ist ein Missverständnis zu denken, nur wer Open Desk benutzt, verwendet Open Source oder ist souverän. Wir verwenden ganz viel Open Source in zahlreichen Anwendungen. Im Moment wird in der zweifellos wichtigen Souveränitätsdebatte viel auf die Frage des Software-Einsatzes verengt. Das ergibt ein schiefes Bild.</p>
+<p><strong>Also bleiben Sie bei Microsoft?</strong></p>
+<p>Wir werden weiterhin Microsoft-Produkte nutzen. Man muss bedenken, wir sind ein Stadtstaat. Wir sind kommunale und Landesebene gemeinschaftlich und haben daher ein viel breiteres Anwendungsspektrum. Insofern verfolgen wir eine hybride Strategie und gehen risikodiversifiziert vor.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Abhängigkeiten tatsächlich reduzieren</title>
+      <link>https://maik.io/notes/2026-02-09-abhaengigkeiten-tatsaechlich-reduzieren/</link>
+      <pubDate>Mon, 09 Feb 2026 12:13:30 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-02-09-abhaengigkeiten-tatsaechlich-reduzieren/</guid>
+      <description>&lt;p&gt;Frank Karlitschek schreibt in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/europas-digitale-zukunft-braucht-einen-souveraenen-plan-a&#34; title=&#34;Digitale Souveränität: Europas digitale Zukunft braucht einen souveränen Plan A - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;Digitale Souveränität: Europas digitale Zukunft braucht einen souveränen Plan A&lt;/a&gt;« für tagesspiegel.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Digitale Souveränität entsteht nicht dadurch, dass Alternativen bereitliegen. Sie entsteht dadurch, dass sie im Regelbetrieb genutzt werden. Nur so lassen sich Abhängigkeiten tatsächlich reduzieren, Kostenstrukturen verändern und eigene technologische Kompetenzen aufbauen. Eine Definition, die Nutzung ausdrücklich offenlässt, erklärt Stillstand zur souveränen Option.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Frank Karlitschek schreibt in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/europas-digitale-zukunft-braucht-einen-souveraenen-plan-a" title="Digitale Souveränität: Europas digitale Zukunft braucht einen souveränen Plan A - Tagesspiegel Background" target="_blank" >Digitale Souveränität: Europas digitale Zukunft braucht einen souveränen Plan A</a>« für tagesspiegel.de</p>
+<blockquote>
+<p>Digitale Souveränität entsteht nicht dadurch, dass Alternativen bereitliegen. Sie entsteht dadurch, dass sie im Regelbetrieb genutzt werden. Nur so lassen sich Abhängigkeiten tatsächlich reduzieren, Kostenstrukturen verändern und eigene technologische Kompetenzen aufbauen. Eine Definition, die Nutzung ausdrücklich offenlässt, erklärt Stillstand zur souveränen Option.</p>
+</blockquote>
+<p>Genau so ist es. Ergänzend gilt: Digitale Souveränität entsteht nur dort, wo Wissen vorhanden ist und kontinuierlich weiterentwickelt wird. Angebote von Big Tech wie „as a Service“, Cloud und Containertechnologien haben dazu geführt, dass Wissen und praktische Erfahrung nicht mehr in ausreichendem Maß aufgebaut und gehalten werden. Für souveränes Handeln wären sie jedoch notwendig. Kein Plan B und ebenso reicht der bloße Zukauf von Open-Source-Software nicht aus.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Proprietäre Systeme würden immer eine strukturelle Abhängigkeit erzeugen</title>
+      <link>https://maik.io/notes/2026-02-09-proprietaere-systeme-wuerden-immer-eine-strukturelle-abhaengigkeit-erzeugen/</link>
+      <pubDate>Mon, 09 Feb 2026 12:01:15 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-02-09-proprietaere-systeme-wuerden-immer-eine-strukturelle-abhaengigkeit-erzeugen/</guid>
+      <description>&lt;p&gt;tagesspiegel.de schreibt in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/minister-schroedter-kritisiert-geplante-neudefinition-der-bundesregierung&#34; title=&#34;Digitale Souveränität: Minister Schrödter kritisiert geplante Neudefinition der Bundesregierung - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;Digitale Souveränität: Minister Schrödter kritisiert geplante Neudefinition der Bundesregierung&lt;/a&gt;«&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Wirkliche Souveränität ist daher nach Ansicht Schrödters nur mit Open Source erreichbar. „Digitale Souveränität ist schlicht keine Governancefrage, sondern eine der technischen Eigentums- und Kontrollarchitektur“, schreibt Schrödter. „Die Fähigkeiten und Möglichkeiten, die die Sicherung digitaler Souveränität erfordert, lassen sich nicht vertraglich herstellen und auch nicht regulatorisch erzwingen, solange der Quellcode und die Verfügungsgewalt über die zentrale technologische Basis außerhalb staatlicher Kontrolle liegen.“ Proprietäre Systeme würden immer eine strukturelle Abhängigkeit erzeugen, Open Source kehre dieses Verhältnis um.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>tagesspiegel.de schreibt in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/minister-schroedter-kritisiert-geplante-neudefinition-der-bundesregierung" title="Digitale Souveränität: Minister Schrödter kritisiert geplante Neudefinition der Bundesregierung - Tagesspiegel Background" target="_blank" >Digitale Souveränität: Minister Schrödter kritisiert geplante Neudefinition der Bundesregierung</a>«</p>
+<blockquote>
+<p>Wirkliche Souveränität ist daher nach Ansicht Schrödters nur mit Open Source erreichbar. „Digitale Souveränität ist schlicht keine Governancefrage, sondern eine der technischen Eigentums- und Kontrollarchitektur“, schreibt Schrödter. „Die Fähigkeiten und Möglichkeiten, die die Sicherung digitaler Souveränität erfordert, lassen sich nicht vertraglich herstellen und auch nicht regulatorisch erzwingen, solange der Quellcode und die Verfügungsgewalt über die zentrale technologische Basis außerhalb staatlicher Kontrolle liegen.“ Proprietäre Systeme würden immer eine strukturelle Abhängigkeit erzeugen, Open Source kehre dieses Verhältnis um.</p>
+</blockquote>
+<p>Ich halte es für sinnvoll, Dirk Schrödter in Debatten über digitale Souveränität und Open Source in der Verwaltung stärker einzubeziehen. Schleswig-Holstein ist bislang das einzige Bundesland, das diesen Weg konsequent verfolgt. Andere Länder beobachten die Entwicklung seit Jahren oder entscheiden sich bewusst gegen einen solchen Kurs.</p>
+<p>Gleichzeitig ist die Gleichsetzung von Open Source und digitaler Souveränität nicht zutreffend und die Aussagen &ldquo;Proprietäre Systeme würden immer eine strukturelle Abhängigkeit erzeugen&rdquo; ist nicht korrekt. Beides ist nicht identisch und schließt sich auch nicht gegenseitig ein. Diese Unterscheidung lässt sich nicht in einem kurzen Statement zu einer Pressemeldung erläutern. Dafür braucht es einen eigenen Text. To be continued.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Nachnutzung generativer KI-Systeme</title>
+      <link>https://maik.io/notes/2026-02-05-nachnutzung-generativer-ki-systeme/</link>
+      <pubDate>Thu, 05 Feb 2026 14:47:27 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-02-05-nachnutzung-generativer-ki-systeme/</guid>
+      <description>&lt;p&gt;Die Studie »&lt;a href=&#34;https://www.oeffentliche-it.de/publikationen/nachnutzung-generativer-ki-systeme/&#34; title=&#34;Nachnutzung generativer KI-Systeme | Kompetenzzentrum Öffentliche IT (ÖFIT)&#34; target=&#34;_blank&#34; &gt;Nachnutzung generativer KI-Systeme&lt;/a&gt;« des Kompetenzzentrums Öffentliche IT (ÖFIT) am Fraunhofer FOKUS, Version 1.0 vom 19.12.2025, verfasst von Jens Tiemann und Dorian Wachsmann und am 04.02.2026 veröffentlicht, dokumentiert und analysiert bestehende generative KI-Systeme der öffentlichen Verwaltung wie KIPITZ, PLAIN und LLMoin einschließlich ihrer technischen Architekturen und Funktionsweisen.
+Die zentrale Erkenntnis ist keine Empfehlung für eine einzelne Lösung, sondern die strukturierte Bestandsaufnahme vorhandener Systeme als Grundlage für mögliche Nachnutzung innerhalb der Verwaltung. Entscheidend ist damit die Transparenz über Architektur, Plattformansätze und technische Ausgestaltung bestehender Lösungen, um ihre Übertragbarkeit und Weiterverwendung sachlich prüfen zu können.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Die Studie »<a href="https://www.oeffentliche-it.de/publikationen/nachnutzung-generativer-ki-systeme/" title="Nachnutzung generativer KI-Systeme | Kompetenzzentrum Öffentliche IT (ÖFIT)" target="_blank" >Nachnutzung generativer KI-Systeme</a>« des Kompetenzzentrums Öffentliche IT (ÖFIT) am Fraunhofer FOKUS, Version 1.0 vom 19.12.2025, verfasst von Jens Tiemann und Dorian Wachsmann und am 04.02.2026 veröffentlicht, dokumentiert und analysiert bestehende generative KI-Systeme der öffentlichen Verwaltung wie KIPITZ, PLAIN und LLMoin einschließlich ihrer technischen Architekturen und Funktionsweisen.
+Die zentrale Erkenntnis ist keine Empfehlung für eine einzelne Lösung, sondern die strukturierte Bestandsaufnahme vorhandener Systeme als Grundlage für mögliche Nachnutzung innerhalb der Verwaltung. Entscheidend ist damit die Transparenz über Architektur, Plattformansätze und technische Ausgestaltung bestehender Lösungen, um ihre Übertragbarkeit und Weiterverwendung sachlich prüfen zu können.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Plan B</title>
+      <link>https://maik.io/notes/2026-02-04-plan-b/</link>
+      <pubDate>Wed, 04 Feb 2026 06:14:24 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-02-04-plan-b/</guid>
+      <description>&lt;p&gt;tagesspiegel.de schreibt in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/plan-b-fuer-digitale-souveraenitaet&#34; title=&#34;Neudefinition der Bundesregierung: Plan B für digitale Souveränität - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;Neudefinition der Bundesregierung: Plan B für digitale Souveränität&lt;/a&gt;«&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Inhaltlich entscheidend sei die Verfügbarkeit von Alternativen und Wahlmöglichkeiten. „Unsere Definition von Souveränität ist es, immer einen Plan B zu haben“, sagte Hölscher bei einer Veranstaltung des Bitkom. Schon im Januar hatte Tagesspiegel Background berichtet, dass die Wechselfähigkeit von Systemen ein wichtiges Element der Definition werden soll. Auch die Einflussfähigkeit auf Anbieter, technologische Gestaltungsfähigkeit, die Resilienz der Infrastruktur und die Förderung wirtschaftlicher Wertschöpfungsfähigkeit sind Teil der Begriffsbestimmung.&lt;/p&gt;
+&lt;p&gt;Die Neudefinition ist aber innerhalb der Bundesregierung noch nicht final abgestimmt. Im nächsten Schritt soll die Definition auch mit Frankreich diskutiert werden, Ziel ist eine gemeinsame Definition.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>tagesspiegel.de schreibt in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/plan-b-fuer-digitale-souveraenitaet" title="Neudefinition der Bundesregierung: Plan B für digitale Souveränität - Tagesspiegel Background" target="_blank" >Neudefinition der Bundesregierung: Plan B für digitale Souveränität</a>«</p>
+<blockquote>
+<p>Inhaltlich entscheidend sei die Verfügbarkeit von Alternativen und Wahlmöglichkeiten. „Unsere Definition von Souveränität ist es, immer einen Plan B zu haben“, sagte Hölscher bei einer Veranstaltung des Bitkom. Schon im Januar hatte Tagesspiegel Background berichtet, dass die Wechselfähigkeit von Systemen ein wichtiges Element der Definition werden soll. Auch die Einflussfähigkeit auf Anbieter, technologische Gestaltungsfähigkeit, die Resilienz der Infrastruktur und die Förderung wirtschaftlicher Wertschöpfungsfähigkeit sind Teil der Begriffsbestimmung.</p>
+<p>Die Neudefinition ist aber innerhalb der Bundesregierung noch nicht final abgestimmt. Im nächsten Schritt soll die Definition auch mit Frankreich diskutiert werden, Ziel ist eine gemeinsame Definition.</p>
+</blockquote>
+<h2 id="begriffserklärung">Begriffserklärung:</h2>
+<div class="md-columns">
+
+<div class="markdown-inner">
+
+
+<h3>deutsche digitale Souveränität, die</h3>
+<small>[ˈdɔʏ̯tʃə digiˈtaːlə zoveʁɛniˈtɛːt]</small>
+<br><br>
+<b>Bedeutung:</b><br>
+Überzeugung, dass ein Plan B zwingend existieren muss, selbst wenn feststeht, dass Plan A niemals verlassen wird.
+
+
+</div>
+
+<div class="markdown-inner">
+
+
+<h3>europeische digitale Souveränität, die</h3>
+<small>[ˌʔøʏ̯ʁoˈpɛːɪʃə digiˈtaːlə zoveʁɛniˈtɛːt]</small>
+<br><br>
+<b>Bedeutung:</b><br>
+Aufforderung, verdammt noch mal das zu tun, was Deutschland und Frankreich für richtig halten.
+
+
+</div>
+
+</div>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Wie sehr wir uns binden</title>
+      <link>https://maik.io/notes/2026-01-23-wie-sehr-wir-uns-binden/</link>
+      <pubDate>Fri, 23 Jan 2026 19:00:09 +0100</pubDate>
+      <guid>https://maik.io/notes/2026-01-23-wie-sehr-wir-uns-binden/</guid>
+      <description>&lt;p&gt;Esther Menhard schreibt in »&lt;a href=&#34;https://netzpolitik.org/2026/bayerischer-landtag-streit-um-microsoft-eskaliert/&#34; title=&#34;Bayerischer Landtag: Streit um Microsoft eskaliert&#34; target=&#34;_blank&#34; &gt;Bayerischer Landtag: Streit um Microsoft eskaliert&lt;/a&gt;« für netzpolitik.org&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Gleichzeitig greifen die Unternehmen gezielt in die Debatte darum ein, was digitale Souveränität bedeutet. „Sie eignen sich die Bedeutungen des zivilgesellschaftlichen Konzepts gezielt an und höhlen es aus“, sagt Thiel gegenüber netzpolitik.org. In der Folge entkämen sie auch einer schärferen Kontrolle und Regulierung durch die Politik.&lt;/p&gt;
+&lt;p&gt;„Wir sollten daher nicht danach fragen, ob das betreffende IT-Produkt nach Standard XY souverän ist“, sagt Thiel. Viel wichtiger sei die Frage, wie sehr wir uns binden, wenn wir eine bestimmte Software in der öffentlichen Verwaltung einsetzen.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Esther Menhard schreibt in »<a href="https://netzpolitik.org/2026/bayerischer-landtag-streit-um-microsoft-eskaliert/" title="Bayerischer Landtag: Streit um Microsoft eskaliert" target="_blank" >Bayerischer Landtag: Streit um Microsoft eskaliert</a>« für netzpolitik.org</p>
+<blockquote>
+<p>Gleichzeitig greifen die Unternehmen gezielt in die Debatte darum ein, was digitale Souveränität bedeutet. „Sie eignen sich die Bedeutungen des zivilgesellschaftlichen Konzepts gezielt an und höhlen es aus“, sagt Thiel gegenüber netzpolitik.org. In der Folge entkämen sie auch einer schärferen Kontrolle und Regulierung durch die Politik.</p>
+<p>„Wir sollten daher nicht danach fragen, ob das betreffende IT-Produkt nach Standard XY souverän ist“, sagt Thiel. Viel wichtiger sei die Frage, wie sehr wir uns binden, wenn wir eine bestimmte Software in der öffentlichen Verwaltung einsetzen.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Eurosky</title>
+      <link>https://maik.io/notes/2026-01-21-eurosky/</link>
+      <pubDate>Wed, 21 Jan 2026 19:20:20 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-01-21-eurosky/</guid>
+      <description>&lt;p&gt;»&lt;a href=&#34;https://www.eurosky.social/&#34; title=&#34;eurosky&#34; target=&#34;_blank&#34; &gt;Eurosky&lt;/a&gt;« versteht sich als souveränes soziales Netzwerk. Es basiert auf dem AT Protocol, wie auch Bluesky. Obwohl Mastodon früher gestartet ist, könnte Eurosky mehr Nutzer erreichen. Mastodon gilt als technisch anspruchsvoll und ist für viele nicht unmittelbar verständlich. Bluesky orientiert sich stark an Twitter, dessen Funktionsweise bekannt ist. Dadurch fällt die Orientierung leichter, voraussichtlich auch bei Eurosky. Wie Mastodon ist Eurosky föderiert. Der Austausch mit Nutzern auf Bluesky ist damit ohne Einschränkungen möglich.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>»<a href="https://www.eurosky.social/" title="eurosky" target="_blank" >Eurosky</a>« versteht sich als souveränes soziales Netzwerk. Es basiert auf dem AT Protocol, wie auch Bluesky. Obwohl Mastodon früher gestartet ist, könnte Eurosky mehr Nutzer erreichen. Mastodon gilt als technisch anspruchsvoll und ist für viele nicht unmittelbar verständlich. Bluesky orientiert sich stark an Twitter, dessen Funktionsweise bekannt ist. Dadurch fällt die Orientierung leichter, voraussichtlich auch bei Eurosky. Wie Mastodon ist Eurosky föderiert. Der Austausch mit Nutzern auf Bluesky ist damit ohne Einschränkungen möglich.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Schwachstelle des Open-Source-Ökosystems</title>
+      <link>https://maik.io/notes/2026-01-18-schwachstelle-des-open-source-oekosystems/</link>
+      <pubDate>Sun, 18 Jan 2026 16:35:46 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-01-18-schwachstelle-des-open-source-oekosystems/</guid>
+      <description>&lt;p&gt;Christian Wölbert schreibt in »&lt;a href=&#34;https://www.spiegel.de/netzwelt/web/digitale-souveraenitaet-es-geht-auch-ohne-microsoft-a-395903c2-7109-48a7-91df-52997d27d569&#34; title=&#34;Digitale Souveränität: Es geht auch ohne Microsoft - DER SPIEGEL&#34; target=&#34;_blank&#34; &gt;Digitale Souveränität: Es geht auch ohne Microsoft&lt;/a&gt;« für spiegel.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Als Schwachstelle des Open-Source-Ökosystems führen Behörden und Firmen häufig das begrenzte Zusammenspiel zwischen Anwendungen wie LibreOffice, Nextcloud, Open-Xchange, Jitsi oder OpenTalk an. Digitalminister Schrödter nannte als Beispiele für wünschenswerte Integrationen etwa das Hinzufügen eines Anhangs aus Nextcloud beim Senden einer Mail mit Open-XChange und das Erstellen einer OpenTalk-Videokonferenz beim Verfassen einer Termineinladung. »Sehr wünschenswert wäre über solche konkreten Integrationen hinaus auch eine anwendungsübergreifende Suchfunktion«, sagte er.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Christian Wölbert schreibt in »<a href="https://www.spiegel.de/netzwelt/web/digitale-souveraenitaet-es-geht-auch-ohne-microsoft-a-395903c2-7109-48a7-91df-52997d27d569" title="Digitale Souveränität: Es geht auch ohne Microsoft - DER SPIEGEL" target="_blank" >Digitale Souveränität: Es geht auch ohne Microsoft</a>« für spiegel.de</p>
+<blockquote>
+<p>Als Schwachstelle des Open-Source-Ökosystems führen Behörden und Firmen häufig das begrenzte Zusammenspiel zwischen Anwendungen wie LibreOffice, Nextcloud, Open-Xchange, Jitsi oder OpenTalk an. Digitalminister Schrödter nannte als Beispiele für wünschenswerte Integrationen etwa das Hinzufügen eines Anhangs aus Nextcloud beim Senden einer Mail mit Open-XChange und das Erstellen einer OpenTalk-Videokonferenz beim Verfassen einer Termineinladung. »Sehr wünschenswert wäre über solche konkreten Integrationen hinaus auch eine anwendungsübergreifende Suchfunktion«, sagte er.</p>
+</blockquote>
+<p>[&hellip;]</p>
+<blockquote>
+<p>Kompatibilitätsprobleme mit Microsofts Formaten spielen laut Höfner im Alltag kaum eine Rolle: »Es kommt zwar mal vor, dass ein Format verrutscht, aber das ist meistens mit zwei oder drei Klicks behoben.« Makros gehörten unter anderem aus Sicherheitsgründen ohnehin nicht zur Strategie. In unvermeidbaren Fällen öffne man Microsoft-Dokumente mit Makros in der IT-Abteilung auf einem isolierten System und konvertiere diese dort.</p>
+</blockquote>
+<p>Sorgfältig recherchiert und angenehm unaufgeregt beschrieben. Das ist die Qualität, die man von Christian Wölbert kennt. Hervorzuheben ist erneut, dass Einsparungen in das Open-Source-Ökosystem zurückfließen sollten. Die Beschaffung kommerzieller Versionen oder der Bezug von Support bei den Anbietern von LibreOffice, Nextcloud, Open-Xchange, Jitsi oder OpenTalk deckt deren Kosten. An der Finanzierung der deutlich wichtigeren kleinen Bibliotheken beteiligen sich diese Ausgaben jedoch nicht zwingend. Gemeint ist der bekannte <a href="https://xkcd.com/2347/" target="_blank" >Entwickler aus Nebraska</a>.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Deutschland-Stack</title>
+      <link>https://maik.io/notes/2026-01-17-deutschland-stack/</link>
+      <pubDate>Sat, 17 Jan 2026 11:54:04 +0100</pubDate>
+      <guid>https://maik.io/notes/2026-01-17-deutschland-stack/</guid>
+      <description>&lt;p&gt;Im Deutschland-Stack gab es viele Diskussionen. Nicht alles ist perfekt. Fest steht aber, dass Open Source seinen Platz gefunden hat, wenn auch in einer sehr weichen Ausgestaltung.&lt;/p&gt;
+&lt;p&gt;Stefan Krempl schreibt in »&lt;a href=&#34;https://www.heise.de/news/Deutschland-Stack-2-0-Vom-abstrakten-Fundament-zum-digitalen-Betriebssystem-11144718.html?seite=all&#34; title=&#34;Deutschland-Stack 2.0: Vom abstrakten Fundament zum digitalen Betriebssystem&#34; target=&#34;_blank&#34; &gt;Deutschland-Stack 2.0: Vom abstrakten Fundament zum digitalen Betriebssystem&lt;/a&gt;« für heise.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Die Neuaufnahme definiert Leitplanken wie „API-First“, „DevSecOps by Default“ und das Prinzip „Made in EU“ für Marktlösungen. Dazu kommt eine Priorisierung: Eigenentwicklungen sollen vorrangig als Open Source realisiert werden. Beim Zukauf von Marktlösungen sind europäische Anbieter zu bevorzugen, sofern sie die Souveränitätskriterien erfüllen.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Im Deutschland-Stack gab es viele Diskussionen. Nicht alles ist perfekt. Fest steht aber, dass Open Source seinen Platz gefunden hat, wenn auch in einer sehr weichen Ausgestaltung.</p>
+<p>Stefan Krempl schreibt in »<a href="https://www.heise.de/news/Deutschland-Stack-2-0-Vom-abstrakten-Fundament-zum-digitalen-Betriebssystem-11144718.html?seite=all" title="Deutschland-Stack 2.0: Vom abstrakten Fundament zum digitalen Betriebssystem" target="_blank" >Deutschland-Stack 2.0: Vom abstrakten Fundament zum digitalen Betriebssystem</a>« für heise.de</p>
+<blockquote>
+<p>Die Neuaufnahme definiert Leitplanken wie „API-First“, „DevSecOps by Default“ und das Prinzip „Made in EU“ für Marktlösungen. Dazu kommt eine Priorisierung: Eigenentwicklungen sollen vorrangig als Open Source realisiert werden. Beim Zukauf von Marktlösungen sind europäische Anbieter zu bevorzugen, sofern sie die Souveränitätskriterien erfüllen.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Open RAN für technische Souveränität</title>
+      <link>https://maik.io/notes/2026-01-13-open-ran-fuer-technische-souveraenitaet/</link>
+      <pubDate>Tue, 13 Jan 2026 20:11:53 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-01-13-open-ran-fuer-technische-souveraenitaet/</guid>
+      <description>&lt;p&gt;Ich habe mich heute mit Open RAN beschäftigt, um zu verstehen, welche Technik dahintersteht und warum das Thema seit rund fünf Jahren politisch diskutiert wird.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://de.wikipedia.org/wiki/Funkzugangsnetz&#34; title=&#34;Funkzugangsnetz – Wikipedia&#34; target=&#34;_blank&#34; &gt;Open RAN&lt;/a&gt; bezeichnet einen offenen Ansatz für das Funkzugangsnetz im 5G-Mobilfunk. Zentrale Netzfunktionen werden voneinander entkoppelt und über standardisierte Schnittstellen verbunden. Netzbetreiber sind dadurch nicht mehr an einen einzelnen Hersteller gebunden. Hard- und Software unterschiedlicher Anbieter lassen sich kombinieren und bei Bedarf austauschen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Ich habe mich heute mit Open RAN beschäftigt, um zu verstehen, welche Technik dahintersteht und warum das Thema seit rund fünf Jahren politisch diskutiert wird.</p>
+<p><a href="https://de.wikipedia.org/wiki/Funkzugangsnetz" title="Funkzugangsnetz – Wikipedia" target="_blank" >Open RAN</a> bezeichnet einen offenen Ansatz für das Funkzugangsnetz im 5G-Mobilfunk. Zentrale Netzfunktionen werden voneinander entkoppelt und über standardisierte Schnittstellen verbunden. Netzbetreiber sind dadurch nicht mehr an einen einzelnen Hersteller gebunden. Hard- und Software unterschiedlicher Anbieter lassen sich kombinieren und bei Bedarf austauschen.</p>
+<p>Darin liegt der Bezug zur digitalen Souveränität. Der Betrieb kritischer Netzinfrastruktur erfordert Kontrolle über Technik, Lieferketten und Weiterentwicklung. Geschlossene Systeme schaffen Abhängigkeiten, die sich nur schwer auflösen lassen. Open RAN verringert diesen Vendor Lock-in und ermöglicht Wahlfreiheit. Einzelne Komponenten können ersetzt werden, ohne das gesamte Netz neu aufzubauen. Anbieter lassen sich wechseln, wenn wirtschaftliche, sicherheitsrelevante oder politische Gründe dies erforderlich machen.</p>
+<p>Ein breiter Einsatz von Open RAN gilt daher als geeigneter Weg. Offene Schnittstellen fördern Wettbewerb, senken Markteintrittsbarrieren und begünstigen Innovation. Vor allem sichern sie Austauschbarkeit und reduzieren strukturelle Abhängigkeiten. Digitale Souveränität wird damit gestärkt und technisch umsetzbar.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>The goal is freedom</title>
+      <link>https://maik.io/notes/2026-01-08-the-goal-is-freedom/</link>
+      <pubDate>Thu, 08 Jan 2026 21:02:43 +0100</pubDate>
+      <guid>https://maik.io/notes/2026-01-08-the-goal-is-freedom/</guid>
+      <description>&lt;p&gt;Jos Poortvliet schreibt in »&lt;a href=&#34;https://nextcloud.com/blog/digital-sovereignty-in-europe-what-still-lies-ahead/&#34; title=&#34;Digital sovereignty in Europe: what still lies ahead - Nextcloud&#34; target=&#34;_blank&#34; &gt;Digital sovereignty in Europe: what still lies ahead&lt;/a&gt;« für nextcloud.com&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Digital sovereignty is not about replacing Microsoft or Google overnight. Handelsblatt is right on that. The goal is freedom of action: the ability to switch, negotiate, and operate without geopolitical single points of failure.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Jos Poortvliet schreibt in »<a href="https://nextcloud.com/blog/digital-sovereignty-in-europe-what-still-lies-ahead/" title="Digital sovereignty in Europe: what still lies ahead - Nextcloud" target="_blank" >Digital sovereignty in Europe: what still lies ahead</a>« für nextcloud.com</p>
+<blockquote>
+<p>Digital sovereignty is not about replacing Microsoft or Google overnight. Handelsblatt is right on that. The goal is freedom of action: the ability to switch, negotiate, and operate without geopolitical single points of failure.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

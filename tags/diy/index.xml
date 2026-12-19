@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>diy on maik.io</title>
+    <link>https://maik.io/tags/diy/</link>
+    <description>Recent content in diy on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Sat, 13 Feb 2021 12:02:00 +0000</lastBuildDate>
+    <atom:link href="https://maik.io/tags/diy/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Luftreiniger</title>
+      <link>https://maik.io/notes/2021-02-13-luftreiniger/</link>
+      <pubDate>Sat, 13 Feb 2021 12:02:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2021-02-13-luftreiniger/</guid>
+      <description>&lt;p&gt;Als Hausstauballergiker spielte ich schon mit dem Gedanken, mir einen Luftreiniger zuzulegen. Nach dem &lt;a href=&#34;https://stadt-bremerhaven.de/luftreiniger-viele-modelle-koenne-man-sich-laut-vergleichstest-sparen/&#34; target=&#34;_blank&#34; &gt;Beitrag von André Westphal&lt;/a&gt; für Stadt-Bremerhaven.de habe ich den Gedanken aber wieder verworfen.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;So kann man direkt zusammenfassen: Selbstgebaute DIY-Luftreiniger schlugen sich im Vergleichstest besser als teure Produkte von etwa Dyson. So behaupten viele Hersteller, dass ihre Luftreiniger für Sicherheit sorgen würden oder UV-C-Licht im Zimmer Bakterien und Viren abtöten würde. Jeffrey Siegel, besagter Professor aus Toronto, spricht da auch von einem „Marketing Dschungel“. Gemeinsam getestet hat man nun folgende Produkte: Levoit LV-H132, GermGuardian AC5350B, Dyson Pure Hot + Cool, BlueAir Blue Pure 211+ und den Honeywell HPA 160 plus eine DIY-Konstruktion.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Als Hausstauballergiker spielte ich schon mit dem Gedanken, mir einen Luftreiniger zuzulegen. Nach dem <a href="https://stadt-bremerhaven.de/luftreiniger-viele-modelle-koenne-man-sich-laut-vergleichstest-sparen/" target="_blank" >Beitrag von André Westphal</a> für Stadt-Bremerhaven.de habe ich den Gedanken aber wieder verworfen.</p>
+<blockquote>
+<p>So kann man direkt zusammenfassen: Selbstgebaute DIY-Luftreiniger schlugen sich im Vergleichstest besser als teure Produkte von etwa Dyson. So behaupten viele Hersteller, dass ihre Luftreiniger für Sicherheit sorgen würden oder UV-C-Licht im Zimmer Bakterien und Viren abtöten würde. Jeffrey Siegel, besagter Professor aus Toronto, spricht da auch von einem „Marketing Dschungel“. Gemeinsam getestet hat man nun folgende Produkte: Levoit LV-H132, GermGuardian AC5350B, Dyson Pure Hot + Cool, BlueAir Blue Pure 211+ und den Honeywell HPA 160 plus eine DIY-Konstruktion.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>DIY: Virtual-Wall für iRobot Roomba</title>
+      <link>https://maik.io/notes/2018-02-02-diy-virtual-wall-fur-irobot-roomba/</link>
+      <pubDate>Thu, 01 Feb 2018 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-02-02-diy-virtual-wall-fur-irobot-roomba/</guid>
+      <description>&lt;p&gt;Einige unserer Türschwellen sind nicht voll Roomba-kompatibel. Der Staubsauger fährt in einer Richtung hinüber, kommt aber nicht wieder zurück, weil sich dort ein etwas steilerer Absatz befindet, der den Bumper auslöst. Die Schwelle wirkt sozusagen als Roomba-Ventil. Da bleibt einem nur, die Türen geschlossen zu halten oder der Bau einer (virtuellen) Wand.&lt;/p&gt;
+&lt;p&gt;Eine virtuelle Wand ist ein einfaches Infrarot-Signal, das dem Roomba mitteilt, dass es an dieser Stelle nicht weitergeht. Er verhält sich dann so, als würde er an einer Hardware-Wand entlangfahren.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Einige unserer Türschwellen sind nicht voll Roomba-kompatibel. Der Staubsauger fährt in einer Richtung hinüber, kommt aber nicht wieder zurück, weil sich dort ein etwas steilerer Absatz befindet, der den Bumper auslöst. Die Schwelle wirkt sozusagen als Roomba-Ventil. Da bleibt einem nur, die Türen geschlossen zu halten oder der Bau einer (virtuellen) Wand.</p>
+<p>Eine virtuelle Wand ist ein einfaches Infrarot-Signal, das dem Roomba mitteilt, dass es an dieser Stelle nicht weitergeht. Er verhält sich dann so, als würde er an einer Hardware-Wand entlangfahren.</p>
+<h4 id="benötigte-bauteile">Benötigte Bauteile</h4>
+<p>Virtuelle Wände kann man natürlich käuflich erwerben (zum Beispiel <a href="http://www.amazon.de/gp/product/B009ZC5CDY/ref=as_li_tl?ie=UTF8&amp;camp=1638&amp;creative=6742&amp;creativeASIN=B009ZC5CDY&amp;linkCode=as2&amp;tag=amazon.de-21" target="_blank" >drüben bei Amazon</a>). Ich hatte die benötigten Teile für eine Arduino-Virtual-Wall in meiner Bastelkiste rumliegen, also habe ich mir mal so eine Wand selbst gebaut. Folgende Teile habe ich für den Prototyp verwendet:</p>
+<ul>
+<li>1 Arduino (hier Arduino Nano)</li>
+<li>1 Infrarot-LED (hier TSAL5100)</li>
+<li>1 Widerstand (hier 39 Ohm)</li>
+</ul>
+<p>Alles in allem kosten diese Bauteile so ca. 5 Euro.</p>
+<p>Die TSAL5100 Infrarot-LED hat ihre Peak-Wellenlänge bei 940 nm. Das scheint für den Roomba optimal zu passen. Der Abstrahlwinkel beträgt ± 10 Grad. Gefühlt scheint mir das etwas viel zu sein. In einem Abstand von 3 Metern hat der „Strahl“ bei 20 Grad Abstrahlwinkel schon einen Durchmesser von gut einem Meter. Entsprechend abgeschwächt ist das Signal, das beim Roomba ankommt. Trotzdem erkennt er das Signal bei dieser Entfernung noch sicher.</p>
+<h4 id="schaltplan">Schaltplan</h4>
+<p><img loading="lazy" src="https://file.maik.io/2018/2018-02-diy-virtual-wall-fur-irobot-roomba.jpg" alt=""  />
+</p>
+<p>Naja, einen Schaltplan benötigt man für meine Virtual Wall eigentlich nicht. Ich habe trotzdem mal schnell einen gezeichnet. Meine Virtual Wall soll die <a href="https://github.com/z3t0/Arduino-IRremote" target="_blank" >Arduino-IRremote Library</a> verwenden. Diese Library verwendet standardmäßig den Pin D3 des Arduino. Von D3 führt der Weg also über den Vorwiderstand (39 Ohm) weiter zur IR-LED und zurück zu einem der GND-Pins des Arduino.</p>
+<h4 id="software">Software</h4>
+<p>Die Software muss wie auch bei „normalen“ Fernbedienungen ein 38kHz Träger-Signal erzeugen. Dieses Signal wird mit 1kHz moduliert. Das heißt, die 38kHz-Pulse werden in jeder Millisekunde ein- bzw. ausgeschaltet. Das ist mit dem Arduino leicht zu realisieren. Noch einfacher geht es mit der Arduino-IRremote-Library:</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Eigene Apps auf dem Apple TV</title>
+      <link>https://maik.io/notes/2014-02-12-eigene-apps-auf-dem-apple-tv/</link>
+      <pubDate>Wed, 12 Feb 2014 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2014-02-12-eigene-apps-auf-dem-apple-tv/</guid>
+      <description>&lt;h3 id=&#34;david-schuetz-für-intrepidusgroupcom&#34;&gt;&lt;a href=&#34;https://intrepidusgroup.com/insight/2014/02/atv-cert-pinning/&#34; target=&#34;_blank&#34; &gt;David Schuetz für intrepidusgroup.com&lt;/a&gt;&lt;/h3&gt;
+&lt;blockquote&gt;
+&lt;p&gt;If your ATV is on 6.x, and it doesn’t already have the Add Site profile loaded, then you can’t add it, unless you get a profile signed by Apple. And since the Apple TV program isn’t open to the public, you can’t get that profile. So, we’re pretty much stuck.Great for Security. Lousy for DIY Apple TV hackers. Right? Well, there is one workaround: If your ATV is on 5.2 or 5.3, you can still add the profile (you just won’t see the button), and then upgrade to 6.0, and, boom!, the Add Site application is available, and fully functional.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<h3 id="david-schuetz-für-intrepidusgroupcom"><a href="https://intrepidusgroup.com/insight/2014/02/atv-cert-pinning/" target="_blank" >David Schuetz für intrepidusgroup.com</a></h3>
+<blockquote>
+<p>If your ATV is on 6.x, and it doesn’t already have the Add Site profile loaded, then you can’t add it, unless you get a profile signed by Apple. And since the Apple TV program isn’t open to the public, you can’t get that profile. So, we’re pretty much stuck.Great for Security. Lousy for DIY Apple TV hackers. Right? Well, there is one workaround: If your ATV is on 5.2 or 5.3, you can still add the profile (you just won’t see the button), and then upgrade to 6.0, and, boom!, the Add Site application is available, and fully functional.</p>
+</blockquote>
+<p>Abgesehen davon, dass ich denke, dass Apple ohnehin bald einen App Store für den Apple TV veröffentlichen wird, ist das eine sehr erfreuliche Nachricht.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Wie ein Buchrücken zur Router-Verkleidung wird</title>
+      <link>https://maik.io/notes/2012-06-05-wie-ein-buchrucken-zur-router-verkleidung-wird/</link>
+      <pubDate>Tue, 05 Jun 2012 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2012-06-05-wie-ein-buchrucken-zur-router-verkleidung-wird/</guid>
+      <description>&lt;p&gt;Wenn ich die Wahl habe, kaufe ich gerne Hardware, die auch gut aussieht. Leider gibt es von bestimmten Produktgruppen keine schönen Alternativen, oder sie sind technisch deutlich unterlegen.&lt;/p&gt;
+&lt;p&gt;Doch mit ein paar kleinen Tricks kann man Hardware leicht aufhübschen. Ein schönes Beispiel liefert die Bloggerin Ana Maria Muñoz in ihrem Blogpost &lt;a href=&#34;http://www.anamublog.com/re-style-your-wireless-internet-router-diy/&#34; target=&#34;_blank&#34; &gt;re-style your wireless internet router {diy}&lt;/a&gt;. Sie zeigt, wie ihr einen hässlichen Router als hübsches altes Buch tarnen könnt.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Wenn ich die Wahl habe, kaufe ich gerne Hardware, die auch gut aussieht. Leider gibt es von bestimmten Produktgruppen keine schönen Alternativen, oder sie sind technisch deutlich unterlegen.</p>
+<p>Doch mit ein paar kleinen Tricks kann man Hardware leicht aufhübschen. Ein schönes Beispiel liefert die Bloggerin Ana Maria Muñoz in ihrem Blogpost <a href="http://www.anamublog.com/re-style-your-wireless-internet-router-diy/" target="_blank" >re-style your wireless internet router {diy}</a>. Sie zeigt, wie ihr einen hässlichen Router als hübsches altes Buch tarnen könnt.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

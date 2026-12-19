@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>imported on maik.io</title>
+    <link>https://maik.io/en/tags/imported/</link>
+    <description>Recent content in imported on maik.io</description>
+    <generator>maik.io</generator>
+    <language>en</language>
+    <lastBuildDate>Mon, 03 Mar 2014 23:00:00 +0000</lastBuildDate>
+    <atom:link href="https://maik.io/en/tags/imported/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Twitter Cards in WordPress</title>
+      <link>https://maik.io/en/notes/2014-03-03-twitter-cards-in-wordpress/</link>
+      <pubDate>Mon, 03 Mar 2014 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2014-03-03-twitter-cards-in-wordpress/</guid>
+      <description>&lt;p&gt;Since around mid-2012, Twitter has supported &lt;a href=&#34;https://dev.twitter.com/docs/cards&#34; target=&#34;_blank&#34; &gt;Twitter Cards&lt;/a&gt;. Twitter Cards are meant to give Twitter users a preview of posted links. You can present video, images, or text snippets as a preview. The following code lets WordPress users optimize their theme for Twitter Cards.&lt;/p&gt;
+&lt;p&gt;First, add the following code to the &lt;code&gt;function.php&lt;/code&gt; of your WordPress theme; once you&amp;rsquo;ve done that, you still need to apply for Cards with Twitter &lt;a href=&#34;https://dev.twitter.com/docs/cards&#34; target=&#34;_blank&#34; &gt;registrieren&lt;/a&gt;.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Since around mid-2012, Twitter has supported <a href="https://dev.twitter.com/docs/cards" target="_blank" >Twitter Cards</a>. Twitter Cards are meant to give Twitter users a preview of posted links. You can present video, images, or text snippets as a preview. The following code lets WordPress users optimize their theme for Twitter Cards.</p>
+<p>First, add the following code to the <code>function.php</code> of your WordPress theme; once you&rsquo;ve done that, you still need to apply for Cards with Twitter <a href="https://dev.twitter.com/docs/cards" target="_blank" >registrieren</a>.</p>
+<p>Once Twitter has given the okay, the Twitter Cards will appear automatically when someone posts one of your articles on Twitter.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-HTML" data-lang="HTML"><span class="line"><span class="cl">//Add Twitter Cards Meta Info
+</span></span><span class="line"><span class="cl">function add_twitter_card_info() {
+</span></span><span class="line"><span class="cl">global $post;
+</span></span><span class="line"><span class="cl">if ( !is_singular())
+</span></span><span class="line"><span class="cl">return;
+</span></span><span class="line"><span class="cl">echo &#39;<span class="p">&lt;</span><span class="nt">meta</span> <span class="na">name</span><span class="o">=</span><span class="s">&#34;twitter:card&#34;</span> <span class="na">content</span><span class="o">=</span><span class="s">&#34;summary&#34;</span><span class="p">/&gt;</span>&#39;;
+</span></span><span class="line"><span class="cl">echo &#39;<span class="p">&lt;</span><span class="nt">meta</span> <span class="na">name</span><span class="o">=</span><span class="s">&#34;twitter:url&#34;</span> <span class="na">content</span><span class="o">=</span><span class="s">&#34;&#39; . get_permalink() . &#39;&#34;</span><span class="p">/&gt;</span>&#39;;
+</span></span><span class="line"><span class="cl">echo &#39;<span class="p">&lt;</span><span class="nt">meta</span> <span class="na">name</span><span class="o">=</span><span class="s">&#34;twitter:title&#34;</span> <span class="na">content</span><span class="o">=</span><span class="s">&#34;&#39; . get_the_title() . &#39;&#34;</span><span class="p">/&gt;</span>&#39;;
+</span></span><span class="line"><span class="cl">echo &#39;<span class="p">&lt;</span><span class="nt">meta</span> <span class="na">name</span><span class="o">=</span><span class="s">&#34;twitter:description&#34;</span> <span class="na">content</span><span class="o">=</span><span class="s">&#34;&#39; . get_the_excerpt() . &#39;&#34;</span><span class="p">/&gt;</span>&#39;;
+</span></span><span class="line"><span class="cl">echo &#39;<span class="p">&lt;</span><span class="nt">meta</span> <span class="na">name</span><span class="o">=</span><span class="s">&#34;twitter:site&#34;</span> <span class="na">content</span><span class="o">=</span><span class="s">&#34;SumTips&#34;</span><span class="p">/&gt;</span>&#39;; //optional: Username des Blogs
+</span></span><span class="line"><span class="cl">echo &#39;<span class="p">&lt;</span><span class="nt">meta</span> <span class="na">name</span><span class="o">=</span><span class="s">&#34;twitter:creator&#34;</span> <span class="na">content</span><span class="o">=</span><span class="s">&#34;SumTips&#34;</span><span class="p">/&gt;</span>&#39;; //optional: Username des Autors
+</span></span><span class="line"><span class="cl">if(!has_post_thumbnail( $post-&gt;ID )) { //Bild das angezeigt werden soll, wenn es kein Artikelbild gibt
+</span></span><span class="line"><span class="cl">$default_image=&#34;http://example.com/image.jpg&#34;; //gib hier die URL für das Alternativbild an
+</span></span><span class="line"><span class="cl">echo &#39;<span class="p">&lt;</span><span class="nt">meta</span> <span class="na">name</span><span class="o">=</span><span class="s">&#34;twitter:image&#34;</span> <span class="na">content</span><span class="o">=</span><span class="s">&#34;&#39; . $default_image . &#39;&#34;</span><span class="p">/&gt;</span>&#39;;
+</span></span><span class="line"><span class="cl">}
+</span></span><span class="line"><span class="cl">else{
+</span></span><span class="line"><span class="cl">$thumbnail_src = wp_get_attachment_image_src( get_post_thumbnail_id( $post-&gt;ID ), &#39;medium&#39; );
+</span></span><span class="line"><span class="cl">echo &#39;<span class="p">&lt;</span><span class="nt">meta</span> <span class="na">name</span><span class="o">=</span><span class="s">&#34;twitter:image&#34;</span> <span class="na">content</span><span class="o">=</span><span class="s">&#34;&#39; . esc_attr( $thumbnail_src[0] ) . &#39;&#34;</span><span class="p">/&gt;</span>&#39;;
+</span></span><span class="line"><span class="cl">}
+</span></span><span class="line"><span class="cl">echo &#34;n&#34;;
+</span></span><span class="line"><span class="cl">}
+</span></span><span class="line"><span class="cl">add_action( &#39;wp_head&#39;, &#39;add_twitter_card_info&#39;);
+</span></span></code></pre></div><p>One last quick summary of the code. The code takes an excerpt of your post, uses your name as the author, and uses the post’s featured image. If no featured image is present, you need to provide an alternative image in the code. The entire code is then loaded into the  of your theme when the page is requested.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

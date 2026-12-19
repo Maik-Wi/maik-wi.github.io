@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>tracker on maik.io</title>
+    <link>https://maik.io/tags/tracker/</link>
+    <description>Recent content in tracker on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Sat, 04 Jan 2025 11:29:07 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/tracker/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Solidtime</title>
+      <link>https://maik.io/notes/2025-01-04-solidtime/</link>
+      <pubDate>Sat, 04 Jan 2025 11:29:07 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-01-04-solidtime/</guid>
+      <description>&lt;p&gt;Das Jahr hat gerade erst begonnen und es könnte ein guter Zeitpunkt sein, um sich vorzunehmen, die Projektarbeitszeiten effizienter zu verfolgen. Hierbei kann »&lt;a href=&#34;https://www.solidtime.io/&#34; title=&#34;Solidtime&#34; target=&#34;_blank&#34; &gt;Solidtime&lt;/a&gt;« eine hilfreiche Unterstützung bieten. Diese &lt;a href=&#34;https://github.com/solidtime-io/solidtime?tab=readme-ov-file&#34; target=&#34;_blank&#34; &gt;Open-Source-Anwendung&lt;/a&gt; lässt sich entweder über Docker auf der eigenen Hardware installieren oder gegen eine geringe Gebühr beim Softwareanbieter nutzen. Solidtime überzeugt durch übersichtliche Grafiken und ist sowohl benutzerfreundlich als auch leicht verständlich.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Das Jahr hat gerade erst begonnen und es könnte ein guter Zeitpunkt sein, um sich vorzunehmen, die Projektarbeitszeiten effizienter zu verfolgen. Hierbei kann »<a href="https://www.solidtime.io/" title="Solidtime" target="_blank" >Solidtime</a>« eine hilfreiche Unterstützung bieten. Diese <a href="https://github.com/solidtime-io/solidtime?tab=readme-ov-file" target="_blank" >Open-Source-Anwendung</a> lässt sich entweder über Docker auf der eigenen Hardware installieren oder gegen eine geringe Gebühr beim Softwareanbieter nutzen. Solidtime überzeugt durch übersichtliche Grafiken und ist sowohl benutzerfreundlich als auch leicht verständlich.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>OpenHaystack</title>
+      <link>https://maik.io/notes/2021-03-04-openhaystack/</link>
+      <pubDate>Thu, 04 Mar 2021 21:03:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2021-03-04-openhaystack/</guid>
+      <description>&lt;p&gt;Secure Mobile Networking Lab auf &lt;a href=&#34;https://github.com/seemoo-lab/openhaystack&#34; title=&#34;seemoo-lab/openhaystack&#34; target=&#34;_blank&#34; &gt;GitHub&lt;/a&gt;&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;OpenHaystack is a framework for tracking personal Bluetooth devices via Apple’s massive Find My network. Use it to create your own tracking tags that you can append to physical objects (keyrings, backpacks, …) or integrate it into other Bluetooth-capable devices such as notebooks.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Noch bevor Apple die AirTags offiziell vorstellen konnte, veröffentlichten ein paar Darmstädter Studenten eine reverse-engineerte Version auf GitHub.&lt;/p&gt;
+&lt;p&gt;Ich hoffe, das Protokoll wird von Apple nun nicht mehr geändert, damit die offene Version lange Bestand hat. Ich denke da an einen Raspberry-Tracker am Fahrrad oder im Auto.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Secure Mobile Networking Lab auf <a href="https://github.com/seemoo-lab/openhaystack" title="seemoo-lab/openhaystack" target="_blank" >GitHub</a></p>
+<blockquote>
+<p>OpenHaystack is a framework for tracking personal Bluetooth devices via Apple’s massive Find My network. Use it to create your own tracking tags that you can append to physical objects (keyrings, backpacks, …) or integrate it into other Bluetooth-capable devices such as notebooks.</p>
+</blockquote>
+<p>Noch bevor Apple die AirTags offiziell vorstellen konnte, veröffentlichten ein paar Darmstädter Studenten eine reverse-engineerte Version auf GitHub.</p>
+<p>Ich hoffe, das Protokoll wird von Apple nun nicht mehr geändert, damit die offene Version lange Bestand hat. Ich denke da an einen Raspberry-Tracker am Fahrrad oder im Auto.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

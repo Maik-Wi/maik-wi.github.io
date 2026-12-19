@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>practices on maik.io</title>
+    <link>https://maik.io/tags/practices/</link>
+    <description>Recent content in practices on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Tue, 13 Aug 2024 19:58:00 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/practices/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Abhängigkeiten sogar um das Fünf- bis Sechsfache erhöhen</title>
+      <link>https://maik.io/notes/2024-08-13-abhaengigkeiten-sogar-um-das-fuenf--bis-sechsfache-erhoehen/</link>
+      <pubDate>Tue, 13 Aug 2024 19:58:00 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-08-13-abhaengigkeiten-sogar-um-das-fuenf--bis-sechsfache-erhoehen/</guid>
+      <description>&lt;p&gt;Robert Lippert schreibt in »&lt;a href=&#34;https://www.heise.de/news/Software-Security-Entwickler-ertrinken-in-technischen-Schulden-9829755.html?seite=all&#34; title=&#34;Software Security: Entwickler ertrinken in technischen Schulden&#34; target=&#34;_blank&#34; &gt;Entwickler ertrinken in technischen Schulden&lt;/a&gt;« für heise.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Die Ursachen für Sicherheitsprobleme sind laut Studie dabei nicht so eindeutig identifizierbar, wie viele Menschen meinen. 70,2 Prozent der untersuchten Anwendungen weisen sicherheitsrelevante Fehler in Drittanbietercode auf, wie eingebundenen Bibliotheken oder quelloffenem Code; doch auch unternehmenseigene Anwendungen sind zu 63,4 Prozent mit Fehlern ihrer Development-Teams belastet.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Die Anzahl der direkten und transitiven Abhängigkeiten variiert dabei je nach Programmiersprache, wobei die &amp;ldquo;Abhängigkeiten der Abhängigkeiten&amp;rdquo; in den meisten Fällen die Lieferkette verdoppeln. Sprachen wie Java und JavaScript können die Zahl der Abhängigkeiten sogar um das Fünf- bis Sechsfache erhöhen.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Robert Lippert schreibt in »<a href="https://www.heise.de/news/Software-Security-Entwickler-ertrinken-in-technischen-Schulden-9829755.html?seite=all" title="Software Security: Entwickler ertrinken in technischen Schulden" target="_blank" >Entwickler ertrinken in technischen Schulden</a>« für heise.de</p>
+<blockquote>
+<p>Die Ursachen für Sicherheitsprobleme sind laut Studie dabei nicht so eindeutig identifizierbar, wie viele Menschen meinen. 70,2 Prozent der untersuchten Anwendungen weisen sicherheitsrelevante Fehler in Drittanbietercode auf, wie eingebundenen Bibliotheken oder quelloffenem Code; doch auch unternehmenseigene Anwendungen sind zu 63,4 Prozent mit Fehlern ihrer Development-Teams belastet.</p>
+</blockquote>
+<blockquote>
+<p>Die Anzahl der direkten und transitiven Abhängigkeiten variiert dabei je nach Programmiersprache, wobei die &ldquo;Abhängigkeiten der Abhängigkeiten&rdquo; in den meisten Fällen die Lieferkette verdoppeln. Sprachen wie Java und JavaScript können die Zahl der Abhängigkeiten sogar um das Fünf- bis Sechsfache erhöhen.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

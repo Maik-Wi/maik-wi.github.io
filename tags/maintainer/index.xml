@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>maintainer on maik.io</title>
+    <link>https://maik.io/tags/maintainer/</link>
+    <description>Recent content in maintainer on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Tue, 03 Nov 2026 21:16:20 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/maintainer/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Business Continuity</title>
+      <link>https://maik.io/notes/2026-11-03-business-continuity/</link>
+      <pubDate>Tue, 03 Nov 2026 21:16:20 +0100</pubDate>
+      <guid>https://maik.io/notes/2026-11-03-business-continuity/</guid>
+      <description>&lt;p&gt;Falk Steiner schreibt in »&lt;a href=&#34;https://www.heise.de/meinung/Kommentar-Merz-hohles-Souveraenitaetsversprechen-11510653.html?seite=all&#34; title=&#34;Google-Cloud sei „sicher“: Kanzler-TÜV gegen Expertenmeinungen&#34; target=&#34;_blank&#34; &gt;Google-Cloud sei „sicher“: Kanzler-TÜV gegen Expertenmeinungen&lt;/a&gt;« für heise.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Die Auswahl des Cloudanbieters ist keine Herzensangelegenheit, sondern eine nüchterne, rationale Abwägung entlang vorab definierter Kriterien. Eines davon ist die Business Continuity. Also die Fähigkeit, den Betrieb im Krisenfall aufrechtzuerhalten. Genau dies ist aber der Pferdefuß der US-Cloudanbieter. Das ist allen Beteiligten längst bewusst.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Keine neue Erkenntnis aber wahr.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Falk Steiner schreibt in »<a href="https://www.heise.de/meinung/Kommentar-Merz-hohles-Souveraenitaetsversprechen-11510653.html?seite=all" title="Google-Cloud sei „sicher“: Kanzler-TÜV gegen Expertenmeinungen" target="_blank" >Google-Cloud sei „sicher“: Kanzler-TÜV gegen Expertenmeinungen</a>« für heise.de</p>
+<blockquote>
+<p>Die Auswahl des Cloudanbieters ist keine Herzensangelegenheit, sondern eine nüchterne, rationale Abwägung entlang vorab definierter Kriterien. Eines davon ist die Business Continuity. Also die Fähigkeit, den Betrieb im Krisenfall aufrechtzuerhalten. Genau dies ist aber der Pferdefuß der US-Cloudanbieter. Das ist allen Beteiligten längst bewusst.</p>
+</blockquote>
+<p>Keine neue Erkenntnis aber wahr.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Fünf Prozent</title>
+      <link>https://maik.io/notes/2026-10-12-fuenf-prozent/</link>
+      <pubDate>Mon, 12 Oct 2026 20:26:21 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-10-12-fuenf-prozent/</guid>
+      <description>&lt;p&gt;Marcel Lotz schreibt in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/warum-ki-souveraenitaet-bei-open-source-maintainern-beginnt&#34; title=&#34;Wer sichert das Fundament? : Warum KI-Souveränität bei Open-Source-Maintainern beginnt&#34; target=&#34;_blank&#34; &gt;Wer sichert das Fundament? : Warum KI-Souveränität bei Open-Source-Maintainern beginnt&lt;/a&gt;« für tagesspiegel.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Dieses Fundament hängt an erstaunlich wenigen Menschen. Laut einer Studie der Harvard Business School gehen 96 Prozent des wirtschaftlichen Werts von Open Source auf nur fünf Prozent der Entwickler:innen zurück, wenige tausend Personen weltweit. Die Nutzung dagegen explodiert: Das Python-Paketverzeichnis PyPI verzeichnete 2025 rund 805 Milliarden Downloads, die Hälfte mehr als im Vorjahr, getrieben durch KI. Python ist eine zentrale Sprache der KI-Entwicklung; über PyPI beziehen Forschung, Unternehmen und zunehmend KI-Agenten selbst die Bausteine, mit denen Modelle trainiert und betrieben werden.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Marcel Lotz schreibt in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/warum-ki-souveraenitaet-bei-open-source-maintainern-beginnt" title="Wer sichert das Fundament? : Warum KI-Souveränität bei Open-Source-Maintainern beginnt" target="_blank" >Wer sichert das Fundament? : Warum KI-Souveränität bei Open-Source-Maintainern beginnt</a>« für tagesspiegel.de</p>
+<blockquote>
+<p>Dieses Fundament hängt an erstaunlich wenigen Menschen. Laut einer Studie der Harvard Business School gehen 96 Prozent des wirtschaftlichen Werts von Open Source auf nur fünf Prozent der Entwickler:innen zurück, wenige tausend Personen weltweit. Die Nutzung dagegen explodiert: Das Python-Paketverzeichnis PyPI verzeichnete 2025 rund 805 Milliarden Downloads, die Hälfte mehr als im Vorjahr, getrieben durch KI. Python ist eine zentrale Sprache der KI-Entwicklung; über PyPI beziehen Forschung, Unternehmen und zunehmend KI-Agenten selbst die Bausteine, mit denen Modelle trainiert und betrieben werden.</p>
+</blockquote>
+<p>Marcel Lotz ist Leiter des Sovereign Tech Fund der Sovereign Tech Agency. Sein Artikel ist daher nicht neutral, aber dennoch gut.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Relies on OSS</title>
+      <link>https://maik.io/notes/2025-08-11-relies-on-oss/</link>
+      <pubDate>Mon, 11 Aug 2025 07:30:47 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-08-11-relies-on-oss/</guid>
+      <description>&lt;p&gt;Bill Doerrfeld schreibt in »&lt;a href=&#34;https://thenewstack.io/what-to-do-when-critical-open-source-projects-go-end-of-life/&#34; title=&#34;What To Do When Critical Open Source Projects Go End of Life&#34; target=&#34;_blank&#34; &gt;What To Do When Critical Open Source Projects Go End of Life&lt;/a&gt;« für thenewstack.io&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;“That doesn’t just mean money — it means showing up, contributing engineering time, asking thoughtful questions and understanding their roadmap,” said Hanlon. “If your business relies on OSS, you’re part of that ecosystem and part of the responsibility.”&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Bill Doerrfeld schreibt in »<a href="https://thenewstack.io/what-to-do-when-critical-open-source-projects-go-end-of-life/" title="What To Do When Critical Open Source Projects Go End of Life" target="_blank" >What To Do When Critical Open Source Projects Go End of Life</a>« für thenewstack.io</p>
+<blockquote>
+<p>“That doesn’t just mean money — it means showing up, contributing engineering time, asking thoughtful questions and understanding their roadmap,” said Hanlon. “If your business relies on OSS, you’re part of that ecosystem and part of the responsibility.”</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Engagement aufzugeben</title>
+      <link>https://maik.io/notes/2024-09-21-engagement-aufzugeben/</link>
+      <pubDate>Sat, 21 Sep 2024 12:44:09 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-09-21-engagement-aufzugeben/</guid>
+      <description>&lt;p&gt;Robert Lippert schreibt in »&lt;a href=&#34;https://www.heise.de/news/Viele-Open-Source-Maintainer-schmeissen-hin-steigender-Druck-auf-Projekte-9904636.html?seite=all&#34; title=&#34;Viele Open-Source-Maintainer schmeißen hin – steigender Druck auf Projekte&#34; target=&#34;_blank&#34; &gt;Viele Open-Source-Maintainer schmeißen hin – steigender Druck auf Projekte&lt;/a&gt;« für heise.del&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Und so ziehen es auch 38 Prozent der Befragten in Erwägung, ihr Engagement aufzugeben. 22 Prozent hätten diese Überlegung bereits in die Tat umgesetzt, so die Umfrage.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Robert Lippert schreibt in »<a href="https://www.heise.de/news/Viele-Open-Source-Maintainer-schmeissen-hin-steigender-Druck-auf-Projekte-9904636.html?seite=all" title="Viele Open-Source-Maintainer schmeißen hin – steigender Druck auf Projekte" target="_blank" >Viele Open-Source-Maintainer schmeißen hin – steigender Druck auf Projekte</a>« für heise.del</p>
+<blockquote>
+<p>Und so ziehen es auch 38 Prozent der Befragten in Erwägung, ihr Engagement aufzugeben. 22 Prozent hätten diese Überlegung bereits in die Tat umgesetzt, so die Umfrage.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Just 11%</title>
+      <link>https://maik.io/notes/2023-11-02-just-11-percent/</link>
+      <pubDate>Thu, 02 Nov 2023 21:56:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2023-11-02-just-11-percent/</guid>
+      <description>&lt;p&gt;Tom McKay schreibt in »&lt;a href=&#34;https://www.itbrew.com/stories/2023/11/01/just-11-of-open-source-packages-are-still-being-maintained-report&#34; title=&#34;Nur einen Moment…&#34; target=&#34;_blank&#34; &gt;Just 11% of open-source packages are still being maintained: report&lt;/a&gt;« für itbrew.com&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Just 11%, or around 118,000, of nearly 1.2 million Go, Java, JavaScript, .NET, and Python projects were receiving active support in the latest version of the survey. What’s more, 18.6% of the Java and JavaScript projects, which Sonatype listed as maintained in the 2022 version of the survey, no longer have maintainers.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Tom McKay schreibt in »<a href="https://www.itbrew.com/stories/2023/11/01/just-11-of-open-source-packages-are-still-being-maintained-report" title="Nur einen Moment…" target="_blank" >Just 11% of open-source packages are still being maintained: report</a>« für itbrew.com</p>
+<blockquote>
+<p>Just 11%, or around 118,000, of nearly 1.2 million Go, Java, JavaScript, .NET, and Python projects were receiving active support in the latest version of the survey. What’s more, 18.6% of the Java and JavaScript projects, which Sonatype listed as maintained in the 2022 version of the survey, no longer have maintainers.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

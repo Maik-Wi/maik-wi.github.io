@@ -1,0 +1,277 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>hack on maik.io</title>
+    <link>https://maik.io/tags/hack/</link>
+    <description>Recent content in hack on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Wed, 05 May 2021 19:05:00 +0000</lastBuildDate>
+    <atom:link href="https://maik.io/tags/hack/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>MacBook Pi</title>
+      <link>https://maik.io/notes/2021-05-05-macbook-pi/</link>
+      <pubDate>Wed, 05 May 2021 19:05:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2021-05-05-macbook-pi/</guid>
+      <description>&lt;p&gt;Der User &lt;a href=&#34;https://www.reddit.com/user/littlespleen/&#34; target=&#34;_blank&#34; &gt;littlespleen&lt;/a&gt; hat auf &lt;a href=&#34;https://www.reddit.com/r/raspberry_pi/comments/n4xzd0/macbook_pi_from_an_old_a1181_and_rpi4/&#34; title=&#34;Macbook Pi from an old A1181 and rpi4&#34; target=&#34;_blank&#34; &gt;reddit.net&lt;/a&gt; ein Projekt vorgestellt, bei dem er einen Raspberry Pi 4 in ein altes MacBook eingebaut hat.&lt;/p&gt;
+&lt;p&gt;Das Display steuert er mittels Controller-Board an, im CD-Laufwerk steckt eine Verlängerung des Kartenlesers.&lt;br&gt;
+Den Power-Button hat er mit den GPIO-Pins verbunden, und der Strom kommt aus einem kleinen Akku beziehungsweise von einem USB-C-Ladekabel.&lt;/p&gt;
+&lt;p&gt;Auf &lt;a href=&#34;https://youtu.be/q96JgvMsuWc&#34; target=&#34;_blank&#34; &gt;YouTube&lt;/a&gt; gibt es auch noch ein Video dazu. Ziemlich cool.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Der User <a href="https://www.reddit.com/user/littlespleen/" target="_blank" >littlespleen</a> hat auf <a href="https://www.reddit.com/r/raspberry_pi/comments/n4xzd0/macbook_pi_from_an_old_a1181_and_rpi4/" title="Macbook Pi from an old A1181 and rpi4" target="_blank" >reddit.net</a> ein Projekt vorgestellt, bei dem er einen Raspberry Pi 4 in ein altes MacBook eingebaut hat.</p>
+<p>Das Display steuert er mittels Controller-Board an, im CD-Laufwerk steckt eine Verlängerung des Kartenlesers.<br>
+Den Power-Button hat er mit den GPIO-Pins verbunden, und der Strom kommt aus einem kleinen Akku beziehungsweise von einem USB-C-Ladekabel.</p>
+<p>Auf <a href="https://youtu.be/q96JgvMsuWc" target="_blank" >YouTube</a> gibt es auch noch ein Video dazu. Ziemlich cool.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Vimeo doppelte Geschwindigkeit</title>
+      <link>https://maik.io/notes/2019-05-26-vimeo-doppelte-geschwindigkeit/</link>
+      <pubDate>Sun, 26 May 2019 20:15:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2019-05-26-vimeo-doppelte-geschwindigkeit/</guid>
+      <description>&lt;p&gt;Heute habe ich gelernt, wie man mit der Konsole im Browser im Grunde jedes HTML-Video in zweifacher oder 1,25-facher Geschwindigkeit abspielen kann.&lt;/p&gt;
+&lt;p&gt;Dazu öffnet man die Konsole des Browsers. Auf dem Mac unter Safari findet ihr diese unter &lt;code&gt;Entwickler &amp;gt; Javascript Konsole einblenden&lt;/code&gt;.&lt;/p&gt;
+&lt;p&gt;Hier gebt ihr dann folgenden Befehl ein.&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-javascript&#34; data-lang=&#34;javascript&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;kd&#34;&gt;var&lt;/span&gt; &lt;span class=&#34;nx&#34;&gt;video&lt;/span&gt; &lt;span class=&#34;o&#34;&gt;=&lt;/span&gt; &lt;span class=&#34;nb&#34;&gt;document&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;.&lt;/span&gt;&lt;span class=&#34;nx&#34;&gt;getElementsByTagName&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;(&lt;/span&gt;&lt;span class=&#34;s1&#34;&gt;&amp;#39;video&amp;#39;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;)[&lt;/span&gt;&lt;span class=&#34;mi&#34;&gt;0&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;];&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;nx&#34;&gt;video&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;.&lt;/span&gt;&lt;span class=&#34;nx&#34;&gt;playbackRate&lt;/span&gt; &lt;span class=&#34;o&#34;&gt;=&lt;/span&gt; &lt;span class=&#34;mf&#34;&gt;1.25&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Die 1,25 ist der gewünschte Wert für die Geschwindigkeit.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;1.0 = normale Geschwindigkeit&lt;/li&gt;
+&lt;li&gt;1.25 = 1/4 mal schneller &lt;em&gt;(meine Empfehlung)&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;2.0 = doppelt so schnell&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Danke &lt;a href=&#34;https://twitter.com/devdevcharlie/status/1132142623974600705&#34; target=&#34;_blank&#34; &gt;Charlie&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Heute habe ich gelernt, wie man mit der Konsole im Browser im Grunde jedes HTML-Video in zweifacher oder 1,25-facher Geschwindigkeit abspielen kann.</p>
+<p>Dazu öffnet man die Konsole des Browsers. Auf dem Mac unter Safari findet ihr diese unter <code>Entwickler &gt; Javascript Konsole einblenden</code>.</p>
+<p>Hier gebt ihr dann folgenden Befehl ein.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-javascript" data-lang="javascript"><span class="line"><span class="cl"><span class="kd">var</span> <span class="nx">video</span> <span class="o">=</span> <span class="nb">document</span><span class="p">.</span><span class="nx">getElementsByTagName</span><span class="p">(</span><span class="s1">&#39;video&#39;</span><span class="p">)[</span><span class="mi">0</span><span class="p">];</span>
+</span></span><span class="line"><span class="cl"><span class="nx">video</span><span class="p">.</span><span class="nx">playbackRate</span> <span class="o">=</span> <span class="mf">1.25</span><span class="p">;</span>
+</span></span></code></pre></div><p>Die 1,25 ist der gewünschte Wert für die Geschwindigkeit.</p>
+<ul>
+<li>1.0 = normale Geschwindigkeit</li>
+<li>1.25 = 1/4 mal schneller <em>(meine Empfehlung)</em></li>
+<li>2.0 = doppelt so schnell</li>
+</ul>
+<p>Danke <a href="https://twitter.com/devdevcharlie/status/1132142623974600705" target="_blank" >Charlie</a></p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>RFID controlled MP3 player</title>
+      <link>https://maik.io/notes/2018-10-13-rfid-controlled-mp3-player/</link>
+      <pubDate>Sat, 13 Oct 2018 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-10-13-rfid-controlled-mp3-player/</guid>
+      <description>&lt;p&gt;Bei den Ikea-Hackern bin ich auf ein Projekt von Claus Naeveke gestoßen, der im Grunde eine &lt;a href=&#34;https://tonies.de&#34; target=&#34;_blank&#34; &gt;Toniebox&lt;/a&gt; &lt;a href=&#34;https://www.ikeahackers.net/2018/10/rfid-shelf-mp3-player.html&#34; target=&#34;_blank&#34; &gt;in ein Ikea LACK-Regal gebaut&lt;/a&gt; hat.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;My “RFID Shelf”-project is a LACK shelf which is able to play music placing RFID (Radio Frequency Identification) tags on it. Essentially, you can say it’s an RFID controlled MP3 player. The reason for this project was I wanted to enable little kids to choose their own music or fairy tale like I did by switching tapes (or even vinyls) when I was a kid. In times of MP3 and Spotify that’s kind of hard, so I created this shelf. – Claus Naeveke am &lt;a href=&#34;https://www.ikeahackers.net/2018/10/rfid-shelf-mp3-player.html&#34; target=&#34;_blank&#34; &gt;12. Oktober 2018&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Bei den Ikea-Hackern bin ich auf ein Projekt von Claus Naeveke gestoßen, der im Grunde eine <a href="https://tonies.de" target="_blank" >Toniebox</a> <a href="https://www.ikeahackers.net/2018/10/rfid-shelf-mp3-player.html" target="_blank" >in ein Ikea LACK-Regal gebaut</a> hat.</p>
+<blockquote>
+<p>My “RFID Shelf”-project is a LACK shelf which is able to play music placing RFID (Radio Frequency Identification) tags on it. Essentially, you can say it’s an RFID controlled MP3 player. The reason for this project was I wanted to enable little kids to choose their own music or fairy tale like I did by switching tapes (or even vinyls) when I was a kid. In times of MP3 and Spotify that’s kind of hard, so I created this shelf. – Claus Naeveke am <a href="https://www.ikeahackers.net/2018/10/rfid-shelf-mp3-player.html" target="_blank" >12. Oktober 2018</a></p>
+</blockquote>
+<p>Eine vollständige Anleitung und die benötigte Software gibt’s <a href="https://github.com/TheNitek/RfidShelf/blob/master/README.md" target="_blank" >auf GitHub</a>.</p>
+<p>Ziemlich cool und nicht nur für Kids interessant.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Wireless charging to an older iPhone</title>
+      <link>https://maik.io/notes/2018-08-24-wireless-charging-to-an-older-iphone/</link>
+      <pubDate>Fri, 24 Aug 2018 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-08-24-wireless-charging-to-an-older-iphone/</guid>
+      <description>&lt;p&gt;Scotty kennen wir schon aus seinem &lt;a href=&#34;__GHOST_URL__/blog/have-a-headphone-jack&#34; &gt;Heatphone-Jack-Hack&lt;/a&gt; und nun rüstet er ein iPhone 7 mit Qi Wireless Charging aus. Auch bei diesem Video hatte ich großen Spaß beim Zusehen.&lt;/p&gt;
+&lt;h3 id=&#34;youtubecomwatchvyy5r-7dg&#34;&gt;&lt;a href=&#34;https://www.youtube.com/watch?v=YY5R-7dgbEA&#34; title=&#34;How We Added Wireless Charging to an iPhone - in China&#34; target=&#34;_blank&#34; &gt;youtube.com/watch?v=YY5R-7dg…&lt;/a&gt;&lt;/h3&gt;
+&lt;blockquote&gt;
+&lt;p&gt;You guys have been asking me for a long while now – Is it possible to add wireless charging to an older iPhone? Could you add wireless charging to an iPhone 7 or even a 6s? But it sounded pretty hard, so I held off. But I recently got a twitter DM from a Chinese guy named Yeke, who said he’d designed a circuit board (flex PCB) to do just this. So of course I had to go meet him, and try it for myself, which of course started me on an unexpect journey through the cell phone world of Huaqiangbei… – Michael FK Scotty Allen am &lt;a href=&#34;https://youtube.com/watch?v=YY5R-7dgbEA&#34; target=&#34;_blank&#34; &gt;22.08.2018&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Scotty kennen wir schon aus seinem <a href="__GHOST_URL__/blog/have-a-headphone-jack" >Heatphone-Jack-Hack</a> und nun rüstet er ein iPhone 7 mit Qi Wireless Charging aus. Auch bei diesem Video hatte ich großen Spaß beim Zusehen.</p>
+<h3 id="youtubecomwatchvyy5r-7dg"><a href="https://www.youtube.com/watch?v=YY5R-7dgbEA" title="How We Added Wireless Charging to an iPhone - in China" target="_blank" >youtube.com/watch?v=YY5R-7dg…</a></h3>
+<blockquote>
+<p>You guys have been asking me for a long while now – Is it possible to add wireless charging to an older iPhone? Could you add wireless charging to an iPhone 7 or even a 6s? But it sounded pretty hard, so I held off. But I recently got a twitter DM from a Chinese guy named Yeke, who said he’d designed a circuit board (flex PCB) to do just this. So of course I had to go meet him, and try it for myself, which of course started me on an unexpect journey through the cell phone world of Huaqiangbei… – Michael FK Scotty Allen am <a href="https://youtube.com/watch?v=YY5R-7dgbEA" target="_blank" >22.08.2018</a></p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Automatisierte Eingabe von Befehlen</title>
+      <link>https://maik.io/notes/2018-08-20-automatisierte-eingabe-von-befehlen/</link>
+      <pubDate>Mon, 20 Aug 2018 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-08-20-automatisierte-eingabe-von-befehlen/</guid>
+      <description>&lt;p&gt;Der Sicherheitsforscher Vincent Yiu demonstriert eine Sicherheitslücke, bei der sich ein USB-Kabel zum Aufladen von Smartphones oder anderen Geräten als Tastatur an einem Computer anmeldet und beliebige Tastaturbefehle ausführen kann.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Die Kabel verfügen über eine alternative Firmware und melden sich als Eingabeinterface (HID) an Computern an. Anschließend könnte eine automatisierte Eingabe von Befehlen einen Trojaner installieren, führt Yiu in einem Blogeintrag aus. – Dennis Schirrmacher am &lt;a href=&#34;https://www.heise.de/security/meldung/USBHarpoon-Gefaehrliche-USB-Ladekabel-vorgestellt-4142285.html&#34; target=&#34;_blank&#34; &gt;21.08.2018&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;In &lt;a href=&#34;https://vincentyiu.co.uk/usbninja/&#34; target=&#34;_blank&#34; &gt;seinem Blogpost&lt;/a&gt; demonstriert er das Ganze auch noch mal in einem Video.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Der Sicherheitsforscher Vincent Yiu demonstriert eine Sicherheitslücke, bei der sich ein USB-Kabel zum Aufladen von Smartphones oder anderen Geräten als Tastatur an einem Computer anmeldet und beliebige Tastaturbefehle ausführen kann.</p>
+<blockquote>
+<p>Die Kabel verfügen über eine alternative Firmware und melden sich als Eingabeinterface (HID) an Computern an. Anschließend könnte eine automatisierte Eingabe von Befehlen einen Trojaner installieren, führt Yiu in einem Blogeintrag aus. – Dennis Schirrmacher am <a href="https://www.heise.de/security/meldung/USBHarpoon-Gefaehrliche-USB-Ladekabel-vorgestellt-4142285.html" target="_blank" >21.08.2018</a></p>
+</blockquote>
+<p>In <a href="https://vincentyiu.co.uk/usbninja/" target="_blank" >seinem Blogpost</a> demonstriert er das Ganze auch noch mal in einem Video.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Simpler Spotify-Hack</title>
+      <link>https://maik.io/notes/2018-02-22-simpler-spotify-hack/</link>
+      <pubDate>Thu, 22 Feb 2018 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-02-22-simpler-spotify-hack/</guid>
+      <description>&lt;p&gt;Heute las ich von einem &lt;a href=&#34;https://www.musicbusinessworldwide.com/great-big-spotify-scam-bulgarian-playlister-swindle-way-fortune-streaming-service/&#34; target=&#34;_blank&#34; &gt;supersimplen Spotify-Hack&lt;/a&gt;, der Spotify vermutlich ein paar Millionen gekostet hat.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Man nehme viele kurze Einzelmusikstücke (die Lieder spielten im Schnitt ca. 43 Sekunden pro Titel, sie lagen somit knapp über den geforderten 30 Sekunden, für die gezahlt wird), fasse sie zu den beiden Playlists „Soulful Music“ und „Music from the heart“ (enthielt ca. 467 Tracks) zusammen, generiere 1200 Spotify-Premium-Accounts pro Playlist, programmiere einen Bot, um die eigenen Playlists immerwährend abzuspielen – und schon kann&amp;rsquo;s losgehen mit dem Geld verdienen. – &lt;a href=&#34;http://tarnkappe.info/genial-legal-betrueger-ergaunert-millionen-bei-spotify/&#34; target=&#34;_blank&#34; &gt;Antonia auf tarnkappe.info&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Heute las ich von einem <a href="https://www.musicbusinessworldwide.com/great-big-spotify-scam-bulgarian-playlister-swindle-way-fortune-streaming-service/" target="_blank" >supersimplen Spotify-Hack</a>, der Spotify vermutlich ein paar Millionen gekostet hat.</p>
+<blockquote>
+<p>Man nehme viele kurze Einzelmusikstücke (die Lieder spielten im Schnitt ca. 43 Sekunden pro Titel, sie lagen somit knapp über den geforderten 30 Sekunden, für die gezahlt wird), fasse sie zu den beiden Playlists „Soulful Music“ und „Music from the heart“ (enthielt ca. 467 Tracks) zusammen, generiere 1200 Spotify-Premium-Accounts pro Playlist, programmiere einen Bot, um die eigenen Playlists immerwährend abzuspielen – und schon kann&rsquo;s losgehen mit dem Geld verdienen. – <a href="http://tarnkappe.info/genial-legal-betrueger-ergaunert-millionen-bei-spotify/" target="_blank" >Antonia auf tarnkappe.info</a></p>
+</blockquote>
+<p>Kaum zu glauben, dass Spotify selbst keinen Algorithmus zur Sicherung des eigenen Geldes hat. Schöne neue Startupwelt. ‍♂️</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>DIY: Virtual-Wall für iRobot Roomba</title>
+      <link>https://maik.io/notes/2018-02-02-diy-virtual-wall-fur-irobot-roomba/</link>
+      <pubDate>Thu, 01 Feb 2018 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-02-02-diy-virtual-wall-fur-irobot-roomba/</guid>
+      <description>&lt;p&gt;Einige unserer Türschwellen sind nicht voll Roomba-kompatibel. Der Staubsauger fährt in einer Richtung hinüber, kommt aber nicht wieder zurück, weil sich dort ein etwas steilerer Absatz befindet, der den Bumper auslöst. Die Schwelle wirkt sozusagen als Roomba-Ventil. Da bleibt einem nur, die Türen geschlossen zu halten oder der Bau einer (virtuellen) Wand.&lt;/p&gt;
+&lt;p&gt;Eine virtuelle Wand ist ein einfaches Infrarot-Signal, das dem Roomba mitteilt, dass es an dieser Stelle nicht weitergeht. Er verhält sich dann so, als würde er an einer Hardware-Wand entlangfahren.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Einige unserer Türschwellen sind nicht voll Roomba-kompatibel. Der Staubsauger fährt in einer Richtung hinüber, kommt aber nicht wieder zurück, weil sich dort ein etwas steilerer Absatz befindet, der den Bumper auslöst. Die Schwelle wirkt sozusagen als Roomba-Ventil. Da bleibt einem nur, die Türen geschlossen zu halten oder der Bau einer (virtuellen) Wand.</p>
+<p>Eine virtuelle Wand ist ein einfaches Infrarot-Signal, das dem Roomba mitteilt, dass es an dieser Stelle nicht weitergeht. Er verhält sich dann so, als würde er an einer Hardware-Wand entlangfahren.</p>
+<h4 id="benötigte-bauteile">Benötigte Bauteile</h4>
+<p>Virtuelle Wände kann man natürlich käuflich erwerben (zum Beispiel <a href="http://www.amazon.de/gp/product/B009ZC5CDY/ref=as_li_tl?ie=UTF8&amp;camp=1638&amp;creative=6742&amp;creativeASIN=B009ZC5CDY&amp;linkCode=as2&amp;tag=amazon.de-21" target="_blank" >drüben bei Amazon</a>). Ich hatte die benötigten Teile für eine Arduino-Virtual-Wall in meiner Bastelkiste rumliegen, also habe ich mir mal so eine Wand selbst gebaut. Folgende Teile habe ich für den Prototyp verwendet:</p>
+<ul>
+<li>1 Arduino (hier Arduino Nano)</li>
+<li>1 Infrarot-LED (hier TSAL5100)</li>
+<li>1 Widerstand (hier 39 Ohm)</li>
+</ul>
+<p>Alles in allem kosten diese Bauteile so ca. 5 Euro.</p>
+<p>Die TSAL5100 Infrarot-LED hat ihre Peak-Wellenlänge bei 940 nm. Das scheint für den Roomba optimal zu passen. Der Abstrahlwinkel beträgt ± 10 Grad. Gefühlt scheint mir das etwas viel zu sein. In einem Abstand von 3 Metern hat der „Strahl“ bei 20 Grad Abstrahlwinkel schon einen Durchmesser von gut einem Meter. Entsprechend abgeschwächt ist das Signal, das beim Roomba ankommt. Trotzdem erkennt er das Signal bei dieser Entfernung noch sicher.</p>
+<h4 id="schaltplan">Schaltplan</h4>
+<p><img loading="lazy" src="https://file.maik.io/2018/2018-02-diy-virtual-wall-fur-irobot-roomba.jpg" alt=""  />
+</p>
+<p>Naja, einen Schaltplan benötigt man für meine Virtual Wall eigentlich nicht. Ich habe trotzdem mal schnell einen gezeichnet. Meine Virtual Wall soll die <a href="https://github.com/z3t0/Arduino-IRremote" target="_blank" >Arduino-IRremote Library</a> verwenden. Diese Library verwendet standardmäßig den Pin D3 des Arduino. Von D3 führt der Weg also über den Vorwiderstand (39 Ohm) weiter zur IR-LED und zurück zu einem der GND-Pins des Arduino.</p>
+<h4 id="software">Software</h4>
+<p>Die Software muss wie auch bei „normalen“ Fernbedienungen ein 38kHz Träger-Signal erzeugen. Dieses Signal wird mit 1kHz moduliert. Das heißt, die 38kHz-Pulse werden in jeder Millisekunde ein- bzw. ausgeschaltet. Das ist mit dem Arduino leicht zu realisieren. Noch einfacher geht es mit der Arduino-IRremote-Library:</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Wo wir Ende der 90er waren</title>
+      <link>https://maik.io/notes/2018-01-19-wo-wir-ende-der-90er-waren/</link>
+      <pubDate>Fri, 19 Jan 2018 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-01-19-wo-wir-ende-der-90er-waren/</guid>
+      <description>&lt;h4 id=&#34;meltdown-und-spectre-dann-sind-wir-performancemäßig-wieder-am-ende-der-90er-&#34;&gt;&lt;a href=&#34;https://www.golem.de/news/meltdown-und-spectre-dann-sind-wir-performancemaessig-wieder-am-ende-der-90er-1801-132224.html&#34; target=&#34;_blank&#34; &gt;Meltdown und Spectre: “Dann sind wir performancemäßig wieder am Ende der 90er” →&lt;/a&gt;&lt;/h4&gt;
+&lt;blockquote&gt;
+&lt;p&gt;“Viele der mit Spectre und Meltdown bekanntgewordenen Probleme werden uns nach Meinung unseres Experten über die kommenden Jahre begleiten. Es gäbe zwar Möglichkeiten, die Sicherheitsprobleme etwa durch die komplette Deaktivierung der Branch-Prediction komplett zu verhindern. Doch dann, so Gruß, würden wir von der Performance her dort landen, wo wir Ende der 90er waren.”&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Der Artikel erklärt noch einmal sehr bildlich, was es mit Spectre und Meltdown auf sich hat und wie schlimm es wirklich ist.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<h4 id="meltdown-und-spectre-dann-sind-wir-performancemäßig-wieder-am-ende-der-90er-"><a href="https://www.golem.de/news/meltdown-und-spectre-dann-sind-wir-performancemaessig-wieder-am-ende-der-90er-1801-132224.html" target="_blank" >Meltdown und Spectre: “Dann sind wir performancemäßig wieder am Ende der 90er” →</a></h4>
+<blockquote>
+<p>“Viele der mit Spectre und Meltdown bekanntgewordenen Probleme werden uns nach Meinung unseres Experten über die kommenden Jahre begleiten. Es gäbe zwar Möglichkeiten, die Sicherheitsprobleme etwa durch die komplette Deaktivierung der Branch-Prediction komplett zu verhindern. Doch dann, so Gruß, würden wir von der Performance her dort landen, wo wir Ende der 90er waren.”</p>
+</blockquote>
+<p>Der Artikel erklärt noch einmal sehr bildlich, was es mit Spectre und Meltdown auf sich hat und wie schlimm es wirklich ist.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Permanent alles mitzuhören</title>
+      <link>https://maik.io/notes/2017-08-01-permanent-alles-mitzuhoren/</link>
+      <pubDate>Tue, 01 Aug 2017 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2017-08-01-permanent-alles-mitzuhoren/</guid>
+      <description>&lt;h3 id=&#34;hacker-können-alles-über-amazon-echo-mithören-&#34;&gt;&lt;a href=&#34;https://futurezone.at/digital-life/hacker-koennen-alles-ueber-amazon-echo-mithoeren/278.333.324&#34; target=&#34;_blank&#34; &gt;Hacker können alles über Amazon Echo mithören →&lt;/a&gt;&lt;/h3&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Der Sicherheitsforscher Mark Barnes hat nun allerdings ein älteres Amazon-Echo-Gerät dazu gebracht, permanent alles mitzuhören. Dazu muss man physisch eine SD-Karte einsetzen und die Firmware von Amazon Echo umschreiben.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Die Meldung überrascht zwar nicht, dennoch war es eine gute Entscheidung, vorerst kein Echo zu kaufen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<h3 id="hacker-können-alles-über-amazon-echo-mithören-"><a href="https://futurezone.at/digital-life/hacker-koennen-alles-ueber-amazon-echo-mithoeren/278.333.324" target="_blank" >Hacker können alles über Amazon Echo mithören →</a></h3>
+<blockquote>
+<p>Der Sicherheitsforscher Mark Barnes hat nun allerdings ein älteres Amazon-Echo-Gerät dazu gebracht, permanent alles mitzuhören. Dazu muss man physisch eine SD-Karte einsetzen und die Firmware von Amazon Echo umschreiben.</p>
+</blockquote>
+<p>Die Meldung überrascht zwar nicht, dennoch war es eine gute Entscheidung, vorerst kein Echo zu kaufen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Hacking Galaxy S8</title>
+      <link>https://maik.io/notes/2017-05-22-hacking-galaxy-s8/</link>
+      <pubDate>Mon, 22 May 2017 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2017-05-22-hacking-galaxy-s8/</guid>
+      <description>&lt;h3 id=&#34;hacking-the-samsung-galaxy-s8-irisscanner-&#34;&gt;&lt;a href=&#34;https://media.ccc.de/v/biometrie-s8-iris-en&#34; target=&#34;_blank&#34; &gt;Hacking the Samsung Galaxy S8 Irisscanner →&lt;/a&gt;&lt;/h3&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Mobile vendors have established fingerprints as a biometric feature to unlock smartphones. Now they turn to iris recognition, as do hackers. This video demonstrates how to circumvent the iris recognition of the Samsung Galaxy S8 flagship phone only using basic tools.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Das verlinkte Video zeigt ganz gut, dass keine teure Hardware nötig ist, um den Irisscanner zu umgehen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<h3 id="hacking-the-samsung-galaxy-s8-irisscanner-"><a href="https://media.ccc.de/v/biometrie-s8-iris-en" target="_blank" >Hacking the Samsung Galaxy S8 Irisscanner →</a></h3>
+<blockquote>
+<p>Mobile vendors have established fingerprints as a biometric feature to unlock smartphones. Now they turn to iris recognition, as do hackers. This video demonstrates how to circumvent the iris recognition of the Samsung Galaxy S8 flagship phone only using basic tools.</p>
+</blockquote>
+<p>Das verlinkte Video zeigt ganz gut, dass keine teure Hardware nötig ist, um den Irisscanner zu umgehen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Eye of the tiger on printer</title>
+      <link>https://maik.io/notes/2012-12-29-eye-of-the-tiger-on-printer/</link>
+      <pubDate>Sat, 29 Dec 2012 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2012-12-29-eye-of-the-tiger-on-printer/</guid>
+      <description>&lt;p&gt;&lt;em&gt;Eye of the Tiger&lt;/em&gt; gespielt auf einem &lt;a href=&#34;https://vimeo.com/58200103&#34; target=&#34;_blank&#34; &gt;modifizierten&lt;/a&gt; &lt;a href=&#34;https://de.m.wikipedia.org/wiki/Matrixdrucker&#34; target=&#34;_blank&#34; &gt;Matrixdrucker&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Hervorragender Hack.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><em>Eye of the Tiger</em> gespielt auf einem <a href="https://vimeo.com/58200103" target="_blank" >modifizierten</a> <a href="https://de.m.wikipedia.org/wiki/Matrixdrucker" target="_blank" >Matrixdrucker</a>.</p>
+<p>Hervorragender Hack.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Video: Sight by Sight Systems</title>
+      <link>https://maik.io/notes/2012-07-30-video-sight-by-sight-systems/</link>
+      <pubDate>Mon, 30 Jul 2012 21:57:02 +0000</pubDate>
+      <guid>https://maik.io/notes/2012-07-30-video-sight-by-sight-systems/</guid>
+      <description>&lt;h3 id=&#34;vimeocom4630&#34;&gt;&lt;a href=&#34;https://vimeo.com/46304267&#34; target=&#34;_blank&#34; &gt;vimeo.com/4630…&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Es klingt nach einer ziemlich cooler Zukunftsvision, aber wenn man mal genau drüber nachdenkt, will man wohl nicht permanennt irgenwas spielen oder irgendwelche Informationen eingeblendet bekommen. Dennoch ist das &lt;a href=&#34;https://maik.io/tags/video/&#34; title=&#34;More Videos&#34; &gt;Video&lt;/a&gt; spitze.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<h3 id="vimeocom4630"><a href="https://vimeo.com/46304267" target="_blank" >vimeo.com/4630…</a></h3>
+<p>Es klingt nach einer ziemlich cooler Zukunftsvision, aber wenn man mal genau drüber nachdenkt, will man wohl nicht permanennt irgenwas spielen oder irgendwelche Informationen eingeblendet bekommen. Dennoch ist das <a href="/tags/video/" title="More Videos" >Video</a> spitze.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Speed!Box</title>
+      <link>https://maik.io/notes/2009-09-10-speed-box/</link>
+      <pubDate>Thu, 10 Sep 2009 18:13:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2009-09-10-speed-box/</guid>
+      <description>&lt;p&gt;Ich habe mein Speedport zur Fritzbox gemacht. Aus dem Speedport W 900V und dem Fritzbox OS wird eine Speed!Box.&lt;/p&gt;
+&lt;p&gt;Details sind unter folgendem Link zu finden:&lt;/p&gt;
+&lt;h3 id=&#34;neu-skript-jpascher-link&#34;&gt;&lt;a href=&#34;https://www.ip-phone-forum.de/threads/neu-skript-jpascher-link.155864/&#34; title=&#34;Angepasstes Skript You need a short description in English language? look here Was ist neu? Siehe: Changelog Wie?\nAusführliche Beschreibung im: wiki Aktuellste Anleitung mit VMware: Speedport2Fritz und Freetz - neue Anleitungen\nNEU: Ubuntu 10.04 Abbild zum Herunterladen für VMware oder...&#34; target=&#34;_blank&#34; &gt;NEU Skript Jpascher LINK&lt;/a&gt;&lt;/h3&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Ich habe mein Speedport zur Fritzbox gemacht. Aus dem Speedport W 900V und dem Fritzbox OS wird eine Speed!Box.</p>
+<p>Details sind unter folgendem Link zu finden:</p>
+<h3 id="neu-skript-jpascher-link"><a href="https://www.ip-phone-forum.de/threads/neu-skript-jpascher-link.155864/" title="Angepasstes Skript You need a short description in English language? look here Was ist neu? Siehe: Changelog Wie?\nAusführliche Beschreibung im: wiki Aktuellste Anleitung mit VMware: Speedport2Fritz und Freetz - neue Anleitungen\nNEU: Ubuntu 10.04 Abbild zum Herunterladen für VMware oder..." target="_blank" >NEU Skript Jpascher LINK</a></h3>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

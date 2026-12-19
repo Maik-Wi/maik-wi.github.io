@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>sbom on maik.io</title>
+    <link>https://maik.io/tags/sbom/</link>
+    <description>Recent content in sbom on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Tue, 12 May 2026 19:02:29 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/sbom/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>SBOM für KI</title>
+      <link>https://maik.io/notes/2026-05-12-sbom-fuer-ki/</link>
+      <pubDate>Tue, 12 May 2026 19:02:29 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-05-12-sbom-fuer-ki/</guid>
+      <description>&lt;p&gt;Die Richtlinie »&lt;a href=&#34;https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/260512_G7_Richtlinie_SBOM_for_AI.html&#34; title=&#34;BSI - Presse - BSI veröffentlicht G7-Richtlinie zu Software Bill of Materials for AI&#34; target=&#34;_blank&#34; &gt;Software Bill of Materials for AI&lt;/a&gt;« stammt aus einem Rahmenwerk der G7-Staaten. Sie schlägt vor, ein Konzept aus der Softwareentwicklung auf KI-Systeme zu übertragen. Bei der Software Bill of Materials handelt es sich um eine Art Stückliste, die alle Bestandteile einer Software auflistet.&lt;/p&gt;
+&lt;p&gt;Bei KI soll eine solche Stückliste die statischen und dynamischen Eigenschaften eines Systems erfassen. Dazu zählen die verwendeten Modelle, die Trainingsdaten und die Lernverfahren sowie Merkmale zur Sicherheit. Die Liste soll maschinenlesbar sein und sich automatisch erzeugen lassen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Die Richtlinie »<a href="https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/260512_G7_Richtlinie_SBOM_for_AI.html" title="BSI - Presse - BSI veröffentlicht G7-Richtlinie zu Software Bill of Materials for AI" target="_blank" >Software Bill of Materials for AI</a>« stammt aus einem Rahmenwerk der G7-Staaten. Sie schlägt vor, ein Konzept aus der Softwareentwicklung auf KI-Systeme zu übertragen. Bei der Software Bill of Materials handelt es sich um eine Art Stückliste, die alle Bestandteile einer Software auflistet.</p>
+<p>Bei KI soll eine solche Stückliste die statischen und dynamischen Eigenschaften eines Systems erfassen. Dazu zählen die verwendeten Modelle, die Trainingsdaten und die Lernverfahren sowie Merkmale zur Sicherheit. Die Liste soll maschinenlesbar sein und sich automatisch erzeugen lassen.</p>
+<p>Als Mindestangaben nennen die Dokumente unter anderem Informationen zu Modellen und Datensätzen, zu Ein- und Ausgabeeigenschaften und zum Einsatzbereich. Hinzu kommen Angaben zu Standards der Cybersicherheit und Verweise auf bekannte Schwachstellen.</p>
+<p>Die Kernaussage lautet, dass KI-Systeme erst durch eine standardisierte und transparente Dokumentation nachvollziehbar werden. Erst dann ließen sie sich für alle Beteiligten verlässlich einsetzen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Auf dem europäischen Markt verpflichtend</title>
+      <link>https://maik.io/notes/2025-09-04-auf-dem-europaeischen-markt-verpflichtend/</link>
+      <pubDate>Wed, 03 Sep 2025 21:55:31 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-09-04-auf-dem-europaeischen-markt-verpflichtend/</guid>
+      <description>&lt;p&gt;Das Bundesamt für Sicherheit schreibt in »&lt;a href=&#34;https://www.bsi.bund.de/DE/Service-Navi/Presse/Alle-Meldungen-News/Meldungen/SBOM-Shared-Vision_250903.html&#34; title=&#34;SBOM: Internationale Behörden veröffentlichen gemeinsames Zielbild&#34; target=&#34;_blank&#34; &gt;SBOM: Internationale Behörden veröffentlichen gemeinsames Zielbild&lt;/a&gt;« auf bsi.bund.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Mit dem Cyber Resilience Act (CRA) werden SBOMs als eine Grundlage für die Behandlung von Schwachstellen in Produkten mit digitalen Elementen auf dem europäischen Markt verpflichtend vorgeschrieben. Um den Umgang mit SBOMs bereits heute einfacher zu gestalten, hat das BSI die Technische Richtlinie TR-03183-2 mit formellen und fachlichen Vorgaben zu SBOM als Handreichung veröffentlicht. In der TR-03183-2 werden zum Beispiel notwendige Datenfelder, der Umfang und die möglichen Formate definiert.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Das Bundesamt für Sicherheit schreibt in »<a href="https://www.bsi.bund.de/DE/Service-Navi/Presse/Alle-Meldungen-News/Meldungen/SBOM-Shared-Vision_250903.html" title="SBOM: Internationale Behörden veröffentlichen gemeinsames Zielbild" target="_blank" >SBOM: Internationale Behörden veröffentlichen gemeinsames Zielbild</a>« auf bsi.bund.de</p>
+<blockquote>
+<p>Mit dem Cyber Resilience Act (CRA) werden SBOMs als eine Grundlage für die Behandlung von Schwachstellen in Produkten mit digitalen Elementen auf dem europäischen Markt verpflichtend vorgeschrieben. Um den Umgang mit SBOMs bereits heute einfacher zu gestalten, hat das BSI die Technische Richtlinie TR-03183-2 mit formellen und fachlichen Vorgaben zu SBOM als Handreichung veröffentlicht. In der TR-03183-2 werden zum Beispiel notwendige Datenfelder, der Umfang und die möglichen Formate definiert.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Analyse des Unternehmenscodes</title>
+      <link>https://maik.io/notes/2025-03-20-analyse-des-unternehmenscodes/</link>
+      <pubDate>Fri, 21 Mar 2025 07:32:58 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-03-20-analyse-des-unternehmenscodes/</guid>
+      <description>&lt;p&gt;Dr. Rüdiger Berlich schreibt in »&lt;a href=&#34;https://www.heise.de/news/FOSS-Backstage-So-abhaengig-ist-kommerzielle-Softwareentwicklung-von-Open-Source-10320841.html?seite=all&#34; title=&#34;FOSS Backstage: So abhängig ist kommerzielle Softwareentwicklung von Open Source&#34; target=&#34;_blank&#34; &gt;FOSS Backstage: So abhängig ist kommerzielle Softwareentwicklung von Open Source&lt;/a&gt;« für heise.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Eine Risikoeinschätzung beginnt mit einer ausführlichen Analyse des Unternehmenscodes, der wiederum eine Software Bill of Materials (SBOM) zugrunde liegt, also eine Zusammenstellung aller direkten und indirekten Abhängigkeiten von Softwareprojekten, einschließlich zugehöriger Versionen und Lizenzen.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Dr. Rüdiger Berlich schreibt in »<a href="https://www.heise.de/news/FOSS-Backstage-So-abhaengig-ist-kommerzielle-Softwareentwicklung-von-Open-Source-10320841.html?seite=all" title="FOSS Backstage: So abhängig ist kommerzielle Softwareentwicklung von Open Source" target="_blank" >FOSS Backstage: So abhängig ist kommerzielle Softwareentwicklung von Open Source</a>« für heise.de</p>
+<blockquote>
+<p>Eine Risikoeinschätzung beginnt mit einer ausführlichen Analyse des Unternehmenscodes, der wiederum eine Software Bill of Materials (SBOM) zugrunde liegt, also eine Zusammenstellung aller direkten und indirekten Abhängigkeiten von Softwareprojekten, einschließlich zugehöriger Versionen und Lizenzen.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>syft</title>
+      <link>https://maik.io/notes/2025-01-11-syft/</link>
+      <pubDate>Sat, 11 Jan 2025 11:18:55 +0000</pubDate>
+      <guid>https://maik.io/notes/2025-01-11-syft/</guid>
+      <description>&lt;p&gt;Die Erstellung einer Software Bill of Materials (SBOM) für Container-Images stellt heute kein Problem mehr dar. Mit dem hilfreichen Tool »&lt;a href=&#34;https://github.com/anchore/syft&#34; title=&#34;syft&#34; target=&#34;_blank&#34; &gt;syft&lt;/a&gt;« lässt sich problemlos eine SBOM im gewünschten Format generieren. Dieser Prozess kann zudem vollautomatisiert erfolgen.&lt;/p&gt;
+&lt;p&gt;Die Installation gestaltet sich sehr einfach und auch die Ausführung ist unkompliziert.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Die Erstellung einer Software Bill of Materials (SBOM) für Container-Images stellt heute kein Problem mehr dar. Mit dem hilfreichen Tool »<a href="https://github.com/anchore/syft" title="syft" target="_blank" >syft</a>« lässt sich problemlos eine SBOM im gewünschten Format generieren. Dieser Prozess kann zudem vollautomatisiert erfolgen.</p>
+<p>Die Installation gestaltet sich sehr einfach und auch die Ausführung ist unkompliziert.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

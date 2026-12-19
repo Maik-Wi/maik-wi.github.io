@@ -1,0 +1,290 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>engineering on maik.io</title>
+    <link>https://maik.io/tags/engineering/</link>
+    <description>Recent content in engineering on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Fri, 18 Jul 2025 19:31:48 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/engineering/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Reverse Engineering ist weitverbreitet</title>
+      <link>https://maik.io/notes/2025-07-18-reverse-engineering-ist-weitverbreitet/</link>
+      <pubDate>Fri, 18 Jul 2025 19:31:48 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-07-18-reverse-engineering-ist-weitverbreitet/</guid>
+      <description>&lt;p&gt;Maximilian Voigt schreibt in »&lt;a href=&#34;https://www.heise.de/hintergrund/Die-Entwickler-des-Open-Source-Lautsprechers-Teufel-Mynd-im-Interview-10490607.html?seite=all&#34; title=&#34;Teufel-Entwickler: Es tut nicht weh, den Schaltplan zu veröffentlichen | heise online&#34; target=&#34;_blank&#34; &gt;Teufel-Entwickler: &amp;ldquo;Es tut nicht weh, den Schaltplan zu veröffentlichen&amp;rdquo;&lt;/a&gt;« für heise.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Es braucht Mut, um so ein Projekt anzugehen, aber es gibt eigentlich keine Ausreden, es nicht zu tun. Ich würde also mitgeben: Es geht. Es geht von der Haftung, es geht technisch. Und die Ängste, die sonst im Raum stehen, wie vor der Gefahr, dass jemand das Produkt kopieren könnte, denen kann ich nur entgegenstellen: Wenn jemand ein Produkt kopieren möchte, dann geht das auch ohne die offen zugängliche Dokumentation. Reverse Engineering ist weitverbreitet. Es dauert vielleicht etwas länger, aber verhindern kann ich das trotzdem nicht.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Maximilian Voigt schreibt in »<a href="https://www.heise.de/hintergrund/Die-Entwickler-des-Open-Source-Lautsprechers-Teufel-Mynd-im-Interview-10490607.html?seite=all" title="Teufel-Entwickler: Es tut nicht weh, den Schaltplan zu veröffentlichen | heise online" target="_blank" >Teufel-Entwickler: &ldquo;Es tut nicht weh, den Schaltplan zu veröffentlichen&rdquo;</a>« für heise.de</p>
+<blockquote>
+<p>Es braucht Mut, um so ein Projekt anzugehen, aber es gibt eigentlich keine Ausreden, es nicht zu tun. Ich würde also mitgeben: Es geht. Es geht von der Haftung, es geht technisch. Und die Ängste, die sonst im Raum stehen, wie vor der Gefahr, dass jemand das Produkt kopieren könnte, denen kann ich nur entgegenstellen: Wenn jemand ein Produkt kopieren möchte, dann geht das auch ohne die offen zugängliche Dokumentation. Reverse Engineering ist weitverbreitet. Es dauert vielleicht etwas länger, aber verhindern kann ich das trotzdem nicht.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Modernes Ingenieurwesen</title>
+      <link>https://maik.io/notes/2025-06-08-modernes-ingenieurwesen/</link>
+      <pubDate>Sun, 08 Jun 2025 12:55:35 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-06-08-modernes-ingenieurwesen/</guid>
+      <description>&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;https://images.unsplash.com/photo-1742075302531-240739074f38?crop=entropy&amp;amp;cs=tinysrgb&amp;amp;fit=max&amp;amp;fm=jpg&amp;amp;ixid=M3w2NjYyNTZ8MHwxfGFsbHx8fHx8fHx8fDE3NDIwNzU3MzN8&amp;amp;ixlib=rb-4.0.3&amp;amp;q=80&amp;amp;w=1080&#34; alt=&#34;modernes Ingenieurwesen&#34;  /&gt;
+&lt;/p&gt;
+&lt;p&gt;Auf dem Foto ist ein hoher Fernmeldeturm vor einem klaren blauen Himmel zu sehen. Die Konstruktion zeigt eine Reihe runder Plattformen und eine markante rot-weiß gestreifte Antenne an der Spitze, typisch für modernes Ingenieurwesen.&lt;/p&gt;
+&lt;p&gt;Dies und weitere Fotos kannst du kostenfrei und in voller Auflösung auf &lt;a href=&#34;https://unsplash.com/de/@maik_wi&#34; target=&#34;_blank&#34; &gt;unsplash.com&lt;/a&gt; runterladen. &lt;a href=&#34;https://unsplash.com/photos/r7QZiQ3RpJs&#34; target=&#34;_blank&#34; &gt;Hier geht es  zum Foto&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><img loading="lazy" src="https://images.unsplash.com/photo-1742075302531-240739074f38?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3w2NjYyNTZ8MHwxfGFsbHx8fHx8fHx8fDE3NDIwNzU3MzN8&amp;ixlib=rb-4.0.3&amp;q=80&amp;w=1080" alt="modernes Ingenieurwesen"  />
+</p>
+<p>Auf dem Foto ist ein hoher Fernmeldeturm vor einem klaren blauen Himmel zu sehen. Die Konstruktion zeigt eine Reihe runder Plattformen und eine markante rot-weiß gestreifte Antenne an der Spitze, typisch für modernes Ingenieurwesen.</p>
+<p>Dies und weitere Fotos kannst du kostenfrei und in voller Auflösung auf <a href="https://unsplash.com/de/@maik_wi" target="_blank" >unsplash.com</a> runterladen. <a href="https://unsplash.com/photos/r7QZiQ3RpJs" target="_blank" >Hier geht es  zum Foto</a></p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Smooth OTF action</title>
+      <link>https://maik.io/notes/2024-05-08-smooth-otf-action/</link>
+      <pubDate>Wed, 08 May 2024 19:01:09 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-05-08-smooth-otf-action/</guid>
+      <description>&lt;p&gt;Auf &lt;a href=&#34;https://hackaday.com/2024/05/08/3d-printed-fidget-knife-snaps-back-and-forth-all-day-long/&#34; target=&#34;_blank&#34; &gt;hackaday.com&lt;/a&gt; bin ich über das äußerst clevere Design eines Messers des Users @&lt;a href=&#34;https://www.printables.com/de/@uhltimate_548874&#34; target=&#34;_blank&#34; &gt;uhltimate_548874&lt;/a&gt; gestolpert.
+Es lässt sich mechanisch mit dem Daumen aus und einklappen.&lt;/p&gt;
+&lt;p&gt;Es wird in »&lt;a href=&#34;https://www.printables.com/de/model/863424-otf-fidget-knife-only-3-parts&#34; target=&#34;_blank&#34; &gt;OTF Fidget Knife - only 3 Parts von uhltimate&lt;/a&gt;« für printables.com wie folgt beschrieben.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;This compact design is perfect for restless hands, providing smooth OTF action for endless fidgeting fun.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Auf <a href="https://hackaday.com/2024/05/08/3d-printed-fidget-knife-snaps-back-and-forth-all-day-long/" target="_blank" >hackaday.com</a> bin ich über das äußerst clevere Design eines Messers des Users @<a href="https://www.printables.com/de/@uhltimate_548874" target="_blank" >uhltimate_548874</a> gestolpert.
+Es lässt sich mechanisch mit dem Daumen aus und einklappen.</p>
+<p>Es wird in »<a href="https://www.printables.com/de/model/863424-otf-fidget-knife-only-3-parts" target="_blank" >OTF Fidget Knife - only 3 Parts von uhltimate</a>« für printables.com wie folgt beschrieben.</p>
+<blockquote>
+<p>This compact design is perfect for restless hands, providing smooth OTF action for endless fidgeting fun.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Plattform Atlas eingestellt</title>
+      <link>https://maik.io/notes/2024-04-16-plattform-atlas-eingestellt/</link>
+      <pubDate>Tue, 16 Apr 2024 20:42:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-04-16-plattform-atlas-eingestellt/</guid>
+      <description>&lt;p&gt;In der Technikwelt ist Boston Dynamics für seine fortschrittlichen humanoiden und tierähnlichen Roboter bekannt, wie den zweibeinigen Atlas und den vierbeinigen Spot. Diese Roboter bewegen sich geschickt in komplexen Umgebungen und halten auch bei Störungen das Gleichgewicht. Gegründet wurde das Unternehmen 1992 als Ausgründung des Massachusetts Institute of Technology (MIT) und hatte verschiedene Eigentümer wie Google, Softbank und zuletzt die Hyundai Motor Group.&lt;/p&gt;
+&lt;p&gt;Nun wurde die Plattform Atlas eingestellt, die fast ein Jahrzehnt lang existierte. Es wird vermutet, dass Atlas nicht direkt kommerzialisiert werden konnte wie andere Produkte des Unternehmens. &lt;a href=&#34;https://www.youtube.com/watch?v=-9EM5_VFlt8&#34; title=&#34;Farewell to HD Atlas&#34; target=&#34;_blank&#34; &gt;Zum Abschied wurde ein Video zusammengestellt&lt;/a&gt;, das Atlas bei einigen beeindruckenden und unterhaltsamen Bewegungen zeigt.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>In der Technikwelt ist Boston Dynamics für seine fortschrittlichen humanoiden und tierähnlichen Roboter bekannt, wie den zweibeinigen Atlas und den vierbeinigen Spot. Diese Roboter bewegen sich geschickt in komplexen Umgebungen und halten auch bei Störungen das Gleichgewicht. Gegründet wurde das Unternehmen 1992 als Ausgründung des Massachusetts Institute of Technology (MIT) und hatte verschiedene Eigentümer wie Google, Softbank und zuletzt die Hyundai Motor Group.</p>
+<p>Nun wurde die Plattform Atlas eingestellt, die fast ein Jahrzehnt lang existierte. Es wird vermutet, dass Atlas nicht direkt kommerzialisiert werden konnte wie andere Produkte des Unternehmens. <a href="https://www.youtube.com/watch?v=-9EM5_VFlt8" title="Farewell to HD Atlas" target="_blank" >Zum Abschied wurde ein Video zusammengestellt</a>, das Atlas bei einigen beeindruckenden und unterhaltsamen Bewegungen zeigt.</p>
+<p><strong>Update:</strong> Tot geglaubte leben länger. Atlas kehrt zurück. <a href="https://www.youtube.com/watch?v=29ECwExc-_M" target="_blank" >Verbessert, futuristisch und komplett elektrifiziert</a></p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Ein Gesicht gegeben</title>
+      <link>https://maik.io/notes/2023-07-01-ein-gesicht-gegeben/</link>
+      <pubDate>Sat, 01 Jul 2023 23:42:17 +0200</pubDate>
+      <guid>https://maik.io/notes/2023-07-01-ein-gesicht-gegeben/</guid>
+      <description>&lt;p&gt;Der YouTuber &lt;em&gt;Workshop Nation&lt;/em&gt; hat ein wunderbares &lt;a href=&#34;https://www.youtube.com/watch?v=bO-DWWFolPw&#34; title=&#34;The coolest robot I&amp;#39;ve ever built!&#34; target=&#34;_blank&#34; &gt;Video&lt;/a&gt; veröffentlicht, in dem er seiner Alexa ein Gesicht gegeben hat.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Der YouTuber <em>Workshop Nation</em> hat ein wunderbares <a href="https://www.youtube.com/watch?v=bO-DWWFolPw" title="The coolest robot I&#39;ve ever built!" target="_blank" >Video</a> veröffentlicht, in dem er seiner Alexa ein Gesicht gegeben hat.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Sechs wie Tentakel</title>
+      <link>https://maik.io/notes/2023-05-12-sechs-wie-tentakel/</link>
+      <pubDate>Fri, 12 May 2023 19:48:11 +0200</pubDate>
+      <guid>https://maik.io/notes/2023-05-12-sechs-wie-tentakel/</guid>
+      <description>&lt;p&gt;Brian Rotterschreibt in »&lt;a href=&#34;https://t3n.de/news/roboter-tentakeln-gehirn-1552112/&#34; title=&#34;Revolutionäre Technologie: Roboter mit Tentakeln überwacht das Gehirn&#34; target=&#34;_blank&#34; &gt;Revolutionäre Technologie: Roboter mit Tentakeln überwacht das Gehirn&lt;/a&gt;« für t3n.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Forscher haben einen Roboter entwickelt, der durch ein winziges Loch im Schädel eingeführt werden kann. Dort angelangt, entfaltet er sechs wie Tentakel aussehende und mit Sensoren gefüllte Beine auf der Oberfläche des Gehirns. So soll er die elektrische Aktivität messen.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Brian Rotterschreibt in »<a href="https://t3n.de/news/roboter-tentakeln-gehirn-1552112/" title="Revolutionäre Technologie: Roboter mit Tentakeln überwacht das Gehirn" target="_blank" >Revolutionäre Technologie: Roboter mit Tentakeln überwacht das Gehirn</a>« für t3n.de</p>
+<blockquote>
+<p>Forscher haben einen Roboter entwickelt, der durch ein winziges Loch im Schädel eingeführt werden kann. Dort angelangt, entfaltet er sechs wie Tentakel aussehende und mit Sensoren gefüllte Beine auf der Oberfläche des Gehirns. So soll er die elektrische Aktivität messen.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Ikea und Lego</title>
+      <link>https://maik.io/notes/2022-02-12-ikea-und-lego/</link>
+      <pubDate>Sat, 12 Feb 2022 12:47:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2022-02-12-ikea-und-lego/</guid>
+      <description>&lt;p&gt;Im folgenden Video des YouTube-Kanals Brick Experiment Channel sieht man, wie ein provisorisches U-Boot aus einer IKEA-Schale und LEGO gebaut wird. Das Besondere an der Konstruktion ist, dass die Rotation der Motoren mithilfe von Magneten durch das Glas übertragen wird. Zwar entsteht dabei ein gewisser Reibungsverlust, dafür bleibt das Glas jedoch zu 100 % wasserdicht.&lt;/p&gt;
+&lt;h3 id=&#34;httpswwwyoutubecomchanneluclsfdm0hztdf1jyoraq0auw&#34;&gt;&lt;a href=&#34;https://www.youtube.com/channel/UClsFdM0HzTdF1JYoraQ0aUw&#34; title=&#34;I do nerdy experiments with Lego bricks :) FAQ\nQ:Where do you buy your Lego from? A:www.bricklink.com\nQ:Can you give me the building instructions for X?\nA:No, sorry. The video description may contain a list of parts.\nQ:I see Finnish products in your videos. Are you from Finland?\nA:Yes. Kyllä, ole…&#34; target=&#34;_blank&#34; &gt;https://www.youtube.com/channel/UClsFdM0HzTdF1JYoraQ0aUw&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Wirklich toll.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Im folgenden Video des YouTube-Kanals Brick Experiment Channel sieht man, wie ein provisorisches U-Boot aus einer IKEA-Schale und LEGO gebaut wird. Das Besondere an der Konstruktion ist, dass die Rotation der Motoren mithilfe von Magneten durch das Glas übertragen wird. Zwar entsteht dabei ein gewisser Reibungsverlust, dafür bleibt das Glas jedoch zu 100 % wasserdicht.</p>
+<h3 id="httpswwwyoutubecomchanneluclsfdm0hztdf1jyoraq0auw"><a href="https://www.youtube.com/channel/UClsFdM0HzTdF1JYoraQ0aUw" title="I do nerdy experiments with Lego bricks :) FAQ\nQ:Where do you buy your Lego from? A:www.bricklink.com\nQ:Can you give me the building instructions for X?\nA:No, sorry. The video description may contain a list of parts.\nQ:I see Finnish products in your videos. Are you from Finland?\nA:Yes. Kyllä, ole…" target="_blank" >https://www.youtube.com/channel/UClsFdM0HzTdF1JYoraQ0aUw</a></h3>
+<p>Wirklich toll.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Do You Love Me</title>
+      <link>https://maik.io/notes/2020-12-29-do-you-love-me/</link>
+      <pubDate>Tue, 29 Dec 2020 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2020-12-29-do-you-love-me/</guid>
+      <description>&lt;p&gt;Zum Jahresende zeigt Boston Dynamics wieder einmal, welche Entwicklungssprünge ihre Roboter gemacht haben. Im aktuellen Video lassen die Roboter ihre Hüften kreisen.&lt;/p&gt;
+&lt;p&gt;Boston Dynamics auf YouTube mit dem Video &lt;a href=&#34;https://youtube.com/watch?v=fn3KWM1kuAw&#34; title=&#34;Our whole crew got together to celebrate the start of what we hope will be a happier year: Happy New Year from all of us at Boston Dynamics. www.BostonDyna...&#34; target=&#34;_blank&#34; &gt;Do You Love Me?&lt;/a&gt;&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Our whole crew got together to celebrate the start of what we hope will be a happier year: Happy New Year from all of us at Boston Dynamics. &lt;a href=&#34;https://www.BostonDynamics.com&#34; target=&#34;_blank&#34; &gt;www.BostonDynamics.com&lt;/a&gt;.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Zum Jahresende zeigt Boston Dynamics wieder einmal, welche Entwicklungssprünge ihre Roboter gemacht haben. Im aktuellen Video lassen die Roboter ihre Hüften kreisen.</p>
+<p>Boston Dynamics auf YouTube mit dem Video <a href="https://youtube.com/watch?v=fn3KWM1kuAw" title="Our whole crew got together to celebrate the start of what we hope will be a happier year: Happy New Year from all of us at Boston Dynamics. www.BostonDyna..." target="_blank" >Do You Love Me?</a></p>
+<blockquote>
+<p>Our whole crew got together to celebrate the start of what we hope will be a happier year: Happy New Year from all of us at Boston Dynamics. <a href="https://www.BostonDynamics.com" target="_blank" >www.BostonDynamics.com</a>.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Boston Dynamics</title>
+      <link>https://maik.io/notes/2020-12-11-boston-dynamics/</link>
+      <pubDate>Fri, 11 Dec 2020 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2020-12-11-boston-dynamics/</guid>
+      <description>&lt;p&gt;Boston Dynamics wurde in den letzten Jahren wirklich oft durchgereicht. Es ist offensichtlich, dass Boston Dynamics die Technologie der Zukunft entwickelt, aber scheinbar lassen sich die aktuellen Entwicklungen nicht leicht zu Geld machen.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Im Rahmen der Vereinbarung wird die Hyundai Motor Group einen Anteil von ca. 80 % an Boston Dynamics halten und SoftBank wird über eine ihrer Tochtergesellschaften einen Anteil von ca. 20 % an Boston Dynamics nach Abschluss der Transaktion behalten. – &lt;a href=&#34;https://stadt-bremerhaven.de/hyundai-motor-group-erwirbt-mehrheitsbeteiligung-an-boston-dynamics/&#34; target=&#34;_blank&#34; &gt;caschy&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Boston Dynamics wurde in den letzten Jahren wirklich oft durchgereicht. Es ist offensichtlich, dass Boston Dynamics die Technologie der Zukunft entwickelt, aber scheinbar lassen sich die aktuellen Entwicklungen nicht leicht zu Geld machen.</p>
+<blockquote>
+<p>Im Rahmen der Vereinbarung wird die Hyundai Motor Group einen Anteil von ca. 80 % an Boston Dynamics halten und SoftBank wird über eine ihrer Tochtergesellschaften einen Anteil von ca. 20 % an Boston Dynamics nach Abschluss der Transaktion behalten. – <a href="https://stadt-bremerhaven.de/hyundai-motor-group-erwirbt-mehrheitsbeteiligung-an-boston-dynamics/" target="_blank" >caschy</a></p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Durch die Motoren kriechen</title>
+      <link>https://maik.io/notes/2018-09-19-durch-die-motoren-kriechen/</link>
+      <pubDate>Wed, 19 Sep 2018 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-09-19-durch-die-motoren-kriechen/</guid>
+      <description>&lt;p&gt;Rolls-Royce entwickelt zusammen mit zwei Universitäten kleine Wartungsroboter, die Motoren untersuchen.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Wenn es nach einem Projekt des Unternehmens in Zusammenarbeit mit den Universitäten Harvard und Nottingham geht, werden die Antriebe in einigen Jahren nicht mehr manuell, sondern automatisch überprüft: mittels spezieller Miniroboter, die durch die Motoren kriechen, berichtet Technology Review in seiner Online-Ausgabe (“Miniroboter auf Erkundungstour”). – Ben Schwan am &lt;a href=&#34;https://www.heise.de/newsticker/meldung/Robotische-Insekten-sollen-Motoren-warten-4164822.html&#34; target=&#34;_blank&#34; &gt;14.09.2018&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Wie schon die &lt;a href=&#34;__GHOST_URL__/blog/marsbees&#34; &gt;Marsbees&lt;/a&gt;, klingt auch diese technische Entwicklung super futuristisch.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Rolls-Royce entwickelt zusammen mit zwei Universitäten kleine Wartungsroboter, die Motoren untersuchen.</p>
+<blockquote>
+<p>Wenn es nach einem Projekt des Unternehmens in Zusammenarbeit mit den Universitäten Harvard und Nottingham geht, werden die Antriebe in einigen Jahren nicht mehr manuell, sondern automatisch überprüft: mittels spezieller Miniroboter, die durch die Motoren kriechen, berichtet Technology Review in seiner Online-Ausgabe (“Miniroboter auf Erkundungstour”). – Ben Schwan am <a href="https://www.heise.de/newsticker/meldung/Robotische-Insekten-sollen-Motoren-warten-4164822.html" target="_blank" >14.09.2018</a></p>
+</blockquote>
+<p>Wie schon die <a href="__GHOST_URL__/blog/marsbees" >Marsbees</a>, klingt auch diese technische Entwicklung super futuristisch.</p>
+<p>Angesichts des zunehmenden Elektrotrends werden die Dinger wohl nur in größeren Schiffsmotoren oder Industrieanlagen zum Einsatz kommen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Marsbees</title>
+      <link>https://maik.io/notes/2018-04-07-marsbees/</link>
+      <pubDate>Sat, 07 Apr 2018 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-04-07-marsbees/</guid>
+      <description>&lt;p&gt;Spannendes Projekt, das &lt;a href=&#34;https://stadt-bremerhaven.de/marsbees-nasa-moechte-roboter-bienen-zur-erkundung-des-mars-einsetzen/&#34; target=&#34;_blank&#34; &gt;die NASA da vorhat&lt;/a&gt;. Roboterbienen, die den Mars erkunden sollen.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Dabei soll natürlich nicht jede Biene separat unterwegs sein. Genau wie das biologische Pendant werden sich die kleinen Roboter in Schwärmen bewegen und somit schnell größere Areale erkunden können. Ein Rover soll dabei als mobile Ladestation und Basis dienen, an die die Bienen drahtlos gesammelte Informationen senden können.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Bin gespannt, wann wir das nächste Mal von den Bienen hören.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Spannendes Projekt, das <a href="https://stadt-bremerhaven.de/marsbees-nasa-moechte-roboter-bienen-zur-erkundung-des-mars-einsetzen/" target="_blank" >die NASA da vorhat</a>. Roboterbienen, die den Mars erkunden sollen.</p>
+<blockquote>
+<p>Dabei soll natürlich nicht jede Biene separat unterwegs sein. Genau wie das biologische Pendant werden sich die kleinen Roboter in Schwärmen bewegen und somit schnell größere Areale erkunden können. Ein Rover soll dabei als mobile Ladestation und Basis dienen, an die die Bienen drahtlos gesammelte Informationen senden können.</p>
+</blockquote>
+<p>Bin gespannt, wann wir das nächste Mal von den Bienen hören.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>28 Gelenke</title>
+      <link>https://maik.io/notes/2017-11-16-28-gelenke/</link>
+      <pubDate>Thu, 16 Nov 2017 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2017-11-16-28-gelenke/</guid>
+      <description>&lt;h3 id=&#34;whats-new-atlas-&#34;&gt;&lt;a href=&#34;https://www.youtube.com/watch?v=fRj34o4hN4I&#34; title=&#34;What have you been up to lately, Atlas?&#34; target=&#34;_blank&#34; &gt;What’s new, Atlas? →&lt;/a&gt;&lt;/h3&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Atlas ist ein humanoider Roboter des US-Unternehmens Boston Dynamics. Die aktuelle Version ist 1,5 Meter groß und wiegt 75 Kilogramm. Er hat 28 Gelenke und wird hydraulisch angetrieben. Die Energieversorgung hat er an Bord, so dass er sich frei bewegen kann. – &lt;a href=&#34;https://www.golem.de/news/boston-dynamics-humanoider-roboter-atlas-macht-salto-rueckwaerts-1711-131213.html&#34; target=&#34;_blank&#34; &gt;Golem&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Das was &lt;a href=&#34;https://www.bostondynamics.com&#34; target=&#34;_blank&#34; &gt;Boston Dynamics&lt;/a&gt; da alle paar Monate präsentiert, ist wirklich beeindruckend.&lt;/p&gt;
+&lt;p&gt;Source: &lt;a href=&#34;https://mobile.twitter.com/das_kfmw/status/931436512327200768&#34; target=&#34;_blank&#34; &gt;@das_kfmw&lt;/a&gt; &amp;amp; &lt;a href=&#34;https://mobile.twitter.com/mrmedina/status/931291808394440706&#34; target=&#34;_blank&#34; &gt;@mrmedina&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<h3 id="whats-new-atlas-"><a href="https://www.youtube.com/watch?v=fRj34o4hN4I" title="What have you been up to lately, Atlas?" target="_blank" >What’s new, Atlas? →</a></h3>
+<blockquote>
+<p>Atlas ist ein humanoider Roboter des US-Unternehmens Boston Dynamics. Die aktuelle Version ist 1,5 Meter groß und wiegt 75 Kilogramm. Er hat 28 Gelenke und wird hydraulisch angetrieben. Die Energieversorgung hat er an Bord, so dass er sich frei bewegen kann. – <a href="https://www.golem.de/news/boston-dynamics-humanoider-roboter-atlas-macht-salto-rueckwaerts-1711-131213.html" target="_blank" >Golem</a></p>
+</blockquote>
+<p>Das was <a href="https://www.bostondynamics.com" target="_blank" >Boston Dynamics</a> da alle paar Monate präsentiert, ist wirklich beeindruckend.</p>
+<p>Source: <a href="https://mobile.twitter.com/das_kfmw/status/931436512327200768" target="_blank" >@das_kfmw</a> &amp; <a href="https://mobile.twitter.com/mrmedina/status/931291808394440706" target="_blank" >@mrmedina</a></p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Ghost Minitaur</title>
+      <link>https://maik.io/notes/2017-10-19-ghost-minitaur/</link>
+      <pubDate>Thu, 19 Oct 2017 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2017-10-19-ghost-minitaur/</guid>
+      <description>&lt;h3 id=&#34;ghost-minitaur&#34;&gt;&lt;a href=&#34;https://www.youtube.com/watch?v=hM1Gd3wbA_U&#34; title=&#34;Unassuming mobile robot&#34; target=&#34;_blank&#34; &gt;Ghost Minitaur&lt;/a&gt;&lt;/h3&gt;
+&lt;blockquote&gt;
+&lt;p&gt;‘Ghost Minitaur’ is a 4-legged robot that can traverse tough terrain, jump, climb stairs, open doors, and even climb fences. The company hopes it could be used as a platform for “developing commercial unmanned ground vehicles (UGVs), advanced gait and locomotion research, and machine learning and training applications.”&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Super krass, wie weit die Robotertechnik bereits ist, und angetrieben wird das Ding offensichtlich durch ein Raspberry Pi &lt;em&gt;(siehe bei 0:45)&lt;/em&gt;.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<h3 id="ghost-minitaur"><a href="https://www.youtube.com/watch?v=hM1Gd3wbA_U" title="Unassuming mobile robot" target="_blank" >Ghost Minitaur</a></h3>
+<blockquote>
+<p>‘Ghost Minitaur’ is a 4-legged robot that can traverse tough terrain, jump, climb stairs, open doors, and even climb fences. The company hopes it could be used as a platform for “developing commercial unmanned ground vehicles (UGVs), advanced gait and locomotion research, and machine learning and training applications.”</p>
+</blockquote>
+<p>Super krass, wie weit die Robotertechnik bereits ist, und angetrieben wird das Ding offensichtlich durch ein Raspberry Pi <em>(siehe bei 0:45)</em>.</p>
+<p>Quelle: <a href="https://twitter.com/mashable/status/921390306611773442" target="_blank" >@mashable</a></p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Tiny Crawling Robots</title>
+      <link>https://maik.io/notes/2017-08-25-tiny-crawling-robots/</link>
+      <pubDate>Fri, 25 Aug 2017 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2017-08-25-tiny-crawling-robots/</guid>
+      <description>&lt;p&gt;Wer dachte, &lt;a href=&#34;https://www.youtube.com/user/BostonDynamics&#34; target=&#34;_blank&#34; &gt;Boston Dynamics&lt;/a&gt; wäre beeindruckend nahe an einer Zukunft, die an Science-Fiction erinnert, sollte sich mal das Video ansehen, das &lt;a href=&#34;https://twitter.com/verge&#34; target=&#34;_blank&#34; &gt;The Verge&lt;/a&gt; auf Twitter &lt;a href=&#34;https://twitter.com/verge/status/901460229107445761&#34; target=&#34;_blank&#34; &gt;gepostet&lt;/a&gt; hat.&lt;/p&gt;
+&lt;h4 id=&#34;youtubecomwatchvihi&#34;&gt;&lt;a href=&#34;https://www.youtube.com/watch?v=IhIOLLE0ugg&#34; title=&#34;Rovables: Miniature On-Body Robots as Mobile Wearables&#34; target=&#34;_blank&#34; &gt;youtube.com/watch?v=IhI…&lt;/a&gt;&lt;/h4&gt;
+&lt;p&gt;Kleine Roboter, die in der Lage sind, auf der Kleidung zu fahren und sogar nähen können. #mindblowing&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Wer dachte, <a href="https://www.youtube.com/user/BostonDynamics" target="_blank" >Boston Dynamics</a> wäre beeindruckend nahe an einer Zukunft, die an Science-Fiction erinnert, sollte sich mal das Video ansehen, das <a href="https://twitter.com/verge" target="_blank" >The Verge</a> auf Twitter <a href="https://twitter.com/verge/status/901460229107445761" target="_blank" >gepostet</a> hat.</p>
+<h4 id="youtubecomwatchvihi"><a href="https://www.youtube.com/watch?v=IhIOLLE0ugg" title="Rovables: Miniature On-Body Robots as Mobile Wearables" target="_blank" >youtube.com/watch?v=IhI…</a></h4>
+<p>Kleine Roboter, die in der Lage sind, auf der Kleidung zu fahren und sogar nähen können. #mindblowing</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Romo ist der Roboter für dein iPhone</title>
+      <link>https://maik.io/notes/2012-07-22-romo-ist-der-roboter-fur-dein-iphone/</link>
+      <pubDate>Sun, 22 Jul 2012 13:25:14 +0000</pubDate>
+      <guid>https://maik.io/notes/2012-07-22-romo-ist-der-roboter-fur-dein-iphone/</guid>
+      <description>&lt;h3 id=&#34;romotive--the-smart-phone-robot-&#34;&gt;&lt;a href=&#34;http://romotive.com/&#34; target=&#34;_blank&#34; &gt;Romotive – The Smart Phone Robot →&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;http://file.maik.io/2012/2012-romo-ist-der-roboter-fur-dein-iphone-romotive-buntepixel-270x160.jpg&#34; alt=&#34;&#34;  /&gt;
+&lt;/p&gt;
+&lt;p&gt;Wenn ihr gerade nicht wisst wofür ihr euer Geld aus dem Fenster werfen sollt, schaut euch Robo den kleine Roboter für’s iPhone an.&lt;/p&gt;
+&lt;p&gt;{Thank you &lt;a href=&#34;http://pinterest.com/pin/165155511305785099/&#34; title=&#34;RomoFreeRoamDemo by Romotive. A demo of our Romo Commander app, with some generic Apple music.&#34; target=&#34;_blank&#34; &gt;Giovanny&lt;/a&gt;}&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<h3 id="romotive--the-smart-phone-robot-"><a href="http://romotive.com/" target="_blank" >Romotive – The Smart Phone Robot →</a></h3>
+<p><img loading="lazy" src="http://file.maik.io/2012/2012-romo-ist-der-roboter-fur-dein-iphone-romotive-buntepixel-270x160.jpg" alt=""  />
+</p>
+<p>Wenn ihr gerade nicht wisst wofür ihr euer Geld aus dem Fenster werfen sollt, schaut euch Robo den kleine Roboter für’s iPhone an.</p>
+<p>{Thank you <a href="http://pinterest.com/pin/165155511305785099/" title="RomoFreeRoamDemo by Romotive. A demo of our Romo Commander app, with some generic Apple music." target="_blank" >Giovanny</a>}</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

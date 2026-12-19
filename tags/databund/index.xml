@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>databund on maik.io</title>
+    <link>https://maik.io/tags/databund/</link>
+    <description>Recent content in databund on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Sat, 20 Apr 2024 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://maik.io/tags/databund/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Klarstellung und Analyse</title>
+      <link>https://maik.io/notes/2024-04-20-klarstellung-und-analyse/</link>
+      <pubDate>Sat, 20 Apr 2024 00:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2024-04-20-klarstellung-und-analyse/</guid>
+      <description>Reaktion auf die Pressemitteilung des DATABUNDs</description>
+      <content:encoded>
+      <![CDATA[<p>Kürzlich hat der <a href="https://databund.de" target="_blank" >DATABUND – Verband der mittelständischen IT-Dienstleister und Softwarehersteller für den öffentlichen Sektor e. V.</a> eine <a href="https://databund.de/2024/04/19/opensource-ist-nicht-die-loesung-aller-probleme/" title="OpenSource ist nicht die Lösung aller Probleme" target="_blank" >Pressemitteilung</a> herausgegeben, die bei mir einige Irritationen hervorgerufen hat, da darin falsche Informationen verbreitet werden.</p>
+<p>Nachfolgend möchte ich einige Punkte näher beleuchten und richtigstellen:</p>
+<p><strong>1. Zur Bezeichnung des Angriffs als &ldquo;SSH-Hack&rdquo;:</strong>
+Der Titel &ldquo;Pressemitteilung SSH-Hack&rdquo; erweckt den Eindruck eines klassischen Hacks, jedoch handelt es sich in diesem Fall um einen Supply-Chain-Angriff. Im Gegensatz zu einem direkten Hack erfolgt ein Supply-Chain-Angriff mittelbar über Drittanbieter, in diesem Fall die Bibliothek <code>XZ Utils</code><sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup>. Die korrekte Terminologie ist wichtig, um die Herkunft oder Ziele des Angriffs korrekt zu beschreiben.</p>
+<p><strong>2. Zur Zuweisung der Täterrolle:</strong>
+Die Behauptung, dass chinesische Angreifer involviert waren, basierte auf frühen Annahmen, die sich später als unzutreffend erwiesen.<sup id="fnref:2"><a href="#fn:2" class="footnote-ref" role="doc-noteref">2</a></sup> Aktuelle Erkenntnisse deuten darauf hin, dass die Unterwanderung von Russland ausging. Hier besteht offensichtlich ein Mangel an gründlicher Recherche seitens des DATABUNDs.</p>
+<p><strong>3. Zur Verantwortlichkeit für den Quellcode:</strong>
+Die Aussage, dass Community-Entwickler keine Verantwortung für ihren Code übernehmen und keine Konsequenzen für Fahrlässigkeit oder Fehlverhalten zu befürchten haben, ist nicht korrekt. Tatsächlich ist es möglich, Zusicherungen von Open-Source-Herstellern<sup id="fnref:3"><a href="#fn:3" class="footnote-ref" role="doc-noteref">3</a></sup> zu erhalten, ähnlich wie bei proprietärer Software.
+Update: Tim hat ergänzt, dass Entwicklerinnen und Entwickler bei grober Fahrlässigkeit oder sogar vorsätzlichem Fehlverhalten persönlich für ihre Handlungen haftbar gemacht werden können. <sup id="fnref:4"><a href="#fn:4" class="footnote-ref" role="doc-noteref">4</a></sup></p>
+<p><strong>4. Zur Beschaffung von Software ohne Garantien:</strong>
+Die Annahme, dass öffentliche Verwaltungen nur Software mit Garantien beschaffen, ist nicht zutreffend. Produkte wie Firefox, KeePass oder VLC Player werden ohne explizite Garantien in Verwaltungen eingesetzt. Die Entscheidung, welche Software beschafft wird, hängt von verschiedenen Faktoren ab, und nicht immer ist eine umfassende Gewährleistung möglich oder erforderlich.</p>
+<p><strong>5. Zur Bedeutung von Open Source und digitaler Souveränität:</strong>
+Die Aussage des DATABUNDs, dass digitale Souveränität nicht nur auf ein Lizenzmodell beschränkt sein sollte, ist zwar grundsätzlich richtig, vernachlässigt jedoch die essenzielle Rolle offener Standards und Datenformate, die oft mit Open Source einhergehen. Diese ermöglichen echte Wahlfreiheit und Teilhabe, indem sie Interoperabilität und Unabhängigkeit von einzelnen Anbietern fördern.</p>
+<p>Aus fachlicher Perspektive betrachtet erscheint die Pressemeldung als wenig fundiert und unseriös. Sie scheint die Beibehaltung bestehender Geschäftspraktiken zu fordern, um jegliche Veränderungen zu vermeiden und den Status quo beizubehalten.</p>
+<p><em>(Disclaimer: Ich beziehe mich auf die Pressemeldung die am 20. April 2024 um circa 10 Uhr veröffentlicht war. Ich arbeite für einen IT-Dienstleister der öffentlichen Verwaltung und bin in einer Position ähnlich der eines Open-Source-Beauftragten tätig.)</em></p>
+<div class="footnotes" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn:1">
+<p><a href="https://boehs.org/node/everything-i-know-about-the-xz-backdoor" target="_blank" >https://boehs.org/node/everything-i-know-about-the-xz-backdoor</a>&#160;<a href="#fnref:1" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+<li id="fn:2">
+<p><a href="https://rheaeve.substack.com/p/xz-backdoor-times-damned-times-and" target="_blank" >https://rheaeve.substack.com/p/xz-backdoor-times-damned-times-and</a>&#160;<a href="#fnref:2" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+<li id="fn:3">
+<p><a href="https://de.wikipedia.org/wiki/Gesch%C3%A4ftsmodelle_f%C3%BCr_Open-Source-Software" target="_blank" >https://de.wikipedia.org/wiki/Gesch%C3%A4ftsmodelle_f%C3%BCr_Open-Source-Software</a>&#160;<a href="#fnref:3" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+<li id="fn:4">
+<p><a href="https://hub.tschlotfeldt.de/display/035c9b09-c13a-44fa-a0a2-03357636049d" target="_blank" >https://hub.tschlotfeldt.de/display/035c9b09-c13a-44fa-a0a2-03357636049d</a>&#160;<a href="#fnref:4" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+</ol>
+</div>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

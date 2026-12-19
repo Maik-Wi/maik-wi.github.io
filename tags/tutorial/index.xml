@@ -1,0 +1,811 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>tutorial on maik.io</title>
+    <link>https://maik.io/tags/tutorial/</link>
+    <description>Recent content in tutorial on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Sun, 23 Jun 2024 21:33:00 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/tutorial/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Helle und dunkle Layouts</title>
+      <link>https://maik.io/notes/2024-06-23-helle-und-dunkle-layouts/</link>
+      <pubDate>Sun, 23 Jun 2024 21:33:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-06-23-helle-und-dunkle-layouts/</guid>
+      <description>&lt;p&gt;Ich habe etwas Neues gelernt: Im Repository »&lt;a href=&#34;https://github.com/scarmuega/choose-your-side&#34; title=&#34;scarmuega/choose-your-side: Example of how to use Theme-dependent images in your README&#34; target=&#34;_blank&#34; &gt;scarmuega/choose-your-side&lt;/a&gt;« wird erklärt, wie man auf GitHub Bilder unterschiedlich für helle und dunkle Layouts definieren kann.&lt;/p&gt;
+&lt;p&gt;Im Grunde genommen hängt man &lt;code&gt;?sanitize=true#gh-light-mode-only&lt;/code&gt; an die URL des Bildes für das helle Layout und &lt;code&gt;?sanitize=true#gh-dark-mode-only&lt;/code&gt; für das dunkle Layout.&lt;/p&gt;
+&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;## Light Theme
+![Yoda](https://raw.githubusercontent.com/scarmuega/choose-your-side/master/yoda.svg?sanitize=true#gh-light-mode-only)
+
+## Dark Theme
+![Vader](https://raw.githubusercontent.com/scarmuega/choose-your-side/master/vader.svg?sanitize=true#gh-dark-mode-only)
+&lt;/code&gt;&lt;/pre&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Ich habe etwas Neues gelernt: Im Repository »<a href="https://github.com/scarmuega/choose-your-side" title="scarmuega/choose-your-side: Example of how to use Theme-dependent images in your README" target="_blank" >scarmuega/choose-your-side</a>« wird erklärt, wie man auf GitHub Bilder unterschiedlich für helle und dunkle Layouts definieren kann.</p>
+<p>Im Grunde genommen hängt man <code>?sanitize=true#gh-light-mode-only</code> an die URL des Bildes für das helle Layout und <code>?sanitize=true#gh-dark-mode-only</code> für das dunkle Layout.</p>
+<pre tabindex="0"><code>## Light Theme
+![Yoda](https://raw.githubusercontent.com/scarmuega/choose-your-side/master/yoda.svg?sanitize=true#gh-light-mode-only)
+
+## Dark Theme
+![Vader](https://raw.githubusercontent.com/scarmuega/choose-your-side/master/vader.svg?sanitize=true#gh-dark-mode-only)
+</code></pre>]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Style RSS Feeds</title>
+      <link>https://maik.io/notes/2024-02-27-style-rss-feeds/</link>
+      <pubDate>Tue, 27 Feb 2024 07:54:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-02-27-style-rss-feeds/</guid>
+      <description>&lt;p&gt;In seinem Artikel »&lt;a href=&#34;https://bleepbloop.studio/posts/did-you-know-you-can-style-rss-feeds&#34; title=&#34;BLEEPBLOOP.studio | Did you know, that you can style RSS Feeds?&#34; target=&#34;_blank&#34; &gt;Did you know, that you can style RSS Feeds?&lt;/a&gt;« erklärt Nils Riedemann, wie man den eigenen RSS-Feed attraktiver gestalten kann. Obwohl dies für mich momentan nicht relevant ist, wird es hier dennoch vermerkt.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>In seinem Artikel »<a href="https://bleepbloop.studio/posts/did-you-know-you-can-style-rss-feeds" title="BLEEPBLOOP.studio | Did you know, that you can style RSS Feeds?" target="_blank" >Did you know, that you can style RSS Feeds?</a>« erklärt Nils Riedemann, wie man den eigenen RSS-Feed attraktiver gestalten kann. Obwohl dies für mich momentan nicht relevant ist, wird es hier dennoch vermerkt.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Hugo kostenlos mit GitHub und DigitalOcean</title>
+      <link>https://maik.io/notes/2023-11-18-hugo-kostenlos-mit-github-und-digitalocean/</link>
+      <pubDate>Sat, 18 Nov 2023 13:53:54 +0100</pubDate>
+      <guid>https://maik.io/notes/2023-11-18-hugo-kostenlos-mit-github-und-digitalocean/</guid>
+      <description>&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;https://images.unsplash.com/photo-1737737351943-82e01f866e53?crop=entropy&amp;amp;cs=tinysrgb&amp;amp;fit=max&amp;amp;fm=jpg&amp;amp;ixid=M3w2NjYyNTZ8MHwxfGFsbHwxfHx8fHx8Mnx8MTczNzczNzQzM3w&amp;amp;ixlib=rb-4.0.3&amp;amp;q=80&amp;amp;w=1080&#34; alt=&#34;Hugo&#34;  /&gt;
+&lt;/p&gt;
+&lt;p&gt;Dieses Tutorial beschreibt, wie ein Hugo-Blog mit GitHub als Versionskontrollsystem und DigitalOcean App Platform als Hosting-Dienst konfiguriert wird. Die Anleitung basiert auf macOS, die beschriebenen Schritte können jedoch auch unter Linux ausgeführt werden. Dafür muss Homebrew (über &lt;code&gt;brew&lt;/code&gt;) durch &lt;code&gt;sudo apt-get&lt;/code&gt; ersetzt werden.&lt;/p&gt;
+&lt;h3 id=&#34;voraussetzungen&#34;&gt;Voraussetzungen&lt;/h3&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;macOS oder Linux:&lt;/strong&gt; Betriebssystem.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Homebrew (oder apt-get für Linux):&lt;/strong&gt; Paketmanager. Installieren unter macOS mit:
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;/bin/bash -c &lt;span class=&#34;s2&#34;&gt;&amp;#34;&lt;/span&gt;&lt;span class=&#34;k&#34;&gt;$(&lt;/span&gt;curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh&lt;span class=&#34;k&#34;&gt;)&lt;/span&gt;&lt;span class=&#34;s2&#34;&gt;&amp;#34;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Git:&lt;/strong&gt; Installieren mit:
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;brew install git
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Hugo:&lt;/strong&gt; Installieren mit:
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;brew install hugo
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;GitHub-Konto:&lt;/strong&gt; &lt;a href=&#34;https://github.com/&#34; target=&#34;_blank&#34; &gt;GitHub&lt;/a&gt; für Versionskontrolle.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;DigitalOcean-Konto:&lt;/strong&gt; &lt;a href=&#34;https://www.digitalocean.com/&#34; target=&#34;_blank&#34; &gt;DigitalOcean&lt;/a&gt; für das Hosting. Es wird ein Konto mit einer Zahlungsmethode benötigt (Kosten entstehen nicht).&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h3 id=&#34;schritt-1-neues-hugo-projekt-erstellen&#34;&gt;Schritt 1: Neues Hugo-Projekt erstellen&lt;/h3&gt;
+&lt;ol&gt;
+&lt;li&gt;Terminal öffnen und folgenden Befehl ausführen, um ein neues Hugo-Projekt zu erstellen:
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;hugo new site example.com
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;Hinweis: &lt;code&gt;example.com&lt;/code&gt; ist ein Platzhalter. Hier muss die eigene Domain eingesetzt werden.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><img loading="lazy" src="https://images.unsplash.com/photo-1737737351943-82e01f866e53?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3w2NjYyNTZ8MHwxfGFsbHwxfHx8fHx8Mnx8MTczNzczNzQzM3w&amp;ixlib=rb-4.0.3&amp;q=80&amp;w=1080" alt="Hugo"  />
+</p>
+<p>Dieses Tutorial beschreibt, wie ein Hugo-Blog mit GitHub als Versionskontrollsystem und DigitalOcean App Platform als Hosting-Dienst konfiguriert wird. Die Anleitung basiert auf macOS, die beschriebenen Schritte können jedoch auch unter Linux ausgeführt werden. Dafür muss Homebrew (über <code>brew</code>) durch <code>sudo apt-get</code> ersetzt werden.</p>
+<h3 id="voraussetzungen">Voraussetzungen</h3>
+<ol>
+<li><strong>macOS oder Linux:</strong> Betriebssystem.</li>
+<li><strong>Homebrew (oder apt-get für Linux):</strong> Paketmanager. Installieren unter macOS mit:
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">/bin/bash -c <span class="s2">&#34;</span><span class="k">$(</span>curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh<span class="k">)</span><span class="s2">&#34;</span>
+</span></span></code></pre></div></li>
+<li><strong>Git:</strong> Installieren mit:
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">brew install git
+</span></span></code></pre></div></li>
+<li><strong>Hugo:</strong> Installieren mit:
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">brew install hugo
+</span></span></code></pre></div></li>
+<li><strong>GitHub-Konto:</strong> <a href="https://github.com/" target="_blank" >GitHub</a> für Versionskontrolle.</li>
+<li><strong>DigitalOcean-Konto:</strong> <a href="https://www.digitalocean.com/" target="_blank" >DigitalOcean</a> für das Hosting. Es wird ein Konto mit einer Zahlungsmethode benötigt (Kosten entstehen nicht).</li>
+</ol>
+<h3 id="schritt-1-neues-hugo-projekt-erstellen">Schritt 1: Neues Hugo-Projekt erstellen</h3>
+<ol>
+<li>Terminal öffnen und folgenden Befehl ausführen, um ein neues Hugo-Projekt zu erstellen:
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">hugo new site example.com
+</span></span></code></pre></div></li>
+</ol>
+<p>Hinweis: <code>example.com</code> ist ein Platzhalter. Hier muss die eigene Domain eingesetzt werden.</p>
+<ol start="2">
+<li>Wechsel in das Projektverzeichnis:
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl"><span class="nb">cd</span> example.com
+</span></span></code></pre></div></li>
+<li>Das Theme &ldquo;PaperMod&rdquo; hinzufügen:
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">git init
+</span></span><span class="line"><span class="cl">git submodule add https://github.com/adityatelange/hugo-PaperMod.git themes/PaperMod
+</span></span><span class="line"><span class="cl"><span class="nb">echo</span> <span class="s1">&#39;theme = &#34;PaperMod&#34;&#39;</span> &gt;&gt; config.toml
+</span></span></code></pre></div></li>
+<li>Beispiel-Inhalte generieren:
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">hugo new posts/welcome.md
+</span></span><span class="line"><span class="cl"><span class="nb">echo</span> <span class="s2">&#34;---
+</span></span></span><span class="line"><span class="cl"><span class="s2">title: &#39;Willkommen&#39;
+</span></span></span><span class="line"><span class="cl"><span class="s2">date: </span><span class="k">$(</span>date +%Y-%m-%dT%H:%M:%S%z<span class="k">)</span><span class="s2">
+</span></span></span><span class="line"><span class="cl"><span class="s2">draft: false
+</span></span></span><span class="line"><span class="cl"><span class="s2">---
+</span></span></span><span class="line"><span class="cl"><span class="s2">Dies ist der erste Beitrag.&#34;</span> &gt; content/posts/welcome.md
+</span></span></code></pre></div></li>
+<li>Projekt lokal starten, um die Inhalte zu überprüfen:
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">hugo server
+</span></span></code></pre></div>Der Blog ist unter <a href="http://localhost:1313" target="_blank" >http://localhost:1313</a> verfügbar.</li>
+</ol>
+<h3 id="schritt-2-projekt-zu-github-hochladen">Schritt 2: Projekt zu GitHub hochladen</h3>
+<ol>
+<li>Neues Repository auf GitHub erstellen. Name: <code>example.com</code>.</li>
+<li>Terminal öffnen und das Projekt zu GitHub hochladen:
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">git remote add origin https://github.com/&lt;dein-benutzername&gt;/example.com.git
+</span></span><span class="line"><span class="cl">git branch -M main
+</span></span><span class="line"><span class="cl">git add .
+</span></span><span class="line"><span class="cl">git commit -m <span class="s2">&#34;Initial commit&#34;</span>
+</span></span><span class="line"><span class="cl">git push -u origin main
+</span></span></code></pre></div></li>
+</ol>
+<h3 id="schritt-3-deployment-mit-digitalocean-app-platform">Schritt 3: Deployment mit DigitalOcean App Platform</h3>
+<ol>
+<li><a href="https://cloud.digitalocean.com/apps" target="_blank" >DigitalOcean App Platform</a> öffnen.</li>
+<li>Auf <strong>&ldquo;Create App&rdquo;</strong> klicken und GitHub als Quelle auswählen.</li>
+<li>GitHub-Zugriff gewähren und das Repository <code>example.com</code> auswählen.</li>
+<li>Folgende Einstellungen konfigurieren:
+<ul>
+<li><strong>Branch:</strong> <code>main</code></li>
+<li><strong>Build Command:</strong> <code>hugo</code></li>
+<li><strong>Publish Directory:</strong> <code>public</code></li>
+</ul>
+</li>
+<li>Auf &ldquo;Next&rdquo; klicken und den kostenlosen Plan auswählen.</li>
+<li>App bereitstellen, indem auf <strong>&ldquo;Deploy&rdquo;</strong> geklickt wird.</li>
+</ol>
+<h3 id="schritt-4-domain-konfigurieren">Schritt 4: Domain konfigurieren</h3>
+<ol>
+<li>Auf DigitalOcean zur App navigieren und <strong>&ldquo;Settings&rdquo;</strong> öffnen.</li>
+<li>Unter &ldquo;Domain&rdquo; auf <strong>&ldquo;Add Domain&rdquo;</strong> klicken und <code>example.com</code> eingeben.</li>
+<li>DNS-Einträge auf der Domain-Registrar-Seite anpassen:
+<ul>
+<li>Typ: <code>CNAME</code></li>
+<li>Name: <code>@</code></li>
+<li>Ziel: Die von DigitalOcean bereitgestellte Adresse.</li>
+</ul>
+</li>
+<li>Die Änderung kann bis zu 24 Stunden dauern.</li>
+</ol>
+<h3 id="schritt-5-blog-testen">Schritt 5: Blog testen</h3>
+<p>Nach Abschluss der Konfiguration ist der Blog unter <code>https://example.com</code> erreichbar.</p>
+<h3 id="disclaimer">Disclaimer</h3>
+<p>Die beschriebene Konfiguration basiert auf meiner persönlichen Erfahrung und kann je nach individuellen Anforderungen variieren. Es wird empfohlen, die offizielle Dokumentation von Hugo, GitHub und DigitalOcean zu konsultieren, um detaillierte Informationen zu erhalten.
+Da DigitalOcean und GitHub weder europäische noch deutsche Anbieter sind, ist es im Hinblick auf die DSGVO wichtig, genau zu prüfen, welche Benutzerdaten gespeichert oder verarbeitet werden. In meinem Fall werden keinerlei Besucherdaten gespeichert oder ausgewertet, weshalb dies keine Einschränkung darstellt.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Guter Kaffee</title>
+      <link>https://maik.io/notes/2022-06-13-good-coffee/</link>
+      <pubDate>Mon, 13 Jun 2022 18:53:08 +0100</pubDate>
+      <guid>https://maik.io/notes/2022-06-13-good-coffee/</guid>
+      <description>&lt;figure class=&#34;align-center &#34;&gt;
+
+    &lt;img loading=&#34;lazy&#34; src=&#34;https://raw.githubusercontent.com/Maik-Wi/free-svgs/main/lukasz_adam_illustrations_v12/01_illustrations/espresso_machine/SVG/Asset%202.svg#center&#34;
+         alt=&#34;Espresso-Maschine von Lukasz Adam&#34; width=&#34;200&#34;/&gt; 
+&lt;/figure&gt;
+
+&lt;p&gt;Am vergangenen Sonntag habe ich einen Baristakurs für Anfänger besucht. Obwohl ich bereits einige theoretische Kenntnisse hatte, habe ich während des Kurses neue Erkenntnisse gewonnen, die ich gerne teilen möchte.&lt;/p&gt;
+&lt;p&gt;Die Grundpfeiler der Liebe zum Kaffee sind Geduld und Leidenschaft. Beim Entdecken der richtigen Bohnenmischung solltest du dir Zeit nehmen und hartnäckig bleiben, bis du die Mischung gefunden hast, die deinem persönlichen Geschmack entspricht. Nimm dir auch die Zeit, die für die Zubereitung eines guten Kaffees erforderlich ist. Es lohnt sich, Neues auszuprobieren, da die Vielfalt des Kaffees weit über das hinausgeht, was in Cafés üblicherweise angeboten wird.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<figure class="align-center ">
+
+    <img loading="lazy" src="https://raw.githubusercontent.com/Maik-Wi/free-svgs/main/lukasz_adam_illustrations_v12/01_illustrations/espresso_machine/SVG/Asset%202.svg#center"
+         alt="Espresso-Maschine von Lukasz Adam" width="200"/> 
+</figure>
+
+<p>Am vergangenen Sonntag habe ich einen Baristakurs für Anfänger besucht. Obwohl ich bereits einige theoretische Kenntnisse hatte, habe ich während des Kurses neue Erkenntnisse gewonnen, die ich gerne teilen möchte.</p>
+<p>Die Grundpfeiler der Liebe zum Kaffee sind Geduld und Leidenschaft. Beim Entdecken der richtigen Bohnenmischung solltest du dir Zeit nehmen und hartnäckig bleiben, bis du die Mischung gefunden hast, die deinem persönlichen Geschmack entspricht. Nimm dir auch die Zeit, die für die Zubereitung eines guten Kaffees erforderlich ist. Es lohnt sich, Neues auszuprobieren, da die Vielfalt des Kaffees weit über das hinausgeht, was in Cafés üblicherweise angeboten wird.</p>
+<h2 id="zutaten">Zutaten</h2>
+<h3 id="frische-ist-entscheidend">Frische ist entscheidend</h3>
+<p>Eine frische Kaffeebohne bildet die Grundlage für einen exzellenten Espresso. Aber was macht eine Bohne wirklich frisch? Keine Sorge, du musst nicht nach Äthiopien auswandern, um frischen Kaffee zu genießen. Im Gegensatz zu vielen anderen Lebensmitteln hängt die Frische der Kaffeebohne weniger vom Erntezeitpunkt ab, sondern vielmehr vom Röstdatum. Es ist daher ratsam, Kaffee zu vermeiden, dessen Röstdatum älter als zwei Monate ist. Wenn eine Rösterei in deiner Nähe ist, kaufe dort deinen Kaffee. Kaufe außerdem nur so viel, wie du innerhalb von 1-2 Wochen verbrauchen kannst, da Kaffee täglich an Aroma verliert. Der Koffeingehalt wird dabei kaum von der Lagerdauer beeinflusst. Wenn du nur den Wachmacher brauchst, kannst du auch größere Mengen kaufen und lagern.</p>
+<h3 id="die-auswahl-der-bohnen">Die Auswahl der Bohnen</h3>
+<p>Wenn du deinen eigenen Espresso zu Hause zubereiten möchtest, ist es wichtig, die verschiedenen Arten von Kaffeebohnen kennenzulernen. Es gibt drei Haupttypen von Kaffeebohnen: Robusta, Arabica und Liberica. Jede Sorte hat ihre eigenen charakteristischen Merkmale, die den Geschmack und die Aromen des Kaffees beeinflussen.</p>
+<p>Robusta-Bohnen sind häufig in preisgünstigem Kaffee zu finden und haben einen kräftigen Geschmack sowie einen höheren Koffeingehalt. Arabica-Bohnen sind milder und süßer im Geschmack. Liberica-Bohnen sind selten und bieten ein intensives Aroma mit floralen Noten.</p>
+<p>Die richtige Mischung der Bohnen ist entscheidend für den perfekten Espresso. Versuche, eine Mischung aus verschiedenen Bohnensorten zu finden, um den gewünschten Geschmack zu erzielen. Eine gängige Faustregel besagt, dass etwa 80 % Arabica-Bohnen und 20 % Robusta- oder Liberica-Bohnen verwendet werden sollten.</p>
+<h3 id="wasserqualität">Wasserqualität</h3>
+<p>Die Qualität des Wassers ist genauso wichtig wie die Auswahl der Bohnen. Oft wird ihre Bedeutung unterschätzt. Je nach Region kann die Wasserhärte variieren. In Hamburg beispielsweise haben wir relativ hartes Wasser. Ich musste einige Tests durchführen, um ein Wasser zu finden, das meinen Espresso verbessert hat. Obwohl Leitungswasser aus Umweltgründen bevorzugt werden sollte, halte ich meinen Verbrauch in Grenzen, da Espresso auch ein Genussmittel ist. Ich habe versucht, Leitungswasser mit Wasserfiltern zu verbessern, konnte jedoch geschmacklich keine signifikante Verbesserung feststellen.</p>
+<h3 id="wahl-der-milch">Wahl der Milch</h3>
+<p>Bei der Auswahl der Milch gibt es keine strikten Regeln. Verwende die Milch, die dir am besten schmeckt, sei es pflanzliche oder tierische Milch. Für einen guten Milchschaum ist vor allem das Eiweiß entscheidend. Der Fettgehalt spielt eine Rolle, ist jedoch nicht ausschlaggebend.</p>
+<h2 id="zubereitung">Zubereitung</h2>
+<h3 id="der-mahlgrad">Der Mahlgrad</h3>
+<p>Der Mahlgrad beeinflusst maßgeblich das Ergebnis des Espressos. Für eine optimale Zubereitung in einer Siebträgermaschine empfiehlt sich ein Verhältnis von 18 Gramm Kaffeepulver für 20 bis 30 Sekunden Brühzeit. Aus diesem Verhältnis sollten etwa 36 g Espresso fließen. Der Druck der Maschine sollte zwischen 8 und 12 Bar liegen und das Wasser eine Temperatur zwischen 90 und 95 Grad Celsius haben.</p>
+<p>Hier sind auch die empfohlenen Brauverhältnisse für andere Kaffeearten aufgeführt:</p>
+<table>
+	<thead>
+			<tr>
+					<th style="text-align: left"></th>
+					<th style="text-align: left">Menge</th>
+					<th style="text-align: left">Zeit</th>
+					<th style="text-align: left">Verhältnis</th>
+					<th style="text-align: left">Ergebnis</th>
+					<th style="text-align: left">Druck</th>
+					<th style="text-align: left">Temperatur</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td style="text-align: left">Ristretto</td>
+					<td style="text-align: left">18 g</td>
+					<td style="text-align: left">20-30 s</td>
+					<td style="text-align: left">1:1</td>
+					<td style="text-align: left">18 g ± 4 g</td>
+					<td style="text-align: left">8-12 bar</td>
+					<td style="text-align: left">90-95 °C</td>
+			</tr>
+			<tr>
+					<td style="text-align: left">Espresso</td>
+					<td style="text-align: left">18 g</td>
+					<td style="text-align: left">20-30 s</td>
+					<td style="text-align: left">1:2</td>
+					<td style="text-align: left">36 g ± 4 g</td>
+					<td style="text-align: left">8-12 bar</td>
+					<td style="text-align: left">90-95 °C</td>
+			</tr>
+			<tr>
+					<td style="text-align: left">Lungo</td>
+					<td style="text-align: left">18 g</td>
+					<td style="text-align: left">20-30 s</td>
+					<td style="text-align: left">1:3</td>
+					<td style="text-align: left">54 g ± 4 g</td>
+					<td style="text-align: left">8-12 bar</td>
+					<td style="text-align: left">90-95 °C</td>
+			</tr>
+			<tr>
+					<td style="text-align: left">Caffé Crème</td>
+					<td style="text-align: left">18 g</td>
+					<td style="text-align: left">20-30 s</td>
+					<td style="text-align: left">1:8 / 1:10</td>
+					<td style="text-align: left"></td>
+					<td style="text-align: left">8-12 bar</td>
+					<td style="text-align: left">90-95 °C</td>
+			</tr>
+	</tbody>
+</table>
+<h3 id="milchaufschäumen">Milchaufschäumen</h3>
+<p>Beim Milchaufschäumen gibt es zwei wichtige Phasen: die Rollphase und die Ziehphase. In der Rollphase sollte die Milch in der Kanne rotieren, während in der Ziehphase Luft in die Milch eingearbeitet wird durch langsame Auf- und Abbewegungen.</p>
+<h3 id="kaffeezubereitung">Kaffeezubereitung</h3>
+<p>Der Espresso bildet die Grundlage für viele andere Kaffeegetränke. In der Tabelle findest du die weiteren Zutaten für die jeweiligen Kaffeearten:</p>
+<table>
+	<thead>
+			<tr>
+					<th style="text-align: left">Name</th>
+					<th style="text-align: left">Tasse</th>
+					<th style="text-align: left">1. Zutat</th>
+					<th style="text-align: left">2. Zutat</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td style="text-align: left">Cappuccino</td>
+					<td style="text-align: left">160-180 ml</td>
+					<td style="text-align: left">1 Espresso</td>
+					<td style="text-align: left">Cremiger Milchschaum</td>
+			</tr>
+			<tr>
+					<td style="text-align: left">Flat White</td>
+					<td style="text-align: left">160-180 ml</td>
+					<td style="text-align: left">2 Ristretto</td>
+					<td style="text-align: left">Cremiger Milchschaum</td>
+			</tr>
+			<tr>
+					<td style="text-align: left">Latte Macchiato</td>
+					<td style="text-align: left">300-400 ml</td>
+					<td style="text-align: left">1 Espresso</td>
+					<td style="text-align: left">Viel Schaum</td>
+			</tr>
+			<tr>
+					<td style="text-align: left">Caffé Latte</td>
+					<td style="text-align: left">250-300 ml</td>
+					<td style="text-align: left">2 Espresso</td>
+					<td style="text-align: left">Feinporiger Schaum</td>
+			</tr>
+			<tr>
+					<td style="text-align: left">Americano</td>
+					<td style="text-align: left">250-300 ml</td>
+					<td style="text-align: left">1 Espresso</td>
+					<td style="text-align: left">Wasser</td>
+			</tr>
+			<tr>
+					<td style="text-align: left">Long Black</td>
+					<td style="text-align: left">250-300 ml</td>
+					<td style="text-align: left">Wasser</td>
+					<td style="text-align: left">2 Espresso</td>
+			</tr>
+	</tbody>
+</table>
+<h2 id="technik">Technik</h2>
+<h3 id="die-wahl-der-kaffeemaschine">Die Wahl der Kaffeemaschine</h3>
+<p>Eine konkrete Empfehlung für Kaffeemaschinen ist schwierig, aber für Einsteiger könnte die Sage Barista Express eine gute Wahl sein. Für fortgeschrittene Nutzer bietet die Rocket Espresso Appartamento eine hochwertige Option.</p>
+<h3 id="zubehör">Zubehör</h3>
+<p>Ein guter <strong>Tamper</strong> ist essenziell für die Zubereitung von Espresso. Auch wenn er den Geschmack des Kaffees nicht beeinflusst, sollte er die richtige Größe haben, um zu verhindern, dass Kaffeepulver links und rechts des Brühkopfs herausquillt. Tamper aus Holz bieten oft die angenehmste Haptik.</p>
+<p>Ein <strong>Dosierbecher</strong> kann sinnvoll sein, wenn die Mühle die richtige Dosierung nicht oder nicht gut genug übernimmt. In meinem Fall verzichte ich jedoch auf einen Dosierbecher.</p>
+<p>Auch wenn es wie Esoterik erscheinen mag, kann ein <strong>Wasserspray</strong> nützlich sein. Beim Mahlen laden sich die Kaffeepartikel elektrisch auf, was dazu führt, dass sie an der Mühle haften bleiben. Ein kurzer Sprühstoß auf die Bohnen kann dies verhindern und erleichtert die Reinigung.</p>
+<p>Ich habe die Verwendung von <strong>Nadeln</strong> als wirklich unnötig empfunden. Sie sollen dafür sorgen, dass sich der Espresso besser im Brühkopf verteilt und dadurch besser schmeckt. In meinem Fall hat sich der Kaffee zwar gleichmäßiger im Brühkopf verteilt, aber geschmacklich konnte ich keinen Unterschied feststellen.</p>
+<p>Die Crema des Espressos wird oft viel Aufmerksamkeit geschenkt, aber ehrlich gesagt, wenn man sich an all diese Empfehlungen hält, sollte sie sich von selbst bilden.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Das Richtige tun</title>
+      <link>https://maik.io/notes/2022-01-01-das-richtige-tun/</link>
+      <pubDate>Sat, 01 Jan 2022 17:56:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2022-01-01-das-richtige-tun/</guid>
+      <description>&lt;p&gt;Schon Vorsätze für das neue Jahr? Wie wäre es, wenn man Google ein paar weniger Daten von sich preisgibt?&lt;/p&gt;
+&lt;p&gt;Moritz Tremmel schrieb bereits am 11. Oktober 2021, wie man sich von Google-Diensten trennen kann.&lt;/p&gt;
+&lt;p&gt;Ein paar nützliche Tipps sind dabei.&lt;/p&gt;
+&lt;p&gt;Moritz Tremmel schreibt für &lt;a href=&#34;https://www.golem.de/news/datenschutz-google-weiss-fast-alles-aber-nicht-ueber-mich-2110-160155.html&#34; target=&#34;_blank&#34; &gt;Golem.de&lt;/a&gt;&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&amp;ldquo;2018 hat Google sein Motto geändert in &amp;lsquo;Do the Right Thing&amp;rsquo; - &amp;lsquo;Tu das Richtige&amp;rsquo;. Klingt eigentlich ganz nett. Bis man fünf Sekunden darüber nachdenkt. Das Richtige für wen?&amp;rdquo;, fragt Maximilian Mundt als Moritz Zimmermann in der Serie How to Sell Drugs Online (Fast). Damit trifft er den Punkt. Das Richtige tun &amp;hellip; für die Google-Nutzer? Für die Werbekunden? Oder für Leute, die künstliche Intelligenz für Kampfdrohnen brauchen?&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Schon Vorsätze für das neue Jahr? Wie wäre es, wenn man Google ein paar weniger Daten von sich preisgibt?</p>
+<p>Moritz Tremmel schrieb bereits am 11. Oktober 2021, wie man sich von Google-Diensten trennen kann.</p>
+<p>Ein paar nützliche Tipps sind dabei.</p>
+<p>Moritz Tremmel schreibt für <a href="https://www.golem.de/news/datenschutz-google-weiss-fast-alles-aber-nicht-ueber-mich-2110-160155.html" target="_blank" >Golem.de</a></p>
+<blockquote>
+<p>&ldquo;2018 hat Google sein Motto geändert in &lsquo;Do the Right Thing&rsquo; - &lsquo;Tu das Richtige&rsquo;. Klingt eigentlich ganz nett. Bis man fünf Sekunden darüber nachdenkt. Das Richtige für wen?&rdquo;, fragt Maximilian Mundt als Moritz Zimmermann in der Serie How to Sell Drugs Online (Fast). Damit trifft er den Punkt. Das Richtige tun &hellip; für die Google-Nutzer? Für die Werbekunden? Oder für Leute, die künstliche Intelligenz für Kampfdrohnen brauchen?</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Dropbox auf Uberspace</title>
+      <link>https://maik.io/notes/2021-09-30-dropbox-auf-uberspace/</link>
+      <pubDate>Thu, 30 Sep 2021 19:08:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2021-09-30-dropbox-auf-uberspace/</guid>
+      <description>&lt;p&gt;Dieses Blog und weitere Dienste hoste ich bei &lt;a href=&#34;https://uberspace.de/&#34; target=&#34;_blank&#34; &gt;Uberspace.de&lt;/a&gt;. Vor einigen Jahren konnte man den Dropbox-Client im eigenen Benutzerkonto installieren. Seitdem Uberspace auf &lt;a href=&#34;https://blog.uberspace.de/uberspace-7-episode-1/&#34; target=&#34;_blank&#34; &gt;CentOS 7 gewechselt&lt;/a&gt; ist, geht das leider nicht mehr.&lt;/p&gt;
+&lt;p&gt;Vor einigen Wochen erfuhr ich von &lt;a href=&#34;https://maestral.app&#34; target=&#34;_blank&#34; &gt;Maestral&lt;/a&gt;, einem Dropbox-Client eines Drittanbieters.&lt;/p&gt;
+&lt;p&gt;Zuerst müssen wir die Software &lt;code&gt;pip&lt;/code&gt; aktualisieren. Das geht ganz einfach mit folgendem Befehl:&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;python3 -m pip install --upgrade pip --user
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Jetzt können wir Maestral installieren, das geht ähnlich einfach:&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Dieses Blog und weitere Dienste hoste ich bei <a href="https://uberspace.de/" target="_blank" >Uberspace.de</a>. Vor einigen Jahren konnte man den Dropbox-Client im eigenen Benutzerkonto installieren. Seitdem Uberspace auf <a href="https://blog.uberspace.de/uberspace-7-episode-1/" target="_blank" >CentOS 7 gewechselt</a> ist, geht das leider nicht mehr.</p>
+<p>Vor einigen Wochen erfuhr ich von <a href="https://maestral.app" target="_blank" >Maestral</a>, einem Dropbox-Client eines Drittanbieters.</p>
+<p>Zuerst müssen wir die Software <code>pip</code> aktualisieren. Das geht ganz einfach mit folgendem Befehl:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">python3 -m pip install --upgrade pip --user
+</span></span></code></pre></div><p>Jetzt können wir Maestral installieren, das geht ähnlich einfach:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">python3 -m pip install --upgrade maestral --user
+</span></span></code></pre></div><p>Nun kommen wir schon zu dem Punkt, bei dem ihr Maestral Zugriff auf euer Dropbox-Konto gebt. Das machen wir über folgenden Befehl:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">maestral auth link
+</span></span></code></pre></div><p>Nun wird unter <code>$home/.config/maestral/</code> die Konfigurationsdatei <code>maestral.ini</code> angelegt.</p>
+<p>Außerdem erklärt die Anwendung, was zu tun ist. Ihr bestätigt das und bekommt eine URL angezeigt, die ihr in eurem Browser öffnet. Ihr werdet dazu aufgefordert, euch in eure Dropbox einzuloggen und Maestral die Freigabe zu geben. Nachdem ihr das bestätigt habt, bekommt ihr ein Token angezeigt. Den kopiert ihr und fügt ihn im Terminal ein.</p>
+<p>Nun sollte die Authentifizierung abgeschlossen sein und wir können die letzten Schritte starten.</p>
+<p>Wir wechseln mit folgendem Befehl das Verzeichnis:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl"><span class="nb">cd</span> .config/maestral
+</span></span></code></pre></div><p>Die angelegte Konfigurationsdatei öffnen wir mit dem nachfolgenden Einzeiler:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">nano maestral.ini
+</span></span></code></pre></div><p>Unter <code>path</code> hinterlegt ihr den Ordner, der euer Dropbox-Ordner sein soll. Achtung, der Ordner muss bereits existieren. Es bietet sich an, wenn ihr in eurem Homeverzeichnis einen Ordner namens Dropbox angelegt habt und diesen nutzt.</p>
+<p>Nun sollten wir das <code>notification_level</code> auf <code>100</code> setzen, damit keine Notification erstellt werden.</p>
+<p>Die CPU-Auslastung habe ich von 20 % auf maximal 10 % reduziert. Dann dauert die erste Synchronisierung zwar etwas länger, aber wir dürfen nicht vergessen, wir <a href="https://manual.uberspace.de/basics-resources/" target="_blank" >teilen</a> uns den Host mit anderen Usern.</p>
+<p>Mein <code>maestral.ini</code> sieht wie folgt aus:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-ini" data-lang="ini"><span class="line"><span class="cl"><span class="k">[auth]</span>
+</span></span><span class="line"><span class="cl"><span class="na">account_id</span> <span class="o">=</span> <span class="s">secret_account_id</span>
+</span></span><span class="line"><span class="cl"><span class="na">keyring</span> <span class="o">=</span> <span class="s">keyrings.alt.file.PlaintextKeyring</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="k">[app]</span>
+</span></span><span class="line"><span class="cl"><span class="na">notification_level</span> <span class="o">=</span> <span class="s">100</span>
+</span></span><span class="line"><span class="cl"><span class="na">log_level</span> <span class="o">=</span> <span class="s">20</span>
+</span></span><span class="line"><span class="cl"><span class="na">update_notification_interval</span> <span class="o">=</span> <span class="s">604800</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="k">[sync]</span>
+</span></span><span class="line"><span class="cl"><span class="na">path</span> <span class="o">=</span> <span class="s">/home/maik/Dropbox</span>
+</span></span><span class="line"><span class="cl"><span class="na">excluded_items</span> <span class="o">=</span> <span class="s">[]</span>
+</span></span><span class="line"><span class="cl"><span class="na">reindex_interval</span> <span class="o">=</span> <span class="s">1209600</span>
+</span></span><span class="line"><span class="cl"><span class="na">max_cpu_percent</span> <span class="o">=</span> <span class="s">10.0</span>
+</span></span><span class="line"><span class="cl"><span class="na">keep_history</span> <span class="o">=</span> <span class="s">604800</span>
+</span></span><span class="line"><span class="cl"><span class="na">upload</span> <span class="o">=</span> <span class="s">True</span>
+</span></span><span class="line"><span class="cl"><span class="na">download</span> <span class="o">=</span> <span class="s">True</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="k">[main]</span>
+</span></span><span class="line"><span class="cl"><span class="na">version</span> <span class="o">=</span> <span class="s">16.0.0</span>
+</span></span></code></pre></div><p>Mit Strg + x könnt ihr die Änderungen speichern und Maestral das erste Mal starten:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">maestral start
+</span></span></code></pre></div><p>Ob der Client nun synchronisiert, könnt ihr mit folgendem Befehl checken:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">maestral status
+</span></span></code></pre></div>]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Zeitgemäßere Technik</title>
+      <link>https://maik.io/notes/2021-01-15-zeitgemasere-technik/</link>
+      <pubDate>Thu, 14 Jan 2021 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2021-01-15-zeitgemasere-technik/</guid>
+      <description>&lt;p&gt;Robert Roßmann schreibt für &lt;a href=&#34;https://www.sueddeutsche.de/politik/faxgeraete-bundestag-abschaffung-1.5175642&#34; target=&#34;_blank&#34; &gt;sueddeutsche.de&lt;/a&gt;&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Aber nun ist es so weit: Der Bundestag schafft die Faxgeräte ab. Auch das Parlament hat erkannt, dass es zeitgemäßere Technik für die Kommunikation gibt.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;So lustig es ist, so traurig ist es auch. #digitalisierungindeutschland&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Robert Roßmann schreibt für <a href="https://www.sueddeutsche.de/politik/faxgeraete-bundestag-abschaffung-1.5175642" target="_blank" >sueddeutsche.de</a></p>
+<blockquote>
+<p>Aber nun ist es so weit: Der Bundestag schafft die Faxgeräte ab. Auch das Parlament hat erkannt, dass es zeitgemäßere Technik für die Kommunikation gibt.</p>
+</blockquote>
+<p>So lustig es ist, so traurig ist es auch. #digitalisierungindeutschland</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>StartupMute</title>
+      <link>https://maik.io/notes/2020-02-20-startupmute/</link>
+      <pubDate>Thu, 20 Feb 2020 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2020-02-20-startupmute/</guid>
+      <description>&lt;p&gt;Ich erinnere mich noch genau daran, wie ich meinen ersten Mac eingeschaltet habe. Der epische Gong beim Hochfahren sagte: Schau her, hier kommt was Großes. Der Gong wurde dann über die Jahre &lt;a href=&#34;https://en.wikipedia.org/wiki/Macintosh_startup&#34; target=&#34;_blank&#34; &gt;immer mal wieder angepasst&lt;/a&gt;. Im Jahr 2016 ist er aus den dünnen Macs endgültig rausgeflogen.&lt;/p&gt;
+&lt;p&gt;Wer wie ich den Sound gerne zurückhaben möchte, gibt im Terminal folgenden Befehl ein:&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;sudo nvram &lt;span class=&#34;nv&#34;&gt;StartupMute&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;=&lt;/span&gt;%00
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Wenn man den Sound wieder deaktivieren möchte, gibt man folgenden Befehl ein:&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Ich erinnere mich noch genau daran, wie ich meinen ersten Mac eingeschaltet habe. Der epische Gong beim Hochfahren sagte: Schau her, hier kommt was Großes. Der Gong wurde dann über die Jahre <a href="https://en.wikipedia.org/wiki/Macintosh_startup" target="_blank" >immer mal wieder angepasst</a>. Im Jahr 2016 ist er aus den dünnen Macs endgültig rausgeflogen.</p>
+<p>Wer wie ich den Sound gerne zurückhaben möchte, gibt im Terminal folgenden Befehl ein:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">sudo nvram <span class="nv">StartupMute</span><span class="o">=</span>%00
+</span></span></code></pre></div><p>Wenn man den Sound wieder deaktivieren möchte, gibt man folgenden Befehl ein:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">sudo nvram <span class="nv">StartupMute</span><span class="o">=</span>%01
+</span></span></code></pre></div><p>Thank you <a href="https://mrmacintosh.com/how-to-enable-the-mac-startup-chime-on-your-2016-macbook-pro/" target="_blank" >Mr. Macintosh</a></p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>One-handedly Drag</title>
+      <link>https://maik.io/notes/2020-01-27-one-handedly-drag/</link>
+      <pubDate>Mon, 27 Jan 2020 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2020-01-27-one-handedly-drag/</guid>
+      <description>&lt;p&gt;Multitasking auf dem iPad ist super. Eine weitere App zu öffnen war mir bisher nur möglich, wenn ich eine davon bereits im Dock hatte. Jordan Merrick &lt;a href=&#34;https://jordanmerrick.com/2017/06/28/dockless-multitasking-in-ios-11/&#34; target=&#34;_blank&#34; &gt;beschreibt&lt;/a&gt;, wie man auch anders zum Ziel kommt.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;There is another way of multitasking apps that doesn’t require using the Dock at all, allowing you to one-handedly drag any app from your Home screen and place them in Slide Over or Split View. You can even use this process to replace any app in a pairing.&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;Press the Home button to go back to the Home screen.&lt;/li&gt;
+&lt;li&gt;Tap-and-hold an app until you can drag it around.&lt;/li&gt;
+&lt;li&gt;Either:
+&lt;ul&gt;
+&lt;li&gt;Tap to select another app and launch it from the Home screen.&lt;/li&gt;
+&lt;li&gt;Invoke the App Switcher (either by swiping up from the bottom of the screen or double-pressing the Home button).&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;You can then drop the app in Slide Over or Split View, or replace either app in the pairing.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Multitasking auf dem iPad ist super. Eine weitere App zu öffnen war mir bisher nur möglich, wenn ich eine davon bereits im Dock hatte. Jordan Merrick <a href="https://jordanmerrick.com/2017/06/28/dockless-multitasking-in-ios-11/" target="_blank" >beschreibt</a>, wie man auch anders zum Ziel kommt.</p>
+<blockquote>
+<p>There is another way of multitasking apps that doesn’t require using the Dock at all, allowing you to one-handedly drag any app from your Home screen and place them in Slide Over or Split View. You can even use this process to replace any app in a pairing.</p>
+<ol>
+<li>Press the Home button to go back to the Home screen.</li>
+<li>Tap-and-hold an app until you can drag it around.</li>
+<li>Either:
+<ul>
+<li>Tap to select another app and launch it from the Home screen.</li>
+<li>Invoke the App Switcher (either by swiping up from the bottom of the screen or double-pressing the Home button).</li>
+</ul>
+</li>
+<li>You can then drop the app in Slide Over or Split View, or replace either app in the pairing.</li>
+</ol>
+</blockquote>
+<p>Jordan hat auch ein <a href="https://jordanmerrick.com/2017/06/28/dockless-multitasking-in-ios-11/" target="_blank" >Video</a> zur visuellen Untermalung im Artikel.</p>
+<p>Thank you <a href="https://jordanmerrick.com/2017/06/28/dockless-multitasking-in-ios-11/" target="_blank" >John</a></p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Blogging over SSH</title>
+      <link>https://maik.io/notes/2020-01-11-blogging-over-ssh/</link>
+      <pubDate>Sat, 11 Jan 2020 23:00:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2020-01-11-blogging-over-ssh/</guid>
+      <description>&lt;p&gt;Wieder mal liegt dieses Blog etwas brach. Bisher hatte ich mit einem iOS Shortcut Workflow gebloggt, der aber irgendwie nicht mehr funktionierte. Ich hatte den Ablauf noch mal angepasst, technisch funktionierte es wieder, aber praktikabel war es eher nicht.&lt;/p&gt;
+&lt;p&gt;Mal wieder kurz googeln, wie andere das Problem gelöst haben, bin ich auf den &lt;a href=&#34;https://rosemaryorchard.com/blog/workflow-upload-blog-post-via-ssh/&#34; target=&#34;_blank&#34; &gt;Beitrag&lt;/a&gt; von &lt;a href=&#34;https://rosemaryorchard.com&#34; target=&#34;_blank&#34; &gt;Rosemary Orchard&lt;/a&gt; gestolpert.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;This Workflow takes advantage of the stdin input option for the Run Script Over SSH action, in simple terms it means that you can give this action input as well as using variables as input in the script section. – &lt;a href=&#34;https://rosemaryorchard.com/blog/workflow-upload-blog-post-via-ssh/&#34; target=&#34;_blank&#34; &gt;Rosemary Orchard von 27. August 2018&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Wieder mal liegt dieses Blog etwas brach. Bisher hatte ich mit einem iOS Shortcut Workflow gebloggt, der aber irgendwie nicht mehr funktionierte. Ich hatte den Ablauf noch mal angepasst, technisch funktionierte es wieder, aber praktikabel war es eher nicht.</p>
+<p>Mal wieder kurz googeln, wie andere das Problem gelöst haben, bin ich auf den <a href="https://rosemaryorchard.com/blog/workflow-upload-blog-post-via-ssh/" target="_blank" >Beitrag</a> von <a href="https://rosemaryorchard.com" target="_blank" >Rosemary Orchard</a> gestolpert.</p>
+<blockquote>
+<p>This Workflow takes advantage of the stdin input option for the Run Script Over SSH action, in simple terms it means that you can give this action input as well as using variables as input in the script section. – <a href="https://rosemaryorchard.com/blog/workflow-upload-blog-post-via-ssh/" target="_blank" >Rosemary Orchard von 27. August 2018</a></p>
+</blockquote>
+<p>Ich schreibe meine Beiträge in einer App meiner Wahl (aktuell iA Writer) und veröffentliche dann mit dem Workflow.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Auto Updates Homebridge &amp; Pi-Hole</title>
+      <link>https://maik.io/notes/2019-02-25-auto-updates-homebridge-pi-hole/</link>
+      <pubDate>Mon, 25 Feb 2019 08:02:00 +0200</pubDate>
+      <guid>https://maik.io/notes/2019-02-25-auto-updates-homebridge-pi-hole/</guid>
+      <description>&lt;p&gt;Nachdem ich etwas recherchiert habe, habe ich keinen Grund gefunden, warum man seinen Raspberry Pi und die Services &lt;a href=&#34;https://pi-hole.net&#34; target=&#34;_blank&#34; &gt;Pi-Hole&lt;/a&gt; und &lt;a href=&#34;https://homebridge.io&#34; target=&#34;_blank&#34; &gt;Homebridge&lt;/a&gt; nicht automatisch updaten sollte. Das führt zu mehr Sicherheit und außerdem muss man sich dann nicht immer wieder ins System einloggen und kann faktisch &lt;code&gt;SSH&lt;/code&gt; deaktivieren.&lt;/p&gt;
+&lt;p&gt;Ich habe mir folgendes Script geschrieben und lasse es einmal pro Tag per &lt;code&gt;Cron&lt;/code&gt; ausführen.&lt;/p&gt;
+&lt;p&gt;Vielleicht braucht das noch jemand. Wenn du Gründe hast, die gegen ein automatisches Update sprechen, sprich &lt;a href=&#34;https://twitter.com/maik_wi?lang=de&#34; target=&#34;_blank&#34; &gt;mich auf Twitter&lt;/a&gt; an.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Nachdem ich etwas recherchiert habe, habe ich keinen Grund gefunden, warum man seinen Raspberry Pi und die Services <a href="https://pi-hole.net" target="_blank" >Pi-Hole</a> und <a href="https://homebridge.io" target="_blank" >Homebridge</a> nicht automatisch updaten sollte. Das führt zu mehr Sicherheit und außerdem muss man sich dann nicht immer wieder ins System einloggen und kann faktisch <code>SSH</code> deaktivieren.</p>
+<p>Ich habe mir folgendes Script geschrieben und lasse es einmal pro Tag per <code>Cron</code> ausführen.</p>
+<p>Vielleicht braucht das noch jemand. Wenn du Gründe hast, die gegen ein automatisches Update sprechen, sprich <a href="https://twitter.com/maik_wi?lang=de" target="_blank" >mich auf Twitter</a> an.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl"><span class="nb">echo</span> <span class="s2">&#34;####### UPDATE DES SYSTEMS #######&#34;</span>
+</span></span><span class="line"><span class="cl">sudo apt-get update
+</span></span><span class="line"><span class="cl">sudo apt-get upgrade -y
+</span></span><span class="line"><span class="cl">sudo apt-get autoremove -y
+</span></span><span class="line"><span class="cl">sudo apt-get dist-upgrade -y
+</span></span><span class="line"><span class="cl">sudo apt-get autoclean
+</span></span><span class="line"><span class="cl"><span class="nb">echo</span> <span class="s2">&#34;####### UPDATE VON PI-HOLE #######&#34;</span>
+</span></span><span class="line"><span class="cl">pihole -up
+</span></span><span class="line"><span class="cl">pihole updateGravity
+</span></span></code></pre></div><p>Den Homebridge-Teil müsstet ihr auf eure Plugins anpassen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Ciao Kirby CMS</title>
+      <link>https://maik.io/notes/2019-02-22-ciao-kirby-cms/</link>
+      <pubDate>Fri, 22 Feb 2019 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2019-02-22-ciao-kirby-cms/</guid>
+      <description>&lt;p&gt;Nachdem sich &lt;a href=&#34;https://twitter.com/bastianallgeier?lang=de&#34; target=&#34;_blank&#34; &gt;Bastian Allgeier&lt;/a&gt; entschieden hat, dass &lt;a href=&#34;https://getkirby.com&#34; target=&#34;_blank&#34; &gt;Kirby CMS&lt;/a&gt; nicht mehr für private kleine Blogs &lt;a href=&#34;https://twitter.com/getkirby/status/1085626654511239173&#34; target=&#34;_blank&#34; &gt;gedacht ist&lt;/a&gt;, habe ich nach Alternativen gesucht.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Yes. We know that Kirby might no longer work for personal small sites, but the license model didn’t work for us at all as a small team that tries to be sustainable. I’m sorry. – @getkirby &lt;a href=&#34;https://twitter.com/getkirby/status/1085626654511239173&#34; target=&#34;_blank&#34; &gt;16. Jan. 2019&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Denn langfristig wird es für Kirby 2 keinen Support mehr geben, und das bedeutet potenzielle Sicherheitslücken.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Nachdem sich <a href="https://twitter.com/bastianallgeier?lang=de" target="_blank" >Bastian Allgeier</a> entschieden hat, dass <a href="https://getkirby.com" target="_blank" >Kirby CMS</a> nicht mehr für private kleine Blogs <a href="https://twitter.com/getkirby/status/1085626654511239173" target="_blank" >gedacht ist</a>, habe ich nach Alternativen gesucht.</p>
+<blockquote>
+<p>Yes. We know that Kirby might no longer work for personal small sites, but the license model didn’t work for us at all as a small team that tries to be sustainable. I’m sorry. – @getkirby <a href="https://twitter.com/getkirby/status/1085626654511239173" target="_blank" >16. Jan. 2019</a></p>
+</blockquote>
+<p>Denn langfristig wird es für Kirby 2 keinen Support mehr geben, und das bedeutet potenzielle Sicherheitslücken.</p>
+<blockquote>
+<p>We will provide security releases for v2 at least until 31. December 2019. If you need extended support for your projects afterward please get in contact. <a href="mailto:support@getkirby.com" >support@getkirby.com</a> – <a href="https://forum.getkirby.com/t/kirby-3-is-here-faqs-and-more/12309" target="_blank" >Bastian Allgeier</a></p>
+</blockquote>
+<p>Es gibt inzwischen viele <a href="https://de.wikipedia.org/wiki/Flat-File-Content-Management-System" target="_blank" >Flat-File CMS</a>, die wie Kirby auf Markdown setzen. Ich habe mich schlussendlich für <a href="https://getgrav.org" target="_blank" >Grav</a> entschieden. Ich habe zwar auch kurz damit geliebäugelt, wieder zurück zu WordPress zu gehen, aber das erschien mir unklug und wie <a href="https://www.cyon.ch/blog/5-Gruende-warum-ein-Flat-File-CMS-die-bessere-Wahl-ist" target="_blank" >ein Schritt zurück</a>.</p>
+<p>Um die alten Beiträge kompatibel zu Grav zu machen, musste ich nur alle <code>.txt</code>-Files in <code>.md</code> umbenennen und die Formatierung im <em>Header</em> etwas umschreiben.</p>
+<p>Kirby verwendet eine Formatierung, die etwa so aussieht:</p>
+<pre tabindex="0"><code>----
+Title: Ich bin eine Überschrift
+----
+Date: 2019-01-01
+----
+Meta: Hier können Metainformationen stehen
+----
+Text: Text des Blogposts
+</code></pre><p>Grav setzt auf die gleiche Formatierung wie zum Beispiel <a href="https://jekyllrb.com" target="_blank" >Jekyll</a>, also wie folgt:</p>
+<pre tabindex="0"><code>---
+Title: Ich bin eine Überschrift
+Date: 01-01-2019
+Meta: Hier können Metainformationen stehen
+---
+</code></pre><p>Meine erste Überlegung ging hin zu einem Bash- oder Pythonscript. Kurz damit beschäftigt fiel mir auf, dass man das mit Suchen und Ersetzen auch über GUI-Tools lösen kann. Skripte sind nicht immer der beste Workflow, denn wenn ein Skript einmal läuft, verliert man auch schnell den Überblick, was es gerade tut beziehungsweise getan hat.</p>
+<p>Ich habe die Änderung unter macOS mit der App <em>MassReplaceIt</em> von <a href="http://www.hexmonkeysoftware.com" target="_blank" >HexMonkey Software</a> gemacht. Es handelt sich um Freeware, die es gefühlt schon 100 Jahre für den Mac gibt. Sie wird noch gepflegt und funktioniert unter <em>Mojave</em> ausgezeichnet.</p>
+<p>Als Erstes habe ich mir ein Backup angelegt und eine zweite Kopie zum Testen offline auf meinen Mac gezogen. Dann das Verzeichnis der Testumgebung in MassReplaceIt auswählen und schon geht&rsquo;s ans Eingemachte.</p>
+<p>Die unnötigen Bindestriche bekommt man ziemlich einfach weg, aber wie sieht es mit dem Datum aus? Das ist mit <a href="https://de.wikipedia.org/wiki/Regul%C3%A4rer_Ausdruck" target="_blank" >Regulären Ausdrücken</a> auch nicht schwer. Damit habe ich schon mal gearbeitet. Wer damit noch nie in Kontakt kam, lernt das auch innerhalb eines Nachmittags. Über Onlinetools kann man das auch erst mal üben bzw. testen. Ich habe auf <a href="https://regexr.com" target="_blank" >regexr.com</a> getestet und als ich auch das Datum umschreiben konnte, auch das in der Testumgebung geändert.</p>
+<p><img loading="lazy" src="https://file.maik.io/2021/2021-12-bild-von-massreplaceit-und-regulaereren-ausdruecken.png#center" alt="Ein Programm die eine Suche mit regulären Ausdrücken zeigt"  />
+</p>
+<p>Neben unschönen Dummheiten habe ich noch ein paar Änderungen im Sinne des Datenschutzes mitgeändert. Zum Beispiel binde ich nun keine YouTube-Videos direkt ein, sondern verlinke diese nur noch.</p>
+<p>Nachdem der Content umgewandelt war, musste ich mir ein neues Aussehen für das Blog holen. Ich habe mich für <a href="https://github.com/getgrav/grav-theme-cacti" target="_blank" >Cacti</a> entschieden und schon mal kleinere Änderungen vorgenommen. Nachdem ich das CMS, das Template und den Content hatte, stand der Wechsel von Uberspace 6 auf <a href="https://uberspace.de/whatisu7" target="_blank" >Uberspace 7</a> an. Das hat sich leider sehr gezogen, aber ist nun auch geschafft und das Blog wieder modern unterwegs.</p>
+<p>Welches CMS nutzt du? Schreib mir gerne auf Twitter.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>DIY: Virtual-Wall für iRobot Roomba</title>
+      <link>https://maik.io/notes/2018-02-02-diy-virtual-wall-fur-irobot-roomba/</link>
+      <pubDate>Thu, 01 Feb 2018 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-02-02-diy-virtual-wall-fur-irobot-roomba/</guid>
+      <description>&lt;p&gt;Einige unserer Türschwellen sind nicht voll Roomba-kompatibel. Der Staubsauger fährt in einer Richtung hinüber, kommt aber nicht wieder zurück, weil sich dort ein etwas steilerer Absatz befindet, der den Bumper auslöst. Die Schwelle wirkt sozusagen als Roomba-Ventil. Da bleibt einem nur, die Türen geschlossen zu halten oder der Bau einer (virtuellen) Wand.&lt;/p&gt;
+&lt;p&gt;Eine virtuelle Wand ist ein einfaches Infrarot-Signal, das dem Roomba mitteilt, dass es an dieser Stelle nicht weitergeht. Er verhält sich dann so, als würde er an einer Hardware-Wand entlangfahren.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Einige unserer Türschwellen sind nicht voll Roomba-kompatibel. Der Staubsauger fährt in einer Richtung hinüber, kommt aber nicht wieder zurück, weil sich dort ein etwas steilerer Absatz befindet, der den Bumper auslöst. Die Schwelle wirkt sozusagen als Roomba-Ventil. Da bleibt einem nur, die Türen geschlossen zu halten oder der Bau einer (virtuellen) Wand.</p>
+<p>Eine virtuelle Wand ist ein einfaches Infrarot-Signal, das dem Roomba mitteilt, dass es an dieser Stelle nicht weitergeht. Er verhält sich dann so, als würde er an einer Hardware-Wand entlangfahren.</p>
+<h4 id="benötigte-bauteile">Benötigte Bauteile</h4>
+<p>Virtuelle Wände kann man natürlich käuflich erwerben (zum Beispiel <a href="http://www.amazon.de/gp/product/B009ZC5CDY/ref=as_li_tl?ie=UTF8&amp;camp=1638&amp;creative=6742&amp;creativeASIN=B009ZC5CDY&amp;linkCode=as2&amp;tag=amazon.de-21" target="_blank" >drüben bei Amazon</a>). Ich hatte die benötigten Teile für eine Arduino-Virtual-Wall in meiner Bastelkiste rumliegen, also habe ich mir mal so eine Wand selbst gebaut. Folgende Teile habe ich für den Prototyp verwendet:</p>
+<ul>
+<li>1 Arduino (hier Arduino Nano)</li>
+<li>1 Infrarot-LED (hier TSAL5100)</li>
+<li>1 Widerstand (hier 39 Ohm)</li>
+</ul>
+<p>Alles in allem kosten diese Bauteile so ca. 5 Euro.</p>
+<p>Die TSAL5100 Infrarot-LED hat ihre Peak-Wellenlänge bei 940 nm. Das scheint für den Roomba optimal zu passen. Der Abstrahlwinkel beträgt ± 10 Grad. Gefühlt scheint mir das etwas viel zu sein. In einem Abstand von 3 Metern hat der „Strahl“ bei 20 Grad Abstrahlwinkel schon einen Durchmesser von gut einem Meter. Entsprechend abgeschwächt ist das Signal, das beim Roomba ankommt. Trotzdem erkennt er das Signal bei dieser Entfernung noch sicher.</p>
+<h4 id="schaltplan">Schaltplan</h4>
+<p><img loading="lazy" src="https://file.maik.io/2018/2018-02-diy-virtual-wall-fur-irobot-roomba.jpg" alt=""  />
+</p>
+<p>Naja, einen Schaltplan benötigt man für meine Virtual Wall eigentlich nicht. Ich habe trotzdem mal schnell einen gezeichnet. Meine Virtual Wall soll die <a href="https://github.com/z3t0/Arduino-IRremote" target="_blank" >Arduino-IRremote Library</a> verwenden. Diese Library verwendet standardmäßig den Pin D3 des Arduino. Von D3 führt der Weg also über den Vorwiderstand (39 Ohm) weiter zur IR-LED und zurück zu einem der GND-Pins des Arduino.</p>
+<h4 id="software">Software</h4>
+<p>Die Software muss wie auch bei „normalen“ Fernbedienungen ein 38kHz Träger-Signal erzeugen. Dieses Signal wird mit 1kHz moduliert. Das heißt, die 38kHz-Pulse werden in jeder Millisekunde ein- bzw. ausgeschaltet. Das ist mit dem Arduino leicht zu realisieren. Noch einfacher geht es mit der Arduino-IRremote-Library:</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>DNS Eintrag bei gandi.net</title>
+      <link>https://maik.io/notes/2018-01-13-dns-eintrag-bei-gandi-net/</link>
+      <pubDate>Sat, 13 Jan 2018 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-01-13-dns-eintrag-bei-gandi-net/</guid>
+      <description>&lt;p&gt;Ich habe meine Domain schon seit einiger Zeit bei &lt;a href=&#34;https://www.gandi.net/&#34; target=&#34;_blank&#34; &gt;Gandi&lt;/a&gt; und kann mir nicht merken, wie ich einen DNS-Eintrag für &lt;a href=&#34;https://uberspace.de&#34; target=&#34;_blank&#34; &gt;Uberspace&lt;/a&gt; erstelle.&lt;/p&gt;
+&lt;p&gt;Daher hier eine kleine Anleitung, die eventuell auch für andere interessant sein könnte.&lt;/p&gt;
+&lt;p&gt;Im ersten Schritt legen wir die Domain im Uberspace mit folgendem Befehl an:&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;uberspace-add-domain -d domain.tld -w
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Soll eine Subdomain angelegt werden, muss der Befehl wie folgt aussehen:&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;uberspace-add-domain -d sub.domain.tld -w
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Wenn der Befehl mit Enter bestätigt wurde, erhalten wir folgende Meldung:&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Ich habe meine Domain schon seit einiger Zeit bei <a href="https://www.gandi.net/" target="_blank" >Gandi</a> und kann mir nicht merken, wie ich einen DNS-Eintrag für <a href="https://uberspace.de" target="_blank" >Uberspace</a> erstelle.</p>
+<p>Daher hier eine kleine Anleitung, die eventuell auch für andere interessant sein könnte.</p>
+<p>Im ersten Schritt legen wir die Domain im Uberspace mit folgendem Befehl an:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">uberspace-add-domain -d domain.tld -w
+</span></span></code></pre></div><p>Soll eine Subdomain angelegt werden, muss der Befehl wie folgt aussehen:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">uberspace-add-domain -d sub.domain.tld -w
+</span></span></code></pre></div><p>Wenn der Befehl mit Enter bestätigt wurde, erhalten wir folgende Meldung:</p>
+<pre tabindex="0"><code>The webserver&#39;s configuration is adapted; it will get active within at most 5 minutes. Now you can use the following records for your dns: A -&gt; 12.34.56.78 AAAA -&gt; 2002:0:0:0:0:0:c22:384e
+</code></pre><p>Nun editiert ihr den DNS-Eintrag auf <a href="https://www.gandi.net/" target="_blank" >gandi.net</a>. Das Tool zum Ändern findet man wie folgt:</p>
+<p><code>Domains &gt; domain.tld &gt; DNS Records &gt; Add</code></p>
+<figure>
+
+    <img loading="lazy" src="__GHOST_URL__/content/images/wordpress/2021/12/screenshotgandi-ea009d35.jpg"
+         alt="DNS Eintrag bei gandi.net"/> 
+</figure>
+
+<p>Jetzt auf Add klicken und A für IPv4 wählen. Bei Name muss ein <em>@</em> eingegeben werden, wenn die Domain ohne Subdomain eingetragen werden soll. Wenn eine Subdomain hinterlegt werden soll, dann muss hier nur die Second-Level-Domain rein. Also bei der Subdomain <em><a href="https://www.domain.tld" target="_blank" >www.domain.tld</a></em> nur das <em>www</em>.</p>
+<p>Bei IPv4 Address muss die im Terminal angegebene IP-Adresse rein. In diesem Beispiel also <em>12.34.56.78</em>.</p>
+<p>Jetzt noch den Button Create klicken und fünf bis fünfzehn Minuten warten, und die Domain sollte auf dein Uberspace zeigen.</p>
+<p>Das Ganze wiederholen wir dann mit AAAA für eine IPv6-Umleitung.</p>
+<p>Mehr zum Thema Domains findet man im <a href="https://wiki.uberspace.de/domain:verwalten" target="_blank" >Wiki von Uberspace</a>.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Auto-Play deaktivieren</title>
+      <link>https://maik.io/notes/2017-12-22-auto-play-deaktivieren/</link>
+      <pubDate>Fri, 22 Dec 2017 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2017-12-22-auto-play-deaktivieren/</guid>
+      <description>&lt;p&gt;Ich persönlich halte nicht viel vom Binge-Watching, da ich zu schnell die Übersicht verliere, wo ich in einer Serie stehen geblieben bin. Daher habe ich in meinem Netflix-Account das automatische Abspielen der nächsten Folge deaktiviert. Gestern habe ich mich mit meinen Kollegen mal wieder darüber ausgetauscht, welche Serien man so schauen sollte. Irgendwie kamen wir dann wieder auf das Binge-Watching-Feature zu sprechen und meine Kollegen waren verwundert, dass man das Feature deaktivieren kann.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Ich persönlich halte nicht viel vom Binge-Watching, da ich zu schnell die Übersicht verliere, wo ich in einer Serie stehen geblieben bin. Daher habe ich in meinem Netflix-Account das automatische Abspielen der nächsten Folge deaktiviert. Gestern habe ich mich mit meinen Kollegen mal wieder darüber ausgetauscht, welche Serien man so schauen sollte. Irgendwie kamen wir dann wieder auf das Binge-Watching-Feature zu sprechen und meine Kollegen waren verwundert, dass man das Feature deaktivieren kann.</p>
+<p>Zugegeben, die Einstellung dazu ist nicht einfach zu finden, da sie nicht in der jeweiligen App, sondern im Account und dann im jeweiligen Profil auf der Website abgeschaltet wird.</p>
+<p><strong>Also noch mal in Kürze</strong></p>
+<ol>
+<li>Auf <a href="https://netflix.com" target="_blank" >Netflix.com</a> einloggen</li>
+<li>Das eigene Profil auswählen</li>
+<li>Dann in die <a href="https://www.netflix.com/YourAccount?lnkctr=mhSS" target="_blank" >Kontoeinstellungen</a> einsteigen</li>
+<li>In den Reiter <a href="https://www.netflix.com/HdToggle" target="_blank" >Wiedergabeeinstellungen</a></li>
+<li>Haken bei „Nächste Folge automatisch abspielen“ rausnehmen</li>
+</ol>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Chmod Calculator</title>
+      <link>https://maik.io/notes/2017-08-30-chmod-calculator/</link>
+      <pubDate>Wed, 30 Aug 2017 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2017-08-30-chmod-calculator/</guid>
+      <description>&lt;p&gt;Ich bin ganz sicher kein Profi in Sachen Bash und muss gefühlt jeden dritten Befehl nachschlagen. Auch was Zugriffsberechtigungen in Unix-Systemen angeht, vergesse ich immer wieder, wie der richtige Befehl lautet.&lt;/p&gt;
+&lt;p&gt;Hier hilft mir das Tool &lt;a href=&#34;https://chmodcommand.com/&#34; target=&#34;_blank&#34; &gt;Chmod Calculator&lt;/a&gt;, das ich in meinem letzten Raspberry-Projekt einsetzen musste.&lt;/p&gt;
+&lt;p&gt;Gute Tools müssen selbsterklärend sein, und so ist es auch beim Chmod Calculator. Einfach zusammenklicken, was benötigt wird und den ausgespuckten Befehl ins Terminal hacken.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Ich bin ganz sicher kein Profi in Sachen Bash und muss gefühlt jeden dritten Befehl nachschlagen. Auch was Zugriffsberechtigungen in Unix-Systemen angeht, vergesse ich immer wieder, wie der richtige Befehl lautet.</p>
+<p>Hier hilft mir das Tool <a href="https://chmodcommand.com/" target="_blank" >Chmod Calculator</a>, das ich in meinem letzten Raspberry-Projekt einsetzen musste.</p>
+<p>Gute Tools müssen selbsterklärend sein, und so ist es auch beim Chmod Calculator. Einfach zusammenklicken, was benötigt wird und den ausgespuckten Befehl ins Terminal hacken.</p>
+<p>Funktioniert und der Link ist nun im Blog festgehalten.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Letter</title>
+      <link>https://maik.io/notes/2017-06-16-letter/</link>
+      <pubDate>Fri, 16 Jun 2017 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2017-06-16-letter/</guid>
+      <description>&lt;p&gt;Heute bin ich auf eine tolle Software von &lt;a href=&#34;https://bastianallgeier.com/&#34; target=&#34;_blank&#34; &gt;Bastian Allgeier&lt;/a&gt; (Entwickler von &lt;a href=&#34;http://getkirby.com/&#34; target=&#34;_blank&#34; &gt;Kirby&lt;/a&gt;) gestoßen. Die Software nennt sich Letter und ist ein wirklich simpler Online-Brief-Editor.&lt;/p&gt;
+&lt;p&gt;Ich habe &lt;a href=&#34;https://www.apple.com/de/pages/&#34; target=&#34;_blank&#34; &gt;Pages&lt;/a&gt; auf meinem iPad und meinem Mac nur, damit ich ab und an mal einen Brief schreiben kann. Den Job übernimmt nun Letter auf meinem iPad und meinem Mac.&lt;/p&gt;
+&lt;h3 id=&#34;letter-&#34;&gt;&lt;a href=&#34;https://github.com/bastianallgeier/letter&#34; target=&#34;_blank&#34; &gt;Letter →&lt;/a&gt;&lt;/h3&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Letter is a simple, highly customizable tool to create letters in your browser.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Heute bin ich auf eine tolle Software von <a href="https://bastianallgeier.com/" target="_blank" >Bastian Allgeier</a> (Entwickler von <a href="http://getkirby.com/" target="_blank" >Kirby</a>) gestoßen. Die Software nennt sich Letter und ist ein wirklich simpler Online-Brief-Editor.</p>
+<p>Ich habe <a href="https://www.apple.com/de/pages/" target="_blank" >Pages</a> auf meinem iPad und meinem Mac nur, damit ich ab und an mal einen Brief schreiben kann. Den Job übernimmt nun Letter auf meinem iPad und meinem Mac.</p>
+<h3 id="letter-"><a href="https://github.com/bastianallgeier/letter" target="_blank" >Letter →</a></h3>
+<blockquote>
+<p>Letter is a simple, highly customizable tool to create letters in your browser.</p>
+</blockquote>
+<p>Die Installation ist super simpel und mit zwei bis drei Befehlen getan.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">git clone https://github.com/bastianallgeier/letter.git
+</span></span><span class="line"><span class="cl"><span class="nb">cd</span> letter
+</span></span><span class="line"><span class="cl">php -S localhost:8888
+</span></span></code></pre></div><p>Bei Gelegenheit werde ich bestimmt noch mal die eine oder andere kleine Änderung vornehmen, um Letter als Webapp auf dem iPad laufen zu lassen. Das veröffentliche ich dann gegebenenfalls auch hier oder auf GitHub.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Day One automatisch befüllen ohne Mac, dank Uberspace</title>
+      <link>https://maik.io/notes/2013-05-26-day-one-automatisch-befullen-ohne-mac-dank-uberspace/</link>
+      <pubDate>Sun, 26 May 2013 20:53:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2013-05-26-day-one-automatisch-befullen-ohne-mac-dank-uberspace/</guid>
+      <description>&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;http://file.maik.io/2013/2013-bild.jpg&#34; alt=&#34;&#34;  /&gt;
+&lt;/p&gt;
+&lt;p&gt;Tagebuch schreiben klingt für euch altmodisch? Dann schaut euch mal die App Day One an, mit der kann man unterwegs auf dem iPhone, iPad oder auf einem heimischen Mac jeden Tag ein paar kurze Tageshighlights notieren.&lt;/p&gt;
+&lt;p&gt;Für Schreibfaule gibt es auch die Script-Erweiterung &lt;a href=&#34;http://brettterpstra.com/projects/slogger/&#34; target=&#34;_blank&#34; &gt;Slogger&lt;/a&gt;, welches eure Aktivitäten auf Twitter, App.net, Foursquare &amp;amp; Co. sammelt und in Day One notiert.&lt;/p&gt;
+&lt;p&gt;Dank dieser Weise erhält man ein Archiv seiner Netzaktivitäten, das man zu einem späteren Zeitpunkt durchsuchen kann oder einfach nur stöbern, was man vor geraumer Zeit so getrieben hat.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><img loading="lazy" src="http://file.maik.io/2013/2013-bild.jpg" alt=""  />
+</p>
+<p>Tagebuch schreiben klingt für euch altmodisch? Dann schaut euch mal die App Day One an, mit der kann man unterwegs auf dem iPhone, iPad oder auf einem heimischen Mac jeden Tag ein paar kurze Tageshighlights notieren.</p>
+<p>Für Schreibfaule gibt es auch die Script-Erweiterung <a href="http://brettterpstra.com/projects/slogger/" target="_blank" >Slogger</a>, welches eure Aktivitäten auf Twitter, App.net, Foursquare &amp; Co. sammelt und in Day One notiert.</p>
+<p>Dank dieser Weise erhält man ein Archiv seiner Netzaktivitäten, das man zu einem späteren Zeitpunkt durchsuchen kann oder einfach nur stöbern, was man vor geraumer Zeit so getrieben hat.</p>
+<p>Um das Ganze zu automatisieren, haben die meisten das Script im Hintergrund auf ihrem Mac laufen.
+Für mich ist dies unpraktikabel, weil ich mehrere Macs habe und nicht jeden Tag einer läuft.
+Da Slogger in <a href="http://www.ruby-lang.org/de/" target="_blank" >Ruby</a> geschrieben ist und eigentlich nichts anderes macht, als den Feed sozialer Netzwerke abzuschnorcheln, kann es auch prima auf anderen Unix-Systemen laufen.</p>
+<p>Ich habe mir also mal die Mühe gemacht und habe Slogger auf meinem Uberspace-Webserver zum Laufen gebracht und lasse es nun einmal täglich automatisch durchlaufen.</p>
+<p>Wie ich das gemacht habe, möchte ich euch nun beschreiben, damit Interessierte dies nachbauen können.</p>
+<h2 id="voraussetzung">Voraussetzung</h2>
+<ul>
+<li>Day One App (auf <a href="https://itunes.apple.com/de/app/day-one-journal-diary/id421706526?mt=8" target="_blank" >iPad</a>, <a href="https://itunes.apple.com/de/app/day-one-journal-diary/id421706526?mt=8" target="_blank" >iPhone</a> oder <a href="https://itunes.apple.com/de/app/day-one/id422304217?mt=12" target="_blank" >Mac</a>*)</li>
+<li>Dropbox-Account (kostenfreien <a href="http://db.tt/8vjSrmu" target="_blank" >Account anlegen</a>)</li>
+<li><a href="https://github.com/ttscoff/Slogger" target="_blank" >Slogger</a> Script</li>
+<li>Uberspace-Account</li>
+<li>etwas Geduld</li>
+</ul>
+<h2 id="vorgehensweise">Vorgehensweise</h2>
+<ol>
+<li>Dropbox installieren</li>
+<li>Selektive Synchronisation einrichten</li>
+<li>Ruby 1.9 aktivieren und Gems installieren</li>
+<li>Slogger einrichten</li>
+</ol>
+<p>Bevor ihr loslegen könnt, müsst ihr Day One schon einmal gestartet haben und unter Einstellungen eure Dropbox als Sync-Methode hinterlegen.</p>
+<p><img loading="lazy" src="http://file.maik.io/2013/2013-day-one-automatisch-befuellen-ohne-mac-dank-uberspace-slogger-ruby-server-253x150.png" alt=""  />
+</p>
+<h3 id="dropbox-installieren">Dropbox installieren</h3>
+<p>Als Erstes loggt ihr euch über das Terminal auf eurem Uberspace-Konto ein und wechselt ins Hauptverzeichnis, das könnt ihr mit folgendem Befehl tun.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Den Redactor-Editor in WordPress integrieren</title>
+      <link>https://maik.io/notes/2012-07-07-den-redactor-editor-in-wordpress-integrieren/</link>
+      <pubDate>Sat, 07 Jul 2012 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2012-07-07-den-redactor-editor-in-wordpress-integrieren/</guid>
+      <description>&lt;h3 id=&#34;redactorjscom-wordpress-plugin-&#34;&gt;&lt;a href=&#34;http://dominicmcphee.com/redactor-wp-editor/&#34; target=&#34;_blank&#34; &gt;RedactorJS.com WordPress Plugin →&lt;/a&gt;&lt;/h3&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Redactor is free to use on non-profit sites, but you do have to purchase a license if you use it for commercial projects.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Vor einigen Tagen habe ich auf &lt;a href=&#34;http://twitter.com/Maik_Wi/status/219734192018309120&#34; target=&#34;_blank&#34; &gt;Twitter&lt;/a&gt; den Wunsch geäußert, dass ich den &lt;a href=&#34;http://redactorjs.com/&#34; target=&#34;_blank&#34; &gt;Redactor&lt;/a&gt;-Editor von &lt;a href=&#34;http://imperavi.com/&#34; target=&#34;_blank&#34; &gt;Imperavi&lt;/a&gt; gerne in WordPress 4 sehen würde. Darauf habe ich ein paar positive Reaktionen bekommen und habe mal im Web nach einer Lösung gesucht, wie ich den Editor vielleicht schon jetzt integrieren kann.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<h3 id="redactorjscom-wordpress-plugin-"><a href="http://dominicmcphee.com/redactor-wp-editor/" target="_blank" >RedactorJS.com WordPress Plugin →</a></h3>
+<blockquote>
+<p>Redactor is free to use on non-profit sites, but you do have to purchase a license if you use it for commercial projects.</p>
+</blockquote>
+<p>Vor einigen Tagen habe ich auf <a href="http://twitter.com/Maik_Wi/status/219734192018309120" target="_blank" >Twitter</a> den Wunsch geäußert, dass ich den <a href="http://redactorjs.com/" target="_blank" >Redactor</a>-Editor von <a href="http://imperavi.com/" target="_blank" >Imperavi</a> gerne in WordPress 4 sehen würde. Darauf habe ich ein paar positive Reaktionen bekommen und habe mal im Web nach einer Lösung gesucht, wie ich den Editor vielleicht schon jetzt integrieren kann.</p>
+<p>Ich musste gar nicht lange suchen, da fand ich schon ein fertiges Plugin, das genau dies tut. Wenn ihr den Redactor-Editor also auch in eurem WordPress haben wollt, solltet ihr dem Link oben folgen.</p>
+<hr>
+<h4 id="update">Update</h4>
+<p>Erst jetzt habe ich gemerkt, dass man mit dem Redactor-Editor nur schlecht mit bereits hochgeladenen Bildern umgehen kann. Auch hängt das Autosave manchmal etwas.</p>
+<p>Zu erwähnen wäre vielleicht noch die Tatsache, dass man Plugins, die auf TinyMCE ausgelegt sind, nicht mehr nutzen kann.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>30 Euro für Musik geschenkt bei MusicStar</title>
+      <link>https://maik.io/notes/2010-05-26-30-euro-fur-musik-geschenkt-bei-musicstar/</link>
+      <pubDate>Wed, 26 May 2010 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2010-05-26-30-euro-fur-musik-geschenkt-bei-musicstar/</guid>
+      <description>&lt;p&gt;Gestern hat die &lt;a href=&#34;http://twitter.com/shoppingverse&#34; target=&#34;_blank&#34; &gt;Sandra&lt;/a&gt; uns auf ihrem &lt;a href=&#34;http://www.shoppingverse.de/30-euro-gratis-musik-bei-musikstar/&#34; target=&#34;_blank&#34; &gt;Blog&lt;/a&gt; auf eine schöne Aktion von &lt;a href=&#34;http://musicstar.de/&#34; target=&#34;_blank&#34; &gt;Musikstar&lt;/a&gt; aufmerksam gemacht. &lt;a href=&#34;http://www1.musicstar.de/&#34; target=&#34;_blank&#34; &gt;MusicStar&lt;/a&gt; verschenkt 30 Euro in Form von Musik&lt;/p&gt;
+&lt;p&gt;Was müsst ihr tun?&lt;/p&gt;
+&lt;p&gt;Als Erstes müsst ihr euch einen Account bei &lt;a href=&#34;http://musicstar.de/&#34; target=&#34;_blank&#34; &gt;MusicStar&lt;/a&gt; angelegen, der Account selbst ist kostenfrei, es kommen nur kosten auf euch zu, wenn ihr ein Abo abschließt oder Musik kauft. Bei der Registrierung müsst ihr erst mal eine Zahlungsart festlegen, also Kreditkarte oder Lastschrift. (Keine Angst, es wird nichts abgebucht)&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Gestern hat die <a href="http://twitter.com/shoppingverse" target="_blank" >Sandra</a> uns auf ihrem <a href="http://www.shoppingverse.de/30-euro-gratis-musik-bei-musikstar/" target="_blank" >Blog</a> auf eine schöne Aktion von <a href="http://musicstar.de/" target="_blank" >Musikstar</a> aufmerksam gemacht. <a href="http://www1.musicstar.de/" target="_blank" >MusicStar</a> verschenkt 30 Euro in Form von Musik</p>
+<p>Was müsst ihr tun?</p>
+<p>Als Erstes müsst ihr euch einen Account bei <a href="http://musicstar.de/" target="_blank" >MusicStar</a> angelegen, der Account selbst ist kostenfrei, es kommen nur kosten auf euch zu, wenn ihr ein Abo abschließt oder Musik kauft. Bei der Registrierung müsst ihr erst mal eine Zahlungsart festlegen, also Kreditkarte oder Lastschrift. (Keine Angst, es wird nichts abgebucht)</p>
+<p>Nun packt ihr euren Warenkorb von mit Musik, bis ihr bei 30 Euro angekommen seid.</p>
+<p>Wenn ihr nun im Warenkorb den Gutscheincode <strong>wm2010</strong> angebt, bekommt ihr eine Gutschrift von 30 Euro.</p>
+<p>In euren Account werden nun alle Songs aufgelistet und ihr könnt sie euch runter laden.</p>
+<p><em>Ich habe es getestet und es funktioniert, ohne Probleme. Leider gibt es keinen “Account löschen” Button im eigenen Account, das kann man nur über eine E-Mail machen.</em></p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

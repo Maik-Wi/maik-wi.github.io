@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>freebsd on maik.io</title>
+    <link>https://maik.io/tags/freebsd/</link>
+    <description>Recent content in freebsd on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Thu, 26 Feb 2026 19:30:43 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/freebsd/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Rückläufig</title>
+      <link>https://maik.io/notes/2026-02-26-ruecklaeufig/</link>
+      <pubDate>Thu, 26 Feb 2026 19:30:43 +0100</pubDate>
+      <guid>https://maik.io/notes/2026-02-26-ruecklaeufig/</guid>
+      <description>&lt;p&gt;Michael Plura schreibt in »&lt;a href=&#34;https://www.heise.de/news/Frischer-Wind-mit-X-GhostBSD-wechselt-von-X-org-auf-XLibre-11191755.html?seite=all&#34; title=&#34;Frischer Wind mit X: GhostBSD wechselt von X.org auf XLibre&#34; target=&#34;_blank&#34; &gt;Frischer Wind mit X: GhostBSD wechselt von X.org auf XLibre&lt;/a&gt;« für heise.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Die Entscheidung, von X.Org zu XLibre zu wechseln, sei also technisch begründet, da die Weiterentwicklung von X.Org dank IBM/Red Hat nicht nur eingefroren, sondern wegen massenhaft gelöschtem Code sogar rückläufig sei. Deswegen richtete der X.Org-Entwickler Enrico Weigelt im Juni 2025 seinen Fork namens XLibre ein, bei dem ausnahmslos alle, die X voranbringen wollen, willkommen sind.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Michael Plura schreibt in »<a href="https://www.heise.de/news/Frischer-Wind-mit-X-GhostBSD-wechselt-von-X-org-auf-XLibre-11191755.html?seite=all" title="Frischer Wind mit X: GhostBSD wechselt von X.org auf XLibre" target="_blank" >Frischer Wind mit X: GhostBSD wechselt von X.org auf XLibre</a>« für heise.de</p>
+<blockquote>
+<p>Die Entscheidung, von X.Org zu XLibre zu wechseln, sei also technisch begründet, da die Weiterentwicklung von X.Org dank IBM/Red Hat nicht nur eingefroren, sondern wegen massenhaft gelöschtem Code sogar rückläufig sei. Deswegen richtete der X.Org-Entwickler Enrico Weigelt im Juni 2025 seinen Fork namens XLibre ein, bei dem ausnahmslos alle, die X voranbringen wollen, willkommen sind.</p>
+</blockquote>
+<blockquote>
+<p>IBM und Red Hat hinterlassen zunehmend den Eindruck, mit ihrer Produktpolitik monopolistische Standards in dem Feld zementieren zu wollen.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

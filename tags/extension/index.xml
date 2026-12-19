@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>extension on maik.io</title>
+    <link>https://maik.io/tags/extension/</link>
+    <description>Recent content in extension on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Sat, 01 Feb 2025 11:47:56 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/extension/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>iCloud Hide My Email Browser-extension</title>
+      <link>https://maik.io/notes/2025-02-01-icloud-hide-my-email-browser-extension/</link>
+      <pubDate>Sat, 01 Feb 2025 11:47:56 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-02-01-icloud-hide-my-email-browser-extension/</guid>
+      <description>&lt;p&gt;Die »&lt;a href=&#34;https://github.com/dedoussis/icloud-hide-my-email-browser-extension&#34; title=&#34;dedoussis/icloud-hide-my-email-browser-extension: Enjoy iCloud&amp;#39;s Hide My Email service in your favourite browser&#34; target=&#34;_blank&#34; &gt;iCloud Hide My Email Browser Extension&lt;/a&gt;« ist eine nette Erweiterung, die den „Hide My Email“-Service von Apples iCloud auch für Browser jenseits von Safari verfügbar macht. Dieses Open-Source-Projekt wird von &lt;a href=&#34;https://github.com/dedoussis/icloud-hide-my-email-browser-extension&#34; target=&#34;_blank&#34; &gt;Dimitrios Dedoussis&lt;/a&gt; entwickelt und bietet Usern eine sichere und einfache Möglichkeit, ihre E-Mail-Adresse zu schützen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Die »<a href="https://github.com/dedoussis/icloud-hide-my-email-browser-extension" title="dedoussis/icloud-hide-my-email-browser-extension: Enjoy iCloud&#39;s Hide My Email service in your favourite browser" target="_blank" >iCloud Hide My Email Browser Extension</a>« ist eine nette Erweiterung, die den „Hide My Email“-Service von Apples iCloud auch für Browser jenseits von Safari verfügbar macht. Dieses Open-Source-Projekt wird von <a href="https://github.com/dedoussis/icloud-hide-my-email-browser-extension" target="_blank" >Dimitrios Dedoussis</a> entwickelt und bietet Usern eine sichere und einfache Möglichkeit, ihre E-Mail-Adresse zu schützen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>iCloud Passwords in Firefox</title>
+      <link>https://maik.io/notes/2024-12-04-icloud-passwords-in-firefox/</link>
+      <pubDate>Wed, 04 Dec 2024 17:34:04 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-12-04-icloud-passwords-in-firefox/</guid>
+      <description>&lt;p&gt;Gute Neuigkeiten: Apple hat eine offizielle Erweiterung für »&lt;a href=&#34;https://addons.mozilla.org/de/firefox/addon/icloud-passwords/&#34; title=&#34;iCloud Passwords – Holen Sie sich diese Erweiterung für 🦊 Firefox (de)&#34; target=&#34;_blank&#34; &gt;iCloud Passwords&lt;/a&gt;« herausgebracht. Diese Erweiterung verbessert die Funktionalität von Firefox erheblich. Besonders erfreulich für mich ist, dass ich jetzt meine Daten zwischen iOS und Linux noch effizienter synchronisieren kann.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Gute Neuigkeiten: Apple hat eine offizielle Erweiterung für »<a href="https://addons.mozilla.org/de/firefox/addon/icloud-passwords/" title="iCloud Passwords – Holen Sie sich diese Erweiterung für 🦊 Firefox (de)" target="_blank" >iCloud Passwords</a>« herausgebracht. Diese Erweiterung verbessert die Funktionalität von Firefox erheblich. Besonders erfreulich für mich ist, dass ich jetzt meine Daten zwischen iOS und Linux noch effizienter synchronisieren kann.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>netbeep</title>
+      <link>https://maik.io/notes/2024-08-10-netbeep/</link>
+      <pubDate>Sat, 10 Aug 2024 07:53:32 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-08-10-netbeep/</guid>
+      <description>&lt;p&gt;»&lt;a href=&#34;https://github.com/combatwombat/netbeep?tab=readme-ov-file&#34; title=&#34;GitHub - combatwombat/netbeep: Chrome and Firefox extension to play sounds on network requests, depending on request type and file size. vom &#34; target=&#34;_blank&#34; &gt;netbeep&lt;/a&gt;« ist eine unterhaltsame und unnützliche Browsererweiterung für Chrome und Firefox. Sie gibt Töne wieder, sobald Netzwerkverkehr beim Laden einer Seite entsteht. Allerdings stellt sich die Frage, warum man nicht die nostalgischen Klänge alter Modems integriert hat.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>»<a href="https://github.com/combatwombat/netbeep?tab=readme-ov-file" title="GitHub - combatwombat/netbeep: Chrome and Firefox extension to play sounds on network requests, depending on request type and file size. vom " target="_blank" >netbeep</a>« ist eine unterhaltsame und unnützliche Browsererweiterung für Chrome und Firefox. Sie gibt Töne wieder, sobald Netzwerkverkehr beim Laden einer Seite entsteht. Allerdings stellt sich die Frage, warum man nicht die nostalgischen Klänge alter Modems integriert hat.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Schöne Fensteranimationen</title>
+      <link>https://maik.io/notes/2024-07-04-schoene-fensteranimationen/</link>
+      <pubDate>Thu, 04 Jul 2024 19:51:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-07-04-schoene-fensteranimationen/</guid>
+      <description>&lt;p&gt;Linux-Nutzer sollten einen Blick auf »&lt;a href=&#34;https://github.com/Schneegans/Burn-My-Windows&#34; title=&#34;Schneegans/Burn-My-Windows: 🔥 Disintegrate your windows with style.&#34; target=&#34;_blank&#34; &gt;Burn-My-Windows&lt;/a&gt;« von Simon Schneegans werfen. Diese Erweiterung bietet schöne Fensteranimationen. Darüber hinaus ist ein Besuch der Repositories von Simon generell empfehlenswert.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Linux-Nutzer sollten einen Blick auf »<a href="https://github.com/Schneegans/Burn-My-Windows" title="Schneegans/Burn-My-Windows: 🔥 Disintegrate your windows with style." target="_blank" >Burn-My-Windows</a>« von Simon Schneegans werfen. Diese Erweiterung bietet schöne Fensteranimationen. Darüber hinaus ist ein Besuch der Repositories von Simon generell empfehlenswert.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Chrome-Erweiterung: Send to Kindle for Google Chrome™</title>
+      <link>https://maik.io/notes/2012-08-18-chrome-erweiterung-send-to-kindle-for-google-chrome/</link>
+      <pubDate>Sat, 18 Aug 2012 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2012-08-18-chrome-erweiterung-send-to-kindle-for-google-chrome/</guid>
+      <description>&lt;p&gt;&lt;a href=&#34;http://www.amazon.com/gp/sendtokindle/chrome&#34; target=&#34;_blank&#34; &gt;Amazon&lt;/a&gt; hat nun auch eine Chrome-Erweiterung, mit der man Artikel aus dem Internet an sein Kindle senden kann, um sie später lesen zu können.&lt;/p&gt;
+&lt;p&gt;Interessant finde ich dabei, dass der Artikel immer im Querformat angezeigt wird. Mir war nicht klar, dass man eine solche Info in das Buchformat hinterlegen kann. Ich frage mich, was man da noch reinschreiben kann…&lt;/p&gt;
+&lt;p&gt;Wo wir schon beim Kindle sind: Man kann seine Notizen bisher nicht vom Kindle bekommen, ohne das .txt-File per USB-Kabel zu öffnen oder zu kopieren. Das prangere ich an!&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><a href="http://www.amazon.com/gp/sendtokindle/chrome" target="_blank" >Amazon</a> hat nun auch eine Chrome-Erweiterung, mit der man Artikel aus dem Internet an sein Kindle senden kann, um sie später lesen zu können.</p>
+<p>Interessant finde ich dabei, dass der Artikel immer im Querformat angezeigt wird. Mir war nicht klar, dass man eine solche Info in das Buchformat hinterlegen kann. Ich frage mich, was man da noch reinschreiben kann…</p>
+<p>Wo wir schon beim Kindle sind: Man kann seine Notizen bisher nicht vom Kindle bekommen, ohne das .txt-File per USB-Kabel zu öffnen oder zu kopieren. Das prangere ich an!</p>
+<p>{Thank you <a href="http://stadt-bremerhaven.de/send-to-kindle-fuer-google-chrome" target="_blank" >Carsten</a>}</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

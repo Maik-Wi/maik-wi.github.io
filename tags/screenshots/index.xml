@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>screenshots on maik.io</title>
+    <link>https://maik.io/tags/screenshots/</link>
+    <description>Recent content in screenshots on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Wed, 17 Sep 2025 17:47:51 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/screenshots/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Einzeiler für Darkmode in HTML</title>
+      <link>https://maik.io/notes/2025-09-17-einzeiler-fuer-darkmode-in-html/</link>
+      <pubDate>Wed, 17 Sep 2025 17:47:51 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-09-17-einzeiler-fuer-darkmode-in-html/</guid>
+      <description>&lt;p&gt;Obwohl ich kein Entwickler bin, fasziniert es mich immer wieder, wie schon mit ganz wenig Quelltext Dinge deutlich besser werden können.&lt;/p&gt;
+&lt;p&gt;Der folgende Einzeiler sorgt dafür, dass das Layout einer Seite auch ohne CSS automatisch zwischen hellem und dunklem Modus wechselt. Er muss lediglich in den &lt;code&gt;&amp;lt;head&amp;gt;&lt;/code&gt; eingefügt werden:&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-html&#34; data-lang=&#34;html&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;p&#34;&gt;&amp;lt;&lt;/span&gt;&lt;span class=&#34;nt&#34;&gt;meta&lt;/span&gt; &lt;span class=&#34;na&#34;&gt;name&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;=&lt;/span&gt;&lt;span class=&#34;s&#34;&gt;&amp;#34;color-scheme&amp;#34;&lt;/span&gt; &lt;span class=&#34;na&#34;&gt;content&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;=&lt;/span&gt;&lt;span class=&#34;s&#34;&gt;&amp;#34;light dark&amp;#34;&lt;/span&gt; &lt;span class=&#34;p&#34;&gt;/&amp;gt;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Gefunden habe ich das bei &lt;a href=&#34;https://chaos.social/@scy/115197348154551083&#34; target=&#34;_blank&#34; &gt;@scy&lt;/a&gt;.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Obwohl ich kein Entwickler bin, fasziniert es mich immer wieder, wie schon mit ganz wenig Quelltext Dinge deutlich besser werden können.</p>
+<p>Der folgende Einzeiler sorgt dafür, dass das Layout einer Seite auch ohne CSS automatisch zwischen hellem und dunklem Modus wechselt. Er muss lediglich in den <code>&lt;head&gt;</code> eingefügt werden:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-html" data-lang="html"><span class="line"><span class="cl"><span class="p">&lt;</span><span class="nt">meta</span> <span class="na">name</span><span class="o">=</span><span class="s">&#34;color-scheme&#34;</span> <span class="na">content</span><span class="o">=</span><span class="s">&#34;light dark&#34;</span> <span class="p">/&gt;</span>
+</span></span></code></pre></div><p>Gefunden habe ich das bei <a href="https://chaos.social/@scy/115197348154551083" target="_blank" >@scy</a>.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>One Million Screenshots</title>
+      <link>https://maik.io/notes/2024-08-17-one-million-screenshots/</link>
+      <pubDate>Sat, 17 Aug 2024 21:13:58 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-08-17-one-million-screenshots/</guid>
+      <description>&lt;p&gt;Die Seite »&lt;a href=&#34;https://onemillionscreenshots.com/&#34; title=&#34;One Million Screenshots&#34; target=&#34;_blank&#34; &gt;One Million Screenshots&lt;/a&gt;« macht gerade in den sozialen Medien die Runde. Mich erinnert das Projekt an die »&lt;a href=&#34;http://www.milliondollarhomepage.com&#34; target=&#34;_blank&#34; &gt;Million Dollar Homepage&lt;/a&gt;«, die auf &lt;a href=&#34;https://de.wikipedia.org/wiki/Die_Millionen_Dollar_Homepage&#34; title=&#34;Die Million Dollar Homepage auf Wikipedia&#34; target=&#34;_blank&#34; &gt;Wikipedia&lt;/a&gt; ausführlich erklärt wird.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Die Seite »<a href="https://onemillionscreenshots.com/" title="One Million Screenshots" target="_blank" >One Million Screenshots</a>« macht gerade in den sozialen Medien die Runde. Mich erinnert das Projekt an die »<a href="http://www.milliondollarhomepage.com" target="_blank" >Million Dollar Homepage</a>«, die auf <a href="https://de.wikipedia.org/wiki/Die_Millionen_Dollar_Homepage" title="Die Million Dollar Homepage auf Wikipedia" target="_blank" >Wikipedia</a> ausführlich erklärt wird.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>shots.so</title>
+      <link>https://maik.io/notes/2024-02-21-shots-so/</link>
+      <pubDate>Wed, 21 Feb 2024 21:34:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-02-21-shots-so/</guid>
+      <description>&lt;p&gt;Mit &lt;a href=&#34;https://shots.so/&#34; target=&#34;_blank&#34; &gt;shots.so&lt;/a&gt; könnt ihr hübsche Mockup Bilder von Apps oder Websiten erstellen. Es stehen Tablets, Smartphones und Computer zur Verfügung. Simple und hübsch.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Mit <a href="https://shots.so/" target="_blank" >shots.so</a> könnt ihr hübsche Mockup Bilder von Apps oder Websiten erstellen. Es stehen Tablets, Smartphones und Computer zur Verfügung. Simple und hübsch.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

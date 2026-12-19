@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>filter on maik.io</title>
+    <link>https://maik.io/en/tags/filter/</link>
+    <description>Recent content in filter on maik.io</description>
+    <generator>maik.io</generator>
+    <language>en</language>
+    <lastBuildDate>Sun, 08 Jul 2012 22:00:00 +0000</lastBuildDate>
+    <atom:link href="https://maik.io/en/tags/filter/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Edit images with CSS (currently only Webkit)</title>
+      <link>https://maik.io/en/notes/2012-07-08-bilder-mit-css-bearbeiten-bisher-nur-webkit/</link>
+      <pubDate>Sun, 08 Jul 2012 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2012-07-08-bilder-mit-css-bearbeiten-bisher-nur-webkit/</guid>
+      <description>&lt;h3 id=&#34;css3-filters-altering-html-and-images-with-just-css-&#34;&gt;&lt;a href=&#34;http://www.inserthtml.com/2012/06/css-filters/&#34; target=&#34;_blank&#34; &gt;CSS3 Filters: Altering HTML and Images with just CSS →&lt;/a&gt;&lt;/h3&gt;
+&lt;blockquote&gt;
+&lt;p&gt;CSS3 Filters are a quite interesting offshoot from SVG, allowing you to modify HTML elements and images with blurs, brightness and a lot more. In this quick tutorial we’ll go over exactly how they’re going to work.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Black-and-white and blur filters should definitely be added to the HTML5 standard. They would make it possible to create some really great effects.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<h3 id="css3-filters-altering-html-and-images-with-just-css-"><a href="http://www.inserthtml.com/2012/06/css-filters/" target="_blank" >CSS3 Filters: Altering HTML and Images with just CSS →</a></h3>
+<blockquote>
+<p>CSS3 Filters are a quite interesting offshoot from SVG, allowing you to modify HTML elements and images with blurs, brightness and a lot more. In this quick tutorial we’ll go over exactly how they’re going to work.</p>
+</blockquote>
+<p>Black-and-white and blur filters should definitely be added to the HTML5 standard. They would make it possible to create some really great effects.</p>
+<p>Thank you <a href="http://tutorialzine.com/2012/06/quick-tip-css-filters/" target="_blank" >Jonathan</a></p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

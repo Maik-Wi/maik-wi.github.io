@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>florian v. samson on maik.io</title>
+    <link>https://maik.io/tags/florian-v.-samson/</link>
+    <description>Recent content in florian v. samson on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Mon, 22 Apr 2024 06:33:00 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/florian-v.-samson/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Erhöhte Sensibilität</title>
+      <link>https://maik.io/notes/2024-04-22-erhoehte-sensibilitaet/</link>
+      <pubDate>Mon, 22 Apr 2024 06:33:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-04-22-erhoehte-sensibilitaet/</guid>
+      <description>&lt;p&gt;Florian v. Samson schreibt in »&lt;a href=&#34;https://www.heise.de/hintergrund/Nach-XZ-Backdoor-Open-Source-Software-als-Risiko-oder-strategischer-Vorteil-9692061.html&#34; title=&#34;Nach XZ-Backdoor: Open-Source-Software als Risiko oder strategischer Vorteil?&#34; target=&#34;_blank&#34; &gt;Nach XZ-Backdoor: Open-Source-Software als Risiko oder strategischer Vorteil?&lt;/a&gt;« für heise.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Es stellt sich daher die Frage, wie viele solcher Unterwanderungen in Firmen und FLOSS-Projekten bereits erfolgreich waren und wie viele Schwachstellen dadurch eingebaut wurden und ausnutzbar sind. Insofern sollte dieser Vorfall ein Anlass für alle sein, die an Softwareentwicklungsprojekten beteiligt sind, über solche Möglichkeiten zu reflektieren und Maßnahmen umzusetzen, solche Risiken zu minimieren. Dazu gehören sowohl eine erhöhte Sensibilität gegenüber Social Engineering als auch technische Maßnahmen.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Florian v. Samson schreibt in »<a href="https://www.heise.de/hintergrund/Nach-XZ-Backdoor-Open-Source-Software-als-Risiko-oder-strategischer-Vorteil-9692061.html" title="Nach XZ-Backdoor: Open-Source-Software als Risiko oder strategischer Vorteil?" target="_blank" >Nach XZ-Backdoor: Open-Source-Software als Risiko oder strategischer Vorteil?</a>« für heise.de</p>
+<blockquote>
+<p>Es stellt sich daher die Frage, wie viele solcher Unterwanderungen in Firmen und FLOSS-Projekten bereits erfolgreich waren und wie viele Schwachstellen dadurch eingebaut wurden und ausnutzbar sind. Insofern sollte dieser Vorfall ein Anlass für alle sein, die an Softwareentwicklungsprojekten beteiligt sind, über solche Möglichkeiten zu reflektieren und Maßnahmen umzusetzen, solche Risiken zu minimieren. Dazu gehören sowohl eine erhöhte Sensibilität gegenüber Social Engineering als auch technische Maßnahmen.</p>
+</blockquote>
+<p>Die Aussage trifft den Nagel auf den Kopf. Bei politischen Debatten um die Sicherheit von OSS bleibt eine Frage ungefragt: Wie wahrscheinlich ist ein Angriff? Wie einfach ist es, eine Firma zu infiltrieren? Unsere Zeit ist geprägt durch Outsourcing in Softwareentwicklung. Hier wird meist nur die Feature-Liste abgeprüft. Zudem ist Fluktuation bei Personal durch Fachkräftemangel omnipräsent.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>theme on maik.io</title>
+    <link>https://maik.io/en/tags/theme/</link>
+    <description>Recent content in theme on maik.io</description>
+    <generator>maik.io</generator>
+    <language>en</language>
+    <lastBuildDate>Tue, 10 Nov 2026 18:24:35 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/en/tags/theme/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Modern Miniflux Theme</title>
+      <link>https://maik.io/en/notes/2026-11-10-modern-miniflux-theme/</link>
+      <pubDate>Tue, 10 Nov 2026 18:24:35 +0200</pubDate>
+      <guid>https://maik.io/en/notes/2026-11-10-modern-miniflux-theme/</guid>
+      <description>&lt;p&gt;Since I cancelled my Feedbin subscription, I have been using Miniflux as a backend. It is lightweight, and its focus is on reading content. That is exactly what I like about it.&lt;/p&gt;
+&lt;p&gt;What bothered me was the design. The interface seemed neither modern nor focused on the content.&lt;/p&gt;
+&lt;p&gt;Fortunately, Miniflux supports custom CSS. I made extensive use of it and substantially reworked the theme.&lt;/p&gt;
+&lt;p&gt;The new theme offers the following advantages.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Since I cancelled my Feedbin subscription, I have been using Miniflux as a backend. It is lightweight, and its focus is on reading content. That is exactly what I like about it.</p>
+<p>What bothered me was the design. The interface seemed neither modern nor focused on the content.</p>
+<p>Fortunately, Miniflux supports custom CSS. I made extensive use of it and substantially reworked the theme.</p>
+<p>The new theme offers the following advantages.</p>
+<ul>
+<li>The look is based on Feedbin, in both light and dark mode.</li>
+<li>The switch happens automatically based on the system setting.</li>
+<li>The main navigation is centered as an icon bar, and labels appear only for the active menu item or on mouse hover.</li>
+<li>Articles are limited to a fixed reading width, the body text uses a serif font, and the title is centered.</li>
+<li>The article action bar floats at the bottom of the screen.</li>
+<li>The selected entry in the list is marked by a thin accent edge.</li>
+<li>Settings, tables, and forms follow consistent spacing and corner radii.</li>
+<li>Below a screen width of 600 pixels, the navigation, tables, and dialogs adapt.</li>
+<li>Favicons, tags, enclosures, and the category and reading time details in the article header are hidden.</li>
+<li>If the system requests reduced motion, the animations are disabled.</li>
+</ul>
+<p>Here are a few preview images:</p>
+<p><img loading="lazy" src="https://file.maik.io/2026/miniflux_theme_article_view_unread.png" alt=""  />
+
+<img loading="lazy" src="https://file.maik.io/2026/miniflux_theme_settings_article_with_images.png" alt=""  />
+
+<img loading="lazy" src="https://file.maik.io/2026/miniflux_theme_browser.png" alt=""  />
+</p>
+<p>The CSS code and a bit of JavaScript are in a GitHub repository, so I can apply changes quickly when needed. I welcome suggestions for improvement via GitHub. You can find the repo here: <a href="https://github.com/Maik-Wi/modern-mini-flux-theme" target="_blank" >Maik-Wi/modern-mini-flux-theme</a></p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>oh my Posh</title>
+      <link>https://maik.io/en/notes/2024-07-10-oh-my-posh/</link>
+      <pubDate>Wed, 10 Jul 2024 15:42:33 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2024-07-10-oh-my-posh/</guid>
+      <description>&lt;p&gt;If you can&amp;rsquo;t make much use of &lt;code&gt;starship&lt;/code&gt;&lt;sup id=&#34;fnref:1&#34;&gt;&lt;a href=&#34;#fn:1&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;1&lt;/a&gt;&lt;/sup&gt; or &lt;code&gt;oh my zsh&lt;/code&gt;&lt;sup id=&#34;fnref:2&#34;&gt;&lt;a href=&#34;#fn:2&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;2&lt;/a&gt;&lt;/sup&gt;, you might find a better alternative in &lt;code&gt;oh my Posh&lt;/code&gt;&lt;sup id=&#34;fnref:3&#34;&gt;&lt;a href=&#34;#fn:3&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;3&lt;/a&gt;&lt;/sup&gt;.&lt;/p&gt;
+&lt;p&gt;There are several predefined themes that let you adjust the prompt in seconds. The program is compatible with &lt;code&gt;BASH&lt;/code&gt;, &lt;code&gt;PowerShell&lt;/code&gt;, &lt;code&gt;CMD&lt;/code&gt;, &lt;code&gt;Fish&lt;/code&gt;, &lt;code&gt;Zsh&lt;/code&gt; and &lt;code&gt;nushell&lt;/code&gt;. It is written in &lt;code&gt;Go&lt;/code&gt; and can be installed on GNU/Linux, macOS, Windows and Termux (Android).&lt;/p&gt;
+&lt;p&gt;Of course, &lt;a href=&#34;https://github.com/jandedobbeleer/oh-my-posh&#34; target=&#34;_blank&#34; &gt;ist auch diese engine open source&lt;/a&gt;.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>If you can&rsquo;t make much use of <code>starship</code><sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup> or <code>oh my zsh</code><sup id="fnref:2"><a href="#fn:2" class="footnote-ref" role="doc-noteref">2</a></sup>, you might find a better alternative in <code>oh my Posh</code><sup id="fnref:3"><a href="#fn:3" class="footnote-ref" role="doc-noteref">3</a></sup>.</p>
+<p>There are several predefined themes that let you adjust the prompt in seconds. The program is compatible with <code>BASH</code>, <code>PowerShell</code>, <code>CMD</code>, <code>Fish</code>, <code>Zsh</code> and <code>nushell</code>. It is written in <code>Go</code> and can be installed on GNU/Linux, macOS, Windows and Termux (Android).</p>
+<p>Of course, <a href="https://github.com/jandedobbeleer/oh-my-posh" target="_blank" >ist auch diese engine open source</a>.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+<div class="footnotes" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn:1">
+<p><a href="https://starship.rs/" target="_blank" >https://starship.rs/</a>&#160;<a href="#fnref:1" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+<li id="fn:2">
+<p><a href="https://ohmyz.sh" target="_blank" >https://ohmyz.sh</a>&#160;<a href="#fnref:2" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+<li id="fn:3">
+<p><a href="https://ohmyposh.dev/" target="_blank" >https://ohmyposh.dev/</a>&#160;<a href="#fnref:3" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+</ol>
+</div>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Externe Umleitung in Hugo</title>
+      <link>https://maik.io/en/notes/2023-12-17-externe-umleitung-in-hugo/</link>
+      <pubDate>Sun, 17 Dec 2023 08:55:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2023-12-17-externe-umleitung-in-hugo/</guid>
+      <description>&lt;p&gt;As a blogger today, I wanted to redirect URLs that point to a subdirectory to an external destination.&lt;/p&gt;
+&lt;p&gt;In the blog post &amp;lsquo;&lt;a href=&#34;https://dannorth.net/hugo-redirects/#the-solution&#34; title=&#34;Using Hugo as a redirect service&#34; target=&#34;_blank&#34; &gt;Using Hugo as a redirect service&lt;/a&gt;&amp;rsquo; by Daniel Terhorst-North I came across a very lean solution.&lt;/p&gt;
+&lt;p&gt;To achieve this, the following file must be created in the theme folder: &lt;code&gt;/layouts/redirect/single.html&lt;/code&gt;.&lt;/p&gt;
+&lt;p&gt;The following source code must be added to the file:&lt;/p&gt;
+&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;{{- template &amp;#34;_internal/alias.html&amp;#34; (dict &amp;#34;Permalink&amp;#34; .Params.target) -}}
+&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;You can now create a file and define the redirect with the following four lines. The filename also determines the directory of the source URL:&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>As a blogger today, I wanted to redirect URLs that point to a subdirectory to an external destination.</p>
+<p>In the blog post &lsquo;<a href="https://dannorth.net/hugo-redirects/#the-solution" title="Using Hugo as a redirect service" target="_blank" >Using Hugo as a redirect service</a>&rsquo; by Daniel Terhorst-North I came across a very lean solution.</p>
+<p>To achieve this, the following file must be created in the theme folder: <code>/layouts/redirect/single.html</code>.</p>
+<p>The following source code must be added to the file:</p>
+<pre tabindex="0"><code>{{- template &#34;_internal/alias.html&#34; (dict &#34;Permalink&#34; .Params.target) -}}
+</code></pre><p>You can now create a file and define the redirect with the following four lines. The filename also determines the directory of the source URL:</p>
+<pre tabindex="0"><code>---
+type: redirect
+target: https://google.de
+---
+</code></pre><p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Fresh new dark theme</title>
+      <link>https://maik.io/en/notes/2018-06-02-fresh-new-dark-theme/</link>
+      <pubDate>Sat, 02 Jun 2018 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2018-06-02-fresh-new-dark-theme/</guid>
+      <description>&lt;p&gt;Many apps already have a dark mode, but there still isn&amp;rsquo;t a unified standard for it on iOS and macOS. &lt;a href=&#34;https://twitter.com/stroughtonsmith/status/1002893737037582336?ref_src=twsrc%5Etfw&#34; target=&#34;_blank&#34; &gt;Steve Troughton Smith fand&lt;/a&gt; in macOS 10.14 gives a hint of exactly such a mode.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Developer Steve Troughton Smith today tweeted photos of macOS 10.14 with some very juicy details about Apple’s upcoming operating system. The OS is very clearly sporting a fresh new dark theme, presumably a toggle-able setting, with the dark UI affecting all application chrome. You can also see an icon for a Mac News app in the Dock, as well as a first look at Xcode 10. — &lt;a href=&#34;https://9to5mac.com/2018/06/02/leaked-macos-10-14-screenshots-show-off-new-dark-mode-apple-news-app-xcode-10/&#34; target=&#34;_blank&#34; &gt;9to5mac.com&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Many apps already have a dark mode, but there still isn&rsquo;t a unified standard for it on iOS and macOS. <a href="https://twitter.com/stroughtonsmith/status/1002893737037582336?ref_src=twsrc%5Etfw" target="_blank" >Steve Troughton Smith fand</a> in macOS 10.14 gives a hint of exactly such a mode.</p>
+<blockquote>
+<p>Developer Steve Troughton Smith today tweeted photos of macOS 10.14 with some very juicy details about Apple’s upcoming operating system. The OS is very clearly sporting a fresh new dark theme, presumably a toggle-able setting, with the dark UI affecting all application chrome. You can also see an icon for a Mac News app in the Dock, as well as a first look at Xcode 10. — <a href="https://9to5mac.com/2018/06/02/leaked-macos-10-14-screenshots-show-off-new-dark-mode-apple-news-app-xcode-10/" target="_blank" >9to5mac.com</a></p>
+</blockquote>
+<p>This would be very welcome on both the Mac and on iPhones and iPads.</p>
+<p>Thanks <a href="https://512pixels.net/2018/06/macos-10-14-dark-mode-leaked/" target="_blank" >Stephen</a></p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Twitter Cards in WordPress</title>
+      <link>https://maik.io/en/notes/2014-03-03-twitter-cards-in-wordpress/</link>
+      <pubDate>Mon, 03 Mar 2014 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2014-03-03-twitter-cards-in-wordpress/</guid>
+      <description>&lt;p&gt;Since around mid-2012, Twitter has supported &lt;a href=&#34;https://dev.twitter.com/docs/cards&#34; target=&#34;_blank&#34; &gt;Twitter Cards&lt;/a&gt;. Twitter Cards are meant to give Twitter users a preview of posted links. You can present video, images, or text snippets as a preview. The following code lets WordPress users optimize their theme for Twitter Cards.&lt;/p&gt;
+&lt;p&gt;First, add the following code to the &lt;code&gt;function.php&lt;/code&gt; of your WordPress theme; once you&amp;rsquo;ve done that, you still need to apply for Cards with Twitter &lt;a href=&#34;https://dev.twitter.com/docs/cards&#34; target=&#34;_blank&#34; &gt;registrieren&lt;/a&gt;.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Since around mid-2012, Twitter has supported <a href="https://dev.twitter.com/docs/cards" target="_blank" >Twitter Cards</a>. Twitter Cards are meant to give Twitter users a preview of posted links. You can present video, images, or text snippets as a preview. The following code lets WordPress users optimize their theme for Twitter Cards.</p>
+<p>First, add the following code to the <code>function.php</code> of your WordPress theme; once you&rsquo;ve done that, you still need to apply for Cards with Twitter <a href="https://dev.twitter.com/docs/cards" target="_blank" >registrieren</a>.</p>
+<p>Once Twitter has given the okay, the Twitter Cards will appear automatically when someone posts one of your articles on Twitter.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-HTML" data-lang="HTML"><span class="line"><span class="cl">//Add Twitter Cards Meta Info
+</span></span><span class="line"><span class="cl">function add_twitter_card_info() {
+</span></span><span class="line"><span class="cl">global $post;
+</span></span><span class="line"><span class="cl">if ( !is_singular())
+</span></span><span class="line"><span class="cl">return;
+</span></span><span class="line"><span class="cl">echo &#39;<span class="p">&lt;</span><span class="nt">meta</span> <span class="na">name</span><span class="o">=</span><span class="s">&#34;twitter:card&#34;</span> <span class="na">content</span><span class="o">=</span><span class="s">&#34;summary&#34;</span><span class="p">/&gt;</span>&#39;;
+</span></span><span class="line"><span class="cl">echo &#39;<span class="p">&lt;</span><span class="nt">meta</span> <span class="na">name</span><span class="o">=</span><span class="s">&#34;twitter:url&#34;</span> <span class="na">content</span><span class="o">=</span><span class="s">&#34;&#39; . get_permalink() . &#39;&#34;</span><span class="p">/&gt;</span>&#39;;
+</span></span><span class="line"><span class="cl">echo &#39;<span class="p">&lt;</span><span class="nt">meta</span> <span class="na">name</span><span class="o">=</span><span class="s">&#34;twitter:title&#34;</span> <span class="na">content</span><span class="o">=</span><span class="s">&#34;&#39; . get_the_title() . &#39;&#34;</span><span class="p">/&gt;</span>&#39;;
+</span></span><span class="line"><span class="cl">echo &#39;<span class="p">&lt;</span><span class="nt">meta</span> <span class="na">name</span><span class="o">=</span><span class="s">&#34;twitter:description&#34;</span> <span class="na">content</span><span class="o">=</span><span class="s">&#34;&#39; . get_the_excerpt() . &#39;&#34;</span><span class="p">/&gt;</span>&#39;;
+</span></span><span class="line"><span class="cl">echo &#39;<span class="p">&lt;</span><span class="nt">meta</span> <span class="na">name</span><span class="o">=</span><span class="s">&#34;twitter:site&#34;</span> <span class="na">content</span><span class="o">=</span><span class="s">&#34;SumTips&#34;</span><span class="p">/&gt;</span>&#39;; //optional: Username des Blogs
+</span></span><span class="line"><span class="cl">echo &#39;<span class="p">&lt;</span><span class="nt">meta</span> <span class="na">name</span><span class="o">=</span><span class="s">&#34;twitter:creator&#34;</span> <span class="na">content</span><span class="o">=</span><span class="s">&#34;SumTips&#34;</span><span class="p">/&gt;</span>&#39;; //optional: Username des Autors
+</span></span><span class="line"><span class="cl">if(!has_post_thumbnail( $post-&gt;ID )) { //Bild das angezeigt werden soll, wenn es kein Artikelbild gibt
+</span></span><span class="line"><span class="cl">$default_image=&#34;http://example.com/image.jpg&#34;; //gib hier die URL für das Alternativbild an
+</span></span><span class="line"><span class="cl">echo &#39;<span class="p">&lt;</span><span class="nt">meta</span> <span class="na">name</span><span class="o">=</span><span class="s">&#34;twitter:image&#34;</span> <span class="na">content</span><span class="o">=</span><span class="s">&#34;&#39; . $default_image . &#39;&#34;</span><span class="p">/&gt;</span>&#39;;
+</span></span><span class="line"><span class="cl">}
+</span></span><span class="line"><span class="cl">else{
+</span></span><span class="line"><span class="cl">$thumbnail_src = wp_get_attachment_image_src( get_post_thumbnail_id( $post-&gt;ID ), &#39;medium&#39; );
+</span></span><span class="line"><span class="cl">echo &#39;<span class="p">&lt;</span><span class="nt">meta</span> <span class="na">name</span><span class="o">=</span><span class="s">&#34;twitter:image&#34;</span> <span class="na">content</span><span class="o">=</span><span class="s">&#34;&#39; . esc_attr( $thumbnail_src[0] ) . &#39;&#34;</span><span class="p">/&gt;</span>&#39;;
+</span></span><span class="line"><span class="cl">}
+</span></span><span class="line"><span class="cl">echo &#34;n&#34;;
+</span></span><span class="line"><span class="cl">}
+</span></span><span class="line"><span class="cl">add_action( &#39;wp_head&#39;, &#39;add_twitter_card_info&#39;);
+</span></span></code></pre></div><p>One last quick summary of the code. The code takes an excerpt of your post, uses your name as the author, and uses the post’s featured image. If no featured image is present, you need to provide an alternative image in the code. The entire code is then loaded into the  of your theme when the page is requested.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Another new theme</title>
+      <link>https://maik.io/en/notes/2012-06-13-wieder-ein-neues-theme/</link>
+      <pubDate>Wed, 13 Jun 2012 22:20:56 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2012-06-13-wieder-ein-neues-theme/</guid>
+      <description>&lt;p&gt;Maybe you&amp;rsquo;ve noticed that over the past few days I&amp;rsquo;ve repeatedly installed and reworked new themes. I was never really satisfied, but I really like the current one.&lt;/p&gt;
+&lt;p&gt;Simple yet a bit playful. Admittedly, the design is borrowed — it&amp;rsquo;s based on the design from &lt;a href=&#34;https://svbtle.com/&#34; target=&#34;_blank&#34; &gt;Svbtle&lt;/a&gt; — but it will surely continue to change over time.&lt;/p&gt;
+&lt;p&gt;There&amp;rsquo;s also a great new feature for my readers: the &amp;ldquo;Kudos&amp;rdquo; feature. You can loosely translate &amp;ldquo;kudos&amp;rdquo; as &amp;ldquo;to praise.&amp;rdquo; In short, it&amp;rsquo;s an &amp;ldquo;I like this&amp;rdquo; feature. So go on, use it.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Maybe you&rsquo;ve noticed that over the past few days I&rsquo;ve repeatedly installed and reworked new themes. I was never really satisfied, but I really like the current one.</p>
+<p>Simple yet a bit playful. Admittedly, the design is borrowed — it&rsquo;s based on the design from <a href="https://svbtle.com/" target="_blank" >Svbtle</a> — but it will surely continue to change over time.</p>
+<p>There&rsquo;s also a great new feature for my readers: the &ldquo;Kudos&rdquo; feature. You can loosely translate &ldquo;kudos&rdquo; as &ldquo;to praise.&rdquo; In short, it&rsquo;s an &ldquo;I like this&rdquo; feature. So go on, use it.</p>
+<p>PS: Some bits of the CSS and a few WordPress functions still aren&rsquo;t working — I&rsquo;ll be reworking those.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

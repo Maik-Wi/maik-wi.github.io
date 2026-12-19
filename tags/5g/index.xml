@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>5g on maik.io</title>
+    <link>https://maik.io/tags/5g/</link>
+    <description>Recent content in 5g on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Tue, 13 Jan 2026 20:11:53 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/5g/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Open RAN für technische Souveränität</title>
+      <link>https://maik.io/notes/2026-01-13-open-ran-fuer-technische-souveraenitaet/</link>
+      <pubDate>Tue, 13 Jan 2026 20:11:53 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-01-13-open-ran-fuer-technische-souveraenitaet/</guid>
+      <description>&lt;p&gt;Ich habe mich heute mit Open RAN beschäftigt, um zu verstehen, welche Technik dahintersteht und warum das Thema seit rund fünf Jahren politisch diskutiert wird.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://de.wikipedia.org/wiki/Funkzugangsnetz&#34; title=&#34;Funkzugangsnetz – Wikipedia&#34; target=&#34;_blank&#34; &gt;Open RAN&lt;/a&gt; bezeichnet einen offenen Ansatz für das Funkzugangsnetz im 5G-Mobilfunk. Zentrale Netzfunktionen werden voneinander entkoppelt und über standardisierte Schnittstellen verbunden. Netzbetreiber sind dadurch nicht mehr an einen einzelnen Hersteller gebunden. Hard- und Software unterschiedlicher Anbieter lassen sich kombinieren und bei Bedarf austauschen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Ich habe mich heute mit Open RAN beschäftigt, um zu verstehen, welche Technik dahintersteht und warum das Thema seit rund fünf Jahren politisch diskutiert wird.</p>
+<p><a href="https://de.wikipedia.org/wiki/Funkzugangsnetz" title="Funkzugangsnetz – Wikipedia" target="_blank" >Open RAN</a> bezeichnet einen offenen Ansatz für das Funkzugangsnetz im 5G-Mobilfunk. Zentrale Netzfunktionen werden voneinander entkoppelt und über standardisierte Schnittstellen verbunden. Netzbetreiber sind dadurch nicht mehr an einen einzelnen Hersteller gebunden. Hard- und Software unterschiedlicher Anbieter lassen sich kombinieren und bei Bedarf austauschen.</p>
+<p>Darin liegt der Bezug zur digitalen Souveränität. Der Betrieb kritischer Netzinfrastruktur erfordert Kontrolle über Technik, Lieferketten und Weiterentwicklung. Geschlossene Systeme schaffen Abhängigkeiten, die sich nur schwer auflösen lassen. Open RAN verringert diesen Vendor Lock-in und ermöglicht Wahlfreiheit. Einzelne Komponenten können ersetzt werden, ohne das gesamte Netz neu aufzubauen. Anbieter lassen sich wechseln, wenn wirtschaftliche, sicherheitsrelevante oder politische Gründe dies erforderlich machen.</p>
+<p>Ein breiter Einsatz von Open RAN gilt daher als geeigneter Weg. Offene Schnittstellen fördern Wettbewerb, senken Markteintrittsbarrieren und begünstigen Innovation. Vor allem sichern sie Austauschbarkeit und reduzieren strukturelle Abhängigkeiten. Digitale Souveränität wird damit gestärkt und technisch umsetzbar.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Rechtswidrigen Einflussnahme</title>
+      <link>https://maik.io/notes/2024-08-29-rechtswidrigen-einflussnahme/</link>
+      <pubDate>Thu, 29 Aug 2024 20:23:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-08-29-rechtswidrigen-einflussnahme/</guid>
+      <description>&lt;p&gt;Anke Domscheit-Berg schreibt in »&lt;a href=&#34;https://mdb.anke.domscheit-berg.de/2024/08/pressemitteilung-scheuer-5g-debakel/&#34; title=&#34;Pressemitteilung: VG Köln urteilt: “massive Einflussnahme” von Andi Scheuer auf BNetzA bei 5G Frequenzvergabe&#34; target=&#34;_blank&#34; &gt;VG Köln urteilt: “massive Einflussnahme” von Andi Scheuer auf BNetzA bei 5G Frequenzvergabe&lt;/a&gt;« für anke.domscheit-berg.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;„Erst bescheinigte der EU Rechnungshof Andi Scheuer, den Glasfaserausbau in Deutschland durch seine falsche Förderpolitik aktiv zu behindern, nun urteilt ein deutsches Gericht zu seiner rechtswidrigen Einflussnahme auf die BNetzA bei der Vergabe der 5G Frequenzen. Das zweifelhafte Vermächtnis von Andy Scheuer ist also, dass er bundesweit den Zugang zu schnellen Netzen behindert, verlangsamt und verteuert hat, sowohl bei Glasfaser, als auch bei 5G. Er hat sich offensichtlich von Lobbyisten der großen Netzbetreiber zum Werkzeug machen lassen und mit seiner Politik die Wettbewerbsverzerrungen im Telekommunikationsmarkt weiter verstärkt, trotz Warnungen auch von der Monopolkommission und dem Bundeskartellamt.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Anke Domscheit-Berg schreibt in »<a href="https://mdb.anke.domscheit-berg.de/2024/08/pressemitteilung-scheuer-5g-debakel/" title="Pressemitteilung: VG Köln urteilt: “massive Einflussnahme” von Andi Scheuer auf BNetzA bei 5G Frequenzvergabe" target="_blank" >VG Köln urteilt: “massive Einflussnahme” von Andi Scheuer auf BNetzA bei 5G Frequenzvergabe</a>« für anke.domscheit-berg.de</p>
+<blockquote>
+<p>„Erst bescheinigte der EU Rechnungshof Andi Scheuer, den Glasfaserausbau in Deutschland durch seine falsche Förderpolitik aktiv zu behindern, nun urteilt ein deutsches Gericht zu seiner rechtswidrigen Einflussnahme auf die BNetzA bei der Vergabe der 5G Frequenzen. Das zweifelhafte Vermächtnis von Andy Scheuer ist also, dass er bundesweit den Zugang zu schnellen Netzen behindert, verlangsamt und verteuert hat, sowohl bei Glasfaser, als auch bei 5G. Er hat sich offensichtlich von Lobbyisten der großen Netzbetreiber zum Werkzeug machen lassen und mit seiner Politik die Wettbewerbsverzerrungen im Telekommunikationsmarkt weiter verstärkt, trotz Warnungen auch von der Monopolkommission und dem Bundeskartellamt.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Weiter geheim</title>
+      <link>https://maik.io/notes/2024-08-26-weiter-geheim/</link>
+      <pubDate>Mon, 26 Aug 2024 06:33:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-08-26-weiter-geheim/</guid>
+      <description>&lt;p&gt;Achim Sawall schreibt in »&lt;a href=&#34;https://www.golem.de/news/bsi-pruefung-der-sicherheit-von-huawei-bleibt-ein-staatsgeheimnis-2408-188365.html&#34; title=&#34;BSI: Prüfung der Sicherheit von Huawei bleibt ein Staatsgeheimnis&#34; target=&#34;_blank&#34; &gt;Prüfung der Sicherheit von Huawei bleibt ein Staatsgeheimnis&lt;/a&gt;« für golem.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Das BSI (Bundesamt für Sicherheit in der Informationstechnik) muss seine technisch-fachliche Bewertung vermeintlicher Sicherheitsprobleme von Huawei 5G-Technik in deutschen Mobilfunknetzen weiter geheim halten.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Dass die Bewertung so lange geheim bleiben muss und Huawei komplett aus den Netzen der drei Mobilfunkanbieter verschwunden ist, kann ich nachvollziehen, wenn die Risiken so hoch sind. Ich hoffe jedoch, dass alles offengelegt wird, sobald Huawei raus ist – &lt;a href=&#34;https://www.tagesschau.de/inland/huawei-5g-verboten-100.html&#34; target=&#34;_blank&#34; &gt;voraussichtlich 2030&lt;/a&gt;. Dann können alle Technologieanbieter Maßnahmen für die zukünftige Zusammenarbeit ableiten.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Achim Sawall schreibt in »<a href="https://www.golem.de/news/bsi-pruefung-der-sicherheit-von-huawei-bleibt-ein-staatsgeheimnis-2408-188365.html" title="BSI: Prüfung der Sicherheit von Huawei bleibt ein Staatsgeheimnis" target="_blank" >Prüfung der Sicherheit von Huawei bleibt ein Staatsgeheimnis</a>« für golem.de</p>
+<blockquote>
+<p>Das BSI (Bundesamt für Sicherheit in der Informationstechnik) muss seine technisch-fachliche Bewertung vermeintlicher Sicherheitsprobleme von Huawei 5G-Technik in deutschen Mobilfunknetzen weiter geheim halten.</p>
+</blockquote>
+<p>Dass die Bewertung so lange geheim bleiben muss und Huawei komplett aus den Netzen der drei Mobilfunkanbieter verschwunden ist, kann ich nachvollziehen, wenn die Risiken so hoch sind. Ich hoffe jedoch, dass alles offengelegt wird, sobald Huawei raus ist – <a href="https://www.tagesschau.de/inland/huawei-5g-verboten-100.html" target="_blank" >voraussichtlich 2030</a>. Dann können alle Technologieanbieter Maßnahmen für die zukünftige Zusammenarbeit ableiten.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Extreme Marktmacht</title>
+      <link>https://maik.io/notes/2024-07-10-extreme-marktmacht/</link>
+      <pubDate>Wed, 10 Jul 2024 19:05:57 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-07-10-extreme-marktmacht/</guid>
+      <description>&lt;p&gt;Manuel Bewarder schreibt in »&lt;a href=&#34;https://www.tagesschau.de/investigativ/ndr-wdr/fuenfg-betreiber-bundesregierung-100.html&#34; title=&#34;Huawei soll weitgehend aus 5G-Netz entfernt werden&#34; target=&#34;_blank&#34; &gt;Huawei soll weitgehend aus 5G-Netz entfernt werden&lt;/a&gt;« für tagesschau.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Nach Angaben aus Sicherheitskreisen droht weniger die Gefahr der Spionage - dass also heikle Informationen nach China abfließen. Als zentrales Argument sieht die Bundesregierung vielmehr die extreme Marktmacht von chinesischen Anbietern, die wiederum gesetzlich eng an das Regime gebunden sind. Eine Analyse der Telekommunikationsberatung Strand Consult kam 2022 zu dem Ergebnis, dass Huawei in Deutschland für fast 60 Prozent des 5G-Netzes verantwortlich sein soll.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Manuel Bewarder schreibt in »<a href="https://www.tagesschau.de/investigativ/ndr-wdr/fuenfg-betreiber-bundesregierung-100.html" title="Huawei soll weitgehend aus 5G-Netz entfernt werden" target="_blank" >Huawei soll weitgehend aus 5G-Netz entfernt werden</a>« für tagesschau.de</p>
+<blockquote>
+<p>Nach Angaben aus Sicherheitskreisen droht weniger die Gefahr der Spionage - dass also heikle Informationen nach China abfließen. Als zentrales Argument sieht die Bundesregierung vielmehr die extreme Marktmacht von chinesischen Anbietern, die wiederum gesetzlich eng an das Regime gebunden sind. Eine Analyse der Telekommunikationsberatung Strand Consult kam 2022 zu dem Ergebnis, dass Huawei in Deutschland für fast 60 Prozent des 5G-Netzes verantwortlich sein soll.</p>
+</blockquote>
+<p>Um es noch deutlicher zu machen: Eine Abhängigkeit von westlichen Unternehmen wie Microsoft<sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup>, Oracle<sup id="fnref:2"><a href="#fn:2" class="footnote-ref" role="doc-noteref">2</a></sup> oder Broadcom<sup id="fnref:3"><a href="#fn:3" class="footnote-ref" role="doc-noteref">3</a></sup> ist in Ordnung. Die deutsche Regierung möchte jedoch keine Abhängigkeiten von chinesischen Firmen.</p>
+<div class="footnotes" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn:1">
+<p><a href="https://www.spiegel.de/netzwelt/netzpolitik/konstenexplosion-bundesregierung-gibt-mehr-als-eine-milliarde-euro-fuer-software-aus-a-44d9e189-79bd-4cf6-8449-6884b6890b4b" target="_blank" >https://www.spiegel.de/netzwelt/netzpolitik/konstenexplosion-bundesregierung-gibt-mehr-als-eine-milliarde-euro-fuer-software-aus-a-44d9e189-79bd-4cf6-8449-6884b6890b4b</a>&#160;<a href="#fnref:1" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+<li id="fn:2">
+<p><a href="https://www.zdf.de/nachrichten/politik/deutschland/it-open-source-bundesregierung-kleine-anfrage-100.html" target="_blank" >https://www.zdf.de/nachrichten/politik/deutschland/it-open-source-bundesregierung-kleine-anfrage-100.html</a>&#160;<a href="#fnref:2" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+<li id="fn:3">
+<p><a href="https://mdb.anke.domscheit-berg.de/2024/03/meine-schriftliche-frage-zu-lizenzvertraegen-des-bundes-mit-vmware/" target="_blank" >https://mdb.anke.domscheit-berg.de/2024/03/meine-schriftliche-frage-zu-lizenzvertraegen-des-bundes-mit-vmware/</a>&#160;<a href="#fnref:3" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+</ol>
+</div>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>1395 Standorten</title>
+      <link>https://maik.io/notes/2023-05-30-1395-standorten/</link>
+      <pubDate>Tue, 30 May 2023 21:40:54 +0200</pubDate>
+      <guid>https://maik.io/notes/2023-05-30-1395-standorten/</guid>
+      <description>&lt;p&gt;Philipp Alvares de Souza Soares  schreibt in &lt;a href=&#34;https://handelsblatt.com/technik/it-internet/united-internet-rueckstand-beim-5g-ausbau-von-1und1-groesser-als-bekannt/29165484.html&#34; title=&#34;Rückstand beim 5G-Ausbau von 1&amp;amp;1 größer als bekannt&#34; target=&#34;_blank&#34; &gt;Rückstand beim 5G-Ausbau von 1&amp;amp;1 größer als bekannt&lt;/a&gt; für handelsblatt.com:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Zusammen mit den 995 Basisstationen für 5G des eigenen Netzes, die 1&amp;amp;1 bis Ende 2022 noch nicht bedingungsgemäß  errichtet hatte, ergab sich zum Anfang dieses Jahres also ein rechnerischer Gesamtrückstand in Höhe von 1395 Standorten.
+1&amp;amp;1 rechtfertigt die Verzögerungen mit den komplizierten Abstimmungs- und Genehmigungsverfahren. Es handele sich &amp;ldquo;oft um besonders anspruchsvolle Standorte&amp;rdquo;, heißt es auf Anfrage.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Philipp Alvares de Souza Soares  schreibt in <a href="https://handelsblatt.com/technik/it-internet/united-internet-rueckstand-beim-5g-ausbau-von-1und1-groesser-als-bekannt/29165484.html" title="Rückstand beim 5G-Ausbau von 1&amp;1 größer als bekannt" target="_blank" >Rückstand beim 5G-Ausbau von 1&amp;1 größer als bekannt</a> für handelsblatt.com:</p>
+<blockquote>
+<p>Zusammen mit den 995 Basisstationen für 5G des eigenen Netzes, die 1&amp;1 bis Ende 2022 noch nicht bedingungsgemäß  errichtet hatte, ergab sich zum Anfang dieses Jahres also ein rechnerischer Gesamtrückstand in Höhe von 1395 Standorten.
+1&amp;1 rechtfertigt die Verzögerungen mit den komplizierten Abstimmungs- und Genehmigungsverfahren. Es handele sich &ldquo;oft um besonders anspruchsvolle Standorte&rdquo;, heißt es auf Anfrage.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>openran on maik.io</title>
+    <link>https://maik.io/tags/openran/</link>
+    <description>Recent content in openran on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Tue, 13 Jan 2026 20:11:53 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/openran/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Open RAN für technische Souveränität</title>
+      <link>https://maik.io/notes/2026-01-13-open-ran-fuer-technische-souveraenitaet/</link>
+      <pubDate>Tue, 13 Jan 2026 20:11:53 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-01-13-open-ran-fuer-technische-souveraenitaet/</guid>
+      <description>&lt;p&gt;Ich habe mich heute mit Open RAN beschäftigt, um zu verstehen, welche Technik dahintersteht und warum das Thema seit rund fünf Jahren politisch diskutiert wird.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://de.wikipedia.org/wiki/Funkzugangsnetz&#34; title=&#34;Funkzugangsnetz – Wikipedia&#34; target=&#34;_blank&#34; &gt;Open RAN&lt;/a&gt; bezeichnet einen offenen Ansatz für das Funkzugangsnetz im 5G-Mobilfunk. Zentrale Netzfunktionen werden voneinander entkoppelt und über standardisierte Schnittstellen verbunden. Netzbetreiber sind dadurch nicht mehr an einen einzelnen Hersteller gebunden. Hard- und Software unterschiedlicher Anbieter lassen sich kombinieren und bei Bedarf austauschen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Ich habe mich heute mit Open RAN beschäftigt, um zu verstehen, welche Technik dahintersteht und warum das Thema seit rund fünf Jahren politisch diskutiert wird.</p>
+<p><a href="https://de.wikipedia.org/wiki/Funkzugangsnetz" title="Funkzugangsnetz – Wikipedia" target="_blank" >Open RAN</a> bezeichnet einen offenen Ansatz für das Funkzugangsnetz im 5G-Mobilfunk. Zentrale Netzfunktionen werden voneinander entkoppelt und über standardisierte Schnittstellen verbunden. Netzbetreiber sind dadurch nicht mehr an einen einzelnen Hersteller gebunden. Hard- und Software unterschiedlicher Anbieter lassen sich kombinieren und bei Bedarf austauschen.</p>
+<p>Darin liegt der Bezug zur digitalen Souveränität. Der Betrieb kritischer Netzinfrastruktur erfordert Kontrolle über Technik, Lieferketten und Weiterentwicklung. Geschlossene Systeme schaffen Abhängigkeiten, die sich nur schwer auflösen lassen. Open RAN verringert diesen Vendor Lock-in und ermöglicht Wahlfreiheit. Einzelne Komponenten können ersetzt werden, ohne das gesamte Netz neu aufzubauen. Anbieter lassen sich wechseln, wenn wirtschaftliche, sicherheitsrelevante oder politische Gründe dies erforderlich machen.</p>
+<p>Ein breiter Einsatz von Open RAN gilt daher als geeigneter Weg. Offene Schnittstellen fördern Wettbewerb, senken Markteintrittsbarrieren und begünstigen Innovation. Vor allem sichern sie Austauschbarkeit und reduzieren strukturelle Abhängigkeiten. Digitale Souveränität wird damit gestärkt und technisch umsetzbar.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Medienwirksamer Unsinn</title>
+      <link>https://maik.io/notes/2024-07-11-medienwirksamer-unsinn/</link>
+      <pubDate>Thu, 11 Jul 2024 21:40:21 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-07-11-medienwirksamer-unsinn/</guid>
+      <description>&lt;p&gt;&lt;a href=&#34;https://blog.fefe.de/?ts=98711a60&#34; title=&#34;Fefes Blog&#34; target=&#34;_blank&#34; &gt;Fefe fasst treffend zusammen&lt;/a&gt;, warum die Forderung, Huawei aus dem deutschen Telekommunikationsnetz zu entfernen, medienwirksamer Unsinn ist.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Das ist dieselbe Innenministerin Faeser, die die ganze Zeit für die Vorratsdatenspeicherung argumentiert, die unsere E2E-Krypto aufbrechen will, und die Staatstrojaner einsätzen lässt.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><a href="https://blog.fefe.de/?ts=98711a60" title="Fefes Blog" target="_blank" >Fefe fasst treffend zusammen</a>, warum die Forderung, Huawei aus dem deutschen Telekommunikationsnetz zu entfernen, medienwirksamer Unsinn ist.</p>
+<blockquote>
+<p>Das ist dieselbe Innenministerin Faeser, die die ganze Zeit für die Vorratsdatenspeicherung argumentiert, die unsere E2E-Krypto aufbrechen will, und die Staatstrojaner einsätzen lässt.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

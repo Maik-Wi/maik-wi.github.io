@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>katharina m. schwarz on maik.io</title>
+    <link>https://maik.io/tags/katharina-m.-schwarz/</link>
+    <description>Recent content in katharina m. schwarz on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Sat, 19 Jul 2025 19:42:05 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/katharina-m.-schwarz/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Verschlüsselung temporär aufbrechen</title>
+      <link>https://maik.io/notes/2025-07-19-verschluesselung-temporaer-aufbrechen/</link>
+      <pubDate>Sat, 19 Jul 2025 19:42:05 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-07-19-verschluesselung-temporaer-aufbrechen/</guid>
+      <description>&lt;p&gt;Heute habe ich etwas Neues gelernt. CDN-Anbieter können verschlüsselte Verbindungen öffnen.&lt;/p&gt;
+&lt;p&gt;Katharina M. Schwarz schreibt in »&lt;a href=&#34;https://www.egovernment.de/unsere-daten-sind-ein-koffer-doch-wer-hat-den-schluessel-a-25c967c60fce0b78455d32a6c73aed83/&#34; title=&#34;Unsere Daten sind ein Koffer – doch wer hat den Schlüssel?&#34; target=&#34;_blank&#34; &gt;Unsere Daten sind ein Koffer – doch wer hat den Schlüssel?&lt;/a&gt;« für egovernment.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Damit Content Delivery Networks (CDNs) oder Schutzsysteme für Webapplikationen Angriffe im verschlüsselten Datenverkehr abwehren können, müssen sie die Verschlüsselung temporär aufbrechen. Nur so können die Dienste erkennen, ob eine eingehende Datenanfrage schädlich ist oder nicht. Dafür dekodiert der Anbieter den Datenstrom – mit einem Zertifikatsschlüssel, den er zuvor vom Seitenbetreiber erhalten hat. Dieser Vorgang nennt sich SSL/TLS-Terminierung.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Heute habe ich etwas Neues gelernt. CDN-Anbieter können verschlüsselte Verbindungen öffnen.</p>
+<p>Katharina M. Schwarz schreibt in »<a href="https://www.egovernment.de/unsere-daten-sind-ein-koffer-doch-wer-hat-den-schluessel-a-25c967c60fce0b78455d32a6c73aed83/" title="Unsere Daten sind ein Koffer – doch wer hat den Schlüssel?" target="_blank" >Unsere Daten sind ein Koffer – doch wer hat den Schlüssel?</a>« für egovernment.de</p>
+<blockquote>
+<p>Damit Content Delivery Networks (CDNs) oder Schutzsysteme für Webapplikationen Angriffe im verschlüsselten Datenverkehr abwehren können, müssen sie die Verschlüsselung temporär aufbrechen. Nur so können die Dienste erkennen, ob eine eingehende Datenanfrage schädlich ist oder nicht. Dafür dekodiert der Anbieter den Datenstrom – mit einem Zertifikatsschlüssel, den er zuvor vom Seitenbetreiber erhalten hat. Dieser Vorgang nennt sich SSL/TLS-Terminierung.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

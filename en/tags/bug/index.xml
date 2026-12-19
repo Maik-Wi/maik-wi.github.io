@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>bug on maik.io</title>
+    <link>https://maik.io/en/tags/bug/</link>
+    <description>Recent content in bug on maik.io</description>
+    <generator>maik.io</generator>
+    <language>en</language>
+    <lastBuildDate>Fri, 08 May 2009 22:00:00 +0000</lastBuildDate>
+    <atom:link href="https://maik.io/en/tags/bug/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Images are not displayed in WordPress</title>
+      <link>https://maik.io/en/notes/2009-05-08-bilder-werder-in-wordpress-nicht-angezeigt/</link>
+      <pubDate>Fri, 08 May 2009 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2009-05-08-bilder-werder-in-wordpress-nicht-angezeigt/</guid>
+      <description>&lt;p&gt;I recently had the problem that when I wrote a post from the iPhone or from &lt;a href=&#34;http://download.live.com/writer&#34; target=&#34;_blank&#34; &gt;Windows Live Writer&lt;/a&gt;, the image code was broken. I had written the following HTML code:&lt;/p&gt;
+&lt;p&gt;&lt;code&gt;&amp;lt;img src=”http://example.com/wp-content/uploads/2009/05/test.jpg” border=”0″ alt=”DSA00005.JPG” width=”431″ height=”284″ /&amp;gt;&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;But the blog received the following:&lt;/p&gt;
+&lt;p&gt;&lt;code&gt;img src=”http://example.com/wp-content/uploads/2009/05/test.jpg” border=”0″ alt=”DSA00005.JPG” width=”431″ height=”284″ /&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;So all &lt;code&gt;&amp;lt;&lt;/code&gt; and &lt;code&gt;&amp;gt;&lt;/code&gt; were removed.&lt;/p&gt;
+&lt;p&gt;I searched through several German WordPress forums, but in the end I found the solution in the official English WordPress forum.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>I recently had the problem that when I wrote a post from the iPhone or from <a href="http://download.live.com/writer" target="_blank" >Windows Live Writer</a>, the image code was broken. I had written the following HTML code:</p>
+<p><code>&lt;img src=”http://example.com/wp-content/uploads/2009/05/test.jpg” border=”0″ alt=”DSA00005.JPG” width=”431″ height=”284″ /&gt;</code></p>
+<p>But the blog received the following:</p>
+<p><code>img src=”http://example.com/wp-content/uploads/2009/05/test.jpg” border=”0″ alt=”DSA00005.JPG” width=”431″ height=”284″ /</code></p>
+<p>So all <code>&lt;</code> and <code>&gt;</code> were removed.</p>
+<p>I searched through several German WordPress forums, but in the end I found the solution in the official English WordPress forum.</p>
+<p>The problem isn&rsquo;t directly with you, but with the server running your WordPress installation. They forgot to apply a PHP update.</p>
+<p><strong>But what can you do now?</strong></p>
+<p>First, you can of course ask your administrator when they&rsquo;ll install the update. Alternatively, you can install <a href="http://wordpress.org/extend/plugins/libxml2-fix/" target="_blank" >this Plug-In</a> in WordPress and that will work around the problem.</p>
+<p>If I&rsquo;ve helped you, I&rsquo;d really appreciate a short comment.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

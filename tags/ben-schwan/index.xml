@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>ben schwan on maik.io</title>
+    <link>https://maik.io/tags/ben-schwan/</link>
+    <description>Recent content in ben schwan on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Tue, 12 May 2026 21:03:09 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/ben-schwan/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Customer-Managed Encryption Keys</title>
+      <link>https://maik.io/notes/2026-05-12-customer-managed-encryption-keys/</link>
+      <pubDate>Tue, 12 May 2026 21:03:09 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-05-12-customer-managed-encryption-keys/</guid>
+      <description>&lt;p&gt;Ben Schwan schreibt in »&lt;a href=&#34;https://www.heise.de/hintergrund/Google-Cloud-Wenn-Anthropic-das-richtige-LLM-hat-sollen-Kunden-Claude-nutzen-11291278.html?seite=all&#34; title=&#34;Google Cloud: „Wenn Anthropic das richtige LLM hat, sollen Kunden Claude nutzen“&#34; target=&#34;_blank&#34; &gt;Google Cloud: „Wenn Anthropic das richtige LLM hat, sollen Kunden Claude nutzen“&lt;/a&gt;« für heise.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Das heißt: im eigenen Rechenzentrum oder im jeweiligen Land – und weiterhin verschlüsselt?&lt;/p&gt;
+&lt;p&gt;Alle Daten sind verschlüsselt: in transit, at rest und in process.&lt;/p&gt;
+&lt;p&gt;Also so, dass Google Cloud nicht hineinschauen kann?&lt;/p&gt;
+&lt;p&gt;Wir haben Verfahren wie Customer-Managed Encryption Keys. Dafür braucht es zwei Schlüssel. Google hält einen im Auftrag des Kunden, der Kunde hält den anderen. Solange nicht beide Schlüssel zusammenkommen, werden die Daten nicht offengelegt.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Ben Schwan schreibt in »<a href="https://www.heise.de/hintergrund/Google-Cloud-Wenn-Anthropic-das-richtige-LLM-hat-sollen-Kunden-Claude-nutzen-11291278.html?seite=all" title="Google Cloud: „Wenn Anthropic das richtige LLM hat, sollen Kunden Claude nutzen“" target="_blank" >Google Cloud: „Wenn Anthropic das richtige LLM hat, sollen Kunden Claude nutzen“</a>« für heise.de</p>
+<blockquote>
+<p>Das heißt: im eigenen Rechenzentrum oder im jeweiligen Land – und weiterhin verschlüsselt?</p>
+<p>Alle Daten sind verschlüsselt: in transit, at rest und in process.</p>
+<p>Also so, dass Google Cloud nicht hineinschauen kann?</p>
+<p>Wir haben Verfahren wie Customer-Managed Encryption Keys. Dafür braucht es zwei Schlüssel. Google hält einen im Auftrag des Kunden, der Kunde hält den anderen. Solange nicht beide Schlüssel zusammenkommen, werden die Daten nicht offengelegt.</p>
+</blockquote>
+<p>Auch wenn die politische Lage im Weißen Haus weiterhin für Unruhe sorgt, wird deutlich, dass US-Hyperscaler den Wunsch nach mehr digitaler Souveränität zunehmend ernst nehmen. Statt unverbindlicher Ankündigungen stellen sie langsam konkrete technische Lösungen vor.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Nicht zu echtem logischen Denken fähig</title>
+      <link>https://maik.io/notes/2024-10-17-nicht-zu-echtem-logischen-denken-faehig/</link>
+      <pubDate>Thu, 17 Oct 2024 06:29:00 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-10-17-nicht-zu-echtem-logischen-denken-faehig/</guid>
+      <description>&lt;p&gt;Ben Schwan schreibt in »&lt;a href=&#34;https://www.heise.de/news/Apple-Studie-Logisches-Denken-von-KI-kaum-nachweissbar-und-sehr-fragil-9980855.html&#34; title=&#34;KI und logisches Denken: Apple-Forscher zweifeln – und warnen vom 16.10.24, 10:33&#34; target=&#34;_blank&#34; &gt;KI und logisches Denken: Apple-Forscher zweifeln – und warnen&lt;/a&gt;« für heise.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Insgesamt, so die Hypothese der Apple-Forscher, findet in den Modellen kein logisches Denken statt, was sich bei einer &amp;ldquo;Verwirrung&amp;rdquo; der Modelle durch zusätzliche Informationen zeigt, was wiederum das Ergebnis verschlechtert. &amp;ldquo;Wir vermuten, dass dieser Rückgang auf die Tatsache zurückzuführen ist, dass die derzeitigen LLMs nicht zu echtem logischen Denken fähig sind; stattdessen versuchen sie, die Reasoning-Schritte, die in ihren Trainingsdaten beobachtet wurden, nachzuahmen.&amp;rdquo; Das heißt: Auch eine &amp;ldquo;denkende KI&amp;rdquo; orientiert sich stets an dem, was sie aus den Trainingsdaten kennt.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Ben Schwan schreibt in »<a href="https://www.heise.de/news/Apple-Studie-Logisches-Denken-von-KI-kaum-nachweissbar-und-sehr-fragil-9980855.html" title="KI und logisches Denken: Apple-Forscher zweifeln – und warnen vom 16.10.24, 10:33" target="_blank" >KI und logisches Denken: Apple-Forscher zweifeln – und warnen</a>« für heise.de</p>
+<blockquote>
+<p>Insgesamt, so die Hypothese der Apple-Forscher, findet in den Modellen kein logisches Denken statt, was sich bei einer &ldquo;Verwirrung&rdquo; der Modelle durch zusätzliche Informationen zeigt, was wiederum das Ergebnis verschlechtert. &ldquo;Wir vermuten, dass dieser Rückgang auf die Tatsache zurückzuführen ist, dass die derzeitigen LLMs nicht zu echtem logischen Denken fähig sind; stattdessen versuchen sie, die Reasoning-Schritte, die in ihren Trainingsdaten beobachtet wurden, nachzuahmen.&rdquo; Das heißt: Auch eine &ldquo;denkende KI&rdquo; orientiert sich stets an dem, was sie aus den Trainingsdaten kennt.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Bedeutung des väterlichen Gesundheitszustandes</title>
+      <link>https://maik.io/notes/2024-06-24-bedeutung-des-vaeterlichen-gesundheitszustandes/</link>
+      <pubDate>Mon, 24 Jun 2024 14:33:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-06-24-bedeutung-des-vaeterlichen-gesundheitszustandes/</guid>
+      <description>&lt;p&gt;Ben Schwan schreibt in »&lt;a href=&#34;https://www.heise.de/news/Epigenetik-Lebenswandel-von-Vaetern-beeinflusst-Gesundheit-ihrer-Nachkoemmlinge-9771329.html?seite=all&#34; title=&#34;Epigenetik: Lebenswandel von Vätern beeinflusst Gesundheit ihrer Nachkömmlinge&#34; target=&#34;_blank&#34; &gt;Epigenetik: Lebenswandel von Vätern beeinflusst Gesundheit ihrer Nachkömmlinge&lt;/a&gt;« für heise.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Bemerkenswert ist, dass dieser Einfluss unabhängig von anderen potenziell beeinflussenden Faktoren beobachtet wurde. Weder das Gewicht der Mutter, noch die genetische Veranlagung der Eltern oder Umwelteinflüsse konnten diesen Zusammenhang erklären. Diese Erkenntnisse unterstreichen die Bedeutung des väterlichen Gesundheitszustandes für die metabolische Gesundheit der Nachkommen und weisen auf einen bisher möglicherweise unterschätzten Aspekt in der Entwicklung von Stoffwechselerkrankungen hin.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Ben Schwan schreibt in »<a href="https://www.heise.de/news/Epigenetik-Lebenswandel-von-Vaetern-beeinflusst-Gesundheit-ihrer-Nachkoemmlinge-9771329.html?seite=all" title="Epigenetik: Lebenswandel von Vätern beeinflusst Gesundheit ihrer Nachkömmlinge" target="_blank" >Epigenetik: Lebenswandel von Vätern beeinflusst Gesundheit ihrer Nachkömmlinge</a>« für heise.de</p>
+<blockquote>
+<p>Bemerkenswert ist, dass dieser Einfluss unabhängig von anderen potenziell beeinflussenden Faktoren beobachtet wurde. Weder das Gewicht der Mutter, noch die genetische Veranlagung der Eltern oder Umwelteinflüsse konnten diesen Zusammenhang erklären. Diese Erkenntnisse unterstreichen die Bedeutung des väterlichen Gesundheitszustandes für die metabolische Gesundheit der Nachkommen und weisen auf einen bisher möglicherweise unterschätzten Aspekt in der Entwicklung von Stoffwechselerkrankungen hin.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Bye bye, Kaffeekoma</title>
+      <link>https://maik.io/notes/2023-12-18-bye-bye-kaffeekoma/</link>
+      <pubDate>Mon, 18 Dec 2023 13:13:00 +0200</pubDate>
+      <guid>https://maik.io/notes/2023-12-18-bye-bye-kaffeekoma/</guid>
+      <description>Mein Weg zur Kaffeemäßigung: Eine persönliche Erfahrung</description>
+      <content:encoded>
+      <![CDATA[<p>In meinen jungen Jahren entwickelte ich eine Vorliebe für Kaffee, die bald zu einer Gewohnheit wurde. Egal ob mit Milch und Zucker oder ohne, der tägliche Muntermacher war für mich unverzichtbar. In meinen Zwanzigern wechselte ich zum zuckerfreien Kaffee und wurde zu einem regelrechten Koffein-Junkie. 4-6 Tassen pro Tag waren meine Norm, selbst wenn der Kaffee von minderer Qualität war. Doch wie es das Schicksal so wollte, wurde ich mit der Zeit mit den unangenehmen Nebenwirkungen der übermäßigen Koffeinzufuhr konfrontiert, die sich in Magen- und Verdauungsproblemen äußerten. Das zwang mich zu einer Auseinandersetzung mit dem Thema Kaffee.</p>
+<p>Ich wollte verstehen, was guten Kaffee von schlechtem unterscheidet. Wie schmeckt frischer Kaffee im Vergleich zu abgestandenem? Welche Kaffeebohnen und Mischungen passen meinem Geschmack am besten? Vor zwei Jahren erwarb ich eine hochwertige Siebträgermaschine und vertiefte mich in die Kunst der Zubereitung köstlicher Milchkaffees. Gleichzeitig begrenzte ich meinen Konsum auf moderate 2-3 Tassen pro Tag.</p>
+<p>Doch es sollte nicht bei dieser Maßnahme bleiben. Seit Mitte November 2023 habe ich meinen Kaffeekonsum weiter drastisch reduziert – auf unter eine Tasse pro Tag. Und zu meiner Überraschung stellte ich fest, dass ich die Tasse Kaffee vor Arbeitsbeginn nicht mehr benötigte.</p>
+<p>Diese persönliche Erfahrung wurde kürzlich durch einen anregenden Artikel bestätigt, der zeigt, dass ich mit meiner Wahrnehmung nicht alleine bin.</p>
+<p>Ben Schwan schreibt in »<a href="https://www.heise.de/hintergrund/Macht-Kaffee-wach-oder-ist-das-nur-Einbildung-9544937.html" title="Macht Kaffee wach oder ist das nur Einbildung?" target="_blank" >Macht Kaffee wach oder ist das nur Einbildung?</a>« für heise.de</p>
+<blockquote>
+<p>&ldquo;Wenn wir müde sind nach einem langen Tag, dann kann uns Koffein schon wach machen. Da muss es nicht zwingend ein Placebo-Effekt sein&rdquo;, erklärt Reichert. &ldquo;Allerdings gilt auch: Wenn wir morgens gut ausgeschlafen sind und eine richtig gute Nacht hinter uns haben, kann uns Kaffee im Prinzip nicht wacher machen, als wir es sowieso schon sind.&rdquo;</p>
+</blockquote>
+<p>Wenn ich nun auf diese Reise zurückblicke, frage ich mich, ob ich das Kaffeekapitel meines Lebens erfolgreich abgeschlossen habe.</p>
+<p>Gibt es eine bestimmte Zubereitungsmethode oder Kaffeesorte, die du empfehlen kannst? Falls ja, lasse es mich gerne wissen – ich bin immer auf der Suche nach neuen Geschmackserlebnissen. Zögere nicht, mir deine Empfehlungen mitzuteilen!</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

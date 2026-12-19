@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>metadata on maik.io</title>
+    <link>https://maik.io/tags/metadata/</link>
+    <description>Recent content in metadata on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Tue, 12 May 2026 19:02:29 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/metadata/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>SBOM für KI</title>
+      <link>https://maik.io/notes/2026-05-12-sbom-fuer-ki/</link>
+      <pubDate>Tue, 12 May 2026 19:02:29 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-05-12-sbom-fuer-ki/</guid>
+      <description>&lt;p&gt;Die Richtlinie »&lt;a href=&#34;https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/260512_G7_Richtlinie_SBOM_for_AI.html&#34; title=&#34;BSI - Presse - BSI veröffentlicht G7-Richtlinie zu Software Bill of Materials for AI&#34; target=&#34;_blank&#34; &gt;Software Bill of Materials for AI&lt;/a&gt;« stammt aus einem Rahmenwerk der G7-Staaten. Sie schlägt vor, ein Konzept aus der Softwareentwicklung auf KI-Systeme zu übertragen. Bei der Software Bill of Materials handelt es sich um eine Art Stückliste, die alle Bestandteile einer Software auflistet.&lt;/p&gt;
+&lt;p&gt;Bei KI soll eine solche Stückliste die statischen und dynamischen Eigenschaften eines Systems erfassen. Dazu zählen die verwendeten Modelle, die Trainingsdaten und die Lernverfahren sowie Merkmale zur Sicherheit. Die Liste soll maschinenlesbar sein und sich automatisch erzeugen lassen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Die Richtlinie »<a href="https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/260512_G7_Richtlinie_SBOM_for_AI.html" title="BSI - Presse - BSI veröffentlicht G7-Richtlinie zu Software Bill of Materials for AI" target="_blank" >Software Bill of Materials for AI</a>« stammt aus einem Rahmenwerk der G7-Staaten. Sie schlägt vor, ein Konzept aus der Softwareentwicklung auf KI-Systeme zu übertragen. Bei der Software Bill of Materials handelt es sich um eine Art Stückliste, die alle Bestandteile einer Software auflistet.</p>
+<p>Bei KI soll eine solche Stückliste die statischen und dynamischen Eigenschaften eines Systems erfassen. Dazu zählen die verwendeten Modelle, die Trainingsdaten und die Lernverfahren sowie Merkmale zur Sicherheit. Die Liste soll maschinenlesbar sein und sich automatisch erzeugen lassen.</p>
+<p>Als Mindestangaben nennen die Dokumente unter anderem Informationen zu Modellen und Datensätzen, zu Ein- und Ausgabeeigenschaften und zum Einsatzbereich. Hinzu kommen Angaben zu Standards der Cybersicherheit und Verweise auf bekannte Schwachstellen.</p>
+<p>Die Kernaussage lautet, dass KI-Systeme erst durch eine standardisierte und transparente Dokumentation nachvollziehbar werden. Erst dann ließen sie sich für alle Beteiligten verlässlich einsetzen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>3,5 Milliarden</title>
+      <link>https://maik.io/notes/2025-11-18-3-5-milliarden/</link>
+      <pubDate>Tue, 18 Nov 2025 21:33:08 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-11-18-3-5-milliarden/</guid>
+      <description>&lt;p&gt;Ob Meta aus dem Datenmissbrauch durch Cambridge Analytica auf Facebook gelernt hat, lässt sich klar verneinen. Das Unternehmen ermöglicht weiterhin das massenhafte Abrufen von Nutzerdaten über eigene, von Meta bereitgestellte APIs.&lt;/p&gt;
+&lt;p&gt;Daniel AJ Sokolov schreibt in »&lt;a href=&#34;https://www.heise.de/news/3-5-Milliarden-Konten-Komplettes-Whatsapp-Verzeichnis-abgerufen-und-ausgewertet-11082660.html?seite=all&#34; title=&#34;3,5 Milliarden User: Gesamtes WhatsApp-Verzeichnis abgeschnorchelt&#34; target=&#34;_blank&#34; &gt;3,5 Milliarden User: Gesamtes WhatsApp-Verzeichnis abgeschnorchelt&lt;/a&gt;« für heise.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Das gesamte Mitgliederverzeichnis von WhatsApp stand online ungeschützt zum Abruf bereit. Österreichische Forscher konnten sich deshalb alle Telefonnummern und weitere Profildaten – darunter öffentliche Schlüssel – herunterladen, ohne auf ein Hindernis zu stoßen. Sie fanden mehr als 3,5 Milliarden Konten. Gemessen an der Zahl Betroffener ist es der wohl größte Datenabfluss aller Zeiten.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Ob Meta aus dem Datenmissbrauch durch Cambridge Analytica auf Facebook gelernt hat, lässt sich klar verneinen. Das Unternehmen ermöglicht weiterhin das massenhafte Abrufen von Nutzerdaten über eigene, von Meta bereitgestellte APIs.</p>
+<p>Daniel AJ Sokolov schreibt in »<a href="https://www.heise.de/news/3-5-Milliarden-Konten-Komplettes-Whatsapp-Verzeichnis-abgerufen-und-ausgewertet-11082660.html?seite=all" title="3,5 Milliarden User: Gesamtes WhatsApp-Verzeichnis abgeschnorchelt" target="_blank" >3,5 Milliarden User: Gesamtes WhatsApp-Verzeichnis abgeschnorchelt</a>« für heise.de</p>
+<blockquote>
+<p>Das gesamte Mitgliederverzeichnis von WhatsApp stand online ungeschützt zum Abruf bereit. Österreichische Forscher konnten sich deshalb alle Telefonnummern und weitere Profildaten – darunter öffentliche Schlüssel – herunterladen, ohne auf ein Hindernis zu stoßen. Sie fanden mehr als 3,5 Milliarden Konten. Gemessen an der Zahl Betroffener ist es der wohl größte Datenabfluss aller Zeiten.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>BookLore</title>
+      <link>https://maik.io/notes/2025-11-15-booklore/</link>
+      <pubDate>Sat, 15 Nov 2025 11:38:26 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-11-15-booklore/</guid>
+      <description>&lt;p&gt;»&lt;a href=&#34;https://github.com/booklore-app/booklore&#34; title=&#34;GitHub - booklore-app/booklore: BookLore: A self-hosted, multi-user digital library with smart shelves, auto metadata, Kobo &amp;amp; KOReader sync, BookDrop imports, OPDS support, and a built-in reader for EPUB, PDF, and comics.&#34; target=&#34;_blank&#34; &gt;BookLore&lt;/a&gt;« ist eine moderne Open-Source-Webanwendung, die sich auf das Selbsthosting digitaler Bibliotheken spezialisiert. Sie verwaltet und öffnet E-Books, PDFs und Comics in einer zentralen Sammlung. Die Software erkennt Metadaten automatisch, bietet integrierte Lesefunktionen und unterstützt OPDS-Feeds sowie Geräte wie Kobo oder KOReader. Damit eignet sich BookLore als Alternative zu Calibre oder kommerziellen Diensten.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>»<a href="https://github.com/booklore-app/booklore" title="GitHub - booklore-app/booklore: BookLore: A self-hosted, multi-user digital library with smart shelves, auto metadata, Kobo &amp; KOReader sync, BookDrop imports, OPDS support, and a built-in reader for EPUB, PDF, and comics." target="_blank" >BookLore</a>« ist eine moderne Open-Source-Webanwendung, die sich auf das Selbsthosting digitaler Bibliotheken spezialisiert. Sie verwaltet und öffnet E-Books, PDFs und Comics in einer zentralen Sammlung. Die Software erkennt Metadaten automatisch, bietet integrierte Lesefunktionen und unterstützt OPDS-Feeds sowie Geräte wie Kobo oder KOReader. Damit eignet sich BookLore als Alternative zu Calibre oder kommerziellen Diensten.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Netstalker</title>
+      <link>https://maik.io/notes/2025-11-15-netstalker/</link>
+      <pubDate>Wed, 12 Nov 2025 09:39:02 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-11-15-netstalker/</guid>
+      <description>&lt;p&gt;Heute habe ich gelernt, was »Netstalking« bedeutet. Der Begriff beschreibt das gezielte Aufspüren vergessener Internetseiten und Datenbanken, die noch online sind – sei es im Original oder als Kopie.&lt;/p&gt;
+&lt;p&gt;Christian Rentrop schreibt in »&lt;a href=&#34;https://www.golem.de/news/netstalking-lost-places-im-netz-aufspueren-2511-202093.html&#34; title=&#34;NETSTALKING: Lost Places im Netz aufspüren Golem.de: IT-News für Profis&#34; target=&#34;_blank&#34; &gt;Netstalkimg: Lost Places im Netz aufspüren&lt;/a&gt;« für golem.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Im Internet gibt es inzwischen eine ähnliche Bewegung: Statt bei Kälte und Regen durch baufällige Ruinen zu stromern, können sogenannte Netstalker ihr Hobby problemlos ganz hyggelig im Pyjama und mit einer Tasse Tee vom Sofa aus betreiben: Sie suchen im Internet nach Lost Places – Inhalten jenseits des üblichen Mainstream-Drittelmixes aus Suchmaschinentreffer, News-Webseite und Social-Media-Plattform.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Heute habe ich gelernt, was »Netstalking« bedeutet. Der Begriff beschreibt das gezielte Aufspüren vergessener Internetseiten und Datenbanken, die noch online sind – sei es im Original oder als Kopie.</p>
+<p>Christian Rentrop schreibt in »<a href="https://www.golem.de/news/netstalking-lost-places-im-netz-aufspueren-2511-202093.html" title="NETSTALKING: Lost Places im Netz aufspüren Golem.de: IT-News für Profis" target="_blank" >Netstalkimg: Lost Places im Netz aufspüren</a>« für golem.de</p>
+<blockquote>
+<p>Im Internet gibt es inzwischen eine ähnliche Bewegung: Statt bei Kälte und Regen durch baufällige Ruinen zu stromern, können sogenannte Netstalker ihr Hobby problemlos ganz hyggelig im Pyjama und mit einer Tasse Tee vom Sofa aus betreiben: Sie suchen im Internet nach Lost Places – Inhalten jenseits des üblichen Mainstream-Drittelmixes aus Suchmaschinentreffer, News-Webseite und Social-Media-Plattform.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Stirling-PDF</title>
+      <link>https://maik.io/notes/2024-11-30-stirling-pdf/</link>
+      <pubDate>Sat, 30 Nov 2024 11:07:28 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-11-30-stirling-pdf/</guid>
+      <description>&lt;p&gt;Wenn du häufig mit PDFs arbeitest und Änderungen vornehmen möchtest, solltest du »&lt;a href=&#34;https://github.com/Stirling-Tools/Stirling-PDF&#34; title=&#34;GitHub - Stirling-Tools/Stirling-PDF: #1 Locally hosted web application that allows you to perform various operations on PDF files&#34; target=&#34;_blank&#34; &gt;Stirling-PDF&lt;/a&gt;« in Betracht ziehen. Diese webbasierte Applikation kann entweder auf einem eigenen Server gehostet werden oder du nutzt den Service direkt vom Anbieter.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Wenn du häufig mit PDFs arbeitest und Änderungen vornehmen möchtest, solltest du »<a href="https://github.com/Stirling-Tools/Stirling-PDF" title="GitHub - Stirling-Tools/Stirling-PDF: #1 Locally hosted web application that allows you to perform various operations on PDF files" target="_blank" >Stirling-PDF</a>« in Betracht ziehen. Diese webbasierte Applikation kann entweder auf einem eigenen Server gehostet werden oder du nutzt den Service direkt vom Anbieter.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Exifshot App</title>
+      <link>https://maik.io/notes/2020-03-30-exifshot-app/</link>
+      <pubDate>Mon, 30 Mar 2020 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2020-03-30-exifshot-app/</guid>
+      <description>&lt;p&gt;Vielleicht will man hin und wieder mal ein Foto teilen, auf dem auch die Metadaten eines Fotos abgedruckt sind. Für diesen einen Anwendungsfall ist &lt;a href=&#34;https://exifshot.com/app/&#34; target=&#34;_blank&#34; &gt;Exifshot App&lt;/a&gt; echt nützlich.&lt;/p&gt;
+&lt;p&gt;Aber Achtung, wirklich gut läuft das nur im Chrome oder Firefox.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Vielleicht will man hin und wieder mal ein Foto teilen, auf dem auch die Metadaten eines Fotos abgedruckt sind. Für diesen einen Anwendungsfall ist <a href="https://exifshot.com/app/" target="_blank" >Exifshot App</a> echt nützlich.</p>
+<p>Aber Achtung, wirklich gut läuft das nur im Chrome oder Firefox.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Open Graph / Twitter Cards in Grav</title>
+      <link>https://maik.io/notes/2019-05-21-open-graph-twitter-cards-in-grav/</link>
+      <pubDate>Tue, 21 May 2019 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2019-05-21-open-graph-twitter-cards-in-grav/</guid>
+      <description>&lt;p&gt;Vor einigen Wochen wechselte ich mein Content Management System von Kirby zu Grav. Die Gründe dafür findet ihr &lt;a href=&#34;https://maik.io/notes/2019-02-22-ciao-kirby-cms/&#34; target=&#34;_blank&#34; &gt;hier&lt;/a&gt;. Nach dem Wechsel fehlt es immer noch an Kleinigkeiten. Zum Beispiel habe ich noch keine Vorschaugrafiken, wenn man einen Link meines Blogs teilt. Das wollte ich nun nachholen und hier kurz aufzeigen, mit welcher sehr einfachen Lösung ich das Problem bewältigt habe.&lt;/p&gt;
+&lt;p&gt;Der &lt;a href=&#34;http://ogp.me&#34; target=&#34;_blank&#34; &gt;Open Graph&lt;/a&gt; ist einer der wenigen guten Dinge, die aus dem Hause Facebook kommen. Er standardisiert die Weitergabe von Metainformationen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Vor einigen Wochen wechselte ich mein Content Management System von Kirby zu Grav. Die Gründe dafür findet ihr <a href="https://maik.io/notes/2019-02-22-ciao-kirby-cms/" target="_blank" >hier</a>. Nach dem Wechsel fehlt es immer noch an Kleinigkeiten. Zum Beispiel habe ich noch keine Vorschaugrafiken, wenn man einen Link meines Blogs teilt. Das wollte ich nun nachholen und hier kurz aufzeigen, mit welcher sehr einfachen Lösung ich das Problem bewältigt habe.</p>
+<p>Der <a href="http://ogp.me" target="_blank" >Open Graph</a> ist einer der wenigen guten Dinge, die aus dem Hause Facebook kommen. Er standardisiert die Weitergabe von Metainformationen.</p>
+<p>Eigentlich sind hier keine <code>if</code>-Schleifen nötig, da alle Informationen bei jeder Seite oder jedem Blogpost vorliegen sollten. Nur beim Vorschaubild gibt es eine kleine Abweichung, da ich in Kirby mit der Taxonomie <code>coverimage</code> gearbeitet habe. Diese Metainformationen möchte ich natürlich weiter nutzen, daher rufe ich in der letzten Zeile für das Attribut <code>og:image</code> den Wert von <code>coverimage</code> auf, sollte <code>coverimage</code> nicht gegeben sein, wird das erste Bild im Ordner genommen.</p>
+<p>Hier also mein Code für Open Graph</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-Html" data-lang="Html"><span class="line"><span class="cl"><span class="p">&lt;</span><span class="nt">meta</span> <span class="na">name</span><span class="o">=</span><span class="s">&#34;og:site_name&#34;</span> <span class="na">property</span><span class="o">=</span><span class="s">&#34;og:site_name&#34;</span> <span class="na">content</span><span class="o">=</span><span class="s">&#34;{{ site.title }}&#34;</span> <span class="p">/&gt;</span>
+</span></span><span class="line"><span class="cl"><span class="p">&lt;</span><span class="nt">meta</span> <span class="na">name</span><span class="o">=</span><span class="s">&#34;og:title&#34;</span> <span class="na">property</span><span class="o">=</span><span class="s">&#34;og:title&#34;</span> <span class="na">content</span><span class="o">=</span><span class="s">&#34;{{ page.title }}&#34;</span> <span class="p">/&gt;</span>
+</span></span><span class="line"><span class="cl"><span class="p">&lt;</span><span class="nt">meta</span> <span class="na">name</span><span class="o">=</span><span class="s">&#34;og:description&#34;</span> <span class="na">property</span><span class="o">=</span><span class="s">&#34;og:description&#34;</span> <span class="na">content</span><span class="o">=</span><span class="s">&#34;{{ page.summary|e }}&#34;</span> <span class="p">/&gt;</span>
+</span></span><span class="line"><span class="cl"><span class="p">&lt;</span><span class="nt">meta</span> <span class="na">name</span><span class="o">=</span><span class="s">&#34;og:type&#34;</span> <span class="na">property</span><span class="o">=</span><span class="s">&#34;og:type&#34;</span> <span class="na">content</span><span class="o">=</span><span class="s">&#34;article&#34;</span> <span class="p">/&gt;</span>
+</span></span><span class="line"><span class="cl"><span class="p">&lt;</span><span class="nt">meta</span> <span class="na">name</span><span class="o">=</span><span class="s">&#34;og:url&#34;</span> <span class="na">property</span><span class="o">=</span><span class="s">&#34;og:url&#34;</span> <span class="na">content</span><span class="o">=</span><span class="s">&#34;{{ page.url(true) }}&#34;</span> <span class="p">/&gt;</span>
+</span></span><span class="line"><span class="cl"><span class="p">&lt;</span><span class="nt">meta</span> <span class="na">name</span><span class="o">=</span><span class="s">&#34;og:image&#34;</span> <span class="na">property</span><span class="o">=</span><span class="s">&#34;og:image&#34;</span> <span class="na">content</span><span class="o">=</span><span class="s">&#34;{{ uri.base ~ (page.header.coverimage ? page.media.images[page.header.coverimage].url : page.media.images|first.url) }}&#34;</span> <span class="p">/&gt;</span>
+</span></span></code></pre></div><p>Twitter Cards sind im Wesentlichen dasselbe, haben aber kleine Abweichungen.</p>
+<p>Eine nennenswerte Abweichung ist das Attribut <code>twitter:site</code>. Hier kann man den Twitter-Account einer Seite hinterlegen. Es gäbe laut der <a href="https://developer.twitter.com/en/docs/tweets/optimize-with-cards/guides/getting-started" target="_blank" >Dokumentation</a> auch noch das Attribut <code>twitter:creator</code>. In meinem Fall wären das aber derselbe Account, daher habe ich auf <code>twitter:creator</code> verzichtet.</p>
+<p>Beim Attribut <code>twitter:image</code> bin ich genauso verfahren wie bei <code>og:image</code>.</p>
+<p>Wie folgt der Code für Twitter Cards</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-HTML" data-lang="HTML"><span class="line"><span class="cl"><span class="p">&lt;</span><span class="nt">meta</span> <span class="na">name</span><span class="o">=</span><span class="s">&#34;twitter:card&#34;</span> <span class="na">property</span><span class="o">=</span><span class="s">&#34;twitter:card&#34;</span> <span class="na">content</span><span class="o">=</span><span class="s">&#34;summary&#34;</span> <span class="p">/&gt;</span>
+</span></span><span class="line"><span class="cl"><span class="p">&lt;</span><span class="nt">meta</span> <span class="na">name</span><span class="o">=</span><span class="s">&#34;twitter:site&#34;</span> <span class="na">property</span><span class="o">=</span><span class="s">&#34;twitter:site&#34;</span> <span class="na">content</span><span class="o">=</span><span class="s">&#34;@maik_wi&#34;</span> <span class="p">/&gt;</span>
+</span></span><span class="line"><span class="cl"><span class="p">&lt;</span><span class="nt">meta</span> <span class="na">name</span><span class="o">=</span><span class="s">&#34;twitter:title&#34;</span> <span class="na">property</span><span class="o">=</span><span class="s">&#34;twitter:title&#34;</span> <span class="na">content</span><span class="o">=</span><span class="s">&#34;{{ page.title }}&#34;</span> <span class="p">/&gt;</span>
+</span></span><span class="line"><span class="cl"><span class="p">&lt;</span><span class="nt">meta</span> <span class="na">name</span><span class="o">=</span><span class="s">&#34;twitter:description&#34;</span> <span class="na">property</span><span class="o">=</span><span class="s">&#34;twitter:description&#34;</span> <span class="na">content</span><span class="o">=</span><span class="s">&#34;{{ page.summary|e }}&#34;</span> <span class="p">/&gt;</span>
+</span></span><span class="line"><span class="cl"><span class="p">&lt;</span><span class="nt">meta</span> <span class="na">name</span><span class="o">=</span><span class="s">&#34;twitter:image&#34;</span> <span class="na">property</span><span class="o">=</span><span class="s">&#34;twitter:image&#34;</span> <span class="na">content</span><span class="o">=</span><span class="s">&#34;{{ uri.base ~ (page.header.coverimage ? page.media.images[page.header.coverimage].url : page.media.images|first.url) }}&#34;</span> <span class="p">/&gt;</span>
+</span></span></code></pre></div><p>In meinem Theme steckt der ganze Metakram in <code>base.html.twig</code> in <code>assets</code>.</p>
+<p>In der <a href="https://learn.getgrav.org/16/content/headers" target="_blank" >Dokumentation von Grav</a> findet man auch noch ein nützliches Beispiel.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>privacy on maik.io</title>
+    <link>https://maik.io/en/tags/privacy/</link>
+    <description>Recent content in privacy on maik.io</description>
+    <generator>maik.io</generator>
+    <language>en</language>
+    <lastBuildDate>Sat, 17 Jan 2026 13:44:34 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/en/tags/privacy/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Just the Browser</title>
+      <link>https://maik.io/en/notes/2026-01-17-just-the-browser/</link>
+      <pubDate>Sat, 17 Jan 2026 13:44:34 +0100</pubDate>
+      <guid>https://maik.io/en/notes/2026-01-17-just-the-browser/</guid>
+      <description>&lt;p&gt;»&lt;a href=&#34;https://justthebrowser.com/&#34; title=&#34;Just the Browser - Just the Browser&#34; target=&#34;_blank&#34; &gt;Just the Browser&lt;/a&gt;« is a small collection of scripts designed to strip browsers of bloatware.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>»<a href="https://justthebrowser.com/" title="Just the Browser - Just the Browser" target="_blank" >Just the Browser</a>« is a small collection of scripts designed to strip browsers of bloatware.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Economic interests of individuals</title>
+      <link>https://maik.io/en/notes/2025-10-30-wirtschaftliche-interessen-einzelner/</link>
+      <pubDate>Thu, 30 Oct 2025 18:39:16 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2025-10-30-wirtschaftliche-interessen-einzelner/</guid>
+      <description>&lt;p&gt;The DNS resolver Quad9 writes in its post [A public and free DNS service for a better security and privacy](&lt;a href=&#34;https://quad9.net/news/blog/when-enforcing-copyright-starts-breaking-the-internets-plumbing/&#34; target=&#34;_blank&#34; &gt;https://quad9.net/news/blog/when-enforcing-copyright-starts-breaking-the-internets-plumbing/&lt;/a&gt; „Quad9 | A public and free DNS service for a better security and privacy“), that infrastructure providers are increasingly under financial strain. The reason, it says, is short-sighted court rulings that have mostly been decided in favor of copyright holders’ interests. Those hit hardest are smaller, non-profit providers, while large tech companies can easily absorb such costs into their business models. If this trend continues, we risk an Internet that is almost entirely run and controlled by big IT companies. It’s an example of how the economic interests of a few are protected at the expense of the public.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>The DNS resolver Quad9 writes in its post [A public and free DNS service for a better security and privacy](<a href="https://quad9.net/news/blog/when-enforcing-copyright-starts-breaking-the-internets-plumbing/" target="_blank" >https://quad9.net/news/blog/when-enforcing-copyright-starts-breaking-the-internets-plumbing/</a> „Quad9 | A public and free DNS service for a better security and privacy“), that infrastructure providers are increasingly under financial strain. The reason, it says, is short-sighted court rulings that have mostly been decided in favor of copyright holders’ interests. Those hit hardest are smaller, non-profit providers, while large tech companies can easily absorb such costs into their business models. If this trend continues, we risk an Internet that is almost entirely run and controlled by big IT companies. It’s an example of how the economic interests of a few are protected at the expense of the public.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>148 different sub-processors</title>
+      <link>https://maik.io/en/notes/2025-09-30-148-different-sub-processors/</link>
+      <pubDate>Tue, 30 Sep 2025 05:51:59 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2025-09-30-148-different-sub-processors/</guid>
+      <description>&lt;p&gt;Sebastian Klovig Skelton writes in &amp;ldquo;&lt;a href=&#34;https://www.computerweekly.com/news/366632040/Microsoft-hides-key-data-flow-information-in-plain-sight&#34; title=&#34;Microsoft hides key data flow information in plain sight | Computer Weekly&#34; target=&#34;_blank&#34; &gt;Microsoft hides key data flow information in plain sight&lt;/a&gt;&amp;rdquo; for computerweekly.com&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;All in all, an analysis of Microsoft’s distributed documentation – conducted by independent security consultant Owen Sayers and shared with Computer Weekly – suggests that Microsoft personnel or contractors can remotely access the data from 105 different countries, using 148 different sub-processors.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Sebastian Klovig Skelton writes in &ldquo;<a href="https://www.computerweekly.com/news/366632040/Microsoft-hides-key-data-flow-information-in-plain-sight" title="Microsoft hides key data flow information in plain sight | Computer Weekly" target="_blank" >Microsoft hides key data flow information in plain sight</a>&rdquo; for computerweekly.com</p>
+<blockquote>
+<p>All in all, an analysis of Microsoft’s distributed documentation – conducted by independent security consultant Owen Sayers and shared with Computer Weekly – suggests that Microsoft personnel or contractors can remotely access the data from 105 different countries, using 148 different sub-processors.</p>
+</blockquote>
+<p>The finding is hardly surprising, but it once again highlights that Microsoft’s products cannot be run in a truly sovereign way.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Open RSS</title>
+      <link>https://maik.io/en/notes/2025-01-02-open-rss/</link>
+      <pubDate>Thu, 02 Jan 2025 21:44:34 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2025-01-02-open-rss/</guid>
+      <description>&lt;p&gt;A new service is currently causing a stir: &amp;ldquo;&lt;a href=&#34;https://openrss.org/&#34; target=&#34;_blank&#34; &gt;Open RSS&lt;/a&gt;&amp;rdquo;. It was launched to make the web more accessible. The service lets you subscribe to RSS feeds even for websites that don&amp;rsquo;t offer them by default. The service is operated by a nonprofit organization funded by donations.&lt;/p&gt;
+&lt;p&gt;The text was automatically translated from German into English. The German quotations were also translated in sense.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>A new service is currently causing a stir: &ldquo;<a href="https://openrss.org/" target="_blank" >Open RSS</a>&rdquo;. It was launched to make the web more accessible. The service lets you subscribe to RSS feeds even for websites that don&rsquo;t offer them by default. The service is operated by a nonprofit organization funded by donations.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Ethical Web Principles</title>
+      <link>https://maik.io/en/notes/2024-12-14-ethical-web-principles-index/</link>
+      <pubDate>Sat, 14 Dec 2024 23:12:35 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2024-12-14-ethical-web-principles-index/</guid>
+      <description>&lt;p&gt;The W3C (World Wide Web Consortium) is an international organization committed to ensuring that the web works for everyone—not just today, but in the future as well—through clear standards and guidelines that safeguard growth and interoperability.&lt;/p&gt;
+&lt;p&gt;In their statement »&lt;a href=&#34;https://www.w3.org/TR/ethical-web-principles/&#34; title=&#34;Ethical Web Principles&#34; target=&#34;_blank&#34; &gt;Ethical Web Principles&lt;/a&gt;« they really put it succinctly: the web should be for everyone.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;The web should be a platform that helps people and provides a positive social benefit. As we continue to evolve the web platform, we must therefore consider the consequences of our work. The following document sets out ethical principles that will drive W3C&amp;rsquo;s continuing work in this direction.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>The W3C (World Wide Web Consortium) is an international organization committed to ensuring that the web works for everyone—not just today, but in the future as well—through clear standards and guidelines that safeguard growth and interoperability.</p>
+<p>In their statement »<a href="https://www.w3.org/TR/ethical-web-principles/" title="Ethical Web Principles" target="_blank" >Ethical Web Principles</a>« they really put it succinctly: the web should be for everyone.</p>
+<blockquote>
+<p>The web should be a platform that helps people and provides a positive social benefit. As we continue to evolve the web platform, we must therefore consider the consequences of our work. The following document sets out ethical principles that will drive W3C&rsquo;s continuing work in this direction.</p>
+</blockquote>
+<p>I think this document is great! It underlines how important it is to keep developing the web as an open, inclusive, and positive platform.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>StatiCrypt</title>
+      <link>https://maik.io/en/notes/2023-05-01-staticrypt/</link>
+      <pubDate>Mon, 01 May 2023 16:34:33 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2023-05-01-staticrypt/</guid>
+      <description>&lt;p&gt;With &lt;a href=&#34;https://robinmoisson.github.io/staticrypt&#34; target=&#34;_blank&#34; &gt;StatiCrypt&lt;/a&gt; you can encrypt static HTML pages. That way they can only be viewed after entering a password.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://robinmoisson.github.io/staticrypt&#34; target=&#34;_blank&#34; &gt;StatiCrypt - Password protect static HTML&lt;/a&gt;:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;StatiCrypt uses AES-256 with WebCrypto to encrypt your html string with your long password, in your browser (client side).
+Download your encrypted string in a HTML page with a password prompt you can upload anywhere (see example).&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;The text was automatically translated from German into English. The German quotations were also translated in sense.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>With <a href="https://robinmoisson.github.io/staticrypt" target="_blank" >StatiCrypt</a> you can encrypt static HTML pages. That way they can only be viewed after entering a password.</p>
+<p><a href="https://robinmoisson.github.io/staticrypt" target="_blank" >StatiCrypt - Password protect static HTML</a>:</p>
+<blockquote>
+<p>StatiCrypt uses AES-256 with WebCrypto to encrypt your html string with your long password, in your browser (client side).
+Download your encrypted string in a HTML page with a password prompt you can upload anywhere (see example).</p>
+</blockquote>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Exifshot App</title>
+      <link>https://maik.io/en/notes/2020-03-30-exifshot-app/</link>
+      <pubDate>Mon, 30 Mar 2020 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2020-03-30-exifshot-app/</guid>
+      <description>&lt;p&gt;Every now and then you might want to share a photo that also shows its metadata. For that one use case, &lt;a href=&#34;https://exifshot.com/app/&#34; target=&#34;_blank&#34; &gt;Exifshot App&lt;/a&gt; is really handy.&lt;/p&gt;
+&lt;p&gt;But beware, it only really works well in Chrome or Firefox.&lt;/p&gt;
+&lt;p&gt;The text was automatically translated from German into English. The German quotations were also translated in sense.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Every now and then you might want to share a photo that also shows its metadata. For that one use case, <a href="https://exifshot.com/app/" target="_blank" >Exifshot App</a> is really handy.</p>
+<p>But beware, it only really works well in Chrome or Firefox.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>GrayKey can unlock</title>
+      <link>https://maik.io/en/notes/2018-04-14-graykey-can-unlock/</link>
+      <pubDate>Sat, 14 Apr 2018 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2018-04-14-graykey-can-unlock/</guid>
+      <description>&lt;p&gt;Motherboard &lt;a href=&#34;https://motherboard.vice.com/en_us/article/vbxxxd/unlock-iphone-ios11-graykey-grayshift-police&#34; title=&#34;Cops Around the Country Can Now Unlock iPhones, Records Show&#34; target=&#34;_blank&#34; &gt;berichtet&lt;/a&gt; reported on a box capable of cracking an iPhone&amp;rsquo;s PIN.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;The GrayKey itself is a small, 4×4 inches box with two lightning cables for connecting iPhones, according to photographs published by cybersecurity firm Malwarebytes. The device comes in two versions: a $15,000 one which requires online connectivity and allows 300 unlocks (or $50 per phone), and an offline, $30,000 version which can crack as many iPhones as the customer wants. Marketing material seen by Forbes says GrayKey can unlock devices running iterations of Apple’s latest mobile operating system iOS 11, including on the iPhone X, Apple’s most recent phone.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Motherboard <a href="https://motherboard.vice.com/en_us/article/vbxxxd/unlock-iphone-ios11-graykey-grayshift-police" title="Cops Around the Country Can Now Unlock iPhones, Records Show" target="_blank" >berichtet</a> reported on a box capable of cracking an iPhone&rsquo;s PIN.</p>
+<blockquote>
+<p>The GrayKey itself is a small, 4×4 inches box with two lightning cables for connecting iPhones, according to photographs published by cybersecurity firm Malwarebytes. The device comes in two versions: a $15,000 one which requires online connectivity and allows 300 unlocks (or $50 per phone), and an offline, $30,000 version which can crack as many iPhones as the customer wants. Marketing material seen by Forbes says GrayKey can unlock devices running iterations of Apple’s latest mobile operating system iOS 11, including on the iPhone X, Apple’s most recent phone.</p>
+</blockquote>
+<p>So it&rsquo;s advisable to replace the numeric PIN with an alphanumeric passcode.</p>
+<p>You can find the setting on iOS as follows:</p>
+<pre tabindex="0"><code>Einstellung &gt; Touch ID &amp; Code &gt; Pin eingeben &gt; Code ändern &gt; alten Pin eingeben &gt; Codeoptionen &gt; Neuen Pincode eingeben &gt; noch einmal eingeben &gt; fertig.
+</code></pre><p>Thanks <a href="https://twitter.com/tarah/status/985236940088733696" title="On iOS: Settings &gt; Touch ID &amp; Passcode &gt; Change Passcode &gt; Passcode Options &gt; Custom Alphanumeric Code &gt; Enter a new alphanumeric passcode. If you’re looking for”" target="_blank" >tarah</a></p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Hacking Galaxy S8</title>
+      <link>https://maik.io/en/notes/2017-05-22-hacking-galaxy-s8/</link>
+      <pubDate>Mon, 22 May 2017 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2017-05-22-hacking-galaxy-s8/</guid>
+      <description>&lt;h3 id=&#34;hacking-the-samsung-galaxy-s8-irisscanner-&#34;&gt;&lt;a href=&#34;https://media.ccc.de/v/biometrie-s8-iris-en&#34; target=&#34;_blank&#34; &gt;Hacking the Samsung Galaxy S8 Irisscanner →&lt;/a&gt;&lt;/h3&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Mobile vendors have established fingerprints as a biometric feature to unlock smartphones. Now they turn to iris recognition, as do hackers. This video demonstrates how to circumvent the iris recognition of the Samsung Galaxy S8 flagship phone only using basic tools.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;The linked video clearly shows that you don&amp;rsquo;t need expensive hardware to bypass the iris scanner.&lt;/p&gt;
+&lt;p&gt;The text was automatically translated from German into English. The German quotations were also translated in sense.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<h3 id="hacking-the-samsung-galaxy-s8-irisscanner-"><a href="https://media.ccc.de/v/biometrie-s8-iris-en" target="_blank" >Hacking the Samsung Galaxy S8 Irisscanner →</a></h3>
+<blockquote>
+<p>Mobile vendors have established fingerprints as a biometric feature to unlock smartphones. Now they turn to iris recognition, as do hackers. This video demonstrates how to circumvent the iris recognition of the Samsung Galaxy S8 flagship phone only using basic tools.</p>
+</blockquote>
+<p>The linked video clearly shows that you don&rsquo;t need expensive hardware to bypass the iris scanner.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>1984</title>
+      <link>https://maik.io/en/notes/2012-05-04-1984/</link>
+      <pubDate>Fri, 04 May 2012 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2012-05-04-1984/</guid>
+      <description>&lt;p&gt;I finally managed to read the book &lt;a href=&#34;http://www.amazon.de/gp/product/3548234100/ref=as_li_ss_tl?ie=UTF8&amp;amp;tag=amazon.de-id-21&amp;amp;linkCode=as2&amp;amp;camp=1638&amp;amp;creative=19454&amp;amp;creativeASIN=3548234100&#34; target=&#34;_blank&#34; &gt;1984&lt;/a&gt; from George Orwell. I&amp;rsquo;m almost ashamed I only read it now, because it&amp;rsquo;s really good and still so relevant.&lt;/p&gt;
+&lt;p&gt;It&amp;rsquo;s impressive how prophetic George Orwell already was in 1948.&lt;/p&gt;
+&lt;p&gt;In many respects his theories are still applicable to today&amp;rsquo;s fear of constant surveillance.&lt;/p&gt;
+&lt;p&gt;A really great story that everyone should read.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&amp;ldquo;The old civilizations claimed to be founded on love or justice. Ours is founded on hatred.&amp;rdquo; — &amp;ldquo;1984&amp;rdquo; by George Orwell&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>I finally managed to read the book <a href="http://www.amazon.de/gp/product/3548234100/ref=as_li_ss_tl?ie=UTF8&amp;tag=amazon.de-id-21&amp;linkCode=as2&amp;camp=1638&amp;creative=19454&amp;creativeASIN=3548234100" target="_blank" >1984</a> from George Orwell. I&rsquo;m almost ashamed I only read it now, because it&rsquo;s really good and still so relevant.</p>
+<p>It&rsquo;s impressive how prophetic George Orwell already was in 1948.</p>
+<p>In many respects his theories are still applicable to today&rsquo;s fear of constant surveillance.</p>
+<p>A really great story that everyone should read.</p>
+<blockquote>
+<p>&ldquo;The old civilizations claimed to be founded on love or justice. Ours is founded on hatred.&rdquo; — &ldquo;1984&rdquo; by George Orwell</p>
+</blockquote>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

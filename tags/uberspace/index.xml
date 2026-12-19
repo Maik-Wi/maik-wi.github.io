@@ -1,0 +1,243 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>uberspace on maik.io</title>
+    <link>https://maik.io/tags/uberspace/</link>
+    <description>Recent content in uberspace on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Thu, 30 Sep 2021 19:08:00 +0000</lastBuildDate>
+    <atom:link href="https://maik.io/tags/uberspace/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Dropbox auf Uberspace</title>
+      <link>https://maik.io/notes/2021-09-30-dropbox-auf-uberspace/</link>
+      <pubDate>Thu, 30 Sep 2021 19:08:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2021-09-30-dropbox-auf-uberspace/</guid>
+      <description>&lt;p&gt;Dieses Blog und weitere Dienste hoste ich bei &lt;a href=&#34;https://uberspace.de/&#34; target=&#34;_blank&#34; &gt;Uberspace.de&lt;/a&gt;. Vor einigen Jahren konnte man den Dropbox-Client im eigenen Benutzerkonto installieren. Seitdem Uberspace auf &lt;a href=&#34;https://blog.uberspace.de/uberspace-7-episode-1/&#34; target=&#34;_blank&#34; &gt;CentOS 7 gewechselt&lt;/a&gt; ist, geht das leider nicht mehr.&lt;/p&gt;
+&lt;p&gt;Vor einigen Wochen erfuhr ich von &lt;a href=&#34;https://maestral.app&#34; target=&#34;_blank&#34; &gt;Maestral&lt;/a&gt;, einem Dropbox-Client eines Drittanbieters.&lt;/p&gt;
+&lt;p&gt;Zuerst müssen wir die Software &lt;code&gt;pip&lt;/code&gt; aktualisieren. Das geht ganz einfach mit folgendem Befehl:&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;python3 -m pip install --upgrade pip --user
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Jetzt können wir Maestral installieren, das geht ähnlich einfach:&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Dieses Blog und weitere Dienste hoste ich bei <a href="https://uberspace.de/" target="_blank" >Uberspace.de</a>. Vor einigen Jahren konnte man den Dropbox-Client im eigenen Benutzerkonto installieren. Seitdem Uberspace auf <a href="https://blog.uberspace.de/uberspace-7-episode-1/" target="_blank" >CentOS 7 gewechselt</a> ist, geht das leider nicht mehr.</p>
+<p>Vor einigen Wochen erfuhr ich von <a href="https://maestral.app" target="_blank" >Maestral</a>, einem Dropbox-Client eines Drittanbieters.</p>
+<p>Zuerst müssen wir die Software <code>pip</code> aktualisieren. Das geht ganz einfach mit folgendem Befehl:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">python3 -m pip install --upgrade pip --user
+</span></span></code></pre></div><p>Jetzt können wir Maestral installieren, das geht ähnlich einfach:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">python3 -m pip install --upgrade maestral --user
+</span></span></code></pre></div><p>Nun kommen wir schon zu dem Punkt, bei dem ihr Maestral Zugriff auf euer Dropbox-Konto gebt. Das machen wir über folgenden Befehl:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">maestral auth link
+</span></span></code></pre></div><p>Nun wird unter <code>$home/.config/maestral/</code> die Konfigurationsdatei <code>maestral.ini</code> angelegt.</p>
+<p>Außerdem erklärt die Anwendung, was zu tun ist. Ihr bestätigt das und bekommt eine URL angezeigt, die ihr in eurem Browser öffnet. Ihr werdet dazu aufgefordert, euch in eure Dropbox einzuloggen und Maestral die Freigabe zu geben. Nachdem ihr das bestätigt habt, bekommt ihr ein Token angezeigt. Den kopiert ihr und fügt ihn im Terminal ein.</p>
+<p>Nun sollte die Authentifizierung abgeschlossen sein und wir können die letzten Schritte starten.</p>
+<p>Wir wechseln mit folgendem Befehl das Verzeichnis:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl"><span class="nb">cd</span> .config/maestral
+</span></span></code></pre></div><p>Die angelegte Konfigurationsdatei öffnen wir mit dem nachfolgenden Einzeiler:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">nano maestral.ini
+</span></span></code></pre></div><p>Unter <code>path</code> hinterlegt ihr den Ordner, der euer Dropbox-Ordner sein soll. Achtung, der Ordner muss bereits existieren. Es bietet sich an, wenn ihr in eurem Homeverzeichnis einen Ordner namens Dropbox angelegt habt und diesen nutzt.</p>
+<p>Nun sollten wir das <code>notification_level</code> auf <code>100</code> setzen, damit keine Notification erstellt werden.</p>
+<p>Die CPU-Auslastung habe ich von 20 % auf maximal 10 % reduziert. Dann dauert die erste Synchronisierung zwar etwas länger, aber wir dürfen nicht vergessen, wir <a href="https://manual.uberspace.de/basics-resources/" target="_blank" >teilen</a> uns den Host mit anderen Usern.</p>
+<p>Mein <code>maestral.ini</code> sieht wie folgt aus:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-ini" data-lang="ini"><span class="line"><span class="cl"><span class="k">[auth]</span>
+</span></span><span class="line"><span class="cl"><span class="na">account_id</span> <span class="o">=</span> <span class="s">secret_account_id</span>
+</span></span><span class="line"><span class="cl"><span class="na">keyring</span> <span class="o">=</span> <span class="s">keyrings.alt.file.PlaintextKeyring</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="k">[app]</span>
+</span></span><span class="line"><span class="cl"><span class="na">notification_level</span> <span class="o">=</span> <span class="s">100</span>
+</span></span><span class="line"><span class="cl"><span class="na">log_level</span> <span class="o">=</span> <span class="s">20</span>
+</span></span><span class="line"><span class="cl"><span class="na">update_notification_interval</span> <span class="o">=</span> <span class="s">604800</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="k">[sync]</span>
+</span></span><span class="line"><span class="cl"><span class="na">path</span> <span class="o">=</span> <span class="s">/home/maik/Dropbox</span>
+</span></span><span class="line"><span class="cl"><span class="na">excluded_items</span> <span class="o">=</span> <span class="s">[]</span>
+</span></span><span class="line"><span class="cl"><span class="na">reindex_interval</span> <span class="o">=</span> <span class="s">1209600</span>
+</span></span><span class="line"><span class="cl"><span class="na">max_cpu_percent</span> <span class="o">=</span> <span class="s">10.0</span>
+</span></span><span class="line"><span class="cl"><span class="na">keep_history</span> <span class="o">=</span> <span class="s">604800</span>
+</span></span><span class="line"><span class="cl"><span class="na">upload</span> <span class="o">=</span> <span class="s">True</span>
+</span></span><span class="line"><span class="cl"><span class="na">download</span> <span class="o">=</span> <span class="s">True</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="k">[main]</span>
+</span></span><span class="line"><span class="cl"><span class="na">version</span> <span class="o">=</span> <span class="s">16.0.0</span>
+</span></span></code></pre></div><p>Mit Strg + x könnt ihr die Änderungen speichern und Maestral das erste Mal starten:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">maestral start
+</span></span></code></pre></div><p>Ob der Client nun synchronisiert, könnt ihr mit folgendem Befehl checken:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">maestral status
+</span></span></code></pre></div>]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Ciao Kirby CMS</title>
+      <link>https://maik.io/notes/2019-02-22-ciao-kirby-cms/</link>
+      <pubDate>Fri, 22 Feb 2019 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2019-02-22-ciao-kirby-cms/</guid>
+      <description>&lt;p&gt;Nachdem sich &lt;a href=&#34;https://twitter.com/bastianallgeier?lang=de&#34; target=&#34;_blank&#34; &gt;Bastian Allgeier&lt;/a&gt; entschieden hat, dass &lt;a href=&#34;https://getkirby.com&#34; target=&#34;_blank&#34; &gt;Kirby CMS&lt;/a&gt; nicht mehr für private kleine Blogs &lt;a href=&#34;https://twitter.com/getkirby/status/1085626654511239173&#34; target=&#34;_blank&#34; &gt;gedacht ist&lt;/a&gt;, habe ich nach Alternativen gesucht.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Yes. We know that Kirby might no longer work for personal small sites, but the license model didn’t work for us at all as a small team that tries to be sustainable. I’m sorry. – @getkirby &lt;a href=&#34;https://twitter.com/getkirby/status/1085626654511239173&#34; target=&#34;_blank&#34; &gt;16. Jan. 2019&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Denn langfristig wird es für Kirby 2 keinen Support mehr geben, und das bedeutet potenzielle Sicherheitslücken.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Nachdem sich <a href="https://twitter.com/bastianallgeier?lang=de" target="_blank" >Bastian Allgeier</a> entschieden hat, dass <a href="https://getkirby.com" target="_blank" >Kirby CMS</a> nicht mehr für private kleine Blogs <a href="https://twitter.com/getkirby/status/1085626654511239173" target="_blank" >gedacht ist</a>, habe ich nach Alternativen gesucht.</p>
+<blockquote>
+<p>Yes. We know that Kirby might no longer work for personal small sites, but the license model didn’t work for us at all as a small team that tries to be sustainable. I’m sorry. – @getkirby <a href="https://twitter.com/getkirby/status/1085626654511239173" target="_blank" >16. Jan. 2019</a></p>
+</blockquote>
+<p>Denn langfristig wird es für Kirby 2 keinen Support mehr geben, und das bedeutet potenzielle Sicherheitslücken.</p>
+<blockquote>
+<p>We will provide security releases for v2 at least until 31. December 2019. If you need extended support for your projects afterward please get in contact. <a href="mailto:support@getkirby.com" >support@getkirby.com</a> – <a href="https://forum.getkirby.com/t/kirby-3-is-here-faqs-and-more/12309" target="_blank" >Bastian Allgeier</a></p>
+</blockquote>
+<p>Es gibt inzwischen viele <a href="https://de.wikipedia.org/wiki/Flat-File-Content-Management-System" target="_blank" >Flat-File CMS</a>, die wie Kirby auf Markdown setzen. Ich habe mich schlussendlich für <a href="https://getgrav.org" target="_blank" >Grav</a> entschieden. Ich habe zwar auch kurz damit geliebäugelt, wieder zurück zu WordPress zu gehen, aber das erschien mir unklug und wie <a href="https://www.cyon.ch/blog/5-Gruende-warum-ein-Flat-File-CMS-die-bessere-Wahl-ist" target="_blank" >ein Schritt zurück</a>.</p>
+<p>Um die alten Beiträge kompatibel zu Grav zu machen, musste ich nur alle <code>.txt</code>-Files in <code>.md</code> umbenennen und die Formatierung im <em>Header</em> etwas umschreiben.</p>
+<p>Kirby verwendet eine Formatierung, die etwa so aussieht:</p>
+<pre tabindex="0"><code>----
+Title: Ich bin eine Überschrift
+----
+Date: 2019-01-01
+----
+Meta: Hier können Metainformationen stehen
+----
+Text: Text des Blogposts
+</code></pre><p>Grav setzt auf die gleiche Formatierung wie zum Beispiel <a href="https://jekyllrb.com" target="_blank" >Jekyll</a>, also wie folgt:</p>
+<pre tabindex="0"><code>---
+Title: Ich bin eine Überschrift
+Date: 01-01-2019
+Meta: Hier können Metainformationen stehen
+---
+</code></pre><p>Meine erste Überlegung ging hin zu einem Bash- oder Pythonscript. Kurz damit beschäftigt fiel mir auf, dass man das mit Suchen und Ersetzen auch über GUI-Tools lösen kann. Skripte sind nicht immer der beste Workflow, denn wenn ein Skript einmal läuft, verliert man auch schnell den Überblick, was es gerade tut beziehungsweise getan hat.</p>
+<p>Ich habe die Änderung unter macOS mit der App <em>MassReplaceIt</em> von <a href="http://www.hexmonkeysoftware.com" target="_blank" >HexMonkey Software</a> gemacht. Es handelt sich um Freeware, die es gefühlt schon 100 Jahre für den Mac gibt. Sie wird noch gepflegt und funktioniert unter <em>Mojave</em> ausgezeichnet.</p>
+<p>Als Erstes habe ich mir ein Backup angelegt und eine zweite Kopie zum Testen offline auf meinen Mac gezogen. Dann das Verzeichnis der Testumgebung in MassReplaceIt auswählen und schon geht&rsquo;s ans Eingemachte.</p>
+<p>Die unnötigen Bindestriche bekommt man ziemlich einfach weg, aber wie sieht es mit dem Datum aus? Das ist mit <a href="https://de.wikipedia.org/wiki/Regul%C3%A4rer_Ausdruck" target="_blank" >Regulären Ausdrücken</a> auch nicht schwer. Damit habe ich schon mal gearbeitet. Wer damit noch nie in Kontakt kam, lernt das auch innerhalb eines Nachmittags. Über Onlinetools kann man das auch erst mal üben bzw. testen. Ich habe auf <a href="https://regexr.com" target="_blank" >regexr.com</a> getestet und als ich auch das Datum umschreiben konnte, auch das in der Testumgebung geändert.</p>
+<p><img loading="lazy" src="https://file.maik.io/2021/2021-12-bild-von-massreplaceit-und-regulaereren-ausdruecken.png#center" alt="Ein Programm die eine Suche mit regulären Ausdrücken zeigt"  />
+</p>
+<p>Neben unschönen Dummheiten habe ich noch ein paar Änderungen im Sinne des Datenschutzes mitgeändert. Zum Beispiel binde ich nun keine YouTube-Videos direkt ein, sondern verlinke diese nur noch.</p>
+<p>Nachdem der Content umgewandelt war, musste ich mir ein neues Aussehen für das Blog holen. Ich habe mich für <a href="https://github.com/getgrav/grav-theme-cacti" target="_blank" >Cacti</a> entschieden und schon mal kleinere Änderungen vorgenommen. Nachdem ich das CMS, das Template und den Content hatte, stand der Wechsel von Uberspace 6 auf <a href="https://uberspace.de/whatisu7" target="_blank" >Uberspace 7</a> an. Das hat sich leider sehr gezogen, aber ist nun auch geschafft und das Blog wieder modern unterwegs.</p>
+<p>Welches CMS nutzt du? Schreib mir gerne auf Twitter.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Dropbox auf Uberspace deinstallieren</title>
+      <link>https://maik.io/notes/2018-10-25-dropbox-auf-uberspace-deinstallieren/</link>
+      <pubDate>Thu, 25 Oct 2018 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-10-25-dropbox-auf-uberspace-deinstallieren/</guid>
+      <description>&lt;p&gt;Nachdem Dropbox auf dem Uberspace &lt;a href=&#34;https://www.golem.de/news/cloud-dropbox-faehrt-linux-support-zurueck-1808-136009.html&#34; target=&#34;_blank&#34; &gt;nicht mehr läuft&lt;/a&gt; und ich meinen &lt;a href=&#34;__GHOST_URL__/blog/mobiles-blogging-mit-kirby-coda-und-kurzbefehle-fuer-ios&#34; &gt;Blogging-Workflow geändert&lt;/a&gt; habe, will ich Dropbox löschen und alle &lt;code&gt;.dropbox.attr&lt;/code&gt;-Dateien löschen. Das sind Metadateien, die Dropbox in jedem Ordner anlegt.&lt;/p&gt;
+&lt;p&gt;Als Erstes löschen wir Dropbox. Dazu loggen wir uns per &lt;code&gt;SSH&lt;/code&gt; auf dem Uberspace ein.&lt;/p&gt;
+&lt;p&gt;Dann wechseln wir ins &lt;code&gt;Home&lt;/code&gt;-Verzeichnis.&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-shell&#34; data-lang=&#34;shell&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;nb&#34;&gt;cd&lt;/span&gt; ~
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Mit folgendem Befehl löschen wir die Dateien, die nach der Installation angelegt wurden.&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-shell&#34; data-lang=&#34;shell&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;rm -rv Dropbox .dropbox .dropbox-dist
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;rm ~/service/dropboxd
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;svc -dx . log
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;rm -rf ~/etc/run-dropboxd
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Mein Blog lag in der Dropbox, das heißt, ich muss in den öffentlichen Bereich wechseln und auch hier unnötige Dateien löschen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Nachdem Dropbox auf dem Uberspace <a href="https://www.golem.de/news/cloud-dropbox-faehrt-linux-support-zurueck-1808-136009.html" target="_blank" >nicht mehr läuft</a> und ich meinen <a href="__GHOST_URL__/blog/mobiles-blogging-mit-kirby-coda-und-kurzbefehle-fuer-ios" >Blogging-Workflow geändert</a> habe, will ich Dropbox löschen und alle <code>.dropbox.attr</code>-Dateien löschen. Das sind Metadateien, die Dropbox in jedem Ordner anlegt.</p>
+<p>Als Erstes löschen wir Dropbox. Dazu loggen wir uns per <code>SSH</code> auf dem Uberspace ein.</p>
+<p>Dann wechseln wir ins <code>Home</code>-Verzeichnis.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-shell" data-lang="shell"><span class="line"><span class="cl"><span class="nb">cd</span> ~
+</span></span></code></pre></div><p>Mit folgendem Befehl löschen wir die Dateien, die nach der Installation angelegt wurden.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-shell" data-lang="shell"><span class="line"><span class="cl">rm -rv Dropbox .dropbox .dropbox-dist
+</span></span><span class="line"><span class="cl">rm ~/service/dropboxd
+</span></span><span class="line"><span class="cl">svc -dx . log
+</span></span><span class="line"><span class="cl">rm -rf ~/etc/run-dropboxd
+</span></span></code></pre></div><p>Mein Blog lag in der Dropbox, das heißt, ich muss in den öffentlichen Bereich wechseln und auch hier unnötige Dateien löschen.</p>
+<p>In den meisten Fällen ist das mit folgendem Befehl geschehen.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-shell" data-lang="shell"><span class="line"><span class="cl"><span class="nb">cd</span> ~/html
+</span></span></code></pre></div><p>Nun suchen wir nach den <code>.dropbox.attr</code>-Dateien und löschen sie im selben Zug.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-shell" data-lang="shell"><span class="line"><span class="cl">find . -name <span class="s2">&#34;.dropbox.attr&#34;</span> -exec rm -rf <span class="o">{}</span> <span class="se">\;</span>
+</span></span></code></pre></div><p>Das war es auch schon.</p>
+<p>Quelle:</p>
+<ul>
+<li><a href="https://wiki.uberspace.de/system:daemontools" target="_blank" >Uberspace Wiki</a></li>
+<li><a href="https://www.cyberciti.biz/faq/linux-unix-how-to-find-and-remove-files/" target="_blank" >nixCraft</a></li>
+</ul>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>DNS Eintrag bei gandi.net</title>
+      <link>https://maik.io/notes/2018-01-13-dns-eintrag-bei-gandi-net/</link>
+      <pubDate>Sat, 13 Jan 2018 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-01-13-dns-eintrag-bei-gandi-net/</guid>
+      <description>&lt;p&gt;Ich habe meine Domain schon seit einiger Zeit bei &lt;a href=&#34;https://www.gandi.net/&#34; target=&#34;_blank&#34; &gt;Gandi&lt;/a&gt; und kann mir nicht merken, wie ich einen DNS-Eintrag für &lt;a href=&#34;https://uberspace.de&#34; target=&#34;_blank&#34; &gt;Uberspace&lt;/a&gt; erstelle.&lt;/p&gt;
+&lt;p&gt;Daher hier eine kleine Anleitung, die eventuell auch für andere interessant sein könnte.&lt;/p&gt;
+&lt;p&gt;Im ersten Schritt legen wir die Domain im Uberspace mit folgendem Befehl an:&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;uberspace-add-domain -d domain.tld -w
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Soll eine Subdomain angelegt werden, muss der Befehl wie folgt aussehen:&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;uberspace-add-domain -d sub.domain.tld -w
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Wenn der Befehl mit Enter bestätigt wurde, erhalten wir folgende Meldung:&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Ich habe meine Domain schon seit einiger Zeit bei <a href="https://www.gandi.net/" target="_blank" >Gandi</a> und kann mir nicht merken, wie ich einen DNS-Eintrag für <a href="https://uberspace.de" target="_blank" >Uberspace</a> erstelle.</p>
+<p>Daher hier eine kleine Anleitung, die eventuell auch für andere interessant sein könnte.</p>
+<p>Im ersten Schritt legen wir die Domain im Uberspace mit folgendem Befehl an:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">uberspace-add-domain -d domain.tld -w
+</span></span></code></pre></div><p>Soll eine Subdomain angelegt werden, muss der Befehl wie folgt aussehen:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">uberspace-add-domain -d sub.domain.tld -w
+</span></span></code></pre></div><p>Wenn der Befehl mit Enter bestätigt wurde, erhalten wir folgende Meldung:</p>
+<pre tabindex="0"><code>The webserver&#39;s configuration is adapted; it will get active within at most 5 minutes. Now you can use the following records for your dns: A -&gt; 12.34.56.78 AAAA -&gt; 2002:0:0:0:0:0:c22:384e
+</code></pre><p>Nun editiert ihr den DNS-Eintrag auf <a href="https://www.gandi.net/" target="_blank" >gandi.net</a>. Das Tool zum Ändern findet man wie folgt:</p>
+<p><code>Domains &gt; domain.tld &gt; DNS Records &gt; Add</code></p>
+<figure>
+
+    <img loading="lazy" src="__GHOST_URL__/content/images/wordpress/2021/12/screenshotgandi-ea009d35.jpg"
+         alt="DNS Eintrag bei gandi.net"/> 
+</figure>
+
+<p>Jetzt auf Add klicken und A für IPv4 wählen. Bei Name muss ein <em>@</em> eingegeben werden, wenn die Domain ohne Subdomain eingetragen werden soll. Wenn eine Subdomain hinterlegt werden soll, dann muss hier nur die Second-Level-Domain rein. Also bei der Subdomain <em><a href="https://www.domain.tld" target="_blank" >www.domain.tld</a></em> nur das <em>www</em>.</p>
+<p>Bei IPv4 Address muss die im Terminal angegebene IP-Adresse rein. In diesem Beispiel also <em>12.34.56.78</em>.</p>
+<p>Jetzt noch den Button Create klicken und fünf bis fünfzehn Minuten warten, und die Domain sollte auf dein Uberspace zeigen.</p>
+<p>Das Ganze wiederholen wir dann mit AAAA für eine IPv6-Umleitung.</p>
+<p>Mehr zum Thema Domains findet man im <a href="https://wiki.uberspace.de/domain:verwalten" target="_blank" >Wiki von Uberspace</a>.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Day One automatisch befüllen ohne Mac, dank Uberspace</title>
+      <link>https://maik.io/notes/2013-05-26-day-one-automatisch-befullen-ohne-mac-dank-uberspace/</link>
+      <pubDate>Sun, 26 May 2013 20:53:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2013-05-26-day-one-automatisch-befullen-ohne-mac-dank-uberspace/</guid>
+      <description>&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;http://file.maik.io/2013/2013-bild.jpg&#34; alt=&#34;&#34;  /&gt;
+&lt;/p&gt;
+&lt;p&gt;Tagebuch schreiben klingt für euch altmodisch? Dann schaut euch mal die App Day One an, mit der kann man unterwegs auf dem iPhone, iPad oder auf einem heimischen Mac jeden Tag ein paar kurze Tageshighlights notieren.&lt;/p&gt;
+&lt;p&gt;Für Schreibfaule gibt es auch die Script-Erweiterung &lt;a href=&#34;http://brettterpstra.com/projects/slogger/&#34; target=&#34;_blank&#34; &gt;Slogger&lt;/a&gt;, welches eure Aktivitäten auf Twitter, App.net, Foursquare &amp;amp; Co. sammelt und in Day One notiert.&lt;/p&gt;
+&lt;p&gt;Dank dieser Weise erhält man ein Archiv seiner Netzaktivitäten, das man zu einem späteren Zeitpunkt durchsuchen kann oder einfach nur stöbern, was man vor geraumer Zeit so getrieben hat.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><img loading="lazy" src="http://file.maik.io/2013/2013-bild.jpg" alt=""  />
+</p>
+<p>Tagebuch schreiben klingt für euch altmodisch? Dann schaut euch mal die App Day One an, mit der kann man unterwegs auf dem iPhone, iPad oder auf einem heimischen Mac jeden Tag ein paar kurze Tageshighlights notieren.</p>
+<p>Für Schreibfaule gibt es auch die Script-Erweiterung <a href="http://brettterpstra.com/projects/slogger/" target="_blank" >Slogger</a>, welches eure Aktivitäten auf Twitter, App.net, Foursquare &amp; Co. sammelt und in Day One notiert.</p>
+<p>Dank dieser Weise erhält man ein Archiv seiner Netzaktivitäten, das man zu einem späteren Zeitpunkt durchsuchen kann oder einfach nur stöbern, was man vor geraumer Zeit so getrieben hat.</p>
+<p>Um das Ganze zu automatisieren, haben die meisten das Script im Hintergrund auf ihrem Mac laufen.
+Für mich ist dies unpraktikabel, weil ich mehrere Macs habe und nicht jeden Tag einer läuft.
+Da Slogger in <a href="http://www.ruby-lang.org/de/" target="_blank" >Ruby</a> geschrieben ist und eigentlich nichts anderes macht, als den Feed sozialer Netzwerke abzuschnorcheln, kann es auch prima auf anderen Unix-Systemen laufen.</p>
+<p>Ich habe mir also mal die Mühe gemacht und habe Slogger auf meinem Uberspace-Webserver zum Laufen gebracht und lasse es nun einmal täglich automatisch durchlaufen.</p>
+<p>Wie ich das gemacht habe, möchte ich euch nun beschreiben, damit Interessierte dies nachbauen können.</p>
+<h2 id="voraussetzung">Voraussetzung</h2>
+<ul>
+<li>Day One App (auf <a href="https://itunes.apple.com/de/app/day-one-journal-diary/id421706526?mt=8" target="_blank" >iPad</a>, <a href="https://itunes.apple.com/de/app/day-one-journal-diary/id421706526?mt=8" target="_blank" >iPhone</a> oder <a href="https://itunes.apple.com/de/app/day-one/id422304217?mt=12" target="_blank" >Mac</a>*)</li>
+<li>Dropbox-Account (kostenfreien <a href="http://db.tt/8vjSrmu" target="_blank" >Account anlegen</a>)</li>
+<li><a href="https://github.com/ttscoff/Slogger" target="_blank" >Slogger</a> Script</li>
+<li>Uberspace-Account</li>
+<li>etwas Geduld</li>
+</ul>
+<h2 id="vorgehensweise">Vorgehensweise</h2>
+<ol>
+<li>Dropbox installieren</li>
+<li>Selektive Synchronisation einrichten</li>
+<li>Ruby 1.9 aktivieren und Gems installieren</li>
+<li>Slogger einrichten</li>
+</ol>
+<p>Bevor ihr loslegen könnt, müsst ihr Day One schon einmal gestartet haben und unter Einstellungen eure Dropbox als Sync-Methode hinterlegen.</p>
+<p><img loading="lazy" src="http://file.maik.io/2013/2013-day-one-automatisch-befuellen-ohne-mac-dank-uberspace-slogger-ruby-server-253x150.png" alt=""  />
+</p>
+<h3 id="dropbox-installieren">Dropbox installieren</h3>
+<p>Als Erstes loggt ihr euch über das Terminal auf eurem Uberspace-Konto ein und wechselt ins Hauptverzeichnis, das könnt ihr mit folgendem Befehl tun.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

@@ -1,0 +1,472 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>streaming on maik.io</title>
+    <link>https://maik.io/tags/streaming/</link>
+    <description>Recent content in streaming on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Sun, 01 Nov 2026 09:13:26 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/streaming/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>5,5 Cent pro Gigabyte</title>
+      <link>https://maik.io/notes/2026-11-01-5-5-cent-pro-gigabyte/</link>
+      <pubDate>Sun, 01 Nov 2026 09:13:26 +0100</pubDate>
+      <guid>https://maik.io/notes/2026-11-01-5-5-cent-pro-gigabyte/</guid>
+      <description>&lt;p&gt;Niklas Engelking schreibt in »&lt;a href=&#34;https://www.heise.de/news/Frankreich-plant-Internetsteuer-5-5-Cent-pro-Gigabyte-11507164.html?seite=all&#34; title=&#34;Frankreich plant Internetsteuer: 5,5 Cent pro Gigabyte&#34; target=&#34;_blank&#34; &gt;Frankreich plant Internetsteuer: 5,5 Cent pro Gigabyte&lt;/a&gt;« für heise.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Unternehmen, die auf ihren Servern Inhalte anbieten, die Nutzer über das französische Web abrufen können, sollen künftig dafür zahlen. Und zwar 5,5 Cent pro Gigabyte, das an französische Endnutzer fließt.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Zur Einordnung, die Kosten bei der Transit-Abrechnung belaufen sich je nach Auslastung und Region im Durchschnitt auf etwa 0,1 bis 0,5 Cent pro GB.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Niklas Engelking schreibt in »<a href="https://www.heise.de/news/Frankreich-plant-Internetsteuer-5-5-Cent-pro-Gigabyte-11507164.html?seite=all" title="Frankreich plant Internetsteuer: 5,5 Cent pro Gigabyte" target="_blank" >Frankreich plant Internetsteuer: 5,5 Cent pro Gigabyte</a>« für heise.de</p>
+<blockquote>
+<p>Unternehmen, die auf ihren Servern Inhalte anbieten, die Nutzer über das französische Web abrufen können, sollen künftig dafür zahlen. Und zwar 5,5 Cent pro Gigabyte, das an französische Endnutzer fließt.</p>
+</blockquote>
+<p>Zur Einordnung, die Kosten bei der Transit-Abrechnung belaufen sich je nach Auslastung und Region im Durchschnitt auf etwa 0,1 bis 0,5 Cent pro GB.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>My Tech Origin</title>
+      <link>https://maik.io/notes/2026-08-15-my-tech-origin/</link>
+      <pubDate>Sat, 15 Aug 2026 11:25:24 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-08-15-my-tech-origin/</guid>
+      <description>&lt;p&gt;Das Webtool »&lt;a href=&#34;https://fingolas.eu/MyTech/&#34; title=&#34;My Tech Origin&#34; target=&#34;_blank&#34; &gt;My Tech Origin&lt;/a&gt;« visualisiert die persönliche Abhängigkeit von ausländischen IT-Infrastrukturen.&lt;/p&gt;
+&lt;p&gt;Obwohl ich viel Open-Source-Software nutze und viele Dienste selbst hoste, bleibt eine gewisse Abhängigkeit bestehen.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;This is where my tech comes from:&lt;/p&gt;
+&lt;p&gt;OS PC/Laptop: 🇺🇸 🇺🇸 🌍&lt;/p&gt;
+&lt;p&gt;OS Smartphone: 🇺🇸&lt;/p&gt;
+&lt;p&gt;Browser: 🇺🇸 🇺🇸 🇺🇸
+Messaging: 🇺🇸 🇺🇸&lt;/p&gt;
+&lt;p&gt;E-Mail: 🇺🇸&lt;/p&gt;
+&lt;p&gt;Search: 🇺🇸 🇺🇸&lt;/p&gt;
+&lt;p&gt;Microblogging: 🇺🇸 🇩🇪&lt;/p&gt;
+&lt;p&gt;Office Software: 🇩🇪 🇺🇸&lt;/p&gt;
+&lt;p&gt;Cloud: 🇺🇸 🇺🇸 🇩🇪&lt;/p&gt;
+&lt;p&gt;Payment Service: 🇺🇸 🇺🇸&lt;/p&gt;
+&lt;p&gt;Streaming: 🇩🇪 🇸🇪 🇺🇸&lt;/p&gt;
+&lt;p&gt;AI: 🇺🇸 🇺🇸&lt;/p&gt;
+&lt;p&gt;Percentage of 🇺🇸: 77%&lt;/p&gt;
+&lt;p&gt;Created @ fingolas.eu/MyTech&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Das Webtool »<a href="https://fingolas.eu/MyTech/" title="My Tech Origin" target="_blank" >My Tech Origin</a>« visualisiert die persönliche Abhängigkeit von ausländischen IT-Infrastrukturen.</p>
+<p>Obwohl ich viel Open-Source-Software nutze und viele Dienste selbst hoste, bleibt eine gewisse Abhängigkeit bestehen.</p>
+<blockquote>
+<p>This is where my tech comes from:</p>
+<p>OS PC/Laptop: 🇺🇸 🇺🇸 🌍</p>
+<p>OS Smartphone: 🇺🇸</p>
+<p>Browser: 🇺🇸 🇺🇸 🇺🇸
+Messaging: 🇺🇸 🇺🇸</p>
+<p>E-Mail: 🇺🇸</p>
+<p>Search: 🇺🇸 🇺🇸</p>
+<p>Microblogging: 🇺🇸 🇩🇪</p>
+<p>Office Software: 🇩🇪 🇺🇸</p>
+<p>Cloud: 🇺🇸 🇺🇸 🇩🇪</p>
+<p>Payment Service: 🇺🇸 🇺🇸</p>
+<p>Streaming: 🇩🇪 🇸🇪 🇺🇸</p>
+<p>AI: 🇺🇸 🇺🇸</p>
+<p>Percentage of 🇺🇸: 77%</p>
+<p>Created @ fingolas.eu/MyTech</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Playlists mit KI-Songs</title>
+      <link>https://maik.io/notes/2026-01-11-playlists-mit-ki-songs/</link>
+      <pubDate>Sun, 11 Jan 2026 23:36:49 +0100</pubDate>
+      <guid>https://maik.io/notes/2026-01-11-playlists-mit-ki-songs/</guid>
+      <description>&lt;p&gt;In diesem Jahr habe ich mir vorgenommen, Musik wieder bewusst zu hören und Alben am Stück zu genießen, statt lieblos generierte Playlists mit KI-Songs laufen zu lassen. Gleichzeitig entsteht bei mir der Eindruck, dass die nachfolgende Generation diesen Zugang zur Musik weitgehend &lt;a href=&#34;https://www.golem.de/news/musikindustrie-generation-z-hoert-drei-stunden-ki-musik-pro-woche-2601-204041.html&#34; title=&#34;Musikindustrie: Generation Z hört drei Stunden KI-Musik pro Woche - Golem.de: IT-News für Profis&#34; target=&#34;_blank&#34; &gt;verloren hat&lt;/a&gt;.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>In diesem Jahr habe ich mir vorgenommen, Musik wieder bewusst zu hören und Alben am Stück zu genießen, statt lieblos generierte Playlists mit KI-Songs laufen zu lassen. Gleichzeitig entsteht bei mir der Eindruck, dass die nachfolgende Generation diesen Zugang zur Musik weitgehend <a href="https://www.golem.de/news/musikindustrie-generation-z-hoert-drei-stunden-ki-musik-pro-woche-2601-204041.html" title="Musikindustrie: Generation Z hört drei Stunden KI-Musik pro Woche - Golem.de: IT-News für Profis" target="_blank" >verloren hat</a>.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Spotube</title>
+      <link>https://maik.io/notes/2024-07-13-spotube/</link>
+      <pubDate>Sat, 13 Jul 2024 21:11:44 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-07-13-spotube/</guid>
+      <description>&lt;p&gt;&lt;a href=&#34;https://github.com/KRTirtho/spotube&#34; title=&#34;KRTirtho/spotube: 🎧 Open source Spotify client that doesn&amp;#39;t require Premium nor uses Electron! Available for both desktop &amp;amp; mobile! vom &#34; target=&#34;_blank&#34; &gt;Spotube&lt;/a&gt; ist ein Open-Source-Spotify-Client, der plattformübergreifend funktioniert, ohne dass eine Premium-Abonnement oder die Abhängigkeit von Electron erforderlich ist. Entwickelt von Kingkor Roy Tirtho und seinem Team, nutzt Spotube die öffentliche API von Spotify sowie YouTube, Piped.video oder JioSaavn als Audioquellen. So können Nutzer ihre Lieblingssongs sowohl auf Desktop-Computern als auch auf mobilen Geräten genießen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><a href="https://github.com/KRTirtho/spotube" title="KRTirtho/spotube: 🎧 Open source Spotify client that doesn&#39;t require Premium nor uses Electron! Available for both desktop &amp; mobile! vom " target="_blank" >Spotube</a> ist ein Open-Source-Spotify-Client, der plattformübergreifend funktioniert, ohne dass eine Premium-Abonnement oder die Abhängigkeit von Electron erforderlich ist. Entwickelt von Kingkor Roy Tirtho und seinem Team, nutzt Spotube die öffentliche API von Spotify sowie YouTube, Piped.video oder JioSaavn als Audioquellen. So können Nutzer ihre Lieblingssongs sowohl auf Desktop-Computern als auch auf mobilen Geräten genießen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Eng vernetzten Ökosystemen</title>
+      <link>https://maik.io/notes/2024-05-06-eng-vernetzten-oekosystemen/</link>
+      <pubDate>Mon, 06 May 2024 09:01:03 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-05-06-eng-vernetzten-oekosystemen/</guid>
+      <description>&lt;p&gt;Eckart Gaddum schreibt in »&lt;a href=&#34;https://www.zdf.de/nachrichten/panorama/zdf-ard-mediathek-streaming-100.html&#34; target=&#34;_blank&#34; &gt;ARD und ZDF starten Projekt &amp;ldquo;Streaming OS&amp;rdquo;&lt;/a&gt;« für zdf.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Für Experten wie den Wiener Wirtschaftswissenschaftler Leonhard Dobusch liegt die digitale Zukunft &amp;ldquo;nicht in großen monolithischen Ansätzen, sondern in dezentralen, aber eng vernetzten Ökosystemen.&amp;rdquo; Diese Richtung schlagen ARD und ZDF jetzt ein.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Eckart Gaddum schreibt in »<a href="https://www.zdf.de/nachrichten/panorama/zdf-ard-mediathek-streaming-100.html" target="_blank" >ARD und ZDF starten Projekt &ldquo;Streaming OS&rdquo;</a>« für zdf.de</p>
+<blockquote>
+<p>Für Experten wie den Wiener Wirtschaftswissenschaftler Leonhard Dobusch liegt die digitale Zukunft &ldquo;nicht in großen monolithischen Ansätzen, sondern in dezentralen, aber eng vernetzten Ökosystemen.&rdquo; Diese Richtung schlagen ARD und ZDF jetzt ein.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>CSS Brighter</title>
+      <link>https://maik.io/notes/2020-08-06-css-brighter/</link>
+      <pubDate>Thu, 06 Aug 2020 03:05:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2020-08-06-css-brighter/</guid>
+      <description>&lt;p&gt;&lt;a href=&#34;https://twitter.com/missmatsuko/status/1264033342317449216&#34; target=&#34;_blank&#34; &gt;Wie Matsuko&lt;/a&gt;, finde ich Videos manchmal ebenfalls zu dunkel, wenn ich abends Netflix oder YouTube schaue. In der Regel stelle ich dann den Bildschirm heller, ich würde aber lieber nur das Video heller stellen. Mit dem folgenden Codeschnipsel kann man genau das tun.&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-css&#34; data-lang=&#34;css&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;c&#34;&gt;/* Brighter Netflix and YouTube videos */&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;nt&#34;&gt;video&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;[&lt;/span&gt;&lt;span class=&#34;nt&#34;&gt;src&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;^=&lt;/span&gt;&lt;span class=&#34;s2&#34;&gt;&amp;#34;blob:https://www.netflix.com/&amp;#34;&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;],&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;nt&#34;&gt;video&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;[&lt;/span&gt;&lt;span class=&#34;nt&#34;&gt;src&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;^=&lt;/span&gt;&lt;span class=&#34;s2&#34;&gt;&amp;#34;blob:https://www.youtube.com/&amp;#34;&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;]&lt;/span&gt; &lt;span class=&#34;p&#34;&gt;{&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;  &lt;span class=&#34;k&#34;&gt;filter&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;:&lt;/span&gt; &lt;span class=&#34;nb&#34;&gt;brightness&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;(&lt;/span&gt;&lt;span class=&#34;mf&#34;&gt;1.4&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;);&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;p&#34;&gt;}&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><a href="https://twitter.com/missmatsuko/status/1264033342317449216" target="_blank" >Wie Matsuko</a>, finde ich Videos manchmal ebenfalls zu dunkel, wenn ich abends Netflix oder YouTube schaue. In der Regel stelle ich dann den Bildschirm heller, ich würde aber lieber nur das Video heller stellen. Mit dem folgenden Codeschnipsel kann man genau das tun.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-css" data-lang="css"><span class="line"><span class="cl"><span class="c">/* Brighter Netflix and YouTube videos */</span>
+</span></span><span class="line"><span class="cl"><span class="nt">video</span><span class="o">[</span><span class="nt">src</span><span class="o">^=</span><span class="s2">&#34;blob:https://www.netflix.com/&#34;</span><span class="o">],</span>
+</span></span><span class="line"><span class="cl"><span class="nt">video</span><span class="o">[</span><span class="nt">src</span><span class="o">^=</span><span class="s2">&#34;blob:https://www.youtube.com/&#34;</span><span class="o">]</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">  <span class="k">filter</span><span class="p">:</span> <span class="nb">brightness</span><span class="p">(</span><span class="mf">1.4</span><span class="p">);</span>
+</span></span><span class="line"><span class="cl"><span class="p">}</span>
+</span></span></code></pre></div>]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Trafficpriorisierung</title>
+      <link>https://maik.io/notes/2020-03-21-trafficpriorisierung/</link>
+      <pubDate>Sat, 21 Mar 2020 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2020-03-21-trafficpriorisierung/</guid>
+      <description>&lt;p&gt;Fefe &lt;a href=&#34;http://blog.fefe.de/?ts=a08a4c6e&#34; target=&#34;_blank&#34; &gt;erklärt&lt;/a&gt; in seinem Blog ganz gut, warum das Ändern der Bitrate bei den Streaminganbietern eigentlich totaler Quatsch ist.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Trafficpriorisierung funktioniert in der Praxis gerne so, dass lange Bulk-Verbindungen (Downloads, Backups) die kleinste Priorität kriegen, dann Streaming-Dienste, dann Videokonferenzen und Fernwartung, dann DNS und interaktive Dienste wie SSH und die höchste Priorität haben ACKs. – Fefes (Felix von Leitner) am &lt;a href=&#34;http://blog.fefe.de/?ts=a08a4c6e&#34; target=&#34;_blank&#34; &gt;20. März 2020&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Fefe <a href="http://blog.fefe.de/?ts=a08a4c6e" target="_blank" >erklärt</a> in seinem Blog ganz gut, warum das Ändern der Bitrate bei den Streaminganbietern eigentlich totaler Quatsch ist.</p>
+<blockquote>
+<p>Trafficpriorisierung funktioniert in der Praxis gerne so, dass lange Bulk-Verbindungen (Downloads, Backups) die kleinste Priorität kriegen, dann Streaming-Dienste, dann Videokonferenzen und Fernwartung, dann DNS und interaktive Dienste wie SSH und die höchste Priorität haben ACKs. – Fefes (Felix von Leitner) am <a href="http://blog.fefe.de/?ts=a08a4c6e" target="_blank" >20. März 2020</a></p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>10 Milliaraden</title>
+      <link>https://maik.io/notes/2019-10-10-10-milliaraden/</link>
+      <pubDate>Thu, 10 Oct 2019 08:10:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2019-10-10-10-milliaraden/</guid>
+      <description>&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;https://i.ibb.co/BcQSVgL/cover.jpg&#34; alt=&#34;Bild eines iPhones auf dem Spotify mit der zugehörigen App läuft.&#34;  /&gt;
+&lt;/p&gt;
+&lt;p&gt;Irgendwann habe ich irgendwo mal den Tipp aufgeschnappt, mir das Hörbuch 10 Milliarden von Stephen Emmott auf Spotify anzuhören.&lt;/p&gt;
+&lt;p&gt;In weniger als 120 Minuten bekommt man das Problem der zunehmenden Weltbevölkerung und deren zunehmender Konsum zulasten der Umwelt präsentiert. Der Autor Stephen Emmott liefert keine Antworten. Er schafft es eher, dass man sein Konsumverhalten überdenkt.&lt;/p&gt;
+&lt;p&gt;Investiert die Zeit in das Buch, es lohnt sich.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><img loading="lazy" src="https://i.ibb.co/BcQSVgL/cover.jpg" alt="Bild eines iPhones auf dem Spotify mit der zugehörigen App läuft."  />
+</p>
+<p>Irgendwann habe ich irgendwo mal den Tipp aufgeschnappt, mir das Hörbuch 10 Milliarden von Stephen Emmott auf Spotify anzuhören.</p>
+<p>In weniger als 120 Minuten bekommt man das Problem der zunehmenden Weltbevölkerung und deren zunehmender Konsum zulasten der Umwelt präsentiert. Der Autor Stephen Emmott liefert keine Antworten. Er schafft es eher, dass man sein Konsumverhalten überdenkt.</p>
+<p>Investiert die Zeit in das Buch, es lohnt sich.</p>
+<p><a href="https://open.spotify.com/album/3Hw5oKiyG7I5Aic1rWZYwh?si=pc1r51spQ9-RuaDKu8rGCA" target="_blank" >Zum Hörbuch auf Spotity →</a></p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>How to Sell Drugs Online (Fast)</title>
+      <link>https://maik.io/notes/2019-06-20-how-to-sell-drugs-online-fast/</link>
+      <pubDate>Thu, 20 Jun 2019 19:12:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2019-06-20-how-to-sell-drugs-online-fast/</guid>
+      <description>&lt;h3 id=&#34;how-to-sell-drugs-online-fast-trailer-german-deutsch-2019-netflix&#34;&gt;&lt;a href=&#34;https://www.youtube.com/watch?v=MNRNAJcE8C8&#34; title=&#34;Offizieller “How to Sell Drugs Online (Fast)” Trailer Deutsch German 2019&#34; target=&#34;_blank&#34; &gt;HOW TO SELL DRUGS ONLINE (FAST) Trailer German Deutsch (2019) Netflix&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Als ich &lt;a href=&#34;https://detektor.fm/kultur/shots-stefan-titze-ueber-how-to-sell-drugs-online-fast&#34; target=&#34;_blank&#34; &gt;auf Shots&lt;/a&gt; das Interview mit Stefan Titze – einem der Autoren – hörte, fühlte ich mich direkt angesprochen und wollte die Serie umgehend sehen. Natürlich kam ich nicht sofort dazu, es ist schließlich Sommer, die Zeit sollte man draußen nutzen. Aber dann habe ich doch Abend für Abend eine Folge sehen können. Ich wurde eine Woche ganz wunderbar unterhalten. Ich mag aber auch Bjarne Mädel und Olli Schulz.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<h3 id="how-to-sell-drugs-online-fast-trailer-german-deutsch-2019-netflix"><a href="https://www.youtube.com/watch?v=MNRNAJcE8C8" title="Offizieller “How to Sell Drugs Online (Fast)” Trailer Deutsch German 2019" target="_blank" >HOW TO SELL DRUGS ONLINE (FAST) Trailer German Deutsch (2019) Netflix</a></h3>
+<p>Als ich <a href="https://detektor.fm/kultur/shots-stefan-titze-ueber-how-to-sell-drugs-online-fast" target="_blank" >auf Shots</a> das Interview mit Stefan Titze – einem der Autoren – hörte, fühlte ich mich direkt angesprochen und wollte die Serie umgehend sehen. Natürlich kam ich nicht sofort dazu, es ist schließlich Sommer, die Zeit sollte man draußen nutzen. Aber dann habe ich doch Abend für Abend eine Folge sehen können. Ich wurde eine Woche ganz wunderbar unterhalten. Ich mag aber auch Bjarne Mädel und Olli Schulz.</p>
+<p>★★★★★ | <a href="https://www.netflix.com/title/80218448?s=i&amp;trkid=13747225" target="_blank" >zur Serie auf Netflix</a></p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Mehr bezahlen müssen</title>
+      <link>https://maik.io/notes/2019-02-06-mehr-bezahlen-mussen/</link>
+      <pubDate>Wed, 06 Feb 2019 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2019-02-06-mehr-bezahlen-mussen/</guid>
+      <description>&lt;p&gt;Stefan fasst in seinem Blogpost sehr gut zusammen, warum wir zukünftig mehr für Streaming zahlen müssen.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Was auch immer eintritt – wir werden für ein mit heute vergleichbares Angebot mehr bezahlen müssen. Daran führt wohl kein Weg dran vorbei. – Stefan Bubeck am &lt;a href=&#34;https://www.giga.de/unternehmen/netflix/news/filmauswahl-netflix-2019-boese-ueberraschung-marvel-star-wars/&#34; target=&#34;_blank&#34; &gt;6. Februar 2019&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Netflix hat auch schon zum zweiten Mal an der Preisschraube gedreht, und wenn man Stefan glauben schenken mag, wird auch Account-Sharing eingeschränkt. Keine Ahnung, ob wir wirklich so kommen wird, aber seine Aussagen ergeben irgendwie Sinn.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Stefan fasst in seinem Blogpost sehr gut zusammen, warum wir zukünftig mehr für Streaming zahlen müssen.</p>
+<blockquote>
+<p>Was auch immer eintritt – wir werden für ein mit heute vergleichbares Angebot mehr bezahlen müssen. Daran führt wohl kein Weg dran vorbei. – Stefan Bubeck am <a href="https://www.giga.de/unternehmen/netflix/news/filmauswahl-netflix-2019-boese-ueberraschung-marvel-star-wars/" target="_blank" >6. Februar 2019</a></p>
+</blockquote>
+<p>Netflix hat auch schon zum zweiten Mal an der Preisschraube gedreht, und wenn man Stefan glauben schenken mag, wird auch Account-Sharing eingeschränkt. Keine Ahnung, ob wir wirklich so kommen wird, aber seine Aussagen ergeben irgendwie Sinn.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Now an Apple Watch app</title>
+      <link>https://maik.io/notes/2018-11-02-now-an-apple-watch-app/</link>
+      <pubDate>Fri, 02 Nov 2018 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-11-02-now-an-apple-watch-app/</guid>
+      <description>&lt;blockquote&gt;
+&lt;p&gt;Just updated the TestFlight build, and there’s now an Apple Watch app. Right now it’s limited to controlling playback on the phone, however (no offline support). –  am &lt;a href=&#34;https://www.reddit.com/r/apple/comments/9tkawq/its_happening_spotify_is_testing_an_apple_watch/&#34; target=&#34;_blank&#34; &gt;03. November 2018&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Oh, das ist krass! Ich hoffe, die Steuerung ist nur der Anfang und die Offlinefunktionalität wird nachgereicht.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<blockquote>
+<p>Just updated the TestFlight build, and there’s now an Apple Watch app. Right now it’s limited to controlling playback on the phone, however (no offline support). –  am <a href="https://www.reddit.com/r/apple/comments/9tkawq/its_happening_spotify_is_testing_an_apple_watch/" target="_blank" >03. November 2018</a></p>
+</blockquote>
+<p>Oh, das ist krass! Ich hoffe, die Steuerung ist nur der Anfang und die Offlinefunktionalität wird nachgereicht.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Gewaltig gekürzt</title>
+      <link>https://maik.io/notes/2018-10-09-gewaltig-gekurzt/</link>
+      <pubDate>Tue, 09 Oct 2018 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-10-09-gewaltig-gekurzt/</guid>
+      <description>&lt;p&gt;&lt;em&gt;Hubert Léveillé Gauvin&lt;/em&gt; hat Musiksongs analysiert und herausgefunden, dass die Künstler schneller zum Punkt kommen. Schuld dafür ist seiner Ansicht nach Spotify beziehungsweise die Streamingdienste in Summe.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Den Liedern ist deutlich anzumerken, dass sie viel schneller beginnen. Es gibt praktisch keine Intros mehr. In den 1980er Jahren dauerte es im Durchschnitt 23 Sekunden, bis der Song wirklich begann. Heute sind wir bei fünf Sekunden angekommen. Man hat gewaltig gekürzt. – Hakan Tanriverdi am &lt;a href=&#34;https://www.sueddeutsche.de/digital/zehn-jahre-spotify-es-gibt-keine-intros-mehr-1.4155727&#34; target=&#34;_blank&#34; &gt;07. Oktober 2018&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><em>Hubert Léveillé Gauvin</em> hat Musiksongs analysiert und herausgefunden, dass die Künstler schneller zum Punkt kommen. Schuld dafür ist seiner Ansicht nach Spotify beziehungsweise die Streamingdienste in Summe.</p>
+<blockquote>
+<p>Den Liedern ist deutlich anzumerken, dass sie viel schneller beginnen. Es gibt praktisch keine Intros mehr. In den 1980er Jahren dauerte es im Durchschnitt 23 Sekunden, bis der Song wirklich begann. Heute sind wir bei fünf Sekunden angekommen. Man hat gewaltig gekürzt. – Hakan Tanriverdi am <a href="https://www.sueddeutsche.de/digital/zehn-jahre-spotify-es-gibt-keine-intros-mehr-1.4155727" target="_blank" >07. Oktober 2018</a></p>
+</blockquote>
+<p>Irgendwo habe ich das schon mal gelesen. Leider hier nicht verewigt, daher mit diesem Artikel nachgeholt.</p>
+<p>Bin gespannt, wann jemand <em>Netflix</em> mal durchanalysiert und was dabei herauskommt.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Die Ärzte on Spotify</title>
+      <link>https://maik.io/notes/2018-09-06-die-arzte-on-spotify/</link>
+      <pubDate>Thu, 06 Sep 2018 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-09-06-die-arzte-on-spotify/</guid>
+      <description>&lt;p&gt;Die Ärzte waren bisher nicht auf Spotify, vermutlich, weil sie das ausbeuterische Abrechnungsmodell nicht unterstützen wollten.&lt;/p&gt;
+&lt;p&gt;Farin hat sich in einem Interview der Westfälischen Nachrichten mal zu folgender Anekdote hinreißen lassen.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;Auf Spotify gibt es kein Racing Team, keine Ärzte. Warum?&lt;/strong&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;Farin:&lt;/strong&gt; Weil ich strikt dagegen bin. Wenn ich jemandem etwas schenken möchte, dann mache ich das persönlich.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;Ist das denn schenken?&lt;/strong&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;Farin:&lt;/strong&gt; Ja. Folgende Anekdote dazu. Die Leute von Spotify waren sich so sicher, dass diese komischen Krautbands, von denen sie noch nie etwas gehört haben, auch mitmachen würden. Und dann waren wir für ein paar Tage auf Spotify, bis unsere Anwälte Einspruch erhoben haben. Es waren ungefähr 200.000 Abrufe. Und ein Jahr später kam die Abrechnung. Ich hätte es fast nicht bemerkt.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Die Ärzte waren bisher nicht auf Spotify, vermutlich, weil sie das ausbeuterische Abrechnungsmodell nicht unterstützen wollten.</p>
+<p>Farin hat sich in einem Interview der Westfälischen Nachrichten mal zu folgender Anekdote hinreißen lassen.</p>
+<blockquote>
+<p><strong>Auf Spotify gibt es kein Racing Team, keine Ärzte. Warum?</strong></p>
+</blockquote>
+<blockquote>
+<p><strong>Farin:</strong> Weil ich strikt dagegen bin. Wenn ich jemandem etwas schenken möchte, dann mache ich das persönlich.</p>
+</blockquote>
+<blockquote>
+<p><strong>Ist das denn schenken?</strong></p>
+</blockquote>
+<blockquote>
+<p><strong>Farin:</strong> Ja. Folgende Anekdote dazu. Die Leute von Spotify waren sich so sicher, dass diese komischen Krautbands, von denen sie noch nie etwas gehört haben, auch mitmachen würden. Und dann waren wir für ein paar Tage auf Spotify, bis unsere Anwälte Einspruch erhoben haben. Es waren ungefähr 200.000 Abrufe. Und ein Jahr später kam die Abrechnung. Ich hätte es fast nicht bemerkt.</p>
+</blockquote>
+<blockquote>
+<p>— Carsten Vogel am <a href="http://www.wn.de/Muenster/Kultur/2015/05/1965240-Interview-mit-Farin-Urlaub-Kannste-nicht-mal-dein-Bregen-anstrengen" target="_blank" >06. Mai 2015</a></p>
+</blockquote>
+<p>Ab dem 16. November 2018 soll damit aber Schluss sein, so Spotify in einem Tweet.</p>
+<blockquote>
+<p>Die Ärzte. 16. November 2018. Es ist nie zu spät dem Profil zu folgen. <a href="https://t.co/mjGrsh5NFV" target="_blank" >https://t.co/mjGrsh5NFV</a> <a href="https://twitter.com/hashtag/Die%C3%84rzte?src=hash&amp;ref_src=twsrc%5Etfw" target="_blank" >#DieÄrzte</a> <a href="https://t.co/8mBZj3FKMq" target="_blank" >pic.twitter.com/8mBZj3FKMq</a></p>
+</blockquote>
+<blockquote>
+<p>— SpotifyDE (@SpotifyDE) <a href="https://twitter.com/SpotifyDE/status/1038113840838463488?ref_src=twsrc%5Etfw" target="_blank" >7. September 2018</a></p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Zahlen Musikfans</title>
+      <link>https://maik.io/notes/2018-05-22-zahlen-musikfans/</link>
+      <pubDate>Mon, 21 May 2018 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-05-22-zahlen-musikfans/</guid>
+      <description>&lt;p&gt;Ich nutze Spotify schon länger als der Dienst in Deutschland verfügbar ist. Nicht nur das Preismodel der Flatrate hat mich als zahlenden Kunden über Jahre gehalten. Gerade die gut funktionierenden Algorithmen, die mir steht’s neue Musik vorgeschlagen haben die ich wirklich gut fand, haben mich dazu bewegt nicht zu Apple Musik zu wechseln, obwohl sich das Ökosystem deutlich besser in meine Hardwarelandschaft einreihen würde.&lt;/p&gt;
+&lt;p&gt;Dennis Pohl &lt;a href=&#34;http://www.spiegel.de/kultur/musik/spotify-wie-der-streaming-gigant-musik-zur-monokultur-macht-a-1201972.html&#34; title=&#34;Wie Spotify Musik zur Monokultur macht&#34; target=&#34;_blank&#34; &gt;schreibt für den Spiegel&lt;/a&gt;  wie Spotify aktuell seine KI ihrer Server trainiert, und wie sich die Musikindustrie auf das noch immer relativ junge Streamingmodel eingestellt hat.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Ich nutze Spotify schon länger als der Dienst in Deutschland verfügbar ist. Nicht nur das Preismodel der Flatrate hat mich als zahlenden Kunden über Jahre gehalten. Gerade die gut funktionierenden Algorithmen, die mir steht’s neue Musik vorgeschlagen haben die ich wirklich gut fand, haben mich dazu bewegt nicht zu Apple Musik zu wechseln, obwohl sich das Ökosystem deutlich besser in meine Hardwarelandschaft einreihen würde.</p>
+<p>Dennis Pohl <a href="http://www.spiegel.de/kultur/musik/spotify-wie-der-streaming-gigant-musik-zur-monokultur-macht-a-1201972.html" title="Wie Spotify Musik zur Monokultur macht" target="_blank" >schreibt für den Spiegel</a>  wie Spotify aktuell seine KI ihrer Server trainiert, und wie sich die Musikindustrie auf das noch immer relativ junge Streamingmodel eingestellt hat.</p>
+<p>Er stellt die These auf, dass Songs die in der breiten Masse auf anklang treffen eher in die automatisch generierten Playlisten landen.</p>
+<blockquote>
+<p>Die Rechnung zahlen Musikfans, denen zwar die Illusion einer Auswahl aus über 30 Millionen Songs vorgegaukelt wird, denen der Weg zu wirklich interessanten Inhalten jedoch erschwert wird. Von einer musikalischen Monokultur profitiert am Ende niemand. Außer Spotify. — <a href="http://www.spiegel.de/kultur/musik/spotify-wie-der-streaming-gigant-musik-zur-monokultur-macht-a-1201972.html" title="Streaming: Wie Spotify Musik zur Monokultur macht" target="_blank" >Dennis Pohl</a>
+Ich habe in letzter Zeit ebenfalls das Gefühl, dass die Songs die mir so präsentiert werden, weniger gut auf meinen Geschmack treffen und musikalische Perlen es sehr selten in die Playlisten schaffen.</p>
+</blockquote>
+<p>Auch die von der Community erstellten Playlisten sind nicht mehr so einfach erreichbar, wie das beim Start von Spotify war.</p>
+<p>Vielleicht sollte ich Apple Music auf kurz oder lang noch mal eine Chance geben.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Spotify-App für die Apple Watch</title>
+      <link>https://maik.io/notes/2018-03-26-spotify-app-fur-die-apple-watch/</link>
+      <pubDate>Mon, 26 Mar 2018 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-03-26-spotify-app-fur-die-apple-watch/</guid>
+      <description>&lt;p&gt;Mit Watch OS 5 &lt;a href=&#34;https://stadt-bremerhaven.de/watchos-5-soll-streamkit-beinhalten-und-spotify-direkt-auf-die-apple-watch-streamen-lassen/&#34; target=&#34;_blank&#34; &gt;soll StreamKit auf die Uhr kommen&lt;/a&gt;. Das soll es Anbietern erleichtern, ihren Content direkt von der Watch abzuspielen. Spotify möchte gleich als Erster dabei sein.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Typisch Apple ist diese Funktion erst einmal nur für den eigenen Musikdienst Apple Music vorhanden, wer Spotify oder einen anderen Anbieter nutzt, muss sich wie bisher behelfen. Das könnte sich zur WWDC dieses Jahr ändern, dann soll mit watchOS 5 nämlich nicht nur StreamKit eingeführt werden, sondern auch gleich eine Spotify-App für die Apple Watch zur Verfügung stehen.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Mit Watch OS 5 <a href="https://stadt-bremerhaven.de/watchos-5-soll-streamkit-beinhalten-und-spotify-direkt-auf-die-apple-watch-streamen-lassen/" target="_blank" >soll StreamKit auf die Uhr kommen</a>. Das soll es Anbietern erleichtern, ihren Content direkt von der Watch abzuspielen. Spotify möchte gleich als Erster dabei sein.</p>
+<blockquote>
+<p>Typisch Apple ist diese Funktion erst einmal nur für den eigenen Musikdienst Apple Music vorhanden, wer Spotify oder einen anderen Anbieter nutzt, muss sich wie bisher behelfen. Das könnte sich zur WWDC dieses Jahr ändern, dann soll mit watchOS 5 nämlich nicht nur StreamKit eingeführt werden, sondern auch gleich eine Spotify-App für die Apple Watch zur Verfügung stehen.</p>
+</blockquote>
+<p>Gerade beim Joggen vermisse ich die fehlende App von Spotify schon sehr.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Simpler Spotify-Hack</title>
+      <link>https://maik.io/notes/2018-02-22-simpler-spotify-hack/</link>
+      <pubDate>Thu, 22 Feb 2018 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-02-22-simpler-spotify-hack/</guid>
+      <description>&lt;p&gt;Heute las ich von einem &lt;a href=&#34;https://www.musicbusinessworldwide.com/great-big-spotify-scam-bulgarian-playlister-swindle-way-fortune-streaming-service/&#34; target=&#34;_blank&#34; &gt;supersimplen Spotify-Hack&lt;/a&gt;, der Spotify vermutlich ein paar Millionen gekostet hat.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Man nehme viele kurze Einzelmusikstücke (die Lieder spielten im Schnitt ca. 43 Sekunden pro Titel, sie lagen somit knapp über den geforderten 30 Sekunden, für die gezahlt wird), fasse sie zu den beiden Playlists „Soulful Music“ und „Music from the heart“ (enthielt ca. 467 Tracks) zusammen, generiere 1200 Spotify-Premium-Accounts pro Playlist, programmiere einen Bot, um die eigenen Playlists immerwährend abzuspielen – und schon kann&amp;rsquo;s losgehen mit dem Geld verdienen. – &lt;a href=&#34;http://tarnkappe.info/genial-legal-betrueger-ergaunert-millionen-bei-spotify/&#34; target=&#34;_blank&#34; &gt;Antonia auf tarnkappe.info&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Heute las ich von einem <a href="https://www.musicbusinessworldwide.com/great-big-spotify-scam-bulgarian-playlister-swindle-way-fortune-streaming-service/" target="_blank" >supersimplen Spotify-Hack</a>, der Spotify vermutlich ein paar Millionen gekostet hat.</p>
+<blockquote>
+<p>Man nehme viele kurze Einzelmusikstücke (die Lieder spielten im Schnitt ca. 43 Sekunden pro Titel, sie lagen somit knapp über den geforderten 30 Sekunden, für die gezahlt wird), fasse sie zu den beiden Playlists „Soulful Music“ und „Music from the heart“ (enthielt ca. 467 Tracks) zusammen, generiere 1200 Spotify-Premium-Accounts pro Playlist, programmiere einen Bot, um die eigenen Playlists immerwährend abzuspielen – und schon kann&rsquo;s losgehen mit dem Geld verdienen. – <a href="http://tarnkappe.info/genial-legal-betrueger-ergaunert-millionen-bei-spotify/" target="_blank" >Antonia auf tarnkappe.info</a></p>
+</blockquote>
+<p>Kaum zu glauben, dass Spotify selbst keinen Algorithmus zur Sicherung des eigenen Geldes hat. Schöne neue Startupwelt. ‍♂️</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Den Wegfall von Spotify</title>
+      <link>https://maik.io/notes/2018-02-12-den-wegfall-von-spotify/</link>
+      <pubDate>Mon, 12 Feb 2018 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-02-12-den-wegfall-von-spotify/</guid>
+      <description>&lt;h3 id=&#34;ältere-geräte-verlieren-spotify-integration-&#34;&gt;&lt;a href=&#34;https://www.golem.de/news/musikstreaming-aeltere-geraete-verlieren-spotify-integration-1802-132664.html&#34; target=&#34;_blank&#34; &gt;Ältere Geräte verlieren Spotify-Integration →&lt;/a&gt;&lt;/h3&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Den Wegfall von Spotify begründet der Hersteller damit, dass die Infrastruktur des Protokolls verändert wurde und somit auch die betreffenden Abspielgeräte überarbeitet werden müssten, berichtet The Verge. In der Stellungnahme von Spotify heißt es fälschlicherweise, dass Spotify Connect auf den oben genannten Produkten abgeschaltet werde. Allerdings unterstützen diese lediglich kein Spotify Connect, sondern nur das ältere Verfahren Custom Integration, das von Spotify nicht mehr angeboten wird.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<h3 id="ältere-geräte-verlieren-spotify-integration-"><a href="https://www.golem.de/news/musikstreaming-aeltere-geraete-verlieren-spotify-integration-1802-132664.html" target="_blank" >Ältere Geräte verlieren Spotify-Integration →</a></h3>
+<blockquote>
+<p>Den Wegfall von Spotify begründet der Hersteller damit, dass die Infrastruktur des Protokolls verändert wurde und somit auch die betreffenden Abspielgeräte überarbeitet werden müssten, berichtet The Verge. In der Stellungnahme von Spotify heißt es fälschlicherweise, dass Spotify Connect auf den oben genannten Produkten abgeschaltet werde. Allerdings unterstützen diese lediglich kein Spotify Connect, sondern nur das ältere Verfahren Custom Integration, das von Spotify nicht mehr angeboten wird.</p>
+</blockquote>
+<p>Beim Kauf eines neuen Lautsprechers empfehle ich darauf zu achten, dass er auf langlebige Standards wie Bluetooth, DLNA oder AirPlay setzt. Wenn es ein smarter Lautsprecher sein soll, sollte er möglichst viele und unterschiedliche Eingangsquellen besitzen. Sonst macht man sich zu sehr abhängig von Unternehmen und ihrem Interesse an alten Schnittstellen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Unterdrücken oder zurückhalten</title>
+      <link>https://maik.io/notes/2018-01-13-unterdrucken-oder-zuruckhalten/</link>
+      <pubDate>Sat, 13 Jan 2018 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-01-13-unterdrucken-oder-zuruckhalten/</guid>
+      <description>&lt;h4 id=&#34;der-pirate-bay-gründer-verrät-warum-netflix-spotify--co-gefährlich-sind-&#34;&gt;&lt;a href=&#34;https://www.amypink.com/2018/01/13/peter-sunde-ueber-die-zukunft-der-medien-der-pirate-bay-gruender-verraet-warum-netflix-spotify-co-gefaehrlich-sind/&#34; target=&#34;_blank&#34; &gt;Der Pirate Bay Gründer verrät, warum Netflix, Spotify &amp;amp; Co. gefährlich sind →&lt;/a&gt;&lt;/h4&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Wenn wir nicht aufpassen, leben wir bald in einer Welt, in der nicht nur die Medien, sondern auch Informationen im Allgemeinen, in den Händen weniger Konzerne liegen, die darüber frei entscheiden können, wem sie diese zugänglich machen und wem nicht. Und daran wären wir selbst schuld. Die Lösung ist, dass wir ein System entwickeln, bei dem gewährleistet wird, dass niemand, aus welchen Gründen auch immer, Informationen unterdrücken oder zurückhalten kann.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<h4 id="der-pirate-bay-gründer-verrät-warum-netflix-spotify--co-gefährlich-sind-"><a href="https://www.amypink.com/2018/01/13/peter-sunde-ueber-die-zukunft-der-medien-der-pirate-bay-gruender-verraet-warum-netflix-spotify-co-gefaehrlich-sind/" target="_blank" >Der Pirate Bay Gründer verrät, warum Netflix, Spotify &amp; Co. gefährlich sind →</a></h4>
+<blockquote>
+<p>Wenn wir nicht aufpassen, leben wir bald in einer Welt, in der nicht nur die Medien, sondern auch Informationen im Allgemeinen, in den Händen weniger Konzerne liegen, die darüber frei entscheiden können, wem sie diese zugänglich machen und wem nicht. Und daran wären wir selbst schuld. Die Lösung ist, dass wir ein System entwickeln, bei dem gewährleistet wird, dass niemand, aus welchen Gründen auch immer, Informationen unterdrücken oder zurückhalten kann.</p>
+</blockquote>
+<p>Ich möchte Peter Sunde hier nur beipflichten und gleichzeitig beklagen, dass man als User* keine Chance hat, als mit der Masse bzw. dem, was einem geboten wird, mitzulaufen.</p>
+<p><em>Mit User sind hier technikuninteressierte Menschen gemeint, deren Stärken woanders liegen und die im Digitalen nur konsumieren wollen.</em></p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Auto-Play deaktivieren</title>
+      <link>https://maik.io/notes/2017-12-22-auto-play-deaktivieren/</link>
+      <pubDate>Fri, 22 Dec 2017 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2017-12-22-auto-play-deaktivieren/</guid>
+      <description>&lt;p&gt;Ich persönlich halte nicht viel vom Binge-Watching, da ich zu schnell die Übersicht verliere, wo ich in einer Serie stehen geblieben bin. Daher habe ich in meinem Netflix-Account das automatische Abspielen der nächsten Folge deaktiviert. Gestern habe ich mich mit meinen Kollegen mal wieder darüber ausgetauscht, welche Serien man so schauen sollte. Irgendwie kamen wir dann wieder auf das Binge-Watching-Feature zu sprechen und meine Kollegen waren verwundert, dass man das Feature deaktivieren kann.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Ich persönlich halte nicht viel vom Binge-Watching, da ich zu schnell die Übersicht verliere, wo ich in einer Serie stehen geblieben bin. Daher habe ich in meinem Netflix-Account das automatische Abspielen der nächsten Folge deaktiviert. Gestern habe ich mich mit meinen Kollegen mal wieder darüber ausgetauscht, welche Serien man so schauen sollte. Irgendwie kamen wir dann wieder auf das Binge-Watching-Feature zu sprechen und meine Kollegen waren verwundert, dass man das Feature deaktivieren kann.</p>
+<p>Zugegeben, die Einstellung dazu ist nicht einfach zu finden, da sie nicht in der jeweiligen App, sondern im Account und dann im jeweiligen Profil auf der Website abgeschaltet wird.</p>
+<p><strong>Also noch mal in Kürze</strong></p>
+<ol>
+<li>Auf <a href="https://netflix.com" target="_blank" >Netflix.com</a> einloggen</li>
+<li>Das eigene Profil auswählen</li>
+<li>Dann in die <a href="https://www.netflix.com/YourAccount?lnkctr=mhSS" target="_blank" >Kontoeinstellungen</a> einsteigen</li>
+<li>In den Reiter <a href="https://www.netflix.com/HdToggle" target="_blank" >Wiedergabeeinstellungen</a></li>
+<li>Haken bei „Nächste Folge automatisch abspielen“ rausnehmen</li>
+</ol>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Linkliste KW22 2017</title>
+      <link>https://maik.io/notes/2017-06-02-linkliste-kw22-2017/</link>
+      <pubDate>Fri, 02 Jun 2017 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2017-06-02-linkliste-kw22-2017/</guid>
+      <description>&lt;p&gt;Wieder eine Woche um und wieder ein paar Leseempfehlungen, die ich mehr oder minder kommentiert habe.&lt;/p&gt;
+&lt;h3 id=&#34;facebook-zehn-sekunden-für-eine-entscheidung-&#34;&gt;&lt;a href=&#34;http://www.zeit.de/digital/internet/2017-05/facebook-regeln-inhalte-loeschen-interne-dokumente&#34; target=&#34;_blank&#34; &gt;Facebook: Zehn Sekunden für eine Entscheidung →&lt;/a&gt;&lt;/h3&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Videos, in denen sich Personen selbst Schaden zufügen oder sich gar umbringen, werden nicht sofort gelöscht. Sie könnten “eine aufklärerische Wirkung haben” und Freunde oder Familie dazu bringen, den Menschen zu helfen, heißt es dort. Ist ein Suizidversuch immanent, können die Moderatoren entsprechende Hilfsorganisationen alarmieren. Doch gibt es Ausnahmen: So sollen Inhalte gelöscht werden, wenn den Personen offensichtlich nicht mehr geholfen werden kann, um keinen Werther-Effekt hervorzurufen. In Einzelfällen könne ein Suizid aber Nachrichtenwert haben, dann sollten die Inhalte wiederum stehenbleiben.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Wieder eine Woche um und wieder ein paar Leseempfehlungen, die ich mehr oder minder kommentiert habe.</p>
+<h3 id="facebook-zehn-sekunden-für-eine-entscheidung-"><a href="http://www.zeit.de/digital/internet/2017-05/facebook-regeln-inhalte-loeschen-interne-dokumente" target="_blank" >Facebook: Zehn Sekunden für eine Entscheidung →</a></h3>
+<blockquote>
+<p>Videos, in denen sich Personen selbst Schaden zufügen oder sich gar umbringen, werden nicht sofort gelöscht. Sie könnten “eine aufklärerische Wirkung haben” und Freunde oder Familie dazu bringen, den Menschen zu helfen, heißt es dort. Ist ein Suizidversuch immanent, können die Moderatoren entsprechende Hilfsorganisationen alarmieren. Doch gibt es Ausnahmen: So sollen Inhalte gelöscht werden, wenn den Personen offensichtlich nicht mehr geholfen werden kann, um keinen Werther-Effekt hervorzurufen. In Einzelfällen könne ein Suizid aber Nachrichtenwert haben, dann sollten die Inhalte wiederum stehenbleiben.</p>
+</blockquote>
+<hr>
+<h3 id="sonne-im-tank-"><a href="http://erdgeist.org/posts/2017/emobil.html" target="_blank" >Sonne im Tank →</a></h3>
+<blockquote>
+<p>Tzschja, und der Pferdefuß? Die Reichweiten-Experimente sind nicht vollständig geglückt: Vollständig leer kann (und sollte man) das Akku nicht realistisch fahren, da auf den letzten 15 % Ladestand ein bequemes Fußgängertempo rauskommt [9]. Und auch dann landet man nicht bei den 50 Kilometern Distanz, sondern eher so bei 45, von denen man nur die ersten 40 vorankommt. Selbst mit den beiden Akkus sind die 80 Kilometer zur Datsche des Kumpels also nicht (oder nur ohne Bremsen und mit viel Bangen) ohne Zwischenstopp zu erreichen.</p>
+</blockquote>
+<hr>
+<h3 id="der-hvv--geht-das-auch-in-einfach-"><a href="http://dialog.hochbahn.de/gute-fahrt/der-hvv-geht-das-auch-in-einfach/" target="_blank" >Der HVV – geht das auch in einfach? →</a></h3>
+<blockquote>
+<p>Künftig soll es nämlich so laufen: Ich steig mit dem Smartphone in die Bahn und bestätige den Fahrbeginn. Dann steig ich um oder fahr eben, so oft ich muss am Tag mit Bus oder Bahn und abends wird mir einfach der günstigste Preis für alle Fahrten abgerechnet. Das ändert dann nichts an den vielen Tarif- und Ticketformen, aber wenigstens muss ich mir den Kopf darüber nicht mehr zerbrechen.</p>
+</blockquote>
+<p>Egal welche Gründe für das aktuelle Tarifmodell vorgelegt werden, es ist zu kompliziert und kaum einer steigt da wirklich durch. Mal abgesehen davon, dass ich den HVV ebenfalls für überteuert halte. Die vom Hamburger Verkehrsverbund angepriesene Zukunft habe ich vor einigen Jahren schon einmal gesehen, aber passiert ist bisher sehr, sehr wenig.</p>
+<hr>
+<h3 id="ablehnung-bei-streamon-der-telekom-streaming-ist-nicht-gleich-streaming-"><a href="https://netzpolitik.org/2017/ablehnung-bei-streamon-der-telekom-streaming-ist-nicht-gleich-streaming/" target="_blank" >Ablehnung bei „StreamOn“ der Telekom: Streaming ist nicht gleich Streaming →</a></h3>
+<blockquote>
+<p>Wenn man ein vielbenutztes Streaming-Community-Projekt bei „StreamOn“ der Deutschen Telekom anmelden möchte, bekommt man eine Abfuhr. Grund dafür: Wer Inhalte auch zum Download anbietet, darf bei „StreamOn“ nicht mitmachen.</p>
+</blockquote>
+<hr>
+<h3 id="writing-software-using-a-phone--samsung-internet-developers-"><a href="https://medium.com/samsung-internet-dev/writing-software-using-a-phone-e71976f1f18d" target="_blank" >Writing software using a phone! – Samsung Internet Developers →</a></h3>
+<blockquote>
+<p>I left my laptop at home. On purpose this time. I didn’t need it!</p>
+</blockquote>
+<p>Klingt wie Zukunftsträume, die sich nur für wenige realisieren lassen. Dennoch spannender Artikel.</p>
+<hr>
+<h3 id="wifi4eu-warum-wlan-für-alle-der-falsche-weg-ist-"><a href="https://www.wired.de/collection/tech/wifi4eu-eu-kommission-kostenlos-wlan-fuer-alle-kommentar" target="_blank" >WiFi4EU: Warum „WLAN für alle“ der falsche Weg ist →</a></h3>
+<blockquote>
+<p>Mag sein, dass ich etwas übersehen habe. Aber soweit ich es beurteilen kann, dürfte das EU-Paket für viele noch immer vom Netz abgeschnittene Gemeinden leider nach fehlgeplanter Entwicklungshilfe klingen: „Hier, Waschbecken für alle! Jetzt müsst ihr euch nur noch ums Wasser kümmern.“</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

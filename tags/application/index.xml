@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>application on maik.io</title>
+    <link>https://maik.io/tags/application/</link>
+    <description>Recent content in application on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Tue, 07 Apr 2026 09:15:17 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/application/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>So selbstverständlich werden wie Office-Kenntnisse</title>
+      <link>https://maik.io/notes/2026-04-07-so-selbstverstaendlich-werden-wie-office-kenntnisse/</link>
+      <pubDate>Tue, 07 Apr 2026 09:15:17 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-04-07-so-selbstverstaendlich-werden-wie-office-kenntnisse/</guid>
+      <description>&lt;p&gt;Fabian Ulitzka schreibt in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/es-braucht-keine-eigenen-modelle-sondern-mehr-anwendung&#34; title=&#34;KI-Standort Deutschland: Es braucht keine eigenen Modelle, sondern mehr Anwendung - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;KI-Standort Deutschland: Es braucht keine eigenen Modelle, sondern mehr Anwendung&lt;/a&gt;« für tagesspiegel.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;Drei Aufgaben, die jetzt entscheiden&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Anwendung vor Symbolpolitik.&lt;/strong&gt;
+Kein Fokus auf „wir bauen das nächste Modell“, sondern auf produktive Nutzung in Industrie, Mittelstand und (öffentliche) Verwaltung: Prozessintegration, Standards, Beschaffung, Skalierung. Gerade in der öffentlichen Verwaltung ist das Transformationspotenzial mit Blick auf Produktivität und Effizienz besonders groß.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Regulatorische Klarheit für die Anwendungsebene.&lt;/strong&gt;
+DSGVO und EU-Regeln so operationalisieren, dass Unternehmen wissen, was sie tun können, inklusive Muster-Governance, Datenklassifizierung und Audit-Standards.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Breitenkompetenz als nationale Infrastruktur behandeln.&lt;/strong&gt;
+KI-Kompetenz muss so selbstverständlich werden wie Office-Kenntnisse – in Ausbildung, Umschulung, Verwaltung, Betrieben: schnell, niedrigschwellig, wirksam.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Fabian Ulitzka schreibt in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/es-braucht-keine-eigenen-modelle-sondern-mehr-anwendung" title="KI-Standort Deutschland: Es braucht keine eigenen Modelle, sondern mehr Anwendung - Tagesspiegel Background" target="_blank" >KI-Standort Deutschland: Es braucht keine eigenen Modelle, sondern mehr Anwendung</a>« für tagesspiegel.de</p>
+<blockquote>
+<p><strong>Drei Aufgaben, die jetzt entscheiden</strong></p>
+<ul>
+<li><strong>Anwendung vor Symbolpolitik.</strong>
+Kein Fokus auf „wir bauen das nächste Modell“, sondern auf produktive Nutzung in Industrie, Mittelstand und (öffentliche) Verwaltung: Prozessintegration, Standards, Beschaffung, Skalierung. Gerade in der öffentlichen Verwaltung ist das Transformationspotenzial mit Blick auf Produktivität und Effizienz besonders groß.</li>
+<li><strong>Regulatorische Klarheit für die Anwendungsebene.</strong>
+DSGVO und EU-Regeln so operationalisieren, dass Unternehmen wissen, was sie tun können, inklusive Muster-Governance, Datenklassifizierung und Audit-Standards.</li>
+<li><strong>Breitenkompetenz als nationale Infrastruktur behandeln.</strong>
+KI-Kompetenz muss so selbstverständlich werden wie Office-Kenntnisse – in Ausbildung, Umschulung, Verwaltung, Betrieben: schnell, niedrigschwellig, wirksam.</li>
+</ul>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>OpenSnitch</title>
+      <link>https://maik.io/notes/2024-11-16-opensnitch/</link>
+      <pubDate>Sat, 16 Nov 2024 11:56:26 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-11-16-opensnitch/</guid>
+      <description>&lt;p&gt;&lt;a href=&#34;https://www.obdev.at/de/products/littlesnitch/index.html&#34; target=&#34;_blank&#34; &gt;Little Snitch&lt;/a&gt; ist eine seit Jahren bewährte Firewall-Lösung für macOS. Der Entwickler Simone Margaritelli ließ sich davon inspirieren und entwickelte mit »&lt;a href=&#34;https://github.com/evilsocket/opensnitch&#34; title=&#34;GitHub - evilsocket/opensnitch: OpenSnitch is a GNU/Linux interactive application firewall inspired by Little Snitch.&#34; target=&#34;_blank&#34; &gt;OpenSnitch&lt;/a&gt;« eine Open-Source-Variante für Linux-Systeme. Zwar ist sie optisch nicht ganz so ansprechend, aber ebenso funktional und nützlich.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><a href="https://www.obdev.at/de/products/littlesnitch/index.html" target="_blank" >Little Snitch</a> ist eine seit Jahren bewährte Firewall-Lösung für macOS. Der Entwickler Simone Margaritelli ließ sich davon inspirieren und entwickelte mit »<a href="https://github.com/evilsocket/opensnitch" title="GitHub - evilsocket/opensnitch: OpenSnitch is a GNU/Linux interactive application firewall inspired by Little Snitch." target="_blank" >OpenSnitch</a>« eine Open-Source-Variante für Linux-Systeme. Zwar ist sie optisch nicht ganz so ansprechend, aber ebenso funktional und nützlich.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Einen Antrag stellen</title>
+      <link>https://maik.io/notes/2024-10-01-einen-antrag-stellen/</link>
+      <pubDate>Tue, 01 Oct 2024 12:26:01 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-10-01-einen-antrag-stellen/</guid>
+      <description>&lt;p&gt;Andreas Knobloch schreibt in »&lt;a href=&#34;https://www.heise.de/news/Reaktion-auf-Proteste-Reddit-fuehrt-Aenderungen-ein-9958372.html?seite=all&#34; title=&#34;Reaktion auf Proteste: Reddit führt Änderungen ein&#34; target=&#34;_blank&#34; &gt;Reaktion auf Proteste: Reddit führt Änderungen ein&lt;/a&gt;« für heise.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Dem Bericht zufolge müssen Moderatoren einen Antrag stellen, wenn sie einen Subreddit von &amp;ldquo;sicher für die Arbeit&amp;rdquo; (safe for work) auf &amp;ldquo;nicht sicher für die Arbeit&amp;rdquo; (not safe for work) umstellen wollen.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Reddit begann als eine nischige, nutzerzentrierte Plattform, doch mittlerweile ähnelt sie immer mehr den Unternehmenspraktiken von Meta. Es könnte ein guter Zeitpunkt sein, über den Umstieg auf eine dezentralen, freien Alternative wie &lt;a href=&#34;https://join-lemmy.org&#34; target=&#34;_blank&#34; &gt;Lemmy&lt;/a&gt; nachzudenken.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Andreas Knobloch schreibt in »<a href="https://www.heise.de/news/Reaktion-auf-Proteste-Reddit-fuehrt-Aenderungen-ein-9958372.html?seite=all" title="Reaktion auf Proteste: Reddit führt Änderungen ein" target="_blank" >Reaktion auf Proteste: Reddit führt Änderungen ein</a>« für heise.de</p>
+<blockquote>
+<p>Dem Bericht zufolge müssen Moderatoren einen Antrag stellen, wenn sie einen Subreddit von &ldquo;sicher für die Arbeit&rdquo; (safe for work) auf &ldquo;nicht sicher für die Arbeit&rdquo; (not safe for work) umstellen wollen.</p>
+</blockquote>
+<p>Reddit begann als eine nischige, nutzerzentrierte Plattform, doch mittlerweile ähnelt sie immer mehr den Unternehmenspraktiken von Meta. Es könnte ein guter Zeitpunkt sein, über den Umstieg auf eine dezentralen, freien Alternative wie <a href="https://join-lemmy.org" target="_blank" >Lemmy</a> nachzudenken.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Raspberry Pi AI Kit</title>
+      <link>https://maik.io/notes/2024-06-04-raspberry-pi-ai-kit/</link>
+      <pubDate>Tue, 04 Jun 2024 22:44:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-06-04-raspberry-pi-ai-kit/</guid>
+      <description>&lt;p&gt;Die Raspberry Pi Ltd. hat kürzlich die Einführung ihres »&lt;a href=&#34;https://www.raspberrypi.com/products/ai-kit/&#34; title=&#34;Buy a Raspberry Pi AI Kit – Raspberry Pi&#34; target=&#34;_blank&#34; &gt;Raspberry Pi AI Kit&lt;/a&gt;« bekannt gegeben. Dieses beinhaltet ein M.2 HAT+ mit einem Hailo-8L KI-Beschleunigermodul. Es harmoniert perfekt mit dem Raspberry Pi 5 und zielt darauf ab, sowohl Privatnutzern als auch Forschern die Entwicklung von KI-Anwendungen zu ermöglichen.&lt;/p&gt;
+&lt;p&gt;Trotz der Existenz von Beschleunigermodulen seit etlichen Jahren, sehe ich diese Ankündigung als bemerkenswert an. Der Gebrauch von KI-Chips ist in einem überschaubaren Bereich, wobei die meisten Aufgaben auf der GPU berechnet werden. Ich bin zuversichtlich, dass die progressiv kreative Community rund um den Raspberry Pi hier Anwendungsfälle ermitteln wird, wo ein solcher Chip deutlich effizienter arbeitet als eine dedizierte Grafikkarte.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Die Raspberry Pi Ltd. hat kürzlich die Einführung ihres »<a href="https://www.raspberrypi.com/products/ai-kit/" title="Buy a Raspberry Pi AI Kit – Raspberry Pi" target="_blank" >Raspberry Pi AI Kit</a>« bekannt gegeben. Dieses beinhaltet ein M.2 HAT+ mit einem Hailo-8L KI-Beschleunigermodul. Es harmoniert perfekt mit dem Raspberry Pi 5 und zielt darauf ab, sowohl Privatnutzern als auch Forschern die Entwicklung von KI-Anwendungen zu ermöglichen.</p>
+<p>Trotz der Existenz von Beschleunigermodulen seit etlichen Jahren, sehe ich diese Ankündigung als bemerkenswert an. Der Gebrauch von KI-Chips ist in einem überschaubaren Bereich, wobei die meisten Aufgaben auf der GPU berechnet werden. Ich bin zuversichtlich, dass die progressiv kreative Community rund um den Raspberry Pi hier Anwendungsfälle ermitteln wird, wo ein solcher Chip deutlich effizienter arbeitet als eine dedizierte Grafikkarte.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>NSWindowShouldDragOnGesture</title>
+      <link>https://maik.io/notes/2022-01-24-nswindowshoulddragongesture/</link>
+      <pubDate>Mon, 24 Jan 2022 17:20:17 +0100</pubDate>
+      <guid>https://maik.io/notes/2022-01-24-nswindowshoulddragongesture/</guid>
+      <description>&lt;p&gt;Unter dem Titel »&lt;a href=&#34;https://www.geekbitzone.com/posts/2022/macos/hacks/ui-window-shortcuts/click-drag-windows-anywhere/&#34; title=&#34;How to click anywhere in a window to move it around on macOS Monterey&#34; target=&#34;_blank&#34; &gt;How to click anywhere in a window to move it around on macOS Monterey&lt;/a&gt;« beschreibt GeekBitZone eine weitgehend unbekannte Einstellung in macOS.
+Wird im Terminal folgender Befehl eingegeben, lassen sich Fenster verschieben, indem beim Klicken die Tasten Control und Command gedrückt gehalten werden. Dabei ist es egal, an welcher Stelle im Fenster geklickt wird.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Unter dem Titel »<a href="https://www.geekbitzone.com/posts/2022/macos/hacks/ui-window-shortcuts/click-drag-windows-anywhere/" title="How to click anywhere in a window to move it around on macOS Monterey" target="_blank" >How to click anywhere in a window to move it around on macOS Monterey</a>« beschreibt GeekBitZone eine weitgehend unbekannte Einstellung in macOS.
+Wird im Terminal folgender Befehl eingegeben, lassen sich Fenster verschieben, indem beim Klicken die Tasten Control und Command gedrückt gehalten werden. Dabei ist es egal, an welcher Stelle im Fenster geklickt wird.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-sh" data-lang="sh"><span class="line"><span class="cl">defaults write -g NSWindowShouldDragOnGesture -bool <span class="nb">true</span>  
+</span></span><span class="line"><span class="cl"><span class="sb">``</span>
+</span></span></code></pre></div>]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

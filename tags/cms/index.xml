@@ -1,0 +1,570 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>cms on maik.io</title>
+    <link>https://maik.io/tags/cms/</link>
+    <description>Recent content in cms on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Mon, 16 Mar 2026 09:25:57 +0000</lastBuildDate>
+    <atom:link href="https://maik.io/tags/cms/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Panda Day</title>
+      <link>https://maik.io/notes/2026-03-16-panda-day/</link>
+      <pubDate>Mon, 16 Mar 2026 09:25:57 +0000</pubDate>
+      <guid>https://maik.io/notes/2026-03-16-panda-day/</guid>
+      <description>&lt;p&gt;Der eine oder andere hat vermutlich bemerkt, dass ich Hugo als CMS nutze. Hugo bringt im Kern bereits &lt;a href=&#34;https://github.com/bep/goat&#34; target=&#34;_blank&#34; &gt;GoAT&lt;/a&gt; mit, ein ASCII-Tool für Diagramme. Damit lassen sich nicht nur klassische Schaubilder erstellen, sondern auch Pixel- oder Dotgrafiken. Damit habe ich ein wenig experimentiert.&lt;/p&gt;
+&lt;p&gt;Happy &lt;a href=&#34;https://www.kuriose-feiertage.de/tag-des-pandas/&#34; target=&#34;_blank&#34; &gt;Panda Day&lt;/a&gt;!&lt;/p&gt;
+
+
+
+&lt;div class=&#34;goat svg-container &#34;&gt;
+  
+    &lt;svg
+      xmlns=&#34;http://www.w3.org/2000/svg&#34;
+      font-family=&#34;ui-monospace, SFMono-Regular, &#39;SF Mono&#39;,Menlo, Monaco, Consolas, monospace;&#34;
+      
+        viewBox=&#34;0 0 368 409&#34;
+      &gt;
+      &lt;g transform=&#39;translate(8,16)&#39;&gt;
+&lt;circle cx=&#39;48&#39; cy=&#39;112&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;48&#39; cy=&#39;128&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;48&#39; cy=&#39;144&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;48&#39; cy=&#39;160&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;48&#39; cy=&#39;176&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;48&#39; cy=&#39;192&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;48&#39; cy=&#39;320&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;48&#39; cy=&#39;336&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;64&#39; cy=&#39;48&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;64&#39; cy=&#39;64&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;64&#39; cy=&#39;80&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;64&#39; cy=&#39;96&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;64&#39; cy=&#39;208&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;64&#39; cy=&#39;272&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;64&#39; cy=&#39;288&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;64&#39; cy=&#39;304&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;64&#39; cy=&#39;320&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;64&#39; cy=&#39;336&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;64&#39; cy=&#39;352&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;80&#39; cy=&#39;32&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;80&#39; cy=&#39;48&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;80&#39; cy=&#39;64&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;80&#39; cy=&#39;144&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;80&#39; cy=&#39;160&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;80&#39; cy=&#39;176&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;80&#39; cy=&#39;208&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;80&#39; cy=&#39;224&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;80&#39; cy=&#39;240&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;80&#39; cy=&#39;256&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;80&#39; cy=&#39;272&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;80&#39; cy=&#39;288&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;80&#39; cy=&#39;304&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;80&#39; cy=&#39;320&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;80&#39; cy=&#39;336&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;80&#39; cy=&#39;352&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;96&#39; cy=&#39;32&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;96&#39; cy=&#39;48&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;96&#39; cy=&#39;128&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;96&#39; cy=&#39;144&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;96&#39; cy=&#39;160&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;96&#39; cy=&#39;224&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;96&#39; cy=&#39;240&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;96&#39; cy=&#39;256&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;96&#39; cy=&#39;272&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;96&#39; cy=&#39;288&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;96&#39; cy=&#39;304&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;96&#39; cy=&#39;320&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;96&#39; cy=&#39;336&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;96&#39; cy=&#39;352&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;112&#39; cy=&#39;48&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;112&#39; cy=&#39;128&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;112&#39; cy=&#39;224&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;112&#39; cy=&#39;240&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;112&#39; cy=&#39;256&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;112&#39; cy=&#39;272&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;112&#39; cy=&#39;320&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;112&#39; cy=&#39;336&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;112&#39; cy=&#39;352&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;128&#39; cy=&#39;32&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;128&#39; cy=&#39;176&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;128&#39; cy=&#39;224&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;128&#39; cy=&#39;240&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;128&#39; cy=&#39;304&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;128&#39; cy=&#39;320&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;128&#39; cy=&#39;336&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;128&#39; cy=&#39;352&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;144&#39; cy=&#39;32&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;144&#39; cy=&#39;176&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;144&#39; cy=&#39;224&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;144&#39; cy=&#39;240&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;144&#39; cy=&#39;304&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;144&#39; cy=&#39;320&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;144&#39; cy=&#39;336&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;144&#39; cy=&#39;352&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;160&#39; cy=&#39;32&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;160&#39; cy=&#39;224&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;160&#39; cy=&#39;240&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;160&#39; cy=&#39;304&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;160&#39; cy=&#39;320&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;160&#39; cy=&#39;336&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;160&#39; cy=&#39;352&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;176&#39; cy=&#39;32&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;176&#39; cy=&#39;128&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;176&#39; cy=&#39;144&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;176&#39; cy=&#39;160&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;176&#39; cy=&#39;224&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;176&#39; cy=&#39;240&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;176&#39; cy=&#39;304&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;176&#39; cy=&#39;320&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;176&#39; cy=&#39;336&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;176&#39; cy=&#39;352&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;192&#39; cy=&#39;32&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;192&#39; cy=&#39;128&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;192&#39; cy=&#39;144&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;192&#39; cy=&#39;160&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;192&#39; cy=&#39;176&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;192&#39; cy=&#39;208&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;192&#39; cy=&#39;224&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;192&#39; cy=&#39;240&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;192&#39; cy=&#39;304&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;192&#39; cy=&#39;320&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;192&#39; cy=&#39;336&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;192&#39; cy=&#39;352&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;208&#39; cy=&#39;32&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;208&#39; cy=&#39;128&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;208&#39; cy=&#39;144&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;208&#39; cy=&#39;160&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;208&#39; cy=&#39;176&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;208&#39; cy=&#39;208&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;208&#39; cy=&#39;224&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;208&#39; cy=&#39;352&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;224&#39; cy=&#39;48&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;224&#39; cy=&#39;208&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;224&#39; cy=&#39;224&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;224&#39; cy=&#39;352&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;240&#39; cy=&#39;48&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;240&#39; cy=&#39;64&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;240&#39; cy=&#39;192&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;240&#39; cy=&#39;208&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;240&#39; cy=&#39;224&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;240&#39; cy=&#39;352&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;256&#39; cy=&#39;32&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;256&#39; cy=&#39;48&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;256&#39; cy=&#39;64&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;256&#39; cy=&#39;80&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;256&#39; cy=&#39;192&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;256&#39; cy=&#39;208&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;256&#39; cy=&#39;336&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;256&#39; cy=&#39;352&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;272&#39; cy=&#39;32&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;272&#39; cy=&#39;48&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;272&#39; cy=&#39;64&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;272&#39; cy=&#39;96&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;272&#39; cy=&#39;112&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;272&#39; cy=&#39;128&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;272&#39; cy=&#39;144&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;272&#39; cy=&#39;160&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;272&#39; cy=&#39;176&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;272&#39; cy=&#39;192&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;272&#39; cy=&#39;208&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;272&#39; cy=&#39;320&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;272&#39; cy=&#39;336&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;288&#39; cy=&#39;48&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;288&#39; cy=&#39;208&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;288&#39; cy=&#39;240&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;288&#39; cy=&#39;256&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;288&#39; cy=&#39;272&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;288&#39; cy=&#39;288&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;288&#39; cy=&#39;304&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;304&#39; cy=&#39;208&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;304&#39; cy=&#39;224&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;320&#39; cy=&#39;208&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;/g&gt;
+
+      
+
+      &lt;style&gt;
+        svg circle[fill=&#34;#fff&#34;] {
+          fill: none;
+          stroke: var(--primary);
+        }
+        svg circle[fill=&#34;currentColor&#34;] {
+          fill: var(--primary);
+          stroke: var(--primary);
+        }
+      &lt;/style&gt;
+    &lt;/svg&gt;
+  
+&lt;/div&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Der eine oder andere hat vermutlich bemerkt, dass ich Hugo als CMS nutze. Hugo bringt im Kern bereits <a href="https://github.com/bep/goat" target="_blank" >GoAT</a> mit, ein ASCII-Tool für Diagramme. Damit lassen sich nicht nur klassische Schaubilder erstellen, sondern auch Pixel- oder Dotgrafiken. Damit habe ich ein wenig experimentiert.</p>
+<p>Happy <a href="https://www.kuriose-feiertage.de/tag-des-pandas/" target="_blank" >Panda Day</a>!</p>
+
+
+
+<div class="goat svg-container ">
+  
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      font-family="ui-monospace, SFMono-Regular, 'SF Mono',Menlo, Monaco, Consolas, monospace;"
+      
+        viewBox="0 0 368 409"
+      >
+      <g transform='translate(8,16)'>
+<circle cx='48' cy='112' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='48' cy='128' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='48' cy='144' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='48' cy='160' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='48' cy='176' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='48' cy='192' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='48' cy='320' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='48' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='64' cy='48' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='64' cy='64' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='64' cy='80' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='64' cy='96' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='64' cy='208' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='64' cy='272' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='64' cy='288' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='64' cy='304' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='64' cy='320' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='64' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='64' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='80' cy='32' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='80' cy='48' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='80' cy='64' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='80' cy='144' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='80' cy='160' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='80' cy='176' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='80' cy='208' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='80' cy='224' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='80' cy='240' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='80' cy='256' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='80' cy='272' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='80' cy='288' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='80' cy='304' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='80' cy='320' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='80' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='80' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='96' cy='32' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='96' cy='48' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='96' cy='128' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='96' cy='144' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='96' cy='160' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='96' cy='224' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='96' cy='240' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='96' cy='256' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='96' cy='272' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='96' cy='288' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='96' cy='304' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='96' cy='320' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='96' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='96' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='112' cy='48' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='112' cy='128' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='112' cy='224' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='112' cy='240' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='112' cy='256' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='112' cy='272' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='112' cy='320' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='112' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='112' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='128' cy='32' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='128' cy='176' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='128' cy='224' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='128' cy='240' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='128' cy='304' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='128' cy='320' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='128' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='128' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='144' cy='32' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='144' cy='176' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='144' cy='224' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='144' cy='240' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='144' cy='304' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='144' cy='320' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='144' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='144' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='160' cy='32' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='160' cy='224' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='160' cy='240' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='160' cy='304' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='160' cy='320' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='160' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='160' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='176' cy='32' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='176' cy='128' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='176' cy='144' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='176' cy='160' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='176' cy='224' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='176' cy='240' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='176' cy='304' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='176' cy='320' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='176' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='176' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='192' cy='32' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='192' cy='128' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='192' cy='144' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='192' cy='160' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='192' cy='176' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='192' cy='208' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='192' cy='224' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='192' cy='240' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='192' cy='304' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='192' cy='320' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='192' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='192' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='208' cy='32' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='208' cy='128' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='208' cy='144' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='208' cy='160' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='208' cy='176' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='208' cy='208' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='208' cy='224' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='208' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='224' cy='48' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='224' cy='208' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='224' cy='224' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='224' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='240' cy='48' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='240' cy='64' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='240' cy='192' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='240' cy='208' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='240' cy='224' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='240' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='256' cy='32' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='256' cy='48' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='256' cy='64' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='256' cy='80' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='256' cy='192' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='256' cy='208' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='256' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='256' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='272' cy='32' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='272' cy='48' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='272' cy='64' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='272' cy='96' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='272' cy='112' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='272' cy='128' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='272' cy='144' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='272' cy='160' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='272' cy='176' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='272' cy='192' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='272' cy='208' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='272' cy='320' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='272' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='288' cy='48' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='288' cy='208' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='288' cy='240' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='288' cy='256' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='288' cy='272' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='288' cy='288' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='288' cy='304' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='304' cy='208' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='304' cy='224' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='320' cy='208' r='6' stroke='currentColor' fill='currentColor'></circle>
+</g>
+
+      
+
+      <style>
+        svg circle[fill="#fff"] {
+          fill: none;
+          stroke: var(--primary);
+        }
+        svg circle[fill="currentColor"] {
+          fill: var(--primary);
+          stroke: var(--primary);
+        }
+      </style>
+    </svg>
+  
+</div>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>97 Prozent weniger Entwicklungszeit</title>
+      <link>https://maik.io/notes/2025-01-10-97-prozent-weniger-entwicklungszeit/</link>
+      <pubDate>Fri, 10 Jan 2025 21:49:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-01-10-97-prozent-weniger-entwicklungszeit/</guid>
+      <description>&lt;p&gt;Dr. Christopher Kunz schreibt in »&lt;a href=&#34;https://www.heise.de/news/Wegen-Rechtsstreit-Automattic-kuendigt-Mitarbeit-an-Wordpress-fast-komplett-auf-10236304.html?seite=all&#34; title=&#34;Wegen Rechtsstreit: Automattic kündigt Mitarbeit an Wordpress fast komplett auf&#34; target=&#34;_blank&#34; &gt;Wegen Rechtsstreit: Automattic kündigt Mitarbeit an Wordpress fast komplett auf&lt;/a&gt;« für heise.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Wie drastisch diese Reduzierung ausfällt, zeigt sich beim Blick in das &amp;ldquo;Five for the Future&amp;rdquo;-Programm, in dem das Wordpress-Projekt personelle und finanzielle Mitarbeit nutznießender Unternehmen bündelt. Derzeit spendet Automattic 1430 Stunden pro Woche, will künftig also 97 Prozent weniger Entwicklungszeit investieren. Wie die entsprechende Profilseite bei &amp;ldquo;Five for the Future&amp;rdquo; ausführt, teilen diese Stunden sich auf fast hundert Mitarbeitende in 17 Teams quer durch das Wordpress-Ökosystem auf.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Dr. Christopher Kunz schreibt in »<a href="https://www.heise.de/news/Wegen-Rechtsstreit-Automattic-kuendigt-Mitarbeit-an-Wordpress-fast-komplett-auf-10236304.html?seite=all" title="Wegen Rechtsstreit: Automattic kündigt Mitarbeit an Wordpress fast komplett auf" target="_blank" >Wegen Rechtsstreit: Automattic kündigt Mitarbeit an Wordpress fast komplett auf</a>« für heise.de</p>
+<blockquote>
+<p>Wie drastisch diese Reduzierung ausfällt, zeigt sich beim Blick in das &ldquo;Five for the Future&rdquo;-Programm, in dem das Wordpress-Projekt personelle und finanzielle Mitarbeit nutznießender Unternehmen bündelt. Derzeit spendet Automattic 1430 Stunden pro Woche, will künftig also 97 Prozent weniger Entwicklungszeit investieren. Wie die entsprechende Profilseite bei &ldquo;Five for the Future&rdquo; ausführt, teilen diese Stunden sich auf fast hundert Mitarbeitende in 17 Teams quer durch das Wordpress-Ökosystem auf.</p>
+</blockquote>
+<p>Bold move, bold move!</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>HugoMods</title>
+      <link>https://maik.io/notes/2024-04-22-hugomods/</link>
+      <pubDate>Mon, 22 Apr 2024 17:43:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-04-22-hugomods/</guid>
+      <description>&lt;p&gt;Wer das CMS &lt;a href=&#34;https://gohugo.io&#34; target=&#34;_blank&#34; &gt;Hugo&lt;/a&gt; einsetzt, dem sei &lt;a href=&#34;https://hugomods.com/&#34; title=&#34;HugoMods | Hugo Modules and Tools&#34; target=&#34;_blank&#34; &gt;HugoMods&lt;/a&gt; empfohlen. Hier werden Tools und Plugins für das Content-Management-System gebündelt.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Wer das CMS <a href="https://gohugo.io" target="_blank" >Hugo</a> einsetzt, dem sei <a href="https://hugomods.com/" title="HugoMods | Hugo Modules and Tools" target="_blank" >HugoMods</a> empfohlen. Hier werden Tools und Plugins für das Content-Management-System gebündelt.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Externe Umleitung in Hugo</title>
+      <link>https://maik.io/notes/2023-12-17-externe-umleitung-in-hugo/</link>
+      <pubDate>Sun, 17 Dec 2023 10:55:00 +0200</pubDate>
+      <guid>https://maik.io/notes/2023-12-17-externe-umleitung-in-hugo/</guid>
+      <description>&lt;p&gt;Als Blogger hatte ich heute den Wunsch, URLs, die auf ein Unterverzeichnis zeigen, auch extern umzuleiten.&lt;/p&gt;
+&lt;p&gt;In dem Blogpost »&lt;a href=&#34;https://dannorth.net/hugo-redirects/#the-solution&#34; title=&#34;Using Hugo as a redirect service&#34; target=&#34;_blank&#34; &gt;Using Hugo as a redirect service&lt;/a&gt;« von Daniel Terhorst-North stieß ich auf eine super schlanke Lösung.&lt;/p&gt;
+&lt;p&gt;Um dies zu erreichen, muss die folgende Datei im Theme-Ordner angelegt werden: &lt;code&gt;/layouts/redirect/single.html&lt;/code&gt;.&lt;/p&gt;
+&lt;p&gt;Der Datei muss der folgende Quellcode hinzugefügt werden:&lt;/p&gt;
+&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;{{- template &amp;#34;_internal/alias.html&amp;#34; (dict &amp;#34;Permalink&amp;#34; .Params.target) -}}
+&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;Nun kann man eine Datei erstellen und die Weiterleitung mit den folgenden vier Zeilen definieren. Dabei bestimmt der Dateiname auch das Verzeichnis der Quell-URL:&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Als Blogger hatte ich heute den Wunsch, URLs, die auf ein Unterverzeichnis zeigen, auch extern umzuleiten.</p>
+<p>In dem Blogpost »<a href="https://dannorth.net/hugo-redirects/#the-solution" title="Using Hugo as a redirect service" target="_blank" >Using Hugo as a redirect service</a>« von Daniel Terhorst-North stieß ich auf eine super schlanke Lösung.</p>
+<p>Um dies zu erreichen, muss die folgende Datei im Theme-Ordner angelegt werden: <code>/layouts/redirect/single.html</code>.</p>
+<p>Der Datei muss der folgende Quellcode hinzugefügt werden:</p>
+<pre tabindex="0"><code>{{- template &#34;_internal/alias.html&#34; (dict &#34;Permalink&#34; .Params.target) -}}
+</code></pre><p>Nun kann man eine Datei erstellen und die Weiterleitung mit den folgenden vier Zeilen definieren. Dabei bestimmt der Dateiname auch das Verzeichnis der Quell-URL:</p>
+<pre tabindex="0"><code>---
+type: redirect
+target: https://google.de
+---
+</code></pre>]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Ghost Bookmarklet</title>
+      <link>https://maik.io/notes/2021-12-23-ghost-bookmarklet/</link>
+      <pubDate>Thu, 23 Dec 2021 22:29:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2021-12-23-ghost-bookmarklet/</guid>
+      <description>&lt;p&gt;Nach meinem Wechsel von Grav zu Ghost muss ich den einen oder anderen Artikel nochmal anpassen. Damit ich schnell vom Frontend ins Backend wechseln kann, habe ich mir ein supersimples Bookmarklet geschrieben. Einfach folgenden Code als Lesezeichen speichern.&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-javascript&#34; data-lang=&#34;javascript&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;nx&#34;&gt;javascript&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;:&lt;/span&gt;&lt;span class=&#34;nb&#34;&gt;window&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;.&lt;/span&gt;&lt;span class=&#34;nx&#34;&gt;location&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;.&lt;/span&gt;&lt;span class=&#34;nx&#34;&gt;href&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;=&lt;/span&gt;&lt;span class=&#34;nb&#34;&gt;window&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;.&lt;/span&gt;&lt;span class=&#34;nx&#34;&gt;location&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;.&lt;/span&gt;&lt;span class=&#34;nx&#34;&gt;href&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;+&lt;/span&gt;&lt;span class=&#34;s1&#34;&gt;&amp;#39;/edit&amp;#39;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Nachdem man auf das Lesezeichen klickt, wechselt der Browser auf &lt;code&gt;http://DEINEBLOG.URL/edit&lt;/code&gt; und sofern du eingeloggt bist, kannst du den Artikel direkt bearbeiten.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Nach meinem Wechsel von Grav zu Ghost muss ich den einen oder anderen Artikel nochmal anpassen. Damit ich schnell vom Frontend ins Backend wechseln kann, habe ich mir ein supersimples Bookmarklet geschrieben. Einfach folgenden Code als Lesezeichen speichern.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-javascript" data-lang="javascript"><span class="line"><span class="cl"><span class="nx">javascript</span><span class="o">:</span><span class="nb">window</span><span class="p">.</span><span class="nx">location</span><span class="p">.</span><span class="nx">href</span><span class="o">=</span><span class="nb">window</span><span class="p">.</span><span class="nx">location</span><span class="p">.</span><span class="nx">href</span><span class="o">+</span><span class="s1">&#39;/edit&#39;</span><span class="p">;</span>
+</span></span></code></pre></div><p>Nachdem man auf das Lesezeichen klickt, wechselt der Browser auf <code>http://DEINEBLOG.URL/edit</code> und sofern du eingeloggt bist, kannst du den Artikel direkt bearbeiten.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Open Graph / Twitter Cards in Grav</title>
+      <link>https://maik.io/notes/2019-05-21-open-graph-twitter-cards-in-grav/</link>
+      <pubDate>Tue, 21 May 2019 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2019-05-21-open-graph-twitter-cards-in-grav/</guid>
+      <description>&lt;p&gt;Vor einigen Wochen wechselte ich mein Content Management System von Kirby zu Grav. Die Gründe dafür findet ihr &lt;a href=&#34;https://maik.io/notes/2019-02-22-ciao-kirby-cms/&#34; target=&#34;_blank&#34; &gt;hier&lt;/a&gt;. Nach dem Wechsel fehlt es immer noch an Kleinigkeiten. Zum Beispiel habe ich noch keine Vorschaugrafiken, wenn man einen Link meines Blogs teilt. Das wollte ich nun nachholen und hier kurz aufzeigen, mit welcher sehr einfachen Lösung ich das Problem bewältigt habe.&lt;/p&gt;
+&lt;p&gt;Der &lt;a href=&#34;http://ogp.me&#34; target=&#34;_blank&#34; &gt;Open Graph&lt;/a&gt; ist einer der wenigen guten Dinge, die aus dem Hause Facebook kommen. Er standardisiert die Weitergabe von Metainformationen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Vor einigen Wochen wechselte ich mein Content Management System von Kirby zu Grav. Die Gründe dafür findet ihr <a href="https://maik.io/notes/2019-02-22-ciao-kirby-cms/" target="_blank" >hier</a>. Nach dem Wechsel fehlt es immer noch an Kleinigkeiten. Zum Beispiel habe ich noch keine Vorschaugrafiken, wenn man einen Link meines Blogs teilt. Das wollte ich nun nachholen und hier kurz aufzeigen, mit welcher sehr einfachen Lösung ich das Problem bewältigt habe.</p>
+<p>Der <a href="http://ogp.me" target="_blank" >Open Graph</a> ist einer der wenigen guten Dinge, die aus dem Hause Facebook kommen. Er standardisiert die Weitergabe von Metainformationen.</p>
+<p>Eigentlich sind hier keine <code>if</code>-Schleifen nötig, da alle Informationen bei jeder Seite oder jedem Blogpost vorliegen sollten. Nur beim Vorschaubild gibt es eine kleine Abweichung, da ich in Kirby mit der Taxonomie <code>coverimage</code> gearbeitet habe. Diese Metainformationen möchte ich natürlich weiter nutzen, daher rufe ich in der letzten Zeile für das Attribut <code>og:image</code> den Wert von <code>coverimage</code> auf, sollte <code>coverimage</code> nicht gegeben sein, wird das erste Bild im Ordner genommen.</p>
+<p>Hier also mein Code für Open Graph</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-Html" data-lang="Html"><span class="line"><span class="cl"><span class="p">&lt;</span><span class="nt">meta</span> <span class="na">name</span><span class="o">=</span><span class="s">&#34;og:site_name&#34;</span> <span class="na">property</span><span class="o">=</span><span class="s">&#34;og:site_name&#34;</span> <span class="na">content</span><span class="o">=</span><span class="s">&#34;{{ site.title }}&#34;</span> <span class="p">/&gt;</span>
+</span></span><span class="line"><span class="cl"><span class="p">&lt;</span><span class="nt">meta</span> <span class="na">name</span><span class="o">=</span><span class="s">&#34;og:title&#34;</span> <span class="na">property</span><span class="o">=</span><span class="s">&#34;og:title&#34;</span> <span class="na">content</span><span class="o">=</span><span class="s">&#34;{{ page.title }}&#34;</span> <span class="p">/&gt;</span>
+</span></span><span class="line"><span class="cl"><span class="p">&lt;</span><span class="nt">meta</span> <span class="na">name</span><span class="o">=</span><span class="s">&#34;og:description&#34;</span> <span class="na">property</span><span class="o">=</span><span class="s">&#34;og:description&#34;</span> <span class="na">content</span><span class="o">=</span><span class="s">&#34;{{ page.summary|e }}&#34;</span> <span class="p">/&gt;</span>
+</span></span><span class="line"><span class="cl"><span class="p">&lt;</span><span class="nt">meta</span> <span class="na">name</span><span class="o">=</span><span class="s">&#34;og:type&#34;</span> <span class="na">property</span><span class="o">=</span><span class="s">&#34;og:type&#34;</span> <span class="na">content</span><span class="o">=</span><span class="s">&#34;article&#34;</span> <span class="p">/&gt;</span>
+</span></span><span class="line"><span class="cl"><span class="p">&lt;</span><span class="nt">meta</span> <span class="na">name</span><span class="o">=</span><span class="s">&#34;og:url&#34;</span> <span class="na">property</span><span class="o">=</span><span class="s">&#34;og:url&#34;</span> <span class="na">content</span><span class="o">=</span><span class="s">&#34;{{ page.url(true) }}&#34;</span> <span class="p">/&gt;</span>
+</span></span><span class="line"><span class="cl"><span class="p">&lt;</span><span class="nt">meta</span> <span class="na">name</span><span class="o">=</span><span class="s">&#34;og:image&#34;</span> <span class="na">property</span><span class="o">=</span><span class="s">&#34;og:image&#34;</span> <span class="na">content</span><span class="o">=</span><span class="s">&#34;{{ uri.base ~ (page.header.coverimage ? page.media.images[page.header.coverimage].url : page.media.images|first.url) }}&#34;</span> <span class="p">/&gt;</span>
+</span></span></code></pre></div><p>Twitter Cards sind im Wesentlichen dasselbe, haben aber kleine Abweichungen.</p>
+<p>Eine nennenswerte Abweichung ist das Attribut <code>twitter:site</code>. Hier kann man den Twitter-Account einer Seite hinterlegen. Es gäbe laut der <a href="https://developer.twitter.com/en/docs/tweets/optimize-with-cards/guides/getting-started" target="_blank" >Dokumentation</a> auch noch das Attribut <code>twitter:creator</code>. In meinem Fall wären das aber derselbe Account, daher habe ich auf <code>twitter:creator</code> verzichtet.</p>
+<p>Beim Attribut <code>twitter:image</code> bin ich genauso verfahren wie bei <code>og:image</code>.</p>
+<p>Wie folgt der Code für Twitter Cards</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-HTML" data-lang="HTML"><span class="line"><span class="cl"><span class="p">&lt;</span><span class="nt">meta</span> <span class="na">name</span><span class="o">=</span><span class="s">&#34;twitter:card&#34;</span> <span class="na">property</span><span class="o">=</span><span class="s">&#34;twitter:card&#34;</span> <span class="na">content</span><span class="o">=</span><span class="s">&#34;summary&#34;</span> <span class="p">/&gt;</span>
+</span></span><span class="line"><span class="cl"><span class="p">&lt;</span><span class="nt">meta</span> <span class="na">name</span><span class="o">=</span><span class="s">&#34;twitter:site&#34;</span> <span class="na">property</span><span class="o">=</span><span class="s">&#34;twitter:site&#34;</span> <span class="na">content</span><span class="o">=</span><span class="s">&#34;@maik_wi&#34;</span> <span class="p">/&gt;</span>
+</span></span><span class="line"><span class="cl"><span class="p">&lt;</span><span class="nt">meta</span> <span class="na">name</span><span class="o">=</span><span class="s">&#34;twitter:title&#34;</span> <span class="na">property</span><span class="o">=</span><span class="s">&#34;twitter:title&#34;</span> <span class="na">content</span><span class="o">=</span><span class="s">&#34;{{ page.title }}&#34;</span> <span class="p">/&gt;</span>
+</span></span><span class="line"><span class="cl"><span class="p">&lt;</span><span class="nt">meta</span> <span class="na">name</span><span class="o">=</span><span class="s">&#34;twitter:description&#34;</span> <span class="na">property</span><span class="o">=</span><span class="s">&#34;twitter:description&#34;</span> <span class="na">content</span><span class="o">=</span><span class="s">&#34;{{ page.summary|e }}&#34;</span> <span class="p">/&gt;</span>
+</span></span><span class="line"><span class="cl"><span class="p">&lt;</span><span class="nt">meta</span> <span class="na">name</span><span class="o">=</span><span class="s">&#34;twitter:image&#34;</span> <span class="na">property</span><span class="o">=</span><span class="s">&#34;twitter:image&#34;</span> <span class="na">content</span><span class="o">=</span><span class="s">&#34;{{ uri.base ~ (page.header.coverimage ? page.media.images[page.header.coverimage].url : page.media.images|first.url) }}&#34;</span> <span class="p">/&gt;</span>
+</span></span></code></pre></div><p>In meinem Theme steckt der ganze Metakram in <code>base.html.twig</code> in <code>assets</code>.</p>
+<p>In der <a href="https://learn.getgrav.org/16/content/headers" target="_blank" >Dokumentation von Grav</a> findet man auch noch ein nützliches Beispiel.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Ciao Kirby CMS</title>
+      <link>https://maik.io/notes/2019-02-22-ciao-kirby-cms/</link>
+      <pubDate>Fri, 22 Feb 2019 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2019-02-22-ciao-kirby-cms/</guid>
+      <description>&lt;p&gt;Nachdem sich &lt;a href=&#34;https://twitter.com/bastianallgeier?lang=de&#34; target=&#34;_blank&#34; &gt;Bastian Allgeier&lt;/a&gt; entschieden hat, dass &lt;a href=&#34;https://getkirby.com&#34; target=&#34;_blank&#34; &gt;Kirby CMS&lt;/a&gt; nicht mehr für private kleine Blogs &lt;a href=&#34;https://twitter.com/getkirby/status/1085626654511239173&#34; target=&#34;_blank&#34; &gt;gedacht ist&lt;/a&gt;, habe ich nach Alternativen gesucht.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Yes. We know that Kirby might no longer work for personal small sites, but the license model didn’t work for us at all as a small team that tries to be sustainable. I’m sorry. – @getkirby &lt;a href=&#34;https://twitter.com/getkirby/status/1085626654511239173&#34; target=&#34;_blank&#34; &gt;16. Jan. 2019&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Denn langfristig wird es für Kirby 2 keinen Support mehr geben, und das bedeutet potenzielle Sicherheitslücken.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Nachdem sich <a href="https://twitter.com/bastianallgeier?lang=de" target="_blank" >Bastian Allgeier</a> entschieden hat, dass <a href="https://getkirby.com" target="_blank" >Kirby CMS</a> nicht mehr für private kleine Blogs <a href="https://twitter.com/getkirby/status/1085626654511239173" target="_blank" >gedacht ist</a>, habe ich nach Alternativen gesucht.</p>
+<blockquote>
+<p>Yes. We know that Kirby might no longer work for personal small sites, but the license model didn’t work for us at all as a small team that tries to be sustainable. I’m sorry. – @getkirby <a href="https://twitter.com/getkirby/status/1085626654511239173" target="_blank" >16. Jan. 2019</a></p>
+</blockquote>
+<p>Denn langfristig wird es für Kirby 2 keinen Support mehr geben, und das bedeutet potenzielle Sicherheitslücken.</p>
+<blockquote>
+<p>We will provide security releases for v2 at least until 31. December 2019. If you need extended support for your projects afterward please get in contact. <a href="mailto:support@getkirby.com" >support@getkirby.com</a> – <a href="https://forum.getkirby.com/t/kirby-3-is-here-faqs-and-more/12309" target="_blank" >Bastian Allgeier</a></p>
+</blockquote>
+<p>Es gibt inzwischen viele <a href="https://de.wikipedia.org/wiki/Flat-File-Content-Management-System" target="_blank" >Flat-File CMS</a>, die wie Kirby auf Markdown setzen. Ich habe mich schlussendlich für <a href="https://getgrav.org" target="_blank" >Grav</a> entschieden. Ich habe zwar auch kurz damit geliebäugelt, wieder zurück zu WordPress zu gehen, aber das erschien mir unklug und wie <a href="https://www.cyon.ch/blog/5-Gruende-warum-ein-Flat-File-CMS-die-bessere-Wahl-ist" target="_blank" >ein Schritt zurück</a>.</p>
+<p>Um die alten Beiträge kompatibel zu Grav zu machen, musste ich nur alle <code>.txt</code>-Files in <code>.md</code> umbenennen und die Formatierung im <em>Header</em> etwas umschreiben.</p>
+<p>Kirby verwendet eine Formatierung, die etwa so aussieht:</p>
+<pre tabindex="0"><code>----
+Title: Ich bin eine Überschrift
+----
+Date: 2019-01-01
+----
+Meta: Hier können Metainformationen stehen
+----
+Text: Text des Blogposts
+</code></pre><p>Grav setzt auf die gleiche Formatierung wie zum Beispiel <a href="https://jekyllrb.com" target="_blank" >Jekyll</a>, also wie folgt:</p>
+<pre tabindex="0"><code>---
+Title: Ich bin eine Überschrift
+Date: 01-01-2019
+Meta: Hier können Metainformationen stehen
+---
+</code></pre><p>Meine erste Überlegung ging hin zu einem Bash- oder Pythonscript. Kurz damit beschäftigt fiel mir auf, dass man das mit Suchen und Ersetzen auch über GUI-Tools lösen kann. Skripte sind nicht immer der beste Workflow, denn wenn ein Skript einmal läuft, verliert man auch schnell den Überblick, was es gerade tut beziehungsweise getan hat.</p>
+<p>Ich habe die Änderung unter macOS mit der App <em>MassReplaceIt</em> von <a href="http://www.hexmonkeysoftware.com" target="_blank" >HexMonkey Software</a> gemacht. Es handelt sich um Freeware, die es gefühlt schon 100 Jahre für den Mac gibt. Sie wird noch gepflegt und funktioniert unter <em>Mojave</em> ausgezeichnet.</p>
+<p>Als Erstes habe ich mir ein Backup angelegt und eine zweite Kopie zum Testen offline auf meinen Mac gezogen. Dann das Verzeichnis der Testumgebung in MassReplaceIt auswählen und schon geht&rsquo;s ans Eingemachte.</p>
+<p>Die unnötigen Bindestriche bekommt man ziemlich einfach weg, aber wie sieht es mit dem Datum aus? Das ist mit <a href="https://de.wikipedia.org/wiki/Regul%C3%A4rer_Ausdruck" target="_blank" >Regulären Ausdrücken</a> auch nicht schwer. Damit habe ich schon mal gearbeitet. Wer damit noch nie in Kontakt kam, lernt das auch innerhalb eines Nachmittags. Über Onlinetools kann man das auch erst mal üben bzw. testen. Ich habe auf <a href="https://regexr.com" target="_blank" >regexr.com</a> getestet und als ich auch das Datum umschreiben konnte, auch das in der Testumgebung geändert.</p>
+<p><img loading="lazy" src="https://file.maik.io/2021/2021-12-bild-von-massreplaceit-und-regulaereren-ausdruecken.png#center" alt="Ein Programm die eine Suche mit regulären Ausdrücken zeigt"  />
+</p>
+<p>Neben unschönen Dummheiten habe ich noch ein paar Änderungen im Sinne des Datenschutzes mitgeändert. Zum Beispiel binde ich nun keine YouTube-Videos direkt ein, sondern verlinke diese nur noch.</p>
+<p>Nachdem der Content umgewandelt war, musste ich mir ein neues Aussehen für das Blog holen. Ich habe mich für <a href="https://github.com/getgrav/grav-theme-cacti" target="_blank" >Cacti</a> entschieden und schon mal kleinere Änderungen vorgenommen. Nachdem ich das CMS, das Template und den Content hatte, stand der Wechsel von Uberspace 6 auf <a href="https://uberspace.de/whatisu7" target="_blank" >Uberspace 7</a> an. Das hat sich leider sehr gezogen, aber ist nun auch geschafft und das Blog wieder modern unterwegs.</p>
+<p>Welches CMS nutzt du? Schreib mir gerne auf Twitter.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Bilder werden in WordPress nicht angezeigt</title>
+      <link>https://maik.io/notes/2009-05-08-bilder-werder-in-wordpress-nicht-angezeigt/</link>
+      <pubDate>Fri, 08 May 2009 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2009-05-08-bilder-werder-in-wordpress-nicht-angezeigt/</guid>
+      <description>&lt;p&gt;Ich hatte in letzter Zeit das Problem, dass, wenn ich einen Post vom iPhone oder von &lt;a href=&#34;http://download.live.com/writer&#34; target=&#34;_blank&#34; &gt;Windows Live Writer&lt;/a&gt; geschrieben habe, der Bildcode zerschossen war. Geschrieben habe ich folgenden HTML-Code:&lt;/p&gt;
+&lt;p&gt;&lt;code&gt;&amp;lt;img src=”http://test.de/wp-content/uploads/2009/05/test.jpg” border=”0″ alt=”DSA00005.JPG” width=”431″ height=”284″ /&amp;gt;&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;Im Blog kam aber Folgendes an:&lt;/p&gt;
+&lt;p&gt;&lt;code&gt;img src=”http://test.de/wp-content/uploads/2009/05/test.jpg” border=”0″ alt=”DSA00005.JPG” width=”431″ height=”284″ /&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;Es wurden also alle &lt;code&gt;&amp;lt;&lt;/code&gt; und &lt;code&gt;&amp;gt;&lt;/code&gt; entfernt.&lt;/p&gt;
+&lt;p&gt;Ich habe einige deutsche WordPress-Foren durchsucht, wurde schlussendlich aber im offiziellen englischen WordPress-Forum fündig.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Ich hatte in letzter Zeit das Problem, dass, wenn ich einen Post vom iPhone oder von <a href="http://download.live.com/writer" target="_blank" >Windows Live Writer</a> geschrieben habe, der Bildcode zerschossen war. Geschrieben habe ich folgenden HTML-Code:</p>
+<p><code>&lt;img src=”http://test.de/wp-content/uploads/2009/05/test.jpg” border=”0″ alt=”DSA00005.JPG” width=”431″ height=”284″ /&gt;</code></p>
+<p>Im Blog kam aber Folgendes an:</p>
+<p><code>img src=”http://test.de/wp-content/uploads/2009/05/test.jpg” border=”0″ alt=”DSA00005.JPG” width=”431″ height=”284″ /</code></p>
+<p>Es wurden also alle <code>&lt;</code> und <code>&gt;</code> entfernt.</p>
+<p>Ich habe einige deutsche WordPress-Foren durchsucht, wurde schlussendlich aber im offiziellen englischen WordPress-Forum fündig.</p>
+<p>Das Problem liegt nicht direkt bei euch, sondern bei dem Server, auf dem eure WordPress-Installation läuft. Hier wurde vergessen, ein PHP-Update einzuspielen.</p>
+<p><strong>Aber was könnt ihr nun tun?</strong></p>
+<p>Im ersten Schritt könnt ihr natürlich euren Administrator fragen, wann das Update eingespielt wird. Alternativ könnt ihr <a href="http://wordpress.org/extend/plugins/libxml2-fix/" target="_blank" >dieses Plug-In</a> in WordPress installieren und das Problem wird umgangen.</p>
+<p>Wenn ich euch geholfen habe, würde ich mich über einen kleinen Kommentar wirklich freuen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

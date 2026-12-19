@@ -1,0 +1,548 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>agi on maik.io</title>
+    <link>https://maik.io/tags/agi/</link>
+    <description>Recent content in agi on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Tue, 06 Oct 2026 10:28:29 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/agi/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>In der grundlegenden Technik</title>
+      <link>https://maik.io/notes/2026-10-06-in-der-grundlegenden-technik/</link>
+      <pubDate>Tue, 06 Oct 2026 10:28:29 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-10-06-in-der-grundlegenden-technik/</guid>
+      <description>&lt;p&gt;Tim Elsner schreibt in »&lt;a href=&#34;https://www.golem.de/news/mein-irrtum-warum-die-grenzen-von-llms-weiter-entfernt-sind-als-ich-dachte-2610-213065.html&#34; title=&#34;Mein Irrtum: Warum die Grenzen von LLMs weiter entfernt sind, als ich dachte - Golem&#34; target=&#34;_blank&#34; &gt;Mein Irrtum: Warum die Grenzen von LLMs weiter entfernt sind, als ich dachte&lt;/a&gt;« für golem.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Das Wachstum von Daten und Rechenleistung, selbst von besseren Trainingsstrategien, wird uns keine echte Intelligenz bescheren. Dafür ist das aktuelle Grundprinzip, wie LLMs funktionieren, zu limitiert.&lt;/p&gt;
+&lt;p&gt;Denn das ist im Kern immer noch eine mittlerweile neun Jahre alte Veröffentlichung, etwas nachjustiert und technisch modernisiert. Für echten Fortschritt bräuchte es aber Innovationen in der grundlegenden Technik, die hinter LLMs steckt.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Tim Elsner schreibt in »<a href="https://www.golem.de/news/mein-irrtum-warum-die-grenzen-von-llms-weiter-entfernt-sind-als-ich-dachte-2610-213065.html" title="Mein Irrtum: Warum die Grenzen von LLMs weiter entfernt sind, als ich dachte - Golem" target="_blank" >Mein Irrtum: Warum die Grenzen von LLMs weiter entfernt sind, als ich dachte</a>« für golem.de</p>
+<blockquote>
+<p>Das Wachstum von Daten und Rechenleistung, selbst von besseren Trainingsstrategien, wird uns keine echte Intelligenz bescheren. Dafür ist das aktuelle Grundprinzip, wie LLMs funktionieren, zu limitiert.</p>
+<p>Denn das ist im Kern immer noch eine mittlerweile neun Jahre alte Veröffentlichung, etwas nachjustiert und technisch modernisiert. Für echten Fortschritt bräuchte es aber Innovationen in der grundlegenden Technik, die hinter LLMs steckt.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Die teuerste Wette der Geschichte</title>
+      <link>https://maik.io/notes/2026-03-10-wette/</link>
+      <pubDate>Tue, 10 Mar 2026 19:31:24 +0100</pubDate>
+      <guid>https://maik.io/notes/2026-03-10-wette/</guid>
+      <description>KI verspricht die Lösung für alles. Krebs. Armut. Klimawandel. Universellen Wohlstand. Der folgende Text versucht zu erklären, warum ich das für eine der teuersten und riskantesten Wetten der Geschichte halte, und warum ihr Platzen kaum zu vermeiden ist.</description>
+      <content:encoded>
+      <![CDATA[
+
+
+<div class="goat svg-container ">
+  
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      font-family="ui-monospace, SFMono-Regular, 'SF Mono',Menlo, Monaco, Consolas, monospace;"
+      
+        viewBox="0 0 704 537"
+      >
+      <g transform='translate(8,16)'>
+<circle cx='0' cy='304' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='0' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='16' cy='304' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='16' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='32' cy='304' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='32' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='48' cy='288' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='48' cy='304' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='48' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='48' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='64' cy='272' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='64' cy='320' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='64' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='64' cy='384' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='80' cy='272' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='80' cy='288' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='80' cy='304' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='80' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='80' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='80' cy='384' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='96' cy='320' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='96' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='96' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='96' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='96' cy='384' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='112' cy='320' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='112' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='112' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='112' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='112' cy='384' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='112' cy='400' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='128' cy='320' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='128' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='128' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='128' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='128' cy='384' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='128' cy='400' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='144' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='144' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='144' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='144' cy='384' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='144' cy='400' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='160' cy='224' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='160' cy='240' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='160' cy='256' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='160' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='160' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='160' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='160' cy='384' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='160' cy='400' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='160' cy='416' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='176' cy='96' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='176' cy='112' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='176' cy='208' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='176' cy='224' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='176' cy='256' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='176' cy='272' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='176' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='176' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='176' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='176' cy='384' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='176' cy='400' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='176' cy='416' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='192' cy='80' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='192' cy='128' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='192' cy='144' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='192' cy='192' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='192' cy='208' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='192' cy='272' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='192' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='192' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='192' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='192' cy='384' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='192' cy='400' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='192' cy='416' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='208' cy='64' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='208' cy='80' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='208' cy='96' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='208' cy='112' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='208' cy='160' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='208' cy='176' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='208' cy='192' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='208' cy='240' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='208' cy='256' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='208' cy='272' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='208' cy='288' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='208' cy='304' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='208' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='208' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='208' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='208' cy='384' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='208' cy='400' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='208' cy='416' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='208' cy='464' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='208' cy='480' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='224' cy='64' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='224' cy='80' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='224' cy='96' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='224' cy='112' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='224' cy='128' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='224' cy='144' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='224' cy='192' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='224' cy='224' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='224' cy='240' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='224' cy='256' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='224' cy='272' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='224' cy='320' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='224' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='224' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='224' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='224' cy='384' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='224' cy='400' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='224' cy='416' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='224' cy='432' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='224' cy='448' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='224' cy='464' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='224' cy='480' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='240' cy='48' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='240' cy='64' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='240' cy='80' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='240' cy='96' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='240' cy='112' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='240' cy='128' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='240' cy='144' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='240' cy='160' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='240' cy='176' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='240' cy='192' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='240' cy='208' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='240' cy='224' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='240' cy='272' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='240' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='240' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='240' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='240' cy='384' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='240' cy='400' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='240' cy='416' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='240' cy='432' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='240' cy='448' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='240' cy='464' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='240' cy='480' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='256' cy='48' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='256' cy='96' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='256' cy='112' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='256' cy='128' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='256' cy='144' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='256' cy='160' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='256' cy='176' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='256' cy='192' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='256' cy='208' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='256' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='256' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='256' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='256' cy='384' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='256' cy='400' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='256' cy='416' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='256' cy='432' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='256' cy='448' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='256' cy='464' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='256' cy='480' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='272' cy='48' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='272' cy='128' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='272' cy='144' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='272' cy='160' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='272' cy='176' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='272' cy='192' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='272' cy='208' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='272' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='272' cy='384' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='272' cy='400' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='272' cy='416' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='272' cy='432' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='272' cy='448' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='272' cy='464' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='272' cy='480' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='288' cy='32' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='288' cy='144' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='288' cy='160' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='288' cy='176' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='288' cy='192' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='288' cy='320' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='288' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='288' cy='384' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='288' cy='400' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='288' cy='416' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='288' cy='432' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='288' cy='448' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='288' cy='464' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='288' cy='480' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='304' cy='32' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='304' cy='128' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='304' cy='160' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='304' cy='176' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='304' cy='192' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='304' cy='240' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='304' cy='256' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='304' cy='320' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='304' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='304' cy='400' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='304' cy='416' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='304' cy='432' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='304' cy='448' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='320' cy='32' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='320' cy='48' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='320' cy='128' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='320' cy='160' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='320' cy='176' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='320' cy='240' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='320' cy='256' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='320' cy='320' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='320' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='320' cy='400' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='336' cy='32' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='336' cy='48' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='336' cy='64' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='336' cy='80' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='336' cy='128' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='336' cy='160' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='336' cy='176' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='336' cy='320' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='336' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='336' cy='400' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='336' cy='416' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='336' cy='432' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='352' cy='32' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='352' cy='48' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='352' cy='64' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='352' cy='80' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='352' cy='96' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='352' cy='112' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='352' cy='160' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='352' cy='176' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='352' cy='304' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='352' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='352' cy='400' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='352' cy='432' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='368' cy='32' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='368' cy='48' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='368' cy='64' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='368' cy='80' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='368' cy='96' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='368' cy='112' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='368' cy='128' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='368' cy='144' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='368' cy='160' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='368' cy='176' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='368' cy='288' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='368' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='368' cy='400' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='368' cy='416' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='368' cy='464' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='384' cy='64' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='384' cy='80' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='384' cy='96' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='384' cy='112' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='384' cy='128' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='384' cy='144' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='384' cy='160' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='384' cy='176' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='384' cy='256' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='384' cy='288' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='384' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='384' cy='400' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='384' cy='432' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='400' cy='96' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='400' cy='112' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='400' cy='128' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='400' cy='144' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='400' cy='160' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='400' cy='176' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='400' cy='272' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='400' cy='288' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='400' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='400' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='400' cy='400' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='400' cy='416' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='416' cy='128' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='416' cy='144' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='416' cy='160' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='416' cy='176' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='416' cy='224' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='416' cy='240' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='416' cy='288' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='416' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='416' cy='384' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='416' cy='464' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='416' cy='480' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='432' cy='144' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='432' cy='160' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='432' cy='176' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='432' cy='224' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='432' cy='240' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='432' cy='288' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='432' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='432' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='432' cy='384' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='432' cy='400' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='432' cy='416' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='432' cy='432' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='432' cy='448' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='432' cy='464' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='432' cy='480' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='448' cy='144' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='448' cy='160' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='448' cy='192' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='448' cy='208' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='448' cy='304' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='448' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='448' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='448' cy='384' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='448' cy='400' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='448' cy='416' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='448' cy='432' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='448' cy='448' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='448' cy='464' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='448' cy='480' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='464' cy='128' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='464' cy='144' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='464' cy='160' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='464' cy='224' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='464' cy='240' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='464' cy='256' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='464' cy='272' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='464' cy='288' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='464' cy='304' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='464' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='464' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='464' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='464' cy='384' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='464' cy='400' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='464' cy='416' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='464' cy='432' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='480' cy='128' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='480' cy='144' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='480' cy='304' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='480' cy='320' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='480' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='480' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='480' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='480' cy='384' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='480' cy='400' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='496' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='496' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='496' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='496' cy='384' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='496' cy='400' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='512' cy='320' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='512' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='512' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='512' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='512' cy='384' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='512' cy='400' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='528' cy='320' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='528' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='528' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='528' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='528' cy='384' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='544' cy='304' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='544' cy='320' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='544' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='544' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='544' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='544' cy='384' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='560' cy='304' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='560' cy='320' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='560' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='560' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='560' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='560' cy='384' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='576' cy='112' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='576' cy='128' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='576' cy='144' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='576' cy='288' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='576' cy='304' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='576' cy='320' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='576' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='576' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='576' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='592' cy='96' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='592' cy='160' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='592' cy='176' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='592' cy='288' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='592' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='592' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='592' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='608' cy='96' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='608' cy='128' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='608' cy='144' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='608' cy='192' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='608' cy='208' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='608' cy='256' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='608' cy='272' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='608' cy='288' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='608' cy='304' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='608' cy='320' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='608' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='624' cy='96' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='624' cy='128' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='624' cy='160' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='624' cy='176' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='624' cy='224' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='624' cy='240' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='624' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='624' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='640' cy='96' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='640' cy='144' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='640' cy='192' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='640' cy='208' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='640' cy='224' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='640' cy='272' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='640' cy='288' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='640' cy='304' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='640' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='656' cy='112' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='656' cy='128' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='656' cy='144' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='656' cy='224' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='656' cy='256' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='656' cy='320' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='656' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='672' cy='224' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='672' cy='240' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='672' cy='256' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='672' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='672' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='688' cy='256' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='688' cy='320' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='688' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='688' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='688' cy='384' r='6' stroke='currentColor' fill='currentColor'></circle>
+</g>
+
+      
+
+      <style>
+        svg circle[fill="#fff"] {
+          fill: none;
+          stroke: var(--primary);
+        }
+        svg circle[fill="currentColor"] {
+          fill: var(--primary);
+          stroke: var(--primary);
+        }
+      </style>
+    </svg>
+  
+</div>
+<p>Es ist der 30. November 2022. In Deutschland läuft die Fußball-WM. Donald Trump hat zwei Wochen zuvor seine Kandidatur angekündigt. Und ein kleines Unternehmen namens OpenAI bringt ein Produkt auf den Markt, das sich niemand wirklich erklären kann.</p>
+<p>Fünf Tage später hat <a href="https://openai.com/de-DE/index/chatgpt/" target="_blank" >ChatGPT</a> <a href="https://finance.yahoo.com/news/chatgpt-gained-1-million-followers-224523258.html?guccounter=1" target="_blank" >eine Million Nutzer</a>. Nach zwei Monaten sind es <a href="https://www.reuters.com/technology/chatgpt-sets-record-fastest-growing-user-base-analyst-note-2023-02-01/" target="_blank" >hundert Millionen</a>. Kein Produkt in der Geschichte der Menschheit hat sich so schnell verbreitet. OpenAIs Bewertung springt von 30 auf <a href="https://www.handelsblatt.com/technik/it-internet/bewertung-openai-nach-deal-wohl-mit-80-milliarden-dollar-bewertet/100015708.html" target="_blank" >80 Milliarden Dollar</a>, zeitweise auf 90. Das entspricht ungefähr dem <a href="https://companiesmarketcap.com/mercedes-benz-group/marketcap/" target="_blank" >Börsenwert von Mercedes-Benz</a>. Für ein Unternehmen, das bis dahin keinen Cent Umsatz gemacht hatte.</p>
+<p>Seitdem fließen Hunderte Milliarden Dollar in KI-Infrastruktur. Im Januar 2025 kündigt Donald Trump das Projekt Stargate an, <a href="https://www1.wdr.de/nachrichten/trump-ki-entwicklung-stargate-100.html" target="_blank" >500 Milliarden Dollar</a> privates Kapital für KI. Beim KI-Gipfel in Paris einen Monat später werden weitere 109 Milliarden Euro allein für Frankreich <a href="https://www.zeit.de/digital/2025-02/frankreich-ki-gipfel-investitionen-109-milliarden-euro" target="_blank" >zugesagt</a>. Die EU plant 200 Milliarden über ihre Initiative <a href="https://ec.europa.eu/commission/presscorner/detail/de/ip_25_467" target="_blank" >InvestAI</a>. Fast alles soll in Rechenzentren und Chips fließen.</p>
+<p>Die Wette dahinter ist simpel: Wenn wir jetzt genug investieren, holen wir es später rein. Ob das stimmt, weiß niemand. Was man weiß, sind die Kosten.</p>
+<h2 id="was-der-boom-schon-heute-kostet">Was der Boom schon heute kostet</h2>
+<p>Wer eine externe Festplatte kaufen will, zahlt heute deutlich mehr als noch vor einem Jahr. Nicht weil Festplatten schlechter geworden wären. Sondern weil Amazon, Google, Microsoft, Meta und OpenAI gerade alles aufkaufen, was Speicher hat.</p>
+<p>Western Digital und Seagate, zwei der drei noch verbliebenen großen Festplattenhersteller, haben ihr gesamtes Produktionskontingent für 2026 bereits <a href="https://www.heise.de/news/WD-und-Seagate-bestaetigen-Festplatten-fuers-Jahr-2026-ausverkauft-11178815.html" target="_blank" >verkauft</a>. Mit Verträgen bis 2028. Laut dem deutschen Preisvergleichsportal Heise sind die Preise für Festplatten seit Mitte 2025 um 20 bis 50 Prozent gestiegen. Einzelne SSD-Modelle haben sich zwei- bis dreifach verteuert.</p>
+<p>Noch deutlicher trifft es den Arbeitsspeicher. Samsung und SK Hynix kontrollieren gemeinsam rund 70 Prozent des weltweiten DRAM-Marktes. Beide haben ihre Produktion auf hochmargigen KI-Speicher umgestellt. Für normalen Verbraucher-RAM bleibt weniger übrig. Ein DDR5-Kit, das im August 2025 noch 129 Euro kostete, lag im November bei 237 Euro. Das Marktforschungsunternehmen TrendForce prognostiziert für das erste Quartal 2026 weitere Steigerungen von bis zu <a href="https://winfuture.de/news,156616.html" target="_blank" >110 Prozent</a> gegenüber dem Vorjahr.</p>
+<p>Das betrifft nicht nur Unternehmen. Marktforscher von Gartner und IDC rechnen für 2026 mit einem Rückgang der PC-Auslieferungen um knapp <a href="https://www.hardwareluxx.de/index.php/news/allgemein/wirtschaft/68010-trotz-gutem-2025-speicherkrise-k%c3%b6nnte-laut-idc-2026-zum-bremsklotz-f%c3%bcr-pc-verk%c3%a4ufe-werden.html" target="_blank" >zehn Prozent</a>. Das Einsteigersegment unter 500 Euro könnte bis 2028 verschwinden. Der KI-Boom hat einen Effekt, den seine Befürworter selten erwähnen: Er verteuert Alltagstechnik für alle, auch für die, die KI nie benutzen.</p>
+<h2 id="was-er-bringen-soll">Was er bringen soll</h2>
+<p>Die Investitionen rechtfertigen ihre Befürworter mit Produktivitätsversprechen. Das Institut der deutschen Wirtschaft hat im Februar 2025 eine umfangreiche <a href="https://www.iwkoeln.de/fileadmin/user_upload/Studien/Gutachten/PDF/2025/Gutachten_2025-Produktivit%c3%a4t-KI-barrierefrei.pdf" target="_blank" >Studie vorgelegt</a>. Das Ergebnis ist nüchtern. KI wird die Produktivität in Deutschland von 0,4 Prozent jährlich auf 0,9 Prozent bis 2030 und 1,2 Prozent bis 2040 steigern. Die Forscher schreiben ausdrücklich: Ein Produktivitätswunder wird nicht gesehen.</p>
+<p>Zum Vergleich: In den 1990er Jahren wuchs die Arbeitsproduktivität in Deutschland um rund zwei Prozent jährlich. KI bringt uns also bestenfalls auf das schwache Niveau der 2000er Jahre zurück.</p>
+<p>Auf der anderen Seite stehen Investitionen, die damit kaum in Einklang zu bringen sind. OpenAI macht trotz Milliardenbewertung jedes Jahr Verlust. Das Geld kommt von Investoren, die es fast vollständig an dieselben Investoren zurückfließen lassen. Microsoft investierte über 13 Milliarden Dollar in OpenAI, Geld das OpenAI für Microsoft-Produkte ausgibt. Nvidia kündigte 100 Milliarden Dollar an, Geld das OpenAI für Nvidia-Chips ausgeben wird. Oracle berichtet von einem 300-Milliarden-Dollar-Fünfjahresvertrag ab 2027. Es ist ein <a href="https://graceblakeley.substack.com/p/the-ai-circular-economy" target="_blank" >Kreislauf</a>, der nach außen wie Wachstum aussieht und nach innen wie gegenseitige Abhängigkeit funktioniert.</p>
+<h2 id="männer-die-versprechen-verkaufen">Männer, die Versprechen verkaufen</h2>
+<p>Um zu verstehen, wie es so weit kommen konnte, muss man die Männer verstehen, die diesen Boom antreiben. Denn das Muster, das sich dabei zeigt, ist nicht neu.</p>
+<p>Sam Altman, CEO von OpenAI, hat KI als Lösung für nahezu jedes menschliche Problem beschrieben. Krebs. Klimawandel. Armut. Psychische Gesundheit. Demokratie. Universelles Grundeinkommen. Energiekosten gegen null. Universeller extremer Wohlstand für alle. Diese Versprechen sind in zahlreichen Interviews auf Youtube dokumentiert.</p>
+<p>Es ist nicht das erste Mal, dass Altman so vorgeht.</p>
+<p>Vor OpenAI gründete er Loopt, einen standortbasierten Dienst zum Auffinden von Freunden. Er <a href="https://techtonicshifts.blog/2025/12/26/the-dealmaker-who-promised-us-utopia-and-solt-the-world-a-trillion-dollar-bubble/" target="_blank" >vermarktete</a> ihn mit der Sprache von Reichweite und Allgegenwärtigkeit und sammelte insgesamt rund 17 Millionen Dollar ein. Die Plattform habe 50.000 tägliche Nutzer, behauptete er. Als Reuters die tatsächlichen Zahlen recherchierte, waren es rund 500. Altman bestand darauf, die Zahl sei um den Faktor 100 falsch, und versprach Beweise. Die Beweise kamen nie. Loopt wurde verkauft, die Technologie sofort eingestellt, Altman verließ das Unternehmen mit Millionen, sobald er es rechtlich durfte. Investoren warfen dem Deal vor, primär dazu gedient zu haben, Sequoia Capital zu bereichern, das Anteile an Loopt hielt und zwei Vorstandsmitglieder bei Green Dot hatte, dem Käufer.</p>
+<p>Später, als Präsident von Y Combinator, versprach Altman öffentlich, nicht in YC-Unternehmen zu investieren. Recherchen zeigten später, dass bis zu 75 Prozent seines Fonds in YC-Unternehmen flossen.</p>
+<p>Das Muster ist konsistent. Ein großes Versprechen. Eine Zahl, die nicht stimmt. Ein Beweis, der nie kommt. Ein Ausstieg mit Gewinn.</p>
+<p>Altman ist damit nicht allein.</p>
+<p>Elon Musk <a href="https://techtonicshifts.blog/2025/12/26/the-dealmaker-who-promised-us-utopia-and-solt-the-world-a-trillion-dollar-bubble/" target="_blank" >versprach</a> 2015, Tesla-Fahrer würden bald vollständig autonom fahren. Das Versprechen wiederholt er seitdem jährlich, mit immer neuen Zieldaten, die dann verfehlt werden. Teslas eigener Direktor für Autopilot-Software teilte der kalifornischen Kraftfahrzeugbehörde 2021 in einem internen Memo mit, Musks Einschätzung entspreche nicht der technischen Realität. Das System war bis dahin in Hunderte Unfälle verwickelt, die zu schweren Verletzungen und 17 Todesfällen führten. Für einen Mars-Flug nannte Musk 2017 das Jahr 2024. Daraus wurde 2026, dann 2029. Seinen Plan, Tesla zu privatisieren, musste er nach einer SEC-Klage wegen Betrugs mit 20 Millionen Dollar beilegen. Der zuständige Richter schrieb, an der Finanzierung sei nichts Konkretes gewesen.</p>
+<p>Mark Zuckerberg <a href="https://www.theguardian.com/commentisfree/2025/jan/07/new-era-of-lies-mark-zuckerberg-meta-social-media" target="_blank" >kündigte Anfang 2025 an</a>, Facebooks unabhängige Faktenprüfer abzuschaffen. Als Begründung nannte er die Rückkehr zu freier Meinungsäußerung. Die Entscheidung fiel zwei Wochen vor Donald Trumps Rückkehr ins Weiße Haus, nachdem Zuckerberg Dana White, einen engen Trump-Vertrauten, in den Meta-Vorstand berufen und seinen bisherigen Politikchef durch einen republikanisch orientierten Nachfolger ersetzt hatte. Der Real Facebook Oversight Board nannte den Schritt einen Rückzug von jedem vernünftigen Ansatz zur Inhaltsmoderation.</p>
+<p>Drei der mächtigsten Männer im Technologiesektor. Drei Männer, die Versprechen machen, selektiv liefern und längst weitergezogen sind, bevor die Abrechnung kommt.</p>
+<h2 id="wie-openai-sein-versprechen-aufgab">Wie OpenAI sein Versprechen aufgab</h2>
+<p>OpenAI wurde 2015 gegründet, unter anderem von Sam Altman, Elon Musk und Greg Brockman. Die Idee war ungewöhnlich. KI könnte gefährlich werden, wenn Großkonzerne sie kontrollieren. Also gründeten sie eine gemeinnützige Organisation, die ihre Ergebnisse offen teilt. Das Mission Statement von 2016 lautete sinngemäß: Das Ziel ist es, digitale Intelligenz auf eine Weise voranzutreiben, die der Menschheit als Ganzes zugute kommt, ohne durch finanzielle Interessen eingeschränkt zu sein.</p>
+<p>Dann begann das Statement zu schrumpfen.</p>
+<p>2018 fiel der Satz über offenes Teilen weg. 2020 verschwand der Zusatz, dass es der Menschheit als Ganzes dienen solle. 2022 lautete die Mission nur noch: Sicherstellen, dass AGI der ganzen Menschheit nützt. Der Hinweis auf fehlende finanzielle Interessen existiert nicht mehr.</p>
+<p>Parallel dazu veränderte sich die Struktur. 2019 gründete OpenAI eine Capped-Profit-Tochtergesellschaft. Microsoft stieg ein. Im Gegenzug laufen OpenAIs Modelle auf Microsofts Cloud-Infrastruktur. Ein Unternehmen, das gegründet wurde um zu verhindern, dass KI von Großkonzernen kontrolliert wird, ist damit selbst von einem Großkonzern abhängig. Im vergangenen Jahr wurde die Tochtergesellschaft vollständig profitorientiert umgewandelt, ohne Gewinndeckel.</p>
+<h2 id="was-agi-wirklich-bedeutet">Was AGI wirklich bedeutet</h2>
+<p>Im Zentrum von OpenAIs Strategie steht ein Begriff: Artificial General Intelligence, kurz AGI. Eine KI, die in vielen oder allen Bereichen mindestens so leistungsfähig ist wie ein Mensch. OpenAI und Microsoft haben sich intern auf eine konkrete Definition <a href="https://t3n.de/news/agi-definition-openai-microsoft-100-milliarden-benchmark-1665582/" target="_blank" >geeinigt</a>. AGI gilt als erreicht, wenn ein Modell 100 Milliarden Dollar Gewinn erwirtschaftet.</p>
+<p>Das ist eine rein wirtschaftliche Definition. Heruntergebrochen bedeutet das, dass das Modell etwa 1,5 Millionen Arbeitsplätze ersetzen müsste, gerechnet mit durchschnittlichen Arbeitskosten von 60.000 Dollar pro Jahr.</p>
+<p>Das erklärt vieles. OpenAI muss plötzlich sehr viel Geld verdienen, weil genau das darüber entscheidet, ob man nach der eigenen Definition als erstes Unternehmen AGI erreicht hat. Einnahmen sollen aus mehreren Quellen kommen: private Nutzer, Unternehmen, und zunehmend Staaten. Die Klausel, die militärische Verwendung untersagte, wurde aus den Nutzungsbedingungen gestrichen.</p>
+<p>Parallel dazu führte OpenAI Werbung im kostenlosen Abo ein, personalisiert auf Basis früherer Chats. Ein Modell, das einst darauf ausgelegt war, Nutzer möglichst direkt zu einer Antwort zu bringen, entwickelt sich zu einer Plattform, die möglichst viel Zeit in der App halten soll. Das erinnert mehr an TikTok als an das ursprüngliche Versprechen, der Menschheit zu helfen.</p>
+<p>Um politische Rückendeckung zu sichern, spendeten OpenAI-Führungskräfte 26 Millionen Dollar an Trumps Unterstützerorganisationen. Greg Brockman, Vizepräsident von OpenAI, war mit 25 Millionen dabei. Sam Altman mit einer Million. Die Trump-Regierung erließ daraufhin eine Executive Order, die KI-Unternehmen weitgehend von Regulierung freistellt. Das US-Verkehrsministerium lässt inzwischen Gesetze von KI entwerfen. Chefjurist Gregory Zerzan erklärte dazu, die Gesetze müssten nicht perfekt sein, nicht einmal sehr gut. Nur gut genug.</p>
+<h2 id="was-mit-den-modellen-passiert">Was mit den Modellen passiert</h2>
+<p>Wer ChatGPT regelmäßig nutzt, hat vermutlich bemerkt, dass die Qualität schwankt. Auffällig oft kurz bevor ein neues Modell erscheint. Das ist kein Zufall.</p>
+<p>Moderne Sprachmodelle durchlaufen nach dem Training ein Verfahren namens Reinforcement Learning. Das Modell bekommt eine Richtung vorgegeben, welche Antworten es bevorzugen soll, welche Themen es meiden. Das verbessert es in manchen Bereichen, macht es in anderen schlechter. Dazu kommen laufende Anpassungen der internen Anweisungen, nach denen das Modell arbeitet. Auch das kostet Kapazität.</p>
+<p>Dazu kommt das sogenannte Reasoning. Neuere Modelle können vor einer Antwort intern nachdenken. Je länger dieser Prozess, desto präziser die Antwort, aber desto teurer die Berechnung. OpenAI bietet verschiedene Stufen an. In der Praxis gibt es Hinweise, dass das System <a href="https://www.youtube.com/watch?v=GUiKWVLRjrw" target="_blank" >nicht immer liefert</a>, was eingestellt wurde. Wer Extended Thinking auswählt, bekommt manchmal trotzdem eine Antwort ohne sichtbaren Denkblock, fast sofort. In der mobilen App passiert das seit Monaten, mittlerweile auch in der Webversion. OpenAI erklärte, man habe Wartezeiten verkürzen wollen. Dass das auf Kosten der Genauigkeit geht, wurde erst Tage später kommuniziert.</p>
+<p>Es gibt außerdem die begründete Vermutung, dass OpenAI seine Modelle intern vereinfacht, um Rechenkapazität freizumachen. Bei diesem Verfahren, Quantisierung genannt, werden die Parameter des Modells mit geringerer Präzision gespeichert. Ein Modell, das normalerweise 1,5 Terabyte benötigt, lässt sich so auf 180 Gigabyte reduzieren. In standardisierten Tests fällt der Qualitätsverlust kaum auf, ein bis zwei Prozent. In der realen Nutzung kann er erheblich sein. OpenAI kündigte Anfang des Jahres an, GPT-5.2 um 40 Prozent beschleunigt zu haben, ohne ein neues Modell oder reduziertes Reasoning als Ursache zu nennen. Eine andere Erklärung hat das Unternehmen nicht geliefert.</p>
+<p>Das Ergebnis ist vorhersehbar. Modelle werden schlechter. Kurz vor dem Launch des Nachfolgers am deutlichsten, damit der Sprung möglichst groß wirkt. Dann kommt das neue Modell, alles fühlt sich wieder besser an. Der Zyklus beginnt von vorn. Es ist dasselbe Prinzip wie bei Loopt. Das Produkt wird etwas besser verkauft als es ist, und man ist längst weiter, bevor die Realität aufholt.</p>
+<h2 id="wer-am-ende-zahlt">Wer am Ende zahlt</h2>
+<p>Nur fünf Prozent der Nutzer zahlen für ein Abo. Der Rest des Geldes kommt von Investoren, deren Kapital fast vollständig für die Infrastruktur derselben Investoren ausgegeben wird.</p>
+<p>Das Institut der deutschen Wirtschaft kommt nach umfangreicher Analyse zu dem Schluss, dass der versprochene Produktivitätsdurchbruch ausbleibt. Selbst unter optimistischen Annahmen steigt die Produktivität um weniger als ein Prozent pro Jahr. Das rechtfertigt nicht, was gerade ausgegeben wird.</p>
+<p>Währenddessen steigen die Hardwarepreise für alle. Jobs werden abgebaut. Infrastrukturen umgestellt. Alles auf die Wette, dass sich die Aufwände irgendwann rechnen. Die Männer, die diese Wette platziert haben, sind dieselben, die seit Jahren Versprechen machen, Beweise schuldig bleiben und mit Gewinn aussteigen, bevor die Rechnung kommt.</p>
+<p>Das ist keine neue Geschichte. Es ist immer dieselbe.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

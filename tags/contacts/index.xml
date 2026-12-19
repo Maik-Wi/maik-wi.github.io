@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>contacts on maik.io</title>
+    <link>https://maik.io/tags/contacts/</link>
+    <description>Recent content in contacts on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Wed, 23 Oct 2024 16:05:00 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/contacts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>WhatsApp-Cloud</title>
+      <link>https://maik.io/notes/2024-10-23-whatsapp-cloud/</link>
+      <pubDate>Wed, 23 Oct 2024 16:05:00 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-10-23-whatsapp-cloud/</guid>
+      <description>&lt;p&gt;Oliver Bünte schreibt in »&lt;a href=&#34;https://www.heise.de/news/Bessere-Kontaktverwaltung-WhatsApp-speichert-Kontakte-direkt-in-der-App-9990960.html?seite=all&#34; title=&#34;WhatsApp ändert die Kontaktverwaltung und speichert lokal&#34; target=&#34;_blank&#34; &gt;WhatsApp ändert die Kontaktverwaltung und speichert lokal&lt;/a&gt;« für heise.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Künftig umgeht WhatsApp das Problem, indem die Kontaktinformationen lokal auf dem Gerät gespeichert und mit der WhatsApp-Cloud synchronisiert werden. Etwa nach einem Verlust des Mobiltelefons können die Kontaktdaten dann wieder auf einem neuen Gerät aus der Cloud abgerufen werden und stehen dem Nutzer dann erneut zur Verfügung. Das ist auch bei einem Wechsel des Smartphones möglich. Das Gleiche gilt auch für andere Geräte, auf denen etwa WhatsApp Web, die Apps für Windows oder macOS benutzt werden. Die gespeicherten Kontakte werden künftig auch damit synchronisiert.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Oliver Bünte schreibt in »<a href="https://www.heise.de/news/Bessere-Kontaktverwaltung-WhatsApp-speichert-Kontakte-direkt-in-der-App-9990960.html?seite=all" title="WhatsApp ändert die Kontaktverwaltung und speichert lokal" target="_blank" >WhatsApp ändert die Kontaktverwaltung und speichert lokal</a>« für heise.de</p>
+<blockquote>
+<p>Künftig umgeht WhatsApp das Problem, indem die Kontaktinformationen lokal auf dem Gerät gespeichert und mit der WhatsApp-Cloud synchronisiert werden. Etwa nach einem Verlust des Mobiltelefons können die Kontaktdaten dann wieder auf einem neuen Gerät aus der Cloud abgerufen werden und stehen dem Nutzer dann erneut zur Verfügung. Das ist auch bei einem Wechsel des Smartphones möglich. Das Gleiche gilt auch für andere Geräte, auf denen etwa WhatsApp Web, die Apps für Windows oder macOS benutzt werden. Die gespeicherten Kontakte werden künftig auch damit synchronisiert.</p>
+</blockquote>
+<p>Das ist alles Unsinn. WhatsApp läuft sowohl auf iPhones als auch auf Android-Geräten. Die Kontakte werden ohnehin schon in den jeweiligen Clouds von Apple oder Google synchronisiert. Meta versucht lediglich, die Daten und Nutzer noch stärker an sich zu binden. Diese Strategie könnte eine Reaktion darauf sein, dass iPhones und Android-Telefone inzwischen kostenlos über RCS (Rich Communication Services) kommunizieren können.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

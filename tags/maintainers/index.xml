@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>maintainers on maik.io</title>
+    <link>https://maik.io/tags/maintainers/</link>
+    <description>Recent content in maintainers on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Wed, 18 Mar 2026 16:58:24 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/maintainers/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Außergewöhnliche Gelegenheit</title>
+      <link>https://maik.io/notes/2026-03-18-au%C3%9Fergewoehnliche-gelegenheit/</link>
+      <pubDate>Wed, 18 Mar 2026 16:58:24 +0100</pubDate>
+      <guid>https://maik.io/notes/2026-03-18-au%C3%9Fergewoehnliche-gelegenheit/</guid>
+      <description>&lt;p&gt;Martin Holland schreibt in »&lt;a href=&#34;https://www.heise.de/news/KI-Slop-vs-Open-Source-KI-Branche-will-mit-12-5-Millionen-US-Dollar-helfen-11214917.html?seite=all&#34; title=&#34;KI-Slop vs. Open Source: KI-Branche will mit 12,5 Millionen US-Dollar helfen&#34; target=&#34;_blank&#34; &gt;KI-Slop vs. Open Source: KI-Branche will mit 12,5 Millionen US-Dollar helfen&lt;/a&gt;« für heise.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Die Linux Foundation hat 12,5 Millionen US-Dollar eingesammelt, mit denen Open-Source-Projekte bei der Bewältigung der rasch wachsenden Zahl von KI-generierten Änderungswünschen geholfen werden sollen. Das hat das gemeinnützige Konsortium jetzt mitgeteilt und erklärt, dass das Geld von Anthropic, AWS, GitHub, Google, Google DeepMind, Microsoft und OpenAI stammt. Damit sollen „langfristige, nachhaltige Sicherheitslösungen“ für die weltweite Open-Source-Gemeinschaft entwickelt werden. Mit dem Geld soll den Verantwortlichen für die Projekte direkt geholfen werden, man habe damit die „außergewöhnliche Gelegenheit“, sicherzustellen, dass jene an der Front die Werkzeuge und Standards hätten, um der Entwicklung voraus zu sein.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Martin Holland schreibt in »<a href="https://www.heise.de/news/KI-Slop-vs-Open-Source-KI-Branche-will-mit-12-5-Millionen-US-Dollar-helfen-11214917.html?seite=all" title="KI-Slop vs. Open Source: KI-Branche will mit 12,5 Millionen US-Dollar helfen" target="_blank" >KI-Slop vs. Open Source: KI-Branche will mit 12,5 Millionen US-Dollar helfen</a>« für heise.de</p>
+<blockquote>
+<p>Die Linux Foundation hat 12,5 Millionen US-Dollar eingesammelt, mit denen Open-Source-Projekte bei der Bewältigung der rasch wachsenden Zahl von KI-generierten Änderungswünschen geholfen werden sollen. Das hat das gemeinnützige Konsortium jetzt mitgeteilt und erklärt, dass das Geld von Anthropic, AWS, GitHub, Google, Google DeepMind, Microsoft und OpenAI stammt. Damit sollen „langfristige, nachhaltige Sicherheitslösungen“ für die weltweite Open-Source-Gemeinschaft entwickelt werden. Mit dem Geld soll den Verantwortlichen für die Projekte direkt geholfen werden, man habe damit die „außergewöhnliche Gelegenheit“, sicherzustellen, dass jene an der Front die Werkzeuge und Standards hätten, um der Entwicklung voraus zu sein.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Open Source Software Funding Report</title>
+      <link>https://maik.io/notes/2024-12-23-open-source-software-funding-report/</link>
+      <pubDate>Mon, 23 Dec 2024 11:13:03 +0000</pubDate>
+      <guid>https://maik.io/notes/2024-12-23-open-source-software-funding-report/</guid>
+      <description>&lt;p&gt;Am 19. November 2024 wurde der »&lt;a href=&#34;https://opensourcefundingsurvey2024.com/&#34; title=&#34;2024 Open Source Software Funding Report&#34; target=&#34;_blank&#34; &gt;Open Source Software Funding Report 2024&lt;/a&gt;« veröffentlicht und ich möchte dazu zwei Punkte festhalten.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;Scale&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Organizations contribute $7.7 billion USD annually to open source software3&lt;/li&gt;
+&lt;li&gt;The majority (86%) of contribution value is employee labor.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;Lessons learned&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Leave “fingerprints” on your organization’s OSS efforts to help managers, researchers, and other observers more easily collect this information.&lt;/li&gt;
+&lt;li&gt;Empower employees to self report contributions made under the organization’s banner.&lt;/li&gt;
+&lt;li&gt;Make OSS contribution part of your monitoring pipeline by conducting brief, regular surveys within your organization to collect key metrics.&lt;/li&gt;
+&lt;li&gt;Consider sharing data to public OSS funding index.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Am 19. November 2024 wurde der »<a href="https://opensourcefundingsurvey2024.com/" title="2024 Open Source Software Funding Report" target="_blank" >Open Source Software Funding Report 2024</a>« veröffentlicht und ich möchte dazu zwei Punkte festhalten.</p>
+<blockquote>
+<p><strong>Scale</strong></p>
+<ul>
+<li>Organizations contribute $7.7 billion USD annually to open source software3</li>
+<li>The majority (86%) of contribution value is employee labor.</li>
+</ul>
+</blockquote>
+<blockquote>
+<p><strong>Lessons learned</strong></p>
+<ul>
+<li>Leave “fingerprints” on your organization’s OSS efforts to help managers, researchers, and other observers more easily collect this information.</li>
+<li>Empower employees to self report contributions made under the organization’s banner.</li>
+<li>Make OSS contribution part of your monitoring pipeline by conducting brief, regular surveys within your organization to collect key metrics.</li>
+<li>Consider sharing data to public OSS funding index.</li>
+</ul>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

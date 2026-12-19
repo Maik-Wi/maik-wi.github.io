@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>rhel on maik.io</title>
+    <link>https://maik.io/en/tags/rhel/</link>
+    <description>Recent content in rhel on maik.io</description>
+    <generator>maik.io</generator>
+    <language>en</language>
+    <lastBuildDate>Mon, 29 Apr 2024 18:33:00 +0000</lastBuildDate>
+    <atom:link href="https://maik.io/en/tags/rhel/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>No longer</title>
+      <link>https://maik.io/en/notes/2024-04-29-no-longer/</link>
+      <pubDate>Mon, 29 Apr 2024 18:33:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2024-04-29-no-longer/</guid>
+      <description>&lt;p&gt;There were significant changes in RHEL 8.10 and 9.4. Drivers for legacy hardware are being disabled in the kernel. That&amp;rsquo;s not immediately a problem for you. But Red Hat has implemented a change that prevents them from being re-enabled later.&lt;/p&gt;
+&lt;p&gt;ELRepo writes in »&lt;a href=&#34;https://elrepoproject.blogspot.com/2024/04/some-elrepo-kmod-packages-will-no.html&#34; title=&#34;Some elrepo kmod packages will no longer be available for RHEL 8.10 and 9.4&#34; target=&#34;_blank&#34; &gt;Some elrepo kmod packages will no longer be available for RHEL 8.10 and 9.4&lt;/a&gt;« on elrepoproject.blogspot.com&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>There were significant changes in RHEL 8.10 and 9.4. Drivers for legacy hardware are being disabled in the kernel. That&rsquo;s not immediately a problem for you. But Red Hat has implemented a change that prevents them from being re-enabled later.</p>
+<p>ELRepo writes in »<a href="https://elrepoproject.blogspot.com/2024/04/some-elrepo-kmod-packages-will-no.html" title="Some elrepo kmod packages will no longer be available for RHEL 8.10 and 9.4" target="_blank" >Some elrepo kmod packages will no longer be available for RHEL 8.10 and 9.4</a>« on elrepoproject.blogspot.com</p>
+<blockquote>
+<p>The way that Red Hat have implemented these changes in the 8.10 and 9.4 releases means that the ELRepo Project will no longer be able to re-enable device IDs in our kmod packages for devices that have been disabled in the RHEL kernel.</p>
+</blockquote>
+<p>This announcement raises concerns. Thanks to the diversity of Linux distributions, we can keep working hardware in use longer instead of prematurely discarding it. This protects the environment and provides access to affordable hardware. Moreover, Red Hat may be violating one of the four open-source freedoms<sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup>. The freedom to use software must not be artificially restricted.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+<div class="footnotes" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn:1">
+<p>Definition of the <a href="https://fsfe.org/freesoftware/freesoftware.de.html" target="_blank" >vier Freiheiten</a> by the FSFE.&#160;<a href="#fnref:1" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+</ol>
+</div>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

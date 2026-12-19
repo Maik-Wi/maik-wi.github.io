@@ -1,0 +1,290 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>authentication on maik.io</title>
+    <link>https://maik.io/tags/authentication/</link>
+    <description>Recent content in authentication on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Wed, 07 Jan 2026 08:41:21 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/authentication/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Branded Calls</title>
+      <link>https://maik.io/notes/2026-01-07-brandes-calls/</link>
+      <pubDate>Wed, 07 Jan 2026 08:41:21 +0100</pubDate>
+      <guid>https://maik.io/notes/2026-01-07-brandes-calls/</guid>
+      <description>&lt;p&gt;caschy schreibt in »&lt;a href=&#34;https://stadt-bremerhaven.de/telekom-startet-branded-calls-fuer-mehr-transparenz-bei-anrufen/&#34; title=&#34;Telekom startet Branded Calls für mehr Transparenz bei Anrufen&#34; target=&#34;_blank&#34; &gt;Telekom startet Branded Calls für mehr Transparenz bei Anrufen&lt;/a&gt;« für stadt-bremerhaven.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Das Prinzip ist simpel und dürfte vielen gefallen, die gerne wissen, wer da eigentlich anklopft. Statt nur der nackten Rufnummer erscheint jetzt zusätzlich der Firmenname im Display. Das verifiziert den Anrufer direkt und schafft Klarheit, ob ein berechtigtes Interesse vorliegt. Für diesen Service müssen Nutzer keine extra App installieren und auch nirgendwo zustimmen, das funktioniert netzseitig auf allen gängigen Mobiltelefonen. Damit das Ganze irgendwann netzübergreifend läuft, arbeitet die Telekom mit Dienstleistern wie First Orion und Hiya zusammen.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>caschy schreibt in »<a href="https://stadt-bremerhaven.de/telekom-startet-branded-calls-fuer-mehr-transparenz-bei-anrufen/" title="Telekom startet Branded Calls für mehr Transparenz bei Anrufen" target="_blank" >Telekom startet Branded Calls für mehr Transparenz bei Anrufen</a>« für stadt-bremerhaven.de</p>
+<blockquote>
+<p>Das Prinzip ist simpel und dürfte vielen gefallen, die gerne wissen, wer da eigentlich anklopft. Statt nur der nackten Rufnummer erscheint jetzt zusätzlich der Firmenname im Display. Das verifiziert den Anrufer direkt und schafft Klarheit, ob ein berechtigtes Interesse vorliegt. Für diesen Service müssen Nutzer keine extra App installieren und auch nirgendwo zustimmen, das funktioniert netzseitig auf allen gängigen Mobiltelefonen. Damit das Ganze irgendwann netzübergreifend läuft, arbeitet die Telekom mit Dienstleistern wie First Orion und Hiya zusammen.</p>
+</blockquote>
+<p>Das erinnert an <a href="https://de.wikipedia.org/wiki/Caller_ID_Spoofing" target="_blank" >Caller ID Spoofing</a> das durch CLIP-no-Screening ermöglicht wird und weckt die Sorge vor einem möglichen Missbrauch der neuen Funktion. Die Telekom greift damit bewusst in eine zentrale Schutzfunktion moderner Smartphones ein, nämlich unbekannte Anrufer gar nicht erst durchzustellen. Wie seriös die Angebote von First Orion und Hiya sind, ist bislang unklar. Das wird sich erst mit der Zeit zeigen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>BookLore</title>
+      <link>https://maik.io/notes/2025-11-15-booklore/</link>
+      <pubDate>Sat, 15 Nov 2025 11:38:26 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-11-15-booklore/</guid>
+      <description>&lt;p&gt;»&lt;a href=&#34;https://github.com/booklore-app/booklore&#34; title=&#34;GitHub - booklore-app/booklore: BookLore: A self-hosted, multi-user digital library with smart shelves, auto metadata, Kobo &amp;amp; KOReader sync, BookDrop imports, OPDS support, and a built-in reader for EPUB, PDF, and comics.&#34; target=&#34;_blank&#34; &gt;BookLore&lt;/a&gt;« ist eine moderne Open-Source-Webanwendung, die sich auf das Selbsthosting digitaler Bibliotheken spezialisiert. Sie verwaltet und öffnet E-Books, PDFs und Comics in einer zentralen Sammlung. Die Software erkennt Metadaten automatisch, bietet integrierte Lesefunktionen und unterstützt OPDS-Feeds sowie Geräte wie Kobo oder KOReader. Damit eignet sich BookLore als Alternative zu Calibre oder kommerziellen Diensten.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>»<a href="https://github.com/booklore-app/booklore" title="GitHub - booklore-app/booklore: BookLore: A self-hosted, multi-user digital library with smart shelves, auto metadata, Kobo &amp; KOReader sync, BookDrop imports, OPDS support, and a built-in reader for EPUB, PDF, and comics." target="_blank" >BookLore</a>« ist eine moderne Open-Source-Webanwendung, die sich auf das Selbsthosting digitaler Bibliotheken spezialisiert. Sie verwaltet und öffnet E-Books, PDFs und Comics in einer zentralen Sammlung. Die Software erkennt Metadaten automatisch, bietet integrierte Lesefunktionen und unterstützt OPDS-Feeds sowie Geräte wie Kobo oder KOReader. Damit eignet sich BookLore als Alternative zu Calibre oder kommerziellen Diensten.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Viele Versuche gleichzeitig</title>
+      <link>https://maik.io/notes/2024-12-13-viele-versuche-gleichzeitig/</link>
+      <pubDate>Fri, 13 Dec 2024 21:41:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-12-13-viele-versuche-gleichzeitig/</guid>
+      <description>&lt;p&gt;Dirk Knop schreibt in »&lt;a href=&#34;https://www.heise.de/news/Microsoft-Azure-MFA-Schutz-war-aushebelbar-10198961.html?seite=all&#34; title=&#34;MFA-Schutz von Microsofts Azure war aushebelbar&#34; target=&#34;_blank&#34; &gt;MFA-Schutz von Microsofts Azure war aushebelbar&lt;/a&gt;« für heise.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Nach der Eingabe eines gültigen Nutzernamens und Passworts werden User darum gebeten, ihre Identität zu bestätigen. Microsoft unterstützt mehrere MFA-Methoden dafür, etwa auch einen Verifikationscode eines Authenticators. In einer Session erlaubte Microsoft bis zu zehn Fehlversuche. Indem die IT-Forscher nun in schneller Folge neue Sessions erstellten und Verifikationscodes durchprobierten, war es rasch möglich, die eine Million Möglichkeiten des sechsstelligen Codes durchzuprobieren. Es ließen sich viele Versuche gleichzeitig starten.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Dirk Knop schreibt in »<a href="https://www.heise.de/news/Microsoft-Azure-MFA-Schutz-war-aushebelbar-10198961.html?seite=all" title="MFA-Schutz von Microsofts Azure war aushebelbar" target="_blank" >MFA-Schutz von Microsofts Azure war aushebelbar</a>« für heise.de</p>
+<blockquote>
+<p>Nach der Eingabe eines gültigen Nutzernamens und Passworts werden User darum gebeten, ihre Identität zu bestätigen. Microsoft unterstützt mehrere MFA-Methoden dafür, etwa auch einen Verifikationscode eines Authenticators. In einer Session erlaubte Microsoft bis zu zehn Fehlversuche. Indem die IT-Forscher nun in schneller Folge neue Sessions erstellten und Verifikationscodes durchprobierten, war es rasch möglich, die eine Million Möglichkeiten des sechsstelligen Codes durchzuprobieren. Es ließen sich viele Versuche gleichzeitig starten.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Plex: Authentifizierung im lokalen Netzwerk deaktivieren</title>
+      <link>https://maik.io/notes/2024-12-02-plex-authentifizierung-im-lokalen-netzwerk-deaktivieren/</link>
+      <pubDate>Mon, 02 Dec 2024 16:47:20 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-12-02-plex-authentifizierung-im-lokalen-netzwerk-deaktivieren/</guid>
+      <description>&lt;p&gt;Ein interessanter Hinweis, den ich im Artikel »&lt;a href=&#34;https://stadt-bremerhaven.de/plex-authentifizierung-im-lokalen-netzwerk-deaktivieren/&#34; title=&#34;Plex-Authentifizierung im lokalen Netzwerk deaktivieren&#34; target=&#34;_blank&#34; &gt;Plex-Authentifizierung im lokalen Netzwerk deaktivieren&lt;/a&gt;« auf stadt-bremerhaven.de entdeckt habe: In den Plex-Einstellungen gibt es die Möglichkeit, die Authentifizierung im lokalen Netzwerk zu deaktivieren. Navigiere dazu zu &lt;code&gt;Einstellungen&lt;/code&gt; &amp;gt; &lt;code&gt;Netzwerk&lt;/code&gt; und gib unter &lt;code&gt;Liste der IP-Adressen und Netzwerke, die keine Authentifizierung benötigen&lt;/code&gt; die IP &lt;code&gt;192.168.178.1/255.255.255.0&lt;/code&gt; ein, wenn du eine FRITZ!Box als Router verwendest.&lt;/p&gt;
+&lt;p&gt;Zugegeben, dies kann die Sicherheit etwas verringern. Doch mit einer robusten Firewall und einem zuverlässigen Netzwerkscanner behalte ich mein Netzwerk stets im Auge.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Ein interessanter Hinweis, den ich im Artikel »<a href="https://stadt-bremerhaven.de/plex-authentifizierung-im-lokalen-netzwerk-deaktivieren/" title="Plex-Authentifizierung im lokalen Netzwerk deaktivieren" target="_blank" >Plex-Authentifizierung im lokalen Netzwerk deaktivieren</a>« auf stadt-bremerhaven.de entdeckt habe: In den Plex-Einstellungen gibt es die Möglichkeit, die Authentifizierung im lokalen Netzwerk zu deaktivieren. Navigiere dazu zu <code>Einstellungen</code> &gt; <code>Netzwerk</code> und gib unter <code>Liste der IP-Adressen und Netzwerke, die keine Authentifizierung benötigen</code> die IP <code>192.168.178.1/255.255.255.0</code> ein, wenn du eine FRITZ!Box als Router verwendest.</p>
+<p>Zugegeben, dies kann die Sicherheit etwas verringern. Doch mit einer robusten Firewall und einem zuverlässigen Netzwerkscanner behalte ich mein Netzwerk stets im Auge.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Stirling-PDF</title>
+      <link>https://maik.io/notes/2024-11-30-stirling-pdf/</link>
+      <pubDate>Sat, 30 Nov 2024 11:07:28 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-11-30-stirling-pdf/</guid>
+      <description>&lt;p&gt;Wenn du häufig mit PDFs arbeitest und Änderungen vornehmen möchtest, solltest du »&lt;a href=&#34;https://github.com/Stirling-Tools/Stirling-PDF&#34; title=&#34;GitHub - Stirling-Tools/Stirling-PDF: #1 Locally hosted web application that allows you to perform various operations on PDF files&#34; target=&#34;_blank&#34; &gt;Stirling-PDF&lt;/a&gt;« in Betracht ziehen. Diese webbasierte Applikation kann entweder auf einem eigenen Server gehostet werden oder du nutzt den Service direkt vom Anbieter.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Wenn du häufig mit PDFs arbeitest und Änderungen vornehmen möchtest, solltest du »<a href="https://github.com/Stirling-Tools/Stirling-PDF" title="GitHub - Stirling-Tools/Stirling-PDF: #1 Locally hosted web application that allows you to perform various operations on PDF files" target="_blank" >Stirling-PDF</a>« in Betracht ziehen. Diese webbasierte Applikation kann entweder auf einem eigenen Server gehostet werden oder du nutzt den Service direkt vom Anbieter.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Passwortalternative Passkey</title>
+      <link>https://maik.io/notes/2024-09-11-passwortalternative-passkey/</link>
+      <pubDate>Wed, 11 Sep 2024 11:33:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-09-11-passwortalternative-passkey/</guid>
+      <description>&lt;p&gt;Falls das Thema Passkeys noch unbekannt ist, bietet der Artikel »&lt;a href=&#34;https://www.dr-datenschutz.de/passwortalternative-passkey-als-loesung-gegen-phishing/&#34; title=&#34;Passwortalternative Passkey als Lösung gegen Phishing?&#34; target=&#34;_blank&#34; &gt;Passwortalternative „Passkey&amp;quot; als Lösung gegen Phishing?&lt;/a&gt;« auf dr-datenschutz.de eine anschauliche Erklärung und Zusammenfassung.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Falls das Thema Passkeys noch unbekannt ist, bietet der Artikel »<a href="https://www.dr-datenschutz.de/passwortalternative-passkey-als-loesung-gegen-phishing/" title="Passwortalternative Passkey als Lösung gegen Phishing?" target="_blank" >Passwortalternative „Passkey&quot; als Lösung gegen Phishing?</a>« auf dr-datenschutz.de eine anschauliche Erklärung und Zusammenfassung.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>itty.bitty</title>
+      <link>https://maik.io/notes/2024-08-18-itty.bitty/</link>
+      <pubDate>Sun, 18 Aug 2024 20:49:30 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-08-18-itty.bitty/</guid>
+      <description>&lt;p&gt;Wenn keine eigene Internetpräsenz vorhanden ist und ein Ort benötigt wird, um schnell etwas niederzuschreiben und zu teilen, lohnt sich ein Blick auf das Tool »&lt;a href=&#34;https://itty.bitty.site&#34; title=&#34;itty.bitty&#34; target=&#34;_blank&#34; &gt;itty.bitty&lt;/a&gt;«.
+Hiermit lässt sich Text einfach zusammenfassen und mit anderen teilen. Bei Bedarf kann die Seite auch mit einem Passwort geschützt werden, und es besteht die Möglichkeit, weitere Metadaten zu setzen. Ein sehr nützlicher Service.
+Technisch interessant ist, dass der gesamte Inhalt vollständig in der URL enthalten ist.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Wenn keine eigene Internetpräsenz vorhanden ist und ein Ort benötigt wird, um schnell etwas niederzuschreiben und zu teilen, lohnt sich ein Blick auf das Tool »<a href="https://itty.bitty.site" title="itty.bitty" target="_blank" >itty.bitty</a>«.
+Hiermit lässt sich Text einfach zusammenfassen und mit anderen teilen. Bei Bedarf kann die Seite auch mit einem Passwort geschützt werden, und es besteht die Möglichkeit, weitere Metadaten zu setzen. Ein sehr nützlicher Service.
+Technisch interessant ist, dass der gesamte Inhalt vollständig in der URL enthalten ist.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Keine breite Akzeptanz</title>
+      <link>https://maik.io/notes/2024-04-26-keine-breite-akzeptanz/</link>
+      <pubDate>Fri, 26 Apr 2024 19:41:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-04-26-keine-breite-akzeptanz/</guid>
+      <description>&lt;p&gt;William Brown, ein Entwickler bei Suse Lab, beleuchtet in seinem Artikel &amp;ldquo;&lt;a href=&#34;https://fy.blackhats.net.au/blog/2024-04-26-passkeys-a-shattered-dream/&#34; title=&#34;Firstyear&amp;#39;s blog-a-log&#34; target=&#34;_blank&#34; &gt;Passkeys: A Shattered Dream&lt;/a&gt;&amp;rdquo; die Einführung von Passkeys als vielversprechende Lösung für Endnutzer. Allerdings werden im Text diverse Probleme und Einschränkungen aufgezeigt, die ihre praktische Anwendung erschweren. Dazu zählen Beschränkungen bei der Speicherkapazität von Sicherheitsschlüsseln, Inkompatibilitäten mit verschiedenen Plattformen und Browsern sowie die Einflussnahme großer Unternehmen wie Google und Apple auf die Entwicklung. Diese Herausforderungen könnten dazu führen, dass Passkeys keine breite Akzeptanz finden. Brown empfiehlt daher Alternativen wie Passwortmanager oder sogar die Rückkehr zu Passwörtern. Zusätzlich diskutiert er die Möglichkeit der Nutzung von Gerätezertifikaten und Smartcards als Alternativen, insbesondere für Unternehmen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>William Brown, ein Entwickler bei Suse Lab, beleuchtet in seinem Artikel &ldquo;<a href="https://fy.blackhats.net.au/blog/2024-04-26-passkeys-a-shattered-dream/" title="Firstyear&#39;s blog-a-log" target="_blank" >Passkeys: A Shattered Dream</a>&rdquo; die Einführung von Passkeys als vielversprechende Lösung für Endnutzer. Allerdings werden im Text diverse Probleme und Einschränkungen aufgezeigt, die ihre praktische Anwendung erschweren. Dazu zählen Beschränkungen bei der Speicherkapazität von Sicherheitsschlüsseln, Inkompatibilitäten mit verschiedenen Plattformen und Browsern sowie die Einflussnahme großer Unternehmen wie Google und Apple auf die Entwicklung. Diese Herausforderungen könnten dazu führen, dass Passkeys keine breite Akzeptanz finden. Brown empfiehlt daher Alternativen wie Passwortmanager oder sogar die Rückkehr zu Passwörtern. Zusätzlich diskutiert er die Möglichkeit der Nutzung von Gerätezertifikaten und Smartcards als Alternativen, insbesondere für Unternehmen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Social Engineering-Übernahmeversuche</title>
+      <link>https://maik.io/notes/2024-04-21-social-engineering-uebernahmeversuche/</link>
+      <pubDate>Sun, 21 Apr 2024 10:55:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-04-21-social-engineering-uebernahmeversuche/</guid>
+      <description>&lt;p&gt;Der kürzliche versuchte Backdoor-Angriff auf XZ Utils (CVE-2024-3094) könnte kein Einzelfall sein, wie ein &lt;a href=&#34;https://openjsf.org/blog/openssf-openjs-alert-social-engineering-takeovers&#34; title=&#34;Open Source Security (OpenSSF) and OpenJS Foundations Issue Alert for Social Engineering Takeovers of Open Source Projects | OpenJS Foundation&#34; target=&#34;_blank&#34; &gt;ähnlicher Übernahmeversuch der OpenJS Foundation zeigt&lt;/a&gt;. Sie rufen Open-Source-Maintainer dazu auf, wachsam zu sein und sich gegen Social Engineering-Übernahmeversuche zu schützen. Verdächtige Muster wie aggressive Anfragen von Unbekannten und undurchsichtige PRs sollten alarmieren. Empfohlene Sicherheitsmaßnahmen umfassen starke Authentifizierung, Sicherheitsrichtlinien und regelmäßige Überprüfungen von Maintainer-Zugriffen. Zudem wird eine verstärkte Unterstützung von Open-Source-Projekten durch öffentliche und private Organisationen wie die Linux Foundation und das Sovereign Tech Fund gefordert, um die Sicherheit und Stabilität der Open-Source-Infrastruktur zu gewährleisten.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Der kürzliche versuchte Backdoor-Angriff auf XZ Utils (CVE-2024-3094) könnte kein Einzelfall sein, wie ein <a href="https://openjsf.org/blog/openssf-openjs-alert-social-engineering-takeovers" title="Open Source Security (OpenSSF) and OpenJS Foundations Issue Alert for Social Engineering Takeovers of Open Source Projects | OpenJS Foundation" target="_blank" >ähnlicher Übernahmeversuch der OpenJS Foundation zeigt</a>. Sie rufen Open-Source-Maintainer dazu auf, wachsam zu sein und sich gegen Social Engineering-Übernahmeversuche zu schützen. Verdächtige Muster wie aggressive Anfragen von Unbekannten und undurchsichtige PRs sollten alarmieren. Empfohlene Sicherheitsmaßnahmen umfassen starke Authentifizierung, Sicherheitsrichtlinien und regelmäßige Überprüfungen von Maintainer-Zugriffen. Zudem wird eine verstärkte Unterstützung von Open-Source-Projekten durch öffentliche und private Organisationen wie die Linux Foundation und das Sovereign Tech Fund gefordert, um die Sicherheit und Stabilität der Open-Source-Infrastruktur zu gewährleisten.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Auf einem Touchscreen</title>
+      <link>https://maik.io/notes/2024-02-20-auf-einem-touchscreen/</link>
+      <pubDate>Tue, 20 Feb 2024 21:05:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-02-20-auf-einem-touchscreen/</guid>
+      <description>&lt;p&gt;Marie-Claire Koch schreibt in »&lt;a href=&#34;https://www.heise.de/news/Forscher-rekonstruieren-Fingerabdruecke-anhand-von-Geraeuschen-9633460.html&#34; title=&#34;heise online&#34; target=&#34;_blank&#34; &gt;Forscher rekonstruieren Fingerabdruck-Muster anhand von Geräuschen&lt;/a&gt;« für heise.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Fingerabdrücke erfreuen sich als Kriterium zur Identitätsprüfung wachsender Beliebtheit. Jedoch lassen sich selbige aus Geräuschen rekonstruieren, die beim Wischen auf einem Touchscreen entstehen.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Marie-Claire Koch schreibt in »<a href="https://www.heise.de/news/Forscher-rekonstruieren-Fingerabdruecke-anhand-von-Geraeuschen-9633460.html" title="heise online" target="_blank" >Forscher rekonstruieren Fingerabdruck-Muster anhand von Geräuschen</a>« für heise.de</p>
+<blockquote>
+<p>Fingerabdrücke erfreuen sich als Kriterium zur Identitätsprüfung wachsender Beliebtheit. Jedoch lassen sich selbige aus Geräuschen rekonstruieren, die beim Wischen auf einem Touchscreen entstehen.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Unnötigen Hürden</title>
+      <link>https://maik.io/notes/2023-12-20-unnoetigen-huerden/</link>
+      <pubDate>Wed, 20 Dec 2023 13:56:00 +0200</pubDate>
+      <guid>https://maik.io/notes/2023-12-20-unnoetigen-huerden/</guid>
+      <description>&lt;p&gt;Felix Frank schreibt in »&lt;a href=&#34;https://stadt-bremerhaven.de/vzbv-kuendigung-von-online-abos-muss-ohne-login-moeglich-sein/&#34; title=&#34;vzbv: Kündigung von Online-Abos muss ohne Login möglich sein&#34; target=&#34;_blank&#34; &gt;vzbv: Kündigung von Online-Abos muss ohne Login möglich sein&lt;/a&gt;« für stadt-bremerhaven.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Nach Einschätzung der vzbv stellt der Login per Mail und Passwort eine unnötige und rechtswidrige Hürde dar, welche die Kündigung erschwert. Denn nach den gesetzlichen Vorgaben dürfen Verbrauchern keine „unnötigen Hürden“ beim Kündigen per Mausklick mit dem Kündigungsbutton auferlegt werden.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Felix Frank schreibt in »<a href="https://stadt-bremerhaven.de/vzbv-kuendigung-von-online-abos-muss-ohne-login-moeglich-sein/" title="vzbv: Kündigung von Online-Abos muss ohne Login möglich sein" target="_blank" >vzbv: Kündigung von Online-Abos muss ohne Login möglich sein</a>« für stadt-bremerhaven.de</p>
+<blockquote>
+<p>Nach Einschätzung der vzbv stellt der Login per Mail und Passwort eine unnötige und rechtswidrige Hürde dar, welche die Kündigung erschwert. Denn nach den gesetzlichen Vorgaben dürfen Verbrauchern keine „unnötigen Hürden“ beim Kündigen per Mausklick mit dem Kündigungsbutton auferlegt werden.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Passwörter knackt</title>
+      <link>https://maik.io/notes/2023-05-17-passwoerter-knackt/</link>
+      <pubDate>Wed, 17 May 2023 16:56:24 +0200</pubDate>
+      <guid>https://maik.io/notes/2023-05-17-passwoerter-knackt/</guid>
+      <description>&lt;p&gt;Kay Nordenbrock schreibt in »&lt;a href=&#34;https://t3n.de/news/microsoft-scannt-zip-dateien-cloud-1553352/&#34; title=&#34;Microsoft scannt passwortgeschützte ZIP-Dateien in der Cloud&#34; target=&#34;_blank&#34; &gt;Microsoft scannt passwortgeschützte ZIP-Dateien in der Cloud&lt;/a&gt;« für t3n.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Wie genau Microsoft die Passwörter knackt, ist nicht bekannt. Der Forscher Kevin Beaumont hat allerdings einige Ideen: Das Unternehmen könnte zum Beispiel E-Mails nach dem Passwort für die Datei scannen und diese verwenden. Eine andere Methode ist, dass das Programm eine Liste von Passwörtern durchgeht und diese auf Dateien anwendet.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Kay Nordenbrock schreibt in »<a href="https://t3n.de/news/microsoft-scannt-zip-dateien-cloud-1553352/" title="Microsoft scannt passwortgeschützte ZIP-Dateien in der Cloud" target="_blank" >Microsoft scannt passwortgeschützte ZIP-Dateien in der Cloud</a>« für t3n.de:</p>
+<blockquote>
+<p>Wie genau Microsoft die Passwörter knackt, ist nicht bekannt. Der Forscher Kevin Beaumont hat allerdings einige Ideen: Das Unternehmen könnte zum Beispiel E-Mails nach dem Passwort für die Datei scannen und diese verwenden. Eine andere Methode ist, dass das Programm eine Liste von Passwörtern durchgeht und diese auf Dateien anwendet.</p>
+</blockquote>
+<p>Ein weiterer Eingriff in die Privatsphäre der Nutzer.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>20 zufällige Zeichen</title>
+      <link>https://maik.io/notes/2023-05-04-20-zufaellige-zeichen/</link>
+      <pubDate>Fri, 05 May 2023 06:58:06 +0200</pubDate>
+      <guid>https://maik.io/notes/2023-05-04-20-zufaellige-zeichen/</guid>
+      <description>&lt;p&gt;&lt;a href=&#34;https://www.heise.de/autor/Dirk-Knop-3629568&#34; target=&#34;_blank&#34; &gt;Dirk Knop&lt;/a&gt; schreibt für &lt;a href=&#34;https://www.heise.de/news/Welt-Passwort-Tag-Auf-die-Laenge-kommt-es-an-8982187.html&#34; target=&#34;_blank&#34; &gt;heise.de&lt;/a&gt;:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Zudem speichern viele Dienste die Passwörter nur kodiert als Hashes. Diese lassen sich natürlich mit roher Rechengewalt, Wörterbüchern und Rainbow-Tables knacken. Um das zu erschweren, helfen insbesondere sehr lange Passwörter oder Passphrasen. Um c&amp;rsquo;t-Redakteur Sylvester Tremmel zu zitieren: &amp;ldquo;Auf der sicheren Seite ist aktuell, wer 20 wirklich zufällige Zeichen nutzt, 6 zufällig ausgewählte Wörter oder mehr“. Er berichtete, dass kürzlich das Gerücht aufkam, dass die französische Polizei einen mit LUKS verschlüsselten Container habe knacken können.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><a href="https://www.heise.de/autor/Dirk-Knop-3629568" target="_blank" >Dirk Knop</a> schreibt für <a href="https://www.heise.de/news/Welt-Passwort-Tag-Auf-die-Laenge-kommt-es-an-8982187.html" target="_blank" >heise.de</a>:</p>
+<blockquote>
+<p>Zudem speichern viele Dienste die Passwörter nur kodiert als Hashes. Diese lassen sich natürlich mit roher Rechengewalt, Wörterbüchern und Rainbow-Tables knacken. Um das zu erschweren, helfen insbesondere sehr lange Passwörter oder Passphrasen. Um c&rsquo;t-Redakteur Sylvester Tremmel zu zitieren: &ldquo;Auf der sicheren Seite ist aktuell, wer 20 wirklich zufällige Zeichen nutzt, 6 zufällig ausgewählte Wörter oder mehr“. Er berichtete, dass kürzlich das Gerücht aufkam, dass die französische Polizei einen mit LUKS verschlüsselten Container habe knacken können.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Passwortmanager</title>
+      <link>https://maik.io/notes/2023-04-28-passwortmanager/</link>
+      <pubDate>Fri, 28 Apr 2023 08:49:33 +0200</pubDate>
+      <guid>https://maik.io/notes/2023-04-28-passwortmanager/</guid>
+      <description>&lt;p&gt;Im Familien- und Freundeskreis wurde ich in letzter Zeit immer wieder um Rat gefragt, was das Thema Passwortmanager angeht.&lt;/p&gt;
+&lt;p&gt;Nach einer kleinen Recherche lautet meine Empfehlung wie folgt.&lt;/p&gt;
+&lt;p&gt;Wenn ihr eure Passwörter alleine nutzen wollt und keine geteilten Passwörter mit der Familie benötigt, nutzt die eingebauten Passwortmanager von Apple und Google.&lt;/p&gt;
+&lt;h3 id=&#34;google&#34;&gt;Google&lt;/h3&gt;
+&lt;p&gt;In der Chrome-Hilfe schreibt Google unter &lt;a href=&#34;https://support.google.com/chrome/answer/95606?hl=de&amp;amp;co=GENIE.Platform%3DAndroid&#34; title=&#34;Passwörter verwalten - Android - Google Chrome-Hilfe&#34; target=&#34;_blank&#34; &gt;Passwörter verwalten&lt;/a&gt;&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Sie können die Passwörter für verschiedene Websites in Chrome speichern.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Im Familien- und Freundeskreis wurde ich in letzter Zeit immer wieder um Rat gefragt, was das Thema Passwortmanager angeht.</p>
+<p>Nach einer kleinen Recherche lautet meine Empfehlung wie folgt.</p>
+<p>Wenn ihr eure Passwörter alleine nutzen wollt und keine geteilten Passwörter mit der Familie benötigt, nutzt die eingebauten Passwortmanager von Apple und Google.</p>
+<h3 id="google">Google</h3>
+<p>In der Chrome-Hilfe schreibt Google unter <a href="https://support.google.com/chrome/answer/95606?hl=de&amp;co=GENIE.Platform%3DAndroid" title="Passwörter verwalten - Android - Google Chrome-Hilfe" target="_blank" >Passwörter verwalten</a></p>
+<blockquote>
+<p>Sie können die Passwörter für verschiedene Websites in Chrome speichern.</p>
+</blockquote>
+<p>Die Passwörter werden auch auf den PC oder Mac übertragen, sofern man den Chromebrowser nutzt. Nicht aber in die Passwortverwaltung von macOS übertragen.</p>
+<h3 id="apple">Apple</h3>
+<p>Apple schreibt in seinen <a href="https://support.apple.com/de-de/HT211146" title="Auf dem iPhone gespeicherte Passwörter und Passkeys finden" target="_blank" >Supportdokumenten</a></p>
+<blockquote>
+<p>Tippe auf &ldquo;Einstellungen&rdquo;, und wähle dann &ldquo;Passwörter&rdquo; aus. Wähle in iOS 13 oder älter &ldquo;Passwörter &amp; Accounts&rdquo; aus, und tippe dann auf &ldquo;Website- &amp; App-Passwörter&rdquo;.</p>
+</blockquote>
+<p>Die Passwörter werden durch iCloud auf den Mac übertragen.
+Unter Windows kann man die Passwörter ebenfalls einsehen, sofern man die <a href="https://support.apple.com/de-de/HT204283" title="iCloud für Windows laden" target="_blank" >iCloud für Windows</a>  installiert hat.</p>
+<h3 id="drittanbieterlösungen">Drittanbieterlösungen</h3>
+<p>Möchte man Passwörter mit der Familie oder den Kollegen teilen oder möchte man zwischen iOS und Android synchronisieren, kommt man um eine kostenpflichtige Lösung nicht herum.</p>
+<p>Hier würde ich zu <a href="https://bitwarden.com/de-DE/" target="_blank" >Bitwardem</a> als kostengünstige und quelloffene Lösung raten.
+Wer eine schickere Lösung wünscht, dem würde ich <a href="https://1password.com/de" target="_blank" >1Password</a> als Premiumanbieter ans Herz legen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Einen einzigartigen Fingerabdruck</title>
+      <link>https://maik.io/notes/2017-07-16-einen-einzigartigen-fingerabdruck/</link>
+      <pubDate>Sun, 16 Jul 2017 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2017-07-16-einen-einzigartigen-fingerabdruck/</guid>
+      <description>&lt;h3 id=&#34;so-entschlüsselt-die-strafverfolgung-eure-fotos-&#34;&gt;&lt;a href=&#34;http://www.netzpiloten.de/fotos-metadaten-strafverfolgung/&#34; target=&#34;_blank&#34; &gt;So entschlüsselt die Strafverfolgung eure Fotos →&lt;/a&gt;&lt;/h3&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Zukünftig könnten Werkzeuge, die der Unterstützung der Polizei dienen, beispielsweise Audioaufnahmen (die direkt in die Kamera eingebaut sind), oder eine Wasserzeichen enthalten. Ich baue derzeit die Forschungserkenntnisse aus, die darauf hindeuten, dass jeder Bildsensor (die elektronische Einheit, die das eigentliche Bild aufnimmt) aufgrund der Art, wie er auf Licht reagiert, einen einzigartigen Fingerabdruck hat. Wer das nächste Mal ein Foto macht, sollte dies im Hinterkopf haben.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<h3 id="so-entschlüsselt-die-strafverfolgung-eure-fotos-"><a href="http://www.netzpiloten.de/fotos-metadaten-strafverfolgung/" target="_blank" >So entschlüsselt die Strafverfolgung eure Fotos →</a></h3>
+<blockquote>
+<p>Zukünftig könnten Werkzeuge, die der Unterstützung der Polizei dienen, beispielsweise Audioaufnahmen (die direkt in die Kamera eingebaut sind), oder eine Wasserzeichen enthalten. Ich baue derzeit die Forschungserkenntnisse aus, die darauf hindeuten, dass jeder Bildsensor (die elektronische Einheit, die das eigentliche Bild aufnimmt) aufgrund der Art, wie er auf Licht reagiert, einen einzigartigen Fingerabdruck hat. Wer das nächste Mal ein Foto macht, sollte dies im Hinterkopf haben.</p>
+</blockquote>
+<p>Für jemanden der sich schon länger mit Digitalen Bilder beschäftigt sollte es grundsätzlich nicht neu sein, dass Bilder mehr Informationen enthalten, als auf den ersten Blick ersichtlich ist. Dennoch sind die Erkenntnisse und die Tatsache, welche Schlussfolge man aus verschiedenen Daten ziehen kann, sehr spannend.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Vom Tisch</title>
+      <link>https://maik.io/notes/2017-06-26-vom-tisch/</link>
+      <pubDate>Mon, 26 Jun 2017 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2017-06-26-vom-tisch/</guid>
+      <description>&lt;h3 id=&#34;neues-gesetz-endlich--das-wlan-für-alle-kann-kommen-&#34;&gt;&lt;a href=&#34;http://www.spiegel.de/netzwelt/netzpolitik/wlan-gesetz-koalition-einigt-sich-in-letzter-minute-a-1154695.html&#34; target=&#34;_blank&#34; &gt;Neues Gesetz: Endlich – das WLAN für alle kann kommen →&lt;/a&gt;&lt;/h3&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Anbieter von WLAN-Hotspots sollen von der Haftung für mögliche Rechtsverstöße ihrer Mitnutzer verschont bleiben, selbst wenn sie ihr WLAN-Netz ohne Passwortschutz aufsetzen. Eine Passwortpflicht, die vor allem Innenpolitiker der Union gewollt hatten, ist damit vom Tisch.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Betreiber von Cafés in Deutschland sind wahrscheinlich schon völlig verwirrt, so oft, wie sich die Rechtslage in den letzten zwei Jahren geändert hat.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<h3 id="neues-gesetz-endlich--das-wlan-für-alle-kann-kommen-"><a href="http://www.spiegel.de/netzwelt/netzpolitik/wlan-gesetz-koalition-einigt-sich-in-letzter-minute-a-1154695.html" target="_blank" >Neues Gesetz: Endlich – das WLAN für alle kann kommen →</a></h3>
+<blockquote>
+<p>Anbieter von WLAN-Hotspots sollen von der Haftung für mögliche Rechtsverstöße ihrer Mitnutzer verschont bleiben, selbst wenn sie ihr WLAN-Netz ohne Passwortschutz aufsetzen. Eine Passwortpflicht, die vor allem Innenpolitiker der Union gewollt hatten, ist damit vom Tisch.</p>
+</blockquote>
+<p>Betreiber von Cafés in Deutschland sind wahrscheinlich schon völlig verwirrt, so oft, wie sich die Rechtslage in den letzten zwei Jahren geändert hat.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

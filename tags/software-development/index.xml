@@ -1,0 +1,362 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>software development on maik.io</title>
+    <link>https://maik.io/tags/software-development/</link>
+    <description>Recent content in software development on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Thu, 26 Jun 2025 21:57:00 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/software-development/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Tritt sie im Kleingedruckten mit Füßen</title>
+      <link>https://maik.io/notes/2025-06-26-tritt-sie-im-kleingedruckten-mit-fuessen/</link>
+      <pubDate>Thu, 26 Jun 2025 21:57:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-06-26-tritt-sie-im-kleingedruckten-mit-fuessen/</guid>
+      <description>&lt;p&gt;Hartmut Gieselmann schreibt in »&lt;a href=&#34;https://www.heise.de/meinung/Kommentar-Open-Source-auch-fuer-die-Boesen-10438733.html?seite=all&#34; title=&#34;Kommentar: Open Source auch für die Bösen!&#34; target=&#34;_blank&#34; &gt;Open Source auch für die Bösen!&lt;/a&gt;« für heise.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Open Source darf weder Personen diskriminieren noch Einsatzbereiche ausschließen. Wer das trotzdem tut, betreibt in Anlehnung an &amp;ldquo;Greenwashing&amp;rdquo; ein blütenreines &amp;ldquo;Openwashing&amp;rdquo;: Er schmückt sich mit dem Etikett der Freiheit und tritt sie im Kleingedruckten mit Füßen.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Hartmut Gieselmann schreibt in »<a href="https://www.heise.de/meinung/Kommentar-Open-Source-auch-fuer-die-Boesen-10438733.html?seite=all" title="Kommentar: Open Source auch für die Bösen!" target="_blank" >Open Source auch für die Bösen!</a>« für heise.de</p>
+<blockquote>
+<p>Open Source darf weder Personen diskriminieren noch Einsatzbereiche ausschließen. Wer das trotzdem tut, betreibt in Anlehnung an &ldquo;Greenwashing&rdquo; ein blütenreines &ldquo;Openwashing&rdquo;: Er schmückt sich mit dem Etikett der Freiheit und tritt sie im Kleingedruckten mit Füßen.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Reminders MenuBar</title>
+      <link>https://maik.io/notes/2024-10-26-reminders-menubar/</link>
+      <pubDate>Sat, 26 Oct 2024 12:58:24 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-10-26-reminders-menubar/</guid>
+      <description>&lt;p&gt;Für alle, die macOS nutzen und gerne mit der Erinnerungen-App arbeiten, habe ich einen hilfreichen Tipp für eine praktische Open-Source-Anwendung:&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://github.com/DamascenoRafael/reminders-menubar&#34; target=&#34;_blank&#34; &gt;Reminders MenuBar&lt;/a&gt; ist eine einfache Menüleisten-App für macOS. Mit dieser Anwendung kannst du schnell und unkompliziert neue Erinnerungen hinzufügen oder bestehende abhaken. Entwickelt wurde sie mit SwiftUI, und sie nutzt die Apple Erinnerungen als Quelle.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Für alle, die macOS nutzen und gerne mit der Erinnerungen-App arbeiten, habe ich einen hilfreichen Tipp für eine praktische Open-Source-Anwendung:</p>
+<p><a href="https://github.com/DamascenoRafael/reminders-menubar" target="_blank" >Reminders MenuBar</a> ist eine einfache Menüleisten-App für macOS. Mit dieser Anwendung kannst du schnell und unkompliziert neue Erinnerungen hinzufügen oder bestehende abhaken. Entwickelt wurde sie mit SwiftUI, und sie nutzt die Apple Erinnerungen als Quelle.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Mangelnden Beitrag</title>
+      <link>https://maik.io/notes/2024-10-05-mangelnden-beitrag/</link>
+      <pubDate>Sat, 05 Oct 2024 14:29:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-10-05-mangelnden-beitrag/</guid>
+      <description>&lt;p&gt;Der Artikel »&lt;a href=&#34;https://www.cnbc.com/2024/10/05/wordpress-ceo-matt-mullenweg-goes-nuclear-on-silver-lake-wp-engine-.html&#34; title=&#34;CNBC: WordPress CEO Matt Mullenweg Goes Nuclear on Silver Lake, WP Engine&#34; target=&#34;_blank&#34; &gt;CNBC: ‘WordPress CEO Matt Mullenweg Goes &amp;ldquo;Nuclear&amp;rdquo; on Silver Lake, WP Engine’&lt;/a&gt;« auf cnbc.com beschreibt den Rechtsstreit zwischen Matt Mullenweg, Gründer von WordPress, und WP Engine, einem von Silver Lake unterstützten Hosting-Unternehmen. Mullenweg wirft WP Engine Markenverletzungen vor und kritisiert deren mangelnden Beitrag zur WordPress-Community. WP Engine weist die Vorwürfe zurück und verklagt Mullenweg wegen wettbewerbswidrigen Verhaltens. Der Konflikt spaltet die WordPress-Community und könnte erhebliche Auswirkungen auf das Open-Source-Ökosystem haben.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Der Artikel »<a href="https://www.cnbc.com/2024/10/05/wordpress-ceo-matt-mullenweg-goes-nuclear-on-silver-lake-wp-engine-.html" title="CNBC: WordPress CEO Matt Mullenweg Goes Nuclear on Silver Lake, WP Engine" target="_blank" >CNBC: ‘WordPress CEO Matt Mullenweg Goes &ldquo;Nuclear&rdquo; on Silver Lake, WP Engine’</a>« auf cnbc.com beschreibt den Rechtsstreit zwischen Matt Mullenweg, Gründer von WordPress, und WP Engine, einem von Silver Lake unterstützten Hosting-Unternehmen. Mullenweg wirft WP Engine Markenverletzungen vor und kritisiert deren mangelnden Beitrag zur WordPress-Community. WP Engine weist die Vorwürfe zurück und verklagt Mullenweg wegen wettbewerbswidrigen Verhaltens. Der Konflikt spaltet die WordPress-Community und könnte erhebliche Auswirkungen auf das Open-Source-Ökosystem haben.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>cobalt</title>
+      <link>https://maik.io/notes/2024-10-05-cobalt/</link>
+      <pubDate>Sat, 05 Oct 2024 09:10:31 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-10-05-cobalt/</guid>
+      <description>&lt;p&gt;Für das Herunterladen von Videos über den Webbrowser gibt es eine interessante Tool-Empfehlung: »&lt;a href=&#34;https://cobalt.tools/&#34; title=&#34;cobalt&#34; target=&#34;_blank&#34; &gt;cobalt&lt;/a&gt;«. Dieses Tool beschreibt sich selbst wie folgt:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;cobalt is your go-to place for downloads from social and media platforms. zero ads, trackers, or other creepy bullshit. simply paste a share link and you&amp;rsquo;re ready to rock!&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;&lt;a href=&#34;https://github.com/imputnet/cobalt&#34; target=&#34;_blank&#34; &gt;Cobalt ist Open Source&lt;/a&gt; und kann auch selbst gehostet werden. Es basiert nicht auf YouTube-dl, sondern verfolgt einen eigenen Ansatz.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Für das Herunterladen von Videos über den Webbrowser gibt es eine interessante Tool-Empfehlung: »<a href="https://cobalt.tools/" title="cobalt" target="_blank" >cobalt</a>«. Dieses Tool beschreibt sich selbst wie folgt:</p>
+<blockquote>
+<p>cobalt is your go-to place for downloads from social and media platforms. zero ads, trackers, or other creepy bullshit. simply paste a share link and you&rsquo;re ready to rock!</p>
+</blockquote>
+<p><a href="https://github.com/imputnet/cobalt" target="_blank" >Cobalt ist Open Source</a> und kann auch selbst gehostet werden. Es basiert nicht auf YouTube-dl, sondern verfolgt einen eigenen Ansatz.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Winamp</title>
+      <link>https://maik.io/notes/2024-09-25-winamp/</link>
+      <pubDate>Wed, 25 Sep 2024 11:19:08 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-09-25-winamp/</guid>
+      <description>&lt;p&gt;Der Media Player Winamp ist nun &lt;a href=&#34;https://github.com/WinampDesktop/winamp#09&#34; title=&#34;GitHub - WinampDesktop/winamp: Iconic media player&#34; target=&#34;_blank&#34; &gt;open source&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Update: Winamp wurde unter einer speziellen Lizenz veröffentlicht, die den vier Freiheiten von Open Source nicht gerecht wird und nicht vollständig durchdacht war. Daher ist das Projekt inzwischen nicht mehr quelloffen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Der Media Player Winamp ist nun <a href="https://github.com/WinampDesktop/winamp#09" title="GitHub - WinampDesktop/winamp: Iconic media player" target="_blank" >open source</a></p>
+<p>Update: Winamp wurde unter einer speziellen Lizenz veröffentlicht, die den vier Freiheiten von Open Source nicht gerecht wird und nicht vollständig durchdacht war. Daher ist das Projekt inzwischen nicht mehr quelloffen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>IT-Tools</title>
+      <link>https://maik.io/notes/2024-08-09-it-tools/</link>
+      <pubDate>Fri, 09 Aug 2024 21:40:49 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-08-09-it-tools/</guid>
+      <description>&lt;p&gt;Auf &lt;a href=&#34;https://tools.adminforge.de/&#34; target=&#34;_blank&#34; &gt;https://tools.adminforge.de/&lt;/a&gt; finden Entwickler eine Vielzahl nützlicher Webtools. Die gesamte Sammlung ist, wie viele andere Entwicklungswerkzeuge, &lt;a href=&#34;https://github.com/CorentinTh/it-tools&#34; target=&#34;_blank&#34; &gt;Open Source&lt;/a&gt;.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Auf <a href="https://tools.adminforge.de/" target="_blank" >https://tools.adminforge.de/</a> finden Entwickler eine Vielzahl nützlicher Webtools. Die gesamte Sammlung ist, wie viele andere Entwicklungswerkzeuge, <a href="https://github.com/CorentinTh/it-tools" target="_blank" >Open Source</a>.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Phosphor</title>
+      <link>https://maik.io/notes/2024-06-01-phosphoricons/</link>
+      <pubDate>Sat, 01 Jun 2024 22:03:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-06-01-phosphoricons/</guid>
+      <description>&lt;p&gt;&lt;a href=&#34;https://phosphoricons.com&#34; target=&#34;_blank&#34; &gt;Phosphor&lt;/a&gt; ist eine ausgezeichnete Wahl für alle, die nach einer umfangreichen, ansprechenden und kostenlosen Kollektion von Icons suchen. Meines Erachtens strahlen die Icons einen sehr modernen Charme aus.
+Zusätzlich bietet Phosphor bereits eine Fülle von Icons, die eine Vielzahl von Themen abdecken. Solltest du dennoch etwas vermissen, besteht die Möglichkeit, eine spezielle Anfrage zu stellen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><a href="https://phosphoricons.com" target="_blank" >Phosphor</a> ist eine ausgezeichnete Wahl für alle, die nach einer umfangreichen, ansprechenden und kostenlosen Kollektion von Icons suchen. Meines Erachtens strahlen die Icons einen sehr modernen Charme aus.
+Zusätzlich bietet Phosphor bereits eine Fülle von Icons, die eine Vielzahl von Themen abdecken. Solltest du dennoch etwas vermissen, besteht die Möglichkeit, eine spezielle Anfrage zu stellen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Darwin</title>
+      <link>https://maik.io/notes/2024-05-24-darwin/</link>
+      <pubDate>Fri, 24 May 2024 12:12:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-05-24-darwin/</guid>
+      <description>&lt;p&gt;Als freigeistige Schriftart-Empfehlung bringe ich Ihnen heute &amp;ldquo;&lt;a href=&#34;https://github.com/topological-modular-forms/Darwin-Typeface&#34; title=&#34;GitHub - topological-modular-forms/Darwin-Typeface: This is the project repository for Darwin, a typeface for books and articles, with a focus on scientific writing.&#34; target=&#34;_blank&#34; &gt;Darwin&lt;/a&gt;&amp;rdquo;. Diese Schriftart ist bestens geeignet für ausgedehnte Textpassagen wie in Büchern oder Artikeln. Darwin fällt unter die &lt;em&gt;Open Font License&lt;/em&gt;, was sie besonders zugänglich und nutzerfreundlich gestaltet.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Darwin is a free and open-source typeface project aiming to cover a wide range of languages and specialist (including medievalist and linguistic) usage, coming in several optical sizes and with an accompanying math font. – &lt;a href=&#34;https://github.com/topological-modular-forms/Darwin-Typeface&#34; target=&#34;_blank&#34; &gt;Emily de Oliveira Santos&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Als freigeistige Schriftart-Empfehlung bringe ich Ihnen heute &ldquo;<a href="https://github.com/topological-modular-forms/Darwin-Typeface" title="GitHub - topological-modular-forms/Darwin-Typeface: This is the project repository for Darwin, a typeface for books and articles, with a focus on scientific writing." target="_blank" >Darwin</a>&rdquo;. Diese Schriftart ist bestens geeignet für ausgedehnte Textpassagen wie in Büchern oder Artikeln. Darwin fällt unter die <em>Open Font License</em>, was sie besonders zugänglich und nutzerfreundlich gestaltet.</p>
+<blockquote>
+<p>Darwin is a free and open-source typeface project aiming to cover a wide range of languages and specialist (including medievalist and linguistic) usage, coming in several optical sizes and with an accompanying math font. – <a href="https://github.com/topological-modular-forms/Darwin-Typeface" target="_blank" >Emily de Oliveira Santos</a></p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>First governmental sponsor</title>
+      <link>https://maik.io/notes/2024-05-16-first-governmental-sponsor/</link>
+      <pubDate>Thu, 16 May 2024 23:04:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-05-16-first-governmental-sponsor/</guid>
+      <description>&lt;p&gt;Das Projekt-Blog &lt;a href=&#34;https://ffmpeg.org//index.html#stf24&#34; title=&#34;FFmpeg&#34; target=&#34;_blank&#34; &gt;FFmpeg&lt;/a&gt; hat eine fantastische Neuigkeit zu verkünden.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;The FFmpeg community is excited to announce that Germany&amp;rsquo;s Sovereign Tech Fund has become its first governmental sponsor. Their support will help sustain the maintainance of the FFmpeg project, a critical open-source software multimedia component essential to bringing audio and video to billions around the world everyday.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Das Projekt-Blog <a href="https://ffmpeg.org//index.html#stf24" title="FFmpeg" target="_blank" >FFmpeg</a> hat eine fantastische Neuigkeit zu verkünden.</p>
+<blockquote>
+<p>The FFmpeg community is excited to announce that Germany&rsquo;s Sovereign Tech Fund has become its first governmental sponsor. Their support will help sustain the maintainance of the FFmpeg project, a critical open-source software multimedia component essential to bringing audio and video to billions around the world everyday.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Integrität der Codebasis</title>
+      <link>https://maik.io/notes/2024-05-07-integritaet-der-codebasis/</link>
+      <pubDate>Tue, 07 May 2024 17:02:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-05-07-integritaet-der-codebasis/</guid>
+      <description>&lt;p&gt;Der Supply-Chain-Angriff auf XZ Utils hat unsere Alarmglocken schrillen lassen. Janosch Deurer erklärt die Vorteile kryptographisch abgesicherter Commits in Projekten auf heise.de. Der Artikel »&lt;a href=&#34;https://www.heise.de/hintergrund/Vertrauen-durch-Verifizierung-Commit-Signierung-in-Git-9709200.html?seite=all&#34; title=&#34;Vertrauen durch Verifizierung: Commit-Signierung in Git&#34; target=&#34;_blank&#34; &gt;Vertrauen durch Verifizierung: Commit-Signierung in Git&lt;/a&gt;« beleuchtet, warum die Umsetzung knifflig sein kann.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Git kennt mit dem Commit-Hash eine Funktion, um die Integrität der Codebasis und der gesamten Commit-Historie kryptografisch sicherzustellen. Das garantiert, dass bei zwei Commits mit demselben Commit-Hash die Historien ebenfalls identisch sind. Signierung stellt zusätzlich sicher, dass die enthaltenen Commits von den angegebenen Autoren stammen.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Der Supply-Chain-Angriff auf XZ Utils hat unsere Alarmglocken schrillen lassen. Janosch Deurer erklärt die Vorteile kryptographisch abgesicherter Commits in Projekten auf heise.de. Der Artikel »<a href="https://www.heise.de/hintergrund/Vertrauen-durch-Verifizierung-Commit-Signierung-in-Git-9709200.html?seite=all" title="Vertrauen durch Verifizierung: Commit-Signierung in Git" target="_blank" >Vertrauen durch Verifizierung: Commit-Signierung in Git</a>« beleuchtet, warum die Umsetzung knifflig sein kann.</p>
+<blockquote>
+<p>Git kennt mit dem Commit-Hash eine Funktion, um die Integrität der Codebasis und der gesamten Commit-Historie kryptografisch sicherzustellen. Das garantiert, dass bei zwei Commits mit demselben Commit-Hash die Historien ebenfalls identisch sind. Signierung stellt zusätzlich sicher, dass die enthaltenen Commits von den angegebenen Autoren stammen.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Granite als Open Source veröffentlicht</title>
+      <link>https://maik.io/notes/2024-05-06-granite-als-open-source-veroeffentlicht/</link>
+      <pubDate>Mon, 06 May 2024 22:47:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-05-06-granite-als-open-source-veroeffentlicht/</guid>
+      <description>&lt;p&gt;&lt;a href=&#34;https://research.ibm.com/blog/granite-code-models-open-source&#34; title=&#34;IBM’s Granite code model family is going open source&#34; target=&#34;_blank&#34; &gt;IBM veröffentlicht eine Reihe seiner hochleistungsfähigen Granite-Codierungsmodelle als Open Source&lt;/a&gt;, um die Entwicklung von Software so einfach wie möglich zu gestalten. Die Wiederverwendung der Granite-Modelle ermöglicht es, entwicklungsbezogene Aufgaben wie die Generierung von Softwarecode, das Beheben von Fehlern, das Erklären und Dokumentieren von Code und die Verwaltung von Repositories effizienter zu gestalten. Die Freigabe dieser Modelle an die Open Source-Community fördert Innovationen und ermöglicht es einer größeren Anzahl an Entwicklern, von hochwertigen Codierungshilfsmitteln zu profitieren.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><a href="https://research.ibm.com/blog/granite-code-models-open-source" title="IBM’s Granite code model family is going open source" target="_blank" >IBM veröffentlicht eine Reihe seiner hochleistungsfähigen Granite-Codierungsmodelle als Open Source</a>, um die Entwicklung von Software so einfach wie möglich zu gestalten. Die Wiederverwendung der Granite-Modelle ermöglicht es, entwicklungsbezogene Aufgaben wie die Generierung von Softwarecode, das Beheben von Fehlern, das Erklären und Dokumentieren von Code und die Verwaltung von Repositories effizienter zu gestalten. Die Freigabe dieser Modelle an die Open Source-Community fördert Innovationen und ermöglicht es einer größeren Anzahl an Entwicklern, von hochwertigen Codierungshilfsmitteln zu profitieren.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>nano 8.0</title>
+      <link>https://maik.io/notes/2024-05-02-nano-8-0/</link>
+      <pubDate>Thu, 02 May 2024 06:23:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-05-02-nano-8-0/</guid>
+      <description>&lt;p&gt;Der Texteditor für die Kommandozeile &lt;code&gt;nano&lt;/code&gt; hat ein Update auf die Version 8.0 erhalten. Laut den &lt;a href=&#34;https://www.nano-editor.org/news.php&#34; title=&#34;GNU nano 8.0 Grus grus&#34; target=&#34;_blank&#34; &gt;Releasenotes&lt;/a&gt; beinhaltet dieses Update grundlegende Änderungen in der Bedienung.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;By default ^F is bound to starting a forward search, and ^B to starting a backward search, while M-F and M-B repeat the search in the corresponding direction. (See the documentation if you want the old bindings back.)
+Command-line option &amp;ndash;modernbindings (-/) makes ^Q quit, ^X cut, ^C copy, ^V paste, ^Z undo, ^Y redo, ^O open a file, ^W write a file, ^R replace, ^G find again, ^D find again backwards, ^A set the mark, ^T jump to a line, ^P show the position, and ^E execute.
+Above modern bindings are activated also when the name of nano&amp;rsquo;s executable (or a symlink to it) starts with the letter &amp;ldquo;e&amp;rdquo;.
+To open a file at a certain line number, one can now use also nano filename:number, besides nano +number filename.
+&amp;lt;Alt+Home&amp;gt; and &amp;lt;Alt+End&amp;gt; put the cursor on the first and last row in the viewport, while retaining the horizontal position.
+When the three digits in an #RGB color code are all the same, the code is mapped to the xterm grey scale, giving access to fourteen levels of grey instead of just four.
+For easier access, M-&amp;quot; is bound to placing/removing an anchor, and M-&amp;rsquo; to jumping to the next anchor.
+Whenever an error occurs, the keystroke buffer is cleared, thus stopping the execution of a macro or a string bind.
+The mousewheel scrolls the viewport instead of moving the cursor.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Der Texteditor für die Kommandozeile <code>nano</code> hat ein Update auf die Version 8.0 erhalten. Laut den <a href="https://www.nano-editor.org/news.php" title="GNU nano 8.0 Grus grus" target="_blank" >Releasenotes</a> beinhaltet dieses Update grundlegende Änderungen in der Bedienung.</p>
+<blockquote>
+<p>By default ^F is bound to starting a forward search, and ^B to starting a backward search, while M-F and M-B repeat the search in the corresponding direction. (See the documentation if you want the old bindings back.)
+Command-line option &ndash;modernbindings (-/) makes ^Q quit, ^X cut, ^C copy, ^V paste, ^Z undo, ^Y redo, ^O open a file, ^W write a file, ^R replace, ^G find again, ^D find again backwards, ^A set the mark, ^T jump to a line, ^P show the position, and ^E execute.
+Above modern bindings are activated also when the name of nano&rsquo;s executable (or a symlink to it) starts with the letter &ldquo;e&rdquo;.
+To open a file at a certain line number, one can now use also nano filename:number, besides nano +number filename.
+&lt;Alt+Home&gt; and &lt;Alt+End&gt; put the cursor on the first and last row in the viewport, while retaining the horizontal position.
+When the three digits in an #RGB color code are all the same, the code is mapped to the xterm grey scale, giving access to fourteen levels of grey instead of just four.
+For easier access, M-&quot; is bound to placing/removing an anchor, and M-&rsquo; to jumping to the next anchor.
+Whenever an error occurs, the keystroke buffer is cleared, thus stopping the execution of a macro or a string bind.
+The mousewheel scrolls the viewport instead of moving the cursor.</p>
+</blockquote>
+<p>Ich habe <code>nano</code> immer gerne genutzt, trotz seiner eigenartigen Tastenkombinationen, da es für mich immer intuitiver war als <code>vi</code>. In den letzten Wochen habe ich jedoch auch eine starke Vorliebe für <code>micro</code> entwickelt.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>No longer</title>
+      <link>https://maik.io/notes/2024-04-29-no-longer/</link>
+      <pubDate>Mon, 29 Apr 2024 19:33:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-04-29-no-longer/</guid>
+      <description>&lt;p&gt;Es gab bedeutende Modifikationen bei RHEL 8.10 und 9.40. Treiber für veraltete Hardware wird im Kernel ausgeschaltet. Das ist für dich erst mal unproblematisch. Aber Red Hat hat eine Anpassung implementiert, die eine spätere Reaktivierung verhindert.&lt;/p&gt;
+&lt;p&gt;ELRepo schreibt in »&lt;a href=&#34;https://elrepoproject.blogspot.com/2024/04/some-elrepo-kmod-packages-will-no.html&#34; title=&#34;Some elrepo kmod packages will no longer be available for RHEL 8.10 and 9.4&#34; target=&#34;_blank&#34; &gt;Some elrepo kmod packages will no longer be available for RHEL 8.10 and 9.4&lt;/a&gt;« auf elrepoproject.blogspot.com&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;The way that Red Hat have implemented these changes in the 8.10 and 9.4 releases means that the ELRepo Project will no longer be able to re-enable device IDs in our kmod packages for devices that have been disabled in the RHEL kernel.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Es gab bedeutende Modifikationen bei RHEL 8.10 und 9.40. Treiber für veraltete Hardware wird im Kernel ausgeschaltet. Das ist für dich erst mal unproblematisch. Aber Red Hat hat eine Anpassung implementiert, die eine spätere Reaktivierung verhindert.</p>
+<p>ELRepo schreibt in »<a href="https://elrepoproject.blogspot.com/2024/04/some-elrepo-kmod-packages-will-no.html" title="Some elrepo kmod packages will no longer be available for RHEL 8.10 and 9.4" target="_blank" >Some elrepo kmod packages will no longer be available for RHEL 8.10 and 9.4</a>« auf elrepoproject.blogspot.com</p>
+<blockquote>
+<p>The way that Red Hat have implemented these changes in the 8.10 and 9.4 releases means that the ELRepo Project will no longer be able to re-enable device IDs in our kmod packages for devices that have been disabled in the RHEL kernel.</p>
+</blockquote>
+<p>Diese Nachricht wirft Probleme auf. Dank vielfältiger Linux-Distributionen können wir funktionsfähige Hardware länger nutzen, statt sie vorzeitig zu entsorgen. Dies schont die Umwelt und ermöglicht Zugriff auf kostengünstige Hardware. Darüber hinaus verstößt Red Hat möglicherweise gegen eine der vier Open-Source-Freiheiten<sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup>. Die freie Nutzbarkeit von Software darf nicht künstlich beschränkt sein.</p>
+<div class="footnotes" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn:1">
+<p>Definition der <a href="https://fsfe.org/freesoftware/freesoftware.de.html" target="_blank" >vier Freiheiten</a> durch die FSFE.&#160;<a href="#fnref:1" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+</ol>
+</div>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Coding Font</title>
+      <link>https://maik.io/notes/2024-04-27-coding-font/</link>
+      <pubDate>Sat, 27 Apr 2024 07:49:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-04-27-coding-font/</guid>
+      <description>&lt;p&gt;Beim Programmieren ist die Wahl der richtigen Schriftart sehr wichtig, da man ständig auf Text schaut. In meinem Blog habe ich bereits einige freie Schriftarten vorgestellt. Aber welche ist die beste für dich? Diese Frage kannst du mit dem Tool &amp;ldquo;&lt;a href=&#34;https://www.codingfont.com/&#34; title=&#34;Coding Font by Typogram – Find Your True Love of Coding Fonts&#34; target=&#34;_blank&#34; &gt;Coding Font&lt;/a&gt;&amp;rdquo; beantworten.&lt;/p&gt;
+&lt;p&gt;Das Tool zeigt dir immer zwei Schriftarten und du entscheidest, welche dir besser gefällt. Am Ende bleibt dir eine Schriftart übrig. Bei mir war es die Schriftart &lt;code&gt;Azeret Mono&lt;/code&gt;.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Beim Programmieren ist die Wahl der richtigen Schriftart sehr wichtig, da man ständig auf Text schaut. In meinem Blog habe ich bereits einige freie Schriftarten vorgestellt. Aber welche ist die beste für dich? Diese Frage kannst du mit dem Tool &ldquo;<a href="https://www.codingfont.com/" title="Coding Font by Typogram – Find Your True Love of Coding Fonts" target="_blank" >Coding Font</a>&rdquo; beantworten.</p>
+<p>Das Tool zeigt dir immer zwei Schriftarten und du entscheidest, welche dir besser gefällt. Am Ende bleibt dir eine Schriftart übrig. Bei mir war es die Schriftart <code>Azeret Mono</code>.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>MS-DOS 4.0 ist Open Source</title>
+      <link>https://maik.io/notes/2024-04-26-ms-dos-4-0-ist-open-source/</link>
+      <pubDate>Fri, 26 Apr 2024 15:03:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-04-26-ms-dos-4-0-ist-open-source/</guid>
+      <description>&lt;p&gt;Scott Hanselman und Jeff Wilcox schreiben in »&lt;a href=&#34;https://cloudblogs.microsoft.com/opensource/2024/04/25/open-sourcing-ms-dos-4-0/&#34; title=&#34;Open sourcing MS-DOS 4.0  - Microsoft Open Source Blog&#34; target=&#34;_blank&#34; &gt;Open sourcing MS-DOS 4.0&lt;/a&gt;« für microsoft.com&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Today, in partnership with IBM and in the spirit of open innovation, we’re releasing the source code to MS-DOS 4.00 under the MIT license. There’s a somewhat complex and fascinating history behind the 4.0 versions of DOS, as Microsoft partnered with IBM for portions of the code but also created a branch of DOS called Multitasking DOS that did not see a wide release.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Scott Hanselman und Jeff Wilcox schreiben in »<a href="https://cloudblogs.microsoft.com/opensource/2024/04/25/open-sourcing-ms-dos-4-0/" title="Open sourcing MS-DOS 4.0  - Microsoft Open Source Blog" target="_blank" >Open sourcing MS-DOS 4.0</a>« für microsoft.com</p>
+<blockquote>
+<p>Today, in partnership with IBM and in the spirit of open innovation, we’re releasing the source code to MS-DOS 4.00 under the MIT license. There’s a somewhat complex and fascinating history behind the 4.0 versions of DOS, as Microsoft partnered with IBM for portions of the code but also created a branch of DOS called Multitasking DOS that did not see a wide release.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Erhöhte Sensibilität</title>
+      <link>https://maik.io/notes/2024-04-22-erhoehte-sensibilitaet/</link>
+      <pubDate>Mon, 22 Apr 2024 06:33:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-04-22-erhoehte-sensibilitaet/</guid>
+      <description>&lt;p&gt;Florian v. Samson schreibt in »&lt;a href=&#34;https://www.heise.de/hintergrund/Nach-XZ-Backdoor-Open-Source-Software-als-Risiko-oder-strategischer-Vorteil-9692061.html&#34; title=&#34;Nach XZ-Backdoor: Open-Source-Software als Risiko oder strategischer Vorteil?&#34; target=&#34;_blank&#34; &gt;Nach XZ-Backdoor: Open-Source-Software als Risiko oder strategischer Vorteil?&lt;/a&gt;« für heise.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Es stellt sich daher die Frage, wie viele solcher Unterwanderungen in Firmen und FLOSS-Projekten bereits erfolgreich waren und wie viele Schwachstellen dadurch eingebaut wurden und ausnutzbar sind. Insofern sollte dieser Vorfall ein Anlass für alle sein, die an Softwareentwicklungsprojekten beteiligt sind, über solche Möglichkeiten zu reflektieren und Maßnahmen umzusetzen, solche Risiken zu minimieren. Dazu gehören sowohl eine erhöhte Sensibilität gegenüber Social Engineering als auch technische Maßnahmen.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Florian v. Samson schreibt in »<a href="https://www.heise.de/hintergrund/Nach-XZ-Backdoor-Open-Source-Software-als-Risiko-oder-strategischer-Vorteil-9692061.html" title="Nach XZ-Backdoor: Open-Source-Software als Risiko oder strategischer Vorteil?" target="_blank" >Nach XZ-Backdoor: Open-Source-Software als Risiko oder strategischer Vorteil?</a>« für heise.de</p>
+<blockquote>
+<p>Es stellt sich daher die Frage, wie viele solcher Unterwanderungen in Firmen und FLOSS-Projekten bereits erfolgreich waren und wie viele Schwachstellen dadurch eingebaut wurden und ausnutzbar sind. Insofern sollte dieser Vorfall ein Anlass für alle sein, die an Softwareentwicklungsprojekten beteiligt sind, über solche Möglichkeiten zu reflektieren und Maßnahmen umzusetzen, solche Risiken zu minimieren. Dazu gehören sowohl eine erhöhte Sensibilität gegenüber Social Engineering als auch technische Maßnahmen.</p>
+</blockquote>
+<p>Die Aussage trifft den Nagel auf den Kopf. Bei politischen Debatten um die Sicherheit von OSS bleibt eine Frage ungefragt: Wie wahrscheinlich ist ein Angriff? Wie einfach ist es, eine Firma zu infiltrieren? Unsere Zeit ist geprägt durch Outsourcing in Softwareentwicklung. Hier wird meist nur die Feature-Liste abgeprüft. Zudem ist Fluktuation bei Personal durch Fachkräftemangel omnipräsent.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Social Engineering-Übernahmeversuche</title>
+      <link>https://maik.io/notes/2024-04-21-social-engineering-uebernahmeversuche/</link>
+      <pubDate>Sun, 21 Apr 2024 10:55:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-04-21-social-engineering-uebernahmeversuche/</guid>
+      <description>&lt;p&gt;Der kürzliche versuchte Backdoor-Angriff auf XZ Utils (CVE-2024-3094) könnte kein Einzelfall sein, wie ein &lt;a href=&#34;https://openjsf.org/blog/openssf-openjs-alert-social-engineering-takeovers&#34; title=&#34;Open Source Security (OpenSSF) and OpenJS Foundations Issue Alert for Social Engineering Takeovers of Open Source Projects | OpenJS Foundation&#34; target=&#34;_blank&#34; &gt;ähnlicher Übernahmeversuch der OpenJS Foundation zeigt&lt;/a&gt;. Sie rufen Open-Source-Maintainer dazu auf, wachsam zu sein und sich gegen Social Engineering-Übernahmeversuche zu schützen. Verdächtige Muster wie aggressive Anfragen von Unbekannten und undurchsichtige PRs sollten alarmieren. Empfohlene Sicherheitsmaßnahmen umfassen starke Authentifizierung, Sicherheitsrichtlinien und regelmäßige Überprüfungen von Maintainer-Zugriffen. Zudem wird eine verstärkte Unterstützung von Open-Source-Projekten durch öffentliche und private Organisationen wie die Linux Foundation und das Sovereign Tech Fund gefordert, um die Sicherheit und Stabilität der Open-Source-Infrastruktur zu gewährleisten.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Der kürzliche versuchte Backdoor-Angriff auf XZ Utils (CVE-2024-3094) könnte kein Einzelfall sein, wie ein <a href="https://openjsf.org/blog/openssf-openjs-alert-social-engineering-takeovers" title="Open Source Security (OpenSSF) and OpenJS Foundations Issue Alert for Social Engineering Takeovers of Open Source Projects | OpenJS Foundation" target="_blank" >ähnlicher Übernahmeversuch der OpenJS Foundation zeigt</a>. Sie rufen Open-Source-Maintainer dazu auf, wachsam zu sein und sich gegen Social Engineering-Übernahmeversuche zu schützen. Verdächtige Muster wie aggressive Anfragen von Unbekannten und undurchsichtige PRs sollten alarmieren. Empfohlene Sicherheitsmaßnahmen umfassen starke Authentifizierung, Sicherheitsrichtlinien und regelmäßige Überprüfungen von Maintainer-Zugriffen. Zudem wird eine verstärkte Unterstützung von Open-Source-Projekten durch öffentliche und private Organisationen wie die Linux Foundation und das Sovereign Tech Fund gefordert, um die Sicherheit und Stabilität der Open-Source-Infrastruktur zu gewährleisten.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Fiduziarische Pflichten</title>
+      <link>https://maik.io/notes/2024-04-20-fiduziarische-pflichten/</link>
+      <pubDate>Sat, 20 Apr 2024 08:02:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-04-20-fiduziarische-pflichten/</guid>
+      <description>&lt;p&gt;Die Debatte über die Haftung von Free-Software-Entwicklern ist durch eine laufende Klage in Großbritannien aufgekommen. Dr. Craig Wright verklagt die Entwickler von Bitcoin, da er behauptet, durch einen Hack £3 Milliarden an Bitcoin verloren zu haben. Die Klage wirft Fragen nach den Verantwortlichkeiten der Entwickler auf. Während das High Court entschied, dass die Entwickler keine rechtlichen Pflichten haben, argumentierte das Court of Appeal, dass sie fiduziarische Pflichten gegenüber den Besitzern von Kryptowährungen haben könnten. Diese Entscheidung könnte weitreichende Auswirkungen auf die Freiheit der Softwareentwicklung haben.&lt;sup id=&#34;fnref:1&#34;&gt;&lt;a href=&#34;#fn:1&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;1&lt;/a&gt;&lt;/sup&gt;&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Die Debatte über die Haftung von Free-Software-Entwicklern ist durch eine laufende Klage in Großbritannien aufgekommen. Dr. Craig Wright verklagt die Entwickler von Bitcoin, da er behauptet, durch einen Hack £3 Milliarden an Bitcoin verloren zu haben. Die Klage wirft Fragen nach den Verantwortlichkeiten der Entwickler auf. Während das High Court entschied, dass die Entwickler keine rechtlichen Pflichten haben, argumentierte das Court of Appeal, dass sie fiduziarische Pflichten gegenüber den Besitzern von Kryptowährungen haben könnten. Diese Entscheidung könnte weitreichende Auswirkungen auf die Freiheit der Softwareentwicklung haben.<sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup></p>
+<p>Jedoch halte ich persönlich dieses Verfahren für fehlerhaft. Der Kläger scheint nicht zu verstehen, was er mit Bitcoin erworben hat, und die Risiken, die mit solchen Investitionen verbunden sind. Die Verantwortung sollte meiner Meinung nach bei den Handelspartnern liegen, nicht bei den Entwicklern.
+Wenn wir Entwickler für die Handlungen der Nutzer haftbar machen, könnten wir ebenso gut Forscher und Ingenieure der Fraunhofer-Gesellschaft für Unglücke verklagen. Diese Risiken könnten durch Versicherungen abgedeckt werden, und die Freiheit der Softwareentwicklung sollte nicht durch unbegründete rechtliche Ansprüche beeinträchtigt werden.</p>
+<div class="footnotes" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn:1">
+<p>Quelle: <a href="https://fsfe.org/news/2024/news-20240417-01.de.html" title="Are Free Software developers at risk? - FSFE" target="_blank" >https://fsfe.org/news/2024/news-20240417-01.de.html</a>&#160;<a href="#fnref:1" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+</ol>
+</div>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Aufgabe von öffentlichem Interesse</title>
+      <link>https://maik.io/notes/2024-04-05-aufgabe-von-oeffentlichem-interesse/</link>
+      <pubDate>Fri, 05 Apr 2024 12:01:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-04-05-aufgabe-von-oeffentlichem-interesse/</guid>
+      <description>&lt;p&gt;Adriana Groh schreibt in »&lt;a href=&#34;https://www.sovereigntechfund.de/de/neuigkeiten/xz-anzeichen-strukturelle-herausforderung&#34; title=&#34;xz-Vorfall: Anzeichen einer strukturellen Herausforderung | Sovereign…&#34; target=&#34;_blank&#34; &gt;xz-Vorfall: Anzeichen einer strukturellen Herausforderung&lt;/a&gt;« für sovereigntechfund.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Grundlegende Komponenten werden von sehr vielen Unternehmen und Organisationen eingebaut und genutzt, ohne dass diese deren Pflege sicherstellen. Wir sehen hierin eine Aufgabe von öffentlichem Interesse, weswegen diese langfristig nicht alleine in der Verantwortung von Ehrenamtlichen und auch nicht alleine in der des privatwirtschaftlichen Sektors liegen sollte. Die Relevanz dieser Aufgabe muss in der Breite der Gesellschaft anerkannt und ihr die dementsprechende Priorität eingeräumt werden.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Adriana Groh schreibt in »<a href="https://www.sovereigntechfund.de/de/neuigkeiten/xz-anzeichen-strukturelle-herausforderung" title="xz-Vorfall: Anzeichen einer strukturellen Herausforderung | Sovereign…" target="_blank" >xz-Vorfall: Anzeichen einer strukturellen Herausforderung</a>« für sovereigntechfund.de</p>
+<blockquote>
+<p>Grundlegende Komponenten werden von sehr vielen Unternehmen und Organisationen eingebaut und genutzt, ohne dass diese deren Pflege sicherstellen. Wir sehen hierin eine Aufgabe von öffentlichem Interesse, weswegen diese langfristig nicht alleine in der Verantwortung von Ehrenamtlichen und auch nicht alleine in der des privatwirtschaftlichen Sektors liegen sollte. Die Relevanz dieser Aufgabe muss in der Breite der Gesellschaft anerkannt und ihr die dementsprechende Priorität eingeräumt werden.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>No Maintenance Intended</title>
+      <link>https://maik.io/notes/2024-03-27-no-maintenance-intended/</link>
+      <pubDate>Wed, 27 Mar 2024 22:01:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-03-27-no-maintenance-intended/</guid>
+      <description>&lt;p&gt;Nicht alle Open-Source-Projekte werden kontinuierlich weiterentwickelt. Dies bedeutet jedoch nicht zwangsläufig, dass der Quellcode minderwertig ist. Der Grundgedanke von Open Source ist es, Wissen und Ressourcen zu teilen. Es ist durchaus sinnvoll, auch Projekte zu veröffentlichen, die man selbst nicht mehr aktiv pflegt. Auf diese Weise können andere von dem Quellcode lernen und ihn bei Bedarf als Ausgangspunkt für eigene Weiterentwicklungen nutzen. Durch die Kennzeichnung mit dem Button »&lt;a href=&#34;https://unmaintained.tech/&#34; title=&#34;No Maintenance Intended&#34; target=&#34;_blank&#34; &gt;No Maintenance Intended&lt;/a&gt;« lässt sich deutlich machen, dass ein Projekt nicht aktiv betreut wird.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Nicht alle Open-Source-Projekte werden kontinuierlich weiterentwickelt. Dies bedeutet jedoch nicht zwangsläufig, dass der Quellcode minderwertig ist. Der Grundgedanke von Open Source ist es, Wissen und Ressourcen zu teilen. Es ist durchaus sinnvoll, auch Projekte zu veröffentlichen, die man selbst nicht mehr aktiv pflegt. Auf diese Weise können andere von dem Quellcode lernen und ihn bei Bedarf als Ausgangspunkt für eigene Weiterentwicklungen nutzen. Durch die Kennzeichnung mit dem Button »<a href="https://unmaintained.tech/" title="No Maintenance Intended" target="_blank" >No Maintenance Intended</a>« lässt sich deutlich machen, dass ein Projekt nicht aktiv betreut wird.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

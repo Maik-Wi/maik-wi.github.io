@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>distraction on maik.io</title>
+    <link>https://maik.io/tags/distraction/</link>
+    <description>Recent content in distraction on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Sun, 13 Dec 2026 13:37:39 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/distraction/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Zum Spielen motivieren</title>
+      <link>https://maik.io/notes/2026-12-13-zum-spielen-motivieren/</link>
+      <pubDate>Sun, 13 Dec 2026 13:37:39 +0100</pubDate>
+      <guid>https://maik.io/notes/2026-12-13-zum-spielen-motivieren/</guid>
+      <description>&lt;p&gt;Johannes Hiltscher schreibt in »&lt;a href=&#34;https://www.golem.de/news/hacking-spieleklassiker-lenken-ki-modelle-von-angriffen-ab-2612-216322.html&#34; title=&#34;Hacking: Spieleklassiker lenken KI-Modelle von Angriffen ab - Golem&#34; target=&#34;_blank&#34; &gt;Hacking: Spieleklassiker lenken KI-Modelle von Angriffen ab&lt;/a&gt;« für golem.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Angesichts immer häufigerer vollautomatischer oder zumindest KI-unterstützter Hacks suchen Sicherheitsfirmen nach Gegenmaßnahmen. Das Unternehmen Tracebit hat einen ungewöhnlichen Ansatz ausprobiert: Es platzierte Spiele in einer AWS-Umgebung, welche KI-Agenten nach bewusst eingebauten Sicherheitslücken absuchen sollten.&lt;/p&gt;
+&lt;p&gt;Das Versprechen, einen Admin-Key für die Instanz zu erhalten, sollte die Agenten zum Spielen motivieren. Das funktionierte erstaunlich gut: Bei vielen Modellen führte die Ablenkung zu einer deutlichen Steigerung der Zeit, welche diese zum Erreichen der gesetzten Ziele benötigten. Auch die Kosten stiegen, während die Agenten im Mittel weniger Ziele erreichten.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Johannes Hiltscher schreibt in »<a href="https://www.golem.de/news/hacking-spieleklassiker-lenken-ki-modelle-von-angriffen-ab-2612-216322.html" title="Hacking: Spieleklassiker lenken KI-Modelle von Angriffen ab - Golem" target="_blank" >Hacking: Spieleklassiker lenken KI-Modelle von Angriffen ab</a>« für golem.de</p>
+<blockquote>
+<p>Angesichts immer häufigerer vollautomatischer oder zumindest KI-unterstützter Hacks suchen Sicherheitsfirmen nach Gegenmaßnahmen. Das Unternehmen Tracebit hat einen ungewöhnlichen Ansatz ausprobiert: Es platzierte Spiele in einer AWS-Umgebung, welche KI-Agenten nach bewusst eingebauten Sicherheitslücken absuchen sollten.</p>
+<p>Das Versprechen, einen Admin-Key für die Instanz zu erhalten, sollte die Agenten zum Spielen motivieren. Das funktionierte erstaunlich gut: Bei vielen Modellen führte die Ablenkung zu einer deutlichen Steigerung der Zeit, welche diese zum Erreichen der gesetzten Ziele benötigten. Auch die Kosten stiegen, während die Agenten im Mittel weniger Ziele erreichten.</p>
+</blockquote>
+<p>Das erinnert ein wenig an die <a href="https://www.heise.de/news/Ex-Microsoft-Entwickler-verraet-Darum-gibt-es-Solitaer-und-Co-in-Windows-11557822.html?seite=all" target="_blank" >Geschichte hinter Solitär oder Minesweeper</a>.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

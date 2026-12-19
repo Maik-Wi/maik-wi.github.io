@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>rfid on maik.io</title>
+    <link>https://maik.io/tags/rfid/</link>
+    <description>Recent content in rfid on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Sat, 13 Oct 2018 22:00:00 +0000</lastBuildDate>
+    <atom:link href="https://maik.io/tags/rfid/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>RFID controlled MP3 player</title>
+      <link>https://maik.io/notes/2018-10-13-rfid-controlled-mp3-player/</link>
+      <pubDate>Sat, 13 Oct 2018 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-10-13-rfid-controlled-mp3-player/</guid>
+      <description>&lt;p&gt;Bei den Ikea-Hackern bin ich auf ein Projekt von Claus Naeveke gestoßen, der im Grunde eine &lt;a href=&#34;https://tonies.de&#34; target=&#34;_blank&#34; &gt;Toniebox&lt;/a&gt; &lt;a href=&#34;https://www.ikeahackers.net/2018/10/rfid-shelf-mp3-player.html&#34; target=&#34;_blank&#34; &gt;in ein Ikea LACK-Regal gebaut&lt;/a&gt; hat.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;My “RFID Shelf”-project is a LACK shelf which is able to play music placing RFID (Radio Frequency Identification) tags on it. Essentially, you can say it’s an RFID controlled MP3 player. The reason for this project was I wanted to enable little kids to choose their own music or fairy tale like I did by switching tapes (or even vinyls) when I was a kid. In times of MP3 and Spotify that’s kind of hard, so I created this shelf. – Claus Naeveke am &lt;a href=&#34;https://www.ikeahackers.net/2018/10/rfid-shelf-mp3-player.html&#34; target=&#34;_blank&#34; &gt;12. Oktober 2018&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Bei den Ikea-Hackern bin ich auf ein Projekt von Claus Naeveke gestoßen, der im Grunde eine <a href="https://tonies.de" target="_blank" >Toniebox</a> <a href="https://www.ikeahackers.net/2018/10/rfid-shelf-mp3-player.html" target="_blank" >in ein Ikea LACK-Regal gebaut</a> hat.</p>
+<blockquote>
+<p>My “RFID Shelf”-project is a LACK shelf which is able to play music placing RFID (Radio Frequency Identification) tags on it. Essentially, you can say it’s an RFID controlled MP3 player. The reason for this project was I wanted to enable little kids to choose their own music or fairy tale like I did by switching tapes (or even vinyls) when I was a kid. In times of MP3 and Spotify that’s kind of hard, so I created this shelf. – Claus Naeveke am <a href="https://www.ikeahackers.net/2018/10/rfid-shelf-mp3-player.html" target="_blank" >12. Oktober 2018</a></p>
+</blockquote>
+<p>Eine vollständige Anleitung und die benötigte Software gibt’s <a href="https://github.com/TheNitek/RfidShelf/blob/master/README.md" target="_blank" >auf GitHub</a>.</p>
+<p>Ziemlich cool und nicht nur für Kids interessant.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

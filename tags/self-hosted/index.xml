@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>self-hosted on maik.io</title>
+    <link>https://maik.io/tags/self-hosted/</link>
+    <description>Recent content in self-hosted on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Sat, 12 Sep 2026 11:54:53 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/self-hosted/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>selfh.sh</title>
+      <link>https://maik.io/notes/2026-09-12-selfhsh/</link>
+      <pubDate>Sat, 12 Sep 2026 11:54:53 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-09-12-selfhsh/</guid>
+      <description>&lt;p&gt;Wer Dienste selbst hosten will oder mal stöbern will, was es so gibt, dem sei »&lt;a href=&#34;https://selfh.st/apps/&#34; title=&#34;selfh.sh&#34; target=&#34;_blank&#34; &gt;selfh.sh&lt;/a&gt;« an Herz gelegt. Eine gepflegte Übersicht an mehr oder weniger gut abgehangener Software.&lt;/p&gt;
+&lt;p&gt;Die News sind gut aufgearbeitet, beinhalten aber keine Informationen, die andere Kanäle auch nicht ausspielen.&lt;/p&gt;
+&lt;p&gt;Das Repo &lt;a href=&#34;https://github.com/piotrkulpinski/open-source-alternatives&#34; target=&#34;_blank&#34; &gt;piotrkulpinski/open-source-alternatives&lt;/a&gt; ist ebenfalls eine gute Anlaufstelle und wird ebenfalls aktiv gepflegt.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Wer Dienste selbst hosten will oder mal stöbern will, was es so gibt, dem sei »<a href="https://selfh.st/apps/" title="selfh.sh" target="_blank" >selfh.sh</a>« an Herz gelegt. Eine gepflegte Übersicht an mehr oder weniger gut abgehangener Software.</p>
+<p>Die News sind gut aufgearbeitet, beinhalten aber keine Informationen, die andere Kanäle auch nicht ausspielen.</p>
+<p>Das Repo <a href="https://github.com/piotrkulpinski/open-source-alternatives" target="_blank" >piotrkulpinski/open-source-alternatives</a> ist ebenfalls eine gute Anlaufstelle und wird ebenfalls aktiv gepflegt.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Swing</title>
+      <link>https://maik.io/notes/2023-06-12-swing/</link>
+      <pubDate>Mon, 12 Jun 2023 21:43:23 +0200</pubDate>
+      <guid>https://maik.io/notes/2023-06-12-swing/</guid>
+      <description>&lt;p&gt;&lt;a href=&#34;https://github.com/swing-opensource/swingmusic&#34; title=&#34;GitHub - swing-opensource/swingmusic: Swing Music is a beautiful, self-hosted music player for your local audio files. Like a cooler Spotify ... but bring your own music.&#34; target=&#34;_blank&#34; &gt;Swing&lt;/a&gt; ist ein quelloffener Webplayer für die lokale Musikbibliothek. Erinnert ein wenig an den Player von Spotify, aber etwas aufgeräumter.&lt;/p&gt;
+&lt;p&gt;Installation mittels Docker lief reibungslos und flott ab.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><a href="https://github.com/swing-opensource/swingmusic" title="GitHub - swing-opensource/swingmusic: Swing Music is a beautiful, self-hosted music player for your local audio files. Like a cooler Spotify ... but bring your own music." target="_blank" >Swing</a> ist ein quelloffener Webplayer für die lokale Musikbibliothek. Erinnert ein wenig an den Player von Spotify, aber etwas aufgeräumter.</p>
+<p>Installation mittels Docker lief reibungslos und flott ab.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

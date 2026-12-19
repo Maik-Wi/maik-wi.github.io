@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>launch on maik.io</title>
+    <link>https://maik.io/tags/launch/</link>
+    <description>Recent content in launch on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Fri, 25 Jul 2025 19:38:30 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/launch/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Ist keine Open Source</title>
+      <link>https://maik.io/notes/2025-07-25-ist-keine-open-source/</link>
+      <pubDate>Fri, 25 Jul 2025 19:38:30 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-07-25-ist-keine-open-source/</guid>
+      <description>&lt;p&gt;Nicola Hauptmann schreibt in »&lt;a href=&#34;https://www.egovernment.de/ki-assistenz-f13-steht-als-open-source-bereit-a-1e8fb78dbf61f2edba98b39e94d5b823/&#34; title=&#34;KI-Assistenz F13 steht als Open Source bereit&#34; target=&#34;_blank&#34; &gt;KI-Assistenz F13 steht als Open Source bereit&lt;/a&gt;« für egovernment.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;F13, die KI-Assistenz aus Baden-Württemberg, steht jetzt als Open-Source-Software für Bund, Ländern und Kommunen zur Verfügung. Das Land lädt alle Interessierten zur Zusammenarbeit und Weiterentwicklung in der neuen Open-Source-Community ein.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Der verlinkte Artikel vermittelt den Eindruck, es handle sich um ein offenes System. Doch laut der &lt;a href=&#34;https://f13-os.de/faq/#hintergrund-zu-ki-sprachmodellen-und-die-datengrundlage-von-f13&#34; target=&#34;_blank&#34; &gt;Dokumentation von F13&lt;/a&gt; steckt hinter dem Frontend ein Sprachmodell von OpenAI und das ist nicht offen zugänglich. Ob das wirklich Open Source ist, bleibt fraglich. In der Open-Source-Community gilt: Software, die auf nicht einsehbare Binärdateien angewiesen ist, ist keine Open Source.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Nicola Hauptmann schreibt in »<a href="https://www.egovernment.de/ki-assistenz-f13-steht-als-open-source-bereit-a-1e8fb78dbf61f2edba98b39e94d5b823/" title="KI-Assistenz F13 steht als Open Source bereit" target="_blank" >KI-Assistenz F13 steht als Open Source bereit</a>« für egovernment.de</p>
+<blockquote>
+<p>F13, die KI-Assistenz aus Baden-Württemberg, steht jetzt als Open-Source-Software für Bund, Ländern und Kommunen zur Verfügung. Das Land lädt alle Interessierten zur Zusammenarbeit und Weiterentwicklung in der neuen Open-Source-Community ein.</p>
+</blockquote>
+<p>Der verlinkte Artikel vermittelt den Eindruck, es handle sich um ein offenes System. Doch laut der <a href="https://f13-os.de/faq/#hintergrund-zu-ki-sprachmodellen-und-die-datengrundlage-von-f13" target="_blank" >Dokumentation von F13</a> steckt hinter dem Frontend ein Sprachmodell von OpenAI und das ist nicht offen zugänglich. Ob das wirklich Open Source ist, bleibt fraglich. In der Open-Source-Community gilt: Software, die auf nicht einsehbare Binärdateien angewiesen ist, ist keine Open Source.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Freedom Data Center</title>
+      <link>https://maik.io/notes/2025-01-24-freedom-data-center/</link>
+      <pubDate>Fri, 24 Jan 2025 21:33:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-01-24-freedom-data-center/</guid>
+      <description>&lt;p&gt;Malte Kirchner schreibt in »&lt;a href=&#34;https://www.heise.de/news/Erstes-Rechenzentrum-auf-dem-Mond-soll-im-Februar-starten-10256177.html?seite=all&#34; title=&#34;Erstes Rechenzentrum auf dem Mond soll im Februar starten&#34; target=&#34;_blank&#34; &gt;Erstes Rechenzentrum auf dem Mond soll im Februar starten&lt;/a&gt;« für heise.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Das &amp;ldquo;Freedom Data Center&amp;rdquo; soll mithilfe von Solarmodulen seine Energieversorgung gewährleisten. Die Solid-State-Drives könnten auf natürliche Weise gekühlt werden, berichtet die US-Nachrichtenagentur Reuters. Das Angebot der Datenspeicherung auf dem Mond ziele vor allem auf die Datensicherung ab, heißt es, nicht auf Prozesse, die auf niedrige Latenzen angewiesen sind. Zudem soll es trotzdem ein Backupsystem auf der Erde bei Flexential in Tampa im US-Bundesstaat Florida geben.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Malte Kirchner schreibt in »<a href="https://www.heise.de/news/Erstes-Rechenzentrum-auf-dem-Mond-soll-im-Februar-starten-10256177.html?seite=all" title="Erstes Rechenzentrum auf dem Mond soll im Februar starten" target="_blank" >Erstes Rechenzentrum auf dem Mond soll im Februar starten</a>« für heise.de</p>
+<blockquote>
+<p>Das &ldquo;Freedom Data Center&rdquo; soll mithilfe von Solarmodulen seine Energieversorgung gewährleisten. Die Solid-State-Drives könnten auf natürliche Weise gekühlt werden, berichtet die US-Nachrichtenagentur Reuters. Das Angebot der Datenspeicherung auf dem Mond ziele vor allem auf die Datensicherung ab, heißt es, nicht auf Prozesse, die auf niedrige Latenzen angewiesen sind. Zudem soll es trotzdem ein Backupsystem auf der Erde bei Flexential in Tampa im US-Bundesstaat Florida geben.</p>
+</blockquote>
+<p>Das finde ich ja richtig spannend. Ein Rechenzentrum auf dem Mond. Das ist schon eine ziemlich coole Idee. Ich bin gespannt, wie sich das weiterentwickelt.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

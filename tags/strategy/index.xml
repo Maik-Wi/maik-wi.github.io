@@ -1,0 +1,312 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>strategy on maik.io</title>
+    <link>https://maik.io/tags/strategy/</link>
+    <description>Recent content in strategy on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Mon, 12 Jan 2026 07:34:44 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/strategy/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>KI-Blase</title>
+      <link>https://maik.io/notes/2026-01-14-ki-blase/</link>
+      <pubDate>Mon, 12 Jan 2026 07:34:44 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-01-14-ki-blase/</guid>
+      <description>&lt;p&gt;Mark Surman schreibt in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/bringt-open-source-die-ki-blase-bald-zum-platzen&#34; title=&#34;Künstliche Intelligenz: Bringt Open Source die KI-Blase bald zum Platzen? - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;Künstliche Intelligenz: Bringt Open Source die KI-Blase bald zum Platzen?&lt;/a&gt;« für tagesspiegel.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Nach dem Dotcom-Crash erwies sich das freie Betriebssystem Linux als überraschend robust und bildet heute die Grundlage eines Großteils der Public-Cloud-Infrastruktur.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Ich sehe das ähnlich. Sollte die KI-Blase platzen, würden Hardware und insbesondere spezialisierte Hardware für kleine Vereinigungen und Privatpersonen deutlich erschwinglicher. Dadurch könnten Ansätze erprobt werden, die heutige Hyperscaler nicht verfolgen, weil sie kurzfristig keine Gewinne versprechen. Vor allem Open-Source-Modelle würden davon profitieren. Das könnte eine spannende Phase werden.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Mark Surman schreibt in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/bringt-open-source-die-ki-blase-bald-zum-platzen" title="Künstliche Intelligenz: Bringt Open Source die KI-Blase bald zum Platzen? - Tagesspiegel Background" target="_blank" >Künstliche Intelligenz: Bringt Open Source die KI-Blase bald zum Platzen?</a>« für tagesspiegel.de</p>
+<blockquote>
+<p>Nach dem Dotcom-Crash erwies sich das freie Betriebssystem Linux als überraschend robust und bildet heute die Grundlage eines Großteils der Public-Cloud-Infrastruktur.</p>
+</blockquote>
+<p>Ich sehe das ähnlich. Sollte die KI-Blase platzen, würden Hardware und insbesondere spezialisierte Hardware für kleine Vereinigungen und Privatpersonen deutlich erschwinglicher. Dadurch könnten Ansätze erprobt werden, die heutige Hyperscaler nicht verfolgen, weil sie kurzfristig keine Gewinne versprechen. Vor allem Open-Source-Modelle würden davon profitieren. Das könnte eine spannende Phase werden.</p>
+<p>Ob es tatsächlich eine Blase ist, wird sich zeigen. Ich bin jedoch überzeugt davon. Täglich liest man Meldungen, in denen Unternehmen sich höhere Produktivität durch Automatisierung und Kostensenkungen durch Personalabbau erhoffen. LLMs sind jedoch nicht berechenbar und <a href="https://www.anthropic.com/research/small-samples-poison" title="A small number of samples can poison LLMs of any size" target="_blank" >leicht manipulierbar</a>. Das lässt sich einfach testen: Gibt man denselben Text zweimal in ChatGPT ein und bittet um eine Zusammenfassung der Kernaussagen, erhält man wahrscheinlich zwei ähnliche aber dennoch unterschiedliche Antworten. Automatisierung setzt jedoch reproduzierbare Ergebnisse voraus. Genau daran scheitern diese Erwartungen. Deshalb werden die Hoffnungen auf nachhaltige Produktivitätssteigerungen und Kostensenkungen irgendwann platzen. Salesforce musste sich das bereits <a href="https://timesofindia.indiatimes.com/technology/tech-news/after-laying-off-4000-employees-and-automating-with-ai-agents-salesforce-executives-admit-we-were-more-confident-about-/articleshow/126121875.cms" title="After claiming to redeploy 4,000 employees and automating their work with AI agents, Salesforce executives admit: We were more confident about…." target="_blank" >eingestehen</a>.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Nur rund fünf Prozent</title>
+      <link>https://maik.io/notes/2025-10-13-nur-rund-fuenf-prozent/</link>
+      <pubDate>Mon, 13 Oct 2025 19:23:59 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-10-13-nur-rund-fuenf-prozent/</guid>
+      <description>&lt;p&gt;Die Studie »&lt;a href=&#34;https://www.artificialintelligence-news.com/wp-content/uploads/2025/08/ai_report_2025.pdf&#34; target=&#34;_blank&#34; &gt;The GenAI Divide: STATE OF AI IN BUSINESS 2025&lt;/a&gt;«  zeigt, dass die meisten Unternehmen von ihren KI-Initiativen kaum profitieren. Trotz Milliardeninvestitionen schaffen es nur rund fünf Prozent, echten wirtschaftlichen Nutzen aus generativer KI zu ziehen.&lt;/p&gt;
+&lt;p&gt;Das Hauptproblem ist nicht die Technologie. Es liegt daran, dass die meisten Systeme nicht lernen, keinen Kontext behalten und sich nicht in den Arbeitsalltag einfügen. ChatGPT und ähnliche Tools sind weit verbreitet, helfen aber meist nur bei Einzelaufgaben. Wirkliche Transformation entsteht erst, wenn KI in Prozesse eingebettet ist und sich mit der Zeit verbessert.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Die Studie »<a href="https://www.artificialintelligence-news.com/wp-content/uploads/2025/08/ai_report_2025.pdf" target="_blank" >The GenAI Divide: STATE OF AI IN BUSINESS 2025</a>«  zeigt, dass die meisten Unternehmen von ihren KI-Initiativen kaum profitieren. Trotz Milliardeninvestitionen schaffen es nur rund fünf Prozent, echten wirtschaftlichen Nutzen aus generativer KI zu ziehen.</p>
+<p>Das Hauptproblem ist nicht die Technologie. Es liegt daran, dass die meisten Systeme nicht lernen, keinen Kontext behalten und sich nicht in den Arbeitsalltag einfügen. ChatGPT und ähnliche Tools sind weit verbreitet, helfen aber meist nur bei Einzelaufgaben. Wirkliche Transformation entsteht erst, wenn KI in Prozesse eingebettet ist und sich mit der Zeit verbessert.</p>
+<p>Interne Eigenentwicklungen scheitern doppelt so oft wie Kooperationen mit spezialisierten Anbietern. Außerdem erzielen Unternehmen den größten Nutzen nicht im Marketing, sondern in alltäglichen, oft übersehenen Bereichen wie Support, Beschaffung oder Verwaltung.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Diktat US-deutscher Joint-Ventures</title>
+      <link>https://maik.io/notes/2025-10-02-diktat-us-deutscher-joint-ventures/</link>
+      <pubDate>Thu, 02 Oct 2025 07:52:41 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-10-02-diktat-us-deutscher-joint-ventures/</guid>
+      <description>&lt;p&gt;Michael Littger und Dennis Kipker schreiben in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/trojanisches-gespann-der-digitalen-souveraenitaet&#34; title=&#34;SAP &amp;amp; Delos: Trojanisches Gespann der digitalen Souveränität - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;SAP &amp;amp; Delos: Trojanisches Gespann der digitalen Souveränität&lt;/a&gt;« für tagesspiegel.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Tatsächlich darf man sich fragen, welchen Stellenwert digitale Souveränität in der aktuellen Debatte um digitale Unabhängigkeit noch einnimmt, wenn in der Öffentlichkeit der Eindruck unwidersprochen bleibt, digitale Souveränität in Deutschland folge dem durchchoreographierten Diktat US-deutscher Joint-Ventures anstelle einer souveränen, staatlich abgestimmten Gesamtstrategie.&lt;/p&gt;
+&lt;p&gt;Es muss endlich klargestellt werden, dass digitale Souveränität als Ausdruck staatlicher Souveränität bedingt, dass Verwaltungsdiensten und Unternehmen jedenfalls nicht der Stecker gezogen werden kann. Präzedenzfälle haben gezeigt, dass diese Option durch US-Unternehmen bereits zum Einsatz kommt. Entgegen eines verbreiteten Wunschdenkens ist auch Deutschland vor derartigen Szenarien alles andere als gefeit.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Michael Littger und Dennis Kipker schreiben in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/trojanisches-gespann-der-digitalen-souveraenitaet" title="SAP &amp; Delos: Trojanisches Gespann der digitalen Souveränität - Tagesspiegel Background" target="_blank" >SAP &amp; Delos: Trojanisches Gespann der digitalen Souveränität</a>« für tagesspiegel.de</p>
+<blockquote>
+<p>Tatsächlich darf man sich fragen, welchen Stellenwert digitale Souveränität in der aktuellen Debatte um digitale Unabhängigkeit noch einnimmt, wenn in der Öffentlichkeit der Eindruck unwidersprochen bleibt, digitale Souveränität in Deutschland folge dem durchchoreographierten Diktat US-deutscher Joint-Ventures anstelle einer souveränen, staatlich abgestimmten Gesamtstrategie.</p>
+<p>Es muss endlich klargestellt werden, dass digitale Souveränität als Ausdruck staatlicher Souveränität bedingt, dass Verwaltungsdiensten und Unternehmen jedenfalls nicht der Stecker gezogen werden kann. Präzedenzfälle haben gezeigt, dass diese Option durch US-Unternehmen bereits zum Einsatz kommt. Entgegen eines verbreiteten Wunschdenkens ist auch Deutschland vor derartigen Szenarien alles andere als gefeit.</p>
+</blockquote>
+<p>Präzise und scharf auf den Punkt formuliert.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Open Source Monitor 2025</title>
+      <link>https://maik.io/notes/2025-09-27-open-source-monitor-2025/</link>
+      <pubDate>Sat, 27 Sep 2025 10:35:45 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-09-27-open-source-monitor-2025/</guid>
+      <description>&lt;p&gt;Der neue »&lt;a href=&#34;https://www.bitkom.org/Open-Source-Monitor-2025&#34; title=&#34;Open Source Monitor 2025 | Bitkom e. V.&#34; target=&#34;_blank&#34; &gt;Open Source Monitor 2025&lt;/a&gt;« von Bitkom ist erschienen. Ich habe mir die Ergebnisse angesehen und die Punkte herausgegriffen, die für Verwaltungen besonders wichtig sind.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Open Source ist inzwischen in Wirtschaft und öffentlichem Sektor fest verankert&lt;/li&gt;
+&lt;li&gt;Etwa zwei Drittel der befragten Behörden nutzen Open Source bewusst&lt;/li&gt;
+&lt;li&gt;Vorteile sind geringere Kosten, Anpassungsfähigkeit und weniger Abhängigkeit von proprietären Anbietern&lt;/li&gt;
+&lt;li&gt;Für Verwaltungen ist digitale Souveränität zentral weil offene Systeme geprüft, verändert und weiterentwickelt werden können&lt;/li&gt;
+&lt;li&gt;Es fehlt oft an Verständnis, Qualifizierung und an Strukturen für konsequenten Einsatz&lt;/li&gt;
+&lt;li&gt;Wichtig sind klare Strategien, Ressourcen für Weiterbildung, Standards und Schnittstellen sowie passende Ausschreibungsmodelle&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Mein Eindruck ist dass der Monitor in diesem Jahr recht dünn wirkt. Neue Erkenntnisse sind kaum zu finden. Wer hier mitliest bekommt vielleicht schon einen besseren Eindruck vom Ökosystem.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Der neue »<a href="https://www.bitkom.org/Open-Source-Monitor-2025" title="Open Source Monitor 2025 | Bitkom e. V." target="_blank" >Open Source Monitor 2025</a>« von Bitkom ist erschienen. Ich habe mir die Ergebnisse angesehen und die Punkte herausgegriffen, die für Verwaltungen besonders wichtig sind.</p>
+<ul>
+<li>Open Source ist inzwischen in Wirtschaft und öffentlichem Sektor fest verankert</li>
+<li>Etwa zwei Drittel der befragten Behörden nutzen Open Source bewusst</li>
+<li>Vorteile sind geringere Kosten, Anpassungsfähigkeit und weniger Abhängigkeit von proprietären Anbietern</li>
+<li>Für Verwaltungen ist digitale Souveränität zentral weil offene Systeme geprüft, verändert und weiterentwickelt werden können</li>
+<li>Es fehlt oft an Verständnis, Qualifizierung und an Strukturen für konsequenten Einsatz</li>
+<li>Wichtig sind klare Strategien, Ressourcen für Weiterbildung, Standards und Schnittstellen sowie passende Ausschreibungsmodelle</li>
+</ul>
+<p>Mein Eindruck ist dass der Monitor in diesem Jahr recht dünn wirkt. Neue Erkenntnisse sind kaum zu finden. Wer hier mitliest bekommt vielleicht schon einen besseren Eindruck vom Ökosystem.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Ökonomische Relevanz von quelloffener Software</title>
+      <link>https://maik.io/notes/2025-09-17-oekonomische-relevanz-von-quelloffener-software/</link>
+      <pubDate>Wed, 17 Sep 2025 22:25:25 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-09-17-oekonomische-relevanz-von-quelloffener-software/</guid>
+      <description>&lt;p&gt;Hannah Klaiber schreibt in »&lt;a href=&#34;https://t3n.de/news/open-source-unternehmen-bitkom-studie-strategie-fachkraeftemangel-1708198&#34; title=&#34;Neuer Report zeigt: Die deutsche Wirtschaft läuft auf Open Source, aber nicht reibungslos | t3n&#34; target=&#34;_blank&#34; &gt;Neuer Report zeigt: Die deutsche Wirtschaft läuft auf Open Source, aber nicht reibungslos&lt;/a&gt;« für t3n.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Die ökonomische Relevanz von quelloffener Software ist dabei immens. Eine Studie der Harvard Business School im US-Bundesstaat Massachusetts kam zu dem Schluss, dass Unternehmen ohne Open Source etwa 3,5-mal mehr für Softwareentwicklung ausgeben müssten. Das unterstreicht, dass die Investition in Fachkräfte und klare Strategien eine wirtschaftliche Notwendigkeit ist.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Hannah Klaiber schreibt in »<a href="https://t3n.de/news/open-source-unternehmen-bitkom-studie-strategie-fachkraeftemangel-1708198" title="Neuer Report zeigt: Die deutsche Wirtschaft läuft auf Open Source, aber nicht reibungslos | t3n" target="_blank" >Neuer Report zeigt: Die deutsche Wirtschaft läuft auf Open Source, aber nicht reibungslos</a>« für t3n.de</p>
+<blockquote>
+<p>Die ökonomische Relevanz von quelloffener Software ist dabei immens. Eine Studie der Harvard Business School im US-Bundesstaat Massachusetts kam zu dem Schluss, dass Unternehmen ohne Open Source etwa 3,5-mal mehr für Softwareentwicklung ausgeben müssten. Das unterstreicht, dass die Investition in Fachkräfte und klare Strategien eine wirtschaftliche Notwendigkeit ist.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Einseitige digitale Abhängigkeiten</title>
+      <link>https://maik.io/notes/2025-09-13-einseitige-digitale-abhaengigkeiten/</link>
+      <pubDate>Sat, 13 Sep 2025 07:52:51 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-09-13-einseitige-digitale-abhaengigkeiten/</guid>
+      <description>&lt;p&gt;Eine spannende Frage: Wie versteht Deutschland eigentlich digitale Souveränität? Dazu bin ich auf folgenden Absatz gestoßen.&lt;/p&gt;
+&lt;p&gt;Johannes Kuhn und Eduard Müller schreiben in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/vor-der-souveraenitaet-kommt-die-semantik&#34; title=&#34;Ministertreffen in Wien: Vor der Souveränität kommt die Semantik - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;„Ministertreffen“ in Wien: Vor der Souveränität kommt die Semantik&lt;/a&gt;« für tagesspiegel.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Das Bundesministerium für Digitales und Staatsmodernisierung (BMDS) betont, dass es für Deutschland und Europa bei der digitalen Souveränität darum gehe, „einseitige digitale Abhängigkeiten reduzieren“ oder „im Idealfall gänzlich vermeiden“. Die notwendigen Voraussetzungen dafür müsse man mit den europäischen Partnern schaffen.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Eine spannende Frage: Wie versteht Deutschland eigentlich digitale Souveränität? Dazu bin ich auf folgenden Absatz gestoßen.</p>
+<p>Johannes Kuhn und Eduard Müller schreiben in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/vor-der-souveraenitaet-kommt-die-semantik" title="Ministertreffen in Wien: Vor der Souveränität kommt die Semantik - Tagesspiegel Background" target="_blank" >„Ministertreffen“ in Wien: Vor der Souveränität kommt die Semantik</a>« für tagesspiegel.de</p>
+<blockquote>
+<p>Das Bundesministerium für Digitales und Staatsmodernisierung (BMDS) betont, dass es für Deutschland und Europa bei der digitalen Souveränität darum gehe, „einseitige digitale Abhängigkeiten reduzieren“ oder „im Idealfall gänzlich vermeiden“. Die notwendigen Voraussetzungen dafür müsse man mit den europäischen Partnern schaffen.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Erste Chief Sovereignty Officer</title>
+      <link>https://maik.io/notes/2025-09-01-erste-chief-sovereignty-officer/</link>
+      <pubDate>Mon, 01 Sep 2025 21:59:43 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-09-01-erste-chief-sovereignty-officer/</guid>
+      <description>&lt;p&gt;Auch die T-Systems hat Souveränität als USP erkannt und ernennt &lt;a href=&#34;https://www.ittbusiness.at/article/christine-knackfuss-nikolic-wird-erste-Chief-Sovereignty-Officer&#34; title=&#34;it&amp;amp;t business - Christine Knackfuß-Nikolic wird erste Chief Sovereignty Officer&#34; target=&#34;_blank&#34; &gt;erste Chief Sovereignty Officer&lt;/a&gt;.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Auch die T-Systems hat Souveränität als USP erkannt und ernennt <a href="https://www.ittbusiness.at/article/christine-knackfuss-nikolic-wird-erste-Chief-Sovereignty-Officer" title="it&amp;t business - Christine Knackfuß-Nikolic wird erste Chief Sovereignty Officer" target="_blank" >erste Chief Sovereignty Officer</a>.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>£9B to Microsoft</title>
+      <link>https://maik.io/notes/2025-08-07-pfund9b-to-microsoft/</link>
+      <pubDate>Thu, 07 Aug 2025 12:03:32 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-08-07-pfund9b-to-microsoft/</guid>
+      <description>&lt;p&gt;Lindsay Clark schreibt in »&lt;a href=&#34;https://www.theregister.com/2025/08/07/uk_microsoft_spending/&#34; title=&#34;Faced with £40B budget hole, UK commits £9B to Microsoft&#34; target=&#34;_blank&#34; &gt;Faced with £40B budget hole, UK commits £9B to Microsoft&lt;/a&gt;« für theregister.com&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;The UK public sector expects to spend around £9 billion on Microsoft products and services over five years under its current contract.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Lindsay Clark schreibt in »<a href="https://www.theregister.com/2025/08/07/uk_microsoft_spending/" title="Faced with £40B budget hole, UK commits £9B to Microsoft" target="_blank" >Faced with £40B budget hole, UK commits £9B to Microsoft</a>« für theregister.com</p>
+<blockquote>
+<p>The UK public sector expects to spend around £9 billion on Microsoft products and services over five years under its current contract.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Durch eine andere ersetzen</title>
+      <link>https://maik.io/notes/2025-08-01-durch-eine-andere-ersetzen/</link>
+      <pubDate>Fri, 01 Aug 2025 08:18:11 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-08-01-durch-eine-andere-ersetzen/</guid>
+      <description>&lt;p&gt;Diese Nachricht ist mir heute ins Auge gefallen und ich fand sie durchaus bemerkenswert.&lt;/p&gt;
+&lt;p&gt;Tagesspiegel Background schreibt in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/vergabe-cloud-wechselfaehigkeit-in-die-novelle-schreiben&#34; title=&#34;Vergabe: Cloud-Wechselfähigkeit in die Novelle schreiben - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;Vergabe: Cloud-Wechselfähigkeit in die Novelle schreiben&lt;/a&gt;«&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Cloud-Wechselfähigkeit sollte als Anforderung in der Vergabeverordnung verankert werden, fordert das Zentrum Nachhaltige Transformation (ZNT). In einer Stellungnahme zum Vergabebeschleunigungsgesetz des Bundeswirtschaftsministeriums (BMWE), die Tagesspiegel Background vorliegt, schlagen sie einen Passus vor, der in die Vergabeverordnung aufgenommen werden soll. Der Inhalt: Eine Behörde müsse eine IT-Lösung in jeder Cloud ihrer Wahl nutzen und „nach Vertragsende durch eine andere ersetzen“ können. Diese Möglichkeiten solle der Anbieter „weder rechtlich noch tatsächlich“ beschränken dürfen. Dieser Zusatz soll die Vergabeverordnung in dem Paragrafen ergänzen, der die Leistungsbeschreibung bei öffentlichen Aufträgen regelt.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Diese Nachricht ist mir heute ins Auge gefallen und ich fand sie durchaus bemerkenswert.</p>
+<p>Tagesspiegel Background schreibt in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/vergabe-cloud-wechselfaehigkeit-in-die-novelle-schreiben" title="Vergabe: Cloud-Wechselfähigkeit in die Novelle schreiben - Tagesspiegel Background" target="_blank" >Vergabe: Cloud-Wechselfähigkeit in die Novelle schreiben</a>«</p>
+<blockquote>
+<p>Cloud-Wechselfähigkeit sollte als Anforderung in der Vergabeverordnung verankert werden, fordert das Zentrum Nachhaltige Transformation (ZNT). In einer Stellungnahme zum Vergabebeschleunigungsgesetz des Bundeswirtschaftsministeriums (BMWE), die Tagesspiegel Background vorliegt, schlagen sie einen Passus vor, der in die Vergabeverordnung aufgenommen werden soll. Der Inhalt: Eine Behörde müsse eine IT-Lösung in jeder Cloud ihrer Wahl nutzen und „nach Vertragsende durch eine andere ersetzen“ können. Diese Möglichkeiten solle der Anbieter „weder rechtlich noch tatsächlich“ beschränken dürfen. Dieser Zusatz soll die Vergabeverordnung in dem Paragrafen ergänzen, der die Leistungsbeschreibung bei öffentlichen Aufträgen regelt.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Im Krisenfall</title>
+      <link>https://maik.io/notes/2025-07-04-im-risenfall/</link>
+      <pubDate>Fri, 04 Jul 2025 18:16:28 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-07-04-im-risenfall/</guid>
+      <description>&lt;p&gt;Während in der öffentlichen Diskussion vor allem der geplante Aufbau eines „Cyberdome“ im Fokus steht, weist der Bundesrechnungshof darauf hin, dass grundlegende Voraussetzungen im Bereich Cybersicherheit derzeit noch nicht erfüllt sind. Das lässt sich vergleichen mit dem Vorhaben, militärisch aufzurüsten, ohne zuvor einen grundlegenden Schutzwall errichtet zu haben.&lt;/p&gt;
+&lt;p&gt;Tagesspiegel Background schreibt in &lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/bundesrechnungshof-ruegt-cybersicherheit-des-bundes&#34; title=&#34;Bundesrechnungshof rügt Cybersicherheit des Bundes Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;Bundesrechnungshof rügt Cybersicherheit des Bundes&lt;/a&gt;&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Nicht einmal jedes zehnte davon erfülle die Mindestsicherheitsstandards, monieren die Prüfer. Zudem fehlten Georedundanzen: Es sei nicht gewährleistet, dass der Bund kritische Prozesse im Krisenfall aufrechterhalten kann. Der Rechnungshof sieht Bundesinnen- und Digitalministerium hier in der Verantwortung.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Während in der öffentlichen Diskussion vor allem der geplante Aufbau eines „Cyberdome“ im Fokus steht, weist der Bundesrechnungshof darauf hin, dass grundlegende Voraussetzungen im Bereich Cybersicherheit derzeit noch nicht erfüllt sind. Das lässt sich vergleichen mit dem Vorhaben, militärisch aufzurüsten, ohne zuvor einen grundlegenden Schutzwall errichtet zu haben.</p>
+<p>Tagesspiegel Background schreibt in <a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/bundesrechnungshof-ruegt-cybersicherheit-des-bundes" title="Bundesrechnungshof rügt Cybersicherheit des Bundes Tagesspiegel Background" target="_blank" >Bundesrechnungshof rügt Cybersicherheit des Bundes</a></p>
+<blockquote>
+<p>Nicht einmal jedes zehnte davon erfülle die Mindestsicherheitsstandards, monieren die Prüfer. Zudem fehlten Georedundanzen: Es sei nicht gewährleistet, dass der Bund kritische Prozesse im Krisenfall aufrechterhalten kann. Der Rechnungshof sieht Bundesinnen- und Digitalministerium hier in der Verantwortung.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Handlungsfähig zu bleiben</title>
+      <link>https://maik.io/notes/2025-06-03-handlungsfaehig-zu-bleiben/</link>
+      <pubDate>Tue, 03 Jun 2025 08:19:06 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-06-03-handlungsfaehig-zu-bleiben/</guid>
+      <description>&lt;p&gt;Levin Rühmann schreibt in »&lt;a href=&#34;https://www.althammer-kill.de/aktuelles/news/detail/digitale-souveraenitaet-sichern&#34; title=&#34;Digitale Souveränität sichern – Unabhängigkeit strategisches Muss?&#34; target=&#34;_blank&#34; &gt;Digitale Souveränität sichern – Unabhängigkeit strategisches Muss?&lt;/a&gt;« althammer-kill.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Es geht dabei nicht darum, von jetzt auf gleich vollständig auf europäische Lösungen umzusteigen. Vielmehr sollten Unternehmen die bestehenden Risiken in ihre strategische Planung einbeziehen und diese bei der Weiterentwicklung ihrer IT- und Unternehmensarchitektur berücksichtigen. Die gezielte Integration von Alternativen kann ein langfristiger Prozess sein, der bewusst vorbereitet und umgesetzt wird.&lt;/p&gt;
+&lt;p&gt;Digitale Souveränität bedeutet, handlungsfähig zu bleiben, auch im Fall geopolitischer Eskalationen. Wer dieses Ziel ernst nimmt, muss sich mindestens mit alternativen Szenarien auseinandersetzen&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Levin Rühmann schreibt in »<a href="https://www.althammer-kill.de/aktuelles/news/detail/digitale-souveraenitaet-sichern" title="Digitale Souveränität sichern – Unabhängigkeit strategisches Muss?" target="_blank" >Digitale Souveränität sichern – Unabhängigkeit strategisches Muss?</a>« althammer-kill.de</p>
+<blockquote>
+<p>Es geht dabei nicht darum, von jetzt auf gleich vollständig auf europäische Lösungen umzusteigen. Vielmehr sollten Unternehmen die bestehenden Risiken in ihre strategische Planung einbeziehen und diese bei der Weiterentwicklung ihrer IT- und Unternehmensarchitektur berücksichtigen. Die gezielte Integration von Alternativen kann ein langfristiger Prozess sein, der bewusst vorbereitet und umgesetzt wird.</p>
+<p>Digitale Souveränität bedeutet, handlungsfähig zu bleiben, auch im Fall geopolitischer Eskalationen. Wer dieses Ziel ernst nimmt, muss sich mindestens mit alternativen Szenarien auseinandersetzen</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Kein positives Signal</title>
+      <link>https://maik.io/notes/2025-04-11-kein-positives-signal/</link>
+      <pubDate>Fri, 11 Apr 2025 21:33:00 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-04-11-kein-positives-signal/</guid>
+      <description>&lt;p&gt;Falk Steiner schreibt in »&lt;a href=&#34;https://www.heise.de/news/Digitale-Souveraenitaet-Bundesinnenministerium-serviert-ZenDiS-Chefin-ab-10349053.html?seite=all&#34; title=&#34;Digitale Souveränität: Bundesinnenministerium serviert ZenDiS-Chefin ab &#34; target=&#34;_blank&#34; &gt;Digitale Souveränität: Bundesinnenministerium serviert ZenDiS-Chefin ab &lt;/a&gt;« für heise.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Eine von zwei Geschäftsführern des Zentrums für Digitale Souveränität (ZenDiS), einer bundeseigenen GmbH, ist mit sofortiger Wirkung freigestellt worden. Jutta Horstmann war erst im Oktober 2024 zur Geschäftsführerin des ZenDiS berufen worden, um dort die „Strategie zur Stärkung der Digitalen Souveränität“ weiter voranzutreiben.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Heute Morgen las ich in einer nicht verlinkbaren Veröffentlichung der SZ über die Nachricht. Auch wenn ich ihren Vorgänger sympathischer fand, halte ich diese Entscheidung für unpassend. Die betroffene Person hat in den letzten Monaten einen exzellenten Eindruck hinterlassen. Darüber hinaus senden die ständigen Personalwechsel beim ZenDiS kein positives Signal in Bezug auf digitale Souveränität und den Einsatz von Open Source in der Verwaltung.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Falk Steiner schreibt in »<a href="https://www.heise.de/news/Digitale-Souveraenitaet-Bundesinnenministerium-serviert-ZenDiS-Chefin-ab-10349053.html?seite=all" title="Digitale Souveränität: Bundesinnenministerium serviert ZenDiS-Chefin ab " target="_blank" >Digitale Souveränität: Bundesinnenministerium serviert ZenDiS-Chefin ab </a>« für heise.de</p>
+<blockquote>
+<p>Eine von zwei Geschäftsführern des Zentrums für Digitale Souveränität (ZenDiS), einer bundeseigenen GmbH, ist mit sofortiger Wirkung freigestellt worden. Jutta Horstmann war erst im Oktober 2024 zur Geschäftsführerin des ZenDiS berufen worden, um dort die „Strategie zur Stärkung der Digitalen Souveränität“ weiter voranzutreiben.</p>
+</blockquote>
+<p>Heute Morgen las ich in einer nicht verlinkbaren Veröffentlichung der SZ über die Nachricht. Auch wenn ich ihren Vorgänger sympathischer fand, halte ich diese Entscheidung für unpassend. Die betroffene Person hat in den letzten Monaten einen exzellenten Eindruck hinterlassen. Darüber hinaus senden die ständigen Personalwechsel beim ZenDiS kein positives Signal in Bezug auf digitale Souveränität und den Einsatz von Open Source in der Verwaltung.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Schon lange</title>
+      <link>https://maik.io/notes/2025-03-18-schon-lange/</link>
+      <pubDate>Tue, 18 Mar 2025 21:31:25 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-03-18-schon-lange/</guid>
+      <description>&lt;p&gt;Susanne Ehneß schreibt in »&lt;a href=&#34;https://www.egovernment.de/bsi-und-schwarz-digits-arbeiten-zusammen-a-79b02d9d56e3e23496a598ec27696b0e/&#34; title=&#34;BSI und Schwarz Digits arbeiten zusammen&#34; target=&#34;_blank&#34; &gt;BSI und Schwarz Digits arbeiten zusammen&lt;/a&gt;« für egovernment.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Mit STACKIT von Schwarz Digits haben wir einen Kooperationspartner an unserer Seite, der das Thema Souveränität schon lange erfolgreich und zuverlässig adressiert&amp;quot;, erläutert Plattner.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Lange ist dabei sehr relativ.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Susanne Ehneß schreibt in »<a href="https://www.egovernment.de/bsi-und-schwarz-digits-arbeiten-zusammen-a-79b02d9d56e3e23496a598ec27696b0e/" title="BSI und Schwarz Digits arbeiten zusammen" target="_blank" >BSI und Schwarz Digits arbeiten zusammen</a>« für egovernment.de</p>
+<blockquote>
+<p>Mit STACKIT von Schwarz Digits haben wir einen Kooperationspartner an unserer Seite, der das Thema Souveränität schon lange erfolgreich und zuverlässig adressiert&quot;, erläutert Plattner.</p>
+</blockquote>
+<p>Lange ist dabei sehr relativ.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Investitionen in Open-Source-Software</title>
+      <link>https://maik.io/notes/2024-11-10-investitionen-in-open-source-software/</link>
+      <pubDate>Sun, 10 Nov 2024 19:41:12 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-11-10-investitionen-in-open-source-software/</guid>
+      <description>&lt;p&gt;Die Wikimedia Deutschland unterstreicht &lt;a href=&#34;https://www.wikimedia.de/press-releases/offener-brief-bundesregierung-muss-endlich-in-freie-und-offene-software-investieren/&#34; title=&#34;Offener Brief: Bundesregierung muss endlich in freie und offene Software investieren - Wikimedia&#34; target=&#34;_blank&#34; &gt;in einem offenen Brief&lt;/a&gt; die Notwendigkeit kontinuierlicher Investitionen in Open-Source-Software.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Die Wikimedia Deutschland unterstreicht <a href="https://www.wikimedia.de/press-releases/offener-brief-bundesregierung-muss-endlich-in-freie-und-offene-software-investieren/" title="Offener Brief: Bundesregierung muss endlich in freie und offene Software investieren - Wikimedia" target="_blank" >in einem offenen Brief</a> die Notwendigkeit kontinuierlicher Investitionen in Open-Source-Software.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Beunruhigende Parallelen</title>
+      <link>https://maik.io/notes/2024-08-19-beunruhigende-parallelen/</link>
+      <pubDate>Mon, 19 Aug 2024 22:01:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-08-19-beunruhigende-parallelen/</guid>
+      <description>&lt;p&gt;Der Artikel »&lt;a href=&#34;https://www.tagesschau.de/inland/innenpolitik/afd-thueringen-hoecke-100.html&#34; title=&#34;Netzwerke in der AfD: Höcke und seine Hintermänner | Jana Heck, Katja Riedel und Hannes Vogel, WDR, und Willem Konrad, WDR/NDR (1115)&#34; target=&#34;_blank&#34; &gt;Netzwerke in der AfD: Höcke und seine Hintermänner&lt;/a&gt;« von Jana Heck, Katja Riedel und Hannes Vogel (WDR) sowie Willem Konrad (WDR/NDR) auf Tagesschau.de beschreibt Entwicklungen innerhalb der AfD, die beunruhigende Parallelen zu extremistischen Tendenzen aufweisen. Die dargestellten Strukturen und Ideologien lassen Erinnerungen an vergangene Zeiten aufkommen, die in der deutschen Geschichte eine dunkle Rolle gespielt haben und die wir als Gesellschaft entschieden ablehnen sollten.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Der Artikel »<a href="https://www.tagesschau.de/inland/innenpolitik/afd-thueringen-hoecke-100.html" title="Netzwerke in der AfD: Höcke und seine Hintermänner | Jana Heck, Katja Riedel und Hannes Vogel, WDR, und Willem Konrad, WDR/NDR (1115)" target="_blank" >Netzwerke in der AfD: Höcke und seine Hintermänner</a>« von Jana Heck, Katja Riedel und Hannes Vogel (WDR) sowie Willem Konrad (WDR/NDR) auf Tagesschau.de beschreibt Entwicklungen innerhalb der AfD, die beunruhigende Parallelen zu extremistischen Tendenzen aufweisen. Die dargestellten Strukturen und Ideologien lassen Erinnerungen an vergangene Zeiten aufkommen, die in der deutschen Geschichte eine dunkle Rolle gespielt haben und die wir als Gesellschaft entschieden ablehnen sollten.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Bei Bedarf selbst zu zerstören</title>
+      <link>https://maik.io/notes/2016-12-14-bei-bedarf-selbst-zu-zerstoren/</link>
+      <pubDate>Wed, 14 Dec 2016 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2016-12-14-bei-bedarf-selbst-zu-zerstoren/</guid>
+      <description>&lt;h3 id=&#34;der-krieg-kommt-darum-sieht-investor-frank-thelen-schwarz-für-deutschland-&#34;&gt;&lt;a href=&#34;http://www.businessinsider.de/der-krieg-kommt-darum-sieht-frank-thelen-schwarz-fuer-deutschland-2017-7&#34; target=&#34;_blank&#34; &gt;„Der Krieg kommt“: Darum sieht Investor Frank Thelen schwarz für Deutschland →&lt;/a&gt;&lt;/h3&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Die einzige Chance von Unternehmen wird in Zukunft sein, dass sie die Bereitschaft in sich tragen, sich bei Bedarf selbst zu zerstören – um zu überleben. Du musst dein bestlaufendes Produkt oder dein gewinnbringendstes Businessmodell jederzeit hinterfragen und notfalls killen können.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Es steckt viel Wahres in dem Artikel. Ich bin gespannt, ob Thelen recht mit seinen Prognosen behalten wird.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<h3 id="der-krieg-kommt-darum-sieht-investor-frank-thelen-schwarz-für-deutschland-"><a href="http://www.businessinsider.de/der-krieg-kommt-darum-sieht-frank-thelen-schwarz-fuer-deutschland-2017-7" target="_blank" >„Der Krieg kommt“: Darum sieht Investor Frank Thelen schwarz für Deutschland →</a></h3>
+<blockquote>
+<p>Die einzige Chance von Unternehmen wird in Zukunft sein, dass sie die Bereitschaft in sich tragen, sich bei Bedarf selbst zu zerstören – um zu überleben. Du musst dein bestlaufendes Produkt oder dein gewinnbringendstes Businessmodell jederzeit hinterfragen und notfalls killen können.</p>
+</blockquote>
+<p>Es steckt viel Wahres in dem Artikel. Ich bin gespannt, ob Thelen recht mit seinen Prognosen behalten wird.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

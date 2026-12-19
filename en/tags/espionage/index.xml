@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>espionage on maik.io</title>
+    <link>https://maik.io/en/tags/espionage/</link>
+    <description>Recent content in espionage on maik.io</description>
+    <generator>maik.io</generator>
+    <language>en</language>
+    <lastBuildDate>Mon, 04 Aug 2025 05:11:23 +0000</lastBuildDate>
+    <atom:link href="https://maik.io/en/tags/espionage/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Across npm and PyPI</title>
+      <link>https://maik.io/en/notes/2025-08-04-across-npm-and-pypi/</link>
+      <pubDate>Mon, 04 Aug 2025 05:11:23 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2025-08-04-across-npm-and-pypi/</guid>
+      <description>&lt;p&gt;Sonatype reports in a recent white paper on a noticeable increase in malware discoveries in open‑source artifacts. In the analysis »&lt;a href=&#34;https://www.sonatype.com/blog/sonatype-uncovers-global-espionage-campaign-in-open-source-ecosystems&#34; title=&#34;Sonatype uncovers global espionage campaign in open source ecosystems&#34; target=&#34;_blank&#34; &gt;Sonatype uncovers global espionage campaign in open source ecosystems&lt;/a&gt;« on sonatype.com, the company details how many infected packages they counted.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Between January and July 2025, Sonatype blocked 234 unique malware packages traced to Lazarus across npm and PyPI. These packages mimic popular developer tools but function as espionage implants, designed to steal secrets, profile hosts, and open persistent backdoors into critical infrastructure. The campaign reveals over 36,000 potential victims — and counting.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Sonatype reports in a recent white paper on a noticeable increase in malware discoveries in open‑source artifacts. In the analysis »<a href="https://www.sonatype.com/blog/sonatype-uncovers-global-espionage-campaign-in-open-source-ecosystems" title="Sonatype uncovers global espionage campaign in open source ecosystems" target="_blank" >Sonatype uncovers global espionage campaign in open source ecosystems</a>« on sonatype.com, the company details how many infected packages they counted.</p>
+<blockquote>
+<p>Between January and July 2025, Sonatype blocked 234 unique malware packages traced to Lazarus across npm and PyPI. These packages mimic popular developer tools but function as espionage implants, designed to steal secrets, profile hosts, and open persistent backdoors into critical infrastructure. The campaign reveals over 36,000 potential victims — and counting.</p>
+</blockquote>
+<p>It highlights the growing threat of systematic attacks on the open‑source ecosystem.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>access to keys</title>
+      <link>https://maik.io/en/notes/2025-07-22-access-to-keys/</link>
+      <pubDate>Tue, 22 Jul 2025 05:54:03 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2025-07-22-access-to-keys/</guid>
+      <description>&lt;p&gt;Ellen Nakashima, Yvonne Wingett Sanchez and Joseph Menn write in »&lt;a href=&#34;https://www.washingtonpost.com/technology/2025/07/20/microsoft-sharepoint-hack/&#34; title=&#34;Global hack on Microsoft product hits U.S., state agencies, researchers say - The Washington Post&#34; target=&#34;_blank&#34; &gt;Global hack on Microsoft product hits U.S., state agencies, researchers say&lt;/a&gt;« for washingtonpost.com&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;What’s also alarming, researchers said, is that the hackers have gained access to keys that may allow them to regain entry even after a system is patched.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Once again, a security vulnerability in Microsoft&amp;rsquo;s software was exploited. And of course: no system is completely secure. But when almost everyone uses the same software, a single flaw becomes a widespread risk. That&amp;rsquo;s exactly the case with Microsoft Office, SharePoint, or Windows.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Ellen Nakashima, Yvonne Wingett Sanchez and Joseph Menn write in »<a href="https://www.washingtonpost.com/technology/2025/07/20/microsoft-sharepoint-hack/" title="Global hack on Microsoft product hits U.S., state agencies, researchers say - The Washington Post" target="_blank" >Global hack on Microsoft product hits U.S., state agencies, researchers say</a>« for washingtonpost.com</p>
+<blockquote>
+<p>What’s also alarming, researchers said, is that the hackers have gained access to keys that may allow them to regain entry even after a system is patched.</p>
+</blockquote>
+<p>Once again, a security vulnerability in Microsoft&rsquo;s software was exploited. And of course: no system is completely secure. But when almost everyone uses the same software, a single flaw becomes a widespread risk. That&rsquo;s exactly the case with Microsoft Office, SharePoint, or Windows.</p>
+<p>That such dominant software poses a security problem is no accident, but a direct consequence of market concentration. A monoculture system is efficient, but fragile. Microsoft&rsquo;s position in the market is not the result of superior technology, but of decades of dependency.</p>
+<p>Digital sovereignty begins with diversity. Anyone who seriously talks about security must also talk about alternatives—and use them. Because only a diverse market truly makes attacks harder.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

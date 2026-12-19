@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>waydroid on maik.io</title>
+    <link>https://maik.io/tags/waydroid/</link>
+    <description>Recent content in waydroid on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Sat, 31 Aug 2024 13:43:07 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/waydroid/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Waydroid</title>
+      <link>https://maik.io/notes/2024-08-31-waydroid/</link>
+      <pubDate>Sat, 31 Aug 2024 13:43:07 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-08-31-waydroid/</guid>
+      <description>&lt;p&gt;»&lt;a href=&#34;https://waydro.id/&#34; title=&#34;Waydroid | Android in a Linux container&#34; target=&#34;_blank&#34; &gt;Waydroid&lt;/a&gt;« ist ein spannendes Projekt, das ein vollständiges Android-System in einem Linux-Container bereitstellt. Es läuft auf ARM-, ARM64-, x86- und x86_64-CPUs und hat direkten Zugriff auf die Hardware, da es sich nicht um eine virtuelle Maschine (VM) handelt.&lt;/p&gt;
+&lt;p&gt;Obwohl es beinahe offensichtlich ist, möchte ich es dennoch erwähnen: Dieses Projekt ist &lt;a href=&#34;https://github.com/waydroid&#34; target=&#34;_blank&#34; &gt;Open Source&lt;/a&gt;.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>»<a href="https://waydro.id/" title="Waydroid | Android in a Linux container" target="_blank" >Waydroid</a>« ist ein spannendes Projekt, das ein vollständiges Android-System in einem Linux-Container bereitstellt. Es läuft auf ARM-, ARM64-, x86- und x86_64-CPUs und hat direkten Zugriff auf die Hardware, da es sich nicht um eine virtuelle Maschine (VM) handelt.</p>
+<p>Obwohl es beinahe offensichtlich ist, möchte ich es dennoch erwähnen: Dieses Projekt ist <a href="https://github.com/waydroid" target="_blank" >Open Source</a>.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

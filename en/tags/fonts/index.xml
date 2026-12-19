@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>fonts on maik.io</title>
+    <link>https://maik.io/en/tags/fonts/</link>
+    <description>Recent content in fonts on maik.io</description>
+    <generator>maik.io</generator>
+    <language>en</language>
+    <lastBuildDate>Tue, 20 Jan 2026 18:07:08 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/en/tags/fonts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Better Monospace</title>
+      <link>https://maik.io/en/notes/2026-01-20-better-monospace/</link>
+      <pubDate>Tue, 20 Jan 2026 18:07:08 +0200</pubDate>
+      <guid>https://maik.io/en/notes/2026-01-20-better-monospace/</guid>
+      <description>&lt;p&gt;A &lt;a href=&#34;https://maik.io/notes/2009-08-12-better-helvetica/&#34; title=&#34;Better Helvetica | maik.io&#34; target=&#34;_blank&#34; &gt;long time ago&lt;/a&gt;, I once noted down some CSS code that uses Helvetica or similar typefaces if they are locally available on the respective system. Recently, I needed something comparable for code—that is, typefaces with a fixed character width. After doing some research, I came up with the following code.&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-css&#34; data-lang=&#34;css&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;nt&#34;&gt;font-family&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;:&lt;/span&gt; &lt;span class=&#34;nt&#34;&gt;ui-monospace&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;nt&#34;&gt;SFMono-Regular&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;s2&#34;&gt;&amp;#34;SF Mono&amp;#34;&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;,&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;             &lt;span class=&#34;nt&#34;&gt;Menlo&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;nt&#34;&gt;Monaco&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;,&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;             &lt;span class=&#34;nt&#34;&gt;Consolas&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;s2&#34;&gt;&amp;#34;Cascadia Mono&amp;#34;&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;,&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;             &lt;span class=&#34;s2&#34;&gt;&amp;#34;Liberation Mono&amp;#34;&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;s2&#34;&gt;&amp;#34;DejaVu Sans Mono&amp;#34;&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;,&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;             &lt;span class=&#34;s2&#34;&gt;&amp;#34;Courier New&amp;#34;&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;nt&#34;&gt;monospace&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;The text was automatically translated from German into English. The German quotations were also translated in sense.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>A <a href="https://maik.io/notes/2009-08-12-better-helvetica/" title="Better Helvetica | maik.io" target="_blank" >long time ago</a>, I once noted down some CSS code that uses Helvetica or similar typefaces if they are locally available on the respective system. Recently, I needed something comparable for code—that is, typefaces with a fixed character width. After doing some research, I came up with the following code.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-css" data-lang="css"><span class="line"><span class="cl"><span class="nt">font-family</span><span class="o">:</span> <span class="nt">ui-monospace</span><span class="o">,</span> <span class="nt">SFMono-Regular</span><span class="o">,</span> <span class="s2">&#34;SF Mono&#34;</span><span class="o">,</span>
+</span></span><span class="line"><span class="cl">             <span class="nt">Menlo</span><span class="o">,</span> <span class="nt">Monaco</span><span class="o">,</span>
+</span></span><span class="line"><span class="cl">             <span class="nt">Consolas</span><span class="o">,</span> <span class="s2">&#34;Cascadia Mono&#34;</span><span class="o">,</span>
+</span></span><span class="line"><span class="cl">             <span class="s2">&#34;Liberation Mono&#34;</span><span class="o">,</span> <span class="s2">&#34;DejaVu Sans Mono&#34;</span><span class="o">,</span>
+</span></span><span class="line"><span class="cl">             <span class="s2">&#34;Courier New&#34;</span><span class="o">,</span> <span class="nt">monospace</span><span class="o">;</span>
+</span></span></code></pre></div><p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Dyslexia</title>
+      <link>https://maik.io/en/notes/2022-06-24-dyslexie/</link>
+      <pubDate>Fri, 24 Jun 2022 22:00:36 +0100</pubDate>
+      <guid>https://maik.io/en/notes/2022-06-24-dyslexie/</guid>
+      <description>&lt;p&gt;Contrary to some assumptions, according to a study the special typeface “Dyslexie” does not statistically help people with dyslexia when reading.&lt;/p&gt;
+&lt;p&gt;Youki Terada writes in »&lt;a href=&#34;https://www.edutopia.org/article/do-dyslexia-fonts-actually-work&#34; title=&#34;Do Dyslexia Fonts Actually Work?&#34; target=&#34;_blank&#34; &gt;Do Dyslexia Fonts Actually Work?&lt;/a&gt;« for edutopia.org&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;In a separate 2018 study, researchers compared another popular dyslexia font—Dyslexie, which charges a fee for usage—with Arial and Times New Roman and found no benefit to reading accuracy and speed. As with the previous dyslexia font, children expressed a preference for the mainstream fonts. “All in all, the font Dyslexie, developed to facilitate the reading of dyslexic people, does not have the desired effect,” the researchers concluded. “Children with dyslexia do not read better when text is printed in the font Dyslexie than when text is printed in Arial or Times New Roman.”&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Contrary to some assumptions, according to a study the special typeface “Dyslexie” does not statistically help people with dyslexia when reading.</p>
+<p>Youki Terada writes in »<a href="https://www.edutopia.org/article/do-dyslexia-fonts-actually-work" title="Do Dyslexia Fonts Actually Work?" target="_blank" >Do Dyslexia Fonts Actually Work?</a>« for edutopia.org</p>
+<blockquote>
+<p>In a separate 2018 study, researchers compared another popular dyslexia font—Dyslexie, which charges a fee for usage—with Arial and Times New Roman and found no benefit to reading accuracy and speed. As with the previous dyslexia font, children expressed a preference for the mainstream fonts. “All in all, the font Dyslexie, developed to facilitate the reading of dyslexic people, does not have the desired effect,” the researchers concluded. “Children with dyslexia do not read better when text is printed in the font Dyslexie than when text is printed in Arial or Times New Roman.”</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>IBM Plex</title>
+      <link>https://maik.io/en/notes/2017-11-24-ibm-plex/</link>
+      <pubDate>Fri, 24 Nov 2017 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2017-11-24-ibm-plex/</guid>
+      <description>&lt;p&gt;IBM provides a truly beautiful, Helvetica-like typeface with &lt;a href=&#34;https://ibm.github.io/type/&#34; target=&#34;_blank&#34; &gt;IBM Plex&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;The typeface is &lt;a href=&#34;https://github.com/IBM/type&#34; target=&#34;_blank&#34; &gt;open source&lt;/a&gt; and may be downloaded and used freely. IBM hopes for the widest possible adoption of the typeface.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://www.designtagebuch.de/wird-ibm-plex-die-neue-helvetica/&#34; target=&#34;_blank&#34; &gt;Thanks Achim&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>IBM provides a truly beautiful, Helvetica-like typeface with <a href="https://ibm.github.io/type/" target="_blank" >IBM Plex</a>.</p>
+<p>The typeface is <a href="https://github.com/IBM/type" target="_blank" >open source</a> and may be downloaded and used freely. IBM hopes for the widest possible adoption of the typeface.</p>
+<p><a href="https://www.designtagebuch.de/wird-ibm-plex-die-neue-helvetica/" target="_blank" >Thanks Achim</a></p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

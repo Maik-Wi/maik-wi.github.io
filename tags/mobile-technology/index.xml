@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>mobile technology on maik.io</title>
+    <link>https://maik.io/tags/mobile-technology/</link>
+    <description>Recent content in mobile technology on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Wed, 03 Aug 2022 08:59:32 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/mobile-technology/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Kapazitäten im Gehirn</title>
+      <link>https://maik.io/notes/2022-08-03-kapazitaeten-im-gehirn/</link>
+      <pubDate>Wed, 03 Aug 2022 08:59:32 +0200</pubDate>
+      <guid>https://maik.io/notes/2022-08-03-kapazitaeten-im-gehirn/</guid>
+      <description>&lt;p&gt;Seit Jahren wird vermutet, die Nutzung des Smartphone verdumme die Gesellschaft. Ich glaube, es hängt von der Nutzung ab.
+Eine neue Studie stützt meine Vermutung.&lt;/p&gt;
+&lt;p&gt;deutschlandfunkkultur.de schreibt in »&lt;a href=&#34;https://www.deutschlandfunkkultur.de/studie-smartphone-nutzung-koennte-gedaechtnisleistung-verbessern-100.html&#34; title=&#34;Studie: Smartphone-Nutzung könnte Gedächtnisleistung verbessern&#34; target=&#34;_blank&#34; &gt;Smartphone-Nutzung könnte Gedächtnisleistung verbessern&lt;/a&gt;«:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Die Forscher hätten gezeigt, dass eher das Gegenteil zutreffe. Ein mögliche Erklärung sei, dass das Auslagern gewisser Informationen durch die Smartphone- und Internetrecherche Kapazitäten im Gehirn für anderes freihalte, etwa für das Auswendiglernen oder das Erinnern von anderen Informationen.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Seit Jahren wird vermutet, die Nutzung des Smartphone verdumme die Gesellschaft. Ich glaube, es hängt von der Nutzung ab.
+Eine neue Studie stützt meine Vermutung.</p>
+<p>deutschlandfunkkultur.de schreibt in »<a href="https://www.deutschlandfunkkultur.de/studie-smartphone-nutzung-koennte-gedaechtnisleistung-verbessern-100.html" title="Studie: Smartphone-Nutzung könnte Gedächtnisleistung verbessern" target="_blank" >Smartphone-Nutzung könnte Gedächtnisleistung verbessern</a>«:</p>
+<blockquote>
+<p>Die Forscher hätten gezeigt, dass eher das Gegenteil zutreffe. Ein mögliche Erklärung sei, dass das Auslagern gewisser Informationen durch die Smartphone- und Internetrecherche Kapazitäten im Gehirn für anderes freihalte, etwa für das Auswendiglernen oder das Erinnern von anderen Informationen.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>siftrss.com</title>
+      <link>https://maik.io/notes/2021-06-01-siftrss-com/</link>
+      <pubDate>Tue, 01 Jun 2021 11:55:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2021-06-01-siftrss-com/</guid>
+      <description>&lt;p&gt;Wer RSS-Feeds nutzt, für den habe ich einen kleinen Tipp. Mit dem Tool &lt;a href=&#34;https://siftrss.com/&#34; target=&#34;_blank&#34; &gt;siftrss&lt;/a&gt; könnt ihr einen RSS-Feed generieren, der Inhalte eines anderen RSS-Feeds ausblendet.&lt;/p&gt;
+&lt;h3 id=&#34;siftrsscom&#34;&gt;&lt;a href=&#34;https://siftrss.com/&#34; title=&#34;siftrss | Filter your RSS feeds and throw away the junk&#34; target=&#34;_blank&#34; &gt;siftrss.com&lt;/a&gt;&lt;/h3&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Add powerful filters to any Atom or RSS feed for free! No registration, no limitations, no ads—just a handy tool to declutter your feeds.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Wollt ihr also den Blog &lt;em&gt;512pixels&lt;/em&gt; lesen, aber die Artikel aus der Reihe &lt;em&gt;Kbase Article of the Week&lt;/em&gt; ausblenden, so ist das mit &lt;code&gt;siftrss&lt;/code&gt; möglich.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Wer RSS-Feeds nutzt, für den habe ich einen kleinen Tipp. Mit dem Tool <a href="https://siftrss.com/" target="_blank" >siftrss</a> könnt ihr einen RSS-Feed generieren, der Inhalte eines anderen RSS-Feeds ausblendet.</p>
+<h3 id="siftrsscom"><a href="https://siftrss.com/" title="siftrss | Filter your RSS feeds and throw away the junk" target="_blank" >siftrss.com</a></h3>
+<blockquote>
+<p>Add powerful filters to any Atom or RSS feed for free! No registration, no limitations, no ads—just a handy tool to declutter your feeds.</p>
+</blockquote>
+<p>Wollt ihr also den Blog <em>512pixels</em> lesen, aber die Artikel aus der Reihe <em>Kbase Article of the Week</em> ausblenden, so ist das mit <code>siftrss</code> möglich.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Keinen positiven Einfluss</title>
+      <link>https://maik.io/notes/2021-05-22-keinen-positiven-einfluss/</link>
+      <pubDate>Sat, 22 May 2021 12:05:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2021-05-22-keinen-positiven-einfluss/</guid>
+      <description>&lt;p&gt;Die meisten Smartphones ändern zum Abend die Farben des Displays und reduzieren den Blauanteil. Das soll beim Einschlafen helfen.&lt;/p&gt;
+&lt;p&gt;Der Psychologie-Professor Chad Jensen hat eine Studie durchgeführt, konnte aber keine Vorteile nachweisen.&lt;/p&gt;
+&lt;p&gt;André Westphal fasst es auf &lt;a href=&#34;https://stadt-bremerhaven.de/nacht-lesemodus-an-smartphones-habe-laut-studie-keine-vorteile-fuer-den-schlaf/&#34; target=&#34;_blank&#34; &gt;stadt-bremerhaven.de&lt;/a&gt; wie folgt zusammen:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Eine neue Studie aus dem Bereich Psychologie hat ergeben, dass die Nacht- und Lesemodi von Smartphones keinen positiven Einfluss auf das Schlafverhalten haben. Es ergaben sich laut der Studie beim Schlafverhalten keine Unterschiede – egal, ob die Probanden nun ein mobiles Endgerät mit einem derartigen Modus oder ohne genutzt hätten. Selbst bei Testpersonen, die vor dem Einschlafen ganz auf die Nutzung eines Smartphones / Tablets verzichteten, konnte man keine Unterschiede feststellen.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Die meisten Smartphones ändern zum Abend die Farben des Displays und reduzieren den Blauanteil. Das soll beim Einschlafen helfen.</p>
+<p>Der Psychologie-Professor Chad Jensen hat eine Studie durchgeführt, konnte aber keine Vorteile nachweisen.</p>
+<p>André Westphal fasst es auf <a href="https://stadt-bremerhaven.de/nacht-lesemodus-an-smartphones-habe-laut-studie-keine-vorteile-fuer-den-schlaf/" target="_blank" >stadt-bremerhaven.de</a> wie folgt zusammen:</p>
+<blockquote>
+<p>Eine neue Studie aus dem Bereich Psychologie hat ergeben, dass die Nacht- und Lesemodi von Smartphones keinen positiven Einfluss auf das Schlafverhalten haben. Es ergaben sich laut der Studie beim Schlafverhalten keine Unterschiede – egal, ob die Probanden nun ein mobiles Endgerät mit einem derartigen Modus oder ohne genutzt hätten. Selbst bei Testpersonen, die vor dem Einschlafen ganz auf die Nutzung eines Smartphones / Tablets verzichteten, konnte man keine Unterschiede feststellen.</p>
+</blockquote>
+<p>Ob die Funktion Sinn macht oder nicht, sollte jeder für sich entscheiden. Seit dem <a href="https://en.wikipedia.org/wiki/F.lux" target="_blank" >f.lux</a> 2009 für den Mac erschienen ist, nehme ich immer wieder Diskussionen zum Thema wahr.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Only 27000</title>
+      <link>https://maik.io/notes/2020-02-15-only-27000/</link>
+      <pubDate>Sat, 15 Feb 2020 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2020-02-15-only-27000/</guid>
+      <description>&lt;p&gt;Das Technikmagazin CNET hat herausgefunden, dass die Scharniere des Moto Razr nach 27.000 Aufklappvorgängen kaputtgehen.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Cut straight from our full 4 hour livestream, check out the final moments of Moto’s Razr. On the day it came out, we bought it, brought it in to our studio, and folded it with our foldbot. The foldable phone survived by only 27,000 of the 100,000 folds we set out to do in our full-day stress test. CNET am 6. Februar 2020 auf &lt;a href=&#34;https://m.youtube.com/watch?v=epkKHwk4EMg&amp;amp;feature=youtu.be&#34; target=&#34;_blank&#34; &gt;YouTube&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Das Technikmagazin CNET hat herausgefunden, dass die Scharniere des Moto Razr nach 27.000 Aufklappvorgängen kaputtgehen.</p>
+<blockquote>
+<p>Cut straight from our full 4 hour livestream, check out the final moments of Moto’s Razr. On the day it came out, we bought it, brought it in to our studio, and folded it with our foldbot. The foldable phone survived by only 27,000 of the 100,000 folds we set out to do in our full-day stress test. CNET am 6. Februar 2020 auf <a href="https://m.youtube.com/watch?v=epkKHwk4EMg&amp;feature=youtu.be" target="_blank" >YouTube</a></p>
+</blockquote>
+<p>Auf eine Laufzeit von zwei Jahren (2 × 365) sind das gerade mal 36 Mal Aufklappen pro Tag. Studien zufolge schauen wir aber rund 88 Mal pro Tag aufs Telefon.</p>
+<blockquote>
+<p>Forscher des deutschen «Menthal Balance»-Projekts, die über eine App das Verhalten von 60’000 Smartphone-Nutzern beobachten, haben herausgefunden, dass jeder Nutzer 88 Mal das Smartphone einschaltet, pro Tag. 35 Mal, um die Uhrzeit zu checken oder nachzuschauen, ob man eine neue Nachricht bekommen hat. 53 Mal zum Surfen, Chatten oder um eine andere App zu nutzen. Alle 18 Minuten unterbrachen die freiwilligen Probanden der Studie ihre Tätigkeit, um online zu sein. – Anna Fischhaber und Mirjam Hauck am 4. Januar 2017 für <a href="https://m.tagesanzeiger.ch/articles/24730680" target="_blank" >tagesanzeiger.ch</a></p>
+</blockquote>
+<p>Die <a href="https://www.zeit.de/amp/digital/internet/2018-03/social-media-dak-studie-instagram-whatsapp-sucht-jugendliche" target="_blank" >Zeit schreibt</a> von drei Stunden. In jedem Fall sind 36 Mal zu wenig.</p>
+<p>Dabei fand ich das Gerät, wie auch das Fold von Samsung, spannend.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Mit dem ständigen Rückkanal aufgewachsen</title>
+      <link>https://maik.io/notes/2018-10-27-mit-dem-standigen-ruckkanal-aufgewachsen/</link>
+      <pubDate>Sat, 27 Oct 2018 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-10-27-mit-dem-standigen-ruckkanal-aufgewachsen/</guid>
+      <description>&lt;p&gt;Sascha beschäftigt sich in dieser Woche mit der ständigen Kritik am Smartphone.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Wenn überhaupt eine Personengruppe die vielfältigen Komplexitäten und Zumutungen der heutigen Welt bewältigen können wird – dann doch diejenigen, die mit dem ständigen Rückkanal aufgewachsen sind. Die in ihrem netzgestählten Handeln zu jedem Zeitpunkt ein Publikum und dessen Reaktionen mitdenken. Die genau aus diesem Grund intellektuell für die kommenden Schwierigkeiten besser gewappnet sein werden als die Älteren. – Sascha Lobo am &lt;a href=&#34;http://www.spiegel.de/netzwelt/web/das-smartphone-ist-also-an-allem-schuld-kolumne-von-sascha-lobo-a-1234833.html&#34; target=&#34;_blank&#34; &gt;24. Oktober 2018&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Sascha beschäftigt sich in dieser Woche mit der ständigen Kritik am Smartphone.</p>
+<blockquote>
+<p>Wenn überhaupt eine Personengruppe die vielfältigen Komplexitäten und Zumutungen der heutigen Welt bewältigen können wird – dann doch diejenigen, die mit dem ständigen Rückkanal aufgewachsen sind. Die in ihrem netzgestählten Handeln zu jedem Zeitpunkt ein Publikum und dessen Reaktionen mitdenken. Die genau aus diesem Grund intellektuell für die kommenden Schwierigkeiten besser gewappnet sein werden als die Älteren. – Sascha Lobo am <a href="http://www.spiegel.de/netzwelt/web/das-smartphone-ist-also-an-allem-schuld-kolumne-von-sascha-lobo-a-1234833.html" target="_blank" >24. Oktober 2018</a></p>
+</blockquote>
+<p>Ohne die Pointe vorwegnehmen zu wollen: Das Problem hält das Smartphone in den Händen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>WhatsApp für das iPad</title>
+      <link>https://maik.io/notes/2017-11-11-whatsapp-fur-das-ipad/</link>
+      <pubDate>Sat, 11 Nov 2017 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2017-11-11-whatsapp-fur-das-ipad/</guid>
+      <description>&lt;h3 id=&#34;whatsapp-für-das-ipad-in-der-mache-&#34;&gt;&lt;a href=&#34;http://stadt-bremerhaven.de/whatsapp-fuer-das-ipad-in-der-mache/&#34; target=&#34;_blank&#34; &gt;WhatsApp für das iPad in der Mache →&lt;/a&gt;&lt;/h3&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Sollte der iPad-WhatsApp-Client bald erscheinen, dann wird er auch „nur“ ein Wrapper sein, wie es andere Apps auch sind. Man wird also nicht WhatsApp eigenständig auf dem iPad nutzen können, das Smartphone wird immer der Mittelpunkt bleiben. Lediglich Nachrichten lesen und beantworten wird so einfacher, wenn man abends auf der Couch sitzt und das iPad zur Hand hat – während das iPhone vielleicht gerade lädt.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<h3 id="whatsapp-für-das-ipad-in-der-mache-"><a href="http://stadt-bremerhaven.de/whatsapp-fuer-das-ipad-in-der-mache/" target="_blank" >WhatsApp für das iPad in der Mache →</a></h3>
+<blockquote>
+<p>Sollte der iPad-WhatsApp-Client bald erscheinen, dann wird er auch „nur“ ein Wrapper sein, wie es andere Apps auch sind. Man wird also nicht WhatsApp eigenständig auf dem iPad nutzen können, das Smartphone wird immer der Mittelpunkt bleiben. Lediglich Nachrichten lesen und beantworten wird so einfacher, wenn man abends auf der Couch sitzt und das iPad zur Hand hat – während das iPhone vielleicht gerade lädt.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>have a headphone jack</title>
+      <link>https://maik.io/notes/2017-09-06-have-a-headphone-jack/</link>
+      <pubDate>Wed, 06 Sep 2017 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2017-09-06-have-a-headphone-jack/</guid>
+      <description>&lt;p&gt;Das iPhone 7 ist das erste iPhone ohne Kopfhörerbuchse. In den ersten Monaten wurde in den Medien und sozialen Netzwerken viel geschimpft und gewitzelt. Inzwischen gibt es eine riesige Auswahl an kabellosen Kopfhörern, sodass die fehlende Konnektivität kein Problem mehr sein sollte.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://strangeparts.com&#34; target=&#34;_blank&#34; &gt;Scotty Allen&lt;/a&gt;, ein amerikanischer Ingenieur, hat es geschafft, die Buchse zurückzuholen.&lt;/p&gt;
+&lt;p&gt;Die Entwicklung hat er in folgendem Video festgehalten. Es hat mich sehr gut unterhalten, ihm dabei zuzusehen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Das iPhone 7 ist das erste iPhone ohne Kopfhörerbuchse. In den ersten Monaten wurde in den Medien und sozialen Netzwerken viel geschimpft und gewitzelt. Inzwischen gibt es eine riesige Auswahl an kabellosen Kopfhörern, sodass die fehlende Konnektivität kein Problem mehr sein sollte.</p>
+<p><a href="https://strangeparts.com" target="_blank" >Scotty Allen</a>, ein amerikanischer Ingenieur, hat es geschafft, die Buchse zurückzuholen.</p>
+<p>Die Entwicklung hat er in folgendem Video festgehalten. Es hat mich sehr gut unterhalten, ihm dabei zuzusehen.</p>
+<h3 id="youtubecomembedutf"><a href="https://www.youtube.com/embed/utfbE3_uAMA?controls=0&amp;showinfo=0" target="_blank" >youtube.com/embed/utf…</a></h3>
+<p>Source: <a href="https://motherboard.vice.com/en_us/article/j557j3/a-diy-hero-added-a-working-headphone-jack-to-an-iphone-7-plus" target="_blank" >Motherboard</a></p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>20 bis 30</title>
+      <link>https://maik.io/notes/2014-02-08-20-bis-30/</link>
+      <pubDate>Sat, 08 Feb 2014 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2014-02-08-20-bis-30/</guid>
+      <description>&lt;p&gt;&lt;a href=&#34;http://www.heise.de/newsticker/meldung/Bericht-NSA-stoesst-bei-Telefondaten-an-Kapazitaetsgrenzen-2109043.html&#34; target=&#34;_blank&#34; &gt;AXK auf heise online:&lt;/a&gt;&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Die Kapazitäten des Geheimdienstes reichten nur für 20 bis 30 Prozent der Verbindungs-Informationen, berichtete die Washington Post am Freitag. Grund sei unter anderem der explosionsartige Anstieg der Handynutzung, zitierte die Zeitung anonyme Regierungsbeamte. Zudem habe die NSA Probleme, eine Datenbank vorzubereiten, die eine derart große Zahl an neuen Informationen am Tag verarbeiten könne.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Passend dazu der Tweet von &lt;a href=&#34;https://mobile.twitter.com/343max&#34; target=&#34;_blank&#34; &gt;343Max&lt;/a&gt;:&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><a href="http://www.heise.de/newsticker/meldung/Bericht-NSA-stoesst-bei-Telefondaten-an-Kapazitaetsgrenzen-2109043.html" target="_blank" >AXK auf heise online:</a></p>
+<blockquote>
+<p>Die Kapazitäten des Geheimdienstes reichten nur für 20 bis 30 Prozent der Verbindungs-Informationen, berichtete die Washington Post am Freitag. Grund sei unter anderem der explosionsartige Anstieg der Handynutzung, zitierte die Zeitung anonyme Regierungsbeamte. Zudem habe die NSA Probleme, eine Datenbank vorzubereiten, die eine derart große Zahl an neuen Informationen am Tag verarbeiten könne.</p>
+</blockquote>
+<p>Passend dazu der Tweet von <a href="https://mobile.twitter.com/343max" target="_blank" >343Max</a>:</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>blocking on maik.io</title>
+    <link>https://maik.io/tags/blocking/</link>
+    <description>Recent content in blocking on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Wed, 01 Apr 2020 22:00:00 +0000</lastBuildDate>
+    <atom:link href="https://maik.io/tags/blocking/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>DNS for Families</title>
+      <link>https://maik.io/notes/2020-04-01-dns-for-families/</link>
+      <pubDate>Wed, 01 Apr 2020 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2020-04-01-dns-for-families/</guid>
+      <description>&lt;p&gt;Der DNS-Resolver von Cloudflare ist wirklich ganz hervorragend und kommt in meinem &lt;a href=&#34;https://pi-hole.net&#34; target=&#34;_blank&#34; &gt;Pi-Hole&lt;/a&gt; seit ca. einem Jahr zum Einsatz.&lt;/p&gt;
+&lt;p&gt;Nun gibt es auch DNS-Server, die Malware oder pornografische Inhalte für Erwachsene filtern. Es macht also Sinn, diese DNS-Adresse in den Geräten eurer Kinder zu hinterlegen.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Introducing 1.1.1.1 for Families — the easiest way to add a layer of protection to your home network and protect it from malware and adult content. 1.1.1.1 for Families leverages Cloudflare’s global network to ensure that it is fast and secure around the world. And it includes the same strong privacy guarantees that we committed to when we launched 1.1.1.1 two years ago. And, just like 1.1.1.1, we’re providing it for free and it’s for any home anywhere in the world. – Matthew Prince am &lt;a href=&#34;https://blog.cloudflare.com/introducing-1-1-1-1-for-families/&#34; target=&#34;_blank&#34; &gt;1. April 2020&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Der DNS-Resolver von Cloudflare ist wirklich ganz hervorragend und kommt in meinem <a href="https://pi-hole.net" target="_blank" >Pi-Hole</a> seit ca. einem Jahr zum Einsatz.</p>
+<p>Nun gibt es auch DNS-Server, die Malware oder pornografische Inhalte für Erwachsene filtern. Es macht also Sinn, diese DNS-Adresse in den Geräten eurer Kinder zu hinterlegen.</p>
+<blockquote>
+<p>Introducing 1.1.1.1 for Families — the easiest way to add a layer of protection to your home network and protect it from malware and adult content. 1.1.1.1 for Families leverages Cloudflare’s global network to ensure that it is fast and secure around the world. And it includes the same strong privacy guarantees that we committed to when we launched 1.1.1.1 two years ago. And, just like 1.1.1.1, we’re providing it for free and it’s for any home anywhere in the world. – Matthew Prince am <a href="https://blog.cloudflare.com/introducing-1-1-1-1-for-families/" target="_blank" >1. April 2020</a></p>
+</blockquote>
+<p>Hier auch mal eine Übersicht der Adressen.</p>
+<p><strong>IPv4</strong></p>
+<table>
+	<thead>
+			<tr>
+					<th></th>
+					<th>Primary DNS</th>
+					<th>Secondary DNS</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>ungefiltert</td>
+					<td>1.1.1.1</td>
+					<td>1.0.0.1</td>
+			</tr>
+			<tr>
+					<td>filtert Malware</td>
+					<td>1.1.1.2</td>
+					<td>1.0.0.2</td>
+			</tr>
+			<tr>
+					<td>filtert Erwachseneninhalte</td>
+					<td>1.1.1.3</td>
+					<td>1.0.0.3</td>
+			</tr>
+	</tbody>
+</table>
+<p><strong>IPv6</strong></p>
+<table>
+	<thead>
+			<tr>
+					<th></th>
+					<th>Primary DNS</th>
+					<th>Secondary DNS</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>ungefiltert</td>
+					<td>2606:4700:4700::1111</td>
+					<td>2606:4700:4700::1001</td>
+			</tr>
+			<tr>
+					<td>filtert Malware</td>
+					<td>2606:4700:4700::1112</td>
+					<td>2606:4700:4700::1002</td>
+			</tr>
+			<tr>
+					<td>filtert Erwachseneninhalte</td>
+					<td>2606:4700:4700::1113</td>
+					<td>2606:4700:4700::1003</td>
+			</tr>
+	</tbody>
+</table>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Digitales Menschenrecht</title>
+      <link>https://maik.io/notes/2019-01-02-digitales-menschenrecht/</link>
+      <pubDate>Wed, 02 Jan 2019 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2019-01-02-digitales-menschenrecht/</guid>
+      <description>&lt;p&gt;Ist das Blocken anderer Menschen okay, ein Menschenrecht oder gar schon Zensur? Diese und andere Thesen fasst Sascha diese Woche in seiner Kolumne auf und kommt zu einem guten Fazit.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Jeder darf immer jeden Blocken, ohne Begründung, ohne die Pflicht, sich erklären zu müssen, ohne auch nur einen einzigen weiteren Gedanken daran verschwenden zu müssen. Blocken Sie nach Belieben, wen Sie wollen, und lassen Sie sich niemals einreden, das sei irgendwie nicht okay. Blocken ist ein digitales Menschenrecht. – Sascha Lobo am &lt;a href=&#34;http://www.spiegel.de/netzwelt/netzpolitik/blocken-in-sozialen-medien-ist-freiheit-keine-zensur-a-1246087.html&#34; title=&#34;Lob des Blockens&#34; target=&#34;_blank&#34; &gt;2. Januar 2019&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Ist das Blocken anderer Menschen okay, ein Menschenrecht oder gar schon Zensur? Diese und andere Thesen fasst Sascha diese Woche in seiner Kolumne auf und kommt zu einem guten Fazit.</p>
+<blockquote>
+<p>Jeder darf immer jeden Blocken, ohne Begründung, ohne die Pflicht, sich erklären zu müssen, ohne auch nur einen einzigen weiteren Gedanken daran verschwenden zu müssen. Blocken Sie nach Belieben, wen Sie wollen, und lassen Sie sich niemals einreden, das sei irgendwie nicht okay. Blocken ist ein digitales Menschenrecht. – Sascha Lobo am <a href="http://www.spiegel.de/netzwelt/netzpolitik/blocken-in-sozialen-medien-ist-freiheit-keine-zensur-a-1246087.html" title="Lob des Blockens" target="_blank" >2. Januar 2019</a></p>
+</blockquote>
+<p>Ein Hoch auf das Blocken!</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Geo-Sperren sind ausreichende Maßnahmen</title>
+      <link>https://maik.io/notes/2014-02-15-geo-sperren-sind-ausreichende-masnahmen/</link>
+      <pubDate>Sat, 15 Feb 2014 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2014-02-15-geo-sperren-sind-ausreichende-masnahmen/</guid>
+      <description>&lt;h3 id=&#34;thomas-stadler-für-internet-lawde&#34;&gt;&lt;a href=&#34;http://www.internet-law.de/2014/02/ist-die-umgehung-von-geo-sperren-urheberrechtswidrig.html&#34; target=&#34;_blank&#34; &gt;Thomas Stadler für internet-law.de:&lt;/a&gt;&lt;/h3&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Geo-Sperren stellen wirksame technische Maßnahmen im Sinne des Gesetzes dar, ihre Umgehung beinhaltet einen Verstoß gegen § 95a Abs. 1 UrhG. Dass der Stern online eine Anleitung zur Urheberrechtsverletzung anbietet, erscheint pikant.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;&amp;laquo;&amp;laquo;&amp;lt;Thomas Stadler ist Fachanwalt für IT-Recht und Fachanwalt für gewerblichen Rechtsschutz aus Freising. Man könnte also sagen, die Meinung eines Experten.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;blockquote&gt;
+&lt;blockquote&gt;
+&lt;blockquote&gt;
+&lt;blockquote&gt;
+&lt;blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;+HEAD
+Thomas Stadler ist Fachanwalt für IT-Recht und Fachanwalt für gewerblichen Rechtsschutz aus Freising. Man könnte also sagen, die Meinung eines Experten.
+main&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;/blockquote&gt;
+&lt;/blockquote&gt;
+&lt;/blockquote&gt;
+&lt;/blockquote&gt;
+&lt;/blockquote&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<h3 id="thomas-stadler-für-internet-lawde"><a href="http://www.internet-law.de/2014/02/ist-die-umgehung-von-geo-sperren-urheberrechtswidrig.html" target="_blank" >Thomas Stadler für internet-law.de:</a></h3>
+<blockquote>
+<p>Geo-Sperren stellen wirksame technische Maßnahmen im Sinne des Gesetzes dar, ihre Umgehung beinhaltet einen Verstoß gegen § 95a Abs. 1 UrhG. Dass der Stern online eine Anleitung zur Urheberrechtsverletzung anbietet, erscheint pikant.</p>
+</blockquote>
+<p>&laquo;&laquo;&lt;Thomas Stadler ist Fachanwalt für IT-Recht und Fachanwalt für gewerblichen Rechtsschutz aus Freising. Man könnte also sagen, die Meinung eines Experten.</p>
+<blockquote>
+<blockquote>
+<blockquote>
+<blockquote>
+<blockquote>
+<blockquote>
+<blockquote>
+<p>+HEAD
+Thomas Stadler ist Fachanwalt für IT-Recht und Fachanwalt für gewerblichen Rechtsschutz aus Freising. Man könnte also sagen, die Meinung eines Experten.
+main</p>
+</blockquote>
+</blockquote>
+</blockquote>
+</blockquote>
+</blockquote>
+</blockquote>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

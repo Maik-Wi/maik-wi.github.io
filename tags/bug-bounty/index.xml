@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>bug-bounty on maik.io</title>
+    <link>https://maik.io/tags/bug-bounty/</link>
+    <description>Recent content in bug-bounty on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Mon, 12 Oct 2026 20:26:21 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/bug-bounty/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Fünf Prozent</title>
+      <link>https://maik.io/notes/2026-10-12-fuenf-prozent/</link>
+      <pubDate>Mon, 12 Oct 2026 20:26:21 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-10-12-fuenf-prozent/</guid>
+      <description>&lt;p&gt;Marcel Lotz schreibt in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/warum-ki-souveraenitaet-bei-open-source-maintainern-beginnt&#34; title=&#34;Wer sichert das Fundament? : Warum KI-Souveränität bei Open-Source-Maintainern beginnt&#34; target=&#34;_blank&#34; &gt;Wer sichert das Fundament? : Warum KI-Souveränität bei Open-Source-Maintainern beginnt&lt;/a&gt;« für tagesspiegel.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Dieses Fundament hängt an erstaunlich wenigen Menschen. Laut einer Studie der Harvard Business School gehen 96 Prozent des wirtschaftlichen Werts von Open Source auf nur fünf Prozent der Entwickler:innen zurück, wenige tausend Personen weltweit. Die Nutzung dagegen explodiert: Das Python-Paketverzeichnis PyPI verzeichnete 2025 rund 805 Milliarden Downloads, die Hälfte mehr als im Vorjahr, getrieben durch KI. Python ist eine zentrale Sprache der KI-Entwicklung; über PyPI beziehen Forschung, Unternehmen und zunehmend KI-Agenten selbst die Bausteine, mit denen Modelle trainiert und betrieben werden.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Marcel Lotz schreibt in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/warum-ki-souveraenitaet-bei-open-source-maintainern-beginnt" title="Wer sichert das Fundament? : Warum KI-Souveränität bei Open-Source-Maintainern beginnt" target="_blank" >Wer sichert das Fundament? : Warum KI-Souveränität bei Open-Source-Maintainern beginnt</a>« für tagesspiegel.de</p>
+<blockquote>
+<p>Dieses Fundament hängt an erstaunlich wenigen Menschen. Laut einer Studie der Harvard Business School gehen 96 Prozent des wirtschaftlichen Werts von Open Source auf nur fünf Prozent der Entwickler:innen zurück, wenige tausend Personen weltweit. Die Nutzung dagegen explodiert: Das Python-Paketverzeichnis PyPI verzeichnete 2025 rund 805 Milliarden Downloads, die Hälfte mehr als im Vorjahr, getrieben durch KI. Python ist eine zentrale Sprache der KI-Entwicklung; über PyPI beziehen Forschung, Unternehmen und zunehmend KI-Agenten selbst die Bausteine, mit denen Modelle trainiert und betrieben werden.</p>
+</blockquote>
+<p>Marcel Lotz ist Leiter des Sovereign Tech Fund der Sovereign Tech Agency. Sein Artikel ist daher nicht neutral, aber dennoch gut.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

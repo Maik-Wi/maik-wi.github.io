@@ -1,0 +1,244 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>service on maik.io</title>
+    <link>https://maik.io/en/tags/service/</link>
+    <description>Recent content in service on maik.io</description>
+    <generator>maik.io</generator>
+    <language>en</language>
+    <lastBuildDate>Sat, 03 Jan 2026 10:14:01 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/en/tags/service/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>WalletWallet</title>
+      <link>https://maik.io/en/notes/2026-01-03-walletwallet/</link>
+      <pubDate>Sat, 03 Jan 2026 10:14:01 +0100</pubDate>
+      <guid>https://maik.io/en/notes/2026-01-03-walletwallet/</guid>
+      <description>&lt;p&gt;Anyone who uses an iPhone and has not yet digitized their loyalty cards via an app can use “&lt;a href=&#34;https://walletwallet.alen.ro/&#34; title=&#34;WalletWallet — Create Apple Passes for Free&#34; target=&#34;_blank&#34; &gt;WalletWallet&lt;/a&gt;”. The application offers fewer features than common alternatives, but is free of charge, privacy-friendly, and works without requiring a download from the App Store.&lt;/p&gt;
+&lt;p&gt;The text was automatically translated from German into English. The German quotations were also translated in sense.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Anyone who uses an iPhone and has not yet digitized their loyalty cards via an app can use “<a href="https://walletwallet.alen.ro/" title="WalletWallet — Create Apple Passes for Free" target="_blank" >WalletWallet</a>”. The application offers fewer features than common alternatives, but is free of charge, privacy-friendly, and works without requiring a download from the App Store.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>PikaPods</title>
+      <link>https://maik.io/en/notes/2025-08-23-pikapods/</link>
+      <pubDate>Sat, 23 Aug 2025 09:29:22 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2025-08-23-pikapods/</guid>
+      <description>&lt;p&gt;Some applications run better with a hosting provider than on your own server. Especially when it comes to speed and availability, you&amp;rsquo;re usually better off in the cloud than behind a home internet connection.&lt;/p&gt;
+&lt;p&gt;If you&amp;rsquo;re looking for an affordable provider for open-source software, you should check out &amp;ldquo;&lt;a href=&#34;https://www.pikapods.com/&#34; title=&#34;PikaPods - Instant Open Source App Hosting&#34; target=&#34;_blank&#34; &gt;PikaPods&lt;/a&gt;&amp;rdquo;.&lt;/p&gt;
+&lt;p&gt;My FreshRSS instance is still hosted on fly.io. If they cut my free tier, I&amp;rsquo;ll probably move to PikaPods or &lt;a href=&#34;https://uberspace.de/de/&#34; target=&#34;_blank&#34; &gt;Uberspace&lt;/a&gt;.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Some applications run better with a hosting provider than on your own server. Especially when it comes to speed and availability, you&rsquo;re usually better off in the cloud than behind a home internet connection.</p>
+<p>If you&rsquo;re looking for an affordable provider for open-source software, you should check out &ldquo;<a href="https://www.pikapods.com/" title="PikaPods - Instant Open Source App Hosting" target="_blank" >PikaPods</a>&rdquo;.</p>
+<p>My FreshRSS instance is still hosted on fly.io. If they cut my free tier, I&rsquo;ll probably move to PikaPods or <a href="https://uberspace.de/de/" target="_blank" >Uberspace</a>.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Pinkary</title>
+      <link>https://maik.io/en/notes/2024-11-02-pinkary/</link>
+      <pubDate>Sat, 02 Nov 2024 09:15:56 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2024-11-02-pinkary/</guid>
+      <description>&lt;p&gt;&lt;a href=&#34;https://pinkary.com/&#34; title=&#34;Pinkary - One Link. All Your Socials.&#34; target=&#34;_blank&#34; &gt;Pinkary&lt;/a&gt; is an interesting alternative to &lt;a href=&#34;https://linktr.ee&#34; target=&#34;_blank&#34; &gt;Linktree&lt;/a&gt; — a kind of mini‑Twitter. This open-source solution is built with PHP and JavaScript. The source code and an active community can be found at &lt;a href=&#34;https://github.com/pinkary-project/pinkary.com&#34; target=&#34;_blank&#34; &gt;GitHub&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;The text was automatically translated from German into English. The German quotations were also translated in sense.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><a href="https://pinkary.com/" title="Pinkary - One Link. All Your Socials." target="_blank" >Pinkary</a> is an interesting alternative to <a href="https://linktr.ee" target="_blank" >Linktree</a> — a kind of mini‑Twitter. This open-source solution is built with PHP and JavaScript. The source code and an active community can be found at <a href="https://github.com/pinkary-project/pinkary.com" target="_blank" >GitHub</a>.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>itty.bitty</title>
+      <link>https://maik.io/en/notes/2024-08-18-itty.bitty/</link>
+      <pubDate>Sun, 18 Aug 2024 18:49:30 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2024-08-18-itty.bitty/</guid>
+      <description>&lt;p&gt;If you don&amp;rsquo;t have your own web presence and need a place to quickly jot something down and share it, it&amp;rsquo;s worth taking a look at the tool »&lt;a href=&#34;https://itty.bitty.site&#34; title=&#34;itty.bitty&#34; target=&#34;_blank&#34; &gt;itty.bitty&lt;/a&gt;«.
+It lets you easily write up text and share it with others. If needed, the page can also be password‑protected, and you can set additional metadata. A very useful service.
+What&amp;rsquo;s technically interesting is that the entire content is contained in the URL.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>If you don&rsquo;t have your own web presence and need a place to quickly jot something down and share it, it&rsquo;s worth taking a look at the tool »<a href="https://itty.bitty.site" title="itty.bitty" target="_blank" >itty.bitty</a>«.
+It lets you easily write up text and share it with others. If needed, the page can also be password‑protected, and you can set additional metadata. A very useful service.
+What&rsquo;s technically interesting is that the entire content is contained in the URL.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Teil des Internets unzugänglich</title>
+      <link>https://maik.io/en/notes/2024-07-19-teil-des-internets-unzugaenglich/</link>
+      <pubDate>Fri, 19 Jul 2024 19:55:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2024-07-19-teil-des-internets-unzugaenglich/</guid>
+      <description>&lt;p&gt;Jess Weatherbed writes in &amp;ldquo;&lt;a href=&#34;https://www.theverge.com/2024/7/19/24201734/google-url-link-shortening-service-shut-down-support&#34; title=&#34;Google’s shortened links will stop working next year vom 19.07.24, 11:40&#34; target=&#34;_blank&#34; &gt;Google’s shortened links will stop working next year&lt;/a&gt;&amp;rdquo; for theverge.com&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;If you ever used Google’s URL shortening service goo.gl before it was shut down in 2019, be warned — those links will stop working on August 25th, 2025&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;It&amp;rsquo;s well known that Google occasionally discontinues services that were fairly popular. This time it&amp;rsquo;s the URL shortener goo.gl, which was widely used. With its disappearance, another part of the internet will become inaccessible. Thanks, Google.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Jess Weatherbed writes in &ldquo;<a href="https://www.theverge.com/2024/7/19/24201734/google-url-link-shortening-service-shut-down-support" title="Google’s shortened links will stop working next year vom 19.07.24, 11:40" target="_blank" >Google’s shortened links will stop working next year</a>&rdquo; for theverge.com</p>
+<blockquote>
+<p>If you ever used Google’s URL shortening service goo.gl before it was shut down in 2019, be warned — those links will stop working on August 25th, 2025</p>
+</blockquote>
+<p>It&rsquo;s well known that Google occasionally discontinues services that were fairly popular. This time it&rsquo;s the URL shortener goo.gl, which was widely used. With its disappearance, another part of the internet will become inaccessible. Thanks, Google.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Raspberry Pi Connect</title>
+      <link>https://maik.io/en/notes/2024-05-07-raspberry-pi-connect/</link>
+      <pubDate>Tue, 07 May 2024 20:34:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2024-05-07-raspberry-pi-connect/</guid>
+      <description>&lt;p&gt;The Raspberry Pi developers will soon offer a free web-based remote desktop feature.&lt;/p&gt;
+&lt;p&gt;Gordon Hollingworth writes in »&lt;a href=&#34;https://www.raspberrypi.com/news/raspberry-pi-connect/&#34; title=&#34;Raspberry Pi Connect - Raspberry Pi&#34; target=&#34;_blank&#34; &gt;Raspberry Pi Connect&lt;/a&gt;« for raspberrypi.com&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Our intention is that Raspberry Pi Connect will remain free (as in beer) for individual users with non-relayed connections, with no limit on the number of devices. We don’t yet know how many people will need to relay their traffic through our TURN servers; we’ll keep an eye on the use of bandwidth and decide how to treat these connections in future.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>The Raspberry Pi developers will soon offer a free web-based remote desktop feature.</p>
+<p>Gordon Hollingworth writes in »<a href="https://www.raspberrypi.com/news/raspberry-pi-connect/" title="Raspberry Pi Connect - Raspberry Pi" target="_blank" >Raspberry Pi Connect</a>« for raspberrypi.com</p>
+<blockquote>
+<p>Our intention is that Raspberry Pi Connect will remain free (as in beer) for individual users with non-relayed connections, with no limit on the number of devices. We don’t yet know how many people will need to relay their traffic through our TURN servers; we’ll keep an eye on the use of bandwidth and decide how to treat these connections in future.</p>
+</blockquote>
+<p>Truly charming and innovative.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>MastoFeed</title>
+      <link>https://maik.io/en/notes/2024-05-04-mastofeed/</link>
+      <pubDate>Sat, 04 May 2024 09:23:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2024-05-04-mastofeed/</guid>
+      <description>&lt;p&gt;If you want to automatically publish content from an RSS feed to your Mastodon account, you should check out &amp;ldquo;&lt;a href=&#34;https://mastofeed.org/&#34; title=&#34;MastoFeed - Send your RSS Feeds to Mastodon&#34; target=&#34;_blank&#34; &gt;MastoFeed&lt;/a&gt;&amp;rdquo;. In my experience, it works very reliably.&lt;/p&gt;
+&lt;p&gt;The text was automatically translated from German into English. The German quotations were also translated in sense.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>If you want to automatically publish content from an RSS feed to your Mastodon account, you should check out &ldquo;<a href="https://mastofeed.org/" title="MastoFeed - Send your RSS Feeds to Mastodon" target="_blank" >MastoFeed</a>&rdquo;. In my experience, it works very reliably.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>TextTools.org</title>
+      <link>https://maik.io/en/notes/2024-02-22-texttools-org/</link>
+      <pubDate>Thu, 22 Feb 2024 21:03:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2024-02-22-texttools-org/</guid>
+      <description>&lt;p&gt;Today I tried &lt;a href=&#34;https://texttools.org/&#34; title=&#34;TextTools.org: Free Text Formatting &amp;amp; Text Manipulation Tools&#34; target=&#34;_blank&#34; &gt;TextTools.org&lt;/a&gt; for the first time, a service that lets you make various text adjustments. I usually use shell tools for tasks like this, but when you&amp;rsquo;re on unfamiliar systems this tool can be very helpful.&lt;/p&gt;
+&lt;p&gt;The text was automatically translated from German into English. The German quotations were also translated in sense.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Today I tried <a href="https://texttools.org/" title="TextTools.org: Free Text Formatting &amp; Text Manipulation Tools" target="_blank" >TextTools.org</a> for the first time, a service that lets you make various text adjustments. I usually use shell tools for tasks like this, but when you&rsquo;re on unfamiliar systems this tool can be very helpful.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>shots.so</title>
+      <link>https://maik.io/en/notes/2024-02-21-shots-so/</link>
+      <pubDate>Wed, 21 Feb 2024 20:34:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2024-02-21-shots-so/</guid>
+      <description>&lt;p&gt;With &lt;a href=&#34;https://shots.so/&#34; target=&#34;_blank&#34; &gt;shots.so&lt;/a&gt; you can create pretty mockup images of apps or websites. Tablets, smartphones, and computers are available. Simple and pretty.&lt;/p&gt;
+&lt;p&gt;The text was automatically translated from German into English. The German quotations were also translated in sense.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>With <a href="https://shots.so/" target="_blank" >shots.so</a> you can create pretty mockup images of apps or websites. Tablets, smartphones, and computers are available. Simple and pretty.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Whembat</title>
+      <link>https://maik.io/en/notes/2024-02-17-whembat/</link>
+      <pubDate>Sat, 17 Feb 2024 10:03:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2024-02-17-whembat/</guid>
+      <description>&lt;p&gt;The service &lt;a href=&#34;https://whembat.com/de&#34; title=&#34;Whembat - KI-gestützte Fahrradsuche&#34; target=&#34;_blank&#34; &gt;Whembat&lt;/a&gt; helps you search for a stolen bike across various platforms using image recognition.&lt;/p&gt;
+&lt;p&gt;The text was automatically translated from German into English. The German quotations were also translated in sense.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>The service <a href="https://whembat.com/de" title="Whembat - KI-gestützte Fahrradsuche" target="_blank" >Whembat</a> helps you search for a stolen bike across various platforms using image recognition.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Feed Canary</title>
+      <link>https://maik.io/en/notes/2024-02-12-feed-canary/</link>
+      <pubDate>Mon, 12 Feb 2024 17:42:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2024-02-12-feed-canary/</guid>
+      <description>&lt;p&gt;Today I discovered the service &amp;ldquo;&lt;a href=&#34;https://feedcanary.com/&#34; title=&#34;Feed Canary&#34; target=&#34;_blank&#34; &gt;Feed Canary&lt;/a&gt;&amp;rdquo;, which monitors my feed’s uptime and immediately emails me if any errors occur. This tool proves to be a simple yet extremely useful way to ensure the reliability of my content publishing.&lt;/p&gt;
+&lt;p&gt;The text was automatically translated from German into English. The German quotations were also translated in sense.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Today I discovered the service &ldquo;<a href="https://feedcanary.com/" title="Feed Canary" target="_blank" >Feed Canary</a>&rdquo;, which monitors my feed’s uptime and immediately emails me if any errors occur. This tool proves to be a simple yet extremely useful way to ensure the reliability of my content publishing.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>RSS Anything</title>
+      <link>https://maik.io/en/notes/2024-02-03-rss-anything/</link>
+      <pubDate>Sat, 03 Feb 2024 06:03:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2024-02-03-rss-anything/</guid>
+      <description>&lt;p&gt;Try out &lt;a href=&#34;https://rss.diffbot.com/&#34; title=&#34;RSS Anything&#34; target=&#34;_blank&#34; &gt;RSS Anything&lt;/a&gt; — a handy service from diffbot.com. With this tool you can effortlessly create an RSS feed for sites that don&amp;rsquo;t provide one themselves. Over the past few weeks I&amp;rsquo;ve tested the service with several sites, and it seems to work reliably.&lt;/p&gt;
+&lt;p&gt;The text was automatically translated from German into English. The German quotations were also translated in sense.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Try out <a href="https://rss.diffbot.com/" title="RSS Anything" target="_blank" >RSS Anything</a> — a handy service from diffbot.com. With this tool you can effortlessly create an RSS feed for sites that don&rsquo;t provide one themselves. Over the past few weeks I&rsquo;ve tested the service with several sites, and it seems to work reliably.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Disable Gmail spam filters</title>
+      <link>https://maik.io/en/notes/2010-05-26-spamfilter-von-gmail-deaktivieren/</link>
+      <pubDate>Tue, 25 May 2010 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2010-05-26-spamfilter-von-gmail-deaktivieren/</guid>
+      <description>&lt;p&gt;I’m often asked how to disable the spam filter in &lt;a href=&#34;http://mail.google.com/mail/?hl=de&#34; target=&#34;_blank&#34; &gt;Google Mail&lt;/a&gt;. It seems this &amp;ldquo;trick&amp;rdquo; isn’t yet widely known, so no worries — I’m happy to share how to bypass the filter.&lt;/p&gt;
+&lt;p&gt;Personally, I sometimes found Google’s spam filter a bit too aggressive. Important emails occasionally ended up in the spam folder, which caused confusion. Instead of accepting that, there is actually a small &amp;ldquo;trick&amp;rdquo; to bypass the filter and regain full control over our emails.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>I’m often asked how to disable the spam filter in <a href="http://mail.google.com/mail/?hl=de" target="_blank" >Google Mail</a>. It seems this &ldquo;trick&rdquo; isn’t yet widely known, so no worries — I’m happy to share how to bypass the filter.</p>
+<p>Personally, I sometimes found Google’s spam filter a bit too aggressive. Important emails occasionally ended up in the spam folder, which caused confusion. Instead of accepting that, there is actually a small &ldquo;trick&rdquo; to bypass the filter and regain full control over our emails.</p>
+<p>Just follow these simple steps:</p>
+<ol>
+<li><strong>Sign in</strong>: Open the Gmail web interface and sign in to your account.</li>
+<li><strong>Open Settings</strong>: Click the &ldquo;Settings&rdquo; button in the top right.</li>
+<li><strong>Open the Filters tab</strong>: Go to the &ldquo;Filters&rdquo; tab.</li>
+<li><strong>Create a new filter</strong>: Click the option to create a new filter.</li>
+<li><strong>Enter filter criteria</strong>: In the &ldquo;Has the words:&rdquo; field enter the command <code>in:spam</code>. Leave the other fields empty.</li>
+<li><strong>Proceed to the next step</strong>: Click &ldquo;Next step&rdquo;.</li>
+<li><strong>Adjust spam behavior</strong>: Check &ldquo;Never mark it as spam&rdquo;.</li>
+<li><strong>Save changes</strong>: Finally, click &ldquo;Save&rdquo;.</li>
+</ol>
+<p>Voilà! Your spam filter is now disabled and you’ll receive all your emails directly in your inbox.</p>
+<p>It’s important to note that you’re now responsible for checking and sorting your emails yourself. Make sure to also configure your email clients like <a href="http://en.wikipedia.org/wiki/Outlook" target="_blank" >Outlook</a>, <a href="http://en.wikipedia.org/wiki/Apple_mail" target="_blank" >Mail</a>, or <a href="http://en.wikipedia.org/wiki/Mozilla_Thunderbird" target="_blank" >Thunderbird</a> to use spam filters as needed.</p>
+<p>If you have any questions or need help, I’m happy to assist. Let’s enjoy a stress-free email experience!</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

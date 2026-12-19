@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>operating systems on maik.io</title>
+    <link>https://maik.io/en/tags/operating-systems/</link>
+    <description>Recent content in operating systems on maik.io</description>
+    <generator>maik.io</generator>
+    <language>en</language>
+    <lastBuildDate>Sat, 29 Mar 2025 10:12:32 +0000</lastBuildDate>
+    <atom:link href="https://maik.io/en/tags/operating-systems/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>MacsyZones</title>
+      <link>https://maik.io/en/notes/2025-03-29-macsyzones/</link>
+      <pubDate>Sat, 29 Mar 2025 10:12:32 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2025-03-29-macsyzones/</guid>
+      <description>&lt;p&gt;If macOS’s built-in window-management features aren’t enough, &lt;a href=&#34;https://macsyzones.com/&#34; title=&#34;MacsyZones, FancyZones for macOS&#34; target=&#34;_blank&#34; &gt;MacsyZones&lt;/a&gt; offers a promising alternative. This open-source window manager lets you organize windows much like on Windows, but with extended customization options. The source code is available at &lt;a href=&#34;https://github.com/rohanrhu/MacsyZones&#34; target=&#34;_blank&#34; &gt;öffentlich zugänglich&lt;/a&gt;, and the software can be purchased to support further development.&lt;/p&gt;
+&lt;p&gt;The text was automatically translated from German into English. The German quotations were also translated in sense.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>If macOS’s built-in window-management features aren’t enough, <a href="https://macsyzones.com/" title="MacsyZones, FancyZones for macOS" target="_blank" >MacsyZones</a> offers a promising alternative. This open-source window manager lets you organize windows much like on Windows, but with extended customization options. The source code is available at <a href="https://github.com/rohanrhu/MacsyZones" target="_blank" >öffentlich zugänglich</a>, and the software can be purchased to support further development.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>BananaBin</title>
+      <link>https://maik.io/en/notes/2024-07-01-bananabin/</link>
+      <pubDate>Mon, 01 Jul 2024 19:12:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2024-07-01-bananabin/</guid>
+      <description>&lt;p&gt;The app »&lt;a href=&#34;https://bananabin.app/&#34; title=&#34;BananaBin&#34; target=&#34;_blank&#34; &gt;BananaBin&lt;/a&gt;« looks nice at first glance, but ultimately it’s just a gimmick that consumes system resources and is buggy. It’s basically a recycle bin for files — something even flies wouldn’t be interested in.&lt;/p&gt;
+&lt;p&gt;The text was automatically translated from German into English. The German quotations were also translated in sense.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>The app »<a href="https://bananabin.app/" title="BananaBin" target="_blank" >BananaBin</a>« looks nice at first glance, but ultimately it’s just a gimmick that consumes system resources and is buggy. It’s basically a recycle bin for files — something even flies wouldn’t be interested in.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Zed</title>
+      <link>https://maik.io/en/notes/2024-01-27-zed/</link>
+      <pubDate>Sat, 27 Jan 2024 07:17:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2024-01-27-zed/</guid>
+      <description>&lt;p&gt;The code editor &lt;a href=&#34;https://zed.dev/&#34; target=&#34;_blank&#34; &gt;Zed&lt;/a&gt;, which was initially only available for macOS, has now been released as open source by its developers. That means the source code is accessible to everyone, and anyone can now use, modify, and further develop the editor. Zed is a powerful editor built by the creators of Atom and Tree-sitter. It enables multiple users to work on a code project simultaneously.
+It remains to be seen whether there are Linux enthusiasts who will be interested and willing to take on the work.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>The code editor <a href="https://zed.dev/" target="_blank" >Zed</a>, which was initially only available for macOS, has now been released as open source by its developers. That means the source code is accessible to everyone, and anyone can now use, modify, and further develop the editor. Zed is a powerful editor built by the creators of Atom and Tree-sitter. It enables multiple users to work on a code project simultaneously.
+It remains to be seen whether there are Linux enthusiasts who will be interested and willing to take on the work.</p>
+<p><strong>Update July 10, 2024</strong>
+Zed is now also available for Linux as of 2024.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Falsisign</title>
+      <link>https://maik.io/en/notes/2020-05-11-falsisign/</link>
+      <pubDate>Mon, 11 May 2020 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2020-05-11-falsisign/</guid>
+      <description>&lt;p&gt;I recently came across the script &lt;code&gt;falsisign.sh&lt;/code&gt; (&lt;a href=&#34;https://gitlab.com/edouardklein/falsisign&#34; target=&#34;_blank&#34; &gt;source code on GitLab&lt;/a&gt;) and found it interesting.&lt;/p&gt;
+&lt;p&gt;Some inflexible bureaucrats in government agencies still refuse to accept digital signatures. With the &lt;code&gt;falsisign.sh&lt;/code&gt; script, you can add a digital signature to a PDF and apply filters to make it look as if it were printed out and scanned again.&lt;/p&gt;
+&lt;p&gt;The text was automatically translated from German into English. The German quotations were also translated in sense.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>I recently came across the script <code>falsisign.sh</code> (<a href="https://gitlab.com/edouardklein/falsisign" target="_blank" >source code on GitLab</a>) and found it interesting.</p>
+<p>Some inflexible bureaucrats in government agencies still refuse to accept digital signatures. With the <code>falsisign.sh</code> script, you can add a digital signature to a PDF and apply filters to make it look as if it were printed out and scanned again.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Dejalu</title>
+      <link>https://maik.io/en/notes/2018-08-08-dejalu/</link>
+      <pubDate>Wed, 08 Aug 2018 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2018-08-08-dejalu/</guid>
+      <description>&lt;h3 id=&#34;dejalu-for-mac&#34;&gt;&lt;a href=&#34;https://dejalu.me&#34; target=&#34;_blank&#34; &gt;Dejalu for Mac&lt;/a&gt;&lt;/h3&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Fast and Simple Email Client for Mac&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Nice-looking mail client. Not many features yet. Still in beta!&lt;/p&gt;
+&lt;p&gt;The text was automatically translated from German into English. The German quotations were also translated in sense.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<h3 id="dejalu-for-mac"><a href="https://dejalu.me" target="_blank" >Dejalu for Mac</a></h3>
+<blockquote>
+<p>Fast and Simple Email Client for Mac</p>
+</blockquote>
+<p>Nice-looking mail client. Not many features yet. Still in beta!</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Fresh new dark theme</title>
+      <link>https://maik.io/en/notes/2018-06-02-fresh-new-dark-theme/</link>
+      <pubDate>Sat, 02 Jun 2018 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2018-06-02-fresh-new-dark-theme/</guid>
+      <description>&lt;p&gt;Many apps already have a dark mode, but there still isn&amp;rsquo;t a unified standard for it on iOS and macOS. &lt;a href=&#34;https://twitter.com/stroughtonsmith/status/1002893737037582336?ref_src=twsrc%5Etfw&#34; target=&#34;_blank&#34; &gt;Steve Troughton Smith fand&lt;/a&gt; in macOS 10.14 gives a hint of exactly such a mode.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Developer Steve Troughton Smith today tweeted photos of macOS 10.14 with some very juicy details about Apple’s upcoming operating system. The OS is very clearly sporting a fresh new dark theme, presumably a toggle-able setting, with the dark UI affecting all application chrome. You can also see an icon for a Mac News app in the Dock, as well as a first look at Xcode 10. — &lt;a href=&#34;https://9to5mac.com/2018/06/02/leaked-macos-10-14-screenshots-show-off-new-dark-mode-apple-news-app-xcode-10/&#34; target=&#34;_blank&#34; &gt;9to5mac.com&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Many apps already have a dark mode, but there still isn&rsquo;t a unified standard for it on iOS and macOS. <a href="https://twitter.com/stroughtonsmith/status/1002893737037582336?ref_src=twsrc%5Etfw" target="_blank" >Steve Troughton Smith fand</a> in macOS 10.14 gives a hint of exactly such a mode.</p>
+<blockquote>
+<p>Developer Steve Troughton Smith today tweeted photos of macOS 10.14 with some very juicy details about Apple’s upcoming operating system. The OS is very clearly sporting a fresh new dark theme, presumably a toggle-able setting, with the dark UI affecting all application chrome. You can also see an icon for a Mac News app in the Dock, as well as a first look at Xcode 10. — <a href="https://9to5mac.com/2018/06/02/leaked-macos-10-14-screenshots-show-off-new-dark-mode-apple-news-app-xcode-10/" target="_blank" >9to5mac.com</a></p>
+</blockquote>
+<p>This would be very welcome on both the Mac and on iPhones and iPads.</p>
+<p>Thanks <a href="https://512pixels.net/2018/06/macos-10-14-dark-mode-leaked/" target="_blank" >Stephen</a></p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Caprine</title>
+      <link>https://maik.io/en/notes/2017-05-30-caprine/</link>
+      <pubDate>Tue, 30 May 2017 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2017-05-30-caprine/</guid>
+      <description>&lt;p&gt;&lt;a href=&#34;https://sindresorhus.com/caprine/&#34; target=&#34;_blank&#34; &gt;Caprine&lt;/a&gt; is a very nice client for Facebook Messenger that, in addition to the usual features, also includes a dark mode. Very handy when the lights are a bit dimmer.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;You can toggle dark mode in the View menu or with Cmd D / Ctrl D.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;The text was automatically translated from German into English. The German quotations were also translated in sense.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><a href="https://sindresorhus.com/caprine/" target="_blank" >Caprine</a> is a very nice client for Facebook Messenger that, in addition to the usual features, also includes a dark mode. Very handy when the lights are a bit dimmer.</p>
+<blockquote>
+<p>You can toggle dark mode in the View menu or with Cmd D / Ctrl D.</p>
+</blockquote>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Converged MacOS-iOS operating system</title>
+      <link>https://maik.io/en/notes/2014-02-13-converged-macos-ios-operating-system/</link>
+      <pubDate>Thu, 13 Feb 2014 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2014-02-13-converged-macos-ios-operating-system/</guid>
+      <description>&lt;h3 id=&#34;mark-moskowitz-auf-cnetcom&#34;&gt;&lt;a href=&#34;http://news.cnet.com/8301-13579_3-57618771-37/what-if-apple-ianywhere-would-turn-ios-devices-into-computers/&#34; target=&#34;_blank&#34; &gt;Mark Moskowitz auf CNet.com:&lt;/a&gt;&lt;/h3&gt;
+&lt;blockquote&gt;
+&lt;p&gt;While not a new idea, our global tech research team believes Apple could be on the cusp of introducing a new category with iAnywhere, a converged MacOS-iOS operating system that allows an iPhone or iPad to dock into a specially configured display to run as a computer,” Moskowitz said. “In our view, this category would be a leapfrog event, potentially jumpstarting iPhone and iPad growth as well as peripherals and cloud-based software and services sales.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<h3 id="mark-moskowitz-auf-cnetcom"><a href="http://news.cnet.com/8301-13579_3-57618771-37/what-if-apple-ianywhere-would-turn-ios-devices-into-computers/" target="_blank" >Mark Moskowitz auf CNet.com:</a></h3>
+<blockquote>
+<p>While not a new idea, our global tech research team believes Apple could be on the cusp of introducing a new category with iAnywhere, a converged MacOS-iOS operating system that allows an iPhone or iPad to dock into a specially configured display to run as a computer,” Moskowitz said. “In our view, this category would be a leapfrog event, potentially jumpstarting iPhone and iPad growth as well as peripherals and cloud-based software and services sales.</p>
+</blockquote>
+<p>Some analysts seem resistant to Apple&rsquo;s statements[<sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup>. Apple will not release a device that combines OS X and iOS.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+<div class="footnotes" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn:1">
+<p>Craig Federighi recently denied in a <a href="http://www.macworld.com/article/2090829/apple-executives-on-the-mac-at-30-the-mac-keeps-going-forever.html" target="_blank" >Interview auf macworld.com</a> that Apple might replace OS X with iOS.&#160;<a href="#fnref:1" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+</ol>
+</div>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Netbook with Ubuntu</title>
+      <link>https://maik.io/en/notes/2012-01-27-netbook-mit-umbuntu/</link>
+      <pubDate>Thu, 26 Jan 2012 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2012-01-27-netbook-mit-umbuntu/</guid>
+      <description>&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;https://file.maik.io/2012/2012-01-hp-netbook.jpg&#34; alt=&#34;HP Netbook mit Ubuntu&#34;  /&gt;
+&lt;/p&gt;
+&lt;p&gt;Over the past few days I tried out Ubuntu on a netbook and have come to the conclusion that Linux is becoming a real alternative.&lt;/p&gt;
+&lt;p&gt;The text was automatically translated from German into English. The German quotations were also translated in sense.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><img loading="lazy" src="https://file.maik.io/2012/2012-01-hp-netbook.jpg" alt="HP Netbook mit Ubuntu"  />
+</p>
+<p>Over the past few days I tried out Ubuntu on a netbook and have come to the conclusion that Linux is becoming a real alternative.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

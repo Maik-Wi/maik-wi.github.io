@@ -1,0 +1,374 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>security on maik.io</title>
+    <link>https://maik.io/en/tags/security/</link>
+    <description>Recent content in security on maik.io</description>
+    <generator>maik.io</generator>
+    <language>en</language>
+    <lastBuildDate>Sat, 17 Jan 2026 13:44:34 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/en/tags/security/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Just the Browser</title>
+      <link>https://maik.io/en/notes/2026-01-17-just-the-browser/</link>
+      <pubDate>Sat, 17 Jan 2026 13:44:34 +0100</pubDate>
+      <guid>https://maik.io/en/notes/2026-01-17-just-the-browser/</guid>
+      <description>&lt;p&gt;»&lt;a href=&#34;https://justthebrowser.com/&#34; title=&#34;Just the Browser - Just the Browser&#34; target=&#34;_blank&#34; &gt;Just the Browser&lt;/a&gt;« is a small collection of scripts designed to strip browsers of bloatware.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>»<a href="https://justthebrowser.com/" title="Just the Browser - Just the Browser" target="_blank" >Just the Browser</a>« is a small collection of scripts designed to strip browsers of bloatware.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>The same commons</title>
+      <link>https://maik.io/en/notes/2025-11-14-the-same-commons/</link>
+      <pubDate>Fri, 14 Nov 2025 07:19:55 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2025-11-14-the-same-commons/</guid>
+      <description>&lt;p&gt;Once again, attention is being drawn to the underfunding of open-source projects, especially small software libraries. They&amp;rsquo;re hard to monetize, yet many companies rely on them. This time the criticism is aimed at Google. The company could do more, but has for many years supported the projects with staff time and funding.&lt;/p&gt;
+&lt;p&gt;Steven J. Vaughan-Nichols writes in »&lt;a href=&#34;https://thenewstack.io/ffmpeg-to-google-fund-us-or-stop-sending-bugs/&#34; title=&#34;FFmpeg to Google: Fund Us or Stop Sending Bugs&#34; target=&#34;_blank&#34; &gt;FFmpeg to Google: Fund Us or Stop Sending Bugs&lt;/a&gt;« for thenewstack.io&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Once again, attention is being drawn to the underfunding of open-source projects, especially small software libraries. They&rsquo;re hard to monetize, yet many companies rely on them. This time the criticism is aimed at Google. The company could do more, but has for many years supported the projects with staff time and funding.</p>
+<p>Steven J. Vaughan-Nichols writes in »<a href="https://thenewstack.io/ffmpeg-to-google-fund-us-or-stop-sending-bugs/" title="FFmpeg to Google: Fund Us or Stop Sending Bugs" target="_blank" >FFmpeg to Google: Fund Us or Stop Sending Bugs</a>« for thenewstack.io</p>
+<blockquote>
+<p>Lorenc added, in an e-mail to me, that “Creating and publishing software under an open source license is an act of contribution to the digital commons. Finding and publishing information about security issues in that software is also an act of contribution to the same commons.</p>
+</blockquote>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>92 %</title>
+      <link>https://maik.io/en/notes/2025-11-07-92-prozent/</link>
+      <pubDate>Fri, 07 Nov 2025 19:57:28 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2025-11-07-92-prozent/</guid>
+      <description>&lt;p&gt;Cisco&amp;rsquo;s study &amp;ldquo;&lt;a href=&#34;https://arxiv.org/pdf/2511.03247&#34; target=&#34;_blank&#34; &gt;Death by a Thousand Prompts: Open Model Vulnerability Analysis&lt;/a&gt;&amp;rdquo; shows that so‑called multi‑turn jailbreaks against open AI models (Open-Weight-LLMs) succeed in up to 92% of cases, revealing serious security vulnerabilities in their architecture.&lt;/p&gt;
+&lt;p&gt;The text was automatically translated from German into English. The German quotations were also translated in sense.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Cisco&rsquo;s study &ldquo;<a href="https://arxiv.org/pdf/2511.03247" target="_blank" >Death by a Thousand Prompts: Open Model Vulnerability Analysis</a>&rdquo; shows that so‑called multi‑turn jailbreaks against open AI models (Open-Weight-LLMs) succeed in up to 92% of cases, revealing serious security vulnerabilities in their architecture.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Nothing more than a facade</title>
+      <link>https://maik.io/en/notes/2025-11-05-nothing-more-than-a-facade/</link>
+      <pubDate>Wed, 05 Nov 2025 08:50:33 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2025-11-05-nothing-more-than-a-facade/</guid>
+      <description>&lt;p&gt;IONOS advertises on theregister.com for itself, Dataport and the now &lt;a href=&#34;https://www.dataport.de/nachricht/abschluss-des-programms-phoenix-dataport-uebergibt-digitalen-arbeitsplatz-an-zendis/&#34; title=&#34;Abschluss des Programms Phoenix: Dataport übergibt digitalen Arbeitsplatz an ZenDis&#34; target=&#34;_blank&#34; &gt;discontinued dPhoenixSuite&lt;/a&gt;. Still a nice call for more digital sovereignty.&lt;/p&gt;
+&lt;p&gt;IONOS writes in »&lt;a href=&#34;https://www.theregister.com/2025/11/04/why_digital_sovereignty_key/&#34; title=&#34;Why digital sovereignty is key public sector transformation • The Register&#34; target=&#34;_blank&#34; &gt;Why digital sovereignty is key public sector transformation&lt;/a&gt;« for theregister.com&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;If administrative IT infrastructure comes under the control of other countries or depends on opaque technology stacks, then sovereignty is nothing more than a facade. Only when both the infrastructure and IT operations remain fully under European control can public institutions guarantee genuine digital sovereignty.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>IONOS advertises on theregister.com for itself, Dataport and the now <a href="https://www.dataport.de/nachricht/abschluss-des-programms-phoenix-dataport-uebergibt-digitalen-arbeitsplatz-an-zendis/" title="Abschluss des Programms Phoenix: Dataport übergibt digitalen Arbeitsplatz an ZenDis" target="_blank" >discontinued dPhoenixSuite</a>. Still a nice call for more digital sovereignty.</p>
+<p>IONOS writes in »<a href="https://www.theregister.com/2025/11/04/why_digital_sovereignty_key/" title="Why digital sovereignty is key public sector transformation • The Register" target="_blank" >Why digital sovereignty is key public sector transformation</a>« for theregister.com</p>
+<blockquote>
+<p>If administrative IT infrastructure comes under the control of other countries or depends on opaque technology stacks, then sovereignty is nothing more than a facade. Only when both the infrastructure and IT operations remain fully under European control can public institutions guarantee genuine digital sovereignty.</p>
+</blockquote>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Economic interests of individuals</title>
+      <link>https://maik.io/en/notes/2025-10-30-wirtschaftliche-interessen-einzelner/</link>
+      <pubDate>Thu, 30 Oct 2025 18:39:16 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2025-10-30-wirtschaftliche-interessen-einzelner/</guid>
+      <description>&lt;p&gt;The DNS resolver Quad9 writes in its post [A public and free DNS service for a better security and privacy](&lt;a href=&#34;https://quad9.net/news/blog/when-enforcing-copyright-starts-breaking-the-internets-plumbing/&#34; target=&#34;_blank&#34; &gt;https://quad9.net/news/blog/when-enforcing-copyright-starts-breaking-the-internets-plumbing/&lt;/a&gt; „Quad9 | A public and free DNS service for a better security and privacy“), that infrastructure providers are increasingly under financial strain. The reason, it says, is short-sighted court rulings that have mostly been decided in favor of copyright holders’ interests. Those hit hardest are smaller, non-profit providers, while large tech companies can easily absorb such costs into their business models. If this trend continues, we risk an Internet that is almost entirely run and controlled by big IT companies. It’s an example of how the economic interests of a few are protected at the expense of the public.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>The DNS resolver Quad9 writes in its post [A public and free DNS service for a better security and privacy](<a href="https://quad9.net/news/blog/when-enforcing-copyright-starts-breaking-the-internets-plumbing/" target="_blank" >https://quad9.net/news/blog/when-enforcing-copyright-starts-breaking-the-internets-plumbing/</a> „Quad9 | A public and free DNS service for a better security and privacy“), that infrastructure providers are increasingly under financial strain. The reason, it says, is short-sighted court rulings that have mostly been decided in favor of copyright holders’ interests. Those hit hardest are smaller, non-profit providers, while large tech companies can easily absorb such costs into their business models. If this trend continues, we risk an Internet that is almost entirely run and controlled by big IT companies. It’s an example of how the economic interests of a few are protected at the expense of the public.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Not free</title>
+      <link>https://maik.io/en/notes/2025-09-25-nicht-kostenlos/</link>
+      <pubDate>Thu, 25 Sep 2025 20:11:49 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2025-09-25-nicht-kostenlos/</guid>
+      <description>&lt;p&gt;On September 23, 2025, several open-source organizations published the open letter »&lt;a href=&#34;https://openssf.org/blog/2025/09/23/open-infrastructure-is-not-free-a-joint-statement-on-sustainable-stewardship/&#34; title=&#34;Open Infrastructure is Not Free: A Joint Statement on Sustainable Stewardship - Open Source Security Foundation&#34; target=&#34;_blank&#34; &gt;Open Infrastructure is Not Free: A Joint Statement on Sustainable Stewardship&lt;/a&gt;«. The message is that public software infrastructure is fundamental to the digital economy, but it is not free.&lt;/p&gt;
+&lt;p&gt;What&amp;rsquo;s at stake&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Public package registries like Maven Central, PyPI, crates.io, or Packagist underpin the software supply chains&lt;/li&gt;
+&lt;li&gt;Running them requires people, hosting, and security — costs that have so far often been borne by a few organizations or volunteers&lt;/li&gt;
+&lt;li&gt;Expectations are rising, for example around availability, signing, compliance, and protection against abuse&lt;/li&gt;
+&lt;li&gt;What’s being called for are models where large users contribute more, without restricting openness&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;I can empathize with the pain described and at the same time see the dilemma. Those who invest time or money take on responsibility, but by doing so also put themselves at a competitive disadvantage compared with those who use everything for free. That’s manageable for large companies, but barely feasible for small firms in fierce competition. Still, it remains indisputable that the infrastructure — and the ecosystem — will not be sustainable in the long run without contributions.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>On September 23, 2025, several open-source organizations published the open letter »<a href="https://openssf.org/blog/2025/09/23/open-infrastructure-is-not-free-a-joint-statement-on-sustainable-stewardship/" title="Open Infrastructure is Not Free: A Joint Statement on Sustainable Stewardship - Open Source Security Foundation" target="_blank" >Open Infrastructure is Not Free: A Joint Statement on Sustainable Stewardship</a>«. The message is that public software infrastructure is fundamental to the digital economy, but it is not free.</p>
+<p>What&rsquo;s at stake</p>
+<ul>
+<li>Public package registries like Maven Central, PyPI, crates.io, or Packagist underpin the software supply chains</li>
+<li>Running them requires people, hosting, and security — costs that have so far often been borne by a few organizations or volunteers</li>
+<li>Expectations are rising, for example around availability, signing, compliance, and protection against abuse</li>
+<li>What’s being called for are models where large users contribute more, without restricting openness</li>
+</ul>
+<p>I can empathize with the pain described and at the same time see the dilemma. Those who invest time or money take on responsibility, but by doing so also put themselves at a competitive disadvantage compared with those who use everything for free. That’s manageable for large companies, but barely feasible for small firms in fierce competition. Still, it remains indisputable that the infrastructure — and the ecosystem — will not be sustainable in the long run without contributions.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>whole—has recognized</title>
+      <link>https://maik.io/en/notes/2025-09-18-wholehas-recognized/</link>
+      <pubDate>Thu, 18 Sep 2025 10:54:34 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2025-09-18-wholehas-recognized/</guid>
+      <description>&lt;p&gt;Dr. Sharinee Jagtiani writes in »&lt;a href=&#34;https://www.gmfus.org/news/risky-configuration-chinas-footprint-germanys-technology-stack&#34; title=&#34;Risky Configuration: China’s Footprint in Germany’s Technology Stack | German Marshall Fund of the United States&#34; target=&#34;_blank&#34; &gt;Risky Configuration: China’s Footprint in Germany’s Technology Stack&lt;/a&gt;« for gmfus.org&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Germany—just like the EU as a whole—has recognized the strategic importance of reducing unilateral dependencies in digital technologies. In the face of geopolitical threats and economic uncertainty, the new German government has vowed to strengthen the country’s technological growth and resilience.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Dr. Sharinee Jagtiani writes in »<a href="https://www.gmfus.org/news/risky-configuration-chinas-footprint-germanys-technology-stack" title="Risky Configuration: China’s Footprint in Germany’s Technology Stack | German Marshall Fund of the United States" target="_blank" >Risky Configuration: China’s Footprint in Germany’s Technology Stack</a>« for gmfus.org</p>
+<blockquote>
+<p>Germany—just like the EU as a whole—has recognized the strategic importance of reducing unilateral dependencies in digital technologies. In the face of geopolitical threats and economic uncertainty, the new German government has vowed to strengthen the country’s technological growth and resilience.</p>
+</blockquote>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>8.8 trillion</title>
+      <link>https://maik.io/en/notes/2025-07-19-8-8-trillion/</link>
+      <pubDate>Thu, 24 Jul 2025 17:14:11 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2025-07-19-8-8-trillion/</guid>
+      <description>&lt;p&gt;GitHub has come out in favor of a Sovereign Tech Fund. Such a funding model is also used by the Sovereign Tech Agency.&lt;/p&gt;
+&lt;p&gt;Felix Reda writes in »&lt;a href=&#34;https://github.blog/open-source/maintainers/we-need-a-european-sovereign-tech-fund/&#34; title=&#34;We need a European Sovereign Tech Fund&#34; target=&#34;_blank&#34; &gt;We need a European Sovereign Tech Fund&lt;/a&gt;« on github.blog:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;There is a profound mismatch between the importance of open source maintenance and the public attention it receives. The demand-side value of open source software to the global economy is estimated at $8.8 trillion, and the European Commission’s own research shows that OSS contributes a minimum of €65-95 billion to the EU economy annually. Basic open source technologies, such as libraries, programming languages, or software development tools, are used in all sectors of the economy, society, and public administrations.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>GitHub has come out in favor of a Sovereign Tech Fund. Such a funding model is also used by the Sovereign Tech Agency.</p>
+<p>Felix Reda writes in »<a href="https://github.blog/open-source/maintainers/we-need-a-european-sovereign-tech-fund/" title="We need a European Sovereign Tech Fund" target="_blank" >We need a European Sovereign Tech Fund</a>« on github.blog:</p>
+<blockquote>
+<p>There is a profound mismatch between the importance of open source maintenance and the public attention it receives. The demand-side value of open source software to the global economy is estimated at $8.8 trillion, and the European Commission’s own research shows that OSS contributes a minimum of €65-95 billion to the EU economy annually. Basic open source technologies, such as libraries, programming languages, or software development tools, are used in all sectors of the economy, society, and public administrations.</p>
+</blockquote>
+<p>I reproduced the following table because I found the numbers interesting.</p>
+<table>
+	<thead>
+			<tr>
+					<th>Open source is everywhere</th>
+					<th>Open source is valuable</th>
+					<th>Open source is underfinanced</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>96% of all code bases contain OSS</td>
+					<td>$8.8T demand-side value to global economy</td>
+					<td>1/3 of OSS maintainers are unpaid</td>
+			</tr>
+			<tr>
+					<td>77% of a given code base is OSS</td>
+					<td>€65-95M minimum contribution to annual EU GDP</td>
+					<td>1/3 are the only maintainer of their OSS project</td>
+			</tr>
+	</tbody>
+</table>
+<p>GitHub cites a study that they commissioned themselves.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Own digital sovereignty</title>
+      <link>https://maik.io/en/notes/2025-06-19-eigene-digitale-souveraenitaet/</link>
+      <pubDate>Thu, 19 Jun 2025 04:50:22 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2025-06-19-eigene-digitale-souveraenitaet/</guid>
+      <description>&lt;p&gt;The European Commission wants to gradually shift its cloud services from Microsoft Azure to European providers like OVH Cloud to bolster its digital sovereignty. Details are in the article, unfortunately behind a paywall.
+&lt;a href=&#34;https://www.euractiv.com/section/tech/news/scoop-commission-eyes-ditching-microsoft-azure-for-frances-ovhcloud-over-digital-sovereignty-fears/&#34; title=&#34;EXCLUSIVE: Commission eyes ditching Microsoft Azure for France&amp;#39;s OVHcloud over digital sovereignty fears&#34; target=&#34;_blank&#34; &gt;Commission eyes ditching Microsoft Azure for France&amp;rsquo;s OVHcloud over digital sovereignty fears&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;The text was automatically translated from German into English. The German quotations were also translated in sense.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>The European Commission wants to gradually shift its cloud services from Microsoft Azure to European providers like OVH Cloud to bolster its digital sovereignty. Details are in the article, unfortunately behind a paywall.
+<a href="https://www.euractiv.com/section/tech/news/scoop-commission-eyes-ditching-microsoft-azure-for-frances-ovhcloud-over-digital-sovereignty-fears/" title="EXCLUSIVE: Commission eyes ditching Microsoft Azure for France&#39;s OVHcloud over digital sovereignty fears" target="_blank" >Commission eyes ditching Microsoft Azure for France&rsquo;s OVHcloud over digital sovereignty fears</a></p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>MacsyZones</title>
+      <link>https://maik.io/en/notes/2025-03-29-macsyzones/</link>
+      <pubDate>Sat, 29 Mar 2025 10:12:32 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2025-03-29-macsyzones/</guid>
+      <description>&lt;p&gt;If macOS’s built-in window-management features aren’t enough, &lt;a href=&#34;https://macsyzones.com/&#34; title=&#34;MacsyZones, FancyZones for macOS&#34; target=&#34;_blank&#34; &gt;MacsyZones&lt;/a&gt; offers a promising alternative. This open-source window manager lets you organize windows much like on Windows, but with extended customization options. The source code is available at &lt;a href=&#34;https://github.com/rohanrhu/MacsyZones&#34; target=&#34;_blank&#34; &gt;öffentlich zugänglich&lt;/a&gt;, and the software can be purchased to support further development.&lt;/p&gt;
+&lt;p&gt;The text was automatically translated from German into English. The German quotations were also translated in sense.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>If macOS’s built-in window-management features aren’t enough, <a href="https://macsyzones.com/" title="MacsyZones, FancyZones for macOS" target="_blank" >MacsyZones</a> offers a promising alternative. This open-source window manager lets you organize windows much like on Windows, but with extended customization options. The source code is available at <a href="https://github.com/rohanrhu/MacsyZones" target="_blank" >öffentlich zugänglich</a>, and the software can be purchased to support further development.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Be verified beyond star counts</title>
+      <link>https://maik.io/en/notes/2024-12-20-be-verified-beyond-star-counts/</link>
+      <pubDate>Fri, 20 Dec 2024 21:58:41 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2024-12-20-be-verified-beyond-star-counts/</guid>
+      <description>&lt;p&gt;You can&amp;rsquo;t trust the stars on GitHub — I just learned that. Like on other social networks, stars can be bought on GitHub. This creates the misleading impression that a piece of software is especially popular and trustworthy. Unfortunately, this tactic appears to be frequently used to spread malware.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://cyberinsider.com/github-plagued-by-4-5-million-fake-stars-problem-misleading-users/&#34; title=&#34;The Rise of Fake GitHub Stars: A Growing Security Threat&#34; target=&#34;_blank&#34; &gt;The Rise of Fake GitHub Stars: A Growing Security Threat&lt;/a&gt; for cyberinsider.com&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>You can&rsquo;t trust the stars on GitHub — I just learned that. Like on other social networks, stars can be bought on GitHub. This creates the misleading impression that a piece of software is especially popular and trustworthy. Unfortunately, this tactic appears to be frequently used to spread malware.</p>
+<p><a href="https://cyberinsider.com/github-plagued-by-4-5-million-fake-stars-problem-misleading-users/" title="The Rise of Fake GitHub Stars: A Growing Security Threat" target="_blank" >The Rise of Fake GitHub Stars: A Growing Security Threat</a> for cyberinsider.com</p>
+<blockquote>
+<p>That being said, it is recommended that repository activity be verified beyond star counts. Look for meaningful contributions like issues, pull requests, and active discussions. Additionally, reputation metrics, such as OpenSSF Scorecards, should be considered, as they provide a holistic evaluation of software security.</p>
+<p>GitHub is also responsible for tackling this problem. The paper suggests the implementation of weighted popularity metrics that account for account authenticity and activity diversity. Also, it is recommended that the platform enhances moderation systems to correlate fake star activity with malicious repositories for timely takedowns.</p>
+</blockquote>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>overworked and volunteer maintainers</title>
+      <link>https://maik.io/en/notes/2024-12-17-overworked-and-volunteer-maintainers/</link>
+      <pubDate>Tue, 17 Dec 2024 19:12:44 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2024-12-17-overworked-and-volunteer-maintainers/</guid>
+      <description>&lt;p&gt;Although Randy Bias&amp;rsquo;s article, titled &amp;ldquo;&lt;a href=&#34;https://thenewstack.io/avoiding-a-geopolitical-open-source-apocalypse/&#34; title=&#34;Avoiding a Geopolitical Open Source Apocalypse&#34; target=&#34;_blank&#34; &gt;Avoiding a Geopolitical Open Source Apocalypse&lt;/a&gt;&amp;rdquo;, is a bit dated — it was published in October 2024 — it remains relevant. The piece appears on thenewstack.io and provides useful food for thought about cooperation between East and West for a shared, secure open-source ecosystem.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Some think that open source software is generally more secure, but is it? Open source software mainly made in the West has well-documented security issues of its own, due in part to its heavy reliance on overworked and volunteer maintainers.  Securing open source software requires time, energy and diligence. Unfortunately, many projects are very thinly resourced and lack the expertise required to look for security risks diligently.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Although Randy Bias&rsquo;s article, titled &ldquo;<a href="https://thenewstack.io/avoiding-a-geopolitical-open-source-apocalypse/" title="Avoiding a Geopolitical Open Source Apocalypse" target="_blank" >Avoiding a Geopolitical Open Source Apocalypse</a>&rdquo;, is a bit dated — it was published in October 2024 — it remains relevant. The piece appears on thenewstack.io and provides useful food for thought about cooperation between East and West for a shared, secure open-source ecosystem.</p>
+<blockquote>
+<p>Some think that open source software is generally more secure, but is it? Open source software mainly made in the West has well-documented security issues of its own, due in part to its heavy reliance on overworked and volunteer maintainers.  Securing open source software requires time, energy and diligence. Unfortunately, many projects are very thinly resourced and lack the expertise required to look for security risks diligently.</p>
+</blockquote>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Ethical Web Principles</title>
+      <link>https://maik.io/en/notes/2024-12-14-ethical-web-principles-index/</link>
+      <pubDate>Sat, 14 Dec 2024 23:12:35 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2024-12-14-ethical-web-principles-index/</guid>
+      <description>&lt;p&gt;The W3C (World Wide Web Consortium) is an international organization committed to ensuring that the web works for everyone—not just today, but in the future as well—through clear standards and guidelines that safeguard growth and interoperability.&lt;/p&gt;
+&lt;p&gt;In their statement »&lt;a href=&#34;https://www.w3.org/TR/ethical-web-principles/&#34; title=&#34;Ethical Web Principles&#34; target=&#34;_blank&#34; &gt;Ethical Web Principles&lt;/a&gt;« they really put it succinctly: the web should be for everyone.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;The web should be a platform that helps people and provides a positive social benefit. As we continue to evolve the web platform, we must therefore consider the consequences of our work. The following document sets out ethical principles that will drive W3C&amp;rsquo;s continuing work in this direction.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>The W3C (World Wide Web Consortium) is an international organization committed to ensuring that the web works for everyone—not just today, but in the future as well—through clear standards and guidelines that safeguard growth and interoperability.</p>
+<p>In their statement »<a href="https://www.w3.org/TR/ethical-web-principles/" title="Ethical Web Principles" target="_blank" >Ethical Web Principles</a>« they really put it succinctly: the web should be for everyone.</p>
+<blockquote>
+<p>The web should be a platform that helps people and provides a positive social benefit. As we continue to evolve the web platform, we must therefore consider the consequences of our work. The following document sets out ethical principles that will drive W3C&rsquo;s continuing work in this direction.</p>
+</blockquote>
+<p>I think this document is great! It underlines how important it is to keep developing the web as an open, inclusive, and positive platform.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Security as a Core Priority</title>
+      <link>https://maik.io/en/notes/2024-08-06-security-as-a-core-priority/</link>
+      <pubDate>Tue, 06 Aug 2024 15:31:31 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2024-08-06-security-as-a-core-priority/</guid>
+      <description>&lt;p&gt;Given the numerous security issues Microsoft has faced, this at least points to an improvement in the situation. However, Kathleen Hogan will have to be held to these statements over the coming year.&lt;/p&gt;
+&lt;p&gt;Tom Warren writes in &amp;lsquo;&lt;a href=&#34;https://www.theverge.com/2024/8/5/24213774/microsoft-security-performance-reviews-employees-top-priority&#34; title=&#34;Every Microsoft employee is now being judged on their security work&#34; target=&#34;_blank&#34; &gt;Every Microsoft employee is now being judged on their security work&lt;/a&gt;&amp;rsquo; for theverge.com&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Kathleen Hogan, Microsoft’s chief people officer, has outlined what the company expects of employees in an internal memo obtained by The Verge. “Everyone at Microsoft will have security as a Core Priority,” says Hogan. “When faced with a tradeoff, the answer is clear and simple: security above all else.”&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Given the numerous security issues Microsoft has faced, this at least points to an improvement in the situation. However, Kathleen Hogan will have to be held to these statements over the coming year.</p>
+<p>Tom Warren writes in &lsquo;<a href="https://www.theverge.com/2024/8/5/24213774/microsoft-security-performance-reviews-employees-top-priority" title="Every Microsoft employee is now being judged on their security work" target="_blank" >Every Microsoft employee is now being judged on their security work</a>&rsquo; for theverge.com</p>
+<blockquote>
+<p>Kathleen Hogan, Microsoft’s chief people officer, has outlined what the company expects of employees in an internal memo obtained by The Verge. “Everyone at Microsoft will have security as a Core Priority,” says Hogan. “When faced with a tradeoff, the answer is clear and simple: security above all else.”</p>
+</blockquote>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Cost and security of reCAPTCHAv2</title>
+      <link>https://maik.io/en/notes/2024-07-24-cost-and-security-of-recapcha-v2/</link>
+      <pubDate>Wed, 24 Jul 2024 20:44:07 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2024-07-24-cost-and-security-of-recapcha-v2/</guid>
+      <description>&lt;p&gt;In their study »&lt;a href=&#34;https://arxiv.org/abs/2311.10911&#34; target=&#34;_blank&#34; &gt;Dazed &amp;amp; Confused: A Large-Scale Real-World User Study of reCAPTCHA v2&lt;/a&gt;«, the authors Andrew Searles, Renascence Tarafder Prapty and Gene Tsudik argue for discontinuing the service. They justify this by generally poor user acceptance. They also criticize the significant resource demands in terms of time and data centers. Added to this is a troubling susceptibility to bots — a stark contradiction of its intended purpose.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;We explore the cost and security of reCAPTCHAv2 and conclude that it has an immense cost and no security. Overall, we believe that this study&amp;rsquo;s results prompt a natural conclusion: reCAPTCHAv2 and similar reCAPTCHA technology should be deprecated.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>In their study »<a href="https://arxiv.org/abs/2311.10911" target="_blank" >Dazed &amp; Confused: A Large-Scale Real-World User Study of reCAPTCHA v2</a>«, the authors Andrew Searles, Renascence Tarafder Prapty and Gene Tsudik argue for discontinuing the service. They justify this by generally poor user acceptance. They also criticize the significant resource demands in terms of time and data centers. Added to this is a troubling susceptibility to bots — a stark contradiction of its intended purpose.</p>
+<blockquote>
+<p>We explore the cost and security of reCAPTCHAv2 and conclude that it has an immense cost and no security. Overall, we believe that this study&rsquo;s results prompt a natural conclusion: reCAPTCHAv2 and similar reCAPTCHA technology should be deprecated.</p>
+</blockquote>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>GrayKey can unlock</title>
+      <link>https://maik.io/en/notes/2018-04-14-graykey-can-unlock/</link>
+      <pubDate>Sat, 14 Apr 2018 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2018-04-14-graykey-can-unlock/</guid>
+      <description>&lt;p&gt;Motherboard &lt;a href=&#34;https://motherboard.vice.com/en_us/article/vbxxxd/unlock-iphone-ios11-graykey-grayshift-police&#34; title=&#34;Cops Around the Country Can Now Unlock iPhones, Records Show&#34; target=&#34;_blank&#34; &gt;berichtet&lt;/a&gt; reported on a box capable of cracking an iPhone&amp;rsquo;s PIN.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;The GrayKey itself is a small, 4×4 inches box with two lightning cables for connecting iPhones, according to photographs published by cybersecurity firm Malwarebytes. The device comes in two versions: a $15,000 one which requires online connectivity and allows 300 unlocks (or $50 per phone), and an offline, $30,000 version which can crack as many iPhones as the customer wants. Marketing material seen by Forbes says GrayKey can unlock devices running iterations of Apple’s latest mobile operating system iOS 11, including on the iPhone X, Apple’s most recent phone.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Motherboard <a href="https://motherboard.vice.com/en_us/article/vbxxxd/unlock-iphone-ios11-graykey-grayshift-police" title="Cops Around the Country Can Now Unlock iPhones, Records Show" target="_blank" >berichtet</a> reported on a box capable of cracking an iPhone&rsquo;s PIN.</p>
+<blockquote>
+<p>The GrayKey itself is a small, 4×4 inches box with two lightning cables for connecting iPhones, according to photographs published by cybersecurity firm Malwarebytes. The device comes in two versions: a $15,000 one which requires online connectivity and allows 300 unlocks (or $50 per phone), and an offline, $30,000 version which can crack as many iPhones as the customer wants. Marketing material seen by Forbes says GrayKey can unlock devices running iterations of Apple’s latest mobile operating system iOS 11, including on the iPhone X, Apple’s most recent phone.</p>
+</blockquote>
+<p>So it&rsquo;s advisable to replace the numeric PIN with an alphanumeric passcode.</p>
+<p>You can find the setting on iOS as follows:</p>
+<pre tabindex="0"><code>Einstellung &gt; Touch ID &amp; Code &gt; Pin eingeben &gt; Code ändern &gt; alten Pin eingeben &gt; Codeoptionen &gt; Neuen Pincode eingeben &gt; noch einmal eingeben &gt; fertig.
+</code></pre><p>Thanks <a href="https://twitter.com/tarah/status/985236940088733696" title="On iOS: Settings &gt; Touch ID &amp; Passcode &gt; Change Passcode &gt; Passcode Options &gt; Custom Alphanumeric Code &gt; Enter a new alphanumeric passcode. If you’re looking for”" target="_blank" >tarah</a></p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Hacking Galaxy S8</title>
+      <link>https://maik.io/en/notes/2017-05-22-hacking-galaxy-s8/</link>
+      <pubDate>Mon, 22 May 2017 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2017-05-22-hacking-galaxy-s8/</guid>
+      <description>&lt;h3 id=&#34;hacking-the-samsung-galaxy-s8-irisscanner-&#34;&gt;&lt;a href=&#34;https://media.ccc.de/v/biometrie-s8-iris-en&#34; target=&#34;_blank&#34; &gt;Hacking the Samsung Galaxy S8 Irisscanner →&lt;/a&gt;&lt;/h3&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Mobile vendors have established fingerprints as a biometric feature to unlock smartphones. Now they turn to iris recognition, as do hackers. This video demonstrates how to circumvent the iris recognition of the Samsung Galaxy S8 flagship phone only using basic tools.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;The linked video clearly shows that you don&amp;rsquo;t need expensive hardware to bypass the iris scanner.&lt;/p&gt;
+&lt;p&gt;The text was automatically translated from German into English. The German quotations were also translated in sense.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<h3 id="hacking-the-samsung-galaxy-s8-irisscanner-"><a href="https://media.ccc.de/v/biometrie-s8-iris-en" target="_blank" >Hacking the Samsung Galaxy S8 Irisscanner →</a></h3>
+<blockquote>
+<p>Mobile vendors have established fingerprints as a biometric feature to unlock smartphones. Now they turn to iris recognition, as do hackers. This video demonstrates how to circumvent the iris recognition of the Samsung Galaxy S8 flagship phone only using basic tools.</p>
+</blockquote>
+<p>The linked video clearly shows that you don&rsquo;t need expensive hardware to bypass the iris scanner.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

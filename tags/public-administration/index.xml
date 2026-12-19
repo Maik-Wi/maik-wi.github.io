@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>public administration on maik.io</title>
+    <link>https://maik.io/tags/public-administration/</link>
+    <description>Recent content in public administration on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Mon, 01 Jun 2026 12:26:23 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/public-administration/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Nicht submandantenfähig</title>
+      <link>https://maik.io/notes/2026-06-01-nicht-submandantenfaehig/</link>
+      <pubDate>Mon, 01 Jun 2026 12:26:23 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-06-01-nicht-submandantenfaehig/</guid>
+      <description>&lt;p&gt;Elena Metz schreibt in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/zuerich-plant-praxistest-mit-open-desk&#34; title=&#34;Microsoft-Alternative: Zürich plant Praxistest mit Open Desk - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;Microsoft-Alternative: Zürich plant Praxistest mit Open Desk&lt;/a&gt;« für background.tagesspiegel.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Kritisch sehen die Autor:innen außerdem, dass Open Desk nicht submandantenfähig ist, was bedeutet, dass Unterorganisationen oder Tochtergesellschaften nicht als in sich geschlossene Einheiten in einer einzigen Software-Instanz abgebildet und verwaltet werden können. Das System kann so nicht automatisiert wachsen (skalieren), Onboarding und Wartung werden aufwendiger.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Die Funktion steht seit Langem auf der Roadmap des ZenDiS. Ein erfahrener Softwarearchitekt wies mich darauf hin, dass die Mandantentrennung möglicherweise entbehrlich ist, da Kubernetes die Trennung und das Ressourcenmanagement übernehmen könnte. Mir fehlt allerdings das Know-how, um das seriös bewerten zu können.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Elena Metz schreibt in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/zuerich-plant-praxistest-mit-open-desk" title="Microsoft-Alternative: Zürich plant Praxistest mit Open Desk - Tagesspiegel Background" target="_blank" >Microsoft-Alternative: Zürich plant Praxistest mit Open Desk</a>« für background.tagesspiegel.de</p>
+<blockquote>
+<p>Kritisch sehen die Autor:innen außerdem, dass Open Desk nicht submandantenfähig ist, was bedeutet, dass Unterorganisationen oder Tochtergesellschaften nicht als in sich geschlossene Einheiten in einer einzigen Software-Instanz abgebildet und verwaltet werden können. Das System kann so nicht automatisiert wachsen (skalieren), Onboarding und Wartung werden aufwendiger.</p>
+</blockquote>
+<p>Die Funktion steht seit Langem auf der Roadmap des ZenDiS. Ein erfahrener Softwarearchitekt wies mich darauf hin, dass die Mandantentrennung möglicherweise entbehrlich ist, da Kubernetes die Trennung und das Ressourcenmanagement übernehmen könnte. Mir fehlt allerdings das Know-how, um das seriös bewerten zu können.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Europaweit</title>
+      <link>https://maik.io/notes/2026-04-15-europaweit/</link>
+      <pubDate>Wed, 15 Apr 2026 20:12:49 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-04-15-europaweit/</guid>
+      <description>&lt;p&gt;In der Pressemeldung »&lt;a href=&#34;https://bmds.bund.de/aktuelles/pressemitteilungen/detail/bund-stellt-zendis-strategisch-neu-auf&#34; title=&#34;Bund stellt ZenDiS strategisch neu auf&#34; target=&#34;_blank&#34; &gt;Bund stellt ZenDiS strategisch neu auf&lt;/a&gt;« des BMDS schreibt man:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;In dem Strategieprozess sollen konkrete Handlungsempfehlungen erarbeitet werden, die eine nachhaltige Skalierung des ZenDiS ermöglichen. Durch die weitere Etablierung des souveränen Arbeitsplatzes openDesk und die Stärkung der Plattform openCode soll das ZenDiS einen wesentlichen Beitrag zur digitalen Souveränität der öffentlichen Verwaltung leisten. Ziel ist es, das Open Source-Ökosystem nicht nur in Deutschland, sondern auch europaweit stärker zu aktivieren.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>In der Pressemeldung »<a href="https://bmds.bund.de/aktuelles/pressemitteilungen/detail/bund-stellt-zendis-strategisch-neu-auf" title="Bund stellt ZenDiS strategisch neu auf" target="_blank" >Bund stellt ZenDiS strategisch neu auf</a>« des BMDS schreibt man:</p>
+<blockquote>
+<p>In dem Strategieprozess sollen konkrete Handlungsempfehlungen erarbeitet werden, die eine nachhaltige Skalierung des ZenDiS ermöglichen. Durch die weitere Etablierung des souveränen Arbeitsplatzes openDesk und die Stärkung der Plattform openCode soll das ZenDiS einen wesentlichen Beitrag zur digitalen Souveränität der öffentlichen Verwaltung leisten. Ziel ist es, das Open Source-Ökosystem nicht nur in Deutschland, sondern auch europaweit stärker zu aktivieren.</p>
+</blockquote>
+<p>Das dürfte der letzte Versuch sein, Dienste des ZenDiS breit zu vermarkten. Ab 2027 soll das ZenDiS finanziell eigenständig arbeiten, ich bleiben aber weiterhin skeptisch.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

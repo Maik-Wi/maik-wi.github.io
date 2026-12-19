@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>passwords on maik.io</title>
+    <link>https://maik.io/tags/passwords/</link>
+    <description>Recent content in passwords on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Wed, 04 Dec 2024 17:34:04 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/passwords/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>iCloud Passwords in Firefox</title>
+      <link>https://maik.io/notes/2024-12-04-icloud-passwords-in-firefox/</link>
+      <pubDate>Wed, 04 Dec 2024 17:34:04 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-12-04-icloud-passwords-in-firefox/</guid>
+      <description>&lt;p&gt;Gute Neuigkeiten: Apple hat eine offizielle Erweiterung für »&lt;a href=&#34;https://addons.mozilla.org/de/firefox/addon/icloud-passwords/&#34; title=&#34;iCloud Passwords – Holen Sie sich diese Erweiterung für 🦊 Firefox (de)&#34; target=&#34;_blank&#34; &gt;iCloud Passwords&lt;/a&gt;« herausgebracht. Diese Erweiterung verbessert die Funktionalität von Firefox erheblich. Besonders erfreulich für mich ist, dass ich jetzt meine Daten zwischen iOS und Linux noch effizienter synchronisieren kann.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Gute Neuigkeiten: Apple hat eine offizielle Erweiterung für »<a href="https://addons.mozilla.org/de/firefox/addon/icloud-passwords/" title="iCloud Passwords – Holen Sie sich diese Erweiterung für 🦊 Firefox (de)" target="_blank" >iCloud Passwords</a>« herausgebracht. Diese Erweiterung verbessert die Funktionalität von Firefox erheblich. Besonders erfreulich für mich ist, dass ich jetzt meine Daten zwischen iOS und Linux noch effizienter synchronisieren kann.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Versehentlich Millionen Passwörter</title>
+      <link>https://maik.io/notes/2024-09-29-versehentlich-millionen-passwoerter/</link>
+      <pubDate>Sun, 29 Sep 2024 19:14:54 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-09-29-versehentlich-millionen-passwoerter/</guid>
+      <description>&lt;p&gt;Falk Steiner schreibt in »&lt;a href=&#34;https://www.heise.de/news/Passwoerter-im-Klartext-Meta-muss-91-Millionen-Euro-zahlen-9955698.html?seite=all&#34; title=&#34;Wegen Passwörtern im Klartext: Meta muss 91 Millionen Euro zahlen​&#34; target=&#34;_blank&#34; &gt;Meta muss 91 Millionen Euro zahlen​&lt;/a&gt;« für heise.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Im Jahr 2019 zeigte die Firma selbst an, dass sie versehentlich Millionen Passwörter für Facebook- und Instagram-Nutzer im Klartext gespeichert hatte.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Falk Steiner schreibt in »<a href="https://www.heise.de/news/Passwoerter-im-Klartext-Meta-muss-91-Millionen-Euro-zahlen-9955698.html?seite=all" title="Wegen Passwörtern im Klartext: Meta muss 91 Millionen Euro zahlen​" target="_blank" >Meta muss 91 Millionen Euro zahlen​</a>« für heise.de</p>
+<blockquote>
+<p>Im Jahr 2019 zeigte die Firma selbst an, dass sie versehentlich Millionen Passwörter für Facebook- und Instagram-Nutzer im Klartext gespeichert hatte.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Zahlreiche Sicherheitslücken</title>
+      <link>https://maik.io/notes/2024-09-03-zahlreiche-sicherheitsluecken/</link>
+      <pubDate>Tue, 03 Sep 2024 10:44:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-09-03-zahlreiche-sicherheitsluecken/</guid>
+      <description>&lt;p&gt;Das Bundesamt für Sicherheit in der Informationstechnik (BSI) hat zahlreiche Sicherheitslücken in den Open-Source-Projekten Mastodon und Matrix aufgedeckt. Diese aktive Mitarbeit durch kontinuierliche Prüfung der Sicherheit in Open-Source-Projekten finde ich äußerst begrüßenswert.&lt;/p&gt;
+&lt;p&gt;Stefan Krempl schreibt in »&lt;a href=&#34;https://www.heise.de/news/BSI-findet-Sicherheitsluecken-in-Matrix-und-Mastodon-9853779.html?seite=all&#34; title=&#34;BSI deckt schwerwiegende Sicherheitslücken in Matrix und Mastodon auf&#34; target=&#34;_blank&#34; &gt;BSI deckt schwerwiegende Sicherheitslücken in Matrix und Mastodon auf&lt;/a&gt;« für heise.de.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Das Bundesamt für Sicherheit in der Informationstechnik (BSI) hat zahlreiche Sicherheitslücken in den Open-Source-Projekten Mastodon und Matrix aufgedeckt. Diese aktive Mitarbeit durch kontinuierliche Prüfung der Sicherheit in Open-Source-Projekten finde ich äußerst begrüßenswert.</p>
+<p>Stefan Krempl schreibt in »<a href="https://www.heise.de/news/BSI-findet-Sicherheitsluecken-in-Matrix-und-Mastodon-9853779.html?seite=all" title="BSI deckt schwerwiegende Sicherheitslücken in Matrix und Mastodon auf" target="_blank" >BSI deckt schwerwiegende Sicherheitslücken in Matrix und Mastodon auf</a>« für heise.de.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Passwörter knackt</title>
+      <link>https://maik.io/notes/2023-05-17-passwoerter-knackt/</link>
+      <pubDate>Wed, 17 May 2023 16:56:24 +0200</pubDate>
+      <guid>https://maik.io/notes/2023-05-17-passwoerter-knackt/</guid>
+      <description>&lt;p&gt;Kay Nordenbrock schreibt in »&lt;a href=&#34;https://t3n.de/news/microsoft-scannt-zip-dateien-cloud-1553352/&#34; title=&#34;Microsoft scannt passwortgeschützte ZIP-Dateien in der Cloud&#34; target=&#34;_blank&#34; &gt;Microsoft scannt passwortgeschützte ZIP-Dateien in der Cloud&lt;/a&gt;« für t3n.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Wie genau Microsoft die Passwörter knackt, ist nicht bekannt. Der Forscher Kevin Beaumont hat allerdings einige Ideen: Das Unternehmen könnte zum Beispiel E-Mails nach dem Passwort für die Datei scannen und diese verwenden. Eine andere Methode ist, dass das Programm eine Liste von Passwörtern durchgeht und diese auf Dateien anwendet.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Kay Nordenbrock schreibt in »<a href="https://t3n.de/news/microsoft-scannt-zip-dateien-cloud-1553352/" title="Microsoft scannt passwortgeschützte ZIP-Dateien in der Cloud" target="_blank" >Microsoft scannt passwortgeschützte ZIP-Dateien in der Cloud</a>« für t3n.de:</p>
+<blockquote>
+<p>Wie genau Microsoft die Passwörter knackt, ist nicht bekannt. Der Forscher Kevin Beaumont hat allerdings einige Ideen: Das Unternehmen könnte zum Beispiel E-Mails nach dem Passwort für die Datei scannen und diese verwenden. Eine andere Methode ist, dass das Programm eine Liste von Passwörtern durchgeht und diese auf Dateien anwendet.</p>
+</blockquote>
+<p>Ein weiterer Eingriff in die Privatsphäre der Nutzer.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>20 zufällige Zeichen</title>
+      <link>https://maik.io/notes/2023-05-04-20-zufaellige-zeichen/</link>
+      <pubDate>Fri, 05 May 2023 06:58:06 +0200</pubDate>
+      <guid>https://maik.io/notes/2023-05-04-20-zufaellige-zeichen/</guid>
+      <description>&lt;p&gt;&lt;a href=&#34;https://www.heise.de/autor/Dirk-Knop-3629568&#34; target=&#34;_blank&#34; &gt;Dirk Knop&lt;/a&gt; schreibt für &lt;a href=&#34;https://www.heise.de/news/Welt-Passwort-Tag-Auf-die-Laenge-kommt-es-an-8982187.html&#34; target=&#34;_blank&#34; &gt;heise.de&lt;/a&gt;:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Zudem speichern viele Dienste die Passwörter nur kodiert als Hashes. Diese lassen sich natürlich mit roher Rechengewalt, Wörterbüchern und Rainbow-Tables knacken. Um das zu erschweren, helfen insbesondere sehr lange Passwörter oder Passphrasen. Um c&amp;rsquo;t-Redakteur Sylvester Tremmel zu zitieren: &amp;ldquo;Auf der sicheren Seite ist aktuell, wer 20 wirklich zufällige Zeichen nutzt, 6 zufällig ausgewählte Wörter oder mehr“. Er berichtete, dass kürzlich das Gerücht aufkam, dass die französische Polizei einen mit LUKS verschlüsselten Container habe knacken können.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><a href="https://www.heise.de/autor/Dirk-Knop-3629568" target="_blank" >Dirk Knop</a> schreibt für <a href="https://www.heise.de/news/Welt-Passwort-Tag-Auf-die-Laenge-kommt-es-an-8982187.html" target="_blank" >heise.de</a>:</p>
+<blockquote>
+<p>Zudem speichern viele Dienste die Passwörter nur kodiert als Hashes. Diese lassen sich natürlich mit roher Rechengewalt, Wörterbüchern und Rainbow-Tables knacken. Um das zu erschweren, helfen insbesondere sehr lange Passwörter oder Passphrasen. Um c&rsquo;t-Redakteur Sylvester Tremmel zu zitieren: &ldquo;Auf der sicheren Seite ist aktuell, wer 20 wirklich zufällige Zeichen nutzt, 6 zufällig ausgewählte Wörter oder mehr“. Er berichtete, dass kürzlich das Gerücht aufkam, dass die französische Polizei einen mit LUKS verschlüsselten Container habe knacken können.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Mein Mac ist sauber</title>
+      <link>https://maik.io/notes/2012-02-26-mein-mac-ist-sauber/</link>
+      <pubDate>Sun, 26 Feb 2012 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2012-02-26-mein-mac-ist-sauber/</guid>
+      <description>&lt;p&gt;Es kommt zwar nicht oft vor, aber manchmal gibt es auch unter Mac OS X Schadsoftware. Eine aktuelle Bedrohung geht von Flashback.G aus, welches eure Passwörter haben will. Am liebsten hat es die Zugangsdaten von PayPal oder zu eurer Bank.&lt;/p&gt;
+&lt;p&gt;Zutritt verschafft sich die Software über eine Sicherheitslücke bei veralteten Java-Installationen und schreibt dann alles mit, was ihr so in eure Tastatur hämmert. Außerdem soll die Software andere Apps wie Safari, Chrome oder Skype manipulieren.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Es kommt zwar nicht oft vor, aber manchmal gibt es auch unter Mac OS X Schadsoftware. Eine aktuelle Bedrohung geht von Flashback.G aus, welches eure Passwörter haben will. Am liebsten hat es die Zugangsdaten von PayPal oder zu eurer Bank.</p>
+<p>Zutritt verschafft sich die Software über eine Sicherheitslücke bei veralteten Java-Installationen und schreibt dann alles mit, was ihr so in eure Tastatur hämmert. Außerdem soll die Software andere Apps wie Safari, Chrome oder Skype manipulieren.</p>
+<p>Keine Panik, ihr könnt ziemlich leicht herausfinden, ob ihr betroffen seid. Ladet euch einfach den kostenfreien Virenscanner „VirusBarrier Express von Intego“ aus dem Mac App Store runter und lasst eure gesamte Festplatte abscannen.</p>
+<p>Als nächstes prüft ihr, ob euer Mac alle Updates bekommen hat, die er so braucht. Klickt dazu einfach auf den Apfel links oben und auf „Softwareaktualisierung…“. Euer Mac sucht nun nach möglichen Updates und will diese im Anschluss ggf. auch installieren. Wenn das alles getan ist, seid ihr auf der sicheren Seite.</p>
+<p><strong>UPDATE:</strong> Inzwischen gibt es ein kostenfreies Tool, das es ermöglicht herauszufinden, ob man betroffen ist. Laden könnt ihr das Tool <a href="https://github.com/jils/FlashbackChecker/wiki" target="_blank" >hier</a>, der Rest erklärt sich von selbst.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

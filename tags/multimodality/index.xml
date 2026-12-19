@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>multimodality on maik.io</title>
+    <link>https://maik.io/tags/multimodality/</link>
+    <description>Recent content in multimodality on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Tue, 12 May 2026 21:03:09 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/multimodality/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Customer-Managed Encryption Keys</title>
+      <link>https://maik.io/notes/2026-05-12-customer-managed-encryption-keys/</link>
+      <pubDate>Tue, 12 May 2026 21:03:09 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-05-12-customer-managed-encryption-keys/</guid>
+      <description>&lt;p&gt;Ben Schwan schreibt in »&lt;a href=&#34;https://www.heise.de/hintergrund/Google-Cloud-Wenn-Anthropic-das-richtige-LLM-hat-sollen-Kunden-Claude-nutzen-11291278.html?seite=all&#34; title=&#34;Google Cloud: „Wenn Anthropic das richtige LLM hat, sollen Kunden Claude nutzen“&#34; target=&#34;_blank&#34; &gt;Google Cloud: „Wenn Anthropic das richtige LLM hat, sollen Kunden Claude nutzen“&lt;/a&gt;« für heise.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Das heißt: im eigenen Rechenzentrum oder im jeweiligen Land – und weiterhin verschlüsselt?&lt;/p&gt;
+&lt;p&gt;Alle Daten sind verschlüsselt: in transit, at rest und in process.&lt;/p&gt;
+&lt;p&gt;Also so, dass Google Cloud nicht hineinschauen kann?&lt;/p&gt;
+&lt;p&gt;Wir haben Verfahren wie Customer-Managed Encryption Keys. Dafür braucht es zwei Schlüssel. Google hält einen im Auftrag des Kunden, der Kunde hält den anderen. Solange nicht beide Schlüssel zusammenkommen, werden die Daten nicht offengelegt.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Ben Schwan schreibt in »<a href="https://www.heise.de/hintergrund/Google-Cloud-Wenn-Anthropic-das-richtige-LLM-hat-sollen-Kunden-Claude-nutzen-11291278.html?seite=all" title="Google Cloud: „Wenn Anthropic das richtige LLM hat, sollen Kunden Claude nutzen“" target="_blank" >Google Cloud: „Wenn Anthropic das richtige LLM hat, sollen Kunden Claude nutzen“</a>« für heise.de</p>
+<blockquote>
+<p>Das heißt: im eigenen Rechenzentrum oder im jeweiligen Land – und weiterhin verschlüsselt?</p>
+<p>Alle Daten sind verschlüsselt: in transit, at rest und in process.</p>
+<p>Also so, dass Google Cloud nicht hineinschauen kann?</p>
+<p>Wir haben Verfahren wie Customer-Managed Encryption Keys. Dafür braucht es zwei Schlüssel. Google hält einen im Auftrag des Kunden, der Kunde hält den anderen. Solange nicht beide Schlüssel zusammenkommen, werden die Daten nicht offengelegt.</p>
+</blockquote>
+<p>Auch wenn die politische Lage im Weißen Haus weiterhin für Unruhe sorgt, wird deutlich, dass US-Hyperscaler den Wunsch nach mehr digitaler Souveränität zunehmend ernst nehmen. Statt unverbindlicher Ankündigungen stellen sie langsam konkrete technische Lösungen vor.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

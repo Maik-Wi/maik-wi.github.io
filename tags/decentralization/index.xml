@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>decentralization on maik.io</title>
+    <link>https://maik.io/tags/decentralization/</link>
+    <description>Recent content in decentralization on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Fri, 13 Feb 2026 18:37:49 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/decentralization/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Nicht automatisch</title>
+      <link>https://maik.io/notes/2026-02-13-nicht-automatisch/</link>
+      <pubDate>Fri, 13 Feb 2026 18:37:49 +0100</pubDate>
+      <guid>https://maik.io/notes/2026-02-13-nicht-automatisch/</guid>
+      <description>&lt;p&gt;Mike Kuketz schreibt in »&lt;a href=&#34;https://www.kuketz-blog.de/das-toleranzproblem-der-tech-szene-menschen-mitnehmen-statt-belehren/&#34; title=&#34;Das Toleranzproblem der Tech-Szene: Menschen mitnehmen statt belehren&#34; target=&#34;_blank&#34; &gt;Das Toleranzproblem der Tech-Szene: Menschen mitnehmen statt belehren&lt;/a&gt;« für kuketz-blog.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Begriffe wie Open Source und Dezentralität sind emotional aufgeladen. Das sind wichtige Prinzipien, aber sie werden in Debatten oft zu Abkürzungen. Open Source ist ein Plus – aber kein Freifahrtschein für »das ist automatisch gut«. Offen heißt nicht automatisch geprüft. Offen heißt nicht automatisch sicher. Und offen ist erst richtig nicht automatisch gut gepflegt, gut dokumentiert oder langfristig verlässlich.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Mike Kuketz schreibt in »<a href="https://www.kuketz-blog.de/das-toleranzproblem-der-tech-szene-menschen-mitnehmen-statt-belehren/" title="Das Toleranzproblem der Tech-Szene: Menschen mitnehmen statt belehren" target="_blank" >Das Toleranzproblem der Tech-Szene: Menschen mitnehmen statt belehren</a>« für kuketz-blog.de</p>
+<blockquote>
+<p>Begriffe wie Open Source und Dezentralität sind emotional aufgeladen. Das sind wichtige Prinzipien, aber sie werden in Debatten oft zu Abkürzungen. Open Source ist ein Plus – aber kein Freifahrtschein für »das ist automatisch gut«. Offen heißt nicht automatisch geprüft. Offen heißt nicht automatisch sicher. Und offen ist erst richtig nicht automatisch gut gepflegt, gut dokumentiert oder langfristig verlässlich.</p>
+</blockquote>
+<p>Der Text ist zwar spitz formuliert, enthält aber alles korrekten Aussagen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>fediverse:creator</title>
+      <link>https://maik.io/notes/2025-01-11-fediverse-creator/</link>
+      <pubDate>Sat, 11 Jan 2025 18:40:31 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-01-11-fediverse-creator/</guid>
+      <description>&lt;p&gt;Matthias Ott hat vor sechs Monaten den Beitrag »&lt;a href=&#34;https://matthiasott.com/notes/highlighting-blogging-on-mastodon&#34; title=&#34;Highlighting Blogging on Mastodon · Matthias Ott&#34; target=&#34;_blank&#34; &gt;Highlighting Blogging on Mastodon&lt;/a&gt;« geschrieben und heute habe ich das Metatag nun auch in diese kleine Seite eingebaut.&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-html&#34; data-lang=&#34;html&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;p&#34;&gt;&amp;lt;&lt;/span&gt;&lt;span class=&#34;nt&#34;&gt;meta&lt;/span&gt; &lt;span class=&#34;na&#34;&gt;property&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;=&lt;/span&gt;&lt;span class=&#34;s&#34;&gt;&amp;#34;fediverse:creator&amp;#34;&lt;/span&gt; &lt;span class=&#34;na&#34;&gt;content&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;=&lt;/span&gt;&lt;span class=&#34;s&#34;&gt;&amp;#34;@maik@norden.social&amp;#34;&lt;/span&gt; &lt;span class=&#34;p&#34;&gt;/&amp;gt;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Matthias Ott hat vor sechs Monaten den Beitrag »<a href="https://matthiasott.com/notes/highlighting-blogging-on-mastodon" title="Highlighting Blogging on Mastodon · Matthias Ott" target="_blank" >Highlighting Blogging on Mastodon</a>« geschrieben und heute habe ich das Metatag nun auch in diese kleine Seite eingebaut.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-html" data-lang="html"><span class="line"><span class="cl"><span class="p">&lt;</span><span class="nt">meta</span> <span class="na">property</span><span class="o">=</span><span class="s">&#34;fediverse:creator&#34;</span> <span class="na">content</span><span class="o">=</span><span class="s">&#34;@maik@norden.social&#34;</span> <span class="p">/&gt;</span>
+</span></span></code></pre></div>]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Icon für das Fediverse</title>
+      <link>https://maik.io/notes/2024-09-14-icon-fuer-das-fediverse/</link>
+      <pubDate>Sat, 14 Sep 2024 14:42:25 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-09-14-icon-fuer-das-fediverse/</guid>
+      <description>&lt;p&gt;Die Initiative »&lt;a href=&#34;https://symbol.fediverse.info/&#34; title=&#34;A symbol for the fediverse ⁂&#34; target=&#34;_blank&#34; &gt;A symbol for the fediverse ⁂&lt;/a&gt;« setzt sich dafür ein, ein einheitliches Icon für das Fediverse zu etablieren. Vorgeschlagen wird das Symbol ⁂. Die Idee ist grundsätzlich interessant, allerdings ist mir unklar, ob dieses Zeichen nicht bereits in einem anderen Kontext verwendet wird. Eine mögliche Alternative könnte sein, ein eigenes Emoji für das Fediverse zu entwickeln und es im Unicode-Konsortium einzureichen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Die Initiative »<a href="https://symbol.fediverse.info/" title="A symbol for the fediverse ⁂" target="_blank" >A symbol for the fediverse ⁂</a>« setzt sich dafür ein, ein einheitliches Icon für das Fediverse zu etablieren. Vorgeschlagen wird das Symbol ⁂. Die Idee ist grundsätzlich interessant, allerdings ist mir unklar, ob dieses Zeichen nicht bereits in einem anderen Kontext verwendet wird. Eine mögliche Alternative könnte sein, ein eigenes Emoji für das Fediverse zu entwickeln und es im Unicode-Konsortium einzureichen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Eng vernetzten Ökosystemen</title>
+      <link>https://maik.io/notes/2024-05-06-eng-vernetzten-oekosystemen/</link>
+      <pubDate>Mon, 06 May 2024 09:01:03 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-05-06-eng-vernetzten-oekosystemen/</guid>
+      <description>&lt;p&gt;Eckart Gaddum schreibt in »&lt;a href=&#34;https://www.zdf.de/nachrichten/panorama/zdf-ard-mediathek-streaming-100.html&#34; target=&#34;_blank&#34; &gt;ARD und ZDF starten Projekt &amp;ldquo;Streaming OS&amp;rdquo;&lt;/a&gt;« für zdf.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Für Experten wie den Wiener Wirtschaftswissenschaftler Leonhard Dobusch liegt die digitale Zukunft &amp;ldquo;nicht in großen monolithischen Ansätzen, sondern in dezentralen, aber eng vernetzten Ökosystemen.&amp;rdquo; Diese Richtung schlagen ARD und ZDF jetzt ein.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Eckart Gaddum schreibt in »<a href="https://www.zdf.de/nachrichten/panorama/zdf-ard-mediathek-streaming-100.html" target="_blank" >ARD und ZDF starten Projekt &ldquo;Streaming OS&rdquo;</a>« für zdf.de</p>
+<blockquote>
+<p>Für Experten wie den Wiener Wirtschaftswissenschaftler Leonhard Dobusch liegt die digitale Zukunft &ldquo;nicht in großen monolithischen Ansätzen, sondern in dezentralen, aber eng vernetzten Ökosystemen.&rdquo; Diese Richtung schlagen ARD und ZDF jetzt ein.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>to be open</title>
+      <link>https://maik.io/notes/2024-03-26-to-be-open/</link>
+      <pubDate>Tue, 26 Mar 2024 21:58:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-03-26-to-be-open/</guid>
+      <description>&lt;p&gt;Meta hat sich mit Threads für das Fediverse &lt;a href=&#34;https://engineering.fb.com/2024/03/21/networking-traffic/threads-has-entered-the-fediverse/&#34; title=&#34;Threads has entered the fediverse&#34; target=&#34;_blank&#34; &gt;geöffnet&lt;/a&gt;, und seit der Ankündigung streiten sich die Geister darüber, ob Betreiber von Instanzen die Instanzen von Meta blockieren sollten. Obwohl ich dazu keine sinnvollen Gedanken beitragen kann, finde ich, dass Adam Newsbold zwei überzeugende Punkte für das Nicht-Blockieren der Instanzen gemacht hat.&lt;/p&gt;
+&lt;p&gt;Adam Newbold schreibt in »&lt;a href=&#34;https://notes.neatnik.net/&#34; title=&#34;Neatnik Notes · A Fediverse, if you can keep it&#34; target=&#34;_blank&#34; &gt;A Fediverse, if you can keep it&lt;/a&gt;« für notes.neatnik.net&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Meta hat sich mit Threads für das Fediverse <a href="https://engineering.fb.com/2024/03/21/networking-traffic/threads-has-entered-the-fediverse/" title="Threads has entered the fediverse" target="_blank" >geöffnet</a>, und seit der Ankündigung streiten sich die Geister darüber, ob Betreiber von Instanzen die Instanzen von Meta blockieren sollten. Obwohl ich dazu keine sinnvollen Gedanken beitragen kann, finde ich, dass Adam Newsbold zwei überzeugende Punkte für das Nicht-Blockieren der Instanzen gemacht hat.</p>
+<p>Adam Newbold schreibt in »<a href="https://notes.neatnik.net/" title="Neatnik Notes · A Fediverse, if you can keep it" target="_blank" >A Fediverse, if you can keep it</a>« für notes.neatnik.net</p>
+<blockquote>
+<p>The Fediverse wants to be open.
+The Fediverse is inhabited by people, not companies.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>ActivityPub Server</title>
+      <link>https://maik.io/notes/2024-03-24-activitypub-server/</link>
+      <pubDate>Sun, 24 Mar 2024 19:43:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-03-24-activitypub-server/</guid>
+      <description>&lt;p&gt;&lt;a href=&#34;https://gitlab.com/edent/activitypub-single-php-file&#34; title=&#34;Terence Eden / ActivityPub-Single-PHP-File · GitLab&#34; target=&#34;_blank&#34; &gt;ActivityPub Server in a Single PHP File&lt;/a&gt; von &lt;a href=&#34;https://gitlab.com/edent/&#34; target=&#34;_blank&#34; &gt;Terence Eden&lt;/a&gt; beschreibt schon was ist. Sollte man im Auge behalten, denn es kann die Nutzung von eigenen Domains im Fediverse enorm vereinfachen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><a href="https://gitlab.com/edent/activitypub-single-php-file" title="Terence Eden / ActivityPub-Single-PHP-File · GitLab" target="_blank" >ActivityPub Server in a Single PHP File</a> von <a href="https://gitlab.com/edent/" target="_blank" >Terence Eden</a> beschreibt schon was ist. Sollte man im Auge behalten, denn es kann die Nutzung von eigenen Domains im Fediverse enorm vereinfachen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Kleinere Instanzen</title>
+      <link>https://maik.io/notes/2024-02-19-kleinere-instanzen/</link>
+      <pubDate>Mon, 19 Feb 2024 13:00:05 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-02-19-kleinere-instanzen/</guid>
+      <description>&lt;p&gt;Martin Holland schreibt in »&lt;a href=&#34;https://www.heise.de/news/Mastodon-Spamwelle-zeigt-Schwaechen-auf-und-weckt-Sorge-vor-schlimmerer-Methode-9632055.html?seite=all&#34; title=&#34;Mastodon: Spamwelle zeigt Schwächen auf und weckt Sorge vor schlimmerer Methode&#34; target=&#34;_blank&#34; &gt;Mastodon: Spamwelle zeigt Schwächen auf und weckt Sorge vor schlimmerer Methode&lt;/a&gt;« für heise.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Anders als bei früheren Spamwellen erfolgt die vor allem über kleinere Instanzen, auf denen automatisiert neue Accounts angelegt werden, die massenhaft Nachrichten absetzen und die Benachrichtigungen einiger User überfluten.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Martin Holland schreibt in »<a href="https://www.heise.de/news/Mastodon-Spamwelle-zeigt-Schwaechen-auf-und-weckt-Sorge-vor-schlimmerer-Methode-9632055.html?seite=all" title="Mastodon: Spamwelle zeigt Schwächen auf und weckt Sorge vor schlimmerer Methode" target="_blank" >Mastodon: Spamwelle zeigt Schwächen auf und weckt Sorge vor schlimmerer Methode</a>« für heise.de</p>
+<blockquote>
+<p>Anders als bei früheren Spamwellen erfolgt die vor allem über kleinere Instanzen, auf denen automatisiert neue Accounts angelegt werden, die massenhaft Nachrichten absetzen und die Benachrichtigungen einiger User überfluten.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>tagesschau@ard.social</title>
+      <link>https://maik.io/notes/2023-05-09-tagesschau-at-ard.social/</link>
+      <pubDate>Tue, 09 May 2023 13:17:54 +0200</pubDate>
+      <guid>https://maik.io/notes/2023-05-09-tagesschau-at-ard.social/</guid>
+      <description>&lt;p&gt;Frida Kammerer schreibt »&lt;a href=&#34;https://www.tagesschau.de/multimedia/mastodon-tagesschau-100.html&#34; title=&#34;Experiment mit dezentraler Plattform: tagesschau startet auf Mastodon&#34; target=&#34;_blank&#34; &gt;Experiment mit dezentraler Plattform: tagesschau startet auf Mastodon&lt;/a&gt;« für &lt;a href=&#34;https://www.tagesschau.de/&#34; target=&#34;_blank&#34; &gt;tagesschau.de&lt;/a&gt;&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Die Social-Media-Redaktion der tagesschau geht mit dem Launch auf den Mikroblogging-Dienst Mastodon (&lt;a href=&#34;mailto:tagesschau@ard.social&#34; &gt;tagesschau@ard.social&lt;/a&gt;) erste Schritte in eine Digitalwelt jenseits kommerzieller Plattformen.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Für mich gehört die Tagesschau zu den seriöseren Medienhäusern und daher halte ich es für richtig und wichtig, unabhängig in Recherche und Plattform agieren zu können.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Frida Kammerer schreibt »<a href="https://www.tagesschau.de/multimedia/mastodon-tagesschau-100.html" title="Experiment mit dezentraler Plattform: tagesschau startet auf Mastodon" target="_blank" >Experiment mit dezentraler Plattform: tagesschau startet auf Mastodon</a>« für <a href="https://www.tagesschau.de/" target="_blank" >tagesschau.de</a></p>
+<blockquote>
+<p>Die Social-Media-Redaktion der tagesschau geht mit dem Launch auf den Mikroblogging-Dienst Mastodon (<a href="mailto:tagesschau@ard.social" >tagesschau@ard.social</a>) erste Schritte in eine Digitalwelt jenseits kommerzieller Plattformen.</p>
+</blockquote>
+<p>Für mich gehört die Tagesschau zu den seriöseren Medienhäusern und daher halte ich es für richtig und wichtig, unabhängig in Recherche und Plattform agieren zu können.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

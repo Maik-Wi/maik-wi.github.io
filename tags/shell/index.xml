@@ -1,0 +1,252 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>shell on maik.io</title>
+    <link>https://maik.io/tags/shell/</link>
+    <description>Recent content in shell on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Sat, 25 Jan 2025 11:35:02 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/shell/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>tldr pages</title>
+      <link>https://maik.io/notes/2025-01-25-tldr-pages/</link>
+      <pubDate>Sat, 25 Jan 2025 11:35:02 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-01-25-tldr-pages/</guid>
+      <description>&lt;p&gt;Für komplexe Kommandozeilentools sind klassische &lt;code&gt;man&lt;/code&gt;-Pages oft unverzichtbar, können aber unübersichtlich wirken, wenn es nur um eine schnelle Antwort geht. Hier setzt »&lt;a href=&#34;https://tldr.sh&#34; title=&#34;Simplified and community-driven man pages.&#34; target=&#34;_blank&#34; &gt;tldr pages&lt;/a&gt;« an: eine moderne Alternative, die die wichtigsten Befehle kompakt und verständlich darstellt. Die Inhalte werden von einer engagierten Community gepflegt und sind &lt;a href=&#34;https://github.com/tldr-pages/tldr&#34; target=&#34;_blank&#34; &gt;vollständig Open Source&lt;/a&gt;. Mit Optionen wie der &lt;a href=&#34;https://tldr.inbrowser.app/&#34; title=&#34;tldr InBrowser.App&#34; target=&#34;_blank&#34; &gt;Browser-App&lt;/a&gt; ist der Zugriff jederzeit einfach, schnell und offline möglich – ideal wenn man Browser und Terminal nebeneinander geöffnet haben möchte.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Für komplexe Kommandozeilentools sind klassische <code>man</code>-Pages oft unverzichtbar, können aber unübersichtlich wirken, wenn es nur um eine schnelle Antwort geht. Hier setzt »<a href="https://tldr.sh" title="Simplified and community-driven man pages." target="_blank" >tldr pages</a>« an: eine moderne Alternative, die die wichtigsten Befehle kompakt und verständlich darstellt. Die Inhalte werden von einer engagierten Community gepflegt und sind <a href="https://github.com/tldr-pages/tldr" target="_blank" >vollständig Open Source</a>. Mit Optionen wie der <a href="https://tldr.inbrowser.app/" title="tldr InBrowser.App" target="_blank" >Browser-App</a> ist der Zugriff jederzeit einfach, schnell und offline möglich – ideal wenn man Browser und Terminal nebeneinander geöffnet haben möchte.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>oh my Posh</title>
+      <link>https://maik.io/notes/2024-07-10-oh-my-posh/</link>
+      <pubDate>Wed, 10 Jul 2024 17:42:33 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-07-10-oh-my-posh/</guid>
+      <description>&lt;p&gt;Wer mit &lt;code&gt;starship&lt;/code&gt;&lt;sup id=&#34;fnref:1&#34;&gt;&lt;a href=&#34;#fn:1&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;1&lt;/a&gt;&lt;/sup&gt; oder &lt;code&gt;oh my zsh&lt;/code&gt;&lt;sup id=&#34;fnref:2&#34;&gt;&lt;a href=&#34;#fn:2&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;2&lt;/a&gt;&lt;/sup&gt; nichts anfangen kann, findet vielleicht mit &lt;code&gt;oh my Posh&lt;/code&gt;&lt;sup id=&#34;fnref:3&#34;&gt;&lt;a href=&#34;#fn:3&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;3&lt;/a&gt;&lt;/sup&gt; eine bessere Alternative.&lt;/p&gt;
+&lt;p&gt;Es gibt mehrere vordefinierte Themes, mit denen der Prompt in wenigen Sekunden angepasst werden kann. Das Programm ist kompatibel mit &lt;code&gt;BASH&lt;/code&gt;, &lt;code&gt;PowerShell&lt;/code&gt;, &lt;code&gt;CMD&lt;/code&gt;, &lt;code&gt;Fish&lt;/code&gt;, &lt;code&gt;Zsh&lt;/code&gt; und &lt;code&gt;nushell&lt;/code&gt;. Es ist in &lt;code&gt;Go&lt;/code&gt; geschrieben und kann auf GNU/Linux, macOS, Windows und Termux (Android) installiert werden.&lt;/p&gt;
+&lt;p&gt;Natürlich &lt;a href=&#34;https://github.com/jandedobbeleer/oh-my-posh&#34; target=&#34;_blank&#34; &gt;ist auch diese engine open source&lt;/a&gt;.&lt;/p&gt;
+&lt;div class=&#34;footnotes&#34; role=&#34;doc-endnotes&#34;&gt;
+&lt;hr&gt;
+&lt;ol&gt;
+&lt;li id=&#34;fn:1&#34;&gt;
+&lt;p&gt;&lt;a href=&#34;https://starship.rs/&#34; target=&#34;_blank&#34; &gt;https://starship.rs/&lt;/a&gt;&amp;#160;&lt;a href=&#34;#fnref:1&#34; class=&#34;footnote-backref&#34; role=&#34;doc-backlink&#34;&gt;&amp;#x21a9;&amp;#xfe0e;&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li id=&#34;fn:2&#34;&gt;
+&lt;p&gt;&lt;a href=&#34;https://ohmyz.sh&#34; target=&#34;_blank&#34; &gt;https://ohmyz.sh&lt;/a&gt;&amp;#160;&lt;a href=&#34;#fnref:2&#34; class=&#34;footnote-backref&#34; role=&#34;doc-backlink&#34;&gt;&amp;#x21a9;&amp;#xfe0e;&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li id=&#34;fn:3&#34;&gt;
+&lt;p&gt;&lt;a href=&#34;https://ohmyposh.dev/&#34; target=&#34;_blank&#34; &gt;https://ohmyposh.dev/&lt;/a&gt;&amp;#160;&lt;a href=&#34;#fnref:3&#34; class=&#34;footnote-backref&#34; role=&#34;doc-backlink&#34;&gt;&amp;#x21a9;&amp;#xfe0e;&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ol&gt;
+&lt;/div&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Wer mit <code>starship</code><sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup> oder <code>oh my zsh</code><sup id="fnref:2"><a href="#fn:2" class="footnote-ref" role="doc-noteref">2</a></sup> nichts anfangen kann, findet vielleicht mit <code>oh my Posh</code><sup id="fnref:3"><a href="#fn:3" class="footnote-ref" role="doc-noteref">3</a></sup> eine bessere Alternative.</p>
+<p>Es gibt mehrere vordefinierte Themes, mit denen der Prompt in wenigen Sekunden angepasst werden kann. Das Programm ist kompatibel mit <code>BASH</code>, <code>PowerShell</code>, <code>CMD</code>, <code>Fish</code>, <code>Zsh</code> und <code>nushell</code>. Es ist in <code>Go</code> geschrieben und kann auf GNU/Linux, macOS, Windows und Termux (Android) installiert werden.</p>
+<p>Natürlich <a href="https://github.com/jandedobbeleer/oh-my-posh" target="_blank" >ist auch diese engine open source</a>.</p>
+<div class="footnotes" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn:1">
+<p><a href="https://starship.rs/" target="_blank" >https://starship.rs/</a>&#160;<a href="#fnref:1" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+<li id="fn:2">
+<p><a href="https://ohmyz.sh" target="_blank" >https://ohmyz.sh</a>&#160;<a href="#fnref:2" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+<li id="fn:3">
+<p><a href="https://ohmyposh.dev/" target="_blank" >https://ohmyposh.dev/</a>&#160;<a href="#fnref:3" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+</ol>
+</div>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Schöne Fensteranimationen</title>
+      <link>https://maik.io/notes/2024-07-04-schoene-fensteranimationen/</link>
+      <pubDate>Thu, 04 Jul 2024 19:51:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-07-04-schoene-fensteranimationen/</guid>
+      <description>&lt;p&gt;Linux-Nutzer sollten einen Blick auf »&lt;a href=&#34;https://github.com/Schneegans/Burn-My-Windows&#34; title=&#34;Schneegans/Burn-My-Windows: 🔥 Disintegrate your windows with style.&#34; target=&#34;_blank&#34; &gt;Burn-My-Windows&lt;/a&gt;« von Simon Schneegans werfen. Diese Erweiterung bietet schöne Fensteranimationen. Darüber hinaus ist ein Besuch der Repositories von Simon generell empfehlenswert.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Linux-Nutzer sollten einen Blick auf »<a href="https://github.com/Schneegans/Burn-My-Windows" title="Schneegans/Burn-My-Windows: 🔥 Disintegrate your windows with style." target="_blank" >Burn-My-Windows</a>« von Simon Schneegans werfen. Diese Erweiterung bietet schöne Fensteranimationen. Darüber hinaus ist ein Besuch der Repositories von Simon generell empfehlenswert.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Root Loops</title>
+      <link>https://maik.io/notes/2024-06-17-root-loops/</link>
+      <pubDate>Mon, 17 Jun 2024 19:35:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-06-17-root-loops/</guid>
+      <description>&lt;p&gt;Es ist Zeit, den politischen Diskussionen eine Pause zu geben und sich den Technologiebegeisterten zuzuwenden. »&lt;a href=&#34;https://rootloops.sh/&#34; title=&#34;Root Loops&#34; target=&#34;_blank&#34; &gt;Root Loops&lt;/a&gt;« ist ein Farbschema für das Terminal, das an eine Schüssel Froot Loops® erinnert. Natürlich &lt;a href=&#34;https://github.com/hamvocke/root-loops&#34; target=&#34;_blank&#34; &gt;Open Source&lt;/a&gt;.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Es ist Zeit, den politischen Diskussionen eine Pause zu geben und sich den Technologiebegeisterten zuzuwenden. »<a href="https://rootloops.sh/" title="Root Loops" target="_blank" >Root Loops</a>« ist ein Farbschema für das Terminal, das an eine Schüssel Froot Loops® erinnert. Natürlich <a href="https://github.com/hamvocke/root-loops" target="_blank" >Open Source</a>.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>wget</title>
+      <link>https://maik.io/notes/2021-04-22-wget/</link>
+      <pubDate>Thu, 22 Apr 2021 19:04:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2021-04-22-wget/</guid>
+      <description>&lt;p&gt;Wie legt man beim Terminalbefehl &lt;code&gt;wget&lt;/code&gt; den Dateinamen fest?&lt;br&gt;
+Einfach ein &lt;code&gt;-O dateiname.txt&lt;/code&gt; an den Befehl hängen.&lt;/p&gt;
+&lt;p&gt;Beispiel:&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-sh&#34; data-lang=&#34;sh&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;wget http://example.com/file.txt -O dateinamen.txt
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;small&gt;Thank you &lt;a href=&#34;https://stackoverflow.com/questions/16678487/wget-command-to-download-a-file-and-save-as-a-different-filename&#34; target=&#34;_blank&#34; &gt;Mechanical snail&lt;/a&gt;&lt;/small&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Wie legt man beim Terminalbefehl <code>wget</code> den Dateinamen fest?<br>
+Einfach ein <code>-O dateiname.txt</code> an den Befehl hängen.</p>
+<p>Beispiel:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-sh" data-lang="sh"><span class="line"><span class="cl">wget http://example.com/file.txt -O dateinamen.txt
+</span></span></code></pre></div><small>Thank you <a href="https://stackoverflow.com/questions/16678487/wget-command-to-download-a-file-and-save-as-a-different-filename" target="_blank" >Mechanical snail</a></small>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>youtube-dl auf iOS</title>
+      <link>https://maik.io/notes/2020-12-05-youtube-dl-auf-ios/</link>
+      <pubDate>Fri, 04 Dec 2020 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2020-12-05-youtube-dl-auf-ios/</guid>
+      <description>&lt;p&gt;Greg beschreibt in &lt;a href=&#34;https://nonprofitworkflows.wordpress.com/2020/11/25/using-youtube-dl-on-ipad/&#34; target=&#34;_blank&#34; &gt;seinem Blog&lt;/a&gt; wie man &lt;code&gt;youtube-dl&lt;/code&gt; und &lt;code&gt;ffmpeg&lt;/code&gt; auf seinem iPad installieren kann.&lt;/p&gt;
+&lt;p&gt;Grundlage dafür ist die App &lt;a href=&#34;https://holzschu.github.io/a-Shell_iOS/&#34; target=&#34;_blank&#34; &gt;a-Shell&lt;/a&gt;. Sie emuliert ein umfangreiches Terminal und ermöglicht das ausführen diverser Kommandozeilenprogramme.In der App können wir mittels &lt;code&gt;pip&lt;/code&gt; die Bibliothek &lt;code&gt;youtube-dl&lt;/code&gt; runterladen.Die Programmbibliothek &lt;code&gt;ffmpeg&lt;/code&gt;￼ &lt;a href=&#34;https://github.com/holzschu/a-Shell-commands/releases/download/0.1/ffmpeg.wasm&#34; target=&#34;_blank&#34; &gt;laden wir von GitHub&lt;/a&gt; runter und legen sie im Pfad &lt;code&gt;/a-Shell/bin/&lt;/code&gt; ab.&lt;/p&gt;
+&lt;p&gt;Im Grunde sind wir nun fertig und können &lt;code&gt;youtube-dl&lt;/code&gt; wir am Desktop verwenden.&lt;/p&gt;
+&lt;p&gt;Federico Viticci &lt;a href=&#34;https://www.macstories.net/linked/downloading-youtube-videos-on-ipad-with-youtube-dl-and-a-shell/&#34; target=&#34;_blank&#34; &gt;umschrieb&lt;/a&gt; noch wie man das ganze mit Workflow koppeln kann.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Greg beschreibt in <a href="https://nonprofitworkflows.wordpress.com/2020/11/25/using-youtube-dl-on-ipad/" target="_blank" >seinem Blog</a> wie man <code>youtube-dl</code> und <code>ffmpeg</code> auf seinem iPad installieren kann.</p>
+<p>Grundlage dafür ist die App <a href="https://holzschu.github.io/a-Shell_iOS/" target="_blank" >a-Shell</a>. Sie emuliert ein umfangreiches Terminal und ermöglicht das ausführen diverser Kommandozeilenprogramme.In der App können wir mittels <code>pip</code> die Bibliothek <code>youtube-dl</code> runterladen.Die Programmbibliothek <code>ffmpeg</code>￼ <a href="https://github.com/holzschu/a-Shell-commands/releases/download/0.1/ffmpeg.wasm" target="_blank" >laden wir von GitHub</a> runter und legen sie im Pfad <code>/a-Shell/bin/</code> ab.</p>
+<p>Im Grunde sind wir nun fertig und können <code>youtube-dl</code> wir am Desktop verwenden.</p>
+<p>Federico Viticci <a href="https://www.macstories.net/linked/downloading-youtube-videos-on-ipad-with-youtube-dl-and-a-shell/" target="_blank" >umschrieb</a> noch wie man das ganze mit Workflow koppeln kann.</p>
+<p>Welche Plattformen und Formate <code>youtube-dl</code> unterstützt kann man auf der <a href="https://github.com/ytdl-org/youtube-dl" target="_blank" >GitHub-Seite</a> nachlesen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Terminal Matrix</title>
+      <link>https://maik.io/notes/2018-12-22-terminal-matrix/</link>
+      <pubDate>Sat, 22 Dec 2018 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-12-22-terminal-matrix/</guid>
+      <description>&lt;p&gt;Wer bei seinen &lt;em&gt;Noob&lt;/em&gt;-Freunden mal Eindruck als Hacking im Matrix-Stil erzeugen will, gibt einfach folgenden Befehl ins Terminal ein:&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;nb&#34;&gt;echo&lt;/span&gt; -e &lt;span class=&#34;s2&#34;&gt;&amp;#34;e[1;40m&amp;#34;&lt;/span&gt; &lt;span class=&#34;p&#34;&gt;;&lt;/span&gt; clear &lt;span class=&#34;p&#34;&gt;;&lt;/span&gt; &lt;span class=&#34;k&#34;&gt;while&lt;/span&gt; :&lt;span class=&#34;p&#34;&gt;;&lt;/span&gt; &lt;span class=&#34;k&#34;&gt;do&lt;/span&gt; &lt;span class=&#34;nb&#34;&gt;echo&lt;/span&gt; &lt;span class=&#34;nv&#34;&gt;$LINES&lt;/span&gt; &lt;span class=&#34;nv&#34;&gt;$COLUMNS&lt;/span&gt; &lt;span class=&#34;k&#34;&gt;$((&lt;/span&gt; &lt;span class=&#34;nv&#34;&gt;$RANDOM&lt;/span&gt; &lt;span class=&#34;o&#34;&gt;%&lt;/span&gt; &lt;span class=&#34;nv&#34;&gt;$COLUMNS&lt;/span&gt;&lt;span class=&#34;k&#34;&gt;))&lt;/span&gt; &lt;span class=&#34;k&#34;&gt;$((&lt;/span&gt; &lt;span class=&#34;nv&#34;&gt;$RANDOM&lt;/span&gt; &lt;span class=&#34;o&#34;&gt;%&lt;/span&gt; &lt;span class=&#34;m&#34;&gt;72&lt;/span&gt; &lt;span class=&#34;k&#34;&gt;))&lt;/span&gt; &lt;span class=&#34;p&#34;&gt;;&lt;/span&gt;sleep 0.05&lt;span class=&#34;p&#34;&gt;;&lt;/span&gt; &lt;span class=&#34;k&#34;&gt;done&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;|&lt;/span&gt;gawk &lt;span class=&#34;s1&#34;&gt;&amp;#39;{ letters=&amp;#34;abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789@#$%^&amp;amp;*()&amp;#34;; c=$4; letter=substr(letters,c,1);a[$3]=0;for (x in a) {o=a[x];a[x]=a[x]+1; printf &amp;#34;33[%s;%sH33[2;32m%s&amp;#34;,o,x,letter; printf &amp;#34;33[%s;%sH33[1;37m%s33[0;0H&amp;#34;,a[x],x,letter;if (a[x] &amp;gt;= $1) { a[x]=0; } }}&amp;#39;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;&lt;a href=&#34;http://www.climagic.org/coolstuff/matrix-effect.html&#34; target=&#34;_blank&#34; &gt;source by climagic.org&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Wer bei seinen <em>Noob</em>-Freunden mal Eindruck als Hacking im Matrix-Stil erzeugen will, gibt einfach folgenden Befehl ins Terminal ein:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl"><span class="nb">echo</span> -e <span class="s2">&#34;e[1;40m&#34;</span> <span class="p">;</span> clear <span class="p">;</span> <span class="k">while</span> :<span class="p">;</span> <span class="k">do</span> <span class="nb">echo</span> <span class="nv">$LINES</span> <span class="nv">$COLUMNS</span> <span class="k">$((</span> <span class="nv">$RANDOM</span> <span class="o">%</span> <span class="nv">$COLUMNS</span><span class="k">))</span> <span class="k">$((</span> <span class="nv">$RANDOM</span> <span class="o">%</span> <span class="m">72</span> <span class="k">))</span> <span class="p">;</span>sleep 0.05<span class="p">;</span> <span class="k">done</span><span class="p">|</span>gawk <span class="s1">&#39;{ letters=&#34;abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789@#$%^&amp;*()&#34;; c=$4; letter=substr(letters,c,1);a[$3]=0;for (x in a) {o=a[x];a[x]=a[x]+1; printf &#34;33[%s;%sH33[2;32m%s&#34;,o,x,letter; printf &#34;33[%s;%sH33[1;37m%s33[0;0H&#34;,a[x],x,letter;if (a[x] &gt;= $1) { a[x]=0; } }}&#39;</span>
+</span></span></code></pre></div><p><a href="http://www.climagic.org/coolstuff/matrix-effect.html" target="_blank" >source by climagic.org</a></p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Dropbox auf Uberspace deinstallieren</title>
+      <link>https://maik.io/notes/2018-10-25-dropbox-auf-uberspace-deinstallieren/</link>
+      <pubDate>Thu, 25 Oct 2018 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-10-25-dropbox-auf-uberspace-deinstallieren/</guid>
+      <description>&lt;p&gt;Nachdem Dropbox auf dem Uberspace &lt;a href=&#34;https://www.golem.de/news/cloud-dropbox-faehrt-linux-support-zurueck-1808-136009.html&#34; target=&#34;_blank&#34; &gt;nicht mehr läuft&lt;/a&gt; und ich meinen &lt;a href=&#34;__GHOST_URL__/blog/mobiles-blogging-mit-kirby-coda-und-kurzbefehle-fuer-ios&#34; &gt;Blogging-Workflow geändert&lt;/a&gt; habe, will ich Dropbox löschen und alle &lt;code&gt;.dropbox.attr&lt;/code&gt;-Dateien löschen. Das sind Metadateien, die Dropbox in jedem Ordner anlegt.&lt;/p&gt;
+&lt;p&gt;Als Erstes löschen wir Dropbox. Dazu loggen wir uns per &lt;code&gt;SSH&lt;/code&gt; auf dem Uberspace ein.&lt;/p&gt;
+&lt;p&gt;Dann wechseln wir ins &lt;code&gt;Home&lt;/code&gt;-Verzeichnis.&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-shell&#34; data-lang=&#34;shell&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;nb&#34;&gt;cd&lt;/span&gt; ~
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Mit folgendem Befehl löschen wir die Dateien, die nach der Installation angelegt wurden.&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-shell&#34; data-lang=&#34;shell&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;rm -rv Dropbox .dropbox .dropbox-dist
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;rm ~/service/dropboxd
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;svc -dx . log
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;rm -rf ~/etc/run-dropboxd
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Mein Blog lag in der Dropbox, das heißt, ich muss in den öffentlichen Bereich wechseln und auch hier unnötige Dateien löschen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Nachdem Dropbox auf dem Uberspace <a href="https://www.golem.de/news/cloud-dropbox-faehrt-linux-support-zurueck-1808-136009.html" target="_blank" >nicht mehr läuft</a> und ich meinen <a href="__GHOST_URL__/blog/mobiles-blogging-mit-kirby-coda-und-kurzbefehle-fuer-ios" >Blogging-Workflow geändert</a> habe, will ich Dropbox löschen und alle <code>.dropbox.attr</code>-Dateien löschen. Das sind Metadateien, die Dropbox in jedem Ordner anlegt.</p>
+<p>Als Erstes löschen wir Dropbox. Dazu loggen wir uns per <code>SSH</code> auf dem Uberspace ein.</p>
+<p>Dann wechseln wir ins <code>Home</code>-Verzeichnis.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-shell" data-lang="shell"><span class="line"><span class="cl"><span class="nb">cd</span> ~
+</span></span></code></pre></div><p>Mit folgendem Befehl löschen wir die Dateien, die nach der Installation angelegt wurden.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-shell" data-lang="shell"><span class="line"><span class="cl">rm -rv Dropbox .dropbox .dropbox-dist
+</span></span><span class="line"><span class="cl">rm ~/service/dropboxd
+</span></span><span class="line"><span class="cl">svc -dx . log
+</span></span><span class="line"><span class="cl">rm -rf ~/etc/run-dropboxd
+</span></span></code></pre></div><p>Mein Blog lag in der Dropbox, das heißt, ich muss in den öffentlichen Bereich wechseln und auch hier unnötige Dateien löschen.</p>
+<p>In den meisten Fällen ist das mit folgendem Befehl geschehen.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-shell" data-lang="shell"><span class="line"><span class="cl"><span class="nb">cd</span> ~/html
+</span></span></code></pre></div><p>Nun suchen wir nach den <code>.dropbox.attr</code>-Dateien und löschen sie im selben Zug.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-shell" data-lang="shell"><span class="line"><span class="cl">find . -name <span class="s2">&#34;.dropbox.attr&#34;</span> -exec rm -rf <span class="o">{}</span> <span class="se">\;</span>
+</span></span></code></pre></div><p>Das war es auch schon.</p>
+<p>Quelle:</p>
+<ul>
+<li><a href="https://wiki.uberspace.de/system:daemontools" target="_blank" >Uberspace Wiki</a></li>
+<li><a href="https://www.cyberciti.biz/faq/linux-unix-how-to-find-and-remove-files/" target="_blank" >nixCraft</a></li>
+</ul>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Symbolische Links erstellen</title>
+      <link>https://maik.io/notes/2018-09-07-symbolische-links-erstellen/</link>
+      <pubDate>Fri, 07 Sep 2018 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-09-07-symbolische-links-erstellen/</guid>
+      <description>&lt;p&gt;Symbolische Links (Symbolic Links) sind Verlinkungen von Ordnern innerhalb eines Betriebssystems. Im Gegensatz zu Alias unter macOS oder Verknüpfungen unter Windows kann man auf Verknüpfungen verlinken. Für andere Anwendungen sieht diese Verknüpfung wie ein Ordner aus.&lt;/p&gt;
+&lt;p&gt;Mir ist das Thema nicht neu, aber so selten, wie ich diese Funktion brauche, vergesse ich immer wieder den Befehl dazu. Also schreibe ich mir das jetzt auf, damit ich nicht immer googeln muss.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Symbolische Links (Symbolic Links) sind Verlinkungen von Ordnern innerhalb eines Betriebssystems. Im Gegensatz zu Alias unter macOS oder Verknüpfungen unter Windows kann man auf Verknüpfungen verlinken. Für andere Anwendungen sieht diese Verknüpfung wie ein Ordner aus.</p>
+<p>Mir ist das Thema nicht neu, aber so selten, wie ich diese Funktion brauche, vergesse ich immer wieder den Befehl dazu. Also schreibe ich mir das jetzt auf, damit ich nicht immer googeln muss.</p>
+<p>Wichtig ist, dass der Quell- und der Zielpfad richtig angegeben wird.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">ln -s Pfad/zur/Quelle Pfad/zum/Ziel
+</span></span></code></pre></div><p>Löschen kann man das gewohnt mit dem <code>rm</code>-Befehl:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">rm -rf Pfad/zum/Ziel
+</span></span></code></pre></div>]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Day One automatisch befüllen ohne Mac, dank Uberspace</title>
+      <link>https://maik.io/notes/2013-05-26-day-one-automatisch-befullen-ohne-mac-dank-uberspace/</link>
+      <pubDate>Sun, 26 May 2013 20:53:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2013-05-26-day-one-automatisch-befullen-ohne-mac-dank-uberspace/</guid>
+      <description>&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;http://file.maik.io/2013/2013-bild.jpg&#34; alt=&#34;&#34;  /&gt;
+&lt;/p&gt;
+&lt;p&gt;Tagebuch schreiben klingt für euch altmodisch? Dann schaut euch mal die App Day One an, mit der kann man unterwegs auf dem iPhone, iPad oder auf einem heimischen Mac jeden Tag ein paar kurze Tageshighlights notieren.&lt;/p&gt;
+&lt;p&gt;Für Schreibfaule gibt es auch die Script-Erweiterung &lt;a href=&#34;http://brettterpstra.com/projects/slogger/&#34; target=&#34;_blank&#34; &gt;Slogger&lt;/a&gt;, welches eure Aktivitäten auf Twitter, App.net, Foursquare &amp;amp; Co. sammelt und in Day One notiert.&lt;/p&gt;
+&lt;p&gt;Dank dieser Weise erhält man ein Archiv seiner Netzaktivitäten, das man zu einem späteren Zeitpunkt durchsuchen kann oder einfach nur stöbern, was man vor geraumer Zeit so getrieben hat.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><img loading="lazy" src="http://file.maik.io/2013/2013-bild.jpg" alt=""  />
+</p>
+<p>Tagebuch schreiben klingt für euch altmodisch? Dann schaut euch mal die App Day One an, mit der kann man unterwegs auf dem iPhone, iPad oder auf einem heimischen Mac jeden Tag ein paar kurze Tageshighlights notieren.</p>
+<p>Für Schreibfaule gibt es auch die Script-Erweiterung <a href="http://brettterpstra.com/projects/slogger/" target="_blank" >Slogger</a>, welches eure Aktivitäten auf Twitter, App.net, Foursquare &amp; Co. sammelt und in Day One notiert.</p>
+<p>Dank dieser Weise erhält man ein Archiv seiner Netzaktivitäten, das man zu einem späteren Zeitpunkt durchsuchen kann oder einfach nur stöbern, was man vor geraumer Zeit so getrieben hat.</p>
+<p>Um das Ganze zu automatisieren, haben die meisten das Script im Hintergrund auf ihrem Mac laufen.
+Für mich ist dies unpraktikabel, weil ich mehrere Macs habe und nicht jeden Tag einer läuft.
+Da Slogger in <a href="http://www.ruby-lang.org/de/" target="_blank" >Ruby</a> geschrieben ist und eigentlich nichts anderes macht, als den Feed sozialer Netzwerke abzuschnorcheln, kann es auch prima auf anderen Unix-Systemen laufen.</p>
+<p>Ich habe mir also mal die Mühe gemacht und habe Slogger auf meinem Uberspace-Webserver zum Laufen gebracht und lasse es nun einmal täglich automatisch durchlaufen.</p>
+<p>Wie ich das gemacht habe, möchte ich euch nun beschreiben, damit Interessierte dies nachbauen können.</p>
+<h2 id="voraussetzung">Voraussetzung</h2>
+<ul>
+<li>Day One App (auf <a href="https://itunes.apple.com/de/app/day-one-journal-diary/id421706526?mt=8" target="_blank" >iPad</a>, <a href="https://itunes.apple.com/de/app/day-one-journal-diary/id421706526?mt=8" target="_blank" >iPhone</a> oder <a href="https://itunes.apple.com/de/app/day-one/id422304217?mt=12" target="_blank" >Mac</a>*)</li>
+<li>Dropbox-Account (kostenfreien <a href="http://db.tt/8vjSrmu" target="_blank" >Account anlegen</a>)</li>
+<li><a href="https://github.com/ttscoff/Slogger" target="_blank" >Slogger</a> Script</li>
+<li>Uberspace-Account</li>
+<li>etwas Geduld</li>
+</ul>
+<h2 id="vorgehensweise">Vorgehensweise</h2>
+<ol>
+<li>Dropbox installieren</li>
+<li>Selektive Synchronisation einrichten</li>
+<li>Ruby 1.9 aktivieren und Gems installieren</li>
+<li>Slogger einrichten</li>
+</ol>
+<p>Bevor ihr loslegen könnt, müsst ihr Day One schon einmal gestartet haben und unter Einstellungen eure Dropbox als Sync-Methode hinterlegen.</p>
+<p><img loading="lazy" src="http://file.maik.io/2013/2013-day-one-automatisch-befuellen-ohne-mac-dank-uberspace-slogger-ruby-server-253x150.png" alt=""  />
+</p>
+<h3 id="dropbox-installieren">Dropbox installieren</h3>
+<p>Als Erstes loggt ihr euch über das Terminal auf eurem Uberspace-Konto ein und wechselt ins Hauptverzeichnis, das könnt ihr mit folgendem Befehl tun.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

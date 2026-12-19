@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>dark mode on maik.io</title>
+    <link>https://maik.io/en/tags/dark-mode/</link>
+    <description>Recent content in dark mode on maik.io</description>
+    <generator>maik.io</generator>
+    <language>en</language>
+    <lastBuildDate>Tue, 10 Nov 2026 18:24:35 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/en/tags/dark-mode/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Modern Miniflux Theme</title>
+      <link>https://maik.io/en/notes/2026-11-10-modern-miniflux-theme/</link>
+      <pubDate>Tue, 10 Nov 2026 18:24:35 +0200</pubDate>
+      <guid>https://maik.io/en/notes/2026-11-10-modern-miniflux-theme/</guid>
+      <description>&lt;p&gt;Since I cancelled my Feedbin subscription, I have been using Miniflux as a backend. It is lightweight, and its focus is on reading content. That is exactly what I like about it.&lt;/p&gt;
+&lt;p&gt;What bothered me was the design. The interface seemed neither modern nor focused on the content.&lt;/p&gt;
+&lt;p&gt;Fortunately, Miniflux supports custom CSS. I made extensive use of it and substantially reworked the theme.&lt;/p&gt;
+&lt;p&gt;The new theme offers the following advantages.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Since I cancelled my Feedbin subscription, I have been using Miniflux as a backend. It is lightweight, and its focus is on reading content. That is exactly what I like about it.</p>
+<p>What bothered me was the design. The interface seemed neither modern nor focused on the content.</p>
+<p>Fortunately, Miniflux supports custom CSS. I made extensive use of it and substantially reworked the theme.</p>
+<p>The new theme offers the following advantages.</p>
+<ul>
+<li>The look is based on Feedbin, in both light and dark mode.</li>
+<li>The switch happens automatically based on the system setting.</li>
+<li>The main navigation is centered as an icon bar, and labels appear only for the active menu item or on mouse hover.</li>
+<li>Articles are limited to a fixed reading width, the body text uses a serif font, and the title is centered.</li>
+<li>The article action bar floats at the bottom of the screen.</li>
+<li>The selected entry in the list is marked by a thin accent edge.</li>
+<li>Settings, tables, and forms follow consistent spacing and corner radii.</li>
+<li>Below a screen width of 600 pixels, the navigation, tables, and dialogs adapt.</li>
+<li>Favicons, tags, enclosures, and the category and reading time details in the article header are hidden.</li>
+<li>If the system requests reduced motion, the animations are disabled.</li>
+</ul>
+<p>Here are a few preview images:</p>
+<p><img loading="lazy" src="https://file.maik.io/2026/miniflux_theme_article_view_unread.png" alt=""  />
+
+<img loading="lazy" src="https://file.maik.io/2026/miniflux_theme_settings_article_with_images.png" alt=""  />
+
+<img loading="lazy" src="https://file.maik.io/2026/miniflux_theme_browser.png" alt=""  />
+</p>
+<p>The CSS code and a bit of JavaScript are in a GitHub repository, so I can apply changes quickly when needed. I welcome suggestions for improvement via GitHub. You can find the repo here: <a href="https://github.com/Maik-Wi/modern-mini-flux-theme" target="_blank" >Maik-Wi/modern-mini-flux-theme</a></p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

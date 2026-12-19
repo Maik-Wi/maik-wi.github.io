@@ -1,0 +1,354 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>programming on maik.io</title>
+    <link>https://maik.io/tags/programming/</link>
+    <description>Recent content in programming on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Wed, 18 Feb 2026 20:13:41 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/programming/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>T-förmigen Wissens</title>
+      <link>https://maik.io/notes/2026-02-18-t-foermigen-wissens/</link>
+      <pubDate>Wed, 18 Feb 2026 20:13:41 +0100</pubDate>
+      <guid>https://maik.io/notes/2026-02-18-t-foermigen-wissens/</guid>
+      <description>&lt;p&gt;Golo Roden schreibt in »&lt;a href=&#34;https://www.heise.de/blog/Warum-T-foermiges-Wissen-in-Zeiten-von-KI-wichtiger-wird-denn-je-11165151.html?seite=all&#34; title=&#34;Warum T-förmiges Wissen in Zeiten von KI wichtiger wird denn je&#34; target=&#34;_blank&#34; &gt;Warum T-förmiges Wissen in Zeiten von KI wichtiger wird denn je&lt;/a&gt;« für heise.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Das Konzept des T-förmigen Wissens stammt ursprünglich aus dem Management und beschreibt ein Kompetenzprofil, das zwei Dimensionen vereint. Der vertikale Balken des T steht für tiefe Expertise in einem spezifischen Fachgebiet. Hier geht es um echte Meisterschaft, um ein Verständnis, das über die Oberfläche hinausreicht und auch die Randfälle, die Geschichte und die Designentscheidungen eines Themenfeldes umfasst. Der horizontale Balken repräsentiert ein breites Grundlagenwissen, das über die eigene Spezialisierung hinausreicht und es ermöglicht, Verbindungen herzustellen und in verschiedenen Kontexten handlungsfähig zu sein.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Golo Roden schreibt in »<a href="https://www.heise.de/blog/Warum-T-foermiges-Wissen-in-Zeiten-von-KI-wichtiger-wird-denn-je-11165151.html?seite=all" title="Warum T-förmiges Wissen in Zeiten von KI wichtiger wird denn je" target="_blank" >Warum T-förmiges Wissen in Zeiten von KI wichtiger wird denn je</a>« für heise.de</p>
+<blockquote>
+<p>Das Konzept des T-förmigen Wissens stammt ursprünglich aus dem Management und beschreibt ein Kompetenzprofil, das zwei Dimensionen vereint. Der vertikale Balken des T steht für tiefe Expertise in einem spezifischen Fachgebiet. Hier geht es um echte Meisterschaft, um ein Verständnis, das über die Oberfläche hinausreicht und auch die Randfälle, die Geschichte und die Designentscheidungen eines Themenfeldes umfasst. Der horizontale Balken repräsentiert ein breites Grundlagenwissen, das über die eigene Spezialisierung hinausreicht und es ermöglicht, Verbindungen herzustellen und in verschiedenen Kontexten handlungsfähig zu sein.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Better Monospace</title>
+      <link>https://maik.io/notes/2026-01-20-better-monospace/</link>
+      <pubDate>Tue, 20 Jan 2026 18:07:08 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-01-20-better-monospace/</guid>
+      <description>&lt;p&gt;Vor &lt;a href=&#34;https://maik.io/notes/2009-08-12-better-helvetica/&#34; title=&#34;Better Helvetica | maik.io&#34; target=&#34;_blank&#34; &gt;langer Zeit&lt;/a&gt; hatte ich mir einmal CSS-Code notiert, der Helvetica oder ähnliche Schriftarten nutzt, sofern sie lokal auf dem jeweiligen System verfügbar sind. Kürzlich brauchte ich etwas Vergleichbares für Code, also Schriftarten mit fester Laufweite. Nach etwas Recherche bin ich auf folgenden Code gekommen.&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-css&#34; data-lang=&#34;css&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;nt&#34;&gt;font-family&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;:&lt;/span&gt; &lt;span class=&#34;nt&#34;&gt;ui-monospace&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;nt&#34;&gt;SFMono-Regular&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;s2&#34;&gt;&amp;#34;SF Mono&amp;#34;&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;,&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;             &lt;span class=&#34;nt&#34;&gt;Menlo&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;nt&#34;&gt;Monaco&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;,&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;             &lt;span class=&#34;nt&#34;&gt;Consolas&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;s2&#34;&gt;&amp;#34;Cascadia Mono&amp;#34;&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;,&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;             &lt;span class=&#34;s2&#34;&gt;&amp;#34;Liberation Mono&amp;#34;&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;s2&#34;&gt;&amp;#34;DejaVu Sans Mono&amp;#34;&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;,&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;             &lt;span class=&#34;s2&#34;&gt;&amp;#34;Courier New&amp;#34;&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;nt&#34;&gt;monospace&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Vor <a href="https://maik.io/notes/2009-08-12-better-helvetica/" title="Better Helvetica | maik.io" target="_blank" >langer Zeit</a> hatte ich mir einmal CSS-Code notiert, der Helvetica oder ähnliche Schriftarten nutzt, sofern sie lokal auf dem jeweiligen System verfügbar sind. Kürzlich brauchte ich etwas Vergleichbares für Code, also Schriftarten mit fester Laufweite. Nach etwas Recherche bin ich auf folgenden Code gekommen.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-css" data-lang="css"><span class="line"><span class="cl"><span class="nt">font-family</span><span class="o">:</span> <span class="nt">ui-monospace</span><span class="o">,</span> <span class="nt">SFMono-Regular</span><span class="o">,</span> <span class="s2">&#34;SF Mono&#34;</span><span class="o">,</span>
+</span></span><span class="line"><span class="cl">             <span class="nt">Menlo</span><span class="o">,</span> <span class="nt">Monaco</span><span class="o">,</span>
+</span></span><span class="line"><span class="cl">             <span class="nt">Consolas</span><span class="o">,</span> <span class="s2">&#34;Cascadia Mono&#34;</span><span class="o">,</span>
+</span></span><span class="line"><span class="cl">             <span class="s2">&#34;Liberation Mono&#34;</span><span class="o">,</span> <span class="s2">&#34;DejaVu Sans Mono&#34;</span><span class="o">,</span>
+</span></span><span class="line"><span class="cl">             <span class="s2">&#34;Courier New&#34;</span><span class="o">,</span> <span class="nt">monospace</span><span class="o">;</span>
+</span></span></code></pre></div>]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Event Sourcing</title>
+      <link>https://maik.io/notes/2025-01-31-event-sourcing/</link>
+      <pubDate>Fri, 31 Jan 2025 21:05:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-01-31-event-sourcing/</guid>
+      <description>&lt;p&gt;Beim Aufbau einer neuen Datenbank hat sich ein Blogartikel von Golo Roden als hilfreiche Lektüre erwiesen. Unter dem Titel »&lt;a href=&#34;https://www.heise.de/blog/Event-Sourcing-Die-bessere-Art-zu-entwickeln-10258295.html?seite=all&#34; target=&#34;_blank&#34; &gt;Event Sourcing: Die bessere Art zu entwickeln?&lt;/a&gt;« bietet der Beitrag einen Überblick über das Konzept und dessen Anwendungsmöglichkeiten.&lt;/p&gt;
+&lt;p&gt;Letztlich fiel meine Wahl aber bewusst gegen den Einsatz von Event Sourcing. Der Grund dafür liegt in der relativ geringen Komplexität des geplanten Inhaltes: Die Datenbank bleibt überschaubar, arbeitet schnell und erfordert nur selten Änderungen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Beim Aufbau einer neuen Datenbank hat sich ein Blogartikel von Golo Roden als hilfreiche Lektüre erwiesen. Unter dem Titel »<a href="https://www.heise.de/blog/Event-Sourcing-Die-bessere-Art-zu-entwickeln-10258295.html?seite=all" target="_blank" >Event Sourcing: Die bessere Art zu entwickeln?</a>« bietet der Beitrag einen Überblick über das Konzept und dessen Anwendungsmöglichkeiten.</p>
+<p>Letztlich fiel meine Wahl aber bewusst gegen den Einsatz von Event Sourcing. Der Grund dafür liegt in der relativ geringen Komplexität des geplanten Inhaltes: Die Datenbank bleibt überschaubar, arbeitet schnell und erfordert nur selten Änderungen.</p>
+<p>Generell kann ich die Artikel und <a href="https://www.youtube.com/c/thenativewebGmbH" target="_blank" >Videos</a> von Golo Roden empfehlen. Selbst die anspruchsvollsten Themen aus der Programmierung werden in einer verständlichen und klaren Weise aufbereitet – eine Qualität, die nicht selbstverständlich ist.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Mit einer Geldstrafe</title>
+      <link>https://maik.io/notes/2025-01-10-mit-einer-geldstrafe/</link>
+      <pubDate>Fri, 10 Jan 2025 19:11:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-01-10-mit-einer-geldstrafe/</guid>
+      <description>&lt;p&gt;Das ist lustig: Künstliche Intelligenz reagiert auf die Androhung einer Geldstrafe.&lt;/p&gt;
+&lt;p&gt;Sven Festag schreibt in »&lt;a href=&#34;https://www.heise.de/news/KI-als-Programmierhilfe-Effizienterer-Code-aber-mehr-Fehler-10231703.html?seite=all&#34; title=&#34;KI als Programmierhilfe: Effizienterer Code, aber mehr Fehler&#34; target=&#34;_blank&#34; &gt;KI als Programmierhilfe: Effizienterer Code, aber mehr Fehler&lt;/a&gt;« für heise.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;In einem zweiten Durchlauf wies Woolf den Chatbot an, dass der Code vollständig optimiert werden müsse. Zusätzlich nannte er im Prompt Beispiele für die Verbesserungen, etwa die Nutzung von Parallelisierung und Vektorisierung und die Wiederverwertung von Code. Woolf drohte der KI mit einer Geldstrafe, falls der Code nicht vollständig optimiert sein sollte. Das Ergebnis war ein neunmal schnellerer Code. Er wiederholte die Optimierung dreimal und stellte in den letzten beiden Iterationen eine nahezu hundertfach schnellere Codeausführung fest.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Das ist lustig: Künstliche Intelligenz reagiert auf die Androhung einer Geldstrafe.</p>
+<p>Sven Festag schreibt in »<a href="https://www.heise.de/news/KI-als-Programmierhilfe-Effizienterer-Code-aber-mehr-Fehler-10231703.html?seite=all" title="KI als Programmierhilfe: Effizienterer Code, aber mehr Fehler" target="_blank" >KI als Programmierhilfe: Effizienterer Code, aber mehr Fehler</a>« für heise.de</p>
+<blockquote>
+<p>In einem zweiten Durchlauf wies Woolf den Chatbot an, dass der Code vollständig optimiert werden müsse. Zusätzlich nannte er im Prompt Beispiele für die Verbesserungen, etwa die Nutzung von Parallelisierung und Vektorisierung und die Wiederverwertung von Code. Woolf drohte der KI mit einer Geldstrafe, falls der Code nicht vollständig optimiert sein sollte. Das Ergebnis war ein neunmal schnellerer Code. Er wiederholte die Optimierung dreimal und stellte in den letzten beiden Iterationen eine nahezu hundertfach schnellere Codeausführung fest.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Testen von Mailanwendungen</title>
+      <link>https://maik.io/notes/2025-01-04-testen-von-mailanwendungen/</link>
+      <pubDate>Sat, 04 Jan 2025 21:43:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-01-04-testen-von-mailanwendungen/</guid>
+      <description>&lt;p&gt;Durch den Einsatz von CSS ist es möglich, Nutzer eindeutig zu identifizieren. Unabhängig davon, ob die Nutzung von Cookies weiterhin reguliert oder verboten werden, zeichnet sich bereits ab, dass Nachfolgetechnologien bereitstehen, um ähnliche Funktionen zu übernehmen.&lt;/p&gt;
+&lt;p&gt;Annabelle Theobald schreibt in »&lt;a href=&#34;https://idw-online.de/de/news845262&#34; title=&#34;Digitaler Fingerabdruck: CSS eröffnet neue Möglichkeiten zum Nutzer:innen-Tracking&#34; target=&#34;_blank&#34; &gt;Digitaler Fingerabdruck: CSS eröffnet neue Möglichkeiten zum Nutzer:innen-Tracking&lt;/a&gt;« für idw-online.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Noch spannender war für ihn aber das Testen von Mailanwendungen. Denn während JavaScript von vielen Mailclients standardmäßig blockiert wird, ist der Einsatz von CSS bislang nicht begrenzt. „Wir haben 21 Mailclients untersucht, darunter sowohl Android- und iOS- als auch Desktop und Web-Clients. In neun Fällen konnten wir alle unsere Techniken erfolgreich einsetzen und so Informationen über die Nutzenden sammeln. 18 der 21 Mailclients davon waren für mindestens eine bestimmte Technik anfällig“, erklärt&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Durch den Einsatz von CSS ist es möglich, Nutzer eindeutig zu identifizieren. Unabhängig davon, ob die Nutzung von Cookies weiterhin reguliert oder verboten werden, zeichnet sich bereits ab, dass Nachfolgetechnologien bereitstehen, um ähnliche Funktionen zu übernehmen.</p>
+<p>Annabelle Theobald schreibt in »<a href="https://idw-online.de/de/news845262" title="Digitaler Fingerabdruck: CSS eröffnet neue Möglichkeiten zum Nutzer:innen-Tracking" target="_blank" >Digitaler Fingerabdruck: CSS eröffnet neue Möglichkeiten zum Nutzer:innen-Tracking</a>« für idw-online.de</p>
+<blockquote>
+<p>Noch spannender war für ihn aber das Testen von Mailanwendungen. Denn während JavaScript von vielen Mailclients standardmäßig blockiert wird, ist der Einsatz von CSS bislang nicht begrenzt. „Wir haben 21 Mailclients untersucht, darunter sowohl Android- und iOS- als auch Desktop und Web-Clients. In neun Fällen konnten wir alle unsere Techniken erfolgreich einsetzen und so Informationen über die Nutzenden sammeln. 18 der 21 Mailclients davon waren für mindestens eine bestimmte Technik anfällig“, erklärt</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>markitdown</title>
+      <link>https://maik.io/notes/2024-12-14-markitdown-index/</link>
+      <pubDate>Sun, 15 Dec 2024 14:14:10 +0000</pubDate>
+      <guid>https://maik.io/notes/2024-12-14-markitdown-index/</guid>
+      <description>&lt;p&gt;Für alle, die es verpasst haben: Die Hölle hat offiziell Minusgrade erreicht – Microsoft hat tatsächlich ein Tool unter einer freien Lizenz veröffentlicht! Und nicht nur das, es ermöglicht den Export von Inhalten aus ihrem proprietären Format in die offene Syntax Markdown. Die in Python geschriebene Software heißt »&lt;a href=&#34;https://github.com/microsoft/markitdown&#34; title=&#34;markitdown&#34; target=&#34;_blank&#34; &gt;markitdown&lt;/a&gt;« und ist im &lt;a href=&#34;https://github.com/microsoft/&#34; target=&#34;_blank&#34; &gt;GitHub-Account von Microsoft&lt;/a&gt; zu finden. Das ist schon ein historischer Moment, wenn man bedenkt, wie sehr Microsoft in den letzten Jahrzehnten auf Open Source gepfiffen hat und alles daransetzte, Nutzer in ihrem goldenen Käfig (a.k.a. Login-Effekt) einzusperren. Na ja, vielleicht haben sie ja doch ein paar gute Vorsätze fürs nächste Jahr.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Für alle, die es verpasst haben: Die Hölle hat offiziell Minusgrade erreicht – Microsoft hat tatsächlich ein Tool unter einer freien Lizenz veröffentlicht! Und nicht nur das, es ermöglicht den Export von Inhalten aus ihrem proprietären Format in die offene Syntax Markdown. Die in Python geschriebene Software heißt »<a href="https://github.com/microsoft/markitdown" title="markitdown" target="_blank" >markitdown</a>« und ist im <a href="https://github.com/microsoft/" target="_blank" >GitHub-Account von Microsoft</a> zu finden. Das ist schon ein historischer Moment, wenn man bedenkt, wie sehr Microsoft in den letzten Jahrzehnten auf Open Source gepfiffen hat und alles daransetzte, Nutzer in ihrem goldenen Käfig (a.k.a. Login-Effekt) einzusperren. Na ja, vielleicht haben sie ja doch ein paar gute Vorsätze fürs nächste Jahr.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Traditionelle Programmierkenntnisse</title>
+      <link>https://maik.io/notes/2024-11-01-traditionelle-programmierkenntnisse/</link>
+      <pubDate>Fri, 01 Nov 2024 11:14:29 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-11-01-traditionelle-programmierkenntnisse/</guid>
+      <description>&lt;p&gt;Ein spannender Artikel der &amp;ldquo;Zeit&amp;rdquo; beleuchtet die Frage, ob es angesichts des KI-Zeitalters noch sinnvoll ist, Programmieren zu lernen. Die zunehmende Automatisierung und der Einsatz von Künstlicher Intelligenz werfen die Überlegung auf, ob traditionelle Programmierkenntnisse an Bedeutung verlieren.&lt;/p&gt;
+&lt;p&gt;Eva Wolfangel schreibt in »&lt;a href=&#34;https://www.zeit.de/digital/2024-10/programmieren-kuenstliche-intelligenz-technologie/komplettansicht&#34; title=&#34;Programmieren: Programmieren lernen – kann das weg?&#34; target=&#34;_blank&#34; &gt;Programmieren: Programmieren lernen – kann das weg?&lt;/a&gt;« für zeit.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Das Sicherheitsdenken beeinflusst auch seine Perspektive auf ChatGPT und Co. Aus seiner Sicht ist es nicht ratsam, Dinge von KI erledigen zu lassen, die man nicht auch selbst kann: &amp;ldquo;Man sollte schon wissen, was man tut&amp;rdquo;, sagt er, &amp;ldquo;sonst ist es fahrlässig: erkläre mal deiner Versicherung, dass du nicht wusstest, was deine Software tut.&amp;rdquo; Schließlich sind sogenannte Supply-Chain-Attacken weit verbreitet, bei denen Angreifer an einer Stelle in eine Software oder ein System eindringen und dadurch überall dort Schaden anrichten können, wo das System eingesetzt wird oder die Software als Baustein verwendet. Von daher könne KI zwar Anfängern helfen, Dinge zu entwickeln, mit denen sie sich nicht auskennen – &amp;ldquo;aber wenn ich das seit zehn Jahren mache, sehe ich sofort die Angriffsmöglichkeiten&amp;rdquo;.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Ein spannender Artikel der &ldquo;Zeit&rdquo; beleuchtet die Frage, ob es angesichts des KI-Zeitalters noch sinnvoll ist, Programmieren zu lernen. Die zunehmende Automatisierung und der Einsatz von Künstlicher Intelligenz werfen die Überlegung auf, ob traditionelle Programmierkenntnisse an Bedeutung verlieren.</p>
+<p>Eva Wolfangel schreibt in »<a href="https://www.zeit.de/digital/2024-10/programmieren-kuenstliche-intelligenz-technologie/komplettansicht" title="Programmieren: Programmieren lernen – kann das weg?" target="_blank" >Programmieren: Programmieren lernen – kann das weg?</a>« für zeit.de</p>
+<blockquote>
+<p>Das Sicherheitsdenken beeinflusst auch seine Perspektive auf ChatGPT und Co. Aus seiner Sicht ist es nicht ratsam, Dinge von KI erledigen zu lassen, die man nicht auch selbst kann: &ldquo;Man sollte schon wissen, was man tut&rdquo;, sagt er, &ldquo;sonst ist es fahrlässig: erkläre mal deiner Versicherung, dass du nicht wusstest, was deine Software tut.&rdquo; Schließlich sind sogenannte Supply-Chain-Attacken weit verbreitet, bei denen Angreifer an einer Stelle in eine Software oder ein System eindringen und dadurch überall dort Schaden anrichten können, wo das System eingesetzt wird oder die Software als Baustein verwendet. Von daher könne KI zwar Anfängern helfen, Dinge zu entwickeln, mit denen sie sich nicht auskennen – &ldquo;aber wenn ich das seit zehn Jahren mache, sehe ich sofort die Angriffsmöglichkeiten&rdquo;.</p>
+</blockquote>
+<p>Ein toller Artikel, jedoch wird die Antwort immer &ldquo;Ja&rdquo; lauten, da Modelle immer mit Daten versorgt werden müssen.
+Unabhängig vom Fortschritt der KI bleibt das Verständnis für Programmierung ein fundamentaler Baustein im digitalen Zeitalter.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Krabby-gotchi</title>
+      <link>https://maik.io/notes/2024-09-28-krabby-gotchi/</link>
+      <pubDate>Sat, 28 Sep 2024 11:30:58 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-09-28-krabby-gotchi/</guid>
+      <description>&lt;p&gt;Durch Zufall bin ich auf das Projekt »&lt;a href=&#34;https://github.com/DrCheeseFace/Krabby-gotchi&#34; title=&#34;GitHub - DrCheeseFace/Krabby-gotchi: Krab tamagotchi&#34; target=&#34;_blank&#34; &gt;Krabby-gotchi&lt;/a&gt;« von &lt;a href=&#34;https://github.com/DrCheeseFace&#34; title=&#34;GitHub - DrCheeseFace&#34; target=&#34;_blank&#34; &gt;DrCheeseFace&lt;/a&gt; gestoßen. Dabei handelt es sich um ein unterhaltsames Commandline-Tool, das mit einer Krabbe als virtuellem Begleiter auf spielerische Weise beim Erlernen der Programmiersprache Rust unterstützen soll.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Durch Zufall bin ich auf das Projekt »<a href="https://github.com/DrCheeseFace/Krabby-gotchi" title="GitHub - DrCheeseFace/Krabby-gotchi: Krab tamagotchi" target="_blank" >Krabby-gotchi</a>« von <a href="https://github.com/DrCheeseFace" title="GitHub - DrCheeseFace" target="_blank" >DrCheeseFace</a> gestoßen. Dabei handelt es sich um ein unterhaltsames Commandline-Tool, das mit einer Krabbe als virtuellem Begleiter auf spielerische Weise beim Erlernen der Programmiersprache Rust unterstützen soll.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Regex Learn</title>
+      <link>https://maik.io/notes/2024-07-06-regex-learn/</link>
+      <pubDate>Sat, 06 Jul 2024 19:33:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-07-06-regex-learn/</guid>
+      <description>&lt;p&gt;Vor einigen Jahren habe ich einige Stunden investiert, um reguläre Ausdrücke (Regex) zu lernen. Dann habe ich sie eine Zeit lang nicht gebraucht und wieder verlernt. Inzwischen gibt es Chatbots, die einem das Schreiben der richtigen Formeln erleichtern. Wer dennoch Regex lernen will, sollte sich am besten mal »&lt;a href=&#34;https://regexlearn.com/de&#34; title=&#34;Regex Learn - Schritt für Schritt, von null bis fortgeschritten.&#34; target=&#34;_blank&#34; &gt;Regex Learn - Schritt für Schritt, von null bis fortgeschritten.&lt;/a&gt;« anschauen. Hier lernt man die Grundlagen oder frischt sein Wissen einfach noch einmal auf.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Vor einigen Jahren habe ich einige Stunden investiert, um reguläre Ausdrücke (Regex) zu lernen. Dann habe ich sie eine Zeit lang nicht gebraucht und wieder verlernt. Inzwischen gibt es Chatbots, die einem das Schreiben der richtigen Formeln erleichtern. Wer dennoch Regex lernen will, sollte sich am besten mal »<a href="https://regexlearn.com/de" title="Regex Learn - Schritt für Schritt, von null bis fortgeschritten." target="_blank" >Regex Learn - Schritt für Schritt, von null bis fortgeschritten.</a>« anschauen. Hier lernt man die Grundlagen oder frischt sein Wissen einfach noch einmal auf.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Audnexus.bundle</title>
+      <link>https://maik.io/notes/2024-05-23-audnexus/</link>
+      <pubDate>Thu, 23 May 2024 11:06:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-05-23-audnexus/</guid>
+      <description>&lt;p&gt;Als begeisterter Nutzer der Software Plex, finde ich sie ideal zur zentralen Verwaltung von Filmen, Serien und Hörbüchern auf meinem Homeserver. Allerdings stoße ich auf ein kleines Problem, nämlich dass Hörbücher nicht so gut indiziert werden&lt;sup id=&#34;fnref:1&#34;&gt;&lt;a href=&#34;#fn:1&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;1&lt;/a&gt;&lt;/sup&gt;. Aber dank des Plugins &lt;a href=&#34;https://github.com/djdembeck/Audnexus.bundle&#34; title=&#34;GitHub - djdembeck/Audnexus.bundle: An Audnexus client proof of concept for Plex, providing rich author and audiobook data. Developed in Python, offering enhanced user experiences via Plex&amp;#39;s legacy plugin agent system.&#34; target=&#34;_blank&#34; &gt;Audnexus&lt;/a&gt; kann ich dieses Problem umschiffen. Es läuft hier ungefähr ein halbes Jahr und erfüllt seine Aufgabe zur vollsten Zufriedenheit. Daher meine eindeutige Empfehlung an alle, die ihre Hörbücher auf ähnliche Weise zentralisieren möchten.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Als begeisterter Nutzer der Software Plex, finde ich sie ideal zur zentralen Verwaltung von Filmen, Serien und Hörbüchern auf meinem Homeserver. Allerdings stoße ich auf ein kleines Problem, nämlich dass Hörbücher nicht so gut indiziert werden<sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup>. Aber dank des Plugins <a href="https://github.com/djdembeck/Audnexus.bundle" title="GitHub - djdembeck/Audnexus.bundle: An Audnexus client proof of concept for Plex, providing rich author and audiobook data. Developed in Python, offering enhanced user experiences via Plex&#39;s legacy plugin agent system." target="_blank" >Audnexus</a> kann ich dieses Problem umschiffen. Es läuft hier ungefähr ein halbes Jahr und erfüllt seine Aufgabe zur vollsten Zufriedenheit. Daher meine eindeutige Empfehlung an alle, die ihre Hörbücher auf ähnliche Weise zentralisieren möchten.</p>
+<p>Ein kleiner Exkurs am Rande: Obwohl die Standardfunktionen von Plex durchaus ausreichen, um Hörbücher zu genießen, kann ich es nicht lassen, auf die charmante App <a href="https://prologue.audio" title="Prologue - Audiobooks for Plex" target="_blank" >Prolog</a> hinzuweisen. Ein Must-Have für alle Hörbuch-Enthusiasten.</p>
+<div class="footnotes" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn:1">
+<p>Einen guten Guide gibt es übrigens in folgendem Repository <a href="https://github.com/seanap/Plex-Audiobook-Guide" target="_blank" >https://github.com/seanap/Plex-Audiobook-Guide</a>&#160;<a href="#fnref:1" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+</ol>
+</div>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Integrität der Codebasis</title>
+      <link>https://maik.io/notes/2024-05-07-integritaet-der-codebasis/</link>
+      <pubDate>Tue, 07 May 2024 17:02:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-05-07-integritaet-der-codebasis/</guid>
+      <description>&lt;p&gt;Der Supply-Chain-Angriff auf XZ Utils hat unsere Alarmglocken schrillen lassen. Janosch Deurer erklärt die Vorteile kryptographisch abgesicherter Commits in Projekten auf heise.de. Der Artikel »&lt;a href=&#34;https://www.heise.de/hintergrund/Vertrauen-durch-Verifizierung-Commit-Signierung-in-Git-9709200.html?seite=all&#34; title=&#34;Vertrauen durch Verifizierung: Commit-Signierung in Git&#34; target=&#34;_blank&#34; &gt;Vertrauen durch Verifizierung: Commit-Signierung in Git&lt;/a&gt;« beleuchtet, warum die Umsetzung knifflig sein kann.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Git kennt mit dem Commit-Hash eine Funktion, um die Integrität der Codebasis und der gesamten Commit-Historie kryptografisch sicherzustellen. Das garantiert, dass bei zwei Commits mit demselben Commit-Hash die Historien ebenfalls identisch sind. Signierung stellt zusätzlich sicher, dass die enthaltenen Commits von den angegebenen Autoren stammen.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Der Supply-Chain-Angriff auf XZ Utils hat unsere Alarmglocken schrillen lassen. Janosch Deurer erklärt die Vorteile kryptographisch abgesicherter Commits in Projekten auf heise.de. Der Artikel »<a href="https://www.heise.de/hintergrund/Vertrauen-durch-Verifizierung-Commit-Signierung-in-Git-9709200.html?seite=all" title="Vertrauen durch Verifizierung: Commit-Signierung in Git" target="_blank" >Vertrauen durch Verifizierung: Commit-Signierung in Git</a>« beleuchtet, warum die Umsetzung knifflig sein kann.</p>
+<blockquote>
+<p>Git kennt mit dem Commit-Hash eine Funktion, um die Integrität der Codebasis und der gesamten Commit-Historie kryptografisch sicherzustellen. Das garantiert, dass bei zwei Commits mit demselben Commit-Hash die Historien ebenfalls identisch sind. Signierung stellt zusätzlich sicher, dass die enthaltenen Commits von den angegebenen Autoren stammen.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Coding Font</title>
+      <link>https://maik.io/notes/2024-04-27-coding-font/</link>
+      <pubDate>Sat, 27 Apr 2024 07:49:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-04-27-coding-font/</guid>
+      <description>&lt;p&gt;Beim Programmieren ist die Wahl der richtigen Schriftart sehr wichtig, da man ständig auf Text schaut. In meinem Blog habe ich bereits einige freie Schriftarten vorgestellt. Aber welche ist die beste für dich? Diese Frage kannst du mit dem Tool &amp;ldquo;&lt;a href=&#34;https://www.codingfont.com/&#34; title=&#34;Coding Font by Typogram – Find Your True Love of Coding Fonts&#34; target=&#34;_blank&#34; &gt;Coding Font&lt;/a&gt;&amp;rdquo; beantworten.&lt;/p&gt;
+&lt;p&gt;Das Tool zeigt dir immer zwei Schriftarten und du entscheidest, welche dir besser gefällt. Am Ende bleibt dir eine Schriftart übrig. Bei mir war es die Schriftart &lt;code&gt;Azeret Mono&lt;/code&gt;.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Beim Programmieren ist die Wahl der richtigen Schriftart sehr wichtig, da man ständig auf Text schaut. In meinem Blog habe ich bereits einige freie Schriftarten vorgestellt. Aber welche ist die beste für dich? Diese Frage kannst du mit dem Tool &ldquo;<a href="https://www.codingfont.com/" title="Coding Font by Typogram – Find Your True Love of Coding Fonts" target="_blank" >Coding Font</a>&rdquo; beantworten.</p>
+<p>Das Tool zeigt dir immer zwei Schriftarten und du entscheidest, welche dir besser gefällt. Am Ende bleibt dir eine Schriftart übrig. Bei mir war es die Schriftart <code>Azeret Mono</code>.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Keine absolute Sicherheit</title>
+      <link>https://maik.io/notes/2024-03-30-keine-absolute-sicherheit/</link>
+      <pubDate>Sat, 30 Mar 2024 22:03:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-03-30-keine-absolute-sicherheit/</guid>
+      <description>&lt;p&gt;Ein möglicher staatlicher Akteur hat eine Backdoor in der &lt;code&gt;liblzma&lt;/code&gt;-Bibliothek platziert, die möglicherweise die Authentifizierungsfunktion von &lt;code&gt;OpenSSH&lt;/code&gt; beeinflusst.&lt;sup id=&#34;fnref:1&#34;&gt;&lt;a href=&#34;#fn:1&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;1&lt;/a&gt;&lt;/sup&gt;&lt;/p&gt;
+&lt;p&gt;Die große Security-Community ist alarmiert und warnt vor potenziell betroffenen Linux-Distributionen und macOS-Anwendungen, während die genaue Funktionsweise und potenzielle Ausnutzung der Hintertür noch unklar ist.&lt;/p&gt;
+&lt;p&gt;Diese Situation verdeutlicht die Risiken in der Open-Source-Entwicklung, die ich in den letzten Monaten im meinem Team thematisiere.
+Es wird deutlich, dass blinde Vertrauen allein nicht ausreicht und es keine absolute Sicherheit in der Softwareentwicklung geben kann. Dies liegt daran, dass es nahezu unmöglich ist, jeden einzelnen Code auf potenzielle Schwachstellen zu prüfen, insbesondere wenn es um versteckte Hintertüren geht, die von mächtigen Akteuren bewusst platziert werden können.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Ein möglicher staatlicher Akteur hat eine Backdoor in der <code>liblzma</code>-Bibliothek platziert, die möglicherweise die Authentifizierungsfunktion von <code>OpenSSH</code> beeinflusst.<sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup></p>
+<p>Die große Security-Community ist alarmiert und warnt vor potenziell betroffenen Linux-Distributionen und macOS-Anwendungen, während die genaue Funktionsweise und potenzielle Ausnutzung der Hintertür noch unklar ist.</p>
+<p>Diese Situation verdeutlicht die Risiken in der Open-Source-Entwicklung, die ich in den letzten Monaten im meinem Team thematisiere.
+Es wird deutlich, dass blinde Vertrauen allein nicht ausreicht und es keine absolute Sicherheit in der Softwareentwicklung geben kann. Dies liegt daran, dass es nahezu unmöglich ist, jeden einzelnen Code auf potenzielle Schwachstellen zu prüfen, insbesondere wenn es um versteckte Hintertüren geht, die von mächtigen Akteuren bewusst platziert werden können.</p>
+<div class="footnotes" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn:1">
+<p>Dr. Christopher Kunz berichtet in »<a href="https://www.heise.de/news/Hintertuer-in-xz-Bibliothek-gefaehrdet-SSH-Verbindungen-9671317.html" title="Hintertür in xz-Bibliothek gefährdet SSH-Verbindungen" target="_blank" >Hintertür in xz-Bibliothek gefährdet SSH-Verbindungen</a>« für heise.de&#160;<a href="#fnref:1" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+</ol>
+</div>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>No Maintenance Intended</title>
+      <link>https://maik.io/notes/2024-03-27-no-maintenance-intended/</link>
+      <pubDate>Wed, 27 Mar 2024 22:01:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-03-27-no-maintenance-intended/</guid>
+      <description>&lt;p&gt;Nicht alle Open-Source-Projekte werden kontinuierlich weiterentwickelt. Dies bedeutet jedoch nicht zwangsläufig, dass der Quellcode minderwertig ist. Der Grundgedanke von Open Source ist es, Wissen und Ressourcen zu teilen. Es ist durchaus sinnvoll, auch Projekte zu veröffentlichen, die man selbst nicht mehr aktiv pflegt. Auf diese Weise können andere von dem Quellcode lernen und ihn bei Bedarf als Ausgangspunkt für eigene Weiterentwicklungen nutzen. Durch die Kennzeichnung mit dem Button »&lt;a href=&#34;https://unmaintained.tech/&#34; title=&#34;No Maintenance Intended&#34; target=&#34;_blank&#34; &gt;No Maintenance Intended&lt;/a&gt;« lässt sich deutlich machen, dass ein Projekt nicht aktiv betreut wird.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Nicht alle Open-Source-Projekte werden kontinuierlich weiterentwickelt. Dies bedeutet jedoch nicht zwangsläufig, dass der Quellcode minderwertig ist. Der Grundgedanke von Open Source ist es, Wissen und Ressourcen zu teilen. Es ist durchaus sinnvoll, auch Projekte zu veröffentlichen, die man selbst nicht mehr aktiv pflegt. Auf diese Weise können andere von dem Quellcode lernen und ihn bei Bedarf als Ausgangspunkt für eigene Weiterentwicklungen nutzen. Durch die Kennzeichnung mit dem Button »<a href="https://unmaintained.tech/" title="No Maintenance Intended" target="_blank" >No Maintenance Intended</a>« lässt sich deutlich machen, dass ein Projekt nicht aktiv betreut wird.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>:has()</title>
+      <link>https://maik.io/notes/2024-03-26-has/</link>
+      <pubDate>Tue, 26 Mar 2024 20:22:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-03-26-has/</guid>
+      <description>&lt;p&gt;Ahmad Shadeed demonstriert in einem &lt;a href=&#34;https://ishadeed.com/article/css-has-guide&#34; title=&#34;CSS :has() Interactive Guide&#34; target=&#34;_blank&#34; &gt;interaktiven Artikel&lt;/a&gt; die Möglichkeiten des CSS &lt;code&gt;:has&lt;/code&gt; Selektors. Es ist wirklich beeindruckend zu sehen, welche fortwährend neuen Gestaltungsmöglichkeiten sich dank CSS eröffnen, die einst auf Flash oder JavaScript angewiesen waren.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Ahmad Shadeed demonstriert in einem <a href="https://ishadeed.com/article/css-has-guide" title="CSS :has() Interactive Guide" target="_blank" >interaktiven Artikel</a> die Möglichkeiten des CSS <code>:has</code> Selektors. Es ist wirklich beeindruckend zu sehen, welche fortwährend neuen Gestaltungsmöglichkeiten sich dank CSS eröffnen, die einst auf Flash oder JavaScript angewiesen waren.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>RSAL &amp; SSPL</title>
+      <link>https://maik.io/notes/2024-03-21-rsal-and-sspl/</link>
+      <pubDate>Thu, 21 Mar 2024 21:41:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-03-21-rsal-and-sspl/</guid>
+      <description>&lt;p&gt;Matthias Parbel schreibt in »&lt;a href=&#34;https://www.heise.de/news/Datenbankanbieter-Redis-aendert-sein-Lizenzmodell-erneut-9661949.html?seite=all&#34; title=&#34;Datenbankanbieter Redis ändert sein Lizenzmodell – erneut&#34; target=&#34;_blank&#34; &gt;Datenbankanbieter Redis ändert sein Lizenzmodell – erneut&lt;/a&gt;« für heise.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Auf Basis der Redis Community Edition bleibt der Quellcode für Developer, Kunden und Partner des Unternehmens weiterhin frei verfügbar, Cloud-Dienstleister und andere Anbieter, die Redis im Rahmen kommerzieller Angebote nutzen wollen, müssen individuelle Vereinbarungen mit dem Anbieter treffen.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Matthias Parbel schreibt in »<a href="https://www.heise.de/news/Datenbankanbieter-Redis-aendert-sein-Lizenzmodell-erneut-9661949.html?seite=all" title="Datenbankanbieter Redis ändert sein Lizenzmodell – erneut" target="_blank" >Datenbankanbieter Redis ändert sein Lizenzmodell – erneut</a>« für heise.de</p>
+<blockquote>
+<p>Auf Basis der Redis Community Edition bleibt der Quellcode für Developer, Kunden und Partner des Unternehmens weiterhin frei verfügbar, Cloud-Dienstleister und andere Anbieter, die Redis im Rahmen kommerzieller Angebote nutzen wollen, müssen individuelle Vereinbarungen mit dem Anbieter treffen.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Offene Standards und offene Schnittstellen</title>
+      <link>https://maik.io/notes/2024-02-20-offene-standards-und-offene-schnittstellen/</link>
+      <pubDate>Tue, 20 Feb 2024 22:01:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-02-20-offene-standards-und-offene-schnittstellen/</guid>
+      <description>&lt;p&gt;Friedhelm Greis schreibt in »&lt;a href=&#34;https://www.golem.de/news/ozg-2-0-digitale-verwaltung-soll-so-einfach-wie-onlinebanking-werden-2402-182400.html&#34; title=&#34;Golem.de: IT-News für Profis&#34; target=&#34;_blank&#34; &gt;Digitale Verwaltung soll so einfach wie Onlinebanking werden&lt;/a&gt;« für golem.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;In dem Entwurf für das OZG 2.0 wird außerdem festgelegt, dass künftig vor allem offene Standards und offene Schnittstellen verwendet werden sollen. &amp;ldquo;Open-Source-Software [soll] vorrangig vor solcher Software eingesetzt werden, deren Quellcode nicht öffentlich zugänglich ist oder deren Lizenz die Verwendung, Weitergabe und Veränderung einschränkt&amp;rdquo;, heißt es in dem Entwurf.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Friedhelm Greis schreibt in »<a href="https://www.golem.de/news/ozg-2-0-digitale-verwaltung-soll-so-einfach-wie-onlinebanking-werden-2402-182400.html" title="Golem.de: IT-News für Profis" target="_blank" >Digitale Verwaltung soll so einfach wie Onlinebanking werden</a>« für golem.de</p>
+<blockquote>
+<p>In dem Entwurf für das OZG 2.0 wird außerdem festgelegt, dass künftig vor allem offene Standards und offene Schnittstellen verwendet werden sollen. &ldquo;Open-Source-Software [soll] vorrangig vor solcher Software eingesetzt werden, deren Quellcode nicht öffentlich zugänglich ist oder deren Lizenz die Verwendung, Weitergabe und Veränderung einschränkt&rdquo;, heißt es in dem Entwurf.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Monaspace</title>
+      <link>https://maik.io/notes/2023-11-19-monaspace/</link>
+      <pubDate>Sun, 19 Nov 2023 21:47:07 +0100</pubDate>
+      <guid>https://maik.io/notes/2023-11-19-monaspace/</guid>
+      <description>&lt;p&gt;»&lt;a href=&#34;https://monaspace.githubnext.com/&#34; title=&#34;Monaspace&#34; target=&#34;_blank&#34; &gt;Monaspace&lt;/a&gt; Krypton« ist meine aktuelle Schriftart im Terminal meines Linux-Laptops. Auf GitHub kann man sie runterladen, weiterentwickeln oder forken.&lt;/p&gt;
+&lt;p&gt;Als Theme kommt bei mir zur Zeit »&lt;a href=&#34;https://github.com/catppuccin/catppuccin&#34; target=&#34;_blank&#34; &gt;Catppuccin&lt;/a&gt; Mocha« zum Einsatz.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>»<a href="https://monaspace.githubnext.com/" title="Monaspace" target="_blank" >Monaspace</a> Krypton« ist meine aktuelle Schriftart im Terminal meines Linux-Laptops. Auf GitHub kann man sie runterladen, weiterentwickeln oder forken.</p>
+<p>Als Theme kommt bei mir zur Zeit »<a href="https://github.com/catppuccin/catppuccin" target="_blank" >Catppuccin</a> Mocha« zum Einsatz.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Just 11%</title>
+      <link>https://maik.io/notes/2023-11-02-just-11-percent/</link>
+      <pubDate>Thu, 02 Nov 2023 21:56:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2023-11-02-just-11-percent/</guid>
+      <description>&lt;p&gt;Tom McKay schreibt in »&lt;a href=&#34;https://www.itbrew.com/stories/2023/11/01/just-11-of-open-source-packages-are-still-being-maintained-report&#34; title=&#34;Nur einen Moment…&#34; target=&#34;_blank&#34; &gt;Just 11% of open-source packages are still being maintained: report&lt;/a&gt;« für itbrew.com&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Just 11%, or around 118,000, of nearly 1.2 million Go, Java, JavaScript, .NET, and Python projects were receiving active support in the latest version of the survey. What’s more, 18.6% of the Java and JavaScript projects, which Sonatype listed as maintained in the 2022 version of the survey, no longer have maintainers.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Tom McKay schreibt in »<a href="https://www.itbrew.com/stories/2023/11/01/just-11-of-open-source-packages-are-still-being-maintained-report" title="Nur einen Moment…" target="_blank" >Just 11% of open-source packages are still being maintained: report</a>« für itbrew.com</p>
+<blockquote>
+<p>Just 11%, or around 118,000, of nearly 1.2 million Go, Java, JavaScript, .NET, and Python projects were receiving active support in the latest version of the survey. What’s more, 18.6% of the Java and JavaScript projects, which Sonatype listed as maintained in the 2022 version of the survey, no longer have maintainers.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Rumps</title>
+      <link>https://maik.io/notes/2023-09-27-rumps/</link>
+      <pubDate>Wed, 27 Sep 2023 11:55:59 +0100</pubDate>
+      <guid>https://maik.io/notes/2023-09-27-rumps/</guid>
+      <description>&lt;p&gt;&lt;a href=&#34;https://github.com/jaredks/rumps/tree/master&#34; title=&#34;GitHub - jaredks/rumps: Ridiculously Uncomplicated macOS Python Statusbar apps&#34; target=&#34;_blank&#34; &gt;rumps&lt;/a&gt; steht für »Ridiculously Uncomplicated macOS Python Statusbar Apps« und ist eine macOS Application die es ermöglicht Pythonscripte aus der Menübar auszuführen.
+Sie ist Open Source und wird von &lt;a href=&#34;https://github.com/jaredks&#34; target=&#34;_blank&#34; &gt;Jared Suttles&lt;/a&gt; entwickelte.&lt;/p&gt;
+&lt;p&gt;Wer immer mal wieder Pythonscripte ausführt, sollte sich die Anwendung mal ansehen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><a href="https://github.com/jaredks/rumps/tree/master" title="GitHub - jaredks/rumps: Ridiculously Uncomplicated macOS Python Statusbar apps" target="_blank" >rumps</a> steht für »Ridiculously Uncomplicated macOS Python Statusbar Apps« und ist eine macOS Application die es ermöglicht Pythonscripte aus der Menübar auszuführen.
+Sie ist Open Source und wird von <a href="https://github.com/jaredks" target="_blank" >Jared Suttles</a> entwickelte.</p>
+<p>Wer immer mal wieder Pythonscripte ausführt, sollte sich die Anwendung mal ansehen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

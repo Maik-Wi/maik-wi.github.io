@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>c3a on maik.io</title>
+    <link>https://maik.io/tags/c3a/</link>
+    <description>Recent content in c3a on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Wed, 20 May 2026 12:59:39 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/c3a/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Nicht die Rechtshoheit</title>
+      <link>https://maik.io/notes/2026-05-20-nicht-rdie-rechtshoheit/</link>
+      <pubDate>Wed, 20 May 2026 12:59:39 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-05-20-nicht-rdie-rechtshoheit/</guid>
+      <description>&lt;p&gt;Die Zitate von Professor Harald Wehnes sind überzeugend.&lt;/p&gt;
+&lt;p&gt;Markus Feilner schreibt in »&lt;a href=&#34;https://www.golem.de/news/c3a-kriterien-des-bsi-eine-einladung-fuers-souveraenitaetswashing-2605-208795.html&#34; title=&#34;C3A-Kriterien des BSI: Eine Einladung fürs Souveränitätswashing - Golem&#34; target=&#34;_blank&#34; &gt;C3A-Kriterien des BSI: &amp;ldquo;Eine Einladung fürs Souveränitätswashing&amp;rdquo;&lt;/a&gt;« für golem.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Doch der grundlegende Widerspruch bleibt: &amp;ldquo;Die aktuellen Kriterienkataloge von BSI, EU und Zendis haben ein systematisches Problem: Sie prüfen Datenlokation, Verschlüsselung und Lieferketten, aber nicht die Rechtshoheit. Ein US-Unternehmen mit Rechenzentrum in Frankfurt erfüllt grundsätzlich alle diese Kriterien – und unterliegt doch dem Cloud Act und Fisa 702, die Datenabfluss an US-Behörden ermöglichen.&amp;rdquo;&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Die Zitate von Professor Harald Wehnes sind überzeugend.</p>
+<p>Markus Feilner schreibt in »<a href="https://www.golem.de/news/c3a-kriterien-des-bsi-eine-einladung-fuers-souveraenitaetswashing-2605-208795.html" title="C3A-Kriterien des BSI: Eine Einladung fürs Souveränitätswashing - Golem" target="_blank" >C3A-Kriterien des BSI: &ldquo;Eine Einladung fürs Souveränitätswashing&rdquo;</a>« für golem.de</p>
+<blockquote>
+<p>Doch der grundlegende Widerspruch bleibt: &ldquo;Die aktuellen Kriterienkataloge von BSI, EU und Zendis haben ein systematisches Problem: Sie prüfen Datenlokation, Verschlüsselung und Lieferketten, aber nicht die Rechtshoheit. Ein US-Unternehmen mit Rechenzentrum in Frankfurt erfüllt grundsätzlich alle diese Kriterien – und unterliegt doch dem Cloud Act und Fisa 702, die Datenabfluss an US-Behörden ermöglichen.&rdquo;</p>
+</blockquote>
+<p>[&hellip;]</p>
+<blockquote>
+<p>Wie Sicherheit lässt sich digitale Souveränität nicht klassifizieren. Sie ist ein Merkmal, das entweder da ist oder nicht. &ldquo;Ein bisschen souverän&rdquo; gibt es genauso wenig wie &ldquo;ein bisschen sicher&rdquo;. Dennoch ignorieren ganze Branchen diese Realität.</p>
+</blockquote>
+<p>Diesen Punkt sehe ich anders. Vollständige Souveränität ist ebenso wenig erreichbar wie vollständige Sicherheit. Beides ist das Ergebnis von Aushandlungen bzw. Risikoabwägungen. Entscheidend ist, wie hoch ist der Grand an Souveränität der angestrebt wird und welche Zugeständnisse dafür in Kauf genommen werden.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Cloud Souveränität</title>
+      <link>https://maik.io/notes/2026-04-27-cloud-souveraenitaet/</link>
+      <pubDate>Mon, 27 Apr 2026 16:18:00 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-04-27-cloud-souveraenitaet/</guid>
+      <description>&lt;p&gt;Benjamin Hilbricht und Oliver Voß schreibt in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/die-bsi-kriterien-fuer-souveraene-clouds&#34; title=&#34;C3A-Katalog: Die BSI-Kriterien für souveräne Clouds - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;C3A-Katalog: Die BSI-Kriterien für souveräne Clouds&lt;/a&gt;« für tagesspiegel.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;ol&gt;
+&lt;li&gt;Strategische Souveränität: Der Cloud-Anbieter muss EU- oder deutschem Recht unterliegen. Deutsche oder EU-Behörden müssen eine effektive Kontrolle vornehmen können. Wenn sich ein amerikanischer, chinesischer oder sonstiger Nicht-EU-Akteur in einen Cloud-Anbieter einkauft oder ihn übernimmt, muss das Unternehmen drei Monate im Voraus seine Kunden davor warnen.&lt;/li&gt;
+&lt;li&gt;Rechtliche Souveränität: Einmal im Jahr muss der Cloud-Anbieter Nicht-EU-Gesetze identifizieren, die sich auf sein Geschäft auswirken, und eine Risikoanalyse vornehmen. Ein Beispiel wäre der US Cloud Act. Außerdem enthält der Abschnitt ein Kriterium für den Verteidigungsfall. Als souverän gelten Cloud-Anbieter, die Wissen, Fähigkeiten und Personal vorhalten, sodass der Staat die Cloud-Services im Verteidigungsfall selbst steuern kann.&lt;/li&gt;
+&lt;li&gt;Datensouveränität: Dieser Punkt ist sehr umfangreich. Hier spezifizieren Kriterien, ob und wie viel Kontrolle die Kunden über die Metadaten und Daten haben und wo diese gespeichert werden. Es wird verlangt, dass der Cloud-Anbieter ein externes Management für kryptografische Schlüssel zulässt. Dadurch würde gewährleistet, dass er Kundendaten nicht selbst entschlüsseln kann. Auch die Möglichkeit, die Nutzeridentitäten außerhalb der Cloud zu managen, gilt als Muss.&lt;/li&gt;
+&lt;li&gt;Betriebssouveränität: Auch dieser Punkt ist sehr umfangreich. Unter anderem finden sich hier die eingangs erwähnten Kriterien, dass die Rechenzentren 90 Tage lang ohne jegliche Verbindung zu Nicht-EU-Staaten laufen können müssen. „Wir müssen die Kabel zu den US-Backbones physisch rausziehen können und trotzdem muss ein Rechenzentrum in Europa betriebsfähig bleiben“, sagt BSI-Vize Caspers.&lt;/li&gt;
+&lt;li&gt;Lieferketten: Hier müssen souveräne Unternehmen ihre Abhängigkeiten in Software, Hardware und Diensten inventarisieren und am besten einen dokumentierten Prozess für den Problemfall vorhalten.&lt;/li&gt;
+&lt;li&gt;Technologische Souveränität: Hier verlangt das Bundesamt, dass es ein Backup des Quellcodes auf einem Speicher in der EU gibt. Der Code darf nicht älter sein als 24 Stunden und muss dokumentiert sein. Cloud-Anbieter, die in Deutschland tätig sein wollen, müssen für den Notfall eine Strategie vorhalten, wie sie ihre Dienste weiter liefern können. Zusätzlich können sie nachweisen, dass sie eigene Leute haben, die die Entwicklung und Wartung der Dienste übernehmen können, falls die Lieferung aus dem EU-Ausland abbricht.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Der Artikel ist auch über das oben genannte Zitat hinaus interessant. Den C3A-Katalog kann man &lt;a href=&#34;https://www.bsi.bund.de/SharedDocs/Downloads/EN/BSI/Publications/CloudComputing/C3A_Cloud_Computing_Autonomy.pdf?__blob=publicationFile&#34; target=&#34;_blank&#34; &gt;hier&lt;/a&gt; einsehen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Benjamin Hilbricht und Oliver Voß schreibt in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/die-bsi-kriterien-fuer-souveraene-clouds" title="C3A-Katalog: Die BSI-Kriterien für souveräne Clouds - Tagesspiegel Background" target="_blank" >C3A-Katalog: Die BSI-Kriterien für souveräne Clouds</a>« für tagesspiegel.de</p>
+<blockquote>
+<ol>
+<li>Strategische Souveränität: Der Cloud-Anbieter muss EU- oder deutschem Recht unterliegen. Deutsche oder EU-Behörden müssen eine effektive Kontrolle vornehmen können. Wenn sich ein amerikanischer, chinesischer oder sonstiger Nicht-EU-Akteur in einen Cloud-Anbieter einkauft oder ihn übernimmt, muss das Unternehmen drei Monate im Voraus seine Kunden davor warnen.</li>
+<li>Rechtliche Souveränität: Einmal im Jahr muss der Cloud-Anbieter Nicht-EU-Gesetze identifizieren, die sich auf sein Geschäft auswirken, und eine Risikoanalyse vornehmen. Ein Beispiel wäre der US Cloud Act. Außerdem enthält der Abschnitt ein Kriterium für den Verteidigungsfall. Als souverän gelten Cloud-Anbieter, die Wissen, Fähigkeiten und Personal vorhalten, sodass der Staat die Cloud-Services im Verteidigungsfall selbst steuern kann.</li>
+<li>Datensouveränität: Dieser Punkt ist sehr umfangreich. Hier spezifizieren Kriterien, ob und wie viel Kontrolle die Kunden über die Metadaten und Daten haben und wo diese gespeichert werden. Es wird verlangt, dass der Cloud-Anbieter ein externes Management für kryptografische Schlüssel zulässt. Dadurch würde gewährleistet, dass er Kundendaten nicht selbst entschlüsseln kann. Auch die Möglichkeit, die Nutzeridentitäten außerhalb der Cloud zu managen, gilt als Muss.</li>
+<li>Betriebssouveränität: Auch dieser Punkt ist sehr umfangreich. Unter anderem finden sich hier die eingangs erwähnten Kriterien, dass die Rechenzentren 90 Tage lang ohne jegliche Verbindung zu Nicht-EU-Staaten laufen können müssen. „Wir müssen die Kabel zu den US-Backbones physisch rausziehen können und trotzdem muss ein Rechenzentrum in Europa betriebsfähig bleiben“, sagt BSI-Vize Caspers.</li>
+<li>Lieferketten: Hier müssen souveräne Unternehmen ihre Abhängigkeiten in Software, Hardware und Diensten inventarisieren und am besten einen dokumentierten Prozess für den Problemfall vorhalten.</li>
+<li>Technologische Souveränität: Hier verlangt das Bundesamt, dass es ein Backup des Quellcodes auf einem Speicher in der EU gibt. Der Code darf nicht älter sein als 24 Stunden und muss dokumentiert sein. Cloud-Anbieter, die in Deutschland tätig sein wollen, müssen für den Notfall eine Strategie vorhalten, wie sie ihre Dienste weiter liefern können. Zusätzlich können sie nachweisen, dass sie eigene Leute haben, die die Entwicklung und Wartung der Dienste übernehmen können, falls die Lieferung aus dem EU-Ausland abbricht.</li>
+</ol>
+</blockquote>
+<p>Der Artikel ist auch über das oben genannte Zitat hinaus interessant. Den C3A-Katalog kann man <a href="https://www.bsi.bund.de/SharedDocs/Downloads/EN/BSI/Publications/CloudComputing/C3A_Cloud_Computing_Autonomy.pdf?__blob=publicationFile" target="_blank" >hier</a> einsehen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

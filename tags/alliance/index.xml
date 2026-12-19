@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>alliance on maik.io</title>
+    <link>https://maik.io/tags/alliance/</link>
+    <description>Recent content in alliance on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Tue, 02 Apr 2024 10:14:00 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/alliance/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Nicht mit dem öffentlichen Internet verbunden</title>
+      <link>https://maik.io/notes/2024-04-02-nicht-mit-dem-oeffentlichen-internet-verbunden/</link>
+      <pubDate>Tue, 02 Apr 2024 10:14:00 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-04-02-nicht-mit-dem-oeffentlichen-internet-verbunden/</guid>
+      <description>&lt;p&gt;tagesschau.de schreibt in »&lt;a href=&#34;https://www.tagesschau.de/wirtschaft/ionos-cloud-bund-100.html&#34; title=&#34;Digitalisierung: Bund lässt sichere Cloud von Ionos aufbauen&#34; target=&#34;_blank&#34; &gt;Digitalisierung: Bund lässt sichere Cloud von Ionos aufbauen&lt;/a&gt;«&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Die &amp;ldquo;private Enterprise-Cloud&amp;rdquo;, die unter anderem vom Bundesamt für Sicherheit in der Informationstechnik (BSI) zertifiziert wurde, soll in den Rechenzentren des Informationstechnikzentrums Bund (ITZBund) betrieben werden. Das Besondere an der Ionos-Lösung ist, dass diese Plattform nicht mit dem öffentlichen Internet verbunden ist. Dabei wird ein Konzept verwendet, das als &amp;ldquo;Air Gapping&amp;rdquo; bekannt ist. Das soll es für Außenstehende nahezu unmöglich machen, auf sensible Informationen zuzugreifen.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>tagesschau.de schreibt in »<a href="https://www.tagesschau.de/wirtschaft/ionos-cloud-bund-100.html" title="Digitalisierung: Bund lässt sichere Cloud von Ionos aufbauen" target="_blank" >Digitalisierung: Bund lässt sichere Cloud von Ionos aufbauen</a>«</p>
+<blockquote>
+<p>Die &ldquo;private Enterprise-Cloud&rdquo;, die unter anderem vom Bundesamt für Sicherheit in der Informationstechnik (BSI) zertifiziert wurde, soll in den Rechenzentren des Informationstechnikzentrums Bund (ITZBund) betrieben werden. Das Besondere an der Ionos-Lösung ist, dass diese Plattform nicht mit dem öffentlichen Internet verbunden ist. Dabei wird ein Konzept verwendet, das als &ldquo;Air Gapping&rdquo; bekannt ist. Das soll es für Außenstehende nahezu unmöglich machen, auf sensible Informationen zuzugreifen.</p>
+</blockquote>
+<p>Auch das Air-Gap-Konzept ist nicht komplett sicher vor Angriffen. Ein Angreifer könnte physischen Zugriff auf einen Computer bekommen und das System manipulieren oder Daten kopieren. Zudem gibt es Möglichkeiten, eine Air Gap durch Seitenkanalattacken zu überwinden, zum Beispiel durch das Erfassen von <a href="https://arxiv.org/abs/1608.03431" target="_blank" >Geräuschen der Festplatte</a> oder <a href="https://www.heise.de/news/Cyber-Angriffe-durch-Stoerstrahlen-1785145.html" target="_blank" >elektromagnetischer Abstrahlung</a>.
+Das größte Risiko geht jedoch oft vom Menschen aus. Sollte ein physischer Datenträger einmal in ein anderes System eingesteckt worden sein, muss das ganze System als infiziert betrachtet. Was zunächst nach Science-Fiction klingt, wurde mit dem Wurm <a href="https://de.m.wikipedia.org/wiki/Stuxnet" target="_blank" >Stuxnet</a> bereits Realität.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

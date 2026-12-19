@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>cmd on maik.io</title>
+    <link>https://maik.io/tags/cmd/</link>
+    <description>Recent content in cmd on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Sat, 06 Apr 2024 19:53:08 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/cmd/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Setups für das Terminal</title>
+      <link>https://maik.io/notes/2024-04-06-setups-f%C3%BCr-das-terminal/</link>
+      <pubDate>Sat, 06 Apr 2024 19:53:08 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-04-06-setups-f%C3%BCr-das-terminal/</guid>
+      <description>&lt;p&gt;Am Wochenende habe ich mein Linux-Laptop neu aufgesetzt und mir dabei die Zeit genommen, die aktuellen coolen Setups für das Terminal zu erkunden.&lt;/p&gt;
+&lt;p&gt;Zwei Tools haben mein Interesse geweckt. Mit dem Tool &lt;code&gt;Gogh&lt;/code&gt;&lt;sup id=&#34;fnref:1&#34;&gt;&lt;a href=&#34;#fn:1&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;1&lt;/a&gt;&lt;/sup&gt; ist es möglich, schnell eine neue Farbpalette zu installieren und aus vielen Vorlagen auszuwählen. Mit dem Tool &lt;code&gt;starship&lt;/code&gt;&lt;sup id=&#34;fnref:2&#34;&gt;&lt;a href=&#34;#fn:2&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;2&lt;/a&gt;&lt;/sup&gt; kann man das Erscheinungsbild der Shell anpassen, sodass sie ansprechender aussieht.&lt;/p&gt;
+&lt;p&gt;Des Weiteren habe ich in meinen Alias-Einstellungen &lt;code&gt;nano&lt;/code&gt;&lt;sup id=&#34;fnref:3&#34;&gt;&lt;a href=&#34;#fn:3&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;3&lt;/a&gt;&lt;/sup&gt; durch &lt;code&gt;micro&lt;/code&gt;&lt;sup id=&#34;fnref:4&#34;&gt;&lt;a href=&#34;#fn:4&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;4&lt;/a&gt;&lt;/sup&gt; und &lt;code&gt;cat&lt;/code&gt;&lt;sup id=&#34;fnref:5&#34;&gt;&lt;a href=&#34;#fn:5&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;5&lt;/a&gt;&lt;/sup&gt; durch &lt;code&gt;bat&lt;/code&gt;&lt;sup id=&#34;fnref:6&#34;&gt;&lt;a href=&#34;#fn:6&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;6&lt;/a&gt;&lt;/sup&gt; ersetzt. Beide Tools wollte ich schon lange einmal ausprobieren, habe es aber aufgrund meiner Gewohnheit nie gemacht. Durch die Alias-Befehle kann ich nun schnell auf diese Tools zugreifen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Am Wochenende habe ich mein Linux-Laptop neu aufgesetzt und mir dabei die Zeit genommen, die aktuellen coolen Setups für das Terminal zu erkunden.</p>
+<p>Zwei Tools haben mein Interesse geweckt. Mit dem Tool <code>Gogh</code><sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup> ist es möglich, schnell eine neue Farbpalette zu installieren und aus vielen Vorlagen auszuwählen. Mit dem Tool <code>starship</code><sup id="fnref:2"><a href="#fn:2" class="footnote-ref" role="doc-noteref">2</a></sup> kann man das Erscheinungsbild der Shell anpassen, sodass sie ansprechender aussieht.</p>
+<p>Des Weiteren habe ich in meinen Alias-Einstellungen <code>nano</code><sup id="fnref:3"><a href="#fn:3" class="footnote-ref" role="doc-noteref">3</a></sup> durch <code>micro</code><sup id="fnref:4"><a href="#fn:4" class="footnote-ref" role="doc-noteref">4</a></sup> und <code>cat</code><sup id="fnref:5"><a href="#fn:5" class="footnote-ref" role="doc-noteref">5</a></sup> durch <code>bat</code><sup id="fnref:6"><a href="#fn:6" class="footnote-ref" role="doc-noteref">6</a></sup> ersetzt. Beide Tools wollte ich schon lange einmal ausprobieren, habe es aber aufgrund meiner Gewohnheit nie gemacht. Durch die Alias-Befehle kann ich nun schnell auf diese Tools zugreifen.</p>
+<div class="footnotes" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn:1">
+<p><a href="https://gogh-co.github.io/Gogh/" target="_blank" >https://gogh-co.github.io/Gogh/</a>&#160;<a href="#fnref:1" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+<li id="fn:2">
+<p><a href="https://starship.rs/" target="_blank" >https://starship.rs/</a>&#160;<a href="#fnref:2" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+<li id="fn:3">
+<p><a href="https://www.nano-editor.org" target="_blank" >https://www.nano-editor.org</a>&#160;<a href="#fnref:3" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+<li id="fn:4">
+<p><a href="https://micro-editor.github.io" target="_blank" >https://micro-editor.github.io</a>&#160;<a href="#fnref:4" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+<li id="fn:5">
+<p><a href="https://de.m.wikipedia.org/wiki/Cat_%28Unix%29" target="_blank" >https://de.m.wikipedia.org/wiki/Cat_(Unix)</a>&#160;<a href="#fnref:5" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+<li id="fn:6">
+<p><a href="https://github.com/sharkdp/bat" target="_blank" >https://github.com/sharkdp/bat</a>&#160;<a href="#fnref:6" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+</ol>
+</div>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>articles-to-feed für BibBot</title>
+      <link>https://maik.io/notes/2023-05-10-articles-to-feed-fuer-bibbot/</link>
+      <pubDate>Wed, 10 May 2023 23:06:22 +0200</pubDate>
+      <guid>https://maik.io/notes/2023-05-10-articles-to-feed-fuer-bibbot/</guid>
+      <description>„Read-Later in BibBot“</description>
+      <content:encoded>
+      <![CDATA[<p>Nachdem ich den BibBot <a href="https://maik.io/posts/2023-05-08-bibbot/" target="_blank" >installiert</a> hatte, hat mir <a href="https://stefanwehrmeyer.com/" target="_blank" >Stefan</a> den Hinweis auf sein Repository <a href="https://github.com/stefanw/articles-to-feed" title="GitHub - stefanw/articles-to-feed" target="_blank" >articles-to-feed</a> gegeben<sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup>.</p>
+<p>Das Script läuft wie <a href="https://maik.io/posts/2023-05-07-freshrss-on-fly-io/" target="_blank" >mein FreshRSS</a> auf fly.io und ermöglicht es, Artikel in eine Datenbank zu schicken und per RSS-Feed zu abonnieren.</p>
+<h2 id="workaround-für-die-installation">Workaround für die Installation</h2>
+<p>Ich konnte die Anleitung von Stefan nicht 1:1 umsetzen, da ich eine Fehlermeldung in fly.io erhalten habe.</p>
+<p>Nachdem ich meinen eigenen App-Namen gewählt hatte, musste ich noch die Region anpassen.</p>
+<pre tabindex="0"><code>datasette publish fly \
+    --app articles-to-feed-dein-app-name \
+    --create-volume 1 \
+    --create-db articles \
+    --install datasette-init \
+    --install datasette-atom \
+    --install datasette-auth-tokens \
+    --install datasette-auth-passwords \
+    --metadata metadata.yml \
+    --plugins-dir ./plugins/ \
+    --region ams
+</code></pre><p>Hier habe ich die Fehlermeldung erhalten, dass mein Volumen nicht angelegt werden konnte.</p>
+<p>Das habe ich mit folgendem Befehl manuell gemacht:</p>
+<pre tabindex="0"><code>flyctl volumes create articlestofeeddeinappname -a articles-to-feed-dein-app-name
+</code></pre><p>Achtet darauf, dass die Region identisch ist.</p>
+<p>Nun habe ich ein Update nachgeschoben, aber ohne den Befehl zum Anlegen eines Volumes:</p>
+<pre tabindex="0"><code>datasette publish fly \
+    --app articles-to-feed-dein-app-name \
+    --create-db articles \
+    --install datasette-init \
+    --install datasette-atom \
+    --install datasette-auth-tokens \
+    --install datasette-auth-passwords \
+    --metadata metadata.yml \
+    --plugins-dir ./plugins/ \
+    --region ams
+</code></pre><p>Nun konnte ich die App mit folgendem Befehl starten:</p>
+<pre tabindex="0"><code>flyctl --app articles-to-feed-dein-App-name secrets set BOT_TOKEN=DEIN-TOKEN PASSWORD_HASH=DEIN-HASH
+</code></pre><p>Funktioniert wunderbar und macht das Internet ein bisschen besser.</p>
+<div class="footnotes" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn:1">
+<p>Zugegeben, auf meine <a href="https://chaos.social/@stwe/110320851060906552" target="_blank" >Frage</a> hin.&#160;<a href="#fnref:1" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+</ol>
+</div>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

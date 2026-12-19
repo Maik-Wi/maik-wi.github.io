@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>kodi on maik.io</title>
+    <link>https://maik.io/tags/kodi/</link>
+    <description>Recent content in kodi on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Wed, 03 Jul 2024 18:41:00 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/kodi/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Modchips mit proprietärer Software</title>
+      <link>https://maik.io/notes/2024-07-03-modchips-mit-proprietaerer-software/</link>
+      <pubDate>Wed, 03 Jul 2024 18:41:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-07-03-modchips-mit-proprietaerer-software/</guid>
+      <description>&lt;p&gt;Im Jahr 2006 habe ich meine Xbox mit einem Modchip und einer größeren Festplatte aufgerüstet. Mein Ziel war nicht, gecrackte Spiele darauf zu spielen, sondern das Xbox Media Center (XBMC) zu installieren. Aus dem XBMC ist später das heutige Kodi Media Center entstanden.&lt;/p&gt;
+&lt;p&gt;Der Modchip war notwendig, um Linux und einen benutzerdefinierten Launcher zu installieren. Dadurch wurde es möglich, zwischen dem originalen BIOS und dem XBMC oder einer Homebrew-BIOS zu wechseln.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Im Jahr 2006 habe ich meine Xbox mit einem Modchip und einer größeren Festplatte aufgerüstet. Mein Ziel war nicht, gecrackte Spiele darauf zu spielen, sondern das Xbox Media Center (XBMC) zu installieren. Aus dem XBMC ist später das heutige Kodi Media Center entstanden.</p>
+<p>Der Modchip war notwendig, um Linux und einen benutzerdefinierten Launcher zu installieren. Dadurch wurde es möglich, zwischen dem originalen BIOS und dem XBMC oder einer Homebrew-BIOS zu wechseln.</p>
+<p>Warum erzähle ich das? Damals wusste ich nicht, dass es nur Modchips mit proprietärer Software gab. Erst 2024 entwickelten einige Hacker einen Modchip basierend auf dem Raspberry Pi Pico und einer quelloffenen Firmware. Im Video »<a href="https://www.youtube.com/watch?v=MQKD-ZZeMD8" target="_blank" >Why You Need To Put A Raspberry Pi Pico Inside Your XBOX Right Now!</a>« von <a href="https://www.youtube.com/@MachoNachoProductions" target="_blank" >@MachoNachoProductions</a> wird beschrieben, wie der Einbau funktioniert und warum das wirklich spannend ist.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

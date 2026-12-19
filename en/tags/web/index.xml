@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>web on maik.io</title>
+    <link>https://maik.io/en/tags/web/</link>
+    <description>Recent content in web on maik.io</description>
+    <generator>maik.io</generator>
+    <language>en</language>
+    <lastBuildDate>Sat, 23 Aug 2025 09:29:22 +0000</lastBuildDate>
+    <atom:link href="https://maik.io/en/tags/web/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>PikaPods</title>
+      <link>https://maik.io/en/notes/2025-08-23-pikapods/</link>
+      <pubDate>Sat, 23 Aug 2025 09:29:22 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2025-08-23-pikapods/</guid>
+      <description>&lt;p&gt;Some applications run better with a hosting provider than on your own server. Especially when it comes to speed and availability, you&amp;rsquo;re usually better off in the cloud than behind a home internet connection.&lt;/p&gt;
+&lt;p&gt;If you&amp;rsquo;re looking for an affordable provider for open-source software, you should check out &amp;ldquo;&lt;a href=&#34;https://www.pikapods.com/&#34; title=&#34;PikaPods - Instant Open Source App Hosting&#34; target=&#34;_blank&#34; &gt;PikaPods&lt;/a&gt;&amp;rdquo;.&lt;/p&gt;
+&lt;p&gt;My FreshRSS instance is still hosted on fly.io. If they cut my free tier, I&amp;rsquo;ll probably move to PikaPods or &lt;a href=&#34;https://uberspace.de/de/&#34; target=&#34;_blank&#34; &gt;Uberspace&lt;/a&gt;.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Some applications run better with a hosting provider than on your own server. Especially when it comes to speed and availability, you&rsquo;re usually better off in the cloud than behind a home internet connection.</p>
+<p>If you&rsquo;re looking for an affordable provider for open-source software, you should check out &ldquo;<a href="https://www.pikapods.com/" title="PikaPods - Instant Open Source App Hosting" target="_blank" >PikaPods</a>&rdquo;.</p>
+<p>My FreshRSS instance is still hosted on fly.io. If they cut my free tier, I&rsquo;ll probably move to PikaPods or <a href="https://uberspace.de/de/" target="_blank" >Uberspace</a>.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Open RSS</title>
+      <link>https://maik.io/en/notes/2025-01-02-open-rss/</link>
+      <pubDate>Thu, 02 Jan 2025 21:44:34 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2025-01-02-open-rss/</guid>
+      <description>&lt;p&gt;A new service is currently causing a stir: &amp;ldquo;&lt;a href=&#34;https://openrss.org/&#34; target=&#34;_blank&#34; &gt;Open RSS&lt;/a&gt;&amp;rdquo;. It was launched to make the web more accessible. The service lets you subscribe to RSS feeds even for websites that don&amp;rsquo;t offer them by default. The service is operated by a nonprofit organization funded by donations.&lt;/p&gt;
+&lt;p&gt;The text was automatically translated from German into English. The German quotations were also translated in sense.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>A new service is currently causing a stir: &ldquo;<a href="https://openrss.org/" target="_blank" >Open RSS</a>&rdquo;. It was launched to make the web more accessible. The service lets you subscribe to RSS feeds even for websites that don&rsquo;t offer them by default. The service is operated by a nonprofit organization funded by donations.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Ethical Web Principles</title>
+      <link>https://maik.io/en/notes/2024-12-14-ethical-web-principles-index/</link>
+      <pubDate>Sat, 14 Dec 2024 23:12:35 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2024-12-14-ethical-web-principles-index/</guid>
+      <description>&lt;p&gt;The W3C (World Wide Web Consortium) is an international organization committed to ensuring that the web works for everyone—not just today, but in the future as well—through clear standards and guidelines that safeguard growth and interoperability.&lt;/p&gt;
+&lt;p&gt;In their statement »&lt;a href=&#34;https://www.w3.org/TR/ethical-web-principles/&#34; title=&#34;Ethical Web Principles&#34; target=&#34;_blank&#34; &gt;Ethical Web Principles&lt;/a&gt;« they really put it succinctly: the web should be for everyone.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;The web should be a platform that helps people and provides a positive social benefit. As we continue to evolve the web platform, we must therefore consider the consequences of our work. The following document sets out ethical principles that will drive W3C&amp;rsquo;s continuing work in this direction.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>The W3C (World Wide Web Consortium) is an international organization committed to ensuring that the web works for everyone—not just today, but in the future as well—through clear standards and guidelines that safeguard growth and interoperability.</p>
+<p>In their statement »<a href="https://www.w3.org/TR/ethical-web-principles/" title="Ethical Web Principles" target="_blank" >Ethical Web Principles</a>« they really put it succinctly: the web should be for everyone.</p>
+<blockquote>
+<p>The web should be a platform that helps people and provides a positive social benefit. As we continue to evolve the web platform, we must therefore consider the consequences of our work. The following document sets out ethical principles that will drive W3C&rsquo;s continuing work in this direction.</p>
+</blockquote>
+<p>I think this document is great! It underlines how important it is to keep developing the web as an open, inclusive, and positive platform.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Yellow Lab Tools</title>
+      <link>https://maik.io/en/notes/2024-08-02-yellow-lab-tools/</link>
+      <pubDate>Fri, 02 Aug 2024 09:51:52 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2024-08-02-yellow-lab-tools/</guid>
+      <description>&lt;p&gt;I found a great tool for measuring website speed: »&lt;a href=&#34;https://yellowlab.tools/&#34; title=&#34;Yellow Lab Tools - Page Speed audit&#34; target=&#34;_blank&#34; &gt;Yellow Lab Tools&lt;/a&gt;«. It stands out for its ability to even find CSS errors that other audit tools often miss.
+The tool &lt;a href=&#34;https://github.com/YellowLabTools/YellowLabTools&#34; title=&#34;YellowLabTools on GitHub&#34; target=&#34;_blank&#34; &gt;ist Open Source&lt;/a&gt; can also be self-hosted if needed.&lt;/p&gt;
+&lt;p&gt;The text was automatically translated from German into English. The German quotations were also translated in sense.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>I found a great tool for measuring website speed: »<a href="https://yellowlab.tools/" title="Yellow Lab Tools - Page Speed audit" target="_blank" >Yellow Lab Tools</a>«. It stands out for its ability to even find CSS errors that other audit tools often miss.
+The tool <a href="https://github.com/YellowLabTools/YellowLabTools" title="YellowLabTools on GitHub" target="_blank" >ist Open Source</a> can also be self-hosted if needed.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Phosphor</title>
+      <link>https://maik.io/en/notes/2024-06-01-phosphoricons/</link>
+      <pubDate>Sat, 01 Jun 2024 21:03:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2024-06-01-phosphoricons/</guid>
+      <description>&lt;p&gt;&lt;a href=&#34;https://phosphoricons.com&#34; target=&#34;_blank&#34; &gt;Phosphor&lt;/a&gt; is an excellent choice for anyone looking for an extensive, attractive, and free collection of icons. I think the icons have a very modern charm. Additionally, Phosphor already offers a wealth of icons covering a wide range of topics. If you&amp;rsquo;re still missing something, you can make a special request.&lt;/p&gt;
+&lt;p&gt;The text was automatically translated from German into English. The German quotations were also translated in sense.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><a href="https://phosphoricons.com" target="_blank" >Phosphor</a> is an excellent choice for anyone looking for an extensive, attractive, and free collection of icons. I think the icons have a very modern charm. Additionally, Phosphor already offers a wealth of icons covering a wide range of topics. If you&rsquo;re still missing something, you can make a special request.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>archives.design</title>
+      <link>https://maik.io/en/notes/2021-03-24-archives-design/</link>
+      <pubDate>Wed, 24 Mar 2021 20:03:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2021-03-24-archives-design/</guid>
+      <description>&lt;p&gt;On the wonderful website &lt;a href=&#34;https://archives.design/&#34; target=&#34;_blank&#34; &gt;archives.design&lt;/a&gt; you can find great book covers, posters, and other items.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;A digital archive of graphic-design-related items available on the Internet Archive&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;As a source of inspiration, I share and archive the link to this great website.&lt;/p&gt;
+&lt;p&gt;The text was automatically translated from German into English. The German quotations were also translated in sense.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>On the wonderful website <a href="https://archives.design/" target="_blank" >archives.design</a> you can find great book covers, posters, and other items.</p>
+<blockquote>
+<p>A digital archive of graphic-design-related items available on the Internet Archive</p>
+</blockquote>
+<p>As a source of inspiration, I share and archive the link to this great website.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>iCloud OS</title>
+      <link>https://maik.io/en/notes/2009-05-08-icloud-betriebssystem/</link>
+      <pubDate>Thu, 07 May 2009 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2009-05-08-icloud-betriebssystem/</guid>
+      <description>&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;https://file.maik.io/2009/2009-05-icloud1-550x344.jpg&#34; alt=&#34;Screenshot&#34;  /&gt;
+&lt;/p&gt;
+&lt;p&gt;For quite a while now there&amp;rsquo;s been the idea of being able to use your PC anytime, anywhere — whether you&amp;rsquo;re at a friend&amp;rsquo;s place or at work.&lt;/p&gt;
+&lt;p&gt;The solution is called cloud computing. The entire operating system runs in the browser. In the past I&amp;rsquo;ve already written about EyeOS.&lt;/p&gt;
+&lt;p&gt;You have to install EyeOS yourself and it offers relatively few features. Now there&amp;rsquo;s a provider that takes care of the installation for you and gives you online storage — and it&amp;rsquo;s all free.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><img loading="lazy" src="https://file.maik.io/2009/2009-05-icloud1-550x344.jpg" alt="Screenshot"  />
+</p>
+<p>For quite a while now there&rsquo;s been the idea of being able to use your PC anytime, anywhere — whether you&rsquo;re at a friend&rsquo;s place or at work.</p>
+<p>The solution is called cloud computing. The entire operating system runs in the browser. In the past I&rsquo;ve already written about EyeOS.</p>
+<p>You have to install EyeOS yourself and it offers relatively few features. Now there&rsquo;s a provider that takes care of the installation for you and gives you online storage — and it&rsquo;s all free.</p>
+<p>The provider and the operating system are called iCloud. The project is still in alpha, but it&rsquo;s intended to remain free. So far iCloud only works really well in Internet Explorer, but compatibility with other browsers is being worked on.</p>
+<p>iCloud comes with a nice sidebar and a Windows Vista–style look.<br>
+I&rsquo;m really curious to see how this develops. 😊</p>
+<p>You can find it at <a href="http://icloud.com/" target="_blank" >icloud.com</a>.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

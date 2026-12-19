@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>traffic on maik.io</title>
+    <link>https://maik.io/tags/traffic/</link>
+    <description>Recent content in traffic on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Sat, 07 Mar 2026 11:00:38 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/traffic/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Elizabeth Tower</title>
+      <link>https://maik.io/notes/2026-03-07-elizabeth-tower/</link>
+      <pubDate>Sat, 07 Mar 2026 11:00:38 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-03-07-elizabeth-tower/</guid>
+      <description>&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;https://images.unsplash.com/photo-1758884181795-2f4752d41f0e?ixid=M3w2NjYyNTZ8MHwxfGFsbHwyfHx8fHx8Mnx8MTc1ODg4NDQyMnw&amp;amp;ixlib=rb-4.1.0&#34; alt=&#34;Elizabeth Tower&#34;  /&gt;
+&lt;/p&gt;
+&lt;p&gt;Dieses beeindruckende Nachtfoto, das ich aufgenommen habe, zeigt den ikonischen Elizabeth Tower, besser bekannt als Big Ben, in London. Der Turm ist wunderschön gegen den dunklen Himmel beleuchtet, und die Langzeitbelichtung erzeugt dynamische Lichtspuren vorbeifahrender Fahrzeuge, was der Szene Bewegung und Energie verleiht.&lt;/p&gt;
+&lt;p&gt;Dies und weitere Fotos kannst du kostenfrei und in voller Auflösung auf &lt;a href=&#34;https://unsplash.com/de/@maik_wi&#34; target=&#34;_blank&#34; &gt;unsplash.com&lt;/a&gt; runterladen. &lt;a href=&#34;https://unsplash.com/photos/4xjNM3mytgc&#34; target=&#34;_blank&#34; &gt;Hier geht es  zum Foto&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><img loading="lazy" src="https://images.unsplash.com/photo-1758884181795-2f4752d41f0e?ixid=M3w2NjYyNTZ8MHwxfGFsbHwyfHx8fHx8Mnx8MTc1ODg4NDQyMnw&amp;ixlib=rb-4.1.0" alt="Elizabeth Tower"  />
+</p>
+<p>Dieses beeindruckende Nachtfoto, das ich aufgenommen habe, zeigt den ikonischen Elizabeth Tower, besser bekannt als Big Ben, in London. Der Turm ist wunderschön gegen den dunklen Himmel beleuchtet, und die Langzeitbelichtung erzeugt dynamische Lichtspuren vorbeifahrender Fahrzeuge, was der Szene Bewegung und Energie verleiht.</p>
+<p>Dies und weitere Fotos kannst du kostenfrei und in voller Auflösung auf <a href="https://unsplash.com/de/@maik_wi" target="_blank" >unsplash.com</a> runterladen. <a href="https://unsplash.com/photos/4xjNM3mytgc" target="_blank" >Hier geht es  zum Foto</a></p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Block AI crawlers</title>
+      <link>https://maik.io/notes/2025-07-02-block-ai-crawlers/</link>
+      <pubDate>Wed, 02 Jul 2025 19:51:27 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-07-02-block-ai-crawlers/</guid>
+      <description>&lt;p&gt;Matthew Prince schreibt in »&lt;a href=&#34;https://blog.cloudflare.com/content-independence-day-no-ai-crawl-without-compensation/&#34; title=&#34;Content Independence Day: no AI crawl without compensation!&#34; target=&#34;_blank&#34; &gt;Content Independence Day: no AI crawl without compensation!&lt;/a&gt;« für cloudflare.com&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;That changes today, July 1, what we’re calling Content Independence Day. Cloudflare, along with a majority of the world’s leading publishers and AI companies, is changing the default to block AI crawlers unless they pay creators for their content. That content is the fuel that powers AI engines, and so it’s only fair that content creators are compensated directly for it.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Matthew Prince schreibt in »<a href="https://blog.cloudflare.com/content-independence-day-no-ai-crawl-without-compensation/" title="Content Independence Day: no AI crawl without compensation!" target="_blank" >Content Independence Day: no AI crawl without compensation!</a>« für cloudflare.com</p>
+<blockquote>
+<p>That changes today, July 1, what we’re calling Content Independence Day. Cloudflare, along with a majority of the world’s leading publishers and AI companies, is changing the default to block AI crawlers unless they pay creators for their content. That content is the fuel that powers AI engines, and so it’s only fair that content creators are compensated directly for it.</p>
+</blockquote>
+<p>Das ist spannend, denn über Cloudflare läuft rund ein Fünftel des gesamten Internetverkehrs. Wenn das funktioniert, ziehen andere Anbieter wahrscheinlich nach. Für Hostinganbieter könnte das ein echter Vorteil sein. Ihre Server würden entlastet und vielleicht ließe sich das Ganze sogar querfinanzieren, vorausgesetzt, die Rechteinhaber machen mit. Möglich, dass sich daraus ein Katz-und-Maus-Spiel entwickelt. Auf jeden Fall bleibt es interessant.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Mehr als unhaltbar</title>
+      <link>https://maik.io/notes/2025-01-22-mehr-als-unhaltbar/</link>
+      <pubDate>Wed, 22 Jan 2025 18:38:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-01-22-mehr-als-unhaltbar/</guid>
+      <description>&lt;p&gt;Dirk Knop schreibt in »&lt;a href=&#34;https://www.heise.de/news/KI-Bots-legen-Linux-News-Seite-und-weitere-lahm-10251997.html?seite=all&#34; title=&#34;KI-Bots legen Linux-News-Seite und weitere lahm&#34; target=&#34;_blank&#34; &gt;KI-Bots legen Linux-News-Seite und weitere lahm&lt;/a&gt;« für heise.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;KI-Bots würden sich selbst nicht als solche ausweisen. Das Einzige, was sie von der Webseite nicht lesen, sei die &amp;ldquo;robots.txt&amp;rdquo;, schiebt Corbet nach. Er beschreibt die derzeitige Situation als &amp;ldquo;mehr als unhaltbar&amp;rdquo;.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Es ist erstaunlich, wie KI-Bots heute wie kleine digitale Sturmsoldaten Server überfallen können, ohne dass es eine rechtliche Grundlage gibt, um dem Einhalt zu gebieten. Man kann sich das bildlich vorstellen: Ein Unternehmen schickt so viele Leute, um in einem Laden einfach nur zu stöbern, dass kein echter Kunde mehr hineinkommt. Der Laden macht null Umsatz, kann jedoch nicht zwischen echten und falschen Kunden unterscheiden. Je länger dieses Spielchen dauert, desto wahrscheinlicher ist es, dass der Laden schließen muss. In der analogen Welt wäre das undenkbar, im Cyberspace jedoch bittere Realität.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Dirk Knop schreibt in »<a href="https://www.heise.de/news/KI-Bots-legen-Linux-News-Seite-und-weitere-lahm-10251997.html?seite=all" title="KI-Bots legen Linux-News-Seite und weitere lahm" target="_blank" >KI-Bots legen Linux-News-Seite und weitere lahm</a>« für heise.de</p>
+<blockquote>
+<p>KI-Bots würden sich selbst nicht als solche ausweisen. Das Einzige, was sie von der Webseite nicht lesen, sei die &ldquo;robots.txt&rdquo;, schiebt Corbet nach. Er beschreibt die derzeitige Situation als &ldquo;mehr als unhaltbar&rdquo;.</p>
+</blockquote>
+<p>Es ist erstaunlich, wie KI-Bots heute wie kleine digitale Sturmsoldaten Server überfallen können, ohne dass es eine rechtliche Grundlage gibt, um dem Einhalt zu gebieten. Man kann sich das bildlich vorstellen: Ein Unternehmen schickt so viele Leute, um in einem Laden einfach nur zu stöbern, dass kein echter Kunde mehr hineinkommt. Der Laden macht null Umsatz, kann jedoch nicht zwischen echten und falschen Kunden unterscheiden. Je länger dieses Spielchen dauert, desto wahrscheinlicher ist es, dass der Laden schließen muss. In der analogen Welt wäre das undenkbar, im Cyberspace jedoch bittere Realität.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Kleinen, zeitlich begrenzten Test</title>
+      <link>https://maik.io/notes/2024-11-14-kleinen-zeitlich-begrenzten-test/</link>
+      <pubDate>Thu, 14 Nov 2024 20:05:20 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-11-14-kleinen-zeitlich-begrenzten-test/</guid>
+      <description>&lt;p&gt;Andreas Knobloch schreibt in »&lt;a href=&#34;https://www.heise.de/news/Google-laesst-gegenueber-Verlagen-in-der-EU-die-Muskeln-spielen-10034578.html?seite=all&#34; title=&#34;Google demonstriert seine Macht gegenüber Zeitungsverlagen in der EU&#34; target=&#34;_blank&#34; &gt;Google demonstriert seine Macht gegenüber Zeitungsverlagen in der EU&lt;/a&gt;« für heise.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Der US-amerikanische Suchmaschinenkonzern Google demonstriert gegenüber Verlegern, Regulierungsbehörden und der Nachrichtenleserschaft Stärke, indem er alle Nachrichtenartikel von in der Europäischen Union (EU) ansässigen Verlagen aus seinen Suchergebnissen entfernt. Das kündigte das Unternehmen in einem Blogeintrag an. Google selbst spricht von einem &amp;ldquo;kleinen, zeitlich begrenzten Test&amp;rdquo;. Dieser solle die Auswirkungen auf den Datenverkehr und die Suchergebnisse zeigen.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Andreas Knobloch schreibt in »<a href="https://www.heise.de/news/Google-laesst-gegenueber-Verlagen-in-der-EU-die-Muskeln-spielen-10034578.html?seite=all" title="Google demonstriert seine Macht gegenüber Zeitungsverlagen in der EU" target="_blank" >Google demonstriert seine Macht gegenüber Zeitungsverlagen in der EU</a>« für heise.de</p>
+<blockquote>
+<p>Der US-amerikanische Suchmaschinenkonzern Google demonstriert gegenüber Verlegern, Regulierungsbehörden und der Nachrichtenleserschaft Stärke, indem er alle Nachrichtenartikel von in der Europäischen Union (EU) ansässigen Verlagen aus seinen Suchergebnissen entfernt. Das kündigte das Unternehmen in einem Blogeintrag an. Google selbst spricht von einem &ldquo;kleinen, zeitlich begrenzten Test&rdquo;. Dieser solle die Auswirkungen auf den Datenverkehr und die Suchergebnisse zeigen.</p>
+</blockquote>
+<p>Das klingt für mich nach Erpressung. Glücklicherweise wird bereits an einer <a href="https://betterweb.qwant.com/en/2024/11/08/ecosia-and-qwant-join-forces-to-develop-european-search-index/" target="_blank" >europäischen Alternative</a> gearbeitet.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Dreischichtbetrieb auch an Wochenenden</title>
+      <link>https://maik.io/notes/2024-08-12-dreischichtbetrieb-auch-an-wochenenden/</link>
+      <pubDate>Mon, 12 Aug 2024 19:42:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-08-12-dreischichtbetrieb-auch-an-wochenenden/</guid>
+      <description>&lt;p&gt;Florian Pillau schreibt in »&lt;a href=&#34;https://www.heise.de/news/FDP-moechte-Autofahren-erleichtern-und-Beschraenkungen-in-den-Staedten-lockern-9832430.html?seite=all&#34; title=&#34;FDP möchte  Autofahren erleichtern und Beschränkungen in den Städten lockern&#34; target=&#34;_blank&#34; &gt;FDP möchte  Autofahren erleichtern und Beschränkungen in den Städten lockern&lt;/a&gt;« für heise.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Zum anderen sollen Fahrradstraßen und Fußgängerzonen nach dem Plan der FDP eingeschränkt werden, künftig soll das nur noch im Rahmen eines übergeordneten, ganzheitlichen Konzepts möglich sein, in das Anwohner und Gewerbe einbezogen werden. Auf Straßenbaustellen soll zur Beschleunigung der Arbeiten im Dreischichtbetrieb auch an Wochenenden und nachts gearbeitet werden.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Florian Pillau schreibt in »<a href="https://www.heise.de/news/FDP-moechte-Autofahren-erleichtern-und-Beschraenkungen-in-den-Staedten-lockern-9832430.html?seite=all" title="FDP möchte  Autofahren erleichtern und Beschränkungen in den Städten lockern" target="_blank" >FDP möchte  Autofahren erleichtern und Beschränkungen in den Städten lockern</a>« für heise.de</p>
+<blockquote>
+<p>Zum anderen sollen Fahrradstraßen und Fußgängerzonen nach dem Plan der FDP eingeschränkt werden, künftig soll das nur noch im Rahmen eines übergeordneten, ganzheitlichen Konzepts möglich sein, in das Anwohner und Gewerbe einbezogen werden. Auf Straßenbaustellen soll zur Beschleunigung der Arbeiten im Dreischichtbetrieb auch an Wochenenden und nachts gearbeitet werden.</p>
+</blockquote>
+<p>Man fragt sich wirklich, in welchen Sphären die Autoren der Forderung schweben. Ich hoffe, dass die vielen Menschen in der Baubranche und Stadtplanung das lesen und es bei den kommenden Wahlen noch im Hinterkopf behalten.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Deutsche Infrastruktur</title>
+      <link>https://maik.io/notes/2024-06-26-deutsche-infrastruktur/</link>
+      <pubDate>Wed, 26 Jun 2024 22:33:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-06-26-deutsche-infrastruktur/</guid>
+      <description>&lt;p&gt;Jonas Schulze Pals schreibt in »&lt;a href=&#34;https://www.zeit.de/2024/28/probleme-deutsche-infrastruktur-em-deutsche-bahn-sanierung&#34; title=&#34;Deutsche Infrastruktur • Das Wichtigste aus Z&amp;#43;: Typisch deutsch&#34; target=&#34;_blank&#34; &gt;Deutsche Infrastruktur: Typisch deutsch&lt;/a&gt;« einen angenehm süffisanten Artikel über Infrastruktur in Deutschland.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Jonas Schulze Pals schreibt in »<a href="https://www.zeit.de/2024/28/probleme-deutsche-infrastruktur-em-deutsche-bahn-sanierung" title="Deutsche Infrastruktur • Das Wichtigste aus Z&#43;: Typisch deutsch" target="_blank" >Deutsche Infrastruktur: Typisch deutsch</a>« einen angenehm süffisanten Artikel über Infrastruktur in Deutschland.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Automobil-Mekka</title>
+      <link>https://maik.io/notes/2024-06-14-automobil-mekka/</link>
+      <pubDate>Fri, 14 Jun 2024 22:31:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-06-14-automobil-mekka/</guid>
+      <description>&lt;p&gt;Florian Pillau schreibt in »&lt;a href=&#34;https://www.heise.de/news/Bundesrat-billigt-Gesetzesreform-Mehr-Gruende-fuer-Schaffung-neuer-Tempo-30-Zonen-9764143.html?seite=all&#34; title=&#34;Bundesrat billigt Gesetzesreform: Mehr Gründe für Schaffung neuer Tempo-30-Zonen&#34; target=&#34;_blank&#34; &gt;Bundesrat billigt Gesetzesreform: Mehr Gründe für Schaffung neuer Tempo-30-Zonen&lt;/a&gt;« für heise.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Von nun an gelten zur Begründung gleichberechtigt auch Ziele des Klima- und Umweltschutzes, der Gesundheit und der städtebaulichen Entwicklung. Die Bestimmung muss nicht mehr zwingend die Verkehrssicherheit verbessern oder den Verkehrsfluss zu erleichtern. An Spielplätzen, viel begangenen Schul- und Fußgängerwegen sowie Streckenabschnitten bis zu 500 Metern zwischen zwei Tempo-30-Zonen sollen die Behörden jetzt leichter Tempo-30-Regelungen einrichten können.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Florian Pillau schreibt in »<a href="https://www.heise.de/news/Bundesrat-billigt-Gesetzesreform-Mehr-Gruende-fuer-Schaffung-neuer-Tempo-30-Zonen-9764143.html?seite=all" title="Bundesrat billigt Gesetzesreform: Mehr Gründe für Schaffung neuer Tempo-30-Zonen" target="_blank" >Bundesrat billigt Gesetzesreform: Mehr Gründe für Schaffung neuer Tempo-30-Zonen</a>« für heise.de</p>
+<blockquote>
+<p>Von nun an gelten zur Begründung gleichberechtigt auch Ziele des Klima- und Umweltschutzes, der Gesundheit und der städtebaulichen Entwicklung. Die Bestimmung muss nicht mehr zwingend die Verkehrssicherheit verbessern oder den Verkehrsfluss zu erleichtern. An Spielplätzen, viel begangenen Schul- und Fußgängerwegen sowie Streckenabschnitten bis zu 500 Metern zwischen zwei Tempo-30-Zonen sollen die Behörden jetzt leichter Tempo-30-Regelungen einrichten können.</p>
+</blockquote>
+<p>Die Tatsache, dass wir überhaupt eine gesetzliche Regelung dafür benötigen, unterstreicht einmal mehr unseren Status als nationales Automobil-Mekka.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Bekloppte Radwege</title>
+      <link>https://maik.io/notes/2022-01-26-bekloppte-radwege/</link>
+      <pubDate>Wed, 26 Jan 2022 15:29:32 +0100</pubDate>
+      <guid>https://maik.io/notes/2022-01-26-bekloppte-radwege/</guid>
+      <description>&lt;p&gt;Ich habe es hier im Blog schon das eine oder andere Mal bemängelt, die Radwege in Hamburg sind eine Katastrophe. Wie schlimm das ist, zeigt ein Video von STRG_F.&lt;/p&gt;
+&lt;h3 id=&#34;bekloppte-radwege-wie-schlimm-ist-es&#34;&gt;&lt;a href=&#34;https://www.youtube.com/watch?v=bpBDQnOyIlE&#34; title=&#34;Bekloppte Radwege: Wie schlimm ist es? | STRG_F&#34; target=&#34;_blank&#34; &gt;Bekloppte Radwege: Wie schlimm ist es?&lt;/a&gt;&lt;/h3&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Radwege, die einfach enden. Radwege, die unbefahrbar sind oder Radwege, auf denen Autos parken. Jede:r Radfahrende kennt diesen Irrsinn und den Struggle auf &amp;hellip;&amp;quot;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Statt die Lage zu verbessern, investiert die Stadt Hamburg &lt;a href=&#34;https://www.mopo.de/hamburg/rekord-in-hamburg-diese-kameras-ueberwachen-jetzt-hamburgs-radverkehr-37628294/&#34; target=&#34;_blank&#34; &gt;1,4 Millionen in Kameras&lt;/a&gt;.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Ich habe es hier im Blog schon das eine oder andere Mal bemängelt, die Radwege in Hamburg sind eine Katastrophe. Wie schlimm das ist, zeigt ein Video von STRG_F.</p>
+<h3 id="bekloppte-radwege-wie-schlimm-ist-es"><a href="https://www.youtube.com/watch?v=bpBDQnOyIlE" title="Bekloppte Radwege: Wie schlimm ist es? | STRG_F" target="_blank" >Bekloppte Radwege: Wie schlimm ist es?</a></h3>
+<blockquote>
+<p>Radwege, die einfach enden. Radwege, die unbefahrbar sind oder Radwege, auf denen Autos parken. Jede:r Radfahrende kennt diesen Irrsinn und den Struggle auf &hellip;&quot;</p>
+</blockquote>
+<p>Statt die Lage zu verbessern, investiert die Stadt Hamburg <a href="https://www.mopo.de/hamburg/rekord-in-hamburg-diese-kameras-ueberwachen-jetzt-hamburgs-radverkehr-37628294/" target="_blank" >1,4 Millionen in Kameras</a>.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>30 km/h</title>
+      <link>https://maik.io/notes/2021-05-11-30-km-h/</link>
+      <pubDate>Tue, 11 May 2021 21:09:00 +0200</pubDate>
+      <guid>https://maik.io/notes/2021-05-11-30-km-h/</guid>
+      <description>&lt;p&gt;Heise.de &lt;a href=&#34;https://www.heise.de/news/Spanien-fuehrt-30-km-h-Tempolimit-innerorts-ein-6043809.html&#34; title=&#34;Spanien führt 30-km/h-Tempolimit innerorts ein&#34; target=&#34;_blank&#34; &gt;berichtet&lt;/a&gt; darüber, dass Spanien sein Tempolimit innerorts großflächig auf 30 km/h begrenzt.&lt;/p&gt;
+&lt;p&gt;Ich begrüße die Entscheidung sehr. Es macht die Großstadt sicherer für E-Scooter- und Radfahrer sowie für Fußgänger.&lt;/p&gt;
+&lt;p&gt;Schon vor Jahren las ich davon, dass wir uns in Großstädten mit dem Auto durchschnittlich mit rund 30 km/h bewegen. Mit der Entscheidung Spaniens kommt man also nicht später ans Ziel, sondern Stressfreier und sicherer.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;In Spanien gilt ab sofort innerorts auf den meisten Straßen ein Tempolimit von 30 km/h. Enge Straßen mit nur einem Fahrstreifen, wie es sie vor allem in den Altstädten oft gibt, dürfen sogar nur mit maximal 20 km/h befahren werden. Nur auf Stadtstraßen mit mehr als einer Fahrbahn pro Richtung gilt noch 50. In Barcelona bestehe nun auf 75 Prozent aller Straßen ein Tempolimit von 30, schrieb die Zeitung La Vanguardia.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Heise.de <a href="https://www.heise.de/news/Spanien-fuehrt-30-km-h-Tempolimit-innerorts-ein-6043809.html" title="Spanien führt 30-km/h-Tempolimit innerorts ein" target="_blank" >berichtet</a> darüber, dass Spanien sein Tempolimit innerorts großflächig auf 30 km/h begrenzt.</p>
+<p>Ich begrüße die Entscheidung sehr. Es macht die Großstadt sicherer für E-Scooter- und Radfahrer sowie für Fußgänger.</p>
+<p>Schon vor Jahren las ich davon, dass wir uns in Großstädten mit dem Auto durchschnittlich mit rund 30 km/h bewegen. Mit der Entscheidung Spaniens kommt man also nicht später ans Ziel, sondern Stressfreier und sicherer.</p>
+<blockquote>
+<p>In Spanien gilt ab sofort innerorts auf den meisten Straßen ein Tempolimit von 30 km/h. Enge Straßen mit nur einem Fahrstreifen, wie es sie vor allem in den Altstädten oft gibt, dürfen sogar nur mit maximal 20 km/h befahren werden. Nur auf Stadtstraßen mit mehr als einer Fahrbahn pro Richtung gilt noch 50. In Barcelona bestehe nun auf 75 Prozent aller Straßen ein Tempolimit von 30, schrieb die Zeitung La Vanguardia.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>1,5 Quadratmeter am Straßenrand</title>
+      <link>https://maik.io/notes/2018-10-10-15-quadratmeter-am-strasenrand/</link>
+      <pubDate>Wed, 10 Oct 2018 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-10-10-15-quadratmeter-am-strasenrand/</guid>
+      <description>&lt;p&gt;&lt;a href=&#34;http://www.spiegel.de/auto/aktuell/umweltbundesamt-fordert-parkplatz-rueckbau-in-staedten-a-1232648.html&#34; target=&#34;_blank&#34; &gt;Umweltbundesamt fordert radikalen Parkplatz-Rückbau&lt;/a&gt;&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Für Autos sollten pro Einwohner langfristig nur noch 1,5 Quadratmeter am Straßenrand und auf Wohngrundstücken zur Verfügung stehen, schreibt die Behörde in einem Vorbericht für eine bundesweite Fußverkehrsstrategie. Derzeit haben Autos noch 4,5 Quadratmeter Platz. – Spiegel Online am &lt;a href=&#34;http://www.spiegel.de/auto/aktuell/umweltbundesamt-fordert-parkplatz-rueckbau-in-staedten-a-1232648.html&#34; target=&#34;_blank&#34; &gt;11. Oktober 2018&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Mutige Forderung für ein Autofahrerland. Trotzdem bin ich dafür.&lt;/p&gt;
+&lt;p&gt;Die Straße, in der ich wohne, ist trotz Tiefgaragen und Hinterhofparkplätzen immer zugeparkt. Die Vermutung liegt nahe, dass die Parker gar nicht in der Straße wohnen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><a href="http://www.spiegel.de/auto/aktuell/umweltbundesamt-fordert-parkplatz-rueckbau-in-staedten-a-1232648.html" target="_blank" >Umweltbundesamt fordert radikalen Parkplatz-Rückbau</a></p>
+<blockquote>
+<p>Für Autos sollten pro Einwohner langfristig nur noch 1,5 Quadratmeter am Straßenrand und auf Wohngrundstücken zur Verfügung stehen, schreibt die Behörde in einem Vorbericht für eine bundesweite Fußverkehrsstrategie. Derzeit haben Autos noch 4,5 Quadratmeter Platz. – Spiegel Online am <a href="http://www.spiegel.de/auto/aktuell/umweltbundesamt-fordert-parkplatz-rueckbau-in-staedten-a-1232648.html" target="_blank" >11. Oktober 2018</a></p>
+</blockquote>
+<p>Mutige Forderung für ein Autofahrerland. Trotzdem bin ich dafür.</p>
+<p>Die Straße, in der ich wohne, ist trotz Tiefgaragen und Hinterhofparkplätzen immer zugeparkt. Die Vermutung liegt nahe, dass die Parker gar nicht in der Straße wohnen.</p>
+<p>Die Spitze des Absurden ist dann noch, das in dieser kleinen Straße regelmäßig und teils Monate lang, Boote, Wohnwaagen oder große Transporter geparkt werden.</p>
+<p>Ich finde, wer eine Firme mit Fuhrpark hat oder das Geld sich ein Boot oder Wohnwagen zu kaufen, der muss auch das Geld für eine Garage oder Privatparkplatz aufbringen können.Alles andere badet die Gemeinschaft aus.</p>
+<p>Mein Besuch rate ich während dessen, weiterhin lieber mit den Nahverkehr zukommen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Traffic @ Madrid 2018</title>
+      <link>https://maik.io/notes/2018-08-23-traffic-madrid-2018/</link>
+      <pubDate>Thu, 23 Aug 2018 00:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-08-23-traffic-madrid-2018/</guid>
+      <description>&lt;p&gt;&lt;a href=&#34;http://file.maik.io/2018/2018-traffic.mp4&#34; target=&#34;_blank&#34; &gt;Video ansehen&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><a href="http://file.maik.io/2018/2018-traffic.mp4" target="_blank" >Video ansehen</a></p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>TripMode</title>
+      <link>https://maik.io/notes/2017-06-03-tripmode/</link>
+      <pubDate>Sat, 03 Jun 2017 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2017-06-03-tripmode/</guid>
+      <description>&lt;h3 id=&#34;tripmode-&#34;&gt;&lt;a href=&#34;https://www.tripmode.ch/&#34; target=&#34;_blank&#34; &gt;TripMode →&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Sehr gutes Tool, wenn man sein mobiles Datenvolumen sinnvoll am Mac nutzen möchte.&lt;/p&gt;
+&lt;p&gt;Im Grunde ist TripMode eine Art umgekehrte Firewall. Es regelt nicht, welche Dienste reinkommen, sondern welche nach außen kommunizieren dürfen. Also, welche Programme mit dem Internet sprechen dürfen und welche nicht.&lt;/p&gt;
+&lt;p&gt;Es macht zum Beispiel wenig Sinn, ein Backup über eine mobile Datenverbindung zu machen. Das Datenvolumen ist dann sehr schnell aufgebraucht.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<h3 id="tripmode-"><a href="https://www.tripmode.ch/" target="_blank" >TripMode →</a></h3>
+<p>Sehr gutes Tool, wenn man sein mobiles Datenvolumen sinnvoll am Mac nutzen möchte.</p>
+<p>Im Grunde ist TripMode eine Art umgekehrte Firewall. Es regelt nicht, welche Dienste reinkommen, sondern welche nach außen kommunizieren dürfen. Also, welche Programme mit dem Internet sprechen dürfen und welche nicht.</p>
+<p>Es macht zum Beispiel wenig Sinn, ein Backup über eine mobile Datenverbindung zu machen. Das Datenvolumen ist dann sehr schnell aufgebraucht.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Tragfic</title>
+      <link>https://maik.io/notes/2013-01-15-tragfic/</link>
+      <pubDate>Mon, 14 Jan 2013 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2013-01-15-tragfic/</guid>
+      <description>&lt;p&gt;Das Bild ist in Hamburg-Barmbek entstanden und habe ich mit der App Afterglow überarbeitet.&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;https://file.maik.io/2013/2013-01-tragfic.jpg&#34; alt=&#34;&#34;  /&gt;
+&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Das Bild ist in Hamburg-Barmbek entstanden und habe ich mit der App Afterglow überarbeitet.</p>
+<p><img loading="lazy" src="https://file.maik.io/2013/2013-01-tragfic.jpg" alt=""  />
+</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

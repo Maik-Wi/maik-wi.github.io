@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>model on maik.io</title>
+    <link>https://maik.io/tags/model/</link>
+    <description>Recent content in model on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Fri, 07 Nov 2025 20:57:28 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/model/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>92 %</title>
+      <link>https://maik.io/notes/2025-11-07-92-prozent/</link>
+      <pubDate>Fri, 07 Nov 2025 20:57:28 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-11-07-92-prozent/</guid>
+      <description>&lt;p&gt;Die Untersuchung »&lt;a href=&#34;https://arxiv.org/pdf/2511.03247&#34; target=&#34;_blank&#34; &gt;Death by a Thousand Prompts: Open Model Vulnerability Analysis&lt;/a&gt;« von Cisco zeigt, dass sogenannte Multi-Turn-Jailbreaks bei offenen KI-Modellen (Open-Weight-LLMs) in bis zu 92 % der Fälle erfolgreich sind und damit gravierende Sicherheitslücken in deren Architektur offenlegen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Die Untersuchung »<a href="https://arxiv.org/pdf/2511.03247" target="_blank" >Death by a Thousand Prompts: Open Model Vulnerability Analysis</a>« von Cisco zeigt, dass sogenannte Multi-Turn-Jailbreaks bei offenen KI-Modellen (Open-Weight-LLMs) in bis zu 92 % der Fälle erfolgreich sind und damit gravierende Sicherheitslücken in deren Architektur offenlegen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Freeware blobs</title>
+      <link>https://maik.io/notes/2024-10-28-freeware-blobs/</link>
+      <pubDate>Mon, 28 Oct 2024 19:24:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-10-28-freeware-blobs/</guid>
+      <description>&lt;p&gt;Im Blogbeitrag »&lt;a href=&#34;https://tante.cc/2024/10/16/does-open-source-ai-really-exist/&#34; title=&#34;Does Open Source AI really exist? | tante&#34; target=&#34;_blank&#34; &gt;Does Open Source AI really exist?&lt;/a&gt;« seines Blogs tante.cc erläutert Jürgen Geuter treffend, warum die gängigen Definitionen von Open Source AI den vier Freiheiten von Open Source nicht vollständig gerecht werden.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;The Open Source models we see today are proprietary freeware blobs. Which is potentially marginally better than OpenAI’s fully closed approach but really only marginally.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Im Blogbeitrag »<a href="https://tante.cc/2024/10/16/does-open-source-ai-really-exist/" title="Does Open Source AI really exist? | tante" target="_blank" >Does Open Source AI really exist?</a>« seines Blogs tante.cc erläutert Jürgen Geuter treffend, warum die gängigen Definitionen von Open Source AI den vier Freiheiten von Open Source nicht vollständig gerecht werden.</p>
+<blockquote>
+<p>The Open Source models we see today are proprietary freeware blobs. Which is potentially marginally better than OpenAI’s fully closed approach but really only marginally.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Nicht einfach reparieren</title>
+      <link>https://maik.io/notes/2024-05-02-nicht-einfach-reparieren/</link>
+      <pubDate>Thu, 02 May 2024 19:52:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-05-02-nicht-einfach-reparieren/</guid>
+      <description>&lt;p&gt;Ich habe etwas Neues gelernt! Obwohl es beinahe offensichtlich ist, war es mir nicht klar. Aktuell können wir fehlerhafte Large Language Models nicht einfach reparieren, wenn sie Fehler machen oder falsche Informationen verbreiten. Das liegt daran, dass LLMs mithilfe neuronaler Netze kreiert werden. Neuronale Netze lernen eigenständig und erstellen mathematische Wahrscheinlichkeiten, indem sie bestimmte Dinge wiederholt mit kleinen Abweichungen berechnen. Wenn man also etwas im LLM ändern möchte, müsste man unzählige dieser Wahrscheinlichkeiten anpassen. Dieser Prozess ist so aufwendig, dass es einfacher ist, ein neues LLM zu erstellen. Deshalb werden GPTs auch in größeren Versionssprüngen veröffentlicht.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Ich habe etwas Neues gelernt! Obwohl es beinahe offensichtlich ist, war es mir nicht klar. Aktuell können wir fehlerhafte Large Language Models nicht einfach reparieren, wenn sie Fehler machen oder falsche Informationen verbreiten. Das liegt daran, dass LLMs mithilfe neuronaler Netze kreiert werden. Neuronale Netze lernen eigenständig und erstellen mathematische Wahrscheinlichkeiten, indem sie bestimmte Dinge wiederholt mit kleinen Abweichungen berechnen. Wenn man also etwas im LLM ändern möchte, müsste man unzählige dieser Wahrscheinlichkeiten anpassen. Dieser Prozess ist so aufwendig, dass es einfacher ist, ein neues LLM zu erstellen. Deshalb werden GPTs auch in größeren Versionssprüngen veröffentlicht.</p>
+<p>Zu dem Thema schrieb Katharine Miller den interessanten Artikel »<a href="https://hai.stanford.edu/news/how-do-we-fix-and-update-large-language-models" title="Machine Learning - How Do We Fix and Update Large Language Models?" target="_blank" >How Do We Fix and Update Large Language Models?</a>« für stanford.edu schon im Februar 2023.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Another year of updates</title>
+      <link>https://maik.io/notes/2024-02-19-another-year-of-updates/</link>
+      <pubDate>Mon, 19 Feb 2024 21:03:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-02-19-another-year-of-updates/</guid>
+      <description>&lt;p&gt;In Zukunft könnte sich das bisherige Versprechen von UnRaid, &amp;ldquo;Einmal kaufen, für immer nutzen. Kein Abo. Keine versteckten Gebühren.&amp;rdquo;, möglicherweise ändern.&lt;/p&gt;
+&lt;p&gt;Unraid schreibt in »&lt;a href=&#34;https://unraid.net/blog/pricing-change&#34; title=&#34;Upcoming Changes to Unraid OS Pricing&#34; target=&#34;_blank&#34; &gt;Upcoming Changes to Unraid OS Pricing&lt;/a&gt;« auf unraid.net&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;These will function similarly to the current Basic, Plus, and Pro licenses, with the main difference being that the Starter and Unleashed licenses will come with one year of software updates. After that, customers will be able to pay an OPTIONAL extension fee, which makes them eligible for another year of updates. If you choose not to renew, no problem.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>In Zukunft könnte sich das bisherige Versprechen von UnRaid, &ldquo;Einmal kaufen, für immer nutzen. Kein Abo. Keine versteckten Gebühren.&rdquo;, möglicherweise ändern.</p>
+<p>Unraid schreibt in »<a href="https://unraid.net/blog/pricing-change" title="Upcoming Changes to Unraid OS Pricing" target="_blank" >Upcoming Changes to Unraid OS Pricing</a>« auf unraid.net</p>
+<blockquote>
+<p>These will function similarly to the current Basic, Plus, and Pro licenses, with the main difference being that the Starter and Unleashed licenses will come with one year of software updates. After that, customers will be able to pay an OPTIONAL extension fee, which makes them eligible for another year of updates. If you choose not to renew, no problem.</p>
+</blockquote>
+<p>Es bleibt zu hoffen, dass die Einführung eines Abonnement-Modells nicht das Engagement der Community beeinträchtigt.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

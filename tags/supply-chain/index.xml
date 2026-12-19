@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>supply chain on maik.io</title>
+    <link>https://maik.io/tags/supply-chain/</link>
+    <description>Recent content in supply chain on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Fri, 17 Apr 2026 13:17:12 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/supply-chain/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>S-o-u-v-e-r-ä-n-i-t-ä-t</title>
+      <link>https://maik.io/notes/2026-04-17-s-o-u-v-e-r-ae-n-i-t-ae-t/</link>
+      <pubDate>Fri, 17 Apr 2026 13:17:12 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-04-17-s-o-u-v-e-r-ae-n-i-t-ae-t/</guid>
+      <description>&lt;p&gt;Tagesspiegel Background schreibt in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/schwarz-digits-stellt-souveraenitaets-modell-vor&#34; title=&#34;Digitale Souveränität: Schwarz Digits stellt Souveränitäts-Modell vor - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;Digitale Souveränität: Schwarz Digits stellt Souveränitäts-Modell vor&lt;/a&gt;«&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Mit einem Reifegrad-Modell wird dabei die digitale Souveränität von IT-Services in vier Stufen bewertet: Basic, Initial, Advanced und Future-Proof. Innerhalb dieses „Sovereignty Maturity Level Framework“ gibt es einen Katalog mit mehr als 100 Kriterien. Dabei orientiert sich Schwarz am Cloud Sovereignty Framework der Europäischen Kommission. Beide haben acht beziehungsweise neun Souveränitätsdimensionen definiert:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Strategische Souveränität&lt;/li&gt;
+&lt;li&gt;Juristische Souveränität&lt;/li&gt;
+&lt;li&gt;Datensouveränität (und KI)&lt;/li&gt;
+&lt;li&gt;Operationale Souveränität&lt;/li&gt;
+&lt;li&gt;Lieferkettensouveränität&lt;/li&gt;
+&lt;li&gt;Technologische Souveränität&lt;/li&gt;
+&lt;li&gt;Souveränität bei Sicherheit/Compliance&lt;/li&gt;
+&lt;li&gt;Nachhaltigkeit&lt;/li&gt;
+&lt;li&gt;Künstliche Intelligenz&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Tagesspiegel Background schreibt in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/schwarz-digits-stellt-souveraenitaets-modell-vor" title="Digitale Souveränität: Schwarz Digits stellt Souveränitäts-Modell vor - Tagesspiegel Background" target="_blank" >Digitale Souveränität: Schwarz Digits stellt Souveränitäts-Modell vor</a>«</p>
+<blockquote>
+<p>Mit einem Reifegrad-Modell wird dabei die digitale Souveränität von IT-Services in vier Stufen bewertet: Basic, Initial, Advanced und Future-Proof. Innerhalb dieses „Sovereignty Maturity Level Framework“ gibt es einen Katalog mit mehr als 100 Kriterien. Dabei orientiert sich Schwarz am Cloud Sovereignty Framework der Europäischen Kommission. Beide haben acht beziehungsweise neun Souveränitätsdimensionen definiert:</p>
+<ul>
+<li>Strategische Souveränität</li>
+<li>Juristische Souveränität</li>
+<li>Datensouveränität (und KI)</li>
+<li>Operationale Souveränität</li>
+<li>Lieferkettensouveränität</li>
+<li>Technologische Souveränität</li>
+<li>Souveränität bei Sicherheit/Compliance</li>
+<li>Nachhaltigkeit</li>
+<li>Künstliche Intelligenz</li>
+</ul>
+</blockquote>
+<p>Der Begriff digitale Souveränität ist aus meiner Sicht bereits verbrannt. Souveränt ist, wer selbstbestimmt handelt und künftig handeln kann. Alles andere ist reines Souveränitätsmarketing.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>overworked and volunteer maintainers</title>
+      <link>https://maik.io/notes/2024-12-17-overworked-and-volunteer-maintainers/</link>
+      <pubDate>Tue, 17 Dec 2024 20:12:44 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-12-17-overworked-and-volunteer-maintainers/</guid>
+      <description>&lt;p&gt;Obwohl der Artikel von Randy Bias, betitelt »&lt;a href=&#34;https://thenewstack.io/avoiding-a-geopolitical-open-source-apocalypse/&#34; title=&#34;Avoiding a Geopolitical Open Source Apocalypse&#34; target=&#34;_blank&#34; &gt;Avoiding a Geopolitical Open Source Apocalypse&lt;/a&gt;«, schon etwas zurückliegt - er wurde im Oktober 2024 veröffentlicht - bleibt er nach wie vor relevant. Die Publikation ist auf thenewstack.io zu finden und liefert gute Gedankenanstöße bzgl der Zusammenarbeit der Ost- und Westmächte für ein gemeinsames sicheres Open-Source-Ökosystem.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Some think that open source software is generally more secure, but is it? Open source software mainly made in the West has well-documented security issues of its own, due in part to its heavy reliance on overworked and volunteer maintainers.  Securing open source software requires time, energy and diligence. Unfortunately, many projects are very thinly resourced and lack the expertise required to look for security risks diligently.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Obwohl der Artikel von Randy Bias, betitelt »<a href="https://thenewstack.io/avoiding-a-geopolitical-open-source-apocalypse/" title="Avoiding a Geopolitical Open Source Apocalypse" target="_blank" >Avoiding a Geopolitical Open Source Apocalypse</a>«, schon etwas zurückliegt - er wurde im Oktober 2024 veröffentlicht - bleibt er nach wie vor relevant. Die Publikation ist auf thenewstack.io zu finden und liefert gute Gedankenanstöße bzgl der Zusammenarbeit der Ost- und Westmächte für ein gemeinsames sicheres Open-Source-Ökosystem.</p>
+<blockquote>
+<p>Some think that open source software is generally more secure, but is it? Open source software mainly made in the West has well-documented security issues of its own, due in part to its heavy reliance on overworked and volunteer maintainers.  Securing open source software requires time, energy and diligence. Unfortunately, many projects are very thinly resourced and lack the expertise required to look for security risks diligently.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Abhängigkeiten sogar um das Fünf- bis Sechsfache erhöhen</title>
+      <link>https://maik.io/notes/2024-08-13-abhaengigkeiten-sogar-um-das-fuenf--bis-sechsfache-erhoehen/</link>
+      <pubDate>Tue, 13 Aug 2024 19:58:00 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-08-13-abhaengigkeiten-sogar-um-das-fuenf--bis-sechsfache-erhoehen/</guid>
+      <description>&lt;p&gt;Robert Lippert schreibt in »&lt;a href=&#34;https://www.heise.de/news/Software-Security-Entwickler-ertrinken-in-technischen-Schulden-9829755.html?seite=all&#34; title=&#34;Software Security: Entwickler ertrinken in technischen Schulden&#34; target=&#34;_blank&#34; &gt;Entwickler ertrinken in technischen Schulden&lt;/a&gt;« für heise.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Die Ursachen für Sicherheitsprobleme sind laut Studie dabei nicht so eindeutig identifizierbar, wie viele Menschen meinen. 70,2 Prozent der untersuchten Anwendungen weisen sicherheitsrelevante Fehler in Drittanbietercode auf, wie eingebundenen Bibliotheken oder quelloffenem Code; doch auch unternehmenseigene Anwendungen sind zu 63,4 Prozent mit Fehlern ihrer Development-Teams belastet.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Die Anzahl der direkten und transitiven Abhängigkeiten variiert dabei je nach Programmiersprache, wobei die &amp;ldquo;Abhängigkeiten der Abhängigkeiten&amp;rdquo; in den meisten Fällen die Lieferkette verdoppeln. Sprachen wie Java und JavaScript können die Zahl der Abhängigkeiten sogar um das Fünf- bis Sechsfache erhöhen.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Robert Lippert schreibt in »<a href="https://www.heise.de/news/Software-Security-Entwickler-ertrinken-in-technischen-Schulden-9829755.html?seite=all" title="Software Security: Entwickler ertrinken in technischen Schulden" target="_blank" >Entwickler ertrinken in technischen Schulden</a>« für heise.de</p>
+<blockquote>
+<p>Die Ursachen für Sicherheitsprobleme sind laut Studie dabei nicht so eindeutig identifizierbar, wie viele Menschen meinen. 70,2 Prozent der untersuchten Anwendungen weisen sicherheitsrelevante Fehler in Drittanbietercode auf, wie eingebundenen Bibliotheken oder quelloffenem Code; doch auch unternehmenseigene Anwendungen sind zu 63,4 Prozent mit Fehlern ihrer Development-Teams belastet.</p>
+</blockquote>
+<blockquote>
+<p>Die Anzahl der direkten und transitiven Abhängigkeiten variiert dabei je nach Programmiersprache, wobei die &ldquo;Abhängigkeiten der Abhängigkeiten&rdquo; in den meisten Fällen die Lieferkette verdoppeln. Sprachen wie Java und JavaScript können die Zahl der Abhängigkeiten sogar um das Fünf- bis Sechsfache erhöhen.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>world’s greatest software supply chain</title>
+      <link>https://maik.io/notes/2024-05-25-worlds-greatest-software-supply-chain/</link>
+      <pubDate>Sat, 25 May 2024 21:31:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-05-25-worlds-greatest-software-supply-chain/</guid>
+      <description>&lt;p&gt;Justin Dorfman schreibt in »&lt;a href=&#34;https://opensource.net/when-open-source-mistaken-identity-scandal/&#34; target=&#34;_blank&#34; &gt;When Open Source turns sour: A brush with mistaken identity&lt;/a&gt;« für opensource.net&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Open Source is undoubtedly one of the best communities I’ve ever had the pleasure of being a part of. It’s filled with amazing people who genuinely care about the world’s greatest software supply chain. However, this also attracts negative elements, which can lead to finger-pointing that inadvertently harms innocent contributors, the sustainability of the ecosystem, and, most importantly, the community.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Justin Dorfman schreibt in »<a href="https://opensource.net/when-open-source-mistaken-identity-scandal/" target="_blank" >When Open Source turns sour: A brush with mistaken identity</a>« für opensource.net</p>
+<blockquote>
+<p>Open Source is undoubtedly one of the best communities I’ve ever had the pleasure of being a part of. It’s filled with amazing people who genuinely care about the world’s greatest software supply chain. However, this also attracts negative elements, which can lead to finger-pointing that inadvertently harms innocent contributors, the sustainability of the ecosystem, and, most importantly, the community.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

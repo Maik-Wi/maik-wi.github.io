@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>dieter petereit on maik.io</title>
+    <link>https://maik.io/tags/dieter-petereit/</link>
+    <description>Recent content in dieter petereit on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Sun, 20 Apr 2025 08:13:05 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/dieter-petereit/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>statistisch am wahrscheinlichsten</title>
+      <link>https://maik.io/notes/2025-04-20-statistisch-am-wahrscheinlichsten/</link>
+      <pubDate>Sun, 20 Apr 2025 08:13:05 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-04-20-statistisch-am-wahrscheinlichsten/</guid>
+      <description>&lt;p&gt;Dieter Petereit schreibt in »&lt;a href=&#34;https://t3n.de/news/openai-o3-o4-mini-nachdenken-ki-smart-reasoning-1683718&#34; title=&#34;OpenAI o3 und o4-mini: Warum längeres Nachdenken die KI wirklich smart macht - t3n – digital pioneers&#34; target=&#34;_blank&#34; &gt;OpenAI o3 und o4-mini: Warum längeres Nachdenken die KI wirklich smart macht&lt;/a&gt;« für t3n.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Erstmals können diese Modelle agentenhaft agieren. Sie nutzen und kombinieren eigenständig alle verfügbaren Werkzeuge innerhalb von ChatGPT – von der Websuche über die Datenanalyse mit Python bis hin zur Bildanalyse und sogar Bilderzeugung. Sie entscheiden selbst, wann und wie sie diese Tools einsetzen, um komplexe, vielschichtige Probleme zu lösen. Dazu benötigen sie mehr Bedenkzeit.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Dieter Petereit schreibt in »<a href="https://t3n.de/news/openai-o3-o4-mini-nachdenken-ki-smart-reasoning-1683718" title="OpenAI o3 und o4-mini: Warum längeres Nachdenken die KI wirklich smart macht - t3n – digital pioneers" target="_blank" >OpenAI o3 und o4-mini: Warum längeres Nachdenken die KI wirklich smart macht</a>« für t3n.de</p>
+<blockquote>
+<p>Erstmals können diese Modelle agentenhaft agieren. Sie nutzen und kombinieren eigenständig alle verfügbaren Werkzeuge innerhalb von ChatGPT – von der Websuche über die Datenanalyse mit Python bis hin zur Bildanalyse und sogar Bilderzeugung. Sie entscheiden selbst, wann und wie sie diese Tools einsetzen, um komplexe, vielschichtige Probleme zu lösen. Dazu benötigen sie mehr Bedenkzeit.</p>
+</blockquote>
+<p>Ich habe das Gefühl, dass KI nicht wirklich schlauer wird. Sie wirkt nur so. In Wirklichkeit scheinen die Antworten immer ähnlicher zu werden.</p>
+<p>Warum denke ich das? Die aktuellen GPTs versuchen oft, deinen Prompt auf verschiedene Arten zu verstehen. Die „KI“ prüft, was du wahrscheinlich gemeint hast. Dabei orientiert sie sich daran, was viele andere in ähnlichen Fällen gemeint haben. Dieses Prinzip gilt auch für die Antwort. Du bekommst nicht unbedingt die beste Antwort, sondern die Antwort, die statistisch am wahrscheinlichsten passt.</p>
+<p>Das ist nicht automatisch schlecht. Es gibt Situationen, in denen genau das sinnvoll ist. Mir geht es nur darum, ein Bewusstsein dafür zu schaffen. Wer mit dem Tool arbeitet, sollte ungefähr wissen, wie es funktioniert.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

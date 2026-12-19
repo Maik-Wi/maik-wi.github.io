@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>patches on maik.io</title>
+    <link>https://maik.io/tags/patches/</link>
+    <description>Recent content in patches on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Fri, 09 Oct 2026 13:45:42 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/patches/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Öffentlich unbekannten Zustand</title>
+      <link>https://maik.io/notes/2026-10-09-oeffentlich-unbekannten-zustand/</link>
+      <pubDate>Fri, 09 Oct 2026 13:45:42 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-10-09-oeffentlich-unbekannten-zustand/</guid>
+      <description>&lt;p&gt;Udo Seidel schreibt in »&lt;a href=&#34;https://www.heise.de/news/Warum-Open-Source-Patches-in-Banken-oft-nicht-ankommen-11481898.html?seite=all&#34; title=&#34;Warum Open-Source-Patches in Banken oft nicht ankommen&#34; target=&#34;_blank&#34; &gt;Warum Open-Source-Patches in Banken oft nicht ankommen&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Es ist bekannt, dass es Wochen, Monate, manchmal sogar Jahre dauern kann, bis ein Sicherheitspatch aus dem Quellcode-Repository in der Produktivumgebung einer Bank landet. Es ist aber noch schlimmer, denn oft genug patchen die Firmen die Software selbst. Allerdings bleibt diese Änderung der Community verborgen. Die Banken verfolgen folgende Prozedur: Klonen, Patchen, Neuabgleich mit dem offiziellen Repo, Patchen, … und so weiter. Auf diese Weise – und das ist nur ein fiktives Beispiel – kann eine Bank auch im Jahr 2026 noch einen Apache-Webserver in der Version 2.2.x betreiben. Sprich: es gibt Software in einem öffentlich unbekannten Zustand in der IT von Finanzinstituten. Dieser Zustand ist nicht neu und ließ sich bis vor ein paar Monaten auch „wegdiskutieren“.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Udo Seidel schreibt in »<a href="https://www.heise.de/news/Warum-Open-Source-Patches-in-Banken-oft-nicht-ankommen-11481898.html?seite=all" title="Warum Open-Source-Patches in Banken oft nicht ankommen" target="_blank" >Warum Open-Source-Patches in Banken oft nicht ankommen</a>« für heise.de:</p>
+<blockquote>
+<p>Es ist bekannt, dass es Wochen, Monate, manchmal sogar Jahre dauern kann, bis ein Sicherheitspatch aus dem Quellcode-Repository in der Produktivumgebung einer Bank landet. Es ist aber noch schlimmer, denn oft genug patchen die Firmen die Software selbst. Allerdings bleibt diese Änderung der Community verborgen. Die Banken verfolgen folgende Prozedur: Klonen, Patchen, Neuabgleich mit dem offiziellen Repo, Patchen, … und so weiter. Auf diese Weise – und das ist nur ein fiktives Beispiel – kann eine Bank auch im Jahr 2026 noch einen Apache-Webserver in der Version 2.2.x betreiben. Sprich: es gibt Software in einem öffentlich unbekannten Zustand in der IT von Finanzinstituten. Dieser Zustand ist nicht neu und ließ sich bis vor ein paar Monaten auch „wegdiskutieren“.</p>
+</blockquote>
+<p>In dem Artikel wird der Gedanke eines Risk-Navigators skizziert. Ich zweifle, dass sich das wirklich durchsetzen wird, auch wenn ich die Idee für sinnvoll halte.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Ohne jegliche Nutzerinteraktion Schadcode auszuführen</title>
+      <link>https://maik.io/notes/2024-08-14-ohne-jegliche-nutzerinteraktion-schadcode-auszufuehren/</link>
+      <pubDate>Wed, 14 Aug 2024 19:33:01 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-08-14-ohne-jegliche-nutzerinteraktion-schadcode-auszufuehren/</guid>
+      <description>&lt;p&gt;Marc Stöckel schreibt in »&lt;a href=&#34;https://www.golem.de/news/ohne-nutzerinteraktion-windows-systeme-per-ipv6-aus-der-ferne-angreifbar-2408-188014.html&#34; title=&#34;Ohne Nutzerinteraktion: Windows-Systeme per IPv6 aus der Ferne angreifbar&#34; target=&#34;_blank&#34; &gt;Windows-Systeme per IPv6 aus der Ferne angreifbar&lt;/a&gt;« für golem.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;In allen gängigen Windows-Versionen klafft eine äußerst gefährliche Sicherheitslücke, die es Angreifern ermöglicht, auf einem anfälligen Zielsystem aus der Ferne und ohne jegliche Nutzerinteraktion Schadcode auszuführen. Die besagte Schwachstelle ist als CVE-2024-38063 registriert und erreicht mit einem CVSS von 9,8 einen kritischen Schweregrad.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Marc Stöckel schreibt in »<a href="https://www.golem.de/news/ohne-nutzerinteraktion-windows-systeme-per-ipv6-aus-der-ferne-angreifbar-2408-188014.html" title="Ohne Nutzerinteraktion: Windows-Systeme per IPv6 aus der Ferne angreifbar" target="_blank" >Windows-Systeme per IPv6 aus der Ferne angreifbar</a>« für golem.de</p>
+<blockquote>
+<p>In allen gängigen Windows-Versionen klafft eine äußerst gefährliche Sicherheitslücke, die es Angreifern ermöglicht, auf einem anfälligen Zielsystem aus der Ferne und ohne jegliche Nutzerinteraktion Schadcode auszuführen. Die besagte Schwachstelle ist als CVE-2024-38063 registriert und erreicht mit einem CVSS von 9,8 einen kritischen Schweregrad.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

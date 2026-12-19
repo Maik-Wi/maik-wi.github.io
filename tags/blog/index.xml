@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>blog on maik.io</title>
+    <link>https://maik.io/tags/blog/</link>
+    <description>Recent content in blog on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Thu, 17 Oct 2024 17:20:00 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/blog/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>inlovewithpda.com</title>
+      <link>https://maik.io/notes/2024-10-17-inlovewithpda-com/</link>
+      <pubDate>Thu, 17 Oct 2024 17:20:00 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-10-17-inlovewithpda-com/</guid>
+      <description>&lt;p&gt;Heute habe ich meine RSS-Feeds durchgesehen und dabei einige Blogs entdeckt, die seit längerem keine neuen Beiträge veröffentlicht haben. Dabei ist mir aufgefallen, dass &lt;a href=&#34;https://nasendackel.de&#34; target=&#34;_blank&#34; &gt;nasendackel.de&lt;/a&gt; inzwischen offline ist. Besonders geschätzt habe ich an Christophs Blog seine kreativen Beiträge und das innovative Design. Christoph konzentriert seine Energie nun auf &lt;a href=&#34;https://inlovewithpda.com&#34; target=&#34;_blank&#34; &gt;inlovewithpda.com&lt;/a&gt;, ein weiteres wunderschön gestaltetes Blog.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Heute habe ich meine RSS-Feeds durchgesehen und dabei einige Blogs entdeckt, die seit längerem keine neuen Beiträge veröffentlicht haben. Dabei ist mir aufgefallen, dass <a href="https://nasendackel.de" target="_blank" >nasendackel.de</a> inzwischen offline ist. Besonders geschätzt habe ich an Christophs Blog seine kreativen Beiträge und das innovative Design. Christoph konzentriert seine Energie nun auf <a href="https://inlovewithpda.com" target="_blank" >inlovewithpda.com</a>, ein weiteres wunderschön gestaltetes Blog.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Hello Darkness</title>
+      <link>https://maik.io/notes/2020-03-31-hello-darkness/</link>
+      <pubDate>Tue, 31 Mar 2020 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2020-03-31-hello-darkness/</guid>
+      <description>&lt;p&gt;Solltet ihr ein Gerät nutzen, das einen Darkmode hat, so färbt sich dieses kleine Blog nun auch entsprechend eurer Systemeinstellung.&lt;/p&gt;
+&lt;p&gt;Mit Hilfe der &lt;a href=&#34;https://adactio.com/journal/15941&#34; target=&#34;_blank&#34; &gt;Beschreibung von Jeremy Keith&lt;/a&gt; konnte ich das ganz schnell umsetzen.&lt;/p&gt;
+&lt;p&gt;Eigentlich ist es sehr, sehr einfach. Einfach den folgenden Code in seine &lt;code&gt;style.css&lt;/code&gt; packen und die gewünschten CSS-Eigenschaften für den Darkmode hinterlegen.&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-css&#34; data-lang=&#34;css&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;p&#34;&gt;@&lt;/span&gt;&lt;span class=&#34;k&#34;&gt;media&lt;/span&gt; &lt;span class=&#34;o&#34;&gt;(&lt;/span&gt;&lt;span class=&#34;nt&#34;&gt;prefers-color-scheme&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;:&lt;/span&gt; &lt;span class=&#34;nt&#34;&gt;dark&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;)&lt;/span&gt; &lt;span class=&#34;p&#34;&gt;{&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;  &lt;span class=&#34;c&#34;&gt;/* Darkmode CSS-Eigenschaften hier */&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;p&#34;&gt;}&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Man könnte jetzt noch überlegen, ob man einen Schalter im Blog möchte, mit dem man die Einstellung überschreiben kann. Thomas Steiner beschreibt das &lt;a href=&#34;https://web.dev/prefers-color-scheme/&#34; target=&#34;_blank&#34; &gt;hier&lt;/a&gt; auch ganz gut.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Solltet ihr ein Gerät nutzen, das einen Darkmode hat, so färbt sich dieses kleine Blog nun auch entsprechend eurer Systemeinstellung.</p>
+<p>Mit Hilfe der <a href="https://adactio.com/journal/15941" target="_blank" >Beschreibung von Jeremy Keith</a> konnte ich das ganz schnell umsetzen.</p>
+<p>Eigentlich ist es sehr, sehr einfach. Einfach den folgenden Code in seine <code>style.css</code> packen und die gewünschten CSS-Eigenschaften für den Darkmode hinterlegen.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-css" data-lang="css"><span class="line"><span class="cl"><span class="p">@</span><span class="k">media</span> <span class="o">(</span><span class="nt">prefers-color-scheme</span><span class="o">:</span> <span class="nt">dark</span><span class="o">)</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">  <span class="c">/* Darkmode CSS-Eigenschaften hier */</span>
+</span></span><span class="line"><span class="cl"><span class="p">}</span>
+</span></span></code></pre></div><p>Man könnte jetzt noch überlegen, ob man einen Schalter im Blog möchte, mit dem man die Einstellung überschreiben kann. Thomas Steiner beschreibt das <a href="https://web.dev/prefers-color-scheme/" target="_blank" >hier</a> auch ganz gut.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>‍5,23 Kilometer</title>
+      <link>https://maik.io/notes/2019-05-27-523-kilometer/</link>
+      <pubDate>Mon, 27 May 2019 04:34:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2019-05-27-523-kilometer/</guid>
+      <description>&lt;p&gt;Es ist 06:34 Uhr und ich habe meinen ersten Kilometer hinter mir. Zum Zeitpunkt des Fotos wusste ich noch nicht, dass es 5,23 Kilometer werden. Gute 30 Minuten bin ich unterwegs gewesen.&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;https://file.maik.io/2019/2019-05-runningtour.jpeg&#34; alt=&#34;Foto meiner Laufstrecke am Kanal&#34;  /&gt;
+&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Es ist 06:34 Uhr und ich habe meinen ersten Kilometer hinter mir. Zum Zeitpunkt des Fotos wusste ich noch nicht, dass es 5,23 Kilometer werden. Gute 30 Minuten bin ich unterwegs gewesen.</p>
+<p><img loading="lazy" src="https://file.maik.io/2019/2019-05-runningtour.jpeg" alt="Foto meiner Laufstrecke am Kanal"  />
+</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>MarvComics</title>
+      <link>https://maik.io/notes/2017-06-09-marvcomics/</link>
+      <pubDate>Fri, 09 Jun 2017 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2017-06-09-marvcomics/</guid>
+      <description>&lt;h3 id=&#34;marvcomics-&#34;&gt;&lt;a href=&#34;http://www.marvcomics.com/&#34; target=&#34;_blank&#34; &gt;Marvcomics →&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Marvin hat ein Comicblog und veröffentlicht dort Geschichten von Herrn Mittenmang, der eine eigenwillige Interpretation von Berlins Sehenswürdigkeiten hat. Wenn man sich weiter in die Vergangenheit klickt, findet man auch andere Charaktere.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<h3 id="marvcomics-"><a href="http://www.marvcomics.com/" target="_blank" >Marvcomics →</a></h3>
+<p>Marvin hat ein Comicblog und veröffentlicht dort Geschichten von Herrn Mittenmang, der eine eigenwillige Interpretation von Berlins Sehenswürdigkeiten hat. Wenn man sich weiter in die Vergangenheit klickt, findet man auch andere Charaktere.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Hello</title>
+      <link>https://maik.io/notes/2016-02-13-hello/</link>
+      <pubDate>Fri, 12 Feb 2016 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2016-02-13-hello/</guid>
+      <description>&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;http://file.maik.io/2016/2016-hello-cover.jpg&#34; alt=&#34;&#34;  /&gt;
+&lt;/p&gt;
+&lt;p&gt;Nach einer längeren Pause melde ich mich ins Internet zurück. Meine alten Beiträge möchte ich nach und nach auch wieder online stellen.&lt;/p&gt;
+&lt;p&gt;Da ich von WordPress auf Kirby gewechselt bin, kann man das leider nicht vollautomatisieren.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><img loading="lazy" src="http://file.maik.io/2016/2016-hello-cover.jpg" alt=""  />
+</p>
+<p>Nach einer längeren Pause melde ich mich ins Internet zurück. Meine alten Beiträge möchte ich nach und nach auch wieder online stellen.</p>
+<p>Da ich von WordPress auf Kirby gewechselt bin, kann man das leider nicht vollautomatisieren.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Empfehlung: Futterblog</title>
+      <link>https://maik.io/notes/2012-12-16-empfehlung-futterblog/</link>
+      <pubDate>Sun, 16 Dec 2012 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2012-12-16-empfehlung-futterblog/</guid>
+      <description>&lt;h4 id=&#34;der-schönste-weihnachtsengel-ist-blau-&#34;&gt;&lt;a href=&#34;http://futterblog.weberphilipp.de/der-schonste-weihnachtsengel-ist-blau/&#34; target=&#34;_blank&#34; &gt;Der schönste Weihnachtsengel ist blau →&lt;/a&gt;&lt;/h4&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Die Ankunft des Herrn wird begleitet von einer dämonischen Schar von Giftstoffen, die jeden Toxikologen das Blut in den Adern gefrieren lässt: Glühweinverkäufer treiben dich mit überzuckertem Ethanol ins Delirium, Lebkuchenbäcker verderben dich mit aromatischen Ölen durch eine Überdosis Zimt und Anis, Kerzen nebeln dich auf Schritt und Tritt in Paraffin ein, und noch in der Christmesse versucht dich der Pfarrer mit polyphenolischen Dünsten auszuräuchern…Philipp Weber&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<h4 id="der-schönste-weihnachtsengel-ist-blau-"><a href="http://futterblog.weberphilipp.de/der-schonste-weihnachtsengel-ist-blau/" target="_blank" >Der schönste Weihnachtsengel ist blau →</a></h4>
+<blockquote>
+<p>Die Ankunft des Herrn wird begleitet von einer dämonischen Schar von Giftstoffen, die jeden Toxikologen das Blut in den Adern gefrieren lässt: Glühweinverkäufer treiben dich mit überzuckertem Ethanol ins Delirium, Lebkuchenbäcker verderben dich mit aromatischen Ölen durch eine Überdosis Zimt und Anis, Kerzen nebeln dich auf Schritt und Tritt in Paraffin ein, und noch in der Christmesse versucht dich der Pfarrer mit polyphenolischen Dünsten auszuräuchern…Philipp Weber</p>
+</blockquote>
+<p>Das Futterblog lese ich regelmäßig und lasse mich über verschiedenste Dinge informieren. Super Blog, wirklich empfehlenswert.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Link-Tipp: MOVIE SIMPSONS</title>
+      <link>https://maik.io/notes/2012-10-20-link-tipp-movie-simpsons/</link>
+      <pubDate>Sat, 20 Oct 2012 23:06:06 +0000</pubDate>
+      <guid>https://maik.io/notes/2012-10-20-link-tipp-movie-simpsons/</guid>
+      <description>&lt;h3 id=&#34;movie-simpsons-&#34;&gt;&lt;a href=&#34;http://moviesimpsons.tumblr.com&#34; target=&#34;_blank&#34; &gt;MOVIE SIMPSONS →&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Dass bei den Simpsons permanent alles Mögliche parodiert wird, sollte nach 23 Jahren The Simpsons jedem klar sein.&lt;/p&gt;
+&lt;p&gt;Auch Filme werden immer wieder in der Welt von Matt Groening aufs Korn genommen. Welche das sind, zeigt das Blog Simsons Movies, wirklich toll.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<h3 id="movie-simpsons-"><a href="http://moviesimpsons.tumblr.com" target="_blank" >MOVIE SIMPSONS →</a></h3>
+<p>Dass bei den Simpsons permanent alles Mögliche parodiert wird, sollte nach 23 Jahren The Simpsons jedem klar sein.</p>
+<p>Auch Filme werden immer wieder in der Welt von Matt Groening aufs Korn genommen. Welche das sind, zeigt das Blog Simsons Movies, wirklich toll.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>iPhone Live veröffentlicht automatisiert Screenshots</title>
+      <link>https://maik.io/notes/2012-07-15-iphone-live-veroffentlicht-automatisiert-screenshots/</link>
+      <pubDate>Sun, 15 Jul 2012 22:52:54 +0000</pubDate>
+      <guid>https://maik.io/notes/2012-07-15-iphone-live-veroffentlicht-automatisiert-screenshots/</guid>
+      <description>&lt;h3 id=&#34;iphone-live-&#34;&gt;&lt;a href=&#34;http://iphone-live.net/&#34; target=&#34;_blank&#34; &gt;iPhone live →&lt;/a&gt;&lt;/h3&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Each time its home button is pressed an iPhone automatically takes a screenshot of the current app to display a zooming effect.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Einerseits verdammt cooles Projekt, Johannes hat auf seinem gejailbreakten iPhone ein paar Scripts installiert, die immer ein Screenshot machen, wenn er den Homebutton drückt. Der Screenshot wird automatisch in sein Blog geladen.&lt;/p&gt;
+&lt;p&gt;Auch wenn ich das Projekt ziemlich cool finde, könnte ich das nicht. Ich hätte nicht nur angst um meine eigene Privacy, sondern auch der meiner Freunde.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<h3 id="iphone-live-"><a href="http://iphone-live.net/" target="_blank" >iPhone live →</a></h3>
+<blockquote>
+<p>Each time its home button is pressed an iPhone automatically takes a screenshot of the current app to display a zooming effect.</p>
+</blockquote>
+<p>Einerseits verdammt cooles Projekt, Johannes hat auf seinem gejailbreakten iPhone ein paar Scripts installiert, die immer ein Screenshot machen, wenn er den Homebutton drückt. Der Screenshot wird automatisch in sein Blog geladen.</p>
+<p>Auch wenn ich das Projekt ziemlich cool finde, könnte ich das nicht. Ich hätte nicht nur angst um meine eigene Privacy, sondern auch der meiner Freunde.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>e/n</title>
+      <link>https://maik.io/notes/2008-03-27-e-n/</link>
+      <pubDate>Thu, 27 Mar 2008 18:42:47 +0200</pubDate>
+      <guid>https://maik.io/notes/2008-03-27-e-n/</guid>
+      <description>&lt;p&gt;Dieses kleline Blog ist übrigens &lt;a href=&#34;https://www.urbandictionary.com/define.php?term=everything%2Fnothing&amp;amp;defid=850512&#34; title=&#34;Urban Dictionary: everything/nothing&#34; target=&#34;_blank&#34; &gt;e/n&lt;/a&gt;. Aber das mit Herz.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Dieses kleline Blog ist übrigens <a href="https://www.urbandictionary.com/define.php?term=everything%2Fnothing&amp;defid=850512" title="Urban Dictionary: everything/nothing" target="_blank" >e/n</a>. Aber das mit Herz.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

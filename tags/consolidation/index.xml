@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>consolidation on maik.io</title>
+    <link>https://maik.io/tags/consolidation/</link>
+    <description>Recent content in consolidation on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Sun, 25 Aug 2024 18:42:00 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/consolidation/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Nur noch ein 2G-Netz</title>
+      <link>https://maik.io/notes/2024-08-25--nur-noch-ein-2g-netz/</link>
+      <pubDate>Sun, 25 Aug 2024 18:42:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-08-25--nur-noch-ein-2g-netz/</guid>
+      <description>&lt;p&gt;Achim Sawall schreibt in »&lt;a href=&#34;https://www.golem.de/news/telefonica-2g-als-basisnetz-bleibt-vorerst-bestehen-2408-188360.html&#34; title=&#34;Telefónica: 2G als Basisnetz bleibt vorerst bestehen&#34; target=&#34;_blank&#34; &gt;Telefónica: 2G als Basisnetz &amp;ldquo;bleibt vorerst bestehen&amp;rdquo;&lt;/a&gt;« für golem.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Auch die Bundesnetzagentur ist offen für Pläne der Betreiber, künftig nur noch ein 2G-Netz in Deutschland zu haben. Das sagte Behördensprecherin Judith Henke Ende Juni 2023. &amp;ldquo;Aus Sicht der Bundesnetzagentur ist es zukünftig denkbar, dass die auf GSM angewiesenen Anwendungen über ein gemeinsames oder von einem Netzbetreiber zur Verfügung gestelltes GSM-Netz bedient werden könnten.&amp;rdquo;&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Achim Sawall schreibt in »<a href="https://www.golem.de/news/telefonica-2g-als-basisnetz-bleibt-vorerst-bestehen-2408-188360.html" title="Telefónica: 2G als Basisnetz bleibt vorerst bestehen" target="_blank" >Telefónica: 2G als Basisnetz &ldquo;bleibt vorerst bestehen&rdquo;</a>« für golem.de</p>
+<blockquote>
+<p>Auch die Bundesnetzagentur ist offen für Pläne der Betreiber, künftig nur noch ein 2G-Netz in Deutschland zu haben. Das sagte Behördensprecherin Judith Henke Ende Juni 2023. &ldquo;Aus Sicht der Bundesnetzagentur ist es zukünftig denkbar, dass die auf GSM angewiesenen Anwendungen über ein gemeinsames oder von einem Netzbetreiber zur Verfügung gestelltes GSM-Netz bedient werden könnten.&rdquo;</p>
+</blockquote>
+<p>Ich verstehe nicht, warum die Bundesnetzagentur das nicht einfach anweisen kann. Oder zumindest eine Drohung nach dem Motto: Wenn ihr euch nicht einigt, fallen die Lizenzen zurück an den Staat, der sich dann um die Infrastruktur kümmert oder den Prozess erneut ausschreibt.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Widerstandsfähiger gegen Veränderungen</title>
+      <link>https://maik.io/notes/2024-05-23-widerstandsfaehiger-gegen-veraenderungen/</link>
+      <pubDate>Thu, 23 May 2024 17:06:17 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-05-23-widerstandsfaehiger-gegen-veraenderungen/</guid>
+      <description>&lt;p&gt;Die Studie »&lt;a href=&#34;https://shura.shu.ac.uk/33782/1/ICDL%20%281%29.pdf?utm_source=chatgpt.com&#34; title=&#34;Learning while Sleeping: Integrating Sleep-Inspired Consolidation with Human Feedback Learning&#34; target=&#34;_blank&#34; &gt;Learning while Sleeping: Integrating Sleep-Inspired Consolidation with Human Feedback Learning&lt;/a&gt;« von Imene Tarakli und Alessandro Di Nuovo von der Sheffield Hallam University wurde auf der IEEE International Conference on Development and Learning (ICDL) 2024 veröffentlicht. ￼Sie untersucht, wie Maschinen­lernprozesse besser werden können, wenn man sie an Mechanismen orientiert, die im menschlichen Gehirn beim Schlafen stattfinden. Die Autorinnen und Autoren schlagen ein neues Lernmodell vor, das sie INFORM nennen. Zuerst lernt ein System Verhaltensweisen aus menschlichem Feedback. Danach verarbeitet es diese Erfahrungen wiederholt im „Offline-Modus“, ähnlich wie das Gehirn im Schlaf Erinnerungen festigt. In ihren Experimenten zeigte INFORM, dass daraus robustere und besser verallgemeinerbare Strategien entstehen als bei herkömmlichem Lernen nur aus unmittelbarem Feedback. Die Ergebnisse deuten darauf hin, dass dieser Ansatz helfen kann, lernende Agenten widerstandsfähiger gegen Veränderungen in ihrer Umgebung zu machen. ￼&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Die Studie »<a href="https://shura.shu.ac.uk/33782/1/ICDL%20%281%29.pdf?utm_source=chatgpt.com" title="Learning while Sleeping: Integrating Sleep-Inspired Consolidation with Human Feedback Learning" target="_blank" >Learning while Sleeping: Integrating Sleep-Inspired Consolidation with Human Feedback Learning</a>« von Imene Tarakli und Alessandro Di Nuovo von der Sheffield Hallam University wurde auf der IEEE International Conference on Development and Learning (ICDL) 2024 veröffentlicht. ￼Sie untersucht, wie Maschinen­lernprozesse besser werden können, wenn man sie an Mechanismen orientiert, die im menschlichen Gehirn beim Schlafen stattfinden. Die Autorinnen und Autoren schlagen ein neues Lernmodell vor, das sie INFORM nennen. Zuerst lernt ein System Verhaltensweisen aus menschlichem Feedback. Danach verarbeitet es diese Erfahrungen wiederholt im „Offline-Modus“, ähnlich wie das Gehirn im Schlaf Erinnerungen festigt. In ihren Experimenten zeigte INFORM, dass daraus robustere und besser verallgemeinerbare Strategien entstehen als bei herkömmlichem Lernen nur aus unmittelbarem Feedback. Die Ergebnisse deuten darauf hin, dass dieser Ansatz helfen kann, lernende Agenten widerstandsfähiger gegen Veränderungen in ihrer Umgebung zu machen. ￼</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

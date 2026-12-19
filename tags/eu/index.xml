@@ -1,0 +1,320 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>eu on maik.io</title>
+    <link>https://maik.io/tags/eu/</link>
+    <description>Recent content in eu on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Mon, 27 Apr 2026 16:18:00 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/eu/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Cloud Souveränität</title>
+      <link>https://maik.io/notes/2026-04-27-cloud-souveraenitaet/</link>
+      <pubDate>Mon, 27 Apr 2026 16:18:00 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-04-27-cloud-souveraenitaet/</guid>
+      <description>&lt;p&gt;Benjamin Hilbricht und Oliver Voß schreibt in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/die-bsi-kriterien-fuer-souveraene-clouds&#34; title=&#34;C3A-Katalog: Die BSI-Kriterien für souveräne Clouds - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;C3A-Katalog: Die BSI-Kriterien für souveräne Clouds&lt;/a&gt;« für tagesspiegel.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;ol&gt;
+&lt;li&gt;Strategische Souveränität: Der Cloud-Anbieter muss EU- oder deutschem Recht unterliegen. Deutsche oder EU-Behörden müssen eine effektive Kontrolle vornehmen können. Wenn sich ein amerikanischer, chinesischer oder sonstiger Nicht-EU-Akteur in einen Cloud-Anbieter einkauft oder ihn übernimmt, muss das Unternehmen drei Monate im Voraus seine Kunden davor warnen.&lt;/li&gt;
+&lt;li&gt;Rechtliche Souveränität: Einmal im Jahr muss der Cloud-Anbieter Nicht-EU-Gesetze identifizieren, die sich auf sein Geschäft auswirken, und eine Risikoanalyse vornehmen. Ein Beispiel wäre der US Cloud Act. Außerdem enthält der Abschnitt ein Kriterium für den Verteidigungsfall. Als souverän gelten Cloud-Anbieter, die Wissen, Fähigkeiten und Personal vorhalten, sodass der Staat die Cloud-Services im Verteidigungsfall selbst steuern kann.&lt;/li&gt;
+&lt;li&gt;Datensouveränität: Dieser Punkt ist sehr umfangreich. Hier spezifizieren Kriterien, ob und wie viel Kontrolle die Kunden über die Metadaten und Daten haben und wo diese gespeichert werden. Es wird verlangt, dass der Cloud-Anbieter ein externes Management für kryptografische Schlüssel zulässt. Dadurch würde gewährleistet, dass er Kundendaten nicht selbst entschlüsseln kann. Auch die Möglichkeit, die Nutzeridentitäten außerhalb der Cloud zu managen, gilt als Muss.&lt;/li&gt;
+&lt;li&gt;Betriebssouveränität: Auch dieser Punkt ist sehr umfangreich. Unter anderem finden sich hier die eingangs erwähnten Kriterien, dass die Rechenzentren 90 Tage lang ohne jegliche Verbindung zu Nicht-EU-Staaten laufen können müssen. „Wir müssen die Kabel zu den US-Backbones physisch rausziehen können und trotzdem muss ein Rechenzentrum in Europa betriebsfähig bleiben“, sagt BSI-Vize Caspers.&lt;/li&gt;
+&lt;li&gt;Lieferketten: Hier müssen souveräne Unternehmen ihre Abhängigkeiten in Software, Hardware und Diensten inventarisieren und am besten einen dokumentierten Prozess für den Problemfall vorhalten.&lt;/li&gt;
+&lt;li&gt;Technologische Souveränität: Hier verlangt das Bundesamt, dass es ein Backup des Quellcodes auf einem Speicher in der EU gibt. Der Code darf nicht älter sein als 24 Stunden und muss dokumentiert sein. Cloud-Anbieter, die in Deutschland tätig sein wollen, müssen für den Notfall eine Strategie vorhalten, wie sie ihre Dienste weiter liefern können. Zusätzlich können sie nachweisen, dass sie eigene Leute haben, die die Entwicklung und Wartung der Dienste übernehmen können, falls die Lieferung aus dem EU-Ausland abbricht.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Der Artikel ist auch über das oben genannte Zitat hinaus interessant. Den C3A-Katalog kann man &lt;a href=&#34;https://www.bsi.bund.de/SharedDocs/Downloads/EN/BSI/Publications/CloudComputing/C3A_Cloud_Computing_Autonomy.pdf?__blob=publicationFile&#34; target=&#34;_blank&#34; &gt;hier&lt;/a&gt; einsehen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Benjamin Hilbricht und Oliver Voß schreibt in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/die-bsi-kriterien-fuer-souveraene-clouds" title="C3A-Katalog: Die BSI-Kriterien für souveräne Clouds - Tagesspiegel Background" target="_blank" >C3A-Katalog: Die BSI-Kriterien für souveräne Clouds</a>« für tagesspiegel.de</p>
+<blockquote>
+<ol>
+<li>Strategische Souveränität: Der Cloud-Anbieter muss EU- oder deutschem Recht unterliegen. Deutsche oder EU-Behörden müssen eine effektive Kontrolle vornehmen können. Wenn sich ein amerikanischer, chinesischer oder sonstiger Nicht-EU-Akteur in einen Cloud-Anbieter einkauft oder ihn übernimmt, muss das Unternehmen drei Monate im Voraus seine Kunden davor warnen.</li>
+<li>Rechtliche Souveränität: Einmal im Jahr muss der Cloud-Anbieter Nicht-EU-Gesetze identifizieren, die sich auf sein Geschäft auswirken, und eine Risikoanalyse vornehmen. Ein Beispiel wäre der US Cloud Act. Außerdem enthält der Abschnitt ein Kriterium für den Verteidigungsfall. Als souverän gelten Cloud-Anbieter, die Wissen, Fähigkeiten und Personal vorhalten, sodass der Staat die Cloud-Services im Verteidigungsfall selbst steuern kann.</li>
+<li>Datensouveränität: Dieser Punkt ist sehr umfangreich. Hier spezifizieren Kriterien, ob und wie viel Kontrolle die Kunden über die Metadaten und Daten haben und wo diese gespeichert werden. Es wird verlangt, dass der Cloud-Anbieter ein externes Management für kryptografische Schlüssel zulässt. Dadurch würde gewährleistet, dass er Kundendaten nicht selbst entschlüsseln kann. Auch die Möglichkeit, die Nutzeridentitäten außerhalb der Cloud zu managen, gilt als Muss.</li>
+<li>Betriebssouveränität: Auch dieser Punkt ist sehr umfangreich. Unter anderem finden sich hier die eingangs erwähnten Kriterien, dass die Rechenzentren 90 Tage lang ohne jegliche Verbindung zu Nicht-EU-Staaten laufen können müssen. „Wir müssen die Kabel zu den US-Backbones physisch rausziehen können und trotzdem muss ein Rechenzentrum in Europa betriebsfähig bleiben“, sagt BSI-Vize Caspers.</li>
+<li>Lieferketten: Hier müssen souveräne Unternehmen ihre Abhängigkeiten in Software, Hardware und Diensten inventarisieren und am besten einen dokumentierten Prozess für den Problemfall vorhalten.</li>
+<li>Technologische Souveränität: Hier verlangt das Bundesamt, dass es ein Backup des Quellcodes auf einem Speicher in der EU gibt. Der Code darf nicht älter sein als 24 Stunden und muss dokumentiert sein. Cloud-Anbieter, die in Deutschland tätig sein wollen, müssen für den Notfall eine Strategie vorhalten, wie sie ihre Dienste weiter liefern können. Zusätzlich können sie nachweisen, dass sie eigene Leute haben, die die Entwicklung und Wartung der Dienste übernehmen können, falls die Lieferung aus dem EU-Ausland abbricht.</li>
+</ol>
+</blockquote>
+<p>Der Artikel ist auch über das oben genannte Zitat hinaus interessant. Den C3A-Katalog kann man <a href="https://www.bsi.bund.de/SharedDocs/Downloads/EN/BSI/Publications/CloudComputing/C3A_Cloud_Computing_Autonomy.pdf?__blob=publicationFile" target="_blank" >hier</a> einsehen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Mehrfach deutlich verschärft</title>
+      <link>https://maik.io/notes/2025-09-19-mehrfach-deutlich-verschaerft/</link>
+      <pubDate>Fri, 19 Sep 2025 06:56:08 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-09-19-mehrfach-deutlich-verschaerft/</guid>
+      <description>&lt;p&gt;Falk Steiner schreibt in »&lt;a href=&#34;https://www.heise.de/news/Irland-Ehemalige-Meta-Lobbyistin-wird-Datenschutzbeauftragte-10661867.html&#34; title=&#34;Irland: Ehemalige Meta-Lobbyistin wird Datenschutzbeauftragte | heise online&#34; target=&#34;_blank&#34; &gt;Irland: Ehemalige Meta-Lobbyistin wird Datenschutzbeauftragte&lt;/a&gt;« für heise.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Auch jenseits der Kritik an Sweeneys Ernennung wird vor allem ein Aspekt in Zukunft eine Rolle spielen: Wie sich die europäischen Datenschutzaufsichtsbehörden bei ihren gemeinsamen Beschlüssen gegenüber den Vorlagen aus Dublin verhalten werden. In einigen Mitgliedstaaten wurden zuletzt ausgesprochen wirtschaftsnahe Datenschutzbeauftragte benannt – was sich auch in den verbindlichen Beschlüssen des Europäischen Datenschutzausschusses widerspiegelt, mit denen die Entscheidungen einzelner Aufsichtsbehörden überstimmt werden können. Das betraf in der Vergangenheit vor allem Irland – die DPC-Entscheidungen wurden mehrfach deutlich verschärft.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Falk Steiner schreibt in »<a href="https://www.heise.de/news/Irland-Ehemalige-Meta-Lobbyistin-wird-Datenschutzbeauftragte-10661867.html" title="Irland: Ehemalige Meta-Lobbyistin wird Datenschutzbeauftragte | heise online" target="_blank" >Irland: Ehemalige Meta-Lobbyistin wird Datenschutzbeauftragte</a>« für heise.de</p>
+<blockquote>
+<p>Auch jenseits der Kritik an Sweeneys Ernennung wird vor allem ein Aspekt in Zukunft eine Rolle spielen: Wie sich die europäischen Datenschutzaufsichtsbehörden bei ihren gemeinsamen Beschlüssen gegenüber den Vorlagen aus Dublin verhalten werden. In einigen Mitgliedstaaten wurden zuletzt ausgesprochen wirtschaftsnahe Datenschutzbeauftragte benannt – was sich auch in den verbindlichen Beschlüssen des Europäischen Datenschutzausschusses widerspiegelt, mit denen die Entscheidungen einzelner Aufsichtsbehörden überstimmt werden können. Das betraf in der Vergangenheit vor allem Irland – die DPC-Entscheidungen wurden mehrfach deutlich verschärft.</p>
+</blockquote>
+<p>Bricht die europäische Einigkeit jetzt auch beim Datenschutz auseinander?</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Europas historisches Versagen</title>
+      <link>https://maik.io/notes/2025-09-02-europas-historisches-versagen/</link>
+      <pubDate>Tue, 02 Sep 2025 10:05:36 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-09-02-europas-historisches-versagen/</guid>
+      <description>&lt;p&gt;Matthias Spielkamp und Max von Thun Schreiben in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/us-angriffe-auf-digitalgesetze-die-eu-kommission-muss-gegenhalten&#34; title=&#34;Trumps Drohungen: US-Angriffe auf Digitalgesetze: Die EU-Kommission muss gegenhalten&#34; target=&#34;_blank&#34; &gt;Trumps Drohungen: US-Angriffe auf Digitalgesetze: Die EU-Kommission muss gegenhalten&lt;/a&gt;« für tagesspiegel.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Bereits jetzt hat Europas historisches Versagen, weniger abhängig von einer Handvoll digitaler Gatekeeper zu werden, die eigene Wettbewerbsfähigkeit, den Wohlstand, die Souveränität und die Demokratie des Kontinents schwer geschädigt. In einer Zeit, in der Big Tech und seine politischen Verbündeten ihre Bemühungen verstärken, Macht und Einfluss in Europa zu konsolidieren, könnte weiteres Nichtstun sowohl politisch als auch wirtschaftlich katastrophal sein.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Matthias Spielkamp und Max von Thun Schreiben in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/us-angriffe-auf-digitalgesetze-die-eu-kommission-muss-gegenhalten" title="Trumps Drohungen: US-Angriffe auf Digitalgesetze: Die EU-Kommission muss gegenhalten" target="_blank" >Trumps Drohungen: US-Angriffe auf Digitalgesetze: Die EU-Kommission muss gegenhalten</a>« für tagesspiegel.de</p>
+<blockquote>
+<p>Bereits jetzt hat Europas historisches Versagen, weniger abhängig von einer Handvoll digitaler Gatekeeper zu werden, die eigene Wettbewerbsfähigkeit, den Wohlstand, die Souveränität und die Demokratie des Kontinents schwer geschädigt. In einer Zeit, in der Big Tech und seine politischen Verbündeten ihre Bemühungen verstärken, Macht und Einfluss in Europa zu konsolidieren, könnte weiteres Nichtstun sowohl politisch als auch wirtschaftlich katastrophal sein.</p>
+</blockquote>
+<p>Schon lange ist klar: Wer von Gatekeepern abhängig bleibt, verliert Handlungsfreiheit. Aber wie soll man sich davon lösen in einer Gesellschaft, die lieber Dienstleister bezahlt, statt Wissen selbst aufzubauen?</p>
+<p>Diese Frage stellt sich immer wieder. Wirklich überzeugende Antworten gibt es kaum. Am Ende bleibt nur die Rechtsprechung. Denn auf Versprechen oder gute Vorsätze ist selten Verlass.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Faktisch zerstören</title>
+      <link>https://maik.io/notes/2025-03-30-faktisch-zerstoeren/</link>
+      <pubDate>Sun, 30 Mar 2025 09:06:34 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-03-30-faktisch-zerstoeren/</guid>
+      <description>&lt;p&gt;Andreas Donath schreibt in »&lt;a href=&#34;https://www.golem.de/news/autozoelle-eu-erwaegt-gegenschlag-gegen-apple-und-co-2503-194813.html&#34; title=&#34;Golem.de: IT-News für Profis&#34; target=&#34;_blank&#34; &gt;EU erwägt Gegenschlag gegen Apple und Co.&lt;/a&gt;« für golem.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Besonders drastisch könnten die Maßnahmen gegen die Plattform X ausfallen. Innerhalb der Kommission wird offenbar erwogen, X die personalisierte Werbung zu untersagen, was das Geschäftsmodell in Europa faktisch zerstören würde.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Andreas Donath schreibt in »<a href="https://www.golem.de/news/autozoelle-eu-erwaegt-gegenschlag-gegen-apple-und-co-2503-194813.html" title="Golem.de: IT-News für Profis" target="_blank" >EU erwägt Gegenschlag gegen Apple und Co.</a>« für golem.de</p>
+<blockquote>
+<p>Besonders drastisch könnten die Maßnahmen gegen die Plattform X ausfallen. Innerhalb der Kommission wird offenbar erwogen, X die personalisierte Werbung zu untersagen, was das Geschäftsmodell in Europa faktisch zerstören würde.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Als notwendig erachtet</title>
+      <link>https://maik.io/notes/2025-02-27-als-notwendig-erachtet/</link>
+      <pubDate>Thu, 27 Feb 2025 16:18:51 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-02-27-als-notwendig-erachtet/</guid>
+      <description>&lt;p&gt;Sven Festag schreibt in »&lt;a href=&#34;https://www.heise.de/news/Digitale-Souveraenitaet-Microsoft-stellt-EU-Datengrenze-fuer-Cloud-Dienste-fertig-10298046.html?seite=all&#34; title=&#34;Digitale Souveränität: Microsoft stellt EU-Datengrenze für Cloud-Dienste fertig&#34; target=&#34;_blank&#34; &gt;Digitale Souveränität: Microsoft stellt EU-Datengrenze für Cloud-Dienste fertig&lt;/a&gt;« für heise.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Darüber hinaus behält sich der Konzern vor, Daten aus EU und EFTA in beliebige Rechenzentren weltweit zu übertragen, wenn er es für die Untersuchung der Cybersicherheit als notwendig erachtet.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Sven Festag schreibt in »<a href="https://www.heise.de/news/Digitale-Souveraenitaet-Microsoft-stellt-EU-Datengrenze-fuer-Cloud-Dienste-fertig-10298046.html?seite=all" title="Digitale Souveränität: Microsoft stellt EU-Datengrenze für Cloud-Dienste fertig" target="_blank" >Digitale Souveränität: Microsoft stellt EU-Datengrenze für Cloud-Dienste fertig</a>« für heise.de</p>
+<blockquote>
+<p>Darüber hinaus behält sich der Konzern vor, Daten aus EU und EFTA in beliebige Rechenzentren weltweit zu übertragen, wenn er es für die Untersuchung der Cybersicherheit als notwendig erachtet.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>In Ausnahmefällen mit globalen Schutzmaßnahmen</title>
+      <link>https://maik.io/notes/2025-02-27-in-ausnahmefaellen-mit-globalen-schutzma%C3%9Fnahmen/</link>
+      <pubDate>Thu, 27 Feb 2025 06:49:15 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-02-27-in-ausnahmefaellen-mit-globalen-schutzma%C3%9Fnahmen/</guid>
+      <description>&lt;p&gt;Leider ist auch der folgende Artikel hinter einer Paywall, aber ich zitiere mal einen schönen Satz daraus.&lt;/p&gt;
+&lt;p&gt;tagesspiegel.de  schreibt in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/cloud-microsoft-stellt-eu-datengrenze-fertig&#34; title=&#34;Cloud: Microsoft stellt EU-Datengrenze fertig - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;Cloud: Microsoft stellt EU-Datengrenze fertig - Tagesspiegel Background&lt;/a&gt;«&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Trotz regionaler Speicherung können bestimmte sicherheitsrelevante Daten in Ausnahmefällen mit globalen Schutzmaßnahmen übertragen werden. Microsoft betont, dass man durch Verschlüsselung und strenge Zugriffskontrollen höchste Sicherheitsstandards einhalte.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Nur zur Klarstellung: Die globalen Schutzmaßnahmen werden von den USA definiert, aber immerhin erfolgt das Abfließen der Daten verschlüsselt. Souverän wäre das jedoch nur, wenn man mitentscheiden könnte oder zumindest darüber informiert würde.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Leider ist auch der folgende Artikel hinter einer Paywall, aber ich zitiere mal einen schönen Satz daraus.</p>
+<p>tagesspiegel.de  schreibt in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/cloud-microsoft-stellt-eu-datengrenze-fertig" title="Cloud: Microsoft stellt EU-Datengrenze fertig - Tagesspiegel Background" target="_blank" >Cloud: Microsoft stellt EU-Datengrenze fertig - Tagesspiegel Background</a>«</p>
+<blockquote>
+<p>Trotz regionaler Speicherung können bestimmte sicherheitsrelevante Daten in Ausnahmefällen mit globalen Schutzmaßnahmen übertragen werden. Microsoft betont, dass man durch Verschlüsselung und strenge Zugriffskontrollen höchste Sicherheitsstandards einhalte.</p>
+</blockquote>
+<p>Nur zur Klarstellung: Die globalen Schutzmaßnahmen werden von den USA definiert, aber immerhin erfolgt das Abfließen der Daten verschlüsselt. Souverän wäre das jedoch nur, wenn man mitentscheiden könnte oder zumindest darüber informiert würde.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Teil unserer digitalen Souveränität</title>
+      <link>https://maik.io/notes/2025-02-27-teil-unserer-digitalen-souveraenitaet/</link>
+      <pubDate>Thu, 27 Feb 2025 06:48:53 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-02-27-teil-unserer-digitalen-souveraenitaet/</guid>
+      <description>&lt;p&gt;Wunderbarer Artikel! Leider befindet er sich hinter einer Paywall, aber mit etwas Mühe lässt sich ein öffentlich zugängliches Archiv finden.&lt;/p&gt;
+&lt;p&gt;Friederike Moraht schreibt in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/us-drohungen-bleibt-die-eu-bei-dsa-und-dma-standhaft&#34; title=&#34;US-Drohungen: Bleibt die EU bei DSA und DMA standhaft? - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;US-Drohungen: Bleibt die EU bei DSA und DMA standhaft?&lt;/a&gt;« für tagesspiegel.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Gegen diese Erzählung stellt sich Breton vehement: Es sei die freie Entscheidung der Unternehmen, ob sie in der Europäischen Union Geschäfte machen wollen. „Wir zwingen sie nicht, zu kommen. Wenn sie nicht wollen, ist das ihre Sache.“ Kein einziges Land außerhalb der EU könne beschließen, ein Gesetz außer Kraft zu setzen, weil es ihm nicht gefällt. „So funktioniert das nicht. Wir erklären, was diese Regeln sind.“&lt;/p&gt;
+&lt;p&gt;Breton plädiert für mehr Selbstbewusstsein gegenüber Big Tech aus den USA. Man müsse sich bewusst sein, dass Europa für die Tech-Unternehmen einen unverzichtbaren Markt darstelle – „der größte digitale Markt der freien Welt“. „Wir müssen auf unsere Regeln stolz sein und verstehen, dass sie Teil unserer digitalen Souveränität sind.“&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Wunderbarer Artikel! Leider befindet er sich hinter einer Paywall, aber mit etwas Mühe lässt sich ein öffentlich zugängliches Archiv finden.</p>
+<p>Friederike Moraht schreibt in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/us-drohungen-bleibt-die-eu-bei-dsa-und-dma-standhaft" title="US-Drohungen: Bleibt die EU bei DSA und DMA standhaft? - Tagesspiegel Background" target="_blank" >US-Drohungen: Bleibt die EU bei DSA und DMA standhaft?</a>« für tagesspiegel.de</p>
+<blockquote>
+<p>Gegen diese Erzählung stellt sich Breton vehement: Es sei die freie Entscheidung der Unternehmen, ob sie in der Europäischen Union Geschäfte machen wollen. „Wir zwingen sie nicht, zu kommen. Wenn sie nicht wollen, ist das ihre Sache.“ Kein einziges Land außerhalb der EU könne beschließen, ein Gesetz außer Kraft zu setzen, weil es ihm nicht gefällt. „So funktioniert das nicht. Wir erklären, was diese Regeln sind.“</p>
+<p>Breton plädiert für mehr Selbstbewusstsein gegenüber Big Tech aus den USA. Man müsse sich bewusst sein, dass Europa für die Tech-Unternehmen einen unverzichtbaren Markt darstelle – „der größte digitale Markt der freien Welt“. „Wir müssen auf unsere Regeln stolz sein und verstehen, dass sie Teil unserer digitalen Souveränität sind.“</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Haftbar gemacht</title>
+      <link>https://maik.io/notes/2024-11-15-haftbar-gemacht/</link>
+      <pubDate>Fri, 15 Nov 2024 06:20:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-11-15-haftbar-gemacht/</guid>
+      <description>&lt;p&gt;Mike Faust schreibt in »&lt;a href=&#34;https://www.golem.de/news/eu-produkthaftungsrichtlinie-anbieter-haften-fuer-softwarefehler-2411-190783.html&#34; title=&#34;EU-Produkthaftungsrichtlinie: Anbieter haften für Softwarefehler&#34; target=&#34;_blank&#34; &gt;EU-Produkthaftungsrichtlinie: Anbieter haften für Softwarefehler&lt;/a&gt;« für golem.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Verwendet aber beispielsweise ein Drittanbieter Open-Source-Komponenten im Rahmen seiner Geschäftstätigkeit, kann er für dadurch entstandene Schäden haftbar gemacht werden.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Möglicherweise könnte dieses Phänomen dazu führen, dass Open Source Software seltener in proprietäre Software integriert wird. Allerdings halte ich das für unwahrscheinlich, da in vielen Bereichen schlichtweg kaum Alternativen vorhanden sind. Ich nenne hier gerne die Faustformel: je unspektakulärer die Aufgabe der Software, desto weniger Alternativen existieren.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Mike Faust schreibt in »<a href="https://www.golem.de/news/eu-produkthaftungsrichtlinie-anbieter-haften-fuer-softwarefehler-2411-190783.html" title="EU-Produkthaftungsrichtlinie: Anbieter haften für Softwarefehler" target="_blank" >EU-Produkthaftungsrichtlinie: Anbieter haften für Softwarefehler</a>« für golem.de</p>
+<blockquote>
+<p>Verwendet aber beispielsweise ein Drittanbieter Open-Source-Komponenten im Rahmen seiner Geschäftstätigkeit, kann er für dadurch entstandene Schäden haftbar gemacht werden.</p>
+</blockquote>
+<p>Möglicherweise könnte dieses Phänomen dazu führen, dass Open Source Software seltener in proprietäre Software integriert wird. Allerdings halte ich das für unwahrscheinlich, da in vielen Bereichen schlichtweg kaum Alternativen vorhanden sind. Ich nenne hier gerne die Faustformel: je unspektakulärer die Aufgabe der Software, desto weniger Alternativen existieren.</p>
+<p>Eine plausiblere Entwicklung wäre, dass Unternehmen die Open Source Projekte durch Mitarbeit unterstützen oder die Entwickler unter Vertrag nehmen. Dies könnte dazu beitragen, die Stabilität und Leistungsfähigkeit der Open Source Software zu verbessern.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Fingerabdrücke von Reisenden</title>
+      <link>https://maik.io/notes/2024-09-02-fingerabdruecke-von-reisenden/</link>
+      <pubDate>Mon, 02 Sep 2024 10:33:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-09-02-fingerabdruecke-von-reisenden/</guid>
+      <description>&lt;p&gt;Stefan Krempl schreibt in »&lt;a href=&#34;https://www.heise.de/news/Neue-Verhandlungen-ueber-Zugriff-von-US-Behoerden-auf-EU-Biometriedaten-9853331.html?seite=all&#34; title=&#34;US-Behörden bestehen auf Zugang zu EU-Biometriedaten: Verhandlungen beginnen&#34; target=&#34;_blank&#34; &gt;US-Behörden bestehen auf Zugang zu EU-Biometriedaten: Verhandlungen beginnen&lt;/a&gt;« für heise.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Im Rahmen der von Washington verlangten &amp;ldquo;Enhanced Border Security Partnership&amp;rdquo; (EBSP) wären die Behörden in der Lage, &amp;ldquo;die Fingerabdrücke von Reisenden, die eine Einreise oder einen Einwanderungsstatus anstreben, mit ihren entsprechenden Straf-, Terror- und Identitätsregistern abzugleichen&amp;rdquo;. Sie erhielten dann zahlreiche personenbezogene Daten, falls dabei ein Treffer erzielt würde. Eine solche Übereinkunft soll neue Bedingung für die zukünftige Teilnahme am Visa Waiver Programm (VWP) werden. Aktuell erlaubt dieses Programm über den vereinfachten ESTA-Antrag eine visumfreie Einreise in die USA.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Stefan Krempl schreibt in »<a href="https://www.heise.de/news/Neue-Verhandlungen-ueber-Zugriff-von-US-Behoerden-auf-EU-Biometriedaten-9853331.html?seite=all" title="US-Behörden bestehen auf Zugang zu EU-Biometriedaten: Verhandlungen beginnen" target="_blank" >US-Behörden bestehen auf Zugang zu EU-Biometriedaten: Verhandlungen beginnen</a>« für heise.de</p>
+<blockquote>
+<p>Im Rahmen der von Washington verlangten &ldquo;Enhanced Border Security Partnership&rdquo; (EBSP) wären die Behörden in der Lage, &ldquo;die Fingerabdrücke von Reisenden, die eine Einreise oder einen Einwanderungsstatus anstreben, mit ihren entsprechenden Straf-, Terror- und Identitätsregistern abzugleichen&rdquo;. Sie erhielten dann zahlreiche personenbezogene Daten, falls dabei ein Treffer erzielt würde. Eine solche Übereinkunft soll neue Bedingung für die zukünftige Teilnahme am Visa Waiver Programm (VWP) werden. Aktuell erlaubt dieses Programm über den vereinfachten ESTA-Antrag eine visumfreie Einreise in die USA.</p>
+</blockquote>
+<p>Das klingt in meiner Vorstellung wirklich beängstigend. Was ist wenn es zu einer falschen Meledung kommt? Ich frage mich, wie dabei die Rechte des Einzelnen geschützt werden können. Biometriedaten, die einmal preisgegeben wurden, sind verbrannt. Sie können nicht erneut verwendet werden, um irgendetwas zu verschlüsseln. Stattdessen ermöglichen sie den US-Behörden den Aufbau einer gigantischen Datenbank.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>EU kürzt Mittel</title>
+      <link>https://maik.io/notes/2024-08-20-eu-kuerzt-mittel/</link>
+      <pubDate>Tue, 20 Aug 2024 20:46:49 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-08-20-eu-kuerzt-mittel/</guid>
+      <description>&lt;p&gt;Stefan Krempl schreibt in »&lt;a href=&#34;https://www.heise.de/news/Kritik-programmiert-EU-kuerzt-Mittel-fuer-freie-Software-und-das-offene-Netz-9841859.html?seite=all&#34; title=&#34;Kritik programmiert: EU kürzt Mittel für freie Software und das offene Netz​&#34; target=&#34;_blank&#34; &gt;EU kürzt Mittel für freie Software und das offene Netz​&lt;/a&gt;« für heise.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Darunter fällt der gesamte Open-Source-Bereich inklusive der Entwicklung freier Software und offener Hardware sowie Open Data, datenschutzfreundliche Technologien und Netzausrüstung.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Stefan Krempl schreibt in »<a href="https://www.heise.de/news/Kritik-programmiert-EU-kuerzt-Mittel-fuer-freie-Software-und-das-offene-Netz-9841859.html?seite=all" title="Kritik programmiert: EU kürzt Mittel für freie Software und das offene Netz​" target="_blank" >EU kürzt Mittel für freie Software und das offene Netz​</a>« für heise.de</p>
+<blockquote>
+<p>Darunter fällt der gesamte Open-Source-Bereich inklusive der Entwicklung freier Software und offener Hardware sowie Open Data, datenschutzfreundliche Technologien und Netzausrüstung.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Wie dick die Fleischscheiben</title>
+      <link>https://maik.io/notes/2024-08-16-wie-dick-die-fleischscheiben/</link>
+      <pubDate>Fri, 16 Aug 2024 07:01:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-08-16-wie-dick-die-fleischscheiben/</guid>
+      <description>&lt;p&gt;Tagesschau schreibt in »&lt;a href=&#34;https://www.tagesschau.de/wirtschaft/doener-herstellung-regeln-100.html&#34; title=&#34;Einheitliche Regeln für die Döner-Zubereitung? | tagesschau.de&#34; target=&#34;_blank&#34; &gt;Einheitliche Regeln für die Döner-Zubereitung?&lt;/a&gt;«&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Genau geregelt würde darüber hinaus auch, welche Zutaten für die Marinade zulässig sind, wie dick die Fleischscheiben zu sein haben und wie lange mariniert werden muss.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Aus meiner Sicht ist das ein schwieriges Thema für uns Deutsche. Wer schon einmal eine originale Bolognese oder Pekingente probiert hat, weiß, dass wir Deutschen oft unsere eigene Interpretation bevorzugen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Tagesschau schreibt in »<a href="https://www.tagesschau.de/wirtschaft/doener-herstellung-regeln-100.html" title="Einheitliche Regeln für die Döner-Zubereitung? | tagesschau.de" target="_blank" >Einheitliche Regeln für die Döner-Zubereitung?</a>«</p>
+<blockquote>
+<p>Genau geregelt würde darüber hinaus auch, welche Zutaten für die Marinade zulässig sind, wie dick die Fleischscheiben zu sein haben und wie lange mariniert werden muss.</p>
+</blockquote>
+<p>Aus meiner Sicht ist das ein schwieriges Thema für uns Deutsche. Wer schon einmal eine originale Bolognese oder Pekingente probiert hat, weiß, dass wir Deutschen oft unsere eigene Interpretation bevorzugen.</p>
+<p>Ein möglicher Kompromiss könnte sein, &ldquo;Döner nach türkischer Art&rdquo; zu regulieren, den Begriff &ldquo;Döner&rdquo; jedoch unverändert zu lassen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Kupfernetz abzuschalten</title>
+      <link>https://maik.io/notes/2024-08-15-kupfernetz-abzuschalten/</link>
+      <pubDate>Thu, 15 Aug 2024 19:33:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-08-15-kupfernetz-abzuschalten/</guid>
+      <description>&lt;p&gt;Achim Sawall schreibt in &lt;a href=&#34;https://www.golem.de/news/deutsche-glasfaser-brauchen-fahrplan-fuer-kupferabschaltung-in-deutschland-2408-188076.html&#34; title=&#34;Deutsche Glasfaser: Brauchen Fahrplan für Kupferabschaltung in Deutschland&#34; target=&#34;_blank&#34; &gt;Deutsche Glasfaser: Brauchen Fahrplan für Kupferabschaltung in Deutschland&lt;/a&gt; für golem.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Doch auch Deutsche Glasfaser will nach eigenem Vorteil abschalten. So schlägt Pfisterer vor, in der nordrhein-westfälischen Kreisstadt Borken, die eine Glasfaserquote von bereits 95,8 Prozent vorweisen kann, das Kupfernetz abzuschalten. Dort hat das Unternehmen seinen Hauptsitz.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Es wirkt befremdlich, wenn ein Unternehmen darauf drängt, dass das Kupfernetz der Konkurrenz schneller abgeschaltet werden soll, um die eigene Glasfaserstrategie voranzutreiben. Die Entscheidung, auf Glasfaser umzusteigen, sollte den Kunden selbst überlassen bleiben. Der Markt wird das in seinem eigenen Tempo regeln. Sollte dieser Wandel langsamer vonstattengehen, könnte es darauf hindeuten, dass die Telekom mit ihrem Fokus auf Vectoring richtig lag, bis ein realer Bedarf nach höheren Bandbreiten besteht.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Achim Sawall schreibt in <a href="https://www.golem.de/news/deutsche-glasfaser-brauchen-fahrplan-fuer-kupferabschaltung-in-deutschland-2408-188076.html" title="Deutsche Glasfaser: Brauchen Fahrplan für Kupferabschaltung in Deutschland" target="_blank" >Deutsche Glasfaser: Brauchen Fahrplan für Kupferabschaltung in Deutschland</a> für golem.de</p>
+<blockquote>
+<p>Doch auch Deutsche Glasfaser will nach eigenem Vorteil abschalten. So schlägt Pfisterer vor, in der nordrhein-westfälischen Kreisstadt Borken, die eine Glasfaserquote von bereits 95,8 Prozent vorweisen kann, das Kupfernetz abzuschalten. Dort hat das Unternehmen seinen Hauptsitz.</p>
+</blockquote>
+<p>Es wirkt befremdlich, wenn ein Unternehmen darauf drängt, dass das Kupfernetz der Konkurrenz schneller abgeschaltet werden soll, um die eigene Glasfaserstrategie voranzutreiben. Die Entscheidung, auf Glasfaser umzusteigen, sollte den Kunden selbst überlassen bleiben. Der Markt wird das in seinem eigenen Tempo regeln. Sollte dieser Wandel langsamer vonstattengehen, könnte es darauf hindeuten, dass die Telekom mit ihrem Fokus auf Vectoring richtig lag, bis ein realer Bedarf nach höheren Bandbreiten besteht.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Keine sicheren Produkte</title>
+      <link>https://maik.io/notes/2024-07-22-keine-sicheren-produkte/</link>
+      <pubDate>Mon, 22 Jul 2024 20:58:43 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-07-22-keine-sicheren-produkte/</guid>
+      <description>&lt;p&gt;Microsoft sagt, dass sie &lt;a href=&#34;https://www.golem.de/news/kernel-zugang-microsoft-gibt-eu-mitschuld-am-crowdstrike-debakel-2407-187296.html&#34; title=&#34;Microsoft gibt EU Mitschuld am Crowdstrike-Debakel von Friedhelm Greis &#34; target=&#34;_blank&#34; &gt;keine sicheren Produkte herstellen können, wenn sie Wettbewerb ermöglichen&lt;/a&gt; müssen. Das kann man sich nicht ausdenken.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Microsoft sagt, dass sie <a href="https://www.golem.de/news/kernel-zugang-microsoft-gibt-eu-mitschuld-am-crowdstrike-debakel-2407-187296.html" title="Microsoft gibt EU Mitschuld am Crowdstrike-Debakel von Friedhelm Greis " target="_blank" >keine sicheren Produkte herstellen können, wenn sie Wettbewerb ermöglichen</a> müssen. Das kann man sich nicht ausdenken.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Ein interessantes Dilemma</title>
+      <link>https://maik.io/notes/2024-07-05-ein-interessantes-dilemma/</link>
+      <pubDate>Fri, 05 Jul 2024 16:27:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-07-05-ein-interessantes-dilemma/</guid>
+      <description>&lt;p&gt;Was für ein interessantes Dilemma! Die EU hat einen Datenschutzbeauftragten ernannt, um die Einhaltung des Datenschutzes sicherzustellen. Das Europäischen Parlamen hat striktere Datenschutzverordnungen (DSGVO) verabschiedet. Ironischerweise bestätigt der Datenschutzbeauftragte die Verletzung dieser Bedingungen aufgrund des Einsatz von Microsoft durch die EU-Kommission, nur um in der Folge von dieser Kommission verklagt zu werden.&lt;/p&gt;
+&lt;p&gt;Andreas Wilkens schreibt in »&lt;a href=&#34;https://www.heise.de/news/Streit-ueber-Microsoft-365-EU-Kommission-verklagt-EU-Datenschutzbeauftragten-9791143.html?seite=all&#34; title=&#34;Streit über Microsoft 365: EU-Kommission verklagt EU-Datenschutzbeauftragten&#34; target=&#34;_blank&#34; &gt;Streit über Microsoft 365: EU-Kommission verklagt EU-Datenschutzbeauftragten&lt;/a&gt;« für heise.de&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Was für ein interessantes Dilemma! Die EU hat einen Datenschutzbeauftragten ernannt, um die Einhaltung des Datenschutzes sicherzustellen. Das Europäischen Parlamen hat striktere Datenschutzverordnungen (DSGVO) verabschiedet. Ironischerweise bestätigt der Datenschutzbeauftragte die Verletzung dieser Bedingungen aufgrund des Einsatz von Microsoft durch die EU-Kommission, nur um in der Folge von dieser Kommission verklagt zu werden.</p>
+<p>Andreas Wilkens schreibt in »<a href="https://www.heise.de/news/Streit-ueber-Microsoft-365-EU-Kommission-verklagt-EU-Datenschutzbeauftragten-9791143.html?seite=all" title="Streit über Microsoft 365: EU-Kommission verklagt EU-Datenschutzbeauftragten" target="_blank" >Streit über Microsoft 365: EU-Kommission verklagt EU-Datenschutzbeauftragten</a>« für heise.de</p>
+<blockquote>
+<p>Der EU-Datenschutzbeauftragte Wojciech Wiewiórowski hatte drei Jahre lang die rechtlichen Aspekte der Verwendung von Microsoft 365 in der EU-Kommission untersucht. Im März dieses Jahres sagte er, die Kommission habe gegen mehrere Vorgaben aus der speziellen Datenschutzverordnung für die EU-Institutionen verstoßen. Insbesondere habe die Kommission keinen ausreichenden Schutz persönlicher Informationen gewährleistet, die über MS 365 in Drittstaaten wie die USA gehen.</p>
+</blockquote>
+<p>Dieses Szenario ist aus mehreren Gründen bedeutsam. Erstens stellen wir uns die Frage, ob für die Kommission andere Normen gelten als für den Rest von uns? Zweitens, welche Botschaft sendet das, wenn die EU-Kommission ihre eigene Kontrollinstanz verklagt hat? Solche Vorgehensweise könnte dazu führen, dass Datenschutzbeauftragte zögern, auf Missstände hinzuweisen, was die DSGVO letztlich zu einer zahnlosen Entität machen könnte. Tatsächlich sägt dies an den Grundpfeilern unserer datenschutzrechtlichen Bestimmungen, die Weitestgehend dazu dienen sollten, Vertrauen in unsere digitalen und persönlichen Informationen zu wahren.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Kommunikationswege ändern</title>
+      <link>https://maik.io/notes/2024-06-21-kommunikationswege-aendern/</link>
+      <pubDate>Fri, 21 Jun 2024 07:33:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-06-21-kommunikationswege-aendern/</guid>
+      <description>&lt;p&gt;Kathrin Schmid schreibt in »&lt;a href=&#34;https://www.tagesschau.de/ausland/europa/eu-gesetz-kindesmissbrauch-100.html&#34; title=&#34;Schutz gegen sexualisierte Gewalt: Kommt die Chatkontrolle?&#34; target=&#34;_blank&#34; &gt;Schutz gegen sexualisierte Gewalt: Kommt die &amp;ldquo;Chatkontrolle&amp;rdquo;?&lt;/a&gt;« für tagesschau.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Außerdem müssten Nutzerinnen und Nutzer der automatisierten Durchleuchtung erst zustimmen. Tun sie das nicht, könnten sie keine Bilder und Videos mehr auf der jeweiligen Plattform verschicken.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Seien wir ehrlich, glaubt wirklich jemand, dass ein Individuum, welches sich an der Verbreitung kinderpornographischer Inhalte beteiligt, sich vorab die Genehmigung zur Überwachung einholt? Die Täter würden einfach ihre Kommunikationswege ändern oder andere Plattformen nutzen. Die Informationen zur genutzten Plattform werden höchstens noch über die überwachten Chats geteilt. Dieses vorgeschlagene Gesetz würde also nur diejenigen überwachen, die keine solchen Inhalte teilen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Kathrin Schmid schreibt in »<a href="https://www.tagesschau.de/ausland/europa/eu-gesetz-kindesmissbrauch-100.html" title="Schutz gegen sexualisierte Gewalt: Kommt die Chatkontrolle?" target="_blank" >Schutz gegen sexualisierte Gewalt: Kommt die &ldquo;Chatkontrolle&rdquo;?</a>« für tagesschau.de</p>
+<blockquote>
+<p>Außerdem müssten Nutzerinnen und Nutzer der automatisierten Durchleuchtung erst zustimmen. Tun sie das nicht, könnten sie keine Bilder und Videos mehr auf der jeweiligen Plattform verschicken.</p>
+</blockquote>
+<p>Seien wir ehrlich, glaubt wirklich jemand, dass ein Individuum, welches sich an der Verbreitung kinderpornographischer Inhalte beteiligt, sich vorab die Genehmigung zur Überwachung einholt? Die Täter würden einfach ihre Kommunikationswege ändern oder andere Plattformen nutzen. Die Informationen zur genutzten Plattform werden höchstens noch über die überwachten Chats geteilt. Dieses vorgeschlagene Gesetz würde also nur diejenigen überwachen, die keine solchen Inhalte teilen.</p>
+<p>Die nachfolgende Aussage offenbart, wie wenig Expertise vorhanden ist oder herangezogen wurde.</p>
+<blockquote>
+<p>Er sei der Meinung, es dürften gar keine Handys in Umlauf sein, die es überhaupt ermöglichen, mit &ldquo;solchem Material umgehen zu können, es also zu öffnen, zu bearbeiten oder zu versenden&rdquo;. Dies sei, soweit er wisse, technisch möglich.</p>
+</blockquote>
+<p>Nein, technisch lässt sich dieses Problem nicht lösen, ohne eine vollständige Bevölkerung unter pauschalen Verdacht zu stellen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

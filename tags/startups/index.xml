@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>startups on maik.io</title>
+    <link>https://maik.io/tags/startups/</link>
+    <description>Recent content in startups on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Thu, 28 May 2026 20:00:00 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/startups/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Fake it till you make it</title>
+      <link>https://maik.io/notes/2026-05-28-fake-it-till-you-make-it/</link>
+      <pubDate>Thu, 28 May 2026 20:00:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2026-05-28-fake-it-till-you-make-it/</guid>
+      <description>Vom Selbsthilfe-Mantra der Anonymen Alkoholiker zum Marketinginstrument einer Branche. Ein paar meine losen Gedanken dazu.</description>
+      <content:encoded>
+      <![CDATA[<p>&ldquo;Fake it till you make it&rdquo; heißt übersetzt so viel wie &ldquo;Tu so, als ob, bis du es wirklich kannst.&rdquo; Der Spruch ist älter, als viele denken.</p>
+<p>Schon in den 1930er Jahren tauchte der Gedanke im <a href="https://recovery.com/resources/fake-it-till-you-make-it-helpful-aa-saying-or-dangerous-self-deception/" title="Fake it &#39;Til You Make It: Helpful AA Saying or Dangerous Self-Deception?" target="_blank" >Zwölf-Schritte-Programm der Anonymen Alkoholiker</a> auf. Mitglieder wurden ermutigt, sich nüchtern und gelassen zu verhalten, auch wenn sie sich noch nicht so fühlten. Das Verhalten sollte den inneren Zustand nach sich ziehen. Der Grundgedanke ist sogar noch älter und findet sich bei Aristoteles in der Nikomachischen Ethik und später in der <a href="https://de.wikipedia.org/wiki/Die_Philosophie_des_Als_Ob" title="Die Philosophie des Als Ob" target="_blank" >&ldquo;As-if&rdquo;-Theorie</a> des Psychologen Hans Vaihinger.</p>
+<p>In genau dieser Formulierung wurde der Spruch aber erst viel später populär. In Büchern taucht er ab den 1980er Jahren vereinzelt auf, richtig durchgesetzt hat er sich mit Web 2.0, Facebook, Instagram und der Smartphone-Ära ab Ende der 2000er Jahre.</p>
+<p>Mit der Verbreitung änderte sich auch der Kontext. Aus der psychologischen Hilfestellung wurde im Silicon Valley ein Leitspruch für Gründer und CEOs. Produkte wurden vermarktet, lange bevor sie fertig waren. In der Branche spricht man dann von Bananenprodukten, also Produkten, die beim Kunden reifen. Das bekannteste Beispiel ist Theranos. Die Gründerin Elizabeth Holmes versprach jahrelang eine revolutionäre Bluttest-Technologie, die nie funktionierte. 2022 wurde sie wegen Betrugs <a href="https://www.tagesschau.de/wirtschaft/unternehmen/theranos-holmes-urteil-101.html" target="_blank" >verurteilt</a>.</p>
+<p>Daran musste ich denken, als ich zuletzt die Nachrichten aus der KI-Branche verfolgt habe. Was als psychologische Strategie für Menschen in einer Lebenskrise begann, dient heute dazu, das Vermögen Einzelner zu mehren. Firmen wie OpenAI, Anthropic oder Perplexity kündigen in immer kürzeren Abständen Modelle an, die angeblich kurz vor allgemeiner Künstlicher Intelligenz stehen sollen.</p>
+<p>Ich halte das alles für Hype. Auch das viel beworbene Modell Mythos von Anthropic, das die Open-Source-Softwareindustrie ins Wanken bringen soll, ist am Ende nur eine verbesserte Version bestehender Modelle. Die Konkurrenz wird nachziehen, das nächste Modell wird wieder besser sein und sich neue Felder erschließen. Etwa das Finden von Sicherheitslücken nicht nur in Open-Source-Software, sondern auch in proprietären Binärdateien durch Dekompilierung.</p>
+<p>Eine ganze Branche behauptet, etwas zu können, das sie nicht vollständig halten kann. Die Versprechen von heute sind morgen schon wieder vergessen, weil das nächste Versprechen abgegeben wurde. Dieses Marketing erzeugt vor allem Aufmerksamkeit, Unruhe und Klicks. Es erinnert mich auch ein wenig an die Propaganda-Strategie „<a href="https://en.wikipedia.org/wiki/Flood_the_zone" target="_blank" >Flood the zone</a>&quot; von Steve Bannon. Aus meiner Sicht ist das alles überhöht und folgt der stetigen Weiterentwicklung.</p>
+<p>Kulturell ist interessant zu sehen, wie aus einer Methode der Selbsthilfe ein Geschäftsmodell für eine umweltzerstörende Industrie geworden ist.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Spielte Open Source keine Rolle</title>
+      <link>https://maik.io/notes/2025-11-19-spielte-open-source-keine-rolle/</link>
+      <pubDate>Wed, 19 Nov 2025 13:06:47 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-11-19-spielte-open-source-keine-rolle/</guid>
+      <description>&lt;p&gt;Johannes Kuhn und Oliver Voß schreiben in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/merz-und-macrons-weg-zu-mehr-souveraenitaet&#34; title=&#34;Europe first: Merz&amp;#39; und Macrons Weg zu mehr Souveränität - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;Europe first: Merz&amp;rsquo; und Macrons Weg zu mehr Souveränität&lt;/a&gt;« für tagesspiegel.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Eine deutlich kleinere Rolle als in den vergangenen Monaten annonciert, spielte das Thema Open Source. Zwar erwähnte Merz sowohl das neue Konsortium für digitale Gemeinschaftsgüter (Digital Commons Edic) und die Open-Desk-Software vom Zendis, von der auch im Kanzleramt Komponenten im Einsatz seien. Doch in den strategischen Ausführungen aus Paris und Berlin spielte Open Source keine Rolle. Und auch in der Erklärung der EU-Mitgliedsstaaten werden Open-Source-Lösungen nur mit einer Einschränkung erwähnt. Der nach müssten sie hohe Cybersicherheitsstandards erfüllen und im Zweifel mit verlässlichen proprietären Technologien ergänzt werden.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Johannes Kuhn und Oliver Voß schreiben in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/merz-und-macrons-weg-zu-mehr-souveraenitaet" title="Europe first: Merz&#39; und Macrons Weg zu mehr Souveränität - Tagesspiegel Background" target="_blank" >Europe first: Merz&rsquo; und Macrons Weg zu mehr Souveränität</a>« für tagesspiegel.de</p>
+<blockquote>
+<p>Eine deutlich kleinere Rolle als in den vergangenen Monaten annonciert, spielte das Thema Open Source. Zwar erwähnte Merz sowohl das neue Konsortium für digitale Gemeinschaftsgüter (Digital Commons Edic) und die Open-Desk-Software vom Zendis, von der auch im Kanzleramt Komponenten im Einsatz seien. Doch in den strategischen Ausführungen aus Paris und Berlin spielte Open Source keine Rolle. Und auch in der Erklärung der EU-Mitgliedsstaaten werden Open-Source-Lösungen nur mit einer Einschränkung erwähnt. Der nach müssten sie hohe Cybersicherheitsstandards erfüllen und im Zweifel mit verlässlichen proprietären Technologien ergänzt werden.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Standardmäßig Open Source einkaufen</title>
+      <link>https://maik.io/notes/2025-03-10-standardmae%C3%9Fig-open-source-einkaufen/</link>
+      <pubDate>Mon, 10 Mar 2025 06:43:56 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-03-10-standardmae%C3%9Fig-open-source-einkaufen/</guid>
+      <description>&lt;p&gt;Maximilian Henning schreibt in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/was-sich-bei-den-eu-regeln-aendern-koennte&#34; title=&#34;Was sich bei den EU-Regeln ändern könnte - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;Was sich bei den EU-Regeln ändern könnte&lt;/a&gt;« für tagesspiegel.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Auch Apell, der Verband der europäischen Open-Source-Unternehmen, fordert, dass die Beschaffung der digitalen Souveränität dienen muss. Die Mitgliedstaaten sollen auch mehr gemeinsame beschaffen. Und: Behörden sollten standardmäßig Open Source einkaufen, mehr Software unter Open-Source-Lizenzen teilen und dazu beitragen, dass Open-Source-Ökosystem instand zu halten.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Die Betonung liegt auf gemeinsam und standartmäßig.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Maximilian Henning schreibt in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/was-sich-bei-den-eu-regeln-aendern-koennte" title="Was sich bei den EU-Regeln ändern könnte - Tagesspiegel Background" target="_blank" >Was sich bei den EU-Regeln ändern könnte</a>« für tagesspiegel.de</p>
+<blockquote>
+<p>Auch Apell, der Verband der europäischen Open-Source-Unternehmen, fordert, dass die Beschaffung der digitalen Souveränität dienen muss. Die Mitgliedstaaten sollen auch mehr gemeinsame beschaffen. Und: Behörden sollten standardmäßig Open Source einkaufen, mehr Software unter Open-Source-Lizenzen teilen und dazu beitragen, dass Open-Source-Ökosystem instand zu halten.</p>
+</blockquote>
+<p>Die Betonung liegt auf gemeinsam und standartmäßig.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>a stunning reversal</title>
+      <link>https://maik.io/notes/2024-05-08-a-stunning-reversal/</link>
+      <pubDate>Wed, 08 May 2024 21:00:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-05-08-a-stunning-reversal/</guid>
+      <description>&lt;p&gt;In »&lt;a href=&#34;https://indiadispatch.com/2024/05/08/venture-firms-double-then-halve-in-stunning-reversal/&#34; title=&#34;Venture firms double, then halve, in stunning reversal - India Dispatch&#34; target=&#34;_blank&#34; &gt;Venture firms double, then halve, in stunning reversal&lt;/a&gt;« für indiadispatch.com hat Manish Singh kürzlich eine aufschlussreiche Statistik vorgestellt. Sie lässt erkennen, dass die Investitionsbereitschaft von Risikokapitalgebern in Startups auf das Niveau von 2014 zurückgefallen ist.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;According to data analyzed by Morgan Stanley and Pitchbook, the number of active venture capital firms worldwide surged from 2014 levels, more than doubling by 2021, before sharply contracting to below 2014 figures in a stunning reversal.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>In »<a href="https://indiadispatch.com/2024/05/08/venture-firms-double-then-halve-in-stunning-reversal/" title="Venture firms double, then halve, in stunning reversal - India Dispatch" target="_blank" >Venture firms double, then halve, in stunning reversal</a>« für indiadispatch.com hat Manish Singh kürzlich eine aufschlussreiche Statistik vorgestellt. Sie lässt erkennen, dass die Investitionsbereitschaft von Risikokapitalgebern in Startups auf das Niveau von 2014 zurückgefallen ist.</p>
+<blockquote>
+<p>According to data analyzed by Morgan Stanley and Pitchbook, the number of active venture capital firms worldwide surged from 2014 levels, more than doubling by 2021, before sharply contracting to below 2014 figures in a stunning reversal.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

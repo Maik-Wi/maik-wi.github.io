@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>maker culture on maik.io</title>
+    <link>https://maik.io/tags/maker-culture/</link>
+    <description>Recent content in maker culture on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Fri, 23 Jun 2023 20:17:18 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/maker-culture/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Winzigen Arduino</title>
+      <link>https://maik.io/notes/2023-06-23-winzigen-arduino/</link>
+      <pubDate>Fri, 23 Jun 2023 20:17:18 +0200</pubDate>
+      <guid>https://maik.io/notes/2023-06-23-winzigen-arduino/</guid>
+      <description>&lt;p&gt;Ich habe heute mal mit einem winzigen &lt;a href=&#34;https://www.kickstarter.com/projects/digistump/digispark-the-tiny-arduino-enabled-usb-dev-board?lang=de&#34; title=&#34;Digispark - The tiny, Arduino enabled, usb dev board!&#34; target=&#34;_blank&#34; &gt;Arduino Board von Digispark&lt;/a&gt; herumgespielt.
+Ich bin beeindruckt, was man alles mit so einem winzigen Chip anstellen kann. Ich bin genervt vom Prozess, die Adruino IDE installieren zu können. Auf dem Mac bin ich gescheitert, mal fehlten Treiber &lt;sup id=&#34;fnref:1&#34;&gt;&lt;a href=&#34;#fn:1&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;1&lt;/a&gt;&lt;/sup&gt; dann wurde die Bibliothek &lt;code&gt;libusb-compat&lt;/code&gt; nicht gefunden, obwohl ich sie mittels &lt;code&gt;Brew&lt;/code&gt; installiert hatte. Wenn ich es richtig verstanden habe, wurde da was mit dem Wechsel auf Apple Silicon geändert. Statt nach eine Lösung dafür zu suchen, war meine Lösung, ein Windows im Unraid zu starten und da hat alles auf Anhieb geklappt. Künftig wünsche ich mir etwas, das ich auf vom iPad aus programmieren kann.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Ich habe heute mal mit einem winzigen <a href="https://www.kickstarter.com/projects/digistump/digispark-the-tiny-arduino-enabled-usb-dev-board?lang=de" title="Digispark - The tiny, Arduino enabled, usb dev board!" target="_blank" >Arduino Board von Digispark</a> herumgespielt.
+Ich bin beeindruckt, was man alles mit so einem winzigen Chip anstellen kann. Ich bin genervt vom Prozess, die Adruino IDE installieren zu können. Auf dem Mac bin ich gescheitert, mal fehlten Treiber <sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup> dann wurde die Bibliothek <code>libusb-compat</code> nicht gefunden, obwohl ich sie mittels <code>Brew</code> installiert hatte. Wenn ich es richtig verstanden habe, wurde da was mit dem Wechsel auf Apple Silicon geändert. Statt nach eine Lösung dafür zu suchen, war meine Lösung, ein Windows im Unraid zu starten und da hat alles auf Anhieb geklappt. Künftig wünsche ich mir etwas, das ich auf vom iPad aus programmieren kann.</p>
+<div class="footnotes" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn:1">
+<p>Einen Workaround dafür habe ich im Blog <a href="https://anypla.net/2021/04/17/digispark-attiny85-unter-macos-programmieren/" title="Digispark ATtiny85 unter macOS programmieren" target="_blank" >anypla.net</a> gefunden.&#160;<a href="#fnref:1" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+</ol>
+</div>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Billion-Year Lego Clock</title>
+      <link>https://maik.io/notes/2023-06-06-billion-year-lego-clock/</link>
+      <pubDate>Tue, 06 Jun 2023 22:20:36 +0200</pubDate>
+      <guid>https://maik.io/notes/2023-06-06-billion-year-lego-clock/</guid>
+      <description>&lt;p&gt;Der YouTube-Account &lt;a href=&#34;https://www.youtube.com/@BrickTechnology&#34; target=&#34;_blank&#34; &gt;Brick Technology&lt;/a&gt; (955.000 Abonnenten) veröffentlichte am 28. Mai 2023 das Video »&lt;a href=&#34;https://www.youtube.com/watch?v=kRzgCylePjk&#34; target=&#34;_blank&#34; &gt;Making A Billion-Year Lego Clock&lt;/a&gt;« welches mich heute kurz aber gut unterhalten konnte.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Der YouTube-Account <a href="https://www.youtube.com/@BrickTechnology" target="_blank" >Brick Technology</a> (955.000 Abonnenten) veröffentlichte am 28. Mai 2023 das Video »<a href="https://www.youtube.com/watch?v=kRzgCylePjk" target="_blank" >Making A Billion-Year Lego Clock</a>« welches mich heute kurz aber gut unterhalten konnte.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Power-LED</title>
+      <link>https://maik.io/notes/2021-03-06-power-led/</link>
+      <pubDate>Sat, 06 Mar 2021 16:04:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2021-03-06-power-led/</guid>
+      <description>&lt;p&gt;Nachdem ich das UnicornHat montiert und samt Raspberry in ein Gehäuse gepackt habe, störte mich die rote Power-LED. Ich habe mich gefragt, ob man sie auch ausschalten kann oder ob ich sie abkleben muss.&lt;/p&gt;
+&lt;p&gt;Auf dem Blog von Michael Kofler habe ich die &lt;a href=&#34;https://kofler.info/on-board-leds-des-raspberry-pi-steuern/&#34; title=&#34;On-Board-LEDs des Raspberry Pi steuern&#34; target=&#34;_blank&#34; &gt;Antwort gefunden&lt;/a&gt;. Mit folgendem kurzen Befehl kann man die rote Power-LED im laufenden Betrieb deaktivieren.&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;sudo sh -c &lt;span class=&#34;s1&#34;&gt;&amp;#39;echo 0 &amp;gt; /sys/class/leds/led1/brightness&amp;#39;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Die grüne LED könnte man mit folgendem Befehl deaktivieren.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Nachdem ich das UnicornHat montiert und samt Raspberry in ein Gehäuse gepackt habe, störte mich die rote Power-LED. Ich habe mich gefragt, ob man sie auch ausschalten kann oder ob ich sie abkleben muss.</p>
+<p>Auf dem Blog von Michael Kofler habe ich die <a href="https://kofler.info/on-board-leds-des-raspberry-pi-steuern/" title="On-Board-LEDs des Raspberry Pi steuern" target="_blank" >Antwort gefunden</a>. Mit folgendem kurzen Befehl kann man die rote Power-LED im laufenden Betrieb deaktivieren.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">sudo sh -c <span class="s1">&#39;echo 0 &gt; /sys/class/leds/led1/brightness&#39;</span>
+</span></span></code></pre></div><p>Die grüne LED könnte man mit folgendem Befehl deaktivieren.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">sudo sh -c <span class="s1">&#39;echo 0 &gt; /sys/class/leds/led0/brightness&#39;</span>
+</span></span></code></pre></div><p>Ich finde die grüne LED aber nicht so störend.</p>
+<p>Damit die LED dauerhaft deaktiviert ist, lasse ich den Befehl einfach bei jedem Systemstart per Cron ausführen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Luftreiniger</title>
+      <link>https://maik.io/notes/2021-02-13-luftreiniger/</link>
+      <pubDate>Sat, 13 Feb 2021 12:02:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2021-02-13-luftreiniger/</guid>
+      <description>&lt;p&gt;Als Hausstauballergiker spielte ich schon mit dem Gedanken, mir einen Luftreiniger zuzulegen. Nach dem &lt;a href=&#34;https://stadt-bremerhaven.de/luftreiniger-viele-modelle-koenne-man-sich-laut-vergleichstest-sparen/&#34; target=&#34;_blank&#34; &gt;Beitrag von André Westphal&lt;/a&gt; für Stadt-Bremerhaven.de habe ich den Gedanken aber wieder verworfen.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;So kann man direkt zusammenfassen: Selbstgebaute DIY-Luftreiniger schlugen sich im Vergleichstest besser als teure Produkte von etwa Dyson. So behaupten viele Hersteller, dass ihre Luftreiniger für Sicherheit sorgen würden oder UV-C-Licht im Zimmer Bakterien und Viren abtöten würde. Jeffrey Siegel, besagter Professor aus Toronto, spricht da auch von einem „Marketing Dschungel“. Gemeinsam getestet hat man nun folgende Produkte: Levoit LV-H132, GermGuardian AC5350B, Dyson Pure Hot + Cool, BlueAir Blue Pure 211+ und den Honeywell HPA 160 plus eine DIY-Konstruktion.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Als Hausstauballergiker spielte ich schon mit dem Gedanken, mir einen Luftreiniger zuzulegen. Nach dem <a href="https://stadt-bremerhaven.de/luftreiniger-viele-modelle-koenne-man-sich-laut-vergleichstest-sparen/" target="_blank" >Beitrag von André Westphal</a> für Stadt-Bremerhaven.de habe ich den Gedanken aber wieder verworfen.</p>
+<blockquote>
+<p>So kann man direkt zusammenfassen: Selbstgebaute DIY-Luftreiniger schlugen sich im Vergleichstest besser als teure Produkte von etwa Dyson. So behaupten viele Hersteller, dass ihre Luftreiniger für Sicherheit sorgen würden oder UV-C-Licht im Zimmer Bakterien und Viren abtöten würde. Jeffrey Siegel, besagter Professor aus Toronto, spricht da auch von einem „Marketing Dschungel“. Gemeinsam getestet hat man nun folgende Produkte: Levoit LV-H132, GermGuardian AC5350B, Dyson Pure Hot + Cool, BlueAir Blue Pure 211+ und den Honeywell HPA 160 plus eine DIY-Konstruktion.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>DIY: Virtual-Wall für iRobot Roomba</title>
+      <link>https://maik.io/notes/2018-02-02-diy-virtual-wall-fur-irobot-roomba/</link>
+      <pubDate>Thu, 01 Feb 2018 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-02-02-diy-virtual-wall-fur-irobot-roomba/</guid>
+      <description>&lt;p&gt;Einige unserer Türschwellen sind nicht voll Roomba-kompatibel. Der Staubsauger fährt in einer Richtung hinüber, kommt aber nicht wieder zurück, weil sich dort ein etwas steilerer Absatz befindet, der den Bumper auslöst. Die Schwelle wirkt sozusagen als Roomba-Ventil. Da bleibt einem nur, die Türen geschlossen zu halten oder der Bau einer (virtuellen) Wand.&lt;/p&gt;
+&lt;p&gt;Eine virtuelle Wand ist ein einfaches Infrarot-Signal, das dem Roomba mitteilt, dass es an dieser Stelle nicht weitergeht. Er verhält sich dann so, als würde er an einer Hardware-Wand entlangfahren.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Einige unserer Türschwellen sind nicht voll Roomba-kompatibel. Der Staubsauger fährt in einer Richtung hinüber, kommt aber nicht wieder zurück, weil sich dort ein etwas steilerer Absatz befindet, der den Bumper auslöst. Die Schwelle wirkt sozusagen als Roomba-Ventil. Da bleibt einem nur, die Türen geschlossen zu halten oder der Bau einer (virtuellen) Wand.</p>
+<p>Eine virtuelle Wand ist ein einfaches Infrarot-Signal, das dem Roomba mitteilt, dass es an dieser Stelle nicht weitergeht. Er verhält sich dann so, als würde er an einer Hardware-Wand entlangfahren.</p>
+<h4 id="benötigte-bauteile">Benötigte Bauteile</h4>
+<p>Virtuelle Wände kann man natürlich käuflich erwerben (zum Beispiel <a href="http://www.amazon.de/gp/product/B009ZC5CDY/ref=as_li_tl?ie=UTF8&amp;camp=1638&amp;creative=6742&amp;creativeASIN=B009ZC5CDY&amp;linkCode=as2&amp;tag=amazon.de-21" target="_blank" >drüben bei Amazon</a>). Ich hatte die benötigten Teile für eine Arduino-Virtual-Wall in meiner Bastelkiste rumliegen, also habe ich mir mal so eine Wand selbst gebaut. Folgende Teile habe ich für den Prototyp verwendet:</p>
+<ul>
+<li>1 Arduino (hier Arduino Nano)</li>
+<li>1 Infrarot-LED (hier TSAL5100)</li>
+<li>1 Widerstand (hier 39 Ohm)</li>
+</ul>
+<p>Alles in allem kosten diese Bauteile so ca. 5 Euro.</p>
+<p>Die TSAL5100 Infrarot-LED hat ihre Peak-Wellenlänge bei 940 nm. Das scheint für den Roomba optimal zu passen. Der Abstrahlwinkel beträgt ± 10 Grad. Gefühlt scheint mir das etwas viel zu sein. In einem Abstand von 3 Metern hat der „Strahl“ bei 20 Grad Abstrahlwinkel schon einen Durchmesser von gut einem Meter. Entsprechend abgeschwächt ist das Signal, das beim Roomba ankommt. Trotzdem erkennt er das Signal bei dieser Entfernung noch sicher.</p>
+<h4 id="schaltplan">Schaltplan</h4>
+<p><img loading="lazy" src="https://file.maik.io/2018/2018-02-diy-virtual-wall-fur-irobot-roomba.jpg" alt=""  />
+</p>
+<p>Naja, einen Schaltplan benötigt man für meine Virtual Wall eigentlich nicht. Ich habe trotzdem mal schnell einen gezeichnet. Meine Virtual Wall soll die <a href="https://github.com/z3t0/Arduino-IRremote" target="_blank" >Arduino-IRremote Library</a> verwenden. Diese Library verwendet standardmäßig den Pin D3 des Arduino. Von D3 führt der Weg also über den Vorwiderstand (39 Ohm) weiter zur IR-LED und zurück zu einem der GND-Pins des Arduino.</p>
+<h4 id="software">Software</h4>
+<p>Die Software muss wie auch bei „normalen“ Fernbedienungen ein 38kHz Träger-Signal erzeugen. Dieses Signal wird mit 1kHz moduliert. Das heißt, die 38kHz-Pulse werden in jeder Millisekunde ein- bzw. ausgeschaltet. Das ist mit dem Arduino leicht zu realisieren. Noch einfacher geht es mit der Arduino-IRremote-Library:</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>PIP auf dem Raspberry Pi installieren</title>
+      <link>https://maik.io/notes/2017-09-01-pip-auf-dem-raspberry-pi-installieren/</link>
+      <pubDate>Fri, 01 Sep 2017 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2017-09-01-pip-auf-dem-raspberry-pi-installieren/</guid>
+      <description>&lt;p&gt;Die einzige Programmiersprache, die ich rudimentär schreiben kann, ist Python. Beim Schreiben von Scripts oder kleinen Programmen macht es Sinn, auf bereits fertige Bibliotheken zuzugreifen. Um Bibliotheken bequem nutzen zu können, müssen sie in die Python-Umgebung installiert werden. Das kann man wiederum mit der PIP-Bibliothek sehr gut machen.&lt;/p&gt;
+&lt;p&gt;Wenn ich ein Programm schreibe, dann meist für den Raspberry Pi. Standardmäßig kommt der zwar mit Python, aber ohne PIP.&lt;/p&gt;
+&lt;p&gt;Die Installation ist jedoch supereinfach und trotzdem kann ich sie mir nicht merken. Daher schreibe ich diesen kleinen Beitrag als Gedächtnisstütze.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Die einzige Programmiersprache, die ich rudimentär schreiben kann, ist Python. Beim Schreiben von Scripts oder kleinen Programmen macht es Sinn, auf bereits fertige Bibliotheken zuzugreifen. Um Bibliotheken bequem nutzen zu können, müssen sie in die Python-Umgebung installiert werden. Das kann man wiederum mit der PIP-Bibliothek sehr gut machen.</p>
+<p>Wenn ich ein Programm schreibe, dann meist für den Raspberry Pi. Standardmäßig kommt der zwar mit Python, aber ohne PIP.</p>
+<p>Die Installation ist jedoch supereinfach und trotzdem kann ich sie mir nicht merken. Daher schreibe ich diesen kleinen Beitrag als Gedächtnisstütze.</p>
+<p>Ihr müsst euch dazu auf euren Raspberry per SSH einloggen oder in der Desktopumgebung das Programm Terminal öffnen.</p>
+<p>Im Betriebssystem des Raspberrys ist Python 2 standardmäßig voreingestellt. Um PIP nachzuinstallieren, müsst ihr folgenden Befehl eingeben:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">sudo apt-get install python-pip
+</span></span></code></pre></div><p>Nun fragt der Raspberry euch, ob ihr das Paket wirklich installieren wollt. Dies müsst ihr nur mit <strong>y</strong> bestätigen.</p>
+<p>Solltet ihr Python 3 für euch voreingestellt haben, müsst ihr euch mit folgendem Befehl behelfen:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">sudo apt-get install python3-pip
+</span></span></code></pre></div><p>Das war einfach, oder?</p>
+<p>Quelle: <a href="https://www.raspberrypi.org/documentation/linux/software/python.md" target="_blank" >Raspberry Pi Documentation</a></p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>RaspberryPi 04/2015</title>
+      <link>https://maik.io/notes/2015-04-17-raspberrypi-04-2015/</link>
+      <pubDate>Thu, 16 Apr 2015 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2015-04-17-raspberrypi-04-2015/</guid>
+      <description>&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;http://file.maik.io/2015/2015-raspberrypi-04-2015-foto.jpg&#34; alt=&#34;&#34;  /&gt;
+&lt;/p&gt;
+&lt;p&gt;Kleines Bastelprojekt&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><img loading="lazy" src="http://file.maik.io/2015/2015-raspberrypi-04-2015-foto.jpg" alt=""  />
+</p>
+<p>Kleines Bastelprojekt</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Wie ein Buchrücken zur Router-Verkleidung wird</title>
+      <link>https://maik.io/notes/2012-06-05-wie-ein-buchrucken-zur-router-verkleidung-wird/</link>
+      <pubDate>Tue, 05 Jun 2012 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2012-06-05-wie-ein-buchrucken-zur-router-verkleidung-wird/</guid>
+      <description>&lt;p&gt;Wenn ich die Wahl habe, kaufe ich gerne Hardware, die auch gut aussieht. Leider gibt es von bestimmten Produktgruppen keine schönen Alternativen, oder sie sind technisch deutlich unterlegen.&lt;/p&gt;
+&lt;p&gt;Doch mit ein paar kleinen Tricks kann man Hardware leicht aufhübschen. Ein schönes Beispiel liefert die Bloggerin Ana Maria Muñoz in ihrem Blogpost &lt;a href=&#34;http://www.anamublog.com/re-style-your-wireless-internet-router-diy/&#34; target=&#34;_blank&#34; &gt;re-style your wireless internet router {diy}&lt;/a&gt;. Sie zeigt, wie ihr einen hässlichen Router als hübsches altes Buch tarnen könnt.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Wenn ich die Wahl habe, kaufe ich gerne Hardware, die auch gut aussieht. Leider gibt es von bestimmten Produktgruppen keine schönen Alternativen, oder sie sind technisch deutlich unterlegen.</p>
+<p>Doch mit ein paar kleinen Tricks kann man Hardware leicht aufhübschen. Ein schönes Beispiel liefert die Bloggerin Ana Maria Muñoz in ihrem Blogpost <a href="http://www.anamublog.com/re-style-your-wireless-internet-router-diy/" target="_blank" >re-style your wireless internet router {diy}</a>. Sie zeigt, wie ihr einen hässlichen Router als hübsches altes Buch tarnen könnt.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

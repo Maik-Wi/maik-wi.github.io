@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>usability on maik.io</title>
+    <link>https://maik.io/tags/usability/</link>
+    <description>Recent content in usability on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Mon, 16 Feb 2026 12:33:13 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/usability/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Externer Dienstleister beauftragt</title>
+      <link>https://maik.io/notes/2026-02-16-externer-dienstleister-beauftragt/</link>
+      <pubDate>Mon, 16 Feb 2026 12:33:13 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-02-16-externer-dienstleister-beauftragt/</guid>
+      <description>&lt;p&gt;Oliver Heidinger schreibt in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/digitale-souveraenitaet-beginnt-beim-risikomanagement&#34; title=&#34;Souveräne Infrastruktur: Digitale Souveränität beginnt beim Risikomanagement - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;Souveräne Infrastruktur: Digitale Souveränität beginnt beim Risikomanagement&lt;/a&gt;« für tagesspiegel.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Gerade in der Lieferkettensicherheit liegt oftmals eine Schwachstelle von Open-Source-Entwicklungen. Wer Open-Source-Software ‚kostenfrei‘ nutzen möchte, muss selbst erheblich in Wissen und Programmierfähigkeiten investieren. Denn insbesondere beim Einsatz von Open-Source-Produkten in zertifizierten sicheren Betriebsumgebungen muss zu jedem Zeitpunkt sichergestellt sein, dass neu aufgetretene Sicherheitslücken schnell geschlossen werden können. Kann man diese Anforderungen selber nicht erfüllen, muss hierfür ein externer Dienstleister beauftragt werden. So entstehen neue Abhängigkeiten.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Oliver Heidinger schreibt in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/digitale-souveraenitaet-beginnt-beim-risikomanagement" title="Souveräne Infrastruktur: Digitale Souveränität beginnt beim Risikomanagement - Tagesspiegel Background" target="_blank" >Souveräne Infrastruktur: Digitale Souveränität beginnt beim Risikomanagement</a>« für tagesspiegel.de</p>
+<blockquote>
+<p>Gerade in der Lieferkettensicherheit liegt oftmals eine Schwachstelle von Open-Source-Entwicklungen. Wer Open-Source-Software ‚kostenfrei‘ nutzen möchte, muss selbst erheblich in Wissen und Programmierfähigkeiten investieren. Denn insbesondere beim Einsatz von Open-Source-Produkten in zertifizierten sicheren Betriebsumgebungen muss zu jedem Zeitpunkt sichergestellt sein, dass neu aufgetretene Sicherheitslücken schnell geschlossen werden können. Kann man diese Anforderungen selber nicht erfüllen, muss hierfür ein externer Dienstleister beauftragt werden. So entstehen neue Abhängigkeiten.</p>
+</blockquote>
+<p>Zu keinem Zeitpunkt ging es darum, Software ohne eingekauften Support zu nutzen. Der Unterschied liegt woanders. Es gibt nicht den einen festen Dienstleister. Da die Software offen verfügbar ist, können verschiedene Anbieter Support leisten. Ob und in welchem Umfang sie das tun, wird vertraglich geregelt. Das passiert übrigends jeden Tag, in jedem Rechenzetrum, Stichwort Red Hat.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Schwachstelle des Open-Source-Ökosystems</title>
+      <link>https://maik.io/notes/2026-01-18-schwachstelle-des-open-source-oekosystems/</link>
+      <pubDate>Sun, 18 Jan 2026 16:35:46 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-01-18-schwachstelle-des-open-source-oekosystems/</guid>
+      <description>&lt;p&gt;Christian Wölbert schreibt in »&lt;a href=&#34;https://www.spiegel.de/netzwelt/web/digitale-souveraenitaet-es-geht-auch-ohne-microsoft-a-395903c2-7109-48a7-91df-52997d27d569&#34; title=&#34;Digitale Souveränität: Es geht auch ohne Microsoft - DER SPIEGEL&#34; target=&#34;_blank&#34; &gt;Digitale Souveränität: Es geht auch ohne Microsoft&lt;/a&gt;« für spiegel.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Als Schwachstelle des Open-Source-Ökosystems führen Behörden und Firmen häufig das begrenzte Zusammenspiel zwischen Anwendungen wie LibreOffice, Nextcloud, Open-Xchange, Jitsi oder OpenTalk an. Digitalminister Schrödter nannte als Beispiele für wünschenswerte Integrationen etwa das Hinzufügen eines Anhangs aus Nextcloud beim Senden einer Mail mit Open-XChange und das Erstellen einer OpenTalk-Videokonferenz beim Verfassen einer Termineinladung. »Sehr wünschenswert wäre über solche konkreten Integrationen hinaus auch eine anwendungsübergreifende Suchfunktion«, sagte er.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Christian Wölbert schreibt in »<a href="https://www.spiegel.de/netzwelt/web/digitale-souveraenitaet-es-geht-auch-ohne-microsoft-a-395903c2-7109-48a7-91df-52997d27d569" title="Digitale Souveränität: Es geht auch ohne Microsoft - DER SPIEGEL" target="_blank" >Digitale Souveränität: Es geht auch ohne Microsoft</a>« für spiegel.de</p>
+<blockquote>
+<p>Als Schwachstelle des Open-Source-Ökosystems führen Behörden und Firmen häufig das begrenzte Zusammenspiel zwischen Anwendungen wie LibreOffice, Nextcloud, Open-Xchange, Jitsi oder OpenTalk an. Digitalminister Schrödter nannte als Beispiele für wünschenswerte Integrationen etwa das Hinzufügen eines Anhangs aus Nextcloud beim Senden einer Mail mit Open-XChange und das Erstellen einer OpenTalk-Videokonferenz beim Verfassen einer Termineinladung. »Sehr wünschenswert wäre über solche konkreten Integrationen hinaus auch eine anwendungsübergreifende Suchfunktion«, sagte er.</p>
+</blockquote>
+<p>[&hellip;]</p>
+<blockquote>
+<p>Kompatibilitätsprobleme mit Microsofts Formaten spielen laut Höfner im Alltag kaum eine Rolle: »Es kommt zwar mal vor, dass ein Format verrutscht, aber das ist meistens mit zwei oder drei Klicks behoben.« Makros gehörten unter anderem aus Sicherheitsgründen ohnehin nicht zur Strategie. In unvermeidbaren Fällen öffne man Microsoft-Dokumente mit Makros in der IT-Abteilung auf einem isolierten System und konvertiere diese dort.</p>
+</blockquote>
+<p>Sorgfältig recherchiert und angenehm unaufgeregt beschrieben. Das ist die Qualität, die man von Christian Wölbert kennt. Hervorzuheben ist erneut, dass Einsparungen in das Open-Source-Ökosystem zurückfließen sollten. Die Beschaffung kommerzieller Versionen oder der Bezug von Support bei den Anbietern von LibreOffice, Nextcloud, Open-Xchange, Jitsi oder OpenTalk deckt deren Kosten. An der Finanzierung der deutlich wichtigeren kleinen Bibliotheken beteiligen sich diese Ausgaben jedoch nicht zwingend. Gemeint ist der bekannte <a href="https://xkcd.com/2347/" target="_blank" >Entwickler aus Nebraska</a>.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>~20%</title>
+      <link>https://maik.io/notes/2025-11-14-circa-20-percent/</link>
+      <pubDate>Fri, 14 Nov 2025 11:48:32 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-11-14-circa-20-percent/</guid>
+      <description>&lt;p&gt;Lea Verou schreibt in »&lt;a href=&#34;https://lea.verou.me/blog/2025/user-effort/&#34; title=&#34;In the economy of user effort, be a bargain, not a scam • Lea Verou&#34; target=&#34;_blank&#34; &gt;In the economy of user effort, be a bargain, not a scam&lt;/a&gt;« auf ihrem Blog&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;This distinction hinges on the distribution of use cases. Products often cut scope by identifying the ~20% of use cases that drive ~80% of usage — aka the Pareto Principle. Some products, however, have such diverse use cases that Pareto doesn’t meaningfully apply to the product as a whole. There are common use cases and niche use cases, but no clean 20-80 split. The tail of niche use cases is so long, it becomes significant in aggregate. For lack of a better term, I’ll call these long‑tail UIs.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Lea Verou schreibt in »<a href="https://lea.verou.me/blog/2025/user-effort/" title="In the economy of user effort, be a bargain, not a scam • Lea Verou" target="_blank" >In the economy of user effort, be a bargain, not a scam</a>« auf ihrem Blog</p>
+<blockquote>
+<p>This distinction hinges on the distribution of use cases. Products often cut scope by identifying the ~20% of use cases that drive ~80% of usage — aka the Pareto Principle. Some products, however, have such diverse use cases that Pareto doesn’t meaningfully apply to the product as a whole. There are common use cases and niche use cases, but no clean 20-80 split. The tail of niche use cases is so long, it becomes significant in aggregate. For lack of a better term, I’ll call these long‑tail UIs.</p>
+</blockquote>
+<p>Der Beitrag bündelt wichtiges Wissen. Für alle, die Software entwickeln, lohnt sich die Lektüre.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Missverständnissen über den Dunkelmodus</title>
+      <link>https://maik.io/notes/2024-08-10-missverstaendnissen-ueber-den-dunkelmodus/</link>
+      <pubDate>Sat, 10 Aug 2024 17:20:00 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-08-10-missverstaendnissen-ueber-den-dunkelmodus/</guid>
+      <description>&lt;p&gt;In ihrem Artikel »&lt;a href=&#34;https://www.nngroup.com/articles/dark-mode-users-issues/&#34; title=&#34;Dark Mode: How Users Think About It and Issues to Avoid&#34; target=&#34;_blank&#34; &gt;Dark Mode: How Users Think About It and Issues to Avoid&lt;/a&gt;« auf nngroup.com räumen die Autoren Tanner Kohler und Amy Zhang mit verbreiteten Missverständnissen über den Dunkelmodus von Benutzeroberflächen auf. Sie bieten außerdem hilfreiche Tipps, um den Dunkelmodus benutzerfreundlicher zu gestalten.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>In ihrem Artikel »<a href="https://www.nngroup.com/articles/dark-mode-users-issues/" title="Dark Mode: How Users Think About It and Issues to Avoid" target="_blank" >Dark Mode: How Users Think About It and Issues to Avoid</a>« auf nngroup.com räumen die Autoren Tanner Kohler und Amy Zhang mit verbreiteten Missverständnissen über den Dunkelmodus von Benutzeroberflächen auf. Sie bieten außerdem hilfreiche Tipps, um den Dunkelmodus benutzerfreundlicher zu gestalten.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Cost and security of reCAPTCHAv2</title>
+      <link>https://maik.io/notes/2024-07-24-cost-and-security-of-recapcha-v2/</link>
+      <pubDate>Wed, 24 Jul 2024 22:44:07 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-07-24-cost-and-security-of-recapcha-v2/</guid>
+      <description>&lt;p&gt;In ihrer Studie »&lt;a href=&#34;https://arxiv.org/abs/2311.10911&#34; target=&#34;_blank&#34; &gt;Dazed &amp;amp; Confused: A Large-Scale Real-World User Study of reCAPTCHA v2&lt;/a&gt;« plädieren die Verfasser Andrew Searles, Renascence Tarafder Prapty und Gene Tsudik für die Abschaffung des Dienstes. Sie begründen dies mit einer im Allgemeinen schlechten Akzeptanz durch die Nutzer. Außerdem kritisieren sie die aufwendigen Ressourcen hinsichtlich Zeit und Rechenzentren. Hinzu kommt eine bedenkliche Anfälligkeit gegenüber Bots - ein eklatanter Widerspruch zu seinem eigentlichen Zweck.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;We explore the cost and security of reCAPTCHAv2 and conclude that it has an immense cost and no security. Overall, we believe that this study&amp;rsquo;s results prompt a natural conclusion: reCAPTCHAv2 and similar reCAPTCHA technology should be deprecated.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>In ihrer Studie »<a href="https://arxiv.org/abs/2311.10911" target="_blank" >Dazed &amp; Confused: A Large-Scale Real-World User Study of reCAPTCHA v2</a>« plädieren die Verfasser Andrew Searles, Renascence Tarafder Prapty und Gene Tsudik für die Abschaffung des Dienstes. Sie begründen dies mit einer im Allgemeinen schlechten Akzeptanz durch die Nutzer. Außerdem kritisieren sie die aufwendigen Ressourcen hinsichtlich Zeit und Rechenzentren. Hinzu kommt eine bedenkliche Anfälligkeit gegenüber Bots - ein eklatanter Widerspruch zu seinem eigentlichen Zweck.</p>
+<blockquote>
+<p>We explore the cost and security of reCAPTCHAv2 and conclude that it has an immense cost and no security. Overall, we believe that this study&rsquo;s results prompt a natural conclusion: reCAPTCHAv2 and similar reCAPTCHA technology should be deprecated.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

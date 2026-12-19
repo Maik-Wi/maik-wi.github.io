@@ -1,0 +1,468 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>macos on maik.io</title>
+    <link>https://maik.io/tags/macos/</link>
+    <description>Recent content in macos on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Sun, 22 Nov 2026 20:46:04 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/macos/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Mole</title>
+      <link>https://maik.io/notes/2026-11-22-mole/</link>
+      <pubDate>Sun, 22 Nov 2026 20:46:04 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-11-22-mole/</guid>
+      <description>&lt;p&gt;»&lt;a href=&#34;https://github.com/tw93/Mole&#34; title=&#34;Mole&#34; target=&#34;_blank&#34; &gt;Mole&lt;/a&gt;« ist ein Open-Source-Kommandozeilenwerkzeug für macOS 12 oder neuer. Es entfernt unter anderem Caches, Protokolle und App-Reste, deinstalliert Anwendungen samt zugehöriger Dateien und zeigt Speicherbelegung in einer interaktiven Übersicht. Halte ich für die bessere Alternative zu Clean My Mac.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>»<a href="https://github.com/tw93/Mole" title="Mole" target="_blank" >Mole</a>« ist ein Open-Source-Kommandozeilenwerkzeug für macOS 12 oder neuer. Es entfernt unter anderem Caches, Protokolle und App-Reste, deinstalliert Anwendungen samt zugehöriger Dateien und zeigt Speicherbelegung in einer interaktiven Übersicht. Halte ich für die bessere Alternative zu Clean My Mac.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Bircharoo Obsidian Theme</title>
+      <link>https://maik.io/notes/2026-11-11-bircharoo-obsidian-theme/</link>
+      <pubDate>Wed, 11 Nov 2026 17:03:58 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-11-11-bircharoo-obsidian-theme/</guid>
+      <description>&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;https://file.maik.io/2026/2026-11-bircharoo.png&#34; alt=&#34;Demo des Obsidian Bircharoo Theme&#34;  /&gt;
+&lt;/p&gt;
+&lt;p&gt;Ich habe meine Notizen in Obsidian aufgeräumt und bei der Gelegenheit das Theme »&lt;a href=&#34;https://community.obsidian.md/themes/bircharoo?ref=birchtree.me&#34; title=&#34;Bircharoo Obsidian Theme&#34; target=&#34;_blank&#34; &gt;Bircharoo&lt;/a&gt;« installiert. Die &lt;a href=&#34;https://birchtree.me/blog/bircharoo-is-my-obsidian-theme/&#34; target=&#34;_blank&#34; &gt;Einstellung&lt;/a&gt; die der Entwickler Matt nutzt, sind ebenfalls empfehlenswert.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><img loading="lazy" src="https://file.maik.io/2026/2026-11-bircharoo.png" alt="Demo des Obsidian Bircharoo Theme"  />
+</p>
+<p>Ich habe meine Notizen in Obsidian aufgeräumt und bei der Gelegenheit das Theme »<a href="https://community.obsidian.md/themes/bircharoo?ref=birchtree.me" title="Bircharoo Obsidian Theme" target="_blank" >Bircharoo</a>« installiert. Die <a href="https://birchtree.me/blog/bircharoo-is-my-obsidian-theme/" target="_blank" >Einstellung</a> die der Entwickler Matt nutzt, sind ebenfalls empfehlenswert.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>MacsyZones</title>
+      <link>https://maik.io/notes/2025-03-29-macsyzones/</link>
+      <pubDate>Sat, 29 Mar 2025 11:12:32 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-03-29-macsyzones/</guid>
+      <description>&lt;p&gt;Sollten die integrierten Funktionen für das Fenstermanagement von macOS nicht ausreichen, bietet &lt;a href=&#34;https://macsyzones.com/&#34; title=&#34;MacsyZones, FancyZones for macOS&#34; target=&#34;_blank&#34; &gt;MacsyZones&lt;/a&gt;, eine vielversprechende Alternative. Dieser Open-Source-Fenstermanager ermöglicht die Organisation von Fenstern ähnlich wie unter Windows, jedoch mit erweiterten Anpassungsmöglichkeiten. Der Quellcode ist &lt;a href=&#34;https://github.com/rohanrhu/MacsyZones&#34; target=&#34;_blank&#34; &gt;öffentlich zugänglich&lt;/a&gt;, und die Software kann erworben werden, um die Weiterentwicklung zu unterstützen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Sollten die integrierten Funktionen für das Fenstermanagement von macOS nicht ausreichen, bietet <a href="https://macsyzones.com/" title="MacsyZones, FancyZones for macOS" target="_blank" >MacsyZones</a>, eine vielversprechende Alternative. Dieser Open-Source-Fenstermanager ermöglicht die Organisation von Fenstern ähnlich wie unter Windows, jedoch mit erweiterten Anpassungsmöglichkeiten. Der Quellcode ist <a href="https://github.com/rohanrhu/MacsyZones" target="_blank" >öffentlich zugänglich</a>, und die Software kann erworben werden, um die Weiterentwicklung zu unterstützen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Don&#39;t start</title>
+      <link>https://maik.io/notes/2025-01-31-dont-start-my-macbook/</link>
+      <pubDate>Fri, 31 Jan 2025 17:27:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2025-01-31-dont-start-my-macbook/</guid>
+      <description>&lt;p&gt;Das folgende Support Dokument macht das leben für MacBook besitzer so viel besser.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://support.apple.com/de-de/120622&#34; title=&#34;Prevent a Mac laptop from turning on when opening its lid or connecting to power - Apple Support (DE)&#34; target=&#34;_blank&#34; &gt;Prevent a Mac laptop from turning on when opening its lid or connecting to power&lt;/a&gt; auf apple.com&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;To prevent startup when opening the lid or connecting to power: sudo nvram BootPreference=%00
+To prevent startup only when opening the lid: sudo nvram BootPreference=%01
+To prevent startup only when connecting to power: sudo nvram BootPreference=%02&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Das folgende Support Dokument macht das leben für MacBook besitzer so viel besser.</p>
+<p><a href="https://support.apple.com/de-de/120622" title="Prevent a Mac laptop from turning on when opening its lid or connecting to power - Apple Support (DE)" target="_blank" >Prevent a Mac laptop from turning on when opening its lid or connecting to power</a> auf apple.com</p>
+<blockquote>
+<p>To prevent startup when opening the lid or connecting to power: sudo nvram BootPreference=%00
+To prevent startup only when opening the lid: sudo nvram BootPreference=%01
+To prevent startup only when connecting to power: sudo nvram BootPreference=%02</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Cork: The Homebrew GUI for macOS</title>
+      <link>https://maik.io/notes/2024-12-14-cork-the-homebrew-gui/</link>
+      <pubDate>Sat, 14 Dec 2024 09:44:44 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-12-14-cork-the-homebrew-gui/</guid>
+      <description>&lt;p&gt;Wenn du macOS nutzt und die Kommandozeile nicht dein Ding ist, musst du trotzdem nicht auf Homebrew verzichten. Mit »&lt;a href=&#34;https://corkmac.app/&#34; title=&#34;Cork: The Homebrew GUI for macOS&#34; target=&#34;_blank&#34; &gt;Cork&lt;/a&gt;« gibt es eine benutzerfreundliche grafische Oberfläche für den Paketmanager. Die &lt;a href=&#34;https://github.com/buresdv/Cork&#34; target=&#34;_blank&#34; &gt;Open-Source-App&lt;/a&gt; ist für 25 Euro als fertige Version erhältlich.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Wenn du macOS nutzt und die Kommandozeile nicht dein Ding ist, musst du trotzdem nicht auf Homebrew verzichten. Mit »<a href="https://corkmac.app/" title="Cork: The Homebrew GUI for macOS" target="_blank" >Cork</a>« gibt es eine benutzerfreundliche grafische Oberfläche für den Paketmanager. Die <a href="https://github.com/buresdv/Cork" target="_blank" >Open-Source-App</a> ist für 25 Euro als fertige Version erhältlich.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Reminders MenuBar</title>
+      <link>https://maik.io/notes/2024-10-26-reminders-menubar/</link>
+      <pubDate>Sat, 26 Oct 2024 12:58:24 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-10-26-reminders-menubar/</guid>
+      <description>&lt;p&gt;Für alle, die macOS nutzen und gerne mit der Erinnerungen-App arbeiten, habe ich einen hilfreichen Tipp für eine praktische Open-Source-Anwendung:&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://github.com/DamascenoRafael/reminders-menubar&#34; target=&#34;_blank&#34; &gt;Reminders MenuBar&lt;/a&gt; ist eine einfache Menüleisten-App für macOS. Mit dieser Anwendung kannst du schnell und unkompliziert neue Erinnerungen hinzufügen oder bestehende abhaken. Entwickelt wurde sie mit SwiftUI, und sie nutzt die Apple Erinnerungen als Quelle.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Für alle, die macOS nutzen und gerne mit der Erinnerungen-App arbeiten, habe ich einen hilfreichen Tipp für eine praktische Open-Source-Anwendung:</p>
+<p><a href="https://github.com/DamascenoRafael/reminders-menubar" target="_blank" >Reminders MenuBar</a> ist eine einfache Menüleisten-App für macOS. Mit dieser Anwendung kannst du schnell und unkompliziert neue Erinnerungen hinzufügen oder bestehende abhaken. Entwickelt wurde sie mit SwiftUI, und sie nutzt die Apple Erinnerungen als Quelle.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>BananaBin</title>
+      <link>https://maik.io/notes/2024-07-01-bananabin/</link>
+      <pubDate>Mon, 01 Jul 2024 20:12:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-07-01-bananabin/</guid>
+      <description>&lt;p&gt;Die Anwendung »&lt;a href=&#34;https://bananabin.app/&#34; title=&#34;BananaBin&#34; target=&#34;_blank&#34; &gt;BananaBin&lt;/a&gt;« wirkt auf den ersten Blick nett, ist jedoch letztlich eine Spielerei, die Systemressourcen beansprucht und zudem fehlerhaft ist. Es handelt sich um einen Papierkorb für Akten (Files), den dem haben Fliegen eigentlich kein Interesse.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Die Anwendung »<a href="https://bananabin.app/" title="BananaBin" target="_blank" >BananaBin</a>« wirkt auf den ersten Blick nett, ist jedoch letztlich eine Spielerei, die Systemressourcen beansprucht und zudem fehlerhaft ist. Es handelt sich um einen Papierkorb für Akten (Files), den dem haben Fliegen eigentlich kein Interesse.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>LocalSend</title>
+      <link>https://maik.io/notes/2024-04-29-localsend/</link>
+      <pubDate>Mon, 29 Apr 2024 16:32:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-04-29-localsend/</guid>
+      <description>&lt;p&gt;Apple hat mit &lt;a href=&#34;https://de.wikipedia.org/wiki/AirDrop&#34; title=&#34;AirDrop&#34; target=&#34;_blank&#34; &gt;AirDrop&lt;/a&gt; eine innovative Technologie entwickelt, die es Nutzern ermöglicht, Links oder Dateien nahtlos und offline zwischen kompatiblen Geräten auszutauschen. Diese Funktion ist exklusiv für Apple-Geräte verfügbar und gewährleistet eine reibungslose Übertragung von Inhalten. Obwohl es wilde Methoden&lt;sup id=&#34;fnref:1&#34;&gt;&lt;a href=&#34;#fn:1&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;1&lt;/a&gt;&lt;/sup&gt; gibt, um AirDrop über die Befehlszeile zu verwenden, gestaltet sich deren Handhabung als unzureichend.&lt;/p&gt;
+&lt;p&gt;Eine empfehlenswerte Alternative ist das Tool &lt;a href=&#34;https://localsend.org/&#34; title=&#34;LocalSend Share files to nearby devices. Free, open-source, cross-platform.&#34; target=&#34;_blank&#34; &gt;LocalSend&lt;/a&gt;, das für eine Vielzahl von Betriebssystemen verfügbar ist. Es ermöglicht ebenfalls das Teilen von Links oder Dateien zwischen einzelnen oder mehreren Geräten. Meine persönliche Tests unter iOS, iPadOS und Fedora haben gezeigt, dass LocalSend zuverlässig funktioniert und eine effektive Lösung für den plattformübergreifenden Dateiaustausch bietet.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Apple hat mit <a href="https://de.wikipedia.org/wiki/AirDrop" title="AirDrop" target="_blank" >AirDrop</a> eine innovative Technologie entwickelt, die es Nutzern ermöglicht, Links oder Dateien nahtlos und offline zwischen kompatiblen Geräten auszutauschen. Diese Funktion ist exklusiv für Apple-Geräte verfügbar und gewährleistet eine reibungslose Übertragung von Inhalten. Obwohl es wilde Methoden<sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup> gibt, um AirDrop über die Befehlszeile zu verwenden, gestaltet sich deren Handhabung als unzureichend.</p>
+<p>Eine empfehlenswerte Alternative ist das Tool <a href="https://localsend.org/" title="LocalSend Share files to nearby devices. Free, open-source, cross-platform." target="_blank" >LocalSend</a>, das für eine Vielzahl von Betriebssystemen verfügbar ist. Es ermöglicht ebenfalls das Teilen von Links oder Dateien zwischen einzelnen oder mehreren Geräten. Meine persönliche Tests unter iOS, iPadOS und Fedora haben gezeigt, dass LocalSend zuverlässig funktioniert und eine effektive Lösung für den plattformübergreifenden Dateiaustausch bietet.</p>
+<div class="footnotes" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn:1">
+<p><a href="https://github.com/vldmrkl/airdrop-cli" target="_blank" >https://github.com/vldmrkl/airdrop-cli</a>&#160;<a href="#fnref:1" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+</ol>
+</div>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Faszinierend zu beobachten</title>
+      <link>https://maik.io/notes/2024-04-13-faszinierend-zu-beobachten/</link>
+      <pubDate>Sat, 13 Apr 2024 07:04:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-04-13-faszinierend-zu-beobachten/</guid>
+      <description>&lt;p&gt;Erinnert ihr euch noch an die Zeit, als es möglich war, macOS auf konventionellen Computern zu installieren? Was waren die notwendigen Schritte und wie begann überhaupt das Ganze? Christian Rentrop geht diesem nostalgischen Thema in seinem Artikel »&lt;a href=&#34;https://www.golem.de/news/macs-im-eigenbau-ein-nachruf-auf-den-hackintosh-2404-184093.html&#34; title=&#34;Golem.de: IT-News für Profis&#34; target=&#34;_blank&#34; &gt;Macs im Eigenbau: Ein Nachruf auf den Hackintosh&lt;/a&gt;« auf den Grund. Einmal wagte ich selbst den Versuch, macOS 10.4 auf einem Netbook zu installieren, allerdings mit wenig Erfolg. Seither habe ich die Entwicklung lediglich aus der Distanz verfolgt und habe keinen weiteren Versuch unternommen.
+Es war faszinierend zu beobachten, wie die Szene ständig neue Wege fand, um Unterstützung für bestimmte Komponenten zu suchen. Bei einer kleinen Google-Suche kann man beeindruckende Modifikationen entdecken, die sich in Sachen Design definitiv nicht verstecken müssen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Erinnert ihr euch noch an die Zeit, als es möglich war, macOS auf konventionellen Computern zu installieren? Was waren die notwendigen Schritte und wie begann überhaupt das Ganze? Christian Rentrop geht diesem nostalgischen Thema in seinem Artikel »<a href="https://www.golem.de/news/macs-im-eigenbau-ein-nachruf-auf-den-hackintosh-2404-184093.html" title="Golem.de: IT-News für Profis" target="_blank" >Macs im Eigenbau: Ein Nachruf auf den Hackintosh</a>« auf den Grund. Einmal wagte ich selbst den Versuch, macOS 10.4 auf einem Netbook zu installieren, allerdings mit wenig Erfolg. Seither habe ich die Entwicklung lediglich aus der Distanz verfolgt und habe keinen weiteren Versuch unternommen.
+Es war faszinierend zu beobachten, wie die Szene ständig neue Wege fand, um Unterstützung für bestimmte Komponenten zu suchen. Bei einer kleinen Google-Suche kann man beeindruckende Modifikationen entdecken, die sich in Sachen Design definitiv nicht verstecken müssen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Zed</title>
+      <link>https://maik.io/notes/2024-01-27-zed/</link>
+      <pubDate>Sat, 27 Jan 2024 08:17:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-01-27-zed/</guid>
+      <description>&lt;p&gt;Der Code-Editor &lt;a href=&#34;https://zed.dev/&#34; target=&#34;_blank&#34; &gt;Zed&lt;/a&gt;, der zuerst nur für macOS verfügbar war, wurde von den Entwicklern jetzt als Open Source veröffentlicht. Das bedeutet, dass der Quellcode für alle zugänglich ist und jeder diesen Editor nun verwenden, anpassen und weiterentwickeln kann. Zed ist ein leistungsstarker Editor, der von den Erstellern von Atom und Tree-sitter entwickelt wurde. Er ermöglicht es mehreren Benutzern gleichzeitig, an einem Code-Projekt zu arbeiten.
+Es bleibt abzuwarten, ob es Linux-Enthusiasten gibt, die sich dafür interessieren und die Arbeit übernehmen möchten.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Der Code-Editor <a href="https://zed.dev/" target="_blank" >Zed</a>, der zuerst nur für macOS verfügbar war, wurde von den Entwicklern jetzt als Open Source veröffentlicht. Das bedeutet, dass der Quellcode für alle zugänglich ist und jeder diesen Editor nun verwenden, anpassen und weiterentwickeln kann. Zed ist ein leistungsstarker Editor, der von den Erstellern von Atom und Tree-sitter entwickelt wurde. Er ermöglicht es mehreren Benutzern gleichzeitig, an einem Code-Projekt zu arbeiten.
+Es bleibt abzuwarten, ob es Linux-Enthusiasten gibt, die sich dafür interessieren und die Arbeit übernehmen möchten.</p>
+<p><strong>Update 10. Juli 2024</strong>
+2024 Zed ist nun auch für Linux vergübar.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>My First Mac</title>
+      <link>https://maik.io/notes/2024-01-24-my-first-mac/</link>
+      <pubDate>Wed, 24 Jan 2024 22:01:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-01-24-my-first-mac/</guid>
+      <description>&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;https://cdsassets.apple.com/live/I2F2FLC5/mac/powermacg4.240x240.png#center&#34; alt=&#34;Power Mac G4&#34;  /&gt;
+&lt;/p&gt;
+&lt;p&gt;Zum &lt;a href=&#34;https://www.theverge.com/24048479/apple-mac-40-anniversary&#34; title=&#34;The Mac turns 40 — and keeps on moving&#34; target=&#34;_blank&#34; &gt;40. Geburtstag des Apple Macs&lt;/a&gt; haben viele Leute&lt;sup id=&#34;fnref:1&#34;&gt;&lt;a href=&#34;#fn:1&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;1&lt;/a&gt;&lt;/sup&gt; im Internet über ihre ersten Erfahrungen mit dem Mac berichtet. Ich möchte mich dem anschließen und erzählen, wie es bei mir war.&lt;/p&gt;
+&lt;p&gt;Mein erster Mac war ein gebrauchter &lt;a href=&#34;https://en.wikipedia.org/wiki/Power_Mac_G4&#34; target=&#34;_blank&#34; &gt;Power Mac G4&lt;/a&gt;, den ich auf eBay gekauft habe. Eigentlich hatte ich schon einen leistungsstarken PC mit Windows XP. Aber ich war neugierig, was es außer Windows und Linux noch gibt. Nach nur wenigen Monaten habe ich meinen 3.2 GHz schnelleren Windows-PC verkauft und saß nur noch vor meinem Mac mit 400 Megahertz. Dort habe ich gelernt, mit Photoshop umzugehen, und mir einen iPod sowie eine gebrauchte Spiegelreflexkamera zugelegt.
+Das war eine aufregende Zeit, in der ich viel über Unix, die Shell und die Anpassung des Betriebssystems gelernt habe. Ich habe sogar das kleine Apple-Logo oben links in der Ecke gegen ein buntes Retro-Apple-Logo ausgetauscht, ohne dass das System jemals abgestürzt ist.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><img loading="lazy" src="https://cdsassets.apple.com/live/I2F2FLC5/mac/powermacg4.240x240.png#center" alt="Power Mac G4"  />
+</p>
+<p>Zum <a href="https://www.theverge.com/24048479/apple-mac-40-anniversary" title="The Mac turns 40 — and keeps on moving" target="_blank" >40. Geburtstag des Apple Macs</a> haben viele Leute<sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup> im Internet über ihre ersten Erfahrungen mit dem Mac berichtet. Ich möchte mich dem anschließen und erzählen, wie es bei mir war.</p>
+<p>Mein erster Mac war ein gebrauchter <a href="https://en.wikipedia.org/wiki/Power_Mac_G4" target="_blank" >Power Mac G4</a>, den ich auf eBay gekauft habe. Eigentlich hatte ich schon einen leistungsstarken PC mit Windows XP. Aber ich war neugierig, was es außer Windows und Linux noch gibt. Nach nur wenigen Monaten habe ich meinen 3.2 GHz schnelleren Windows-PC verkauft und saß nur noch vor meinem Mac mit 400 Megahertz. Dort habe ich gelernt, mit Photoshop umzugehen, und mir einen iPod sowie eine gebrauchte Spiegelreflexkamera zugelegt.
+Das war eine aufregende Zeit, in der ich viel über Unix, die Shell und die Anpassung des Betriebssystems gelernt habe. Ich habe sogar das kleine Apple-Logo oben links in der Ecke gegen ein buntes Retro-Apple-Logo ausgetauscht, ohne dass das System jemals abgestürzt ist.</p>
+<p>Vielleicht ist das der Grund, warum ich macOS so liebe. Es ist ein stabiles Unix-basiertes Betriebssystem, das auch noch gut aussieht und einfach zu bedienen ist, ohne mich einzuschränken. Wenn ich erweiterte Einstellungen suche, finde ich sie meistens nicht über die normale Benutzeroberfläche, sondern vielleicht über einen Befehl in der Kommandozeile, aber sie sind vorhanden.
+Keine Windows- oder Linux-Version war in den letzten Jahren so stabil wie macOS. Und selbst wenn mein System mal abgestürzt ist, wusste ich, dass ich immer ein Time Machine-Backup habe – etwas, das kein anderer Betriebssystemhersteller so leicht macht wie Apple.</p>
+<p>Auch wenn ich das Gefühl habe, dass sich macOS in den letzten Jahren mehr und mehr verschließt, bleibt es trotzdem mein bevorzugtes Betriebssystem.
+Ich wünschte mir nur, es gäbe eine Linux-Distribution, die genauso hübsch<sup id="fnref:2"><a href="#fn:2" class="footnote-ref" role="doc-noteref">2</a></sup> und stabil ist wie macOS seit Jahren.</p>
+<div class="footnotes" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn:1">
+<p><a href="https://mastodon.social/@iphoneblog/111812260812155162#" target="_blank" >Alex</a>, <a href="https://wormsandviruses.com/2024/01/my-first-macintosh/" target="_blank" >Jack</a>,
+<a href="https://marcel.io/posts/my-first-mac" target="_blank" >Marcel</a>, <a href="https://niklasbarning.de/2024/01/25/mein-erster-mac/" target="_blank" >Niklas</a>, <a href="https://knuspermagier.de/posts/2024/my-first-mac" target="_blank" >Philipp</a>, <a href="https://christowski.de/blog/2024/01/my-first-mac/" target="_blank" >Christoph</a>, <a href="https://maurice-renck.de/de/blog/2024/40-jahre-mac" target="_blank" >Maurice</a>&#160;<a href="#fnref:1" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+<li id="fn:2">
+<p>Bevor es jemand vorschlägt: Elementary mag zwar schick aussehen, aber ich habe es schon mehrmals zum Absturz gebracht.&#160;<a href="#fnref:2" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+</ol>
+</div>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Hugo kostenlos mit GitHub und DigitalOcean</title>
+      <link>https://maik.io/notes/2023-11-18-hugo-kostenlos-mit-github-und-digitalocean/</link>
+      <pubDate>Sat, 18 Nov 2023 13:53:54 +0100</pubDate>
+      <guid>https://maik.io/notes/2023-11-18-hugo-kostenlos-mit-github-und-digitalocean/</guid>
+      <description>&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;https://images.unsplash.com/photo-1737737351943-82e01f866e53?crop=entropy&amp;amp;cs=tinysrgb&amp;amp;fit=max&amp;amp;fm=jpg&amp;amp;ixid=M3w2NjYyNTZ8MHwxfGFsbHwxfHx8fHx8Mnx8MTczNzczNzQzM3w&amp;amp;ixlib=rb-4.0.3&amp;amp;q=80&amp;amp;w=1080&#34; alt=&#34;Hugo&#34;  /&gt;
+&lt;/p&gt;
+&lt;p&gt;Dieses Tutorial beschreibt, wie ein Hugo-Blog mit GitHub als Versionskontrollsystem und DigitalOcean App Platform als Hosting-Dienst konfiguriert wird. Die Anleitung basiert auf macOS, die beschriebenen Schritte können jedoch auch unter Linux ausgeführt werden. Dafür muss Homebrew (über &lt;code&gt;brew&lt;/code&gt;) durch &lt;code&gt;sudo apt-get&lt;/code&gt; ersetzt werden.&lt;/p&gt;
+&lt;h3 id=&#34;voraussetzungen&#34;&gt;Voraussetzungen&lt;/h3&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;macOS oder Linux:&lt;/strong&gt; Betriebssystem.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Homebrew (oder apt-get für Linux):&lt;/strong&gt; Paketmanager. Installieren unter macOS mit:
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;/bin/bash -c &lt;span class=&#34;s2&#34;&gt;&amp;#34;&lt;/span&gt;&lt;span class=&#34;k&#34;&gt;$(&lt;/span&gt;curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh&lt;span class=&#34;k&#34;&gt;)&lt;/span&gt;&lt;span class=&#34;s2&#34;&gt;&amp;#34;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Git:&lt;/strong&gt; Installieren mit:
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;brew install git
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Hugo:&lt;/strong&gt; Installieren mit:
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;brew install hugo
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;GitHub-Konto:&lt;/strong&gt; &lt;a href=&#34;https://github.com/&#34; target=&#34;_blank&#34; &gt;GitHub&lt;/a&gt; für Versionskontrolle.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;DigitalOcean-Konto:&lt;/strong&gt; &lt;a href=&#34;https://www.digitalocean.com/&#34; target=&#34;_blank&#34; &gt;DigitalOcean&lt;/a&gt; für das Hosting. Es wird ein Konto mit einer Zahlungsmethode benötigt (Kosten entstehen nicht).&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h3 id=&#34;schritt-1-neues-hugo-projekt-erstellen&#34;&gt;Schritt 1: Neues Hugo-Projekt erstellen&lt;/h3&gt;
+&lt;ol&gt;
+&lt;li&gt;Terminal öffnen und folgenden Befehl ausführen, um ein neues Hugo-Projekt zu erstellen:
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;hugo new site example.com
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;Hinweis: &lt;code&gt;example.com&lt;/code&gt; ist ein Platzhalter. Hier muss die eigene Domain eingesetzt werden.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><img loading="lazy" src="https://images.unsplash.com/photo-1737737351943-82e01f866e53?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3w2NjYyNTZ8MHwxfGFsbHwxfHx8fHx8Mnx8MTczNzczNzQzM3w&amp;ixlib=rb-4.0.3&amp;q=80&amp;w=1080" alt="Hugo"  />
+</p>
+<p>Dieses Tutorial beschreibt, wie ein Hugo-Blog mit GitHub als Versionskontrollsystem und DigitalOcean App Platform als Hosting-Dienst konfiguriert wird. Die Anleitung basiert auf macOS, die beschriebenen Schritte können jedoch auch unter Linux ausgeführt werden. Dafür muss Homebrew (über <code>brew</code>) durch <code>sudo apt-get</code> ersetzt werden.</p>
+<h3 id="voraussetzungen">Voraussetzungen</h3>
+<ol>
+<li><strong>macOS oder Linux:</strong> Betriebssystem.</li>
+<li><strong>Homebrew (oder apt-get für Linux):</strong> Paketmanager. Installieren unter macOS mit:
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">/bin/bash -c <span class="s2">&#34;</span><span class="k">$(</span>curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh<span class="k">)</span><span class="s2">&#34;</span>
+</span></span></code></pre></div></li>
+<li><strong>Git:</strong> Installieren mit:
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">brew install git
+</span></span></code></pre></div></li>
+<li><strong>Hugo:</strong> Installieren mit:
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">brew install hugo
+</span></span></code></pre></div></li>
+<li><strong>GitHub-Konto:</strong> <a href="https://github.com/" target="_blank" >GitHub</a> für Versionskontrolle.</li>
+<li><strong>DigitalOcean-Konto:</strong> <a href="https://www.digitalocean.com/" target="_blank" >DigitalOcean</a> für das Hosting. Es wird ein Konto mit einer Zahlungsmethode benötigt (Kosten entstehen nicht).</li>
+</ol>
+<h3 id="schritt-1-neues-hugo-projekt-erstellen">Schritt 1: Neues Hugo-Projekt erstellen</h3>
+<ol>
+<li>Terminal öffnen und folgenden Befehl ausführen, um ein neues Hugo-Projekt zu erstellen:
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">hugo new site example.com
+</span></span></code></pre></div></li>
+</ol>
+<p>Hinweis: <code>example.com</code> ist ein Platzhalter. Hier muss die eigene Domain eingesetzt werden.</p>
+<ol start="2">
+<li>Wechsel in das Projektverzeichnis:
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl"><span class="nb">cd</span> example.com
+</span></span></code></pre></div></li>
+<li>Das Theme &ldquo;PaperMod&rdquo; hinzufügen:
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">git init
+</span></span><span class="line"><span class="cl">git submodule add https://github.com/adityatelange/hugo-PaperMod.git themes/PaperMod
+</span></span><span class="line"><span class="cl"><span class="nb">echo</span> <span class="s1">&#39;theme = &#34;PaperMod&#34;&#39;</span> &gt;&gt; config.toml
+</span></span></code></pre></div></li>
+<li>Beispiel-Inhalte generieren:
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">hugo new posts/welcome.md
+</span></span><span class="line"><span class="cl"><span class="nb">echo</span> <span class="s2">&#34;---
+</span></span></span><span class="line"><span class="cl"><span class="s2">title: &#39;Willkommen&#39;
+</span></span></span><span class="line"><span class="cl"><span class="s2">date: </span><span class="k">$(</span>date +%Y-%m-%dT%H:%M:%S%z<span class="k">)</span><span class="s2">
+</span></span></span><span class="line"><span class="cl"><span class="s2">draft: false
+</span></span></span><span class="line"><span class="cl"><span class="s2">---
+</span></span></span><span class="line"><span class="cl"><span class="s2">Dies ist der erste Beitrag.&#34;</span> &gt; content/posts/welcome.md
+</span></span></code></pre></div></li>
+<li>Projekt lokal starten, um die Inhalte zu überprüfen:
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">hugo server
+</span></span></code></pre></div>Der Blog ist unter <a href="http://localhost:1313" target="_blank" >http://localhost:1313</a> verfügbar.</li>
+</ol>
+<h3 id="schritt-2-projekt-zu-github-hochladen">Schritt 2: Projekt zu GitHub hochladen</h3>
+<ol>
+<li>Neues Repository auf GitHub erstellen. Name: <code>example.com</code>.</li>
+<li>Terminal öffnen und das Projekt zu GitHub hochladen:
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">git remote add origin https://github.com/&lt;dein-benutzername&gt;/example.com.git
+</span></span><span class="line"><span class="cl">git branch -M main
+</span></span><span class="line"><span class="cl">git add .
+</span></span><span class="line"><span class="cl">git commit -m <span class="s2">&#34;Initial commit&#34;</span>
+</span></span><span class="line"><span class="cl">git push -u origin main
+</span></span></code></pre></div></li>
+</ol>
+<h3 id="schritt-3-deployment-mit-digitalocean-app-platform">Schritt 3: Deployment mit DigitalOcean App Platform</h3>
+<ol>
+<li><a href="https://cloud.digitalocean.com/apps" target="_blank" >DigitalOcean App Platform</a> öffnen.</li>
+<li>Auf <strong>&ldquo;Create App&rdquo;</strong> klicken und GitHub als Quelle auswählen.</li>
+<li>GitHub-Zugriff gewähren und das Repository <code>example.com</code> auswählen.</li>
+<li>Folgende Einstellungen konfigurieren:
+<ul>
+<li><strong>Branch:</strong> <code>main</code></li>
+<li><strong>Build Command:</strong> <code>hugo</code></li>
+<li><strong>Publish Directory:</strong> <code>public</code></li>
+</ul>
+</li>
+<li>Auf &ldquo;Next&rdquo; klicken und den kostenlosen Plan auswählen.</li>
+<li>App bereitstellen, indem auf <strong>&ldquo;Deploy&rdquo;</strong> geklickt wird.</li>
+</ol>
+<h3 id="schritt-4-domain-konfigurieren">Schritt 4: Domain konfigurieren</h3>
+<ol>
+<li>Auf DigitalOcean zur App navigieren und <strong>&ldquo;Settings&rdquo;</strong> öffnen.</li>
+<li>Unter &ldquo;Domain&rdquo; auf <strong>&ldquo;Add Domain&rdquo;</strong> klicken und <code>example.com</code> eingeben.</li>
+<li>DNS-Einträge auf der Domain-Registrar-Seite anpassen:
+<ul>
+<li>Typ: <code>CNAME</code></li>
+<li>Name: <code>@</code></li>
+<li>Ziel: Die von DigitalOcean bereitgestellte Adresse.</li>
+</ul>
+</li>
+<li>Die Änderung kann bis zu 24 Stunden dauern.</li>
+</ol>
+<h3 id="schritt-5-blog-testen">Schritt 5: Blog testen</h3>
+<p>Nach Abschluss der Konfiguration ist der Blog unter <code>https://example.com</code> erreichbar.</p>
+<h3 id="disclaimer">Disclaimer</h3>
+<p>Die beschriebene Konfiguration basiert auf meiner persönlichen Erfahrung und kann je nach individuellen Anforderungen variieren. Es wird empfohlen, die offizielle Dokumentation von Hugo, GitHub und DigitalOcean zu konsultieren, um detaillierte Informationen zu erhalten.
+Da DigitalOcean und GitHub weder europäische noch deutsche Anbieter sind, ist es im Hinblick auf die DSGVO wichtig, genau zu prüfen, welche Benutzerdaten gespeichert oder verarbeitet werden. In meinem Fall werden keinerlei Besucherdaten gespeichert oder ausgewertet, weshalb dies keine Einschränkung darstellt.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Rumps</title>
+      <link>https://maik.io/notes/2023-09-27-rumps/</link>
+      <pubDate>Wed, 27 Sep 2023 11:55:59 +0100</pubDate>
+      <guid>https://maik.io/notes/2023-09-27-rumps/</guid>
+      <description>&lt;p&gt;&lt;a href=&#34;https://github.com/jaredks/rumps/tree/master&#34; title=&#34;GitHub - jaredks/rumps: Ridiculously Uncomplicated macOS Python Statusbar apps&#34; target=&#34;_blank&#34; &gt;rumps&lt;/a&gt; steht für »Ridiculously Uncomplicated macOS Python Statusbar Apps« und ist eine macOS Application die es ermöglicht Pythonscripte aus der Menübar auszuführen.
+Sie ist Open Source und wird von &lt;a href=&#34;https://github.com/jaredks&#34; target=&#34;_blank&#34; &gt;Jared Suttles&lt;/a&gt; entwickelte.&lt;/p&gt;
+&lt;p&gt;Wer immer mal wieder Pythonscripte ausführt, sollte sich die Anwendung mal ansehen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><a href="https://github.com/jaredks/rumps/tree/master" title="GitHub - jaredks/rumps: Ridiculously Uncomplicated macOS Python Statusbar apps" target="_blank" >rumps</a> steht für »Ridiculously Uncomplicated macOS Python Statusbar Apps« und ist eine macOS Application die es ermöglicht Pythonscripte aus der Menübar auszuführen.
+Sie ist Open Source und wird von <a href="https://github.com/jaredks" target="_blank" >Jared Suttles</a> entwickelte.</p>
+<p>Wer immer mal wieder Pythonscripte ausführt, sollte sich die Anwendung mal ansehen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Applite</title>
+      <link>https://maik.io/notes/2023-08-12-applite/</link>
+      <pubDate>Sat, 12 Aug 2023 08:41:47 +0200</pubDate>
+      <guid>https://maik.io/notes/2023-08-12-applite/</guid>
+      <description>&lt;p&gt;&lt;a href=&#34;https://aerolite.dev/applite/index.html&#34; title=&#34;Applite&#34; target=&#34;_blank&#34; &gt;Applite&lt;/a&gt; ist eine quelloffene Anwendung für macOS. Sie erzeugt eine GUI für die CLI Anwendung &lt;a href=&#34;https://github.com/Homebrew/homebrew-cask&#34; target=&#34;_blank&#34; &gt;Homebrew Cask&lt;/a&gt;. Damit ist sie ein Ersatz für den App Store. Geschrieben wurde die Anwendung von &lt;a href=&#34;https://github.com/milanvarady&#34; target=&#34;_blank&#34; &gt;Milán Várady&lt;/a&gt;.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><a href="https://aerolite.dev/applite/index.html" title="Applite" target="_blank" >Applite</a> ist eine quelloffene Anwendung für macOS. Sie erzeugt eine GUI für die CLI Anwendung <a href="https://github.com/Homebrew/homebrew-cask" target="_blank" >Homebrew Cask</a>. Damit ist sie ein Ersatz für den App Store. Geschrieben wurde die Anwendung von <a href="https://github.com/milanvarady" target="_blank" >Milán Várady</a>.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Winzigen Arduino</title>
+      <link>https://maik.io/notes/2023-06-23-winzigen-arduino/</link>
+      <pubDate>Fri, 23 Jun 2023 20:17:18 +0200</pubDate>
+      <guid>https://maik.io/notes/2023-06-23-winzigen-arduino/</guid>
+      <description>&lt;p&gt;Ich habe heute mal mit einem winzigen &lt;a href=&#34;https://www.kickstarter.com/projects/digistump/digispark-the-tiny-arduino-enabled-usb-dev-board?lang=de&#34; title=&#34;Digispark - The tiny, Arduino enabled, usb dev board!&#34; target=&#34;_blank&#34; &gt;Arduino Board von Digispark&lt;/a&gt; herumgespielt.
+Ich bin beeindruckt, was man alles mit so einem winzigen Chip anstellen kann. Ich bin genervt vom Prozess, die Adruino IDE installieren zu können. Auf dem Mac bin ich gescheitert, mal fehlten Treiber &lt;sup id=&#34;fnref:1&#34;&gt;&lt;a href=&#34;#fn:1&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;1&lt;/a&gt;&lt;/sup&gt; dann wurde die Bibliothek &lt;code&gt;libusb-compat&lt;/code&gt; nicht gefunden, obwohl ich sie mittels &lt;code&gt;Brew&lt;/code&gt; installiert hatte. Wenn ich es richtig verstanden habe, wurde da was mit dem Wechsel auf Apple Silicon geändert. Statt nach eine Lösung dafür zu suchen, war meine Lösung, ein Windows im Unraid zu starten und da hat alles auf Anhieb geklappt. Künftig wünsche ich mir etwas, das ich auf vom iPad aus programmieren kann.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Ich habe heute mal mit einem winzigen <a href="https://www.kickstarter.com/projects/digistump/digispark-the-tiny-arduino-enabled-usb-dev-board?lang=de" title="Digispark - The tiny, Arduino enabled, usb dev board!" target="_blank" >Arduino Board von Digispark</a> herumgespielt.
+Ich bin beeindruckt, was man alles mit so einem winzigen Chip anstellen kann. Ich bin genervt vom Prozess, die Adruino IDE installieren zu können. Auf dem Mac bin ich gescheitert, mal fehlten Treiber <sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup> dann wurde die Bibliothek <code>libusb-compat</code> nicht gefunden, obwohl ich sie mittels <code>Brew</code> installiert hatte. Wenn ich es richtig verstanden habe, wurde da was mit dem Wechsel auf Apple Silicon geändert. Statt nach eine Lösung dafür zu suchen, war meine Lösung, ein Windows im Unraid zu starten und da hat alles auf Anhieb geklappt. Künftig wünsche ich mir etwas, das ich auf vom iPad aus programmieren kann.</p>
+<div class="footnotes" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn:1">
+<p>Einen Workaround dafür habe ich im Blog <a href="https://anypla.net/2021/04/17/digispark-attiny85-unter-macos-programmieren/" title="Digispark ATtiny85 unter macOS programmieren" target="_blank" >anypla.net</a> gefunden.&#160;<a href="#fnref:1" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+</ol>
+</div>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Game Porting Toolkits</title>
+      <link>https://maik.io/notes/2023-06-07-game-porting-toolkits/</link>
+      <pubDate>Wed, 07 Jun 2023 17:29:36 +0200</pubDate>
+      <guid>https://maik.io/notes/2023-06-07-game-porting-toolkits/</guid>
+      <description>&lt;p&gt;Sebastian Grüner schreibt in »&lt;a href=&#34;https://www.golem.de/news/game-porting-toolkit-wie-apple-windows-spiele-auf-macos-bringen-will-2306-174755.html&#34; title=&#34;Golem.de: IT-News für Profis&#34; target=&#34;_blank&#34; &gt;Wie Apple Windows-Spiele auf MacOS bringen will&lt;/a&gt;« für Golem.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Apple nennt dies in seinen öffentlichen Ankündigungen oft nur Emulationsschicht oder Ausführumgebung. Klar ist jedoch, dass es sich dabei letztlich um Wine handelt, das Windows-Spiele auf Unix-artigen Systemen ausführbar macht und seit Jahren für MacOS bereitsteht. In der Read-Me-Datei des Game Porting Toolkits nennt Apple dann auch Wine und erklärt, dass dieses per Homebrew über ein Apple-Repository installiert werden solle.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Sebastian Grüner schreibt in »<a href="https://www.golem.de/news/game-porting-toolkit-wie-apple-windows-spiele-auf-macos-bringen-will-2306-174755.html" title="Golem.de: IT-News für Profis" target="_blank" >Wie Apple Windows-Spiele auf MacOS bringen will</a>« für Golem.de</p>
+<blockquote>
+<p>Apple nennt dies in seinen öffentlichen Ankündigungen oft nur Emulationsschicht oder Ausführumgebung. Klar ist jedoch, dass es sich dabei letztlich um Wine handelt, das Windows-Spiele auf Unix-artigen Systemen ausführbar macht und seit Jahren für MacOS bereitsteht. In der Read-Me-Datei des Game Porting Toolkits nennt Apple dann auch Wine und erklärt, dass dieses per Homebrew über ein Apple-Repository installiert werden solle.</p>
+</blockquote>
+<p>Wer hätte das gedacht, ein Wine-Fork aus dem Hause Apple. Die Software darf ausschließlich in der Entwicklung beziehungsweise Portierung von Games eingesetzt werden. Dennoch wird die Wine-Community sicherlich Codeverbesserungen für den Betrieb unter macOS rausziehen können. Das wiederum wird <a href="https://www.codeweavers.com/crossover" target="_blank" >Crossover</a> zu Gute kommen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>NSWindowShouldDragOnGesture</title>
+      <link>https://maik.io/notes/2022-01-24-nswindowshoulddragongesture/</link>
+      <pubDate>Mon, 24 Jan 2022 17:20:17 +0100</pubDate>
+      <guid>https://maik.io/notes/2022-01-24-nswindowshoulddragongesture/</guid>
+      <description>&lt;p&gt;Unter dem Titel »&lt;a href=&#34;https://www.geekbitzone.com/posts/2022/macos/hacks/ui-window-shortcuts/click-drag-windows-anywhere/&#34; title=&#34;How to click anywhere in a window to move it around on macOS Monterey&#34; target=&#34;_blank&#34; &gt;How to click anywhere in a window to move it around on macOS Monterey&lt;/a&gt;« beschreibt GeekBitZone eine weitgehend unbekannte Einstellung in macOS.
+Wird im Terminal folgender Befehl eingegeben, lassen sich Fenster verschieben, indem beim Klicken die Tasten Control und Command gedrückt gehalten werden. Dabei ist es egal, an welcher Stelle im Fenster geklickt wird.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Unter dem Titel »<a href="https://www.geekbitzone.com/posts/2022/macos/hacks/ui-window-shortcuts/click-drag-windows-anywhere/" title="How to click anywhere in a window to move it around on macOS Monterey" target="_blank" >How to click anywhere in a window to move it around on macOS Monterey</a>« beschreibt GeekBitZone eine weitgehend unbekannte Einstellung in macOS.
+Wird im Terminal folgender Befehl eingegeben, lassen sich Fenster verschieben, indem beim Klicken die Tasten Control und Command gedrückt gehalten werden. Dabei ist es egal, an welcher Stelle im Fenster geklickt wird.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-sh" data-lang="sh"><span class="line"><span class="cl">defaults write -g NSWindowShouldDragOnGesture -bool <span class="nb">true</span>  
+</span></span><span class="line"><span class="cl"><span class="sb">``</span>
+</span></span></code></pre></div>]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Falsisign</title>
+      <link>https://maik.io/notes/2020-05-11-falsisign/</link>
+      <pubDate>Mon, 11 May 2020 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2020-05-11-falsisign/</guid>
+      <description>&lt;p&gt;Vor kurzem bin ich über das Skript &lt;code&gt;falsisign.sh&lt;/code&gt; (&lt;a href=&#34;https://gitlab.com/edouardklein/falsisign&#34; target=&#34;_blank&#34; &gt;Quellcode auf GitLab&lt;/a&gt;) &lt;a href=&#34;https://mkln.org/2020/04/so-tun-als-ob-es-ausgedruckt-unterschrieben-und-wieder-eingescannt-waere/&#34; target=&#34;_blank&#34; &gt;gestolpert&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Manche festgefahrene Behördenhengste akzeptieren digitale Unterschriften nicht. Mit diesem Skript &lt;code&gt;falsisign.sh&lt;/code&gt; kann man eine digitale Unterschrift auf ein PDF setzen und Filter auf das PDF anwenden, sodass es aussieht, als wäre es gedruckt und erneut gescannt worden.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Vor kurzem bin ich über das Skript <code>falsisign.sh</code> (<a href="https://gitlab.com/edouardklein/falsisign" target="_blank" >Quellcode auf GitLab</a>) <a href="https://mkln.org/2020/04/so-tun-als-ob-es-ausgedruckt-unterschrieben-und-wieder-eingescannt-waere/" target="_blank" >gestolpert</a>.</p>
+<p>Manche festgefahrene Behördenhengste akzeptieren digitale Unterschriften nicht. Mit diesem Skript <code>falsisign.sh</code> kann man eine digitale Unterschrift auf ein PDF setzen und Filter auf das PDF anwenden, sodass es aussieht, als wäre es gedruckt und erneut gescannt worden.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>StartupMute</title>
+      <link>https://maik.io/notes/2020-02-20-startupmute/</link>
+      <pubDate>Thu, 20 Feb 2020 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2020-02-20-startupmute/</guid>
+      <description>&lt;p&gt;Ich erinnere mich noch genau daran, wie ich meinen ersten Mac eingeschaltet habe. Der epische Gong beim Hochfahren sagte: Schau her, hier kommt was Großes. Der Gong wurde dann über die Jahre &lt;a href=&#34;https://en.wikipedia.org/wiki/Macintosh_startup&#34; target=&#34;_blank&#34; &gt;immer mal wieder angepasst&lt;/a&gt;. Im Jahr 2016 ist er aus den dünnen Macs endgültig rausgeflogen.&lt;/p&gt;
+&lt;p&gt;Wer wie ich den Sound gerne zurückhaben möchte, gibt im Terminal folgenden Befehl ein:&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;sudo nvram &lt;span class=&#34;nv&#34;&gt;StartupMute&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;=&lt;/span&gt;%00
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Wenn man den Sound wieder deaktivieren möchte, gibt man folgenden Befehl ein:&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Ich erinnere mich noch genau daran, wie ich meinen ersten Mac eingeschaltet habe. Der epische Gong beim Hochfahren sagte: Schau her, hier kommt was Großes. Der Gong wurde dann über die Jahre <a href="https://en.wikipedia.org/wiki/Macintosh_startup" target="_blank" >immer mal wieder angepasst</a>. Im Jahr 2016 ist er aus den dünnen Macs endgültig rausgeflogen.</p>
+<p>Wer wie ich den Sound gerne zurückhaben möchte, gibt im Terminal folgenden Befehl ein:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">sudo nvram <span class="nv">StartupMute</span><span class="o">=</span>%00
+</span></span></code></pre></div><p>Wenn man den Sound wieder deaktivieren möchte, gibt man folgenden Befehl ein:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">sudo nvram <span class="nv">StartupMute</span><span class="o">=</span>%01
+</span></span></code></pre></div><p>Thank you <a href="https://mrmacintosh.com/how-to-enable-the-mac-startup-chime-on-your-2016-macbook-pro/" target="_blank" >Mr. Macintosh</a></p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Recreated every default Apple wallpaper</title>
+      <link>https://maik.io/notes/2019-09-27-recreated-every-default-apple-wallpaper/</link>
+      <pubDate>Fri, 27 Sep 2019 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2019-09-27-recreated-every-default-apple-wallpaper/</guid>
+      <description>&lt;p&gt;Drei Jungs, die &lt;a href=&#34;https://www.youtube.com/watch?time_continue=38&amp;amp;#038;v=5yZuaAQKnkY&#34; title=&#34;Video der drei&#34; target=&#34;_blank&#34; &gt;sich aufmachen&lt;/a&gt;, die Standardhintergrundbilder von Apple macOS zu besuchen und nachzufotografieren. Es ist nett, den Dreien auf ihrer Reise zu folgen.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;My friends and I visited and recreated every default Apple wallpaper on a one week road trip. Starting with MacOS Mojave in Death Valley National Park, we traveled to each of Apple’s California Locations to try and make an identical photo to their wallpapers that come installed with every new Mac computer.&lt;br&gt;
+We visited Mojave, Sierra, High Sierra, El Capitan, Yosemite, and Mavericks. Now we just have to go visit Catalina for the MacOS Catalina launch! –  am &lt;a href=&#34;https://www.youtube.com/watch?time_continue=38&amp;amp;#038;v=5yZuaAQKnkY&#34; title=&#34;YouTube&#34; target=&#34;_blank&#34; &gt;Andrew Levitt&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Drei Jungs, die <a href="https://www.youtube.com/watch?time_continue=38&amp;#038;v=5yZuaAQKnkY" title="Video der drei" target="_blank" >sich aufmachen</a>, die Standardhintergrundbilder von Apple macOS zu besuchen und nachzufotografieren. Es ist nett, den Dreien auf ihrer Reise zu folgen.</p>
+<blockquote>
+<p>My friends and I visited and recreated every default Apple wallpaper on a one week road trip. Starting with MacOS Mojave in Death Valley National Park, we traveled to each of Apple’s California Locations to try and make an identical photo to their wallpapers that come installed with every new Mac computer.<br>
+We visited Mojave, Sierra, High Sierra, El Capitan, Yosemite, and Mavericks. Now we just have to go visit Catalina for the MacOS Catalina launch! –  am <a href="https://www.youtube.com/watch?time_continue=38&amp;#038;v=5yZuaAQKnkY" title="YouTube" target="_blank" >Andrew Levitt</a></p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

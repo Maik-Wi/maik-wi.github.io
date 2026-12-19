@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>developer on maik.io</title>
+    <link>https://maik.io/tags/developer/</link>
+    <description>Recent content in developer on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Wed, 11 Dec 2024 16:24:00 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/developer/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Fachlichen Zweck</title>
+      <link>https://maik.io/notes/2024-12-11-fachlichen-zweck/</link>
+      <pubDate>Wed, 11 Dec 2024 16:24:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-12-11-fachlichen-zweck/</guid>
+      <description>&lt;p&gt;Golo Roden schreibt in »&lt;a href=&#34;https://www.heise.de/blog/Architektur-ist-ueberbewertet-und-was-wir-daraus-lernen-koennen-10191624.html?seite=all&#34; title=&#34;Architektur ist überbewertet – und was wir daraus lernen können&#34; target=&#34;_blank&#34; &gt;Architektur ist überbewertet – und was wir daraus lernen können&lt;/a&gt;« für heise.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Die Entscheidungen müssen ein höheres Ziel unterstützen: die Fachlichkeit. Denn genau darum geht es in der Softwareentwicklung. Wir entwickeln nicht deshalb Software, weil es Spaß macht (auch wenn es tatsächlich Spaß macht), sondern um ein tieferliegendes fachliches Problem zu lösen. Software ist kein Selbstzweck, sondern ein Werkzeug, um einen fachlichen Zweck zu erfüllen. Und Architektur muss sich daran messen lassen.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Golo Roden schreibt in »<a href="https://www.heise.de/blog/Architektur-ist-ueberbewertet-und-was-wir-daraus-lernen-koennen-10191624.html?seite=all" title="Architektur ist überbewertet – und was wir daraus lernen können" target="_blank" >Architektur ist überbewertet – und was wir daraus lernen können</a>« für heise.de</p>
+<blockquote>
+<p>Die Entscheidungen müssen ein höheres Ziel unterstützen: die Fachlichkeit. Denn genau darum geht es in der Softwareentwicklung. Wir entwickeln nicht deshalb Software, weil es Spaß macht (auch wenn es tatsächlich Spaß macht), sondern um ein tieferliegendes fachliches Problem zu lösen. Software ist kein Selbstzweck, sondern ein Werkzeug, um einen fachlichen Zweck zu erfüllen. Und Architektur muss sich daran messen lassen.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Von ElevenLabs übernommen</title>
+      <link>https://maik.io/notes/2024-10-29-von-elevenlabs-uebernommen/</link>
+      <pubDate>Tue, 29 Oct 2024 18:58:09 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-10-29-von-elevenlabs-uebernommen/</guid>
+      <description>&lt;p&gt;Ich habe eben eine E-Mail von Omnivore erhalten. Sie wurden von ElevenLabs übernommen. Omnivore bleibt zwar &lt;a href=&#34;https://github.com/omnivore-app&#34; target=&#34;_blank&#34; &gt;Open Source&lt;/a&gt;, wird jedoch nicht mehr aktiv weiterentwickelt.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Hi all-&lt;/p&gt;
+&lt;p&gt;We’re excited to share that Omnivore is joining forces with ElevenLabs, the leading AI audio research and technology company. Our team is joining ElevenLabs to help drive the future of accessible reading and listening with their new ElevenReader app.&lt;/p&gt;
+&lt;p&gt;As part of the ElevenLabs team, we’ll have an even larger platform to create accessible and engaging experiences for serious readers. We came to know ElevenLabs by integrating their ultra realistic AI voices into Omnivore&amp;ndash;soon enough, listening to articles and books with ElevenLabs voices became one of our most popular features in Omnivore. We’re thrilled about this opportunity, and we wanted to share some info that’s important for you to know.&lt;/p&gt;
+&lt;p&gt;First, all Omnivore users are invited to create a free account with ElevenReader. Our team has already shipped valuable updates to the ElevenReader app, and it’s incredibly powerful as a go-to reader and audio listening app that’s free:&lt;/p&gt;
+&lt;p&gt;Download for iOS |   Download for Android&lt;/p&gt;
+&lt;p&gt;Next, all Omnivore users will be able to export their information from the service through November 15 2024, after which all information will be deleted.&lt;/p&gt;
+&lt;p&gt;Lastly, ElevenLabs is committed to the developer community and the Omnivore codebase will remain 100% open-source for all users. This decision ensures that the broader development community can continue to build upon and improve Omnivore’s technology.&lt;/p&gt;
+&lt;p&gt;For more information about ElevenLabs and the ElevenReader app, or to experience the power of AI-driven Text to Speech technology, visit elevenlabs.io.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Ich habe eben eine E-Mail von Omnivore erhalten. Sie wurden von ElevenLabs übernommen. Omnivore bleibt zwar <a href="https://github.com/omnivore-app" target="_blank" >Open Source</a>, wird jedoch nicht mehr aktiv weiterentwickelt.</p>
+<blockquote>
+<p>Hi all-</p>
+<p>We’re excited to share that Omnivore is joining forces with ElevenLabs, the leading AI audio research and technology company. Our team is joining ElevenLabs to help drive the future of accessible reading and listening with their new ElevenReader app.</p>
+<p>As part of the ElevenLabs team, we’ll have an even larger platform to create accessible and engaging experiences for serious readers. We came to know ElevenLabs by integrating their ultra realistic AI voices into Omnivore&ndash;soon enough, listening to articles and books with ElevenLabs voices became one of our most popular features in Omnivore. We’re thrilled about this opportunity, and we wanted to share some info that’s important for you to know.</p>
+<p>First, all Omnivore users are invited to create a free account with ElevenReader. Our team has already shipped valuable updates to the ElevenReader app, and it’s incredibly powerful as a go-to reader and audio listening app that’s free:</p>
+<p>Download for iOS |   Download for Android</p>
+<p>Next, all Omnivore users will be able to export their information from the service through November 15 2024, after which all information will be deleted.</p>
+<p>Lastly, ElevenLabs is committed to the developer community and the Omnivore codebase will remain 100% open-source for all users. This decision ensures that the broader development community can continue to build upon and improve Omnivore’s technology.</p>
+<p>For more information about ElevenLabs and the ElevenReader app, or to experience the power of AI-driven Text to Speech technology, visit elevenlabs.io.</p>
+</blockquote>
+<p>Omnivore ist ein großartiger Dienst, um Inhalte wie Artikel und Newsletter für späteres Lesen oder Hören zu speichern. Ich hoffe, jemand nimmt den Code und entwickelt den Dienst weiter.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Keylogger im Gepäck</title>
+      <link>https://maik.io/notes/2024-08-30-keylogger-im-gepaeck/</link>
+      <pubDate>Fri, 30 Aug 2024 23:44:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-08-30-keylogger-im-gepaeck/</guid>
+      <description>&lt;p&gt;Ich wusste gar nicht, dass Pidgin noch verwendet wird. Wer Pidgin jedoch noch im Einsatz hat, sollte überprüfen, ob das ss-otr Plugin installiert ist und es gegebenenfalls deinstallieren.&lt;/p&gt;
+&lt;p&gt;Dennis Schirrmacher schreibt in »&lt;a href=&#34;https://www.heise.de/news/Multi-Plattform-Messenger-Pidgin-Plug-in-hatte-Keylogger-im-Gepaeck-9852426.html?seite=all&#34; title=&#34;Multi-Plattform-Messenger: Pidgin-Plug-in hatte Keylogger im Gepäck&#34; target=&#34;_blank&#34; &gt;Pidgin-Plug-in hatte Keylogger im Gepäck&lt;/a&gt;« für heise.de&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Ich wusste gar nicht, dass Pidgin noch verwendet wird. Wer Pidgin jedoch noch im Einsatz hat, sollte überprüfen, ob das ss-otr Plugin installiert ist und es gegebenenfalls deinstallieren.</p>
+<p>Dennis Schirrmacher schreibt in »<a href="https://www.heise.de/news/Multi-Plattform-Messenger-Pidgin-Plug-in-hatte-Keylogger-im-Gepaeck-9852426.html?seite=all" title="Multi-Plattform-Messenger: Pidgin-Plug-in hatte Keylogger im Gepäck" target="_blank" >Pidgin-Plug-in hatte Keylogger im Gepäck</a>« für heise.de</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Gefragte menschliche Fähigkeit</title>
+      <link>https://maik.io/notes/2024-08-27-gefragte-menschliche-faehigkeit/</link>
+      <pubDate>Tue, 27 Aug 2024 07:01:00 +1000</pubDate>
+      <guid>https://maik.io/notes/2024-08-27-gefragte-menschliche-faehigkeit/</guid>
+      <description>&lt;p&gt;Stefan Krempl schreibt in »&lt;a href=&#34;https://www.heise.de/news/AWS-Chef-Viele-Programmierer-muessen-wohl-bald-wegen-KI-umsatteln-9846756.html?seite=all&#34; title=&#34;AWS-Chef: Viele Programmierer müssen wohl bald wegen KI umsatteln&#34; target=&#34;_blank&#34; &gt;Viele Programmierer müssen wohl bald wegen KI umsatteln&lt;/a&gt;« für heise.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&amp;ldquo;Programmieren ist so etwas wie die Sprache, in der wir uns mit Computern austauschen.&amp;rdquo; Diese Tätigkeit sei aber nicht unbedingt die an sich gefragte menschliche Fähigkeit. Diese liege vielmehr in der Innovation.&lt;/p&gt;
+&lt;p&gt;&amp;ldquo;Wie baue ich etwas, das für meine Endbenutzer interessant ist?&amp;rdquo;, brachte Garman laut dem Bericht ein Beispiel. Die aktuelle technische Entwicklung bedeute, dass sich der Job eines Programmierers ändern werde. &amp;ldquo;Jeder von uns&amp;rdquo; müsse sich mehr darauf einstellen, &amp;ldquo;was unsere Kunden brauchen und was das tatsächliche Endprodukt ist, das wir zu bauen versuchen&amp;rdquo;, betonte der Manager. Denn das werde künftig mehr und mehr der Kern menschlicher Arbeit sein. Sich hinzusetzen und tatsächlich Code zu schreiben, werde dagegen an Bedeutung verlieren.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Stefan Krempl schreibt in »<a href="https://www.heise.de/news/AWS-Chef-Viele-Programmierer-muessen-wohl-bald-wegen-KI-umsatteln-9846756.html?seite=all" title="AWS-Chef: Viele Programmierer müssen wohl bald wegen KI umsatteln" target="_blank" >Viele Programmierer müssen wohl bald wegen KI umsatteln</a>« für heise.de</p>
+<blockquote>
+<p>&ldquo;Programmieren ist so etwas wie die Sprache, in der wir uns mit Computern austauschen.&rdquo; Diese Tätigkeit sei aber nicht unbedingt die an sich gefragte menschliche Fähigkeit. Diese liege vielmehr in der Innovation.</p>
+<p>&ldquo;Wie baue ich etwas, das für meine Endbenutzer interessant ist?&rdquo;, brachte Garman laut dem Bericht ein Beispiel. Die aktuelle technische Entwicklung bedeute, dass sich der Job eines Programmierers ändern werde. &ldquo;Jeder von uns&rdquo; müsse sich mehr darauf einstellen, &ldquo;was unsere Kunden brauchen und was das tatsächliche Endprodukt ist, das wir zu bauen versuchen&rdquo;, betonte der Manager. Denn das werde künftig mehr und mehr der Kern menschlicher Arbeit sein. Sich hinzusetzen und tatsächlich Code zu schreiben, werde dagegen an Bedeutung verlieren.</p>
+</blockquote>
+<p>Ich bezweifle diese Argumentation, da echte Innovation nur durch Kreativität entstehen kann. Routineaufgaben lassen sich zweifellos reduzieren, aber es wird nicht möglich sein, 90 % oder sogar 100 % der Programmieraufgaben an Künstliche Intelligenz auszulagern. Wer neue Produkte und Dienstleistungen entwickeln und auf Marktveränderungen reagieren möchte, wird weiterhin echte Kreativität benötigen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

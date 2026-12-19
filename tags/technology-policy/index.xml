@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>technology policy on maik.io</title>
+    <link>https://maik.io/tags/technology-policy/</link>
+    <description>Recent content in technology policy on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Thu, 02 Jul 2026 17:33:00 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/technology-policy/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>eGovernment Benchmark 2026</title>
+      <link>https://maik.io/notes/2026-07-02-e-government-benchmark-2026/</link>
+      <pubDate>Thu, 02 Jul 2026 17:33:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2026-07-02-e-government-benchmark-2026/</guid>
+      <description>&lt;p&gt;Der »&lt;a href=&#34;https://www.capgemini.com/wp-content/uploads/2026/06/eGovernment-Benchmark-Report-2026_Capgemini.pdf&#34; title=&#34;E-Government Benchmark 2026&#34; target=&#34;_blank&#34; &gt;E-Government Benchmark 2026&lt;/a&gt;« erfasst jährlich den Digitalisierungsgrad der öffentlichen Verwaltung in den 27 EU-Staaten. Erstellt wurde die Studie von Capgemini, Sogeti und IDC im Auftrag der Europäischen Kommission. Dafür prüften Testpersonen im November 2025 über 14.000 Behörden-Websites und bewerteten 96 Dienste aus neun Lebensbereichen.&lt;/p&gt;
+&lt;p&gt;Das EU-Ziel der Digital Decade sieht vor, bis 2030 alle zentralen öffentlichen Dienste online bereitzustellen. Der entsprechende Wert für Bürgerdienste stieg 2025 auf 84,6 von 100 Punkten (2023: 79,4; 2024: 82,3). Die Bereiche Transport, Umzug und Studium weisen den höchsten Digitalisierungsgrad auf, der Gesundheitssektor den niedrigsten.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Der »<a href="https://www.capgemini.com/wp-content/uploads/2026/06/eGovernment-Benchmark-Report-2026_Capgemini.pdf" title="E-Government Benchmark 2026" target="_blank" >E-Government Benchmark 2026</a>« erfasst jährlich den Digitalisierungsgrad der öffentlichen Verwaltung in den 27 EU-Staaten. Erstellt wurde die Studie von Capgemini, Sogeti und IDC im Auftrag der Europäischen Kommission. Dafür prüften Testpersonen im November 2025 über 14.000 Behörden-Websites und bewerteten 96 Dienste aus neun Lebensbereichen.</p>
+<p>Das EU-Ziel der Digital Decade sieht vor, bis 2030 alle zentralen öffentlichen Dienste online bereitzustellen. Der entsprechende Wert für Bürgerdienste stieg 2025 auf 84,6 von 100 Punkten (2023: 79,4; 2024: 82,3). Die Bereiche Transport, Umzug und Studium weisen den höchsten Digitalisierungsgrad auf, der Gesundheitssektor den niedrigsten.</p>
+<p>Zur digitalen Souveränität zeigt die Studie: 37 Prozent der untersuchten Behörden-Websites und mehr als die Hälfte der E-Mail-Server laufen über Betreiber außerhalb der EU. Der häufigste Nicht-EU-Standort sind die USA. Innerhalb der EU stellt Deutschland mit 10,3 Prozent den größten Anteil der Betreiber.</p>
+<p>Die digitale Verwaltung wächst, bleibt bei ihrer Infrastruktur jedoch von Anbietern außerhalb der EU abhängig.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Kontrollfrage nicht trivial</title>
+      <link>https://maik.io/notes/2025-08-12-kontrollfrage-nicht-trivial/</link>
+      <pubDate>Tue, 12 Aug 2025 18:28:45 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-08-12-kontrollfrage-nicht-trivial/</guid>
+      <description>&lt;p&gt;Anne-Béatrice Clasmann schreibt in »&lt;a href=&#34;https://www.heise.de/news/BSI-Praesidentin-Digitale-Souveraenitaet-fuer-Deutschland-vorerst-unerreichbar-10517756.html?seite=all&#34; title=&#34;BSI-Präsidentin: Digitale Souveränität für Deutschland vorerst unerreichbar&#34; target=&#34;_blank&#34; &gt;BSI-Präsidentin: Digitale Souveränität für Deutschland vorerst unerreichbar&lt;/a&gt;« für heise.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Gleichzeitig gehe es darum, zu kontrollieren, was an Steuerbefehlen hineinkommt. „Denn theoretisch wäre es ja sonst möglich, alle Clouds, alle Solarpanels oder alle Elektrofahrzeuge eines Herstellers auf einen Schlag abzustellen.“ Da es aber sehr wohl Zugänge für Updates geben müsse, sei die Kontrollfrage nicht trivial. Das BSI kümmere sich daher intensiv um dieses Thema.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Anne-Béatrice Clasmann schreibt in »<a href="https://www.heise.de/news/BSI-Praesidentin-Digitale-Souveraenitaet-fuer-Deutschland-vorerst-unerreichbar-10517756.html?seite=all" title="BSI-Präsidentin: Digitale Souveränität für Deutschland vorerst unerreichbar" target="_blank" >BSI-Präsidentin: Digitale Souveränität für Deutschland vorerst unerreichbar</a>« für heise.de</p>
+<blockquote>
+<p>Gleichzeitig gehe es darum, zu kontrollieren, was an Steuerbefehlen hineinkommt. „Denn theoretisch wäre es ja sonst möglich, alle Clouds, alle Solarpanels oder alle Elektrofahrzeuge eines Herstellers auf einen Schlag abzustellen.“ Da es aber sehr wohl Zugänge für Updates geben müsse, sei die Kontrollfrage nicht trivial. Das BSI kümmere sich daher intensiv um dieses Thema.</p>
+</blockquote>
+<p>Es stimmt, Europa kann nicht von heute auf morgen vollständige digitale Souveränität erreichen. Dafür haben wir uns zu lange in Abhängigkeiten begeben und oft nicht über die Folgen nachgedacht.</p>
+<p>Es geht nicht darum, alle außereuropäischen Lösungen zu verbannen. Entscheidend ist, ein funktionierendes Fallback zu haben, um nicht erpressbar zu sein. Wir müssen jederzeit schnell und unkompliziert von Anbieter A zu Anbieter B wechseln können. Daten müssen sich problemlos exportieren lassen, besonders dann, wenn ein Handelspartner untragbare Bedingungen stellt oder die politische Lage es erzwingt.</p>
+<p>Wenn das gegeben ist, kann man abwägen, welchen Anbieter man wählt und ob das Risiko eines nicht europäischen Dienstes den Preis wert ist.</p>
+<p>Mein Lieblingsbeispiel dafür, wie es nicht laufen sollte, ist Delos. Die Server stehen zwar in Deutschland und vielleicht bekommt man sogar Quellcode und Zugangsrechte. Trotzdem lässt sich nicht sicherstellen, wer wirklich Zugriff hat. Außerdem ist es nur mit unverhältnismäßigem Aufwand möglich, die eigenen Daten herauszubekommen.</p>
+<p>Am Ende bedeutet digitale Souveränität fast immer offene Datenformate. Open Source bringt diese automatisch mit und ist deshalb ein zentraler Baustein für digitale Unabhängigkeit.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Souveränität, Wettbewerbsfähigkeit und Wohlstand</title>
+      <link>https://maik.io/notes/2025-06-04-souveraenitaet-wettbewerbsfaaehigkeit-und-wohlstand/</link>
+      <pubDate>Wed, 04 Jun 2025 19:18:37 +0000</pubDate>
+      <guid>https://maik.io/notes/2025-06-04-souveraenitaet-wettbewerbsfaaehigkeit-und-wohlstand/</guid>
+      <description>&lt;p&gt;Oliver Grün schreibt in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/ein-digitales-wirtschaftswunder-ist-moeglich&#34; title=&#34;Ein digitales Wirtschaftswunder ist möglich - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;Ein digitales Wirtschaftswunder ist möglich&lt;/a&gt;« für tagesspiegel.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Resilienz: Staat, Wirtschaft und Gesellschaft müssen auch dann handlungsfähig bleiben, wenn der Zugang zu zentralen digitalen Diensten oder Plattformen eingeschränkt würde.&lt;/p&gt;
+&lt;p&gt;Wertschöpfung: Die digitale Ökonomie ermöglicht die Wertschöpfung der Zukunft. Deutschland muss in der Lage sein, eigene digitale Geschäftsmodelle zu skalieren, Plattformen zu betreiben und die zugrunde liegende Technologie selbst zu kontrollieren.&lt;/p&gt;
+&lt;p&gt;Wenn wir weiterhin digitale Lösungen größtenteils nur einkaufen, statt mehr eigene zukunftsfähige Geschäftsmodelle zu entwickeln, dann werden wir Souveränität, Wettbewerbsfähigkeit und Wohlstand in massivem Umfang einbüßen. Der Schlüssel zum Erfolg liegt in unserer eigenen, in Deutschland beinahe ausschließlich mittelständischen Digitalwirtschaft.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Oliver Grün schreibt in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/ein-digitales-wirtschaftswunder-ist-moeglich" title="Ein digitales Wirtschaftswunder ist möglich - Tagesspiegel Background" target="_blank" >Ein digitales Wirtschaftswunder ist möglich</a>« für tagesspiegel.de</p>
+<blockquote>
+<p>Resilienz: Staat, Wirtschaft und Gesellschaft müssen auch dann handlungsfähig bleiben, wenn der Zugang zu zentralen digitalen Diensten oder Plattformen eingeschränkt würde.</p>
+<p>Wertschöpfung: Die digitale Ökonomie ermöglicht die Wertschöpfung der Zukunft. Deutschland muss in der Lage sein, eigene digitale Geschäftsmodelle zu skalieren, Plattformen zu betreiben und die zugrunde liegende Technologie selbst zu kontrollieren.</p>
+<p>Wenn wir weiterhin digitale Lösungen größtenteils nur einkaufen, statt mehr eigene zukunftsfähige Geschäftsmodelle zu entwickeln, dann werden wir Souveränität, Wettbewerbsfähigkeit und Wohlstand in massivem Umfang einbüßen. Der Schlüssel zum Erfolg liegt in unserer eigenen, in Deutschland beinahe ausschließlich mittelständischen Digitalwirtschaft.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Infrastruktur mangelt</title>
+      <link>https://maik.io/notes/2025-03-04-infrastruktur-mangelt/</link>
+      <pubDate>Tue, 04 Mar 2025 22:15:50 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-03-04-infrastruktur-mangelt/</guid>
+      <description>&lt;p&gt;Seit Jahren fordern Experten mehr digitale Souveränität für Deutschland und Europa. Dennoch zeigt sich klar: Wir können nicht in allen Bereichen eigenständig agieren, da es an entsprechender Infrastruktur mangelt.&lt;/p&gt;
+&lt;p&gt;Der &lt;em&gt;Tagesspiegel Background&lt;/em&gt; berichtet in dem Artikel »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/firmen-haengen-stark-von-digitalimporten-ab&#34; title=&#34;Firmen hängen stark von Digitalimporten ab - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;Firmen hängen stark von Digitalimporten ab&lt;/a&gt;«, wie Unternehmen die aktuelle Situation wahrnehmen.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Von denjenigen Unternehmen, die technologische Waren und Dienstleistungen importierten, sehe sich die Hälfte zudem nicht in der Lage, den Druck ausländischer Partner oder Regierungen abzuwehren, schrieben die Autoren weiter. Neben dem EU-Ausland (87 Prozent) seien die USA (ebenfalls 87 Prozent) und China (78 Prozent) die wichtigsten Herkunftsländer von Digitalimporten. Große Abhängigkeiten bestünden unter anderem im Bereich Computerchips (83 Prozent), Künstlicher Intelligenz (KI) (67 Prozent) oder Komponenten für das 5G-Mobilfunknetz (64 Prozent).&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Seit Jahren fordern Experten mehr digitale Souveränität für Deutschland und Europa. Dennoch zeigt sich klar: Wir können nicht in allen Bereichen eigenständig agieren, da es an entsprechender Infrastruktur mangelt.</p>
+<p>Der <em>Tagesspiegel Background</em> berichtet in dem Artikel »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/firmen-haengen-stark-von-digitalimporten-ab" title="Firmen hängen stark von Digitalimporten ab - Tagesspiegel Background" target="_blank" >Firmen hängen stark von Digitalimporten ab</a>«, wie Unternehmen die aktuelle Situation wahrnehmen.</p>
+<blockquote>
+<p>Von denjenigen Unternehmen, die technologische Waren und Dienstleistungen importierten, sehe sich die Hälfte zudem nicht in der Lage, den Druck ausländischer Partner oder Regierungen abzuwehren, schrieben die Autoren weiter. Neben dem EU-Ausland (87 Prozent) seien die USA (ebenfalls 87 Prozent) und China (78 Prozent) die wichtigsten Herkunftsländer von Digitalimporten. Große Abhängigkeiten bestünden unter anderem im Bereich Computerchips (83 Prozent), Künstlicher Intelligenz (KI) (67 Prozent) oder Komponenten für das 5G-Mobilfunknetz (64 Prozent).</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Kontrollieren und zu schützen</title>
+      <link>https://maik.io/notes/2024-09-18-kontrollieren-und-zu-schuetzen/</link>
+      <pubDate>Wed, 18 Sep 2024 22:43:42 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-09-18-kontrollieren-und-zu-schuetzen/</guid>
+      <description>&lt;p&gt;opentalk.eu schreibt in »&lt;a href=&#34;https://opentalk.eu/de/news/digitale-souveraenitaet-als-schluessel-zur-vermeidung-zukuenftiger-it-ausfaelle&#34; title=&#34;Digitale Souveränität als Schlüssel zur Vermeidung zukünftiger IT-Ausfälle vom &#34; target=&#34;_blank&#34; &gt;Digitale Souveränität als Schlüssel zur Vermeidung zukünftiger IT-Ausfälle&lt;/a&gt;«&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Digitale Souveränität bedeutet die Fähigkeit von Staaten, Unternehmen und Bürgern, ihre eigenen IT-Systeme und Daten unabhängig von externen Einflüssen zu kontrollieren und zu schützen. Die Abhängigkeit von proprietärer Software birgt erhebliche Risiken, die unter anderem durch den Einsatz von Open Source-Software gemindert werden können.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>opentalk.eu schreibt in »<a href="https://opentalk.eu/de/news/digitale-souveraenitaet-als-schluessel-zur-vermeidung-zukuenftiger-it-ausfaelle" title="Digitale Souveränität als Schlüssel zur Vermeidung zukünftiger IT-Ausfälle vom " target="_blank" >Digitale Souveränität als Schlüssel zur Vermeidung zukünftiger IT-Ausfälle</a>«</p>
+<blockquote>
+<p>Digitale Souveränität bedeutet die Fähigkeit von Staaten, Unternehmen und Bürgern, ihre eigenen IT-Systeme und Daten unabhängig von externen Einflüssen zu kontrollieren und zu schützen. Die Abhängigkeit von proprietärer Software birgt erhebliche Risiken, die unter anderem durch den Einsatz von Open Source-Software gemindert werden können.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>96 Prozent</title>
+      <link>https://maik.io/notes/2024-04-23-96-prozent/</link>
+      <pubDate>Tue, 23 Apr 2024 11:39:48 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-04-23-96-prozent/</guid>
+      <description>&lt;p&gt;Justin Metz schreibt in »&lt;a href=&#34;https://www.zeit.de/2024/17/software-deutschland-digitalisierung-microsoft-bmi?freebie=27abdad1&#34; target=&#34;_blank&#34; &gt;Software: Deutschlands Antwort auf Microsoft&lt;/a&gt;« für zeit.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Deutschlands Abhängigkeit von Microsoft ist enorm: 96 Prozent aller Behörden hierzulande nutzen die Programme des Konzerns, 69 Prozent dessen Server. Das ergab die letzte Abfrage des BMI aus dem Jahr 2019. Viel verändert haben dürfte sich seitdem nicht, jedenfalls steigen die Ausgaben des Bundes für Microsoft-Lizenzen: 209 Millionen Euro zahlten die Ministerien 2022 für Software und Dienstleistungen, vier Millionen Euro mehr als noch ein Jahr zuvor. Den größten Anteil daran hat mit 109 Millionen Euro das Verteidigungsministerium. Es folgt das Ministerium für Inneres: 40 Millionen Euro.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Justin Metz schreibt in »<a href="https://www.zeit.de/2024/17/software-deutschland-digitalisierung-microsoft-bmi?freebie=27abdad1" target="_blank" >Software: Deutschlands Antwort auf Microsoft</a>« für zeit.de</p>
+<blockquote>
+<p>Deutschlands Abhängigkeit von Microsoft ist enorm: 96 Prozent aller Behörden hierzulande nutzen die Programme des Konzerns, 69 Prozent dessen Server. Das ergab die letzte Abfrage des BMI aus dem Jahr 2019. Viel verändert haben dürfte sich seitdem nicht, jedenfalls steigen die Ausgaben des Bundes für Microsoft-Lizenzen: 209 Millionen Euro zahlten die Ministerien 2022 für Software und Dienstleistungen, vier Millionen Euro mehr als noch ein Jahr zuvor. Den größten Anteil daran hat mit 109 Millionen Euro das Verteidigungsministerium. Es folgt das Ministerium für Inneres: 40 Millionen Euro.</p>
+</blockquote>
+<p>Diese Zahlen und deren damit verbundene Abhängigkeit muss man erst mal auf sich wirken lassen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Open-Source-Vorrang streichen</title>
+      <link>https://maik.io/notes/2023-08-25-open-source-vorrang-streichen/</link>
+      <pubDate>Fri, 25 Aug 2023 17:33:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2023-08-25-open-source-vorrang-streichen/</guid>
+      <description>&lt;p&gt;Esther Menhard schreibt in »&lt;a href=&#34;https://netzpolitik.org/2023/thueringer-vergaberecht-cdu-will-open-source-vorrang-streichen/#netzpolitik-pw&#34; title=&#34;Thüringer Vergaberecht: CDU will Open-Source-Vorrang streichen – netzpolitik.org&#34; target=&#34;_blank&#34; &gt;CDU will Open-Source-Vorrang streichen&lt;/a&gt;« für netzpolitik.org&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Thüringen nimmt damit eine wegweisende Rolle ein. Laut Seyffarth sei es ein Beispiel für einzelne Kommunen bis hin zur Bundesebene. Viele suchten schon nach Wegen, wie sie ihr Vergaberecht zugunsten OSS ändern können. Die Forderung der CDU gefährde nicht nur Thüringens Vorsprung, sondern auch die digitale Souveränität des Bundeslandes.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Esther Menhard schreibt in »<a href="https://netzpolitik.org/2023/thueringer-vergaberecht-cdu-will-open-source-vorrang-streichen/#netzpolitik-pw" title="Thüringer Vergaberecht: CDU will Open-Source-Vorrang streichen – netzpolitik.org" target="_blank" >CDU will Open-Source-Vorrang streichen</a>« für netzpolitik.org</p>
+<blockquote>
+<p>Thüringen nimmt damit eine wegweisende Rolle ein. Laut Seyffarth sei es ein Beispiel für einzelne Kommunen bis hin zur Bundesebene. Viele suchten schon nach Wegen, wie sie ihr Vergaberecht zugunsten OSS ändern können. Die Forderung der CDU gefährde nicht nur Thüringens Vorsprung, sondern auch die digitale Souveränität des Bundeslandes.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Digitale Souveränität</title>
+      <link>https://maik.io/notes/2023-05-23-digitale-souveraenitaet/</link>
+      <pubDate>Tue, 23 May 2023 08:01:45 +0200</pubDate>
+      <guid>https://maik.io/notes/2023-05-23-digitale-souveraenitaet/</guid>
+      <description>&lt;p&gt;Theresa Rauffmann in &lt;a href=&#34;https://www.wiwo.de/unternehmen/it/it-infrastruktur-so-abhaengig-ist-deutschland-von-microsoft/29161434.html&#34; title=&#34;IT-Infrastruktur: So abhängig ist Deutschland von Microsoft&#34; target=&#34;_blank&#34; &gt;So abhängig ist Deutschland von Microsoft&lt;/a&gt; für wiwo.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;209 Millionen Euro: So viel gaben die Bundesministerien und ihre nachgeordneten Behörden 2022 aus, um Software und Dienstleistungen von Microsoft zu nutzen. Die Kosten für Microsoft-Lizenzen haben sich damit innerhalb von sieben Jahren fast verfünffacht – 2015 lagen sie noch bei 43,5 Millionen. Im Vergleich zu 2021 sind die Ausgaben um zwei Prozent gestiegen.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Theresa Rauffmann in <a href="https://www.wiwo.de/unternehmen/it/it-infrastruktur-so-abhaengig-ist-deutschland-von-microsoft/29161434.html" title="IT-Infrastruktur: So abhängig ist Deutschland von Microsoft" target="_blank" >So abhängig ist Deutschland von Microsoft</a> für wiwo.de:</p>
+<blockquote>
+<p>209 Millionen Euro: So viel gaben die Bundesministerien und ihre nachgeordneten Behörden 2022 aus, um Software und Dienstleistungen von Microsoft zu nutzen. Die Kosten für Microsoft-Lizenzen haben sich damit innerhalb von sieben Jahren fast verfünffacht – 2015 lagen sie noch bei 43,5 Millionen. Im Vergleich zu 2021 sind die Ausgaben um zwei Prozent gestiegen.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Digitale Souveränität</title>
+      <link>https://maik.io/notes/2023-05-01-digitale-souveraenitaet/</link>
+      <pubDate>Mon, 01 May 2023 00:00:00 +0200</pubDate>
+      <guid>https://maik.io/notes/2023-05-01-digitale-souveraenitaet/</guid>
+      <description>Was ist digitale Souveränität und was haben Verwaltungen und Open Source damit zu tun?</description>
+      <content:encoded>
+      <![CDATA[<p><img loading="lazy" src="https://images.unsplash.com/photo-1732037809399-2db97d5f6267?fm=jpg&amp;q=60&amp;w=2000&amp;&amp;ixlib=rb-4.1.0&amp;ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Digital screen displaying an article titled Digitale Souveränität"  title="The image shows a digital screen displaying an article titled Digitale Souveränität (Digital Sovereignty) in German. The screen includes a graphic of Germany connected by a network of nodes and an outline of topics in the table of contents below the title. The device is set on a wooden surface."  />
+</p>
+<p>Digitale Souveränität. Zwei Wörter, die auf den ersten Blick harmlos klingen, beinahe technokratisch. Doch wer genauer hinsieht, erkennt: Sie stehen im Zentrum eines stillen Machtkampfs. Es geht um Kontrolle. Um Unabhängigkeit. Und letztlich um nichts Geringeres als die Fähigkeit eines Staates und seiner Bürger, sich in einer digitalen Welt selbstbestimmt zu bewegen.</p>
+<p>Was heißt das konkret? Wer souverän ist, entscheidet selbst, welche Technologien er nutzt, wem er vertraut, wo seine Daten liegen und wer Zugriff darauf hat. Ein digital souveräner Staat betreibt kritische Infrastrukturen nicht über Software, die aus dem Silicon Valley stammt, sondern über Systeme, die er versteht, kontrolliert und notfalls reparieren kann. Ohne Hintertüren, ohne Zwangsupdates, ohne Abhängigkeiten von multinationalen Konzernen, deren Interesse vor allem darin liegt, Quartalszahlen zu erfüllen.</p>
+<p>Und hier kommt die Verwaltung ins Spiel.</p>
+<p>Denn dort, in Behörden, Ministerien, Rathäusern und Ämtern, werden täglich Millionen Entscheidungen getroffen, Daten erhoben, gespeichert, verarbeitet. Sie sind das digitale Rückgrat der Demokratie. Wenn Verwaltungen Software nutzen, dann ist das keine rein technische Entscheidung, es ist eine politische. Wer Microsoft Office einführt, holt sich die USA ins Haus. Wer Cloud-Dienste aus China verwendet, gibt Kontrolle ab. Wer SAP, Oracle oder Google einsetzt, zahlt nicht nur Lizenzgebühren, sondern auch mit Unabhängigkeit.</p>
+<p>Es klingt hart, aber es ist die Realität: Europas öffentliche Institutionen laufen auf fremden Betriebssystemen, mit fremder Software und fremden Standards. Digitale Leibeigenschaft, erkauft mit Bequemlichkeit.</p>
+<p>Dabei gäbe es Alternativen.</p>
+<p>Open Source ist eine davon. Die Idee dahinter ist so simpel wie revolutionär: Software, deren Quellcode offen liegt. Die jeder prüfen, verändern, verbessern darf. Die von Gemeinschaften getragen wird, nicht von Aktionären. Open Source bedeutet Transparenz, Anpassbarkeit, Kontrolle. Und ja: auch Sicherheit. Denn was viele Augen sehen, können viele Hände reparieren.</p>
+<p>Open Source ist keine Wunderwaffe. Aber sie ist ein Schritt in Richtung Unabhängigkeit. Viele Kommunen in Deutschland (München, Dortmund, Schleswig-Holstein) haben das erkannt und experimentieren mit Linux-Desktops, mit LibreOffice, mit offenen Fachverfahren. Manche scheitern, andere lernen. Es ist ein zäher Weg. Aber einer, der gegangen werden muss, wenn Europa im 21. Jahrhundert nicht digital kolonialisiert werden will.</p>
+<p>Am Ende ist digitale Souveränität keine Frage der Technik. Es ist eine Frage des politischen Willens. Wer sich abhängig macht, verliert Handlungsspielräume. Wer Kontrolle über seine digitalen Werkzeuge hat, kann gestalten. Für eine Demokratie, die sich nicht auf fremde Server verlässt, sondern auf eigene Stärke.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Dunkle Technikgläubigkeit</title>
+      <link>https://maik.io/notes/2018-07-04-dunkle-technikglaubigkeit/</link>
+      <pubDate>Wed, 04 Jul 2018 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-07-04-dunkle-technikglaubigkeit/</guid>
+      <description>&lt;p&gt;Auch wenn die Uploadfilter &lt;a href=&#34;https://stadt-bremerhaven.de/nochmal-gerettet-upload-filter-sind-vorerst-vom-tisch/&#34; target=&#34;_blank&#34; &gt;vorerst vom Tisch&lt;/a&gt; sind, ist die folgende &lt;a href=&#34;http://www.spiegel.de/netzwelt/web/upload-filter-und-leistungsschutzrecht-dunkle-technikhoerigkeit-der-ahnungslosen-a-1216613.html&#34; target=&#34;_blank&#34; &gt;These von Sascha Lobo&lt;/a&gt; zutreffend.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Meine These: Es gibt eine dunkle Technikgläubigkeit, die umso stärker ist, je weniger man sich mit der Materie auskennt. – Sascha Lobo am &lt;a href=&#34;http://www.spiegel.de/netzwelt/web/upload-filter-und-leistungsschutzrecht-dunkle-technikhoerigkeit-der-ahnungslosen-a-1216613.html&#34; target=&#34;_blank&#34; &gt;04.07.2018&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Ich glaube, wir können uns schon freuen, wenn die Filter in abgeschwächter Form kommen, aber ich vermute, kommen werden sie.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Auch wenn die Uploadfilter <a href="https://stadt-bremerhaven.de/nochmal-gerettet-upload-filter-sind-vorerst-vom-tisch/" target="_blank" >vorerst vom Tisch</a> sind, ist die folgende <a href="http://www.spiegel.de/netzwelt/web/upload-filter-und-leistungsschutzrecht-dunkle-technikhoerigkeit-der-ahnungslosen-a-1216613.html" target="_blank" >These von Sascha Lobo</a> zutreffend.</p>
+<blockquote>
+<p>Meine These: Es gibt eine dunkle Technikgläubigkeit, die umso stärker ist, je weniger man sich mit der Materie auskennt. – Sascha Lobo am <a href="http://www.spiegel.de/netzwelt/web/upload-filter-und-leistungsschutzrecht-dunkle-technikhoerigkeit-der-ahnungslosen-a-1216613.html" target="_blank" >04.07.2018</a></p>
+</blockquote>
+<p>Ich glaube, wir können uns schon freuen, wenn die Filter in abgeschwächter Form kommen, aber ich vermute, kommen werden sie.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Warum ein Algorithmus</title>
+      <link>https://maik.io/notes/2018-06-24-warum-ein-algorithmus/</link>
+      <pubDate>Sun, 24 Jun 2018 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-06-24-warum-ein-algorithmus/</guid>
+      <description>&lt;blockquote&gt;
+&lt;p&gt;Verbraucher hätten ein Recht darauf, zu wissen, warum ein Algorithmus sie in eine bestimmte Kategorie einsortiere. „Sie müssen die Chance haben, sich dagegen zu wehren. Und dazu braucht es Institutionen, die solche Prozesse hinterfragen können.“ – am &lt;a href=&#34;https://www.heise.de/newsticker/meldung/Transparente-Algorithmen-Barley-will-Regelung-auf-EU-Ebene-4090658.html&#34; target=&#34;_blank&#34; &gt;24. Jun 2018&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<blockquote>
+<p>Verbraucher hätten ein Recht darauf, zu wissen, warum ein Algorithmus sie in eine bestimmte Kategorie einsortiere. „Sie müssen die Chance haben, sich dagegen zu wehren. Und dazu braucht es Institutionen, die solche Prozesse hinterfragen können.“ – am <a href="https://www.heise.de/newsticker/meldung/Transparente-Algorithmen-Barley-will-Regelung-auf-EU-Ebene-4090658.html" target="_blank" >24. Jun 2018</a></p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>tweak on maik.io</title>
+    <link>https://maik.io/en/tags/tweak/</link>
+    <description>Recent content in tweak on maik.io</description>
+    <generator>maik.io</generator>
+    <language>en</language>
+    <lastBuildDate>Wed, 29 May 2024 20:33:00 +0000</lastBuildDate>
+    <atom:link href="https://maik.io/en/tags/tweak/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>OFGB</title>
+      <link>https://maik.io/en/notes/2024-05-29-ofgb/</link>
+      <pubDate>Wed, 29 May 2024 20:33:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2024-05-29-ofgb/</guid>
+      <description>&lt;p&gt;For anyone using Windows 11, I&amp;rsquo;d like to recommend a useful tool.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://github.com/xM4ddy/OFGB&#34; title=&#34;GitHub - xM4ddy/OFGB: GUI Tool To Removes Ads From Various Places Around Windows 11&#34; target=&#34;_blank&#34; &gt;OFGB&lt;/a&gt;, an open-source tool, effectively removes ads from various parts of Windows 11.&lt;/p&gt;
+&lt;p&gt;Maddy Wilcox writes on &lt;a href=&#34;https://github.com/xM4ddy/OFGB&#34; title=&#34;GitHub - xM4ddy/OFGB: GUI Tool To Removes Ads From Various Places Around Windows 11&#34; target=&#34;_blank&#34; &gt;GitHub - xM4ddy/OFGB&lt;/a&gt;&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;On April 23, 2024, Microsoft released an update for Windows 11 that added ads all across the OS, including the File Explorer, Start Menu, and more. This tool changes certain keys in the Windows Registry to disable those ads. It&amp;rsquo;s written in C# and uses WPF.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>For anyone using Windows 11, I&rsquo;d like to recommend a useful tool.</p>
+<p><a href="https://github.com/xM4ddy/OFGB" title="GitHub - xM4ddy/OFGB: GUI Tool To Removes Ads From Various Places Around Windows 11" target="_blank" >OFGB</a>, an open-source tool, effectively removes ads from various parts of Windows 11.</p>
+<p>Maddy Wilcox writes on <a href="https://github.com/xM4ddy/OFGB" title="GitHub - xM4ddy/OFGB: GUI Tool To Removes Ads From Various Places Around Windows 11" target="_blank" >GitHub - xM4ddy/OFGB</a></p>
+<blockquote>
+<p>On April 23, 2024, Microsoft released an update for Windows 11 that added ads all across the OS, including the File Explorer, Start Menu, and more. This tool changes certain keys in the Windows Registry to disable those ads. It&rsquo;s written in C# and uses WPF.</p>
+</blockquote>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>images on maik.io</title>
+    <link>https://maik.io/tags/images/</link>
+    <description>Recent content in images on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Thu, 24 Oct 2024 11:12:00 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/images/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>SynthID</title>
+      <link>https://maik.io/notes/2024-10-24-synthid/</link>
+      <pubDate>Thu, 24 Oct 2024 11:12:00 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-10-24-synthid/</guid>
+      <description>&lt;p&gt;Google hat als erster KI-Anbieter ein System zur Erkennung von KI-generierten Inhalten mittels unsichbaren Fingerabdruck eingeführt.&lt;/p&gt;
+&lt;p&gt;Eva-Maria Weiß schreibt in »&lt;a href=&#34;https://www.heise.de/news/SynthID-Google-macht-sein-Wasserzeichen-fuer-KI-Inhalte-verfuegbar-9992511.html?seite=all&#34; title=&#34;SynthID: Google macht sein Wasserzeichen für KI-Inhalte verfügbar&#34; target=&#34;_blank&#34; &gt;SynthID: Google macht sein Wasserzeichen für KI-Inhalte verfügbar&lt;/a&gt;« für heise.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;In einem kurzen Beitrag bei X kündigt Google DeepMind an, SynthID Open-Source zur Verfügung stellen zu wollen. Dabei handelt es sich um eine Art Wasserzeichen für KI-Inhalte – sowohl Texte als auch Bilder, Videos und Audio können so gekennzeichnet werden. SynthID ist kostenlos für Entwickler und Unternehmen. Neben dem Schaffen von Wasserzeichen soll es auch helfen können, KI-Inhalte zu entdecken.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Google hat als erster KI-Anbieter ein System zur Erkennung von KI-generierten Inhalten mittels unsichbaren Fingerabdruck eingeführt.</p>
+<p>Eva-Maria Weiß schreibt in »<a href="https://www.heise.de/news/SynthID-Google-macht-sein-Wasserzeichen-fuer-KI-Inhalte-verfuegbar-9992511.html?seite=all" title="SynthID: Google macht sein Wasserzeichen für KI-Inhalte verfügbar" target="_blank" >SynthID: Google macht sein Wasserzeichen für KI-Inhalte verfügbar</a>« für heise.de</p>
+<blockquote>
+<p>In einem kurzen Beitrag bei X kündigt Google DeepMind an, SynthID Open-Source zur Verfügung stellen zu wollen. Dabei handelt es sich um eine Art Wasserzeichen für KI-Inhalte – sowohl Texte als auch Bilder, Videos und Audio können so gekennzeichnet werden. SynthID ist kostenlos für Entwickler und Unternehmen. Neben dem Schaffen von Wasserzeichen soll es auch helfen können, KI-Inhalte zu entdecken.</p>
+</blockquote>
+<p>Ich bin überzeugt, dass es bald ein Tool geben wird, das erkennen kann, welche möglicherweise unlizenzierten Medien als Quellenmaterial zum Trainieren eines Modells genutzt wurden.</p>
+<p>Warum bin ich mir so sicher? Weil in diesem Bereich viel Geld steckt. Es eröffnen sich Möglichkeiten, Abmahnungen auszusprechen und Urheberrechtsverletzungen geltend zu machen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Free SVG Ressourcen</title>
+      <link>https://maik.io/notes/2024-05-19-free-svg-ressourcen/</link>
+      <pubDate>Sun, 19 May 2024 22:00:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-05-19-free-svg-ressourcen/</guid>
+      <description>&lt;p&gt;Hin und wieder benötige ich Illustrationen im &lt;code&gt;.svg&lt;/code&gt;-Format. Statt nützliche Links dazu im Browser zu sammeln, speichere ich sie besser hier ab. So können auch andere davon profitieren.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://www.manypixels.co/gallery&#34; target=&#34;_blank&#34; &gt;Manypixels&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://illlustrations.co/&#34; target=&#34;_blank&#34; &gt;Illlustrations&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://www.glazestock.com/browse&#34; target=&#34;_blank&#34; &gt;Glaze&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://www.opendoodles.com/&#34; title=&#34;A Free Set of Open-Source Illustrations!&#34; target=&#34;_blank&#34; &gt;Open Doodles&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://lukaszadam.com/illustrations&#34; title=&#34;Free SVG Illustrations&#34; target=&#34;_blank&#34; &gt;Lukasz Adam&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://undraw.co/&#34; target=&#34;_blank&#34; &gt;undraw&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Hin und wieder benötige ich Illustrationen im <code>.svg</code>-Format. Statt nützliche Links dazu im Browser zu sammeln, speichere ich sie besser hier ab. So können auch andere davon profitieren.</p>
+<ul>
+<li><a href="https://www.manypixels.co/gallery" target="_blank" >Manypixels</a></li>
+<li><a href="https://illlustrations.co/" target="_blank" >Illlustrations</a></li>
+<li><a href="https://www.glazestock.com/browse" target="_blank" >Glaze</a></li>
+<li><a href="https://www.opendoodles.com/" title="A Free Set of Open-Source Illustrations!" target="_blank" >Open Doodles</a></li>
+<li><a href="https://lukaszadam.com/illustrations" title="Free SVG Illustrations" target="_blank" >Lukasz Adam</a></li>
+<li><a href="https://undraw.co/" target="_blank" >undraw</a></li>
+</ul>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Immich</title>
+      <link>https://maik.io/notes/2023-07-31-immich/</link>
+      <pubDate>Mon, 31 Jul 2023 18:44:22 +0200</pubDate>
+      <guid>https://maik.io/notes/2023-07-31-immich/</guid>
+      <description>&lt;p&gt;&lt;a href=&#34;https://documentation.immich.app/&#34; title=&#34;Home | Immich&#34; target=&#34;_blank&#34; &gt;Immich&lt;/a&gt; ist ein Google Photos Clone zum selbst hosten.
+Beeindruckend aktive Entwicklung. Coole Features wie Shared albums, LivePhoto, Raw Support, Facial recognition oder Memories.
+Sollte man im Blick behalten.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><a href="https://documentation.immich.app/" title="Home | Immich" target="_blank" >Immich</a> ist ein Google Photos Clone zum selbst hosten.
+Beeindruckend aktive Entwicklung. Coole Features wie Shared albums, LivePhoto, Raw Support, Facial recognition oder Memories.
+Sollte man im Blick behalten.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Creatism</title>
+      <link>https://maik.io/notes/2017-07-23-creatism/</link>
+      <pubDate>Sun, 23 Jul 2017 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2017-07-23-creatism/</guid>
+      <description>&lt;h3 id=&#34;künstliche-intelligenz-instagramming-für-faule-&#34;&gt;&lt;a href=&#34;http://www.zeit.de/digital/internet/2017-07/kuenstliche-intelligenz-creatism-fotografie-bildbearbeitung-google/komplettansicht&#34; target=&#34;_blank&#34; &gt;Künstliche Intelligenz: Instagramming für Faule →&lt;/a&gt;&lt;/h3&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Jetzt haben sie eine Software entwickelt, die den Arbeitsablauf eines Landschaftsfotografen so gut imitiert, dass selbst professionelle Fotografen keinen Unterschied bei den Ergebnissen feststellen können. Creatism nennen sie ihr System, und es ist der Versuch, einer künstlichen Intelligenz so etwas wie künstlerisches Verständnis beizubringen.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Super krass, gerade wenn man sich mal die &lt;a href=&#34;https://google.github.io/creatism/&#34; target=&#34;_blank&#34; &gt;Vorher-Nachher-Bilder&lt;/a&gt; ansieht.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<h3 id="künstliche-intelligenz-instagramming-für-faule-"><a href="http://www.zeit.de/digital/internet/2017-07/kuenstliche-intelligenz-creatism-fotografie-bildbearbeitung-google/komplettansicht" target="_blank" >Künstliche Intelligenz: Instagramming für Faule →</a></h3>
+<blockquote>
+<p>Jetzt haben sie eine Software entwickelt, die den Arbeitsablauf eines Landschaftsfotografen so gut imitiert, dass selbst professionelle Fotografen keinen Unterschied bei den Ergebnissen feststellen können. Creatism nennen sie ihr System, und es ist der Versuch, einer künstlichen Intelligenz so etwas wie künstlerisches Verständnis beizubringen.</p>
+</blockquote>
+<p>Super krass, gerade wenn man sich mal die <a href="https://google.github.io/creatism/" target="_blank" >Vorher-Nachher-Bilder</a> ansieht.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Paint sei veraltet</title>
+      <link>https://maik.io/notes/2017-07-23-paint-sei-veraltet/</link>
+      <pubDate>Sun, 23 Jul 2017 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2017-07-23-paint-sei-veraltet/</guid>
+      <description>&lt;h3 id=&#34;microsoft-paint-microsoft-stellt-nach-32-jahren-weiterentwicklung-ein-&#34;&gt;&lt;a href=&#34;http://www.spiegel.de/netzwelt/apps/microsoft-paint-microsoft-stellt-nach-32-jahre-weiterentwicklung-ein-a-1159452.html&#34; target=&#34;_blank&#34; &gt;Microsoft Paint: Microsoft stellt nach 32 Jahren Weiterentwicklung ein →&lt;/a&gt;&lt;/h3&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Auf einer Infoseite zum im Herbst anstehenden Windows 10 Fall Creators Update heißt es, Paint sei veraltet. Der Hinweis bedeutet laut Microsoft einerseits, dass das Programm nicht mehr aktiv weiterentwickelt wird. Ebenso könnte es nun passieren, dass die Software in künftigen Windows-Versionen nicht mehr integriert wird.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<h3 id="microsoft-paint-microsoft-stellt-nach-32-jahren-weiterentwicklung-ein-"><a href="http://www.spiegel.de/netzwelt/apps/microsoft-paint-microsoft-stellt-nach-32-jahre-weiterentwicklung-ein-a-1159452.html" target="_blank" >Microsoft Paint: Microsoft stellt nach 32 Jahren Weiterentwicklung ein →</a></h3>
+<blockquote>
+<p>Auf einer Infoseite zum im Herbst anstehenden Windows 10 Fall Creators Update heißt es, Paint sei veraltet. Der Hinweis bedeutet laut Microsoft einerseits, dass das Programm nicht mehr aktiv weiterentwickelt wird. Ebenso könnte es nun passieren, dass die Software in künftigen Windows-Versionen nicht mehr integriert wird.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

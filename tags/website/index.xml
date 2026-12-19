@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>website on maik.io</title>
+    <link>https://maik.io/tags/website/</link>
+    <description>Recent content in website on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Wed, 28 Oct 2026 20:28:32 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/website/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>XKCD Dependency</title>
+      <link>https://maik.io/notes/2026-10-28-xkcd-dependency/</link>
+      <pubDate>Wed, 28 Oct 2026 20:28:32 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-10-28-xkcd-dependency/</guid>
+      <description>&lt;p&gt;Ich behaupte mal: Wer irgendwas mit IT zu tun hat, kennt den XKCD-Comic zu modernen Infrastrukturen. Jemand hat den Aufbau in eine Physiksimulation übertragen. Zu finden unter »&lt;a href=&#34;https://editor.p5js.org/isohedral/full/vJa5RiZWs&#34; title=&#34;XKCD Dependency&#34; target=&#34;_blank&#34; &gt;XKCD Dependency&lt;/a&gt;« .&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Ich behaupte mal: Wer irgendwas mit IT zu tun hat, kennt den XKCD-Comic zu modernen Infrastrukturen. Jemand hat den Aufbau in eine Physiksimulation übertragen. Zu finden unter »<a href="https://editor.p5js.org/isohedral/full/vJa5RiZWs" title="XKCD Dependency" target="_blank" >XKCD Dependency</a>« .</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Einzeiler für Darkmode in HTML</title>
+      <link>https://maik.io/notes/2025-09-17-einzeiler-fuer-darkmode-in-html/</link>
+      <pubDate>Wed, 17 Sep 2025 17:47:51 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-09-17-einzeiler-fuer-darkmode-in-html/</guid>
+      <description>&lt;p&gt;Obwohl ich kein Entwickler bin, fasziniert es mich immer wieder, wie schon mit ganz wenig Quelltext Dinge deutlich besser werden können.&lt;/p&gt;
+&lt;p&gt;Der folgende Einzeiler sorgt dafür, dass das Layout einer Seite auch ohne CSS automatisch zwischen hellem und dunklem Modus wechselt. Er muss lediglich in den &lt;code&gt;&amp;lt;head&amp;gt;&lt;/code&gt; eingefügt werden:&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-html&#34; data-lang=&#34;html&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;p&#34;&gt;&amp;lt;&lt;/span&gt;&lt;span class=&#34;nt&#34;&gt;meta&lt;/span&gt; &lt;span class=&#34;na&#34;&gt;name&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;=&lt;/span&gt;&lt;span class=&#34;s&#34;&gt;&amp;#34;color-scheme&amp;#34;&lt;/span&gt; &lt;span class=&#34;na&#34;&gt;content&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;=&lt;/span&gt;&lt;span class=&#34;s&#34;&gt;&amp;#34;light dark&amp;#34;&lt;/span&gt; &lt;span class=&#34;p&#34;&gt;/&amp;gt;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Gefunden habe ich das bei &lt;a href=&#34;https://chaos.social/@scy/115197348154551083&#34; target=&#34;_blank&#34; &gt;@scy&lt;/a&gt;.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Obwohl ich kein Entwickler bin, fasziniert es mich immer wieder, wie schon mit ganz wenig Quelltext Dinge deutlich besser werden können.</p>
+<p>Der folgende Einzeiler sorgt dafür, dass das Layout einer Seite auch ohne CSS automatisch zwischen hellem und dunklem Modus wechselt. Er muss lediglich in den <code>&lt;head&gt;</code> eingefügt werden:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-html" data-lang="html"><span class="line"><span class="cl"><span class="p">&lt;</span><span class="nt">meta</span> <span class="na">name</span><span class="o">=</span><span class="s">&#34;color-scheme&#34;</span> <span class="na">content</span><span class="o">=</span><span class="s">&#34;light dark&#34;</span> <span class="p">/&gt;</span>
+</span></span></code></pre></div><p>Gefunden habe ich das bei <a href="https://chaos.social/@scy/115197348154551083" target="_blank" >@scy</a>.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>website-monitor</title>
+      <link>https://maik.io/notes/2025-02-15-website-monitor/</link>
+      <pubDate>Sat, 15 Feb 2025 11:13:11 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-02-15-website-monitor/</guid>
+      <description>&lt;p&gt;Die meisten kennen wahrscheinlich bereits &lt;a href=&#34;https://github.com/louislam/uptime-kuma&#34; target=&#34;_blank&#34; &gt;Uptime Kuma&lt;/a&gt;. Wer jedoch etwas Neues ausprobieren möchte, sollte sich »&lt;a href=&#34;https://neatnik.net/dispenser/?project=website-monitor&#34; target=&#34;_blank&#34; &gt;website-monitor&lt;/a&gt;« ansehen. Dieses Tool ist deutlich einfacher gestaltet und kommt ohne unnötigen Ballast aus.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Update 2025-02-15 19:14&lt;/strong&gt;
+Das Projekt wurde auf GitHub gelöscht, den Link habe ich aktualisiert.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Die meisten kennen wahrscheinlich bereits <a href="https://github.com/louislam/uptime-kuma" target="_blank" >Uptime Kuma</a>. Wer jedoch etwas Neues ausprobieren möchte, sollte sich »<a href="https://neatnik.net/dispenser/?project=website-monitor" target="_blank" >website-monitor</a>« ansehen. Dieses Tool ist deutlich einfacher gestaltet und kommt ohne unnötigen Ballast aus.</p>
+<p><strong>Update 2025-02-15 19:14</strong>
+Das Projekt wurde auf GitHub gelöscht, den Link habe ich aktualisiert.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>monolith</title>
+      <link>https://maik.io/notes/2024-09-21-monolith/</link>
+      <pubDate>Sat, 21 Sep 2024 11:03:32 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-09-21-monolith/</guid>
+      <description>&lt;p&gt;Das Command-Line-Tool »&lt;a href=&#34;https://github.com/Y2Z/monolith&#34; title=&#34;GitHub - Y2Z/monolith: CLI tool for saving complete web pages as a single HTML file vom &#34; target=&#34;_blank&#34; &gt;monolith&lt;/a&gt;« von &lt;a href=&#34;https://github.com/Y2Z/&#34; target=&#34;_blank&#34; &gt;Y2Z&lt;/a&gt; ermöglicht es, URLs als vollständige HTML-Seiten zu speichern. Dies ist besonders nützlich, wenn man Webseiten archivieren möchte. Im Gegensatz zu vielen anderen Tools, die oft nicht den gesamten vom Browser geladenen Inhalt speichern und stattdessen Inhalte beim Öffnen der Datei nachladen, speichert Monolith den gesamten Inhalt direkt. Dadurch ist dieses Tool deutlich effizienter.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Das Command-Line-Tool »<a href="https://github.com/Y2Z/monolith" title="GitHub - Y2Z/monolith: CLI tool for saving complete web pages as a single HTML file vom " target="_blank" >monolith</a>« von <a href="https://github.com/Y2Z/" target="_blank" >Y2Z</a> ermöglicht es, URLs als vollständige HTML-Seiten zu speichern. Dies ist besonders nützlich, wenn man Webseiten archivieren möchte. Im Gegensatz zu vielen anderen Tools, die oft nicht den gesamten vom Browser geladenen Inhalt speichern und stattdessen Inhalte beim Öffnen der Datei nachladen, speichert Monolith den gesamten Inhalt direkt. Dadurch ist dieses Tool deutlich effizienter.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>0.0.0.0 Day</title>
+      <link>https://maik.io/notes/2024-08-10-0-0-0-0-day/</link>
+      <pubDate>Sat, 10 Aug 2024 11:21:41 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-08-10-0-0-0-0-day/</guid>
+      <description>&lt;p&gt;Marc Stöckel schreibt in »&lt;a href=&#34;https://www.golem.de/news/chrome-firefox-und-safari-18-jahre-alte-browser-luecke-wird-aktiv-ausgenutzt-2408-187882.html&#34; title=&#34;Chrome, Firefox und Safari: 18 Jahre alte Browser-Lücke wird aktiv ausgenutzt&#34; target=&#34;_blank&#34; &gt;Chrome, Firefox und Safari: 18 Jahre alte Browser-Lücke wird aktiv ausgenutzt&lt;/a&gt;« für golem.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Betroffen sind laut Oligo alle Webbrowser, die auf Chromium basieren, sowie Firefox und Safari. Die Sicherheitslücke beschränkt sich jedoch auf Geräte mit Linux und MacOS. Windows-Systeme sind von dem Problem nicht betroffen.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Der Zugriff auf die lokalen Dienste erfolgt dabei über die IP-Adresse 0.0.0.0. Passend dazu, dass es sich aufgrund der aktiven Ausnutzung vor der Verfügbarkeit von Patches um eine Zero-Day-Schwachstelle handelt, bezeichnen die Forscher die Lücke als 0.0.0.0 Day.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Marc Stöckel schreibt in »<a href="https://www.golem.de/news/chrome-firefox-und-safari-18-jahre-alte-browser-luecke-wird-aktiv-ausgenutzt-2408-187882.html" title="Chrome, Firefox und Safari: 18 Jahre alte Browser-Lücke wird aktiv ausgenutzt" target="_blank" >Chrome, Firefox und Safari: 18 Jahre alte Browser-Lücke wird aktiv ausgenutzt</a>« für golem.de</p>
+<blockquote>
+<p>Betroffen sind laut Oligo alle Webbrowser, die auf Chromium basieren, sowie Firefox und Safari. Die Sicherheitslücke beschränkt sich jedoch auf Geräte mit Linux und MacOS. Windows-Systeme sind von dem Problem nicht betroffen.</p>
+</blockquote>
+<blockquote>
+<p>Der Zugriff auf die lokalen Dienste erfolgt dabei über die IP-Adresse 0.0.0.0. Passend dazu, dass es sich aufgrund der aktiven Ausnutzung vor der Verfügbarkeit von Patches um eine Zero-Day-Schwachstelle handelt, bezeichnen die Forscher die Lücke als 0.0.0.0 Day.</p>
+</blockquote>
+<p>Erstaunlicherweise ist Microsoft diesmal nicht betroffen - und das, obwohl die Sicherheitslücke bereits seit 18 Jahren bekannt und ausgenutzt wird.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Verklicken</title>
+      <link>https://maik.io/notes/2024-04-30-verklicken/</link>
+      <pubDate>Thu, 30 May 2024 22:01:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-04-30-verklicken/</guid>
+      <description>&lt;p&gt;Wieder so ein spannendes Urteil.&lt;/p&gt;
+&lt;p&gt;Kanzlei Dr. Bahr schreibt in »&lt;a href=&#34;https://www.dr-bahr.com/news/fuenfmal-klicken-auf-webseite-ist-kein-versehen-mehr-keine-anfechtung-wegen-erklaerungsirrtum-moeglich.html&#34; title=&#34;AG München: Fünfmal Klicken auf Webseite ist kein Versehen mehr = keine Anfechtung wegen Erklärungsirrtum möglich&#34; target=&#34;_blank&#34; &gt;AG München: Fünfmal Klicken auf Webseite ist kein Versehen mehr = keine Anfechtung wegen Erklärungsirrtum möglich&lt;/a&gt;« für dr-bahr.com&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Es kann grundsätzlich nach der allgemeinen Lebenserfahrung sein, dass man versehentlich einmalig etwas anklickt, was dem eigentlichen Willen nicht entspricht. Es erscheint jedoch lebensfremd, dass bei der Durchführung eines Vorgangs wie hier der Buchungsstornierung mit insgesamt fünf verschiedenen Schritten jedes Mal ein „Verklicken“, und damit ein Irrtum in der Erklärungshandlung vorgelegen haben soll.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Wieder so ein spannendes Urteil.</p>
+<p>Kanzlei Dr. Bahr schreibt in »<a href="https://www.dr-bahr.com/news/fuenfmal-klicken-auf-webseite-ist-kein-versehen-mehr-keine-anfechtung-wegen-erklaerungsirrtum-moeglich.html" title="AG München: Fünfmal Klicken auf Webseite ist kein Versehen mehr = keine Anfechtung wegen Erklärungsirrtum möglich" target="_blank" >AG München: Fünfmal Klicken auf Webseite ist kein Versehen mehr = keine Anfechtung wegen Erklärungsirrtum möglich</a>« für dr-bahr.com</p>
+<blockquote>
+<p>Es kann grundsätzlich nach der allgemeinen Lebenserfahrung sein, dass man versehentlich einmalig etwas anklickt, was dem eigentlichen Willen nicht entspricht. Es erscheint jedoch lebensfremd, dass bei der Durchführung eines Vorgangs wie hier der Buchungsstornierung mit insgesamt fünf verschiedenen Schritten jedes Mal ein „Verklicken“, und damit ein Irrtum in der Erklärungshandlung vorgelegen haben soll.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>A Single Div</title>
+      <link>https://maik.io/notes/2018-01-11-a-single-div/</link>
+      <pubDate>Thu, 11 Jan 2018 23:00:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2018-01-11-a-single-div/</guid>
+      <description>&lt;p&gt;Was man inzwischen mit reinem CSS anstellen kann ist schon erstaunlich. Was man alles in einem einzigen &lt;code&gt;div&lt;/code&gt; bekommt, zeigt die Seite &lt;a href=&#34;http://a.singlediv.com&#34; target=&#34;_blank&#34; &gt;A Single Div&lt;/a&gt; von &lt;a href=&#34;https://twitter.com/lynnandtonic&#34; target=&#34;_blank&#34; &gt;Lynn Fisher&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Von Köpfen, über Süßigkeiten, Comicfiguren hin zu schönen Symbolen ist alles dabei. Wirklich beeindruckende Spielerei.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://eay.cc/2017/a-single-div/&#34; target=&#34;_blank&#34; &gt;Thank you Stefan&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Was man inzwischen mit reinem CSS anstellen kann ist schon erstaunlich. Was man alles in einem einzigen <code>div</code> bekommt, zeigt die Seite <a href="http://a.singlediv.com" target="_blank" >A Single Div</a> von <a href="https://twitter.com/lynnandtonic" target="_blank" >Lynn Fisher</a>.</p>
+<p>Von Köpfen, über Süßigkeiten, Comicfiguren hin zu schönen Symbolen ist alles dabei. Wirklich beeindruckende Spielerei.</p>
+<p><a href="https://eay.cc/2017/a-single-div/" target="_blank" >Thank you Stefan</a></p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Thinking mobile first</title>
+      <link>https://maik.io/notes/2012-08-13-thinking-mobile-first/</link>
+      <pubDate>Mon, 13 Aug 2012 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2012-08-13-thinking-mobile-first/</guid>
+      <description>&lt;blockquote&gt;
+&lt;p&gt;Thinking mobile first forces you to only keep what mat­ters in our sites. We have to think about usa­bi­lity &amp;amp; con­tent because people on mobile have very little time and screen space.&lt;br&gt;
+by &lt;a href=&#34;http://www.lukew.com/ff/entry.asp?1598&#34; target=&#34;_blank&#34; &gt;Jeffrey Zeldman&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;{Thank you &lt;a href=&#34;http://www.elmastudio.de/webdesign/responsive-webdesign-2/thinking-about-mobile-first/&#34; target=&#34;_blank&#34; &gt;Ellen&lt;/a&gt;}&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<blockquote>
+<p>Thinking mobile first forces you to only keep what mat­ters in our sites. We have to think about usa­bi­lity &amp; con­tent because people on mobile have very little time and screen space.<br>
+by <a href="http://www.lukew.com/ff/entry.asp?1598" target="_blank" >Jeffrey Zeldman</a></p>
+</blockquote>
+<p>{Thank you <a href="http://www.elmastudio.de/webdesign/responsive-webdesign-2/thinking-about-mobile-first/" target="_blank" >Ellen</a>}</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Hübsche Websiten sind hübsch.</title>
+      <link>https://maik.io/notes/2012-07-10-hubsche-websiten-sind-hubsch/</link>
+      <pubDate>Tue, 10 Jul 2012 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2012-07-10-hubsche-websiten-sind-hubsch/</guid>
+      <description>&lt;h4 id=&#34;bit-this-advertising-design--digital-culture-&#34;&gt;&lt;a href=&#34;http://www.bit-this.com/eng.html&#34; target=&#34;_blank&#34; &gt;Bit This! Advertising, Design &amp;amp; Digital Culture →&lt;/a&gt;&lt;/h4&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Bit This! is not an advertising agency, or a design studio, nor a digital agency or a branding consultancy. It is all this and much more. Bit This! is a new communications agency that was born from one idea: when we thought we knew all the answers, they changed all the questions.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Wirklich schöne Website, alles sehr groß und schön bunt. Gefällt mir.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<h4 id="bit-this-advertising-design--digital-culture-"><a href="http://www.bit-this.com/eng.html" target="_blank" >Bit This! Advertising, Design &amp; Digital Culture →</a></h4>
+<blockquote>
+<p>Bit This! is not an advertising agency, or a design studio, nor a digital agency or a branding consultancy. It is all this and much more. Bit This! is a new communications agency that was born from one idea: when we thought we knew all the answers, they changed all the questions.</p>
+</blockquote>
+<p>Wirklich schöne Website, alles sehr groß und schön bunt. Gefällt mir.</p>
+<p><strong>Update:</strong> Die Website sieht inzwischen anders aus, im <a href="https://web.archive.org/web/20120611115142/http://www.bit-this.com:80/" target="_blank" >Archive</a> findet man die alte aber noch.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

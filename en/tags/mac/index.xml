@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>mac on maik.io</title>
+    <link>https://maik.io/en/tags/mac/</link>
+    <description>Recent content in mac on maik.io</description>
+    <generator>maik.io</generator>
+    <language>en</language>
+    <lastBuildDate>Fri, 31 Jan 2025 17:27:00 +0000</lastBuildDate>
+    <atom:link href="https://maik.io/en/tags/mac/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Don&#39;t start</title>
+      <link>https://maik.io/en/notes/2025-01-31-dont-start-my-macbook/</link>
+      <pubDate>Fri, 31 Jan 2025 17:27:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2025-01-31-dont-start-my-macbook/</guid>
+      <description>&lt;p&gt;The following support document makes life so much better for MacBook owners.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://support.apple.com/de-de/120622&#34; title=&#34;Prevent a Mac laptop from turning on when opening its lid or connecting to power - Apple Support (DE)&#34; target=&#34;_blank&#34; &gt;Prevent a Mac laptop from turning on when opening its lid or connecting to power&lt;/a&gt; on apple.com&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;To prevent startup when opening the lid or connecting to power: sudo nvram BootPreference=%00
+To prevent startup only when opening the lid: sudo nvram BootPreference=%01
+To prevent startup only when connecting to power: sudo nvram BootPreference=%02&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>The following support document makes life so much better for MacBook owners.</p>
+<p><a href="https://support.apple.com/de-de/120622" title="Prevent a Mac laptop from turning on when opening its lid or connecting to power - Apple Support (DE)" target="_blank" >Prevent a Mac laptop from turning on when opening its lid or connecting to power</a> on apple.com</p>
+<blockquote>
+<p>To prevent startup when opening the lid or connecting to power: sudo nvram BootPreference=%00
+To prevent startup only when opening the lid: sudo nvram BootPreference=%01
+To prevent startup only when connecting to power: sudo nvram BootPreference=%02</p>
+</blockquote>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Lego iMac G3</title>
+      <link>https://maik.io/en/notes/2024-05-22-lego-imac-g3/</link>
+      <pubDate>Tue, 21 May 2024 23:23:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2024-05-22-lego-imac-g3/</guid>
+      <description>&lt;p&gt;For those hunting for an offbeat Lego set that stands out from the standard kits, the &amp;ldquo;&lt;a href=&#34;https://ideas.lego.com/projects/de0eda3f-84aa-4cfa-9fab-c9eb155ada80&#34; title=&#34;iMac G3&#34; target=&#34;_blank&#34; &gt;iMac G3&lt;/a&gt;&amp;rdquo; by user Terauma on ideas.lego.com could be just the thing. A real hidden gem for Apple nerds and Lego lovers alike.&lt;/p&gt;
+&lt;p&gt;The text was automatically translated from German into English. The German quotations were also translated in sense.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>For those hunting for an offbeat Lego set that stands out from the standard kits, the &ldquo;<a href="https://ideas.lego.com/projects/de0eda3f-84aa-4cfa-9fab-c9eb155ada80" title="iMac G3" target="_blank" >iMac G3</a>&rdquo; by user Terauma on ideas.lego.com could be just the thing. A real hidden gem for Apple nerds and Lego lovers alike.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Black MacBook Air</title>
+      <link>https://maik.io/en/notes/2014-02-18-black-macbook-air/</link>
+      <pubDate>Tue, 18 Feb 2014 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2014-02-18-black-macbook-air/</guid>
+      <description>&lt;h3 id=&#34;i-want-a-new-black-macbook-&#34;&gt;&lt;a href=&#34;http://www.tuaw.com/2014/02/18/i-want-a-new-black-macbook/&#34; target=&#34;_blank&#34; &gt;I want a new black MacBook →&lt;/a&gt;&lt;/h3&gt;
+&lt;blockquote&gt;
+&lt;p&gt;We already know Apple is fine with giving its smartphone the anodized color treatment, so why not the MacBook? In fact, I&amp;rsquo;d be happy if Apple even just offered a single additional color option for the most portable of the MacBook family, the MacBook Air. I want a black MacBook Air.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;I&amp;rsquo;d also like a black MacBook Air. I&amp;rsquo;ve always thought the black plastic MacBooks looked nicer than the more popular white ones.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<h3 id="i-want-a-new-black-macbook-"><a href="http://www.tuaw.com/2014/02/18/i-want-a-new-black-macbook/" target="_blank" >I want a new black MacBook →</a></h3>
+<blockquote>
+<p>We already know Apple is fine with giving its smartphone the anodized color treatment, so why not the MacBook? In fact, I&rsquo;d be happy if Apple even just offered a single additional color option for the most portable of the MacBook family, the MacBook Air. I want a black MacBook Air.</p>
+</blockquote>
+<p>I&rsquo;d also like a black MacBook Air. I&rsquo;ve always thought the black plastic MacBooks looked nicer than the more popular white ones.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Converged MacOS-iOS operating system</title>
+      <link>https://maik.io/en/notes/2014-02-13-converged-macos-ios-operating-system/</link>
+      <pubDate>Thu, 13 Feb 2014 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2014-02-13-converged-macos-ios-operating-system/</guid>
+      <description>&lt;h3 id=&#34;mark-moskowitz-auf-cnetcom&#34;&gt;&lt;a href=&#34;http://news.cnet.com/8301-13579_3-57618771-37/what-if-apple-ianywhere-would-turn-ios-devices-into-computers/&#34; target=&#34;_blank&#34; &gt;Mark Moskowitz auf CNet.com:&lt;/a&gt;&lt;/h3&gt;
+&lt;blockquote&gt;
+&lt;p&gt;While not a new idea, our global tech research team believes Apple could be on the cusp of introducing a new category with iAnywhere, a converged MacOS-iOS operating system that allows an iPhone or iPad to dock into a specially configured display to run as a computer,” Moskowitz said. “In our view, this category would be a leapfrog event, potentially jumpstarting iPhone and iPad growth as well as peripherals and cloud-based software and services sales.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<h3 id="mark-moskowitz-auf-cnetcom"><a href="http://news.cnet.com/8301-13579_3-57618771-37/what-if-apple-ianywhere-would-turn-ios-devices-into-computers/" target="_blank" >Mark Moskowitz auf CNet.com:</a></h3>
+<blockquote>
+<p>While not a new idea, our global tech research team believes Apple could be on the cusp of introducing a new category with iAnywhere, a converged MacOS-iOS operating system that allows an iPhone or iPad to dock into a specially configured display to run as a computer,” Moskowitz said. “In our view, this category would be a leapfrog event, potentially jumpstarting iPhone and iPad growth as well as peripherals and cloud-based software and services sales.</p>
+</blockquote>
+<p>Some analysts seem resistant to Apple&rsquo;s statements[<sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup>. Apple will not release a device that combines OS X and iOS.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+<div class="footnotes" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn:1">
+<p>Craig Federighi recently denied in a <a href="http://www.macworld.com/article/2090829/apple-executives-on-the-mac-at-30-the-mac-keeps-going-forever.html" target="_blank" >Interview auf macworld.com</a> that Apple might replace OS X with iOS.&#160;<a href="#fnref:1" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+</ol>
+</div>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

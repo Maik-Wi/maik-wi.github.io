@@ -1,0 +1,418 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>applications on maik.io</title>
+    <link>https://maik.io/en/tags/applications/</link>
+    <description>Recent content in applications on maik.io</description>
+    <generator>maik.io</generator>
+    <language>en</language>
+    <lastBuildDate>Sat, 23 Aug 2025 09:29:22 +0000</lastBuildDate>
+    <atom:link href="https://maik.io/en/tags/applications/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>PikaPods</title>
+      <link>https://maik.io/en/notes/2025-08-23-pikapods/</link>
+      <pubDate>Sat, 23 Aug 2025 09:29:22 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2025-08-23-pikapods/</guid>
+      <description>&lt;p&gt;Some applications run better with a hosting provider than on your own server. Especially when it comes to speed and availability, you&amp;rsquo;re usually better off in the cloud than behind a home internet connection.&lt;/p&gt;
+&lt;p&gt;If you&amp;rsquo;re looking for an affordable provider for open-source software, you should check out &amp;ldquo;&lt;a href=&#34;https://www.pikapods.com/&#34; title=&#34;PikaPods - Instant Open Source App Hosting&#34; target=&#34;_blank&#34; &gt;PikaPods&lt;/a&gt;&amp;rdquo;.&lt;/p&gt;
+&lt;p&gt;My FreshRSS instance is still hosted on fly.io. If they cut my free tier, I&amp;rsquo;ll probably move to PikaPods or &lt;a href=&#34;https://uberspace.de/de/&#34; target=&#34;_blank&#34; &gt;Uberspace&lt;/a&gt;.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Some applications run better with a hosting provider than on your own server. Especially when it comes to speed and availability, you&rsquo;re usually better off in the cloud than behind a home internet connection.</p>
+<p>If you&rsquo;re looking for an affordable provider for open-source software, you should check out &ldquo;<a href="https://www.pikapods.com/" title="PikaPods - Instant Open Source App Hosting" target="_blank" >PikaPods</a>&rdquo;.</p>
+<p>My FreshRSS instance is still hosted on fly.io. If they cut my free tier, I&rsquo;ll probably move to PikaPods or <a href="https://uberspace.de/de/" target="_blank" >Uberspace</a>.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>BananaBin</title>
+      <link>https://maik.io/en/notes/2024-07-01-bananabin/</link>
+      <pubDate>Mon, 01 Jul 2024 19:12:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2024-07-01-bananabin/</guid>
+      <description>&lt;p&gt;The app »&lt;a href=&#34;https://bananabin.app/&#34; title=&#34;BananaBin&#34; target=&#34;_blank&#34; &gt;BananaBin&lt;/a&gt;« looks nice at first glance, but ultimately it’s just a gimmick that consumes system resources and is buggy. It’s basically a recycle bin for files — something even flies wouldn’t be interested in.&lt;/p&gt;
+&lt;p&gt;The text was automatically translated from German into English. The German quotations were also translated in sense.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>The app »<a href="https://bananabin.app/" title="BananaBin" target="_blank" >BananaBin</a>« looks nice at first glance, but ultimately it’s just a gimmick that consumes system resources and is buggy. It’s basically a recycle bin for files — something even flies wouldn’t be interested in.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Audnexus.bundle</title>
+      <link>https://maik.io/en/notes/2024-05-23-audnexus/</link>
+      <pubDate>Thu, 23 May 2024 10:06:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2024-05-23-audnexus/</guid>
+      <description>&lt;p&gt;As an enthusiastic user of the Plex software, I find it ideal for centrally managing movies, TV shows and audiobooks on my home server. However, I run into a small problem: audiobooks aren&amp;rsquo;t indexed very well&lt;sup id=&#34;fnref:1&#34;&gt;&lt;a href=&#34;#fn:1&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;1&lt;/a&gt;&lt;/sup&gt;. But thanks to the plugin &lt;a href=&#34;https://github.com/djdembeck/Audnexus.bundle&#34; title=&#34;GitHub - djdembeck/Audnexus.bundle: An Audnexus client proof of concept for Plex, providing rich author and audiobook data. Developed in Python, offering enhanced user experiences via Plex&amp;#39;s legacy plugin agent system.&#34; target=&#34;_blank&#34; &gt;Audnexus&lt;/a&gt; I can work around this issue. It&amp;rsquo;s been running here for about six months and has been working perfectly. So it&amp;rsquo;s my clear recommendation to anyone who wants to centralize their audiobooks in a similar way.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>As an enthusiastic user of the Plex software, I find it ideal for centrally managing movies, TV shows and audiobooks on my home server. However, I run into a small problem: audiobooks aren&rsquo;t indexed very well<sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup>. But thanks to the plugin <a href="https://github.com/djdembeck/Audnexus.bundle" title="GitHub - djdembeck/Audnexus.bundle: An Audnexus client proof of concept for Plex, providing rich author and audiobook data. Developed in Python, offering enhanced user experiences via Plex&#39;s legacy plugin agent system." target="_blank" >Audnexus</a> I can work around this issue. It&rsquo;s been running here for about six months and has been working perfectly. So it&rsquo;s my clear recommendation to anyone who wants to centralize their audiobooks in a similar way.</p>
+<p>A small aside: although Plex&rsquo;s default features are perfectly adequate for enjoying audiobooks, I can&rsquo;t help but point out the charming app <a href="https://prologue.audio" title="Prologue - Audiobooks for Plex" target="_blank" >Prolog</a>. A must-have for all audiobook enthusiasts.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+<div class="footnotes" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn:1">
+<p>By the way, there&rsquo;s a good guide in the following repository <a href="https://github.com/seanap/Plex-Audiobook-Guide" target="_blank" >https://github.com/seanap/Plex-Audiobook-Guide</a>&#160;<a href="#fnref:1" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+</ol>
+</div>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>nano 8.0</title>
+      <link>https://maik.io/en/notes/2024-05-02-nano-8-0/</link>
+      <pubDate>Thu, 02 May 2024 05:23:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2024-05-02-nano-8-0/</guid>
+      <description>&lt;p&gt;The command-line text editor &lt;code&gt;nano&lt;/code&gt; has been updated to version 8.0. According to &lt;a href=&#34;https://www.nano-editor.org/news.php&#34; title=&#34;GNU nano 8.0 Grus grus&#34; target=&#34;_blank&#34; &gt;Releasenotes&lt;/a&gt;, this update includes significant changes to how it&amp;rsquo;s used.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;By default ^F is bound to starting a forward search, and ^B to starting a backward search, while M-F and M-B repeat the search in the corresponding direction. (See the documentation if you want the old bindings back.)
+Command-line option &amp;ndash;modernbindings (-/) makes ^Q quit, ^X cut, ^C copy, ^V paste, ^Z undo, ^Y redo, ^O open a file, ^W write a file, ^R replace, ^G find again, ^D find again backwards, ^A set the mark, ^T jump to a line, ^P show the position, and ^E execute.
+Above modern bindings are activated also when the name of nano&amp;rsquo;s executable (or a symlink to it) starts with the letter &amp;ldquo;e&amp;rdquo;.
+To open a file at a certain line number, one can now use also nano filename:number, besides nano +number filename.
+&amp;lt;Alt+Home&amp;gt; and &amp;lt;Alt+End&amp;gt; put the cursor on the first and last row in the viewport, while retaining the horizontal position.
+When the three digits in an #RGB color code are all the same, the code is mapped to the xterm grey scale, giving access to fourteen levels of grey instead of just four.
+For easier access, M-&amp;quot; is bound to placing/removing an anchor, and M-&amp;rsquo; to jumping to the next anchor.
+Whenever an error occurs, the keystroke buffer is cleared, thus stopping the execution of a macro or a string bind.
+The mousewheel scrolls the viewport instead of moving the cursor.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>The command-line text editor <code>nano</code> has been updated to version 8.0. According to <a href="https://www.nano-editor.org/news.php" title="GNU nano 8.0 Grus grus" target="_blank" >Releasenotes</a>, this update includes significant changes to how it&rsquo;s used.</p>
+<blockquote>
+<p>By default ^F is bound to starting a forward search, and ^B to starting a backward search, while M-F and M-B repeat the search in the corresponding direction. (See the documentation if you want the old bindings back.)
+Command-line option &ndash;modernbindings (-/) makes ^Q quit, ^X cut, ^C copy, ^V paste, ^Z undo, ^Y redo, ^O open a file, ^W write a file, ^R replace, ^G find again, ^D find again backwards, ^A set the mark, ^T jump to a line, ^P show the position, and ^E execute.
+Above modern bindings are activated also when the name of nano&rsquo;s executable (or a symlink to it) starts with the letter &ldquo;e&rdquo;.
+To open a file at a certain line number, one can now use also nano filename:number, besides nano +number filename.
+&lt;Alt+Home&gt; and &lt;Alt+End&gt; put the cursor on the first and last row in the viewport, while retaining the horizontal position.
+When the three digits in an #RGB color code are all the same, the code is mapped to the xterm grey scale, giving access to fourteen levels of grey instead of just four.
+For easier access, M-&quot; is bound to placing/removing an anchor, and M-&rsquo; to jumping to the next anchor.
+Whenever an error occurs, the keystroke buffer is cleared, thus stopping the execution of a macro or a string bind.
+The mousewheel scrolls the viewport instead of moving the cursor.</p>
+</blockquote>
+<p>I&rsquo;ve always enjoyed using <code>nano</code>, despite its peculiar key combinations, because it always felt more intuitive to me than <code>vi</code>. In recent weeks, however, I&rsquo;ve also developed a strong preference for <code>micro</code>.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Another year of updates</title>
+      <link>https://maik.io/en/notes/2024-02-19-another-year-of-updates/</link>
+      <pubDate>Mon, 19 Feb 2024 20:03:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2024-02-19-another-year-of-updates/</guid>
+      <description>&lt;p&gt;In the future, UnRaid&amp;rsquo;s long-standing promise, &amp;ldquo;Buy once, use forever. No subscription. No hidden fees.&amp;rdquo;, might change.&lt;/p&gt;
+&lt;p&gt;Unraid writes in »&lt;a href=&#34;https://unraid.net/blog/pricing-change&#34; title=&#34;Upcoming Changes to Unraid OS Pricing&#34; target=&#34;_blank&#34; &gt;Upcoming Changes to Unraid OS Pricing&lt;/a&gt;« on unraid.net&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;These will function similarly to the current Basic, Plus, and Pro licenses, with the main difference being that the Starter and Unleashed licenses will come with one year of software updates. After that, customers will be able to pay an OPTIONAL extension fee, which makes them eligible for another year of updates. If you choose not to renew, no problem.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>In the future, UnRaid&rsquo;s long-standing promise, &ldquo;Buy once, use forever. No subscription. No hidden fees.&rdquo;, might change.</p>
+<p>Unraid writes in »<a href="https://unraid.net/blog/pricing-change" title="Upcoming Changes to Unraid OS Pricing" target="_blank" >Upcoming Changes to Unraid OS Pricing</a>« on unraid.net</p>
+<blockquote>
+<p>These will function similarly to the current Basic, Plus, and Pro licenses, with the main difference being that the Starter and Unleashed licenses will come with one year of software updates. After that, customers will be able to pay an OPTIONAL extension fee, which makes them eligible for another year of updates. If you choose not to renew, no problem.</p>
+</blockquote>
+<p>One can only hope that introducing a subscription model won&rsquo;t harm community engagement.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Make Bookmarklets</title>
+      <link>https://maik.io/en/notes/2023-05-05-make-bookmarklets/</link>
+      <pubDate>Fri, 05 May 2023 20:01:44 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2023-05-05-make-bookmarklets/</guid>
+      <description>&lt;p&gt;The web app &lt;a href=&#34;https://make-bookmarklets.com/&#34; title=&#34;Make Bookmarklets · Make It Easey&#34; target=&#34;_blank&#34; &gt;Make Bookmarklets&lt;/a&gt; lets you turn JavaScript code into a bookmarklet in no time.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://make-bookmarklets.com/&#34; title=&#34;Make Bookmarklets · Make It Easey&#34; target=&#34;_blank&#34; &gt;Make Bookmarklets · Make It Easey&lt;/a&gt;:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;All JavaScript is wrapped in an Immediately Invoked Function Expression (IIFE) for you
+JavaScript linting
+Multiline cursor
+JavaScript IntelliSense
+Code is automatically minified and uglified
+Works great on mobile devices&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;The text was automatically translated from German into English. The German quotations were also translated in sense.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>The web app <a href="https://make-bookmarklets.com/" title="Make Bookmarklets · Make It Easey" target="_blank" >Make Bookmarklets</a> lets you turn JavaScript code into a bookmarklet in no time.</p>
+<p><a href="https://make-bookmarklets.com/" title="Make Bookmarklets · Make It Easey" target="_blank" >Make Bookmarklets · Make It Easey</a>:</p>
+<blockquote>
+<p>All JavaScript is wrapped in an Immediately Invoked Function Expression (IIFE) for you
+JavaScript linting
+Multiline cursor
+JavaScript IntelliSense
+Code is automatically minified and uglified
+Works great on mobile devices</p>
+</blockquote>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>iPad Calculator</title>
+      <link>https://maik.io/en/notes/2023-05-04-ipad-calculator/</link>
+      <pubDate>Thu, 04 May 2023 12:27:58 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2023-05-04-ipad-calculator/</guid>
+      <description>&lt;p&gt;To this day, the iPhone&amp;rsquo;s Calculator app isn&amp;rsquo;t available on the iPad. Lake Edwards used that as the impetus to build a web app called &lt;a href=&#34;https://lake-e.github.io/iPad-Calculator/about&#34; title=&#34;iPad Calculator&#34; target=&#34;_blank&#34; &gt;iPad Calculator&lt;/a&gt;. It doesn&amp;rsquo;t include all the features of the original iPhone Calculator app, but it looks identical. Good Job!&lt;/p&gt;
+&lt;p&gt;The text was automatically translated from German into English. The German quotations were also translated in sense.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>To this day, the iPhone&rsquo;s Calculator app isn&rsquo;t available on the iPad. Lake Edwards used that as the impetus to build a web app called <a href="https://lake-e.github.io/iPad-Calculator/about" title="iPad Calculator" target="_blank" >iPad Calculator</a>. It doesn&rsquo;t include all the features of the original iPhone Calculator app, but it looks identical. Good Job!</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>PiXel ScaLer</title>
+      <link>https://maik.io/en/notes/2022-01-22-pixel-scaler/</link>
+      <pubDate>Sat, 22 Jan 2022 06:44:23 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2022-01-22-pixel-scaler/</guid>
+      <description>&lt;p&gt;Here&amp;rsquo;s a quick recommendation for pixel artists. The tool &lt;a href=&#34;https://irokaru.github.io/pixel-scaler/&#34; title=&#34;ぴくせる すけゐらぁ&#34; target=&#34;_blank&#34; &gt;PiXel ScaLer&lt;/a&gt; scales up small pixel graphics by several times while preserving the pixel structure.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;PiXel ScaLer is a scaling application that provides a relatively easy way to convert pixel art to illustration style art using xBRjs. You may use the converted pixel art for personal or commercial use within the limits of your conscience.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;The text was automatically translated from German into English. The German quotations were also translated in sense.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Here&rsquo;s a quick recommendation for pixel artists. The tool <a href="https://irokaru.github.io/pixel-scaler/" title="ぴくせる すけゐらぁ" target="_blank" >PiXel ScaLer</a> scales up small pixel graphics by several times while preserving the pixel structure.</p>
+<blockquote>
+<p>PiXel ScaLer is a scaling application that provides a relatively easy way to convert pixel art to illustration style art using xBRjs. You may use the converted pixel art for personal or commercial use within the limits of your conscience.</p>
+</blockquote>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Exifshot App</title>
+      <link>https://maik.io/en/notes/2020-03-30-exifshot-app/</link>
+      <pubDate>Mon, 30 Mar 2020 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2020-03-30-exifshot-app/</guid>
+      <description>&lt;p&gt;Every now and then you might want to share a photo that also shows its metadata. For that one use case, &lt;a href=&#34;https://exifshot.com/app/&#34; target=&#34;_blank&#34; &gt;Exifshot App&lt;/a&gt; is really handy.&lt;/p&gt;
+&lt;p&gt;But beware, it only really works well in Chrome or Firefox.&lt;/p&gt;
+&lt;p&gt;The text was automatically translated from German into English. The German quotations were also translated in sense.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Every now and then you might want to share a photo that also shows its metadata. For that one use case, <a href="https://exifshot.com/app/" target="_blank" >Exifshot App</a> is really handy.</p>
+<p>But beware, it only really works well in Chrome or Firefox.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Blogging over SSH</title>
+      <link>https://maik.io/en/notes/2020-01-11-blogging-over-ssh/</link>
+      <pubDate>Sat, 11 Jan 2020 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2020-01-11-blogging-over-ssh/</guid>
+      <description>&lt;p&gt;Once again this blog has been a bit neglected. So far I had been blogging with an iOS Shortcut workflow, but it somehow stopped working. I adjusted the process again — technically it worked, but it wasn&amp;rsquo;t very practical.&lt;/p&gt;
+&lt;p&gt;I briefly googled how others had solved the problem and came across &lt;a href=&#34;https://rosemaryorchard.com/blog/workflow-upload-blog-post-via-ssh/&#34; target=&#34;_blank&#34; &gt;Post&lt;/a&gt; from &lt;a href=&#34;https://rosemaryorchard.com&#34; target=&#34;_blank&#34; &gt;Rosemary Orchard&lt;/a&gt;.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;This workflow uses the stdin input option of the Run Script Over SSH action — in simple terms, it lets you pass input to that action as well as use variables as input in the script section. – &lt;a href=&#34;https://rosemaryorchard.com/blog/workflow-upload-blog-post-via-ssh/&#34; target=&#34;_blank&#34; &gt;Rosemary Orchard von 27. August 2018&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Once again this blog has been a bit neglected. So far I had been blogging with an iOS Shortcut workflow, but it somehow stopped working. I adjusted the process again — technically it worked, but it wasn&rsquo;t very practical.</p>
+<p>I briefly googled how others had solved the problem and came across <a href="https://rosemaryorchard.com/blog/workflow-upload-blog-post-via-ssh/" target="_blank" >Post</a> from <a href="https://rosemaryorchard.com" target="_blank" >Rosemary Orchard</a>.</p>
+<blockquote>
+<p>This workflow uses the stdin input option of the Run Script Over SSH action — in simple terms, it lets you pass input to that action as well as use variables as input in the script section. – <a href="https://rosemaryorchard.com/blog/workflow-upload-blog-post-via-ssh/" target="_blank" >Rosemary Orchard von 27. August 2018</a></p>
+</blockquote>
+<p>I write my posts in an app of my choice (currently iA Writer) and then publish them with the workflow.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Carbon Calculator</title>
+      <link>https://maik.io/en/notes/2020-01-02-carbon-calculator/</link>
+      <pubDate>Thu, 02 Jan 2020 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2020-01-02-carbon-calculator/</guid>
+      <description>&lt;p&gt;How environmentally friendly is your website? The &lt;a href=&#34;https://www.websitecarbon.com/&#34; target=&#34;_blank&#34; &gt;Carbon Calculator&lt;/a&gt; tries to estimate this using the following factors.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Calculating the carbon emissions of a website is somewhat of a challenge, but using five key pieces of data we can make a pretty good estimate:&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;ol&gt;
+&lt;li&gt;Data transfer over the wire&lt;/li&gt;
+&lt;li&gt;Energy intensity of web data&lt;/li&gt;
+&lt;li&gt;Energy source used by the data centre&lt;/li&gt;
+&lt;li&gt;Carbon intensity of electricity&lt;/li&gt;
+&lt;li&gt;Website traffic – &lt;a href=&#34;https://www.websitecarbon.com/&#34; target=&#34;_blank&#34; &gt;Website Carbon Calculator&lt;/a&gt;&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;Even though I scored a perfect 100%, you shouldn&amp;rsquo;t take the result too seriously.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>How environmentally friendly is your website? The <a href="https://www.websitecarbon.com/" target="_blank" >Carbon Calculator</a> tries to estimate this using the following factors.</p>
+<blockquote>
+<p>Calculating the carbon emissions of a website is somewhat of a challenge, but using five key pieces of data we can make a pretty good estimate:</p>
+</blockquote>
+<ol>
+<li>Data transfer over the wire</li>
+<li>Energy intensity of web data</li>
+<li>Energy source used by the data centre</li>
+<li>Carbon intensity of electricity</li>
+<li>Website traffic – <a href="https://www.websitecarbon.com/" target="_blank" >Website Carbon Calculator</a></li>
+</ol>
+<p>Even though I scored a perfect 100%, you shouldn&rsquo;t take the result too seriously.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Dejalu</title>
+      <link>https://maik.io/en/notes/2018-08-08-dejalu/</link>
+      <pubDate>Wed, 08 Aug 2018 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2018-08-08-dejalu/</guid>
+      <description>&lt;h3 id=&#34;dejalu-for-mac&#34;&gt;&lt;a href=&#34;https://dejalu.me&#34; target=&#34;_blank&#34; &gt;Dejalu for Mac&lt;/a&gt;&lt;/h3&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Fast and Simple Email Client for Mac&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Nice-looking mail client. Not many features yet. Still in beta!&lt;/p&gt;
+&lt;p&gt;The text was automatically translated from German into English. The German quotations were also translated in sense.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<h3 id="dejalu-for-mac"><a href="https://dejalu.me" target="_blank" >Dejalu for Mac</a></h3>
+<blockquote>
+<p>Fast and Simple Email Client for Mac</p>
+</blockquote>
+<p>Nice-looking mail client. Not many features yet. Still in beta!</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Hello Feedbin</title>
+      <link>https://maik.io/en/notes/2018-06-23-hello-feedbin/</link>
+      <pubDate>Sat, 23 Jun 2018 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2018-06-23-hello-feedbin/</guid>
+      <description>&lt;p&gt;&lt;a href=&#34;https://maik.io/notes/2018-03-14-digg-reader-is-shutting-down&#34; &gt;After Inoreader&lt;/a&gt;, I&amp;rsquo;m now trying out Feedbin as an RSS server. I simply like the website better, and I appreciate the ability to subscribe to Twitter accounts as well. What I’m still missing, though, is a client that displays videos inline and automatically expands truncated articles.&lt;/p&gt;
+&lt;p&gt;What would be really great, of course, is an RSS client that also offers solid support for podcast features—but that’s probably wishful thinking.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><a href="/notes/2018-03-14-digg-reader-is-shutting-down" >After Inoreader</a>, I&rsquo;m now trying out Feedbin as an RSS server. I simply like the website better, and I appreciate the ability to subscribe to Twitter accounts as well. What I’m still missing, though, is a client that displays videos inline and automatically expands truncated articles.</p>
+<p>What would be really great, of course, is an RSS client that also offers solid support for podcast features—but that’s probably wishful thinking.</p>
+<p>Alongside Twitter, I’m also subscribing to YouTube channels <a href="https://danielmiessler.com/blog/rss-feed-youtube-channel/" target="_blank" >(instructions)</a> and Reddit <a href="https://www.reddit.com/wiki/rss" target="_blank" >(instructions)</a> through it.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Fresh new dark theme</title>
+      <link>https://maik.io/en/notes/2018-06-02-fresh-new-dark-theme/</link>
+      <pubDate>Sat, 02 Jun 2018 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2018-06-02-fresh-new-dark-theme/</guid>
+      <description>&lt;p&gt;Many apps already have a dark mode, but there still isn&amp;rsquo;t a unified standard for it on iOS and macOS. &lt;a href=&#34;https://twitter.com/stroughtonsmith/status/1002893737037582336?ref_src=twsrc%5Etfw&#34; target=&#34;_blank&#34; &gt;Steve Troughton Smith fand&lt;/a&gt; in macOS 10.14 gives a hint of exactly such a mode.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Developer Steve Troughton Smith today tweeted photos of macOS 10.14 with some very juicy details about Apple’s upcoming operating system. The OS is very clearly sporting a fresh new dark theme, presumably a toggle-able setting, with the dark UI affecting all application chrome. You can also see an icon for a Mac News app in the Dock, as well as a first look at Xcode 10. — &lt;a href=&#34;https://9to5mac.com/2018/06/02/leaked-macos-10-14-screenshots-show-off-new-dark-mode-apple-news-app-xcode-10/&#34; target=&#34;_blank&#34; &gt;9to5mac.com&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Many apps already have a dark mode, but there still isn&rsquo;t a unified standard for it on iOS and macOS. <a href="https://twitter.com/stroughtonsmith/status/1002893737037582336?ref_src=twsrc%5Etfw" target="_blank" >Steve Troughton Smith fand</a> in macOS 10.14 gives a hint of exactly such a mode.</p>
+<blockquote>
+<p>Developer Steve Troughton Smith today tweeted photos of macOS 10.14 with some very juicy details about Apple’s upcoming operating system. The OS is very clearly sporting a fresh new dark theme, presumably a toggle-able setting, with the dark UI affecting all application chrome. You can also see an icon for a Mac News app in the Dock, as well as a first look at Xcode 10. — <a href="https://9to5mac.com/2018/06/02/leaked-macos-10-14-screenshots-show-off-new-dark-mode-apple-news-app-xcode-10/" target="_blank" >9to5mac.com</a></p>
+</blockquote>
+<p>This would be very welcome on both the Mac and on iPhones and iPads.</p>
+<p>Thanks <a href="https://512pixels.net/2018/06/macos-10-14-dark-mode-leaked/" target="_blank" >Stephen</a></p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>IBM Plex</title>
+      <link>https://maik.io/en/notes/2017-11-24-ibm-plex/</link>
+      <pubDate>Fri, 24 Nov 2017 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2017-11-24-ibm-plex/</guid>
+      <description>&lt;p&gt;IBM provides a truly beautiful, Helvetica-like typeface with &lt;a href=&#34;https://ibm.github.io/type/&#34; target=&#34;_blank&#34; &gt;IBM Plex&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;The typeface is &lt;a href=&#34;https://github.com/IBM/type&#34; target=&#34;_blank&#34; &gt;open source&lt;/a&gt; and may be downloaded and used freely. IBM hopes for the widest possible adoption of the typeface.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://www.designtagebuch.de/wird-ibm-plex-die-neue-helvetica/&#34; target=&#34;_blank&#34; &gt;Thanks Achim&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>IBM provides a truly beautiful, Helvetica-like typeface with <a href="https://ibm.github.io/type/" target="_blank" >IBM Plex</a>.</p>
+<p>The typeface is <a href="https://github.com/IBM/type" target="_blank" >open source</a> and may be downloaded and used freely. IBM hopes for the widest possible adoption of the typeface.</p>
+<p><a href="https://www.designtagebuch.de/wird-ibm-plex-die-neue-helvetica/" target="_blank" >Thanks Achim</a></p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Collects all accessories</title>
+      <link>https://maik.io/en/notes/2017-09-29-collects-all-accessories/</link>
+      <pubDate>Fri, 29 Sep 2017 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2017-09-29-collects-all-accessories/</guid>
+      <description>&lt;p&gt;&lt;a href=&#34;https://en.wikipedia.org/wiki/HomeKit&#34; target=&#34;_blank&#34; &gt;HomeKit&lt;/a&gt; is supported by an increasing number of IoT manufacturers. Until now, though, it hasn’t been easy to find out which devices specifically rely on HomeKit.&lt;/p&gt;
+&lt;p&gt;With &lt;a href=&#34;https://homekitty.world/&#34; target=&#34;_blank&#34; &gt;Projekt HomeKitty&lt;/a&gt; you can now get a nice overview of all HomeKit-enabled devices on the market.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;HomeKitty is a crowdsourced website that collects all accessories that support the HomeKit protocol. — &lt;a href=&#34;https://homekitty.world/about&#34; target=&#34;_blank&#34; &gt;HomeKitty&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Because it’s maintained Wikipedia-style — by users for users — new products are usually added quite quickly. Great project.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><a href="https://en.wikipedia.org/wiki/HomeKit" target="_blank" >HomeKit</a> is supported by an increasing number of IoT manufacturers. Until now, though, it hasn’t been easy to find out which devices specifically rely on HomeKit.</p>
+<p>With <a href="https://homekitty.world/" target="_blank" >Projekt HomeKitty</a> you can now get a nice overview of all HomeKit-enabled devices on the market.</p>
+<blockquote>
+<p>HomeKitty is a crowdsourced website that collects all accessories that support the HomeKit protocol. — <a href="https://homekitty.world/about" target="_blank" >HomeKitty</a></p>
+</blockquote>
+<p>Because it’s maintained Wikipedia-style — by users for users — new products are usually added quite quickly. Great project.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Chmod Calculator</title>
+      <link>https://maik.io/en/notes/2017-08-30-chmod-calculator/</link>
+      <pubDate>Wed, 30 Aug 2017 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2017-08-30-chmod-calculator/</guid>
+      <description>&lt;p&gt;I&amp;rsquo;m by no means a Bash pro and feel like I have to look up every third command. When it comes to access permissions on Unix systems, I also keep forgetting the right command.&lt;/p&gt;
+&lt;p&gt;The tool &lt;a href=&#34;https://chmodcommand.com/&#34; target=&#34;_blank&#34; &gt;Chmod Calculator&lt;/a&gt; helps me here — I had to use it in my last Raspberry project.&lt;/p&gt;
+&lt;p&gt;Good tools need to be self-explanatory, and that&amp;rsquo;s true for the Chmod Calculator. Just click together what you need and paste the command it spits out into the terminal.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>I&rsquo;m by no means a Bash pro and feel like I have to look up every third command. When it comes to access permissions on Unix systems, I also keep forgetting the right command.</p>
+<p>The tool <a href="https://chmodcommand.com/" target="_blank" >Chmod Calculator</a> helps me here — I had to use it in my last Raspberry project.</p>
+<p>Good tools need to be self-explanatory, and that&rsquo;s true for the Chmod Calculator. Just click together what you need and paste the command it spits out into the terminal.</p>
+<p>Works, and the link is now added to the blog.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Pretty websites are pretty.</title>
+      <link>https://maik.io/en/notes/2012-07-10-hubsche-websiten-sind-hubsch/</link>
+      <pubDate>Tue, 10 Jul 2012 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2012-07-10-hubsche-websiten-sind-hubsch/</guid>
+      <description>&lt;h4 id=&#34;bit-this-advertising-design--digital-culture-&#34;&gt;&lt;a href=&#34;http://www.bit-this.com/eng.html&#34; target=&#34;_blank&#34; &gt;Bit This! Advertising, Design &amp;amp; Digital Culture →&lt;/a&gt;&lt;/h4&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Bit This! is not an advertising agency, or a design studio, nor a digital agency or a branding consultancy. It is all this and much more. Bit This! is a new communications agency that was born from one idea: when we thought we knew all the answers, they changed all the questions.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;A really beautiful website — everything is very large and nicely colorful. I like it.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<h4 id="bit-this-advertising-design--digital-culture-"><a href="http://www.bit-this.com/eng.html" target="_blank" >Bit This! Advertising, Design &amp; Digital Culture →</a></h4>
+<blockquote>
+<p>Bit This! is not an advertising agency, or a design studio, nor a digital agency or a branding consultancy. It is all this and much more. Bit This! is a new communications agency that was born from one idea: when we thought we knew all the answers, they changed all the questions.</p>
+</blockquote>
+<p>A really beautiful website — everything is very large and nicely colorful. I like it.</p>
+<p><strong>Update:</strong> The website looks different now; you can still find the old version in the <a href="https://web.archive.org/web/20120611115142/http://www.bit-this.com:80/" target="_blank" >Archive</a>.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

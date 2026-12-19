@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>e-ink on maik.io</title>
+    <link>https://maik.io/tags/e-ink/</link>
+    <description>Recent content in e-ink on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Tue, 19 Nov 2024 19:45:58 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/e-ink/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Bjorn CyberViking</title>
+      <link>https://maik.io/notes/2024-11-19-bjorn-cyberviking/</link>
+      <pubDate>Tue, 19 Nov 2024 19:45:58 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-11-19-bjorn-cyberviking/</guid>
+      <description>&lt;p&gt;Vor etwa &lt;a href=&#34;https://www.reddit.com/r/pwnagotchi/comments/1d76chf/bjorn_cyberviking_updates_teasing/?show=original&#34; target=&#34;_blank&#34; &gt;sechs Monaten&lt;/a&gt; wurde das Projekt angekündigt, und seitdem verfolge ich gespannt das &lt;a href=&#34;https://www.reddit.com/r/Bjorn_CyberViking/&#34; target=&#34;_blank&#34; &gt;Reddit von Bjorn Cyberviking&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Gestern war es endlich so weit: Ich hatte alle Teile beisammen, um die &lt;a href=&#34;https://github.com/infinition/Bjorn&#34; target=&#34;_blank&#34; &gt;Alpha-Version&lt;/a&gt; seines kleinen Wikingers zu installieren.&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;https://images.unsplash.com/photo-1732038096162-d7b3dcfbeb35?crop=entropy&amp;amp;cs=tinysrgb&amp;amp;fit=max&amp;amp;fm=jpg&amp;amp;ixid=M3w2NjYyNTZ8MHwxfGFsbHwxfHx8fHx8Mnx8MTczMjAzODM1M3w&amp;amp;ixlib=rb-4.0.3&amp;amp;q=80&amp;amp;w=1080&#34; alt=&#34;Bjorn CyberViking&#34;  /&gt;
+&lt;/p&gt;
+&lt;p&gt;Das Gadget bietet schon eine reihe an Funktionen. Es kann aktive Hosts und offene Ports im Netzwerk erkennen, Schwachstellen-Scans mit Tools wie Nmap durchführen und sogar Brute-Force-Angriffe auf Dienste wie FTP, SSH, SMB, RDP, Telnet und SQL starten. Außerdem ermöglicht es das Extrahieren von Daten aus angreifbaren Diensten.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Vor etwa <a href="https://www.reddit.com/r/pwnagotchi/comments/1d76chf/bjorn_cyberviking_updates_teasing/?show=original" target="_blank" >sechs Monaten</a> wurde das Projekt angekündigt, und seitdem verfolge ich gespannt das <a href="https://www.reddit.com/r/Bjorn_CyberViking/" target="_blank" >Reddit von Bjorn Cyberviking</a>.</p>
+<p>Gestern war es endlich so weit: Ich hatte alle Teile beisammen, um die <a href="https://github.com/infinition/Bjorn" target="_blank" >Alpha-Version</a> seines kleinen Wikingers zu installieren.</p>
+<p><img loading="lazy" src="https://images.unsplash.com/photo-1732038096162-d7b3dcfbeb35?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3w2NjYyNTZ8MHwxfGFsbHwxfHx8fHx8Mnx8MTczMjAzODM1M3w&amp;ixlib=rb-4.0.3&amp;q=80&amp;w=1080" alt="Bjorn CyberViking"  />
+</p>
+<p>Das Gadget bietet schon eine reihe an Funktionen. Es kann aktive Hosts und offene Ports im Netzwerk erkennen, Schwachstellen-Scans mit Tools wie Nmap durchführen und sogar Brute-Force-Angriffe auf Dienste wie FTP, SSH, SMB, RDP, Telnet und SQL starten. Außerdem ermöglicht es das Extrahieren von Daten aus angreifbaren Diensten.</p>
+<p>Alle Aktionen werden in Echtzeit sowohl auf einem e-Paper-Display als auch über ein Webinterface angezeigt.</p>
+<p>Die Weihnachtszeit steht vor der Tür – die Zeit, in der die Nerds traditionell die IT-Probleme der Familie lösen. Warum also nicht den kleinen Wikinger gleich mitlaufen lassen? Während man Druckerprobleme behebt und veraltete Router neu konfiguriert, kann das Gadget unauffällig das Heimnetzwerk scannen, Schwachstellen aufspüren und potenzielle Sicherheitslücken sichtbar machen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

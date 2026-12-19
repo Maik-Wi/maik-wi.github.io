@@ -1,0 +1,214 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>meta on maik.io</title>
+    <link>https://maik.io/tags/meta/</link>
+    <description>Recent content in meta on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Fri, 19 Sep 2025 06:56:08 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/meta/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Mehrfach deutlich verschärft</title>
+      <link>https://maik.io/notes/2025-09-19-mehrfach-deutlich-verschaerft/</link>
+      <pubDate>Fri, 19 Sep 2025 06:56:08 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-09-19-mehrfach-deutlich-verschaerft/</guid>
+      <description>&lt;p&gt;Falk Steiner schreibt in »&lt;a href=&#34;https://www.heise.de/news/Irland-Ehemalige-Meta-Lobbyistin-wird-Datenschutzbeauftragte-10661867.html&#34; title=&#34;Irland: Ehemalige Meta-Lobbyistin wird Datenschutzbeauftragte | heise online&#34; target=&#34;_blank&#34; &gt;Irland: Ehemalige Meta-Lobbyistin wird Datenschutzbeauftragte&lt;/a&gt;« für heise.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Auch jenseits der Kritik an Sweeneys Ernennung wird vor allem ein Aspekt in Zukunft eine Rolle spielen: Wie sich die europäischen Datenschutzaufsichtsbehörden bei ihren gemeinsamen Beschlüssen gegenüber den Vorlagen aus Dublin verhalten werden. In einigen Mitgliedstaaten wurden zuletzt ausgesprochen wirtschaftsnahe Datenschutzbeauftragte benannt – was sich auch in den verbindlichen Beschlüssen des Europäischen Datenschutzausschusses widerspiegelt, mit denen die Entscheidungen einzelner Aufsichtsbehörden überstimmt werden können. Das betraf in der Vergangenheit vor allem Irland – die DPC-Entscheidungen wurden mehrfach deutlich verschärft.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Falk Steiner schreibt in »<a href="https://www.heise.de/news/Irland-Ehemalige-Meta-Lobbyistin-wird-Datenschutzbeauftragte-10661867.html" title="Irland: Ehemalige Meta-Lobbyistin wird Datenschutzbeauftragte | heise online" target="_blank" >Irland: Ehemalige Meta-Lobbyistin wird Datenschutzbeauftragte</a>« für heise.de</p>
+<blockquote>
+<p>Auch jenseits der Kritik an Sweeneys Ernennung wird vor allem ein Aspekt in Zukunft eine Rolle spielen: Wie sich die europäischen Datenschutzaufsichtsbehörden bei ihren gemeinsamen Beschlüssen gegenüber den Vorlagen aus Dublin verhalten werden. In einigen Mitgliedstaaten wurden zuletzt ausgesprochen wirtschaftsnahe Datenschutzbeauftragte benannt – was sich auch in den verbindlichen Beschlüssen des Europäischen Datenschutzausschusses widerspiegelt, mit denen die Entscheidungen einzelner Aufsichtsbehörden überstimmt werden können. Das betraf in der Vergangenheit vor allem Irland – die DPC-Entscheidungen wurden mehrfach deutlich verschärft.</p>
+</blockquote>
+<p>Bricht die europäische Einigkeit jetzt auch beim Datenschutz auseinander?</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Einzeiler für Darkmode in HTML</title>
+      <link>https://maik.io/notes/2025-09-17-einzeiler-fuer-darkmode-in-html/</link>
+      <pubDate>Wed, 17 Sep 2025 17:47:51 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-09-17-einzeiler-fuer-darkmode-in-html/</guid>
+      <description>&lt;p&gt;Obwohl ich kein Entwickler bin, fasziniert es mich immer wieder, wie schon mit ganz wenig Quelltext Dinge deutlich besser werden können.&lt;/p&gt;
+&lt;p&gt;Der folgende Einzeiler sorgt dafür, dass das Layout einer Seite auch ohne CSS automatisch zwischen hellem und dunklem Modus wechselt. Er muss lediglich in den &lt;code&gt;&amp;lt;head&amp;gt;&lt;/code&gt; eingefügt werden:&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-html&#34; data-lang=&#34;html&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;p&#34;&gt;&amp;lt;&lt;/span&gt;&lt;span class=&#34;nt&#34;&gt;meta&lt;/span&gt; &lt;span class=&#34;na&#34;&gt;name&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;=&lt;/span&gt;&lt;span class=&#34;s&#34;&gt;&amp;#34;color-scheme&amp;#34;&lt;/span&gt; &lt;span class=&#34;na&#34;&gt;content&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;=&lt;/span&gt;&lt;span class=&#34;s&#34;&gt;&amp;#34;light dark&amp;#34;&lt;/span&gt; &lt;span class=&#34;p&#34;&gt;/&amp;gt;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Gefunden habe ich das bei &lt;a href=&#34;https://chaos.social/@scy/115197348154551083&#34; target=&#34;_blank&#34; &gt;@scy&lt;/a&gt;.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Obwohl ich kein Entwickler bin, fasziniert es mich immer wieder, wie schon mit ganz wenig Quelltext Dinge deutlich besser werden können.</p>
+<p>Der folgende Einzeiler sorgt dafür, dass das Layout einer Seite auch ohne CSS automatisch zwischen hellem und dunklem Modus wechselt. Er muss lediglich in den <code>&lt;head&gt;</code> eingefügt werden:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-html" data-lang="html"><span class="line"><span class="cl"><span class="p">&lt;</span><span class="nt">meta</span> <span class="na">name</span><span class="o">=</span><span class="s">&#34;color-scheme&#34;</span> <span class="na">content</span><span class="o">=</span><span class="s">&#34;light dark&#34;</span> <span class="p">/&gt;</span>
+</span></span></code></pre></div><p>Gefunden habe ich das bei <a href="https://chaos.social/@scy/115197348154551083" target="_blank" >@scy</a>.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>laws institutionalizing censorship</title>
+      <link>https://maik.io/notes/2025-01-13-laws-institutionalizing-censorship/</link>
+      <pubDate>Mon, 13 Jan 2025 21:12:41 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-01-13-laws-institutionalizing-censorship/</guid>
+      <description>&lt;p&gt;»&lt;a href=&#34;https://www.politico.eu/article/mark-zuckerberg-meta-misleading-censorship-henna-virkkunen/&#34; title=&#34;Zuckerberg’s censorship claims were ‘misleading’ — EU tech chief – POLITICO&#34; target=&#34;_blank&#34; &gt;Zuckerberg’s censorship claims were ‘misleading’ — EU tech chief&lt;/a&gt;« für politico.eu&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;“Europe has an ever increasing number of laws institutionalizing censorship and making it difficult to build anything innovative there,” Zuckerberg said.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Je länger ich darüber nachdenke, desto mehr hoffe ich, dass die EU dem Druck der Tech-Giganten und möglicherweise auch des zukünftigen US-Präsidenten standhält. Es sollte in der Verantwortung der EU liegen, selbst festzulegen, wie Geschäfte hierzulande betrieben werden. Sollte der europäische Markt dadurch für Unternehmen wie Meta oder Apple weniger attraktiv werden, steht es ihnen schließlich frei, sich zurückzuziehen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>»<a href="https://www.politico.eu/article/mark-zuckerberg-meta-misleading-censorship-henna-virkkunen/" title="Zuckerberg’s censorship claims were ‘misleading’ — EU tech chief – POLITICO" target="_blank" >Zuckerberg’s censorship claims were ‘misleading’ — EU tech chief</a>« für politico.eu</p>
+<blockquote>
+<p>“Europe has an ever increasing number of laws institutionalizing censorship and making it difficult to build anything innovative there,” Zuckerberg said.</p>
+</blockquote>
+<p>Je länger ich darüber nachdenke, desto mehr hoffe ich, dass die EU dem Druck der Tech-Giganten und möglicherweise auch des zukünftigen US-Präsidenten standhält. Es sollte in der Verantwortung der EU liegen, selbst festzulegen, wie Geschäfte hierzulande betrieben werden. Sollte der europäische Markt dadurch für Unternehmen wie Meta oder Apple weniger attraktiv werden, steht es ihnen schließlich frei, sich zurückzuziehen.</p>
+<p>Auf den ersten Blick mag das wie ein Rückschritt in die Steinzeit wirken – insbesondere, da ein Großteil unserer IT-Infrastruktur aus den USA stammt. Doch vielleicht könnte genau das der heimischen IT-Branche neuen Auftrieb geben. Laut <a href="https://www.bitkom.org/Presse/Presseinformation/Lichtblick-Rezession-Digitalbranche-waechst" title="Lichtblick in der Rezession: Digitalbranche wächst um 4,6 Prozent" target="_blank" >Bitkom wächst dieser Markt</a> ohnehin, und eine solche Situation könnte ihm tatsächlich die Gelegenheit bieten, eigenständige Alternativen zu entwickeln und zu etablieren.</p>
+<p>Ich glaube außerdem nicht, dass Unternehmen wie Microsoft, Meta oder Apple den europäischen Markt tatsächlich verlassen würden – genau deshalb ist das Medienecho derzeit so laut.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Faktenprüfer abschaffen</title>
+      <link>https://maik.io/notes/2025-01-07-faktenpruefer-abschaffen/</link>
+      <pubDate>Tue, 07 Jan 2025 16:53:17 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-01-07-faktenpruefer-abschaffen/</guid>
+      <description>&lt;p&gt;Sarah Kohler schreibt in »&lt;a href=&#34;https://www.zeit.de/digital/2025-01/meta-facebook-instagram-threads-zuckerberg-mark-faktencheck-ende&#34; title=&#34;Meta: Mark Zuckerberg kündigt Ende von Faktenchecks an&#34; target=&#34;_blank&#34; &gt;Meta: Mark Zuckerberg kündigt Ende von Faktenchecks an&lt;/a&gt;« für zeit.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Der Gründer des Facebook-Konzerns Meta, Mark Zuckerberg, hat umfassende Änderungen bei der Moderation von Online-Inhalten angekündigt. In einem bei Facebook veröffentlichten Video begründete er das damit, dass der vergangene US-Präsidentschaftswahlkampf einen &amp;ldquo;kulturellen Wendepunkt&amp;rdquo; markiere. Der Konzern wolle deswegen neu über Online-Inhalte und deren Regulierung nachdenken. &amp;ldquo;Wir werden die Faktenprüfer abschaffen und durch Nutzer-Kommentare ersetzen, ähnlich wie bei X, beginnend in den USA&amp;rdquo;, sagte der Konzernchef.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Sarah Kohler schreibt in »<a href="https://www.zeit.de/digital/2025-01/meta-facebook-instagram-threads-zuckerberg-mark-faktencheck-ende" title="Meta: Mark Zuckerberg kündigt Ende von Faktenchecks an" target="_blank" >Meta: Mark Zuckerberg kündigt Ende von Faktenchecks an</a>« für zeit.de</p>
+<blockquote>
+<p>Der Gründer des Facebook-Konzerns Meta, Mark Zuckerberg, hat umfassende Änderungen bei der Moderation von Online-Inhalten angekündigt. In einem bei Facebook veröffentlichten Video begründete er das damit, dass der vergangene US-Präsidentschaftswahlkampf einen &ldquo;kulturellen Wendepunkt&rdquo; markiere. Der Konzern wolle deswegen neu über Online-Inhalte und deren Regulierung nachdenken. &ldquo;Wir werden die Faktenprüfer abschaffen und durch Nutzer-Kommentare ersetzen, ähnlich wie bei X, beginnend in den USA&rdquo;, sagte der Konzernchef.</p>
+</blockquote>
+<p>Ich vermute, dass Folgendes passieren wird: Meta wird gegen EU-Recht verstoßen und die EU wird dies zunächst tolerieren. Danach könnte es spannend werden: Entweder verhängt die EU ein Bußgeld, was zu politischen Diskussionen zwischen den USA und Europa führen dürfte oder Trump könnte bereits vorab Druck auf die EU ausüben, um weniger Regulierung zu fordern.
+Insgesamt könnte dies die seit Jahrzehnten aufgebauten transatlantischen Beziehungen erheblich belasten – genau das, was Putin erreichen wollte: einen gespaltenen und damit geschwächten Westen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Nicht ausreichend geschützt&#34;</title>
+      <link>https://maik.io/notes/2024-11-18-nicht-ausreichend-geschuetzt/</link>
+      <pubDate>Mon, 18 Nov 2024 20:16:29 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-11-18-nicht-ausreichend-geschuetzt/</guid>
+      <description>&lt;p&gt;Egzona Hysenischreibt in »&lt;a href=&#34;https://www.tagesschau.de/wirtschaft/digitales/bundesgerichtshof-facebook-daten-urteil-100.html&#34; title=&#34;Urteil zu Datenleck: BGH stärkt Rechte von Internet-Nutzern&#34; target=&#34;_blank&#34; &gt;Urteil zu Datenleck: BGH stärkt Rechte von Internet-Nutzern&lt;/a&gt;« für tagesschau.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Der Bundesgerichtshof (BGH) hat heute in einem Grundsatzurteil die Rechte von Nutzern nach Datenpannen bei großen Internet-Plattformen gestärkt. Im konkreten Fall hatte ein vom Datenleck betroffener Facebook-Nutzer geklagt. Er verlangte unter anderem Schadensersatz von Meta, der Betreiberin von Facebook, weil Meta seine Daten nicht ausreichend geschützt habe.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Egzona Hysenischreibt in »<a href="https://www.tagesschau.de/wirtschaft/digitales/bundesgerichtshof-facebook-daten-urteil-100.html" title="Urteil zu Datenleck: BGH stärkt Rechte von Internet-Nutzern" target="_blank" >Urteil zu Datenleck: BGH stärkt Rechte von Internet-Nutzern</a>« für tagesschau.de</p>
+<blockquote>
+<p>Der Bundesgerichtshof (BGH) hat heute in einem Grundsatzurteil die Rechte von Nutzern nach Datenpannen bei großen Internet-Plattformen gestärkt. Im konkreten Fall hatte ein vom Datenleck betroffener Facebook-Nutzer geklagt. Er verlangte unter anderem Schadensersatz von Meta, der Betreiberin von Facebook, weil Meta seine Daten nicht ausreichend geschützt habe.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Versehentlich Millionen Passwörter</title>
+      <link>https://maik.io/notes/2024-09-29-versehentlich-millionen-passwoerter/</link>
+      <pubDate>Sun, 29 Sep 2024 19:14:54 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-09-29-versehentlich-millionen-passwoerter/</guid>
+      <description>&lt;p&gt;Falk Steiner schreibt in »&lt;a href=&#34;https://www.heise.de/news/Passwoerter-im-Klartext-Meta-muss-91-Millionen-Euro-zahlen-9955698.html?seite=all&#34; title=&#34;Wegen Passwörtern im Klartext: Meta muss 91 Millionen Euro zahlen​&#34; target=&#34;_blank&#34; &gt;Meta muss 91 Millionen Euro zahlen​&lt;/a&gt;« für heise.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Im Jahr 2019 zeigte die Firma selbst an, dass sie versehentlich Millionen Passwörter für Facebook- und Instagram-Nutzer im Klartext gespeichert hatte.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Falk Steiner schreibt in »<a href="https://www.heise.de/news/Passwoerter-im-Klartext-Meta-muss-91-Millionen-Euro-zahlen-9955698.html?seite=all" title="Wegen Passwörtern im Klartext: Meta muss 91 Millionen Euro zahlen​" target="_blank" >Meta muss 91 Millionen Euro zahlen​</a>« für heise.de</p>
+<blockquote>
+<p>Im Jahr 2019 zeigte die Firma selbst an, dass sie versehentlich Millionen Passwörter für Facebook- und Instagram-Nutzer im Klartext gespeichert hatte.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Interessante Dynamik</title>
+      <link>https://maik.io/notes/2024-09-25-interessante-dynamik/</link>
+      <pubDate>Wed, 25 Sep 2024 20:27:03 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-09-25-interessante-dynamik/</guid>
+      <description>&lt;p&gt;Malte Kirchner schreibt in »&lt;a href=&#34;https://www.heise.de/news/Streit-ueber-Kosten-Meta-kappt-Leitungen-zur-Telekom-9953162.html?seite=all&#34; title=&#34;Streit über Kosten: Meta kappt Leitungen zur Telekom&#34; target=&#34;_blank&#34; &gt;Streit über Kosten: Meta kappt Leitungen zur Telekom&lt;/a&gt;« für heise.de&lt;/p&gt;
+&lt;p&gt;Der Artikel beleuchtet die interessante Dynamik zwischen Meta und der Telekom. Meta fordert weltweit kostenlose Leistungen von Internetanbietern, und viele ISPs geben aufgrund Metas Marktmacht nach. Jedoch gilt die Telekom nicht gerade als positives Beispiel in Sachen Peering und könnte ihre Preise möglicherweise senken.&lt;/p&gt;
+&lt;p&gt;Es bleibt spannend, wer in diesem Konflikt die Oberhand behält. Wird Meta mehr Einfluss haben, da die Telekom mit vermehrten Störungsmeldungen konfrontiert wird? Oder wird die Telekom gewinnen, weil Meta einen Imageverlust befürchten muss? Der Kundenservice von Meta ist ohnehin nicht besonders gut, und viel gutes Image haben sie nicht zu verlieren.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Malte Kirchner schreibt in »<a href="https://www.heise.de/news/Streit-ueber-Kosten-Meta-kappt-Leitungen-zur-Telekom-9953162.html?seite=all" title="Streit über Kosten: Meta kappt Leitungen zur Telekom" target="_blank" >Streit über Kosten: Meta kappt Leitungen zur Telekom</a>« für heise.de</p>
+<p>Der Artikel beleuchtet die interessante Dynamik zwischen Meta und der Telekom. Meta fordert weltweit kostenlose Leistungen von Internetanbietern, und viele ISPs geben aufgrund Metas Marktmacht nach. Jedoch gilt die Telekom nicht gerade als positives Beispiel in Sachen Peering und könnte ihre Preise möglicherweise senken.</p>
+<p>Es bleibt spannend, wer in diesem Konflikt die Oberhand behält. Wird Meta mehr Einfluss haben, da die Telekom mit vermehrten Störungsmeldungen konfrontiert wird? Oder wird die Telekom gewinnen, weil Meta einen Imageverlust befürchten muss? Der Kundenservice von Meta ist ohnehin nicht besonders gut, und viel gutes Image haben sie nicht zu verlieren.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>No different</title>
+      <link>https://maik.io/notes/2024-09-04-no-different/</link>
+      <pubDate>Wed, 04 Sep 2024 21:24:41 -0400</pubDate>
+      <guid>https://maik.io/notes/2024-09-04-no-different/</guid>
+      <description>&lt;p&gt;Seit einigen Wochen folge ich dem öffentlichen Diskurs, ob KI-Modelle Open Source sein können und welches Ziel Meta verfolgt, wenn es sein Modell unter eine vermeintlich freie Lizenz stellt.&lt;/p&gt;
+&lt;p&gt;In seinem Artikel für disconnect.blog, getitelt »&lt;a href=&#34;https://disconnect.blog/zuckerberg-wants-to-control-the-next-platform-no-matter-what-it-is/&#34; title=&#34;Zuckerberg wants to control the next platform—no matter what it is&#34; target=&#34;_blank&#34; &gt;Zuckerberg wants to control the next platform—no matter what it is&lt;/a&gt;«, schafft Paris Marx Klarheit zu diesen Fragen.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;But once again, the embrace of open source wasn’t a selfless act. Meta’s Llama models still have strict licensing agreements that have caused some experts to question how much they even count as open source. The company also makes money off Llama integrations with major cloud providers and commercial licensing arrangements. The tech industry has a long history of taking advantage of open source efforts and refocusing them toward their ends. Zuckerberg’s strategy is no different.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Seit einigen Wochen folge ich dem öffentlichen Diskurs, ob KI-Modelle Open Source sein können und welches Ziel Meta verfolgt, wenn es sein Modell unter eine vermeintlich freie Lizenz stellt.</p>
+<p>In seinem Artikel für disconnect.blog, getitelt »<a href="https://disconnect.blog/zuckerberg-wants-to-control-the-next-platform-no-matter-what-it-is/" title="Zuckerberg wants to control the next platform—no matter what it is" target="_blank" >Zuckerberg wants to control the next platform—no matter what it is</a>«, schafft Paris Marx Klarheit zu diesen Fragen.</p>
+<blockquote>
+<p>But once again, the embrace of open source wasn’t a selfless act. Meta’s Llama models still have strict licensing agreements that have caused some experts to question how much they even count as open source. The company also makes money off Llama integrations with major cloud providers and commercial licensing arrangements. The tech industry has a long history of taking advantage of open source efforts and refocusing them toward their ends. Zuckerberg’s strategy is no different.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Erscheint jedoch widersprüchlich</title>
+      <link>https://maik.io/notes/2024-07-01-erscheint-jedoch-widerspruechlich/</link>
+      <pubDate>Mon, 01 Jul 2024 23:39:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-07-01-erscheint-jedoch-widerspruechlich/</guid>
+      <description>&lt;p&gt;Ich unterstütze grundsätzlich das Vorgehen gegen illegale Praktiken von Meta. Es erscheint jedoch widersprüchlich, dass das &amp;ldquo;pay or consent&amp;rdquo;-Prinzip &lt;a href=&#34;https://ec.europa.eu/commission/presscorner/detail/en/ip_24_3582&#34; title=&#34;Digital Markets Act&#34; target=&#34;_blank&#34; &gt;bei Meta verboten ist&lt;/a&gt;, während europäische Nachrichtenseiten dieselbe Praxis ohne Bedenken anwenden dürfen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Ich unterstütze grundsätzlich das Vorgehen gegen illegale Praktiken von Meta. Es erscheint jedoch widersprüchlich, dass das &ldquo;pay or consent&rdquo;-Prinzip <a href="https://ec.europa.eu/commission/presscorner/detail/en/ip_24_3582" title="Digital Markets Act" target="_blank" >bei Meta verboten ist</a>, während europäische Nachrichtenseiten dieselbe Praxis ohne Bedenken anwenden dürfen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>to be open</title>
+      <link>https://maik.io/notes/2024-03-26-to-be-open/</link>
+      <pubDate>Tue, 26 Mar 2024 21:58:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-03-26-to-be-open/</guid>
+      <description>&lt;p&gt;Meta hat sich mit Threads für das Fediverse &lt;a href=&#34;https://engineering.fb.com/2024/03/21/networking-traffic/threads-has-entered-the-fediverse/&#34; title=&#34;Threads has entered the fediverse&#34; target=&#34;_blank&#34; &gt;geöffnet&lt;/a&gt;, und seit der Ankündigung streiten sich die Geister darüber, ob Betreiber von Instanzen die Instanzen von Meta blockieren sollten. Obwohl ich dazu keine sinnvollen Gedanken beitragen kann, finde ich, dass Adam Newsbold zwei überzeugende Punkte für das Nicht-Blockieren der Instanzen gemacht hat.&lt;/p&gt;
+&lt;p&gt;Adam Newbold schreibt in »&lt;a href=&#34;https://notes.neatnik.net/&#34; title=&#34;Neatnik Notes · A Fediverse, if you can keep it&#34; target=&#34;_blank&#34; &gt;A Fediverse, if you can keep it&lt;/a&gt;« für notes.neatnik.net&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Meta hat sich mit Threads für das Fediverse <a href="https://engineering.fb.com/2024/03/21/networking-traffic/threads-has-entered-the-fediverse/" title="Threads has entered the fediverse" target="_blank" >geöffnet</a>, und seit der Ankündigung streiten sich die Geister darüber, ob Betreiber von Instanzen die Instanzen von Meta blockieren sollten. Obwohl ich dazu keine sinnvollen Gedanken beitragen kann, finde ich, dass Adam Newsbold zwei überzeugende Punkte für das Nicht-Blockieren der Instanzen gemacht hat.</p>
+<p>Adam Newbold schreibt in »<a href="https://notes.neatnik.net/" title="Neatnik Notes · A Fediverse, if you can keep it" target="_blank" >A Fediverse, if you can keep it</a>« für notes.neatnik.net</p>
+<blockquote>
+<p>The Fediverse wants to be open.
+The Fediverse is inhabited by people, not companies.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Metaminer</title>
+      <link>https://maik.io/notes/2017-11-21-metaminer/</link>
+      <pubDate>Tue, 21 Nov 2017 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2017-11-21-metaminer/</guid>
+      <description>&lt;h4 id=&#34;metaminer-soll-datensammelnde-apps-aufdecken-&#34;&gt;&lt;a href=&#34;https://www.golem.de/news/fraunhofer-fokus-metaminer-soll-datensammelnde-apps-aufdecken-1711-131291.html&#34; target=&#34;_blank&#34; &gt;Metaminer soll datensammelnde Apps aufdecken →&lt;/a&gt;&lt;/h4&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Die von Fraunhofer bald angebotene App soll ohne Rooten des Geräts auskommen und Tracking durch Apps effektiv verhindern. Dabei werden die Daten nach Angaben des Herstellers nur auf dem Gerät analysiert. Auch verschlüsselte Datenströme sollen nicht geöffnet werden, sondern lediglich anhand der Metadaten untersucht werden – also etwa, ob eine App mit einer bekannten Command-and-Control-Domain einer Malware kommuniziert.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Nach aktuellem Stand wird Metaminer wohl nur unter Android laufen oder sich unter iOS an Sicherheitslücken bedienen müssen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<h4 id="metaminer-soll-datensammelnde-apps-aufdecken-"><a href="https://www.golem.de/news/fraunhofer-fokus-metaminer-soll-datensammelnde-apps-aufdecken-1711-131291.html" target="_blank" >Metaminer soll datensammelnde Apps aufdecken →</a></h4>
+<blockquote>
+<p>Die von Fraunhofer bald angebotene App soll ohne Rooten des Geräts auskommen und Tracking durch Apps effektiv verhindern. Dabei werden die Daten nach Angaben des Herstellers nur auf dem Gerät analysiert. Auch verschlüsselte Datenströme sollen nicht geöffnet werden, sondern lediglich anhand der Metadaten untersucht werden – also etwa, ob eine App mit einer bekannten Command-and-Control-Domain einer Malware kommuniziert.</p>
+</blockquote>
+<p>Nach aktuellem Stand wird Metaminer wohl nur unter Android laufen oder sich unter iOS an Sicherheitslücken bedienen müssen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

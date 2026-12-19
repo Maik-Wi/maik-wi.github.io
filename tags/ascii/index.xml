@@ -1,0 +1,425 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>ascii on maik.io</title>
+    <link>https://maik.io/tags/ascii/</link>
+    <description>Recent content in ascii on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Mon, 16 Mar 2026 09:25:57 +0000</lastBuildDate>
+    <atom:link href="https://maik.io/tags/ascii/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Panda Day</title>
+      <link>https://maik.io/notes/2026-03-16-panda-day/</link>
+      <pubDate>Mon, 16 Mar 2026 09:25:57 +0000</pubDate>
+      <guid>https://maik.io/notes/2026-03-16-panda-day/</guid>
+      <description>&lt;p&gt;Der eine oder andere hat vermutlich bemerkt, dass ich Hugo als CMS nutze. Hugo bringt im Kern bereits &lt;a href=&#34;https://github.com/bep/goat&#34; target=&#34;_blank&#34; &gt;GoAT&lt;/a&gt; mit, ein ASCII-Tool für Diagramme. Damit lassen sich nicht nur klassische Schaubilder erstellen, sondern auch Pixel- oder Dotgrafiken. Damit habe ich ein wenig experimentiert.&lt;/p&gt;
+&lt;p&gt;Happy &lt;a href=&#34;https://www.kuriose-feiertage.de/tag-des-pandas/&#34; target=&#34;_blank&#34; &gt;Panda Day&lt;/a&gt;!&lt;/p&gt;
+
+
+
+&lt;div class=&#34;goat svg-container &#34;&gt;
+  
+    &lt;svg
+      xmlns=&#34;http://www.w3.org/2000/svg&#34;
+      font-family=&#34;ui-monospace, SFMono-Regular, &#39;SF Mono&#39;,Menlo, Monaco, Consolas, monospace;&#34;
+      
+        viewBox=&#34;0 0 368 409&#34;
+      &gt;
+      &lt;g transform=&#39;translate(8,16)&#39;&gt;
+&lt;circle cx=&#39;48&#39; cy=&#39;112&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;48&#39; cy=&#39;128&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;48&#39; cy=&#39;144&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;48&#39; cy=&#39;160&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;48&#39; cy=&#39;176&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;48&#39; cy=&#39;192&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;48&#39; cy=&#39;320&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;48&#39; cy=&#39;336&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;64&#39; cy=&#39;48&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;64&#39; cy=&#39;64&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;64&#39; cy=&#39;80&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;64&#39; cy=&#39;96&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;64&#39; cy=&#39;208&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;64&#39; cy=&#39;272&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;64&#39; cy=&#39;288&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;64&#39; cy=&#39;304&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;64&#39; cy=&#39;320&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;64&#39; cy=&#39;336&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;64&#39; cy=&#39;352&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;80&#39; cy=&#39;32&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;80&#39; cy=&#39;48&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;80&#39; cy=&#39;64&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;80&#39; cy=&#39;144&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;80&#39; cy=&#39;160&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;80&#39; cy=&#39;176&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;80&#39; cy=&#39;208&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;80&#39; cy=&#39;224&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;80&#39; cy=&#39;240&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;80&#39; cy=&#39;256&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;80&#39; cy=&#39;272&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;80&#39; cy=&#39;288&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;80&#39; cy=&#39;304&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;80&#39; cy=&#39;320&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;80&#39; cy=&#39;336&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;80&#39; cy=&#39;352&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;96&#39; cy=&#39;32&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;96&#39; cy=&#39;48&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;96&#39; cy=&#39;128&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;96&#39; cy=&#39;144&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;96&#39; cy=&#39;160&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;96&#39; cy=&#39;224&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;96&#39; cy=&#39;240&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;96&#39; cy=&#39;256&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;96&#39; cy=&#39;272&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;96&#39; cy=&#39;288&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;96&#39; cy=&#39;304&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;96&#39; cy=&#39;320&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;96&#39; cy=&#39;336&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;96&#39; cy=&#39;352&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;112&#39; cy=&#39;48&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;112&#39; cy=&#39;128&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;112&#39; cy=&#39;224&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;112&#39; cy=&#39;240&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;112&#39; cy=&#39;256&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;112&#39; cy=&#39;272&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;112&#39; cy=&#39;320&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;112&#39; cy=&#39;336&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;112&#39; cy=&#39;352&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;128&#39; cy=&#39;32&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;128&#39; cy=&#39;176&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;128&#39; cy=&#39;224&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;128&#39; cy=&#39;240&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;128&#39; cy=&#39;304&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;128&#39; cy=&#39;320&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;128&#39; cy=&#39;336&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;128&#39; cy=&#39;352&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;144&#39; cy=&#39;32&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;144&#39; cy=&#39;176&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;144&#39; cy=&#39;224&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;144&#39; cy=&#39;240&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;144&#39; cy=&#39;304&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;144&#39; cy=&#39;320&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;144&#39; cy=&#39;336&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;144&#39; cy=&#39;352&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;160&#39; cy=&#39;32&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;160&#39; cy=&#39;224&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;160&#39; cy=&#39;240&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;160&#39; cy=&#39;304&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;160&#39; cy=&#39;320&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;160&#39; cy=&#39;336&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;160&#39; cy=&#39;352&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;176&#39; cy=&#39;32&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;176&#39; cy=&#39;128&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;176&#39; cy=&#39;144&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;176&#39; cy=&#39;160&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;176&#39; cy=&#39;224&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;176&#39; cy=&#39;240&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;176&#39; cy=&#39;304&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;176&#39; cy=&#39;320&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;176&#39; cy=&#39;336&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;176&#39; cy=&#39;352&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;192&#39; cy=&#39;32&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;192&#39; cy=&#39;128&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;192&#39; cy=&#39;144&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;192&#39; cy=&#39;160&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;192&#39; cy=&#39;176&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;192&#39; cy=&#39;208&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;192&#39; cy=&#39;224&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;192&#39; cy=&#39;240&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;192&#39; cy=&#39;304&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;192&#39; cy=&#39;320&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;192&#39; cy=&#39;336&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;192&#39; cy=&#39;352&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;208&#39; cy=&#39;32&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;208&#39; cy=&#39;128&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;208&#39; cy=&#39;144&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;208&#39; cy=&#39;160&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;208&#39; cy=&#39;176&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;208&#39; cy=&#39;208&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;208&#39; cy=&#39;224&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;208&#39; cy=&#39;352&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;224&#39; cy=&#39;48&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;224&#39; cy=&#39;208&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;224&#39; cy=&#39;224&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;224&#39; cy=&#39;352&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;240&#39; cy=&#39;48&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;240&#39; cy=&#39;64&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;240&#39; cy=&#39;192&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;240&#39; cy=&#39;208&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;240&#39; cy=&#39;224&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;240&#39; cy=&#39;352&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;256&#39; cy=&#39;32&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;256&#39; cy=&#39;48&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;256&#39; cy=&#39;64&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;256&#39; cy=&#39;80&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;256&#39; cy=&#39;192&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;256&#39; cy=&#39;208&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;256&#39; cy=&#39;336&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;256&#39; cy=&#39;352&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;272&#39; cy=&#39;32&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;272&#39; cy=&#39;48&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;272&#39; cy=&#39;64&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;272&#39; cy=&#39;96&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;272&#39; cy=&#39;112&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;272&#39; cy=&#39;128&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;272&#39; cy=&#39;144&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;272&#39; cy=&#39;160&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;272&#39; cy=&#39;176&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;272&#39; cy=&#39;192&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;272&#39; cy=&#39;208&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;272&#39; cy=&#39;320&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;272&#39; cy=&#39;336&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;288&#39; cy=&#39;48&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;288&#39; cy=&#39;208&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;288&#39; cy=&#39;240&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;288&#39; cy=&#39;256&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;288&#39; cy=&#39;272&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;288&#39; cy=&#39;288&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;288&#39; cy=&#39;304&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;304&#39; cy=&#39;208&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;304&#39; cy=&#39;224&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;circle cx=&#39;320&#39; cy=&#39;208&#39; r=&#39;6&#39; stroke=&#39;currentColor&#39; fill=&#39;currentColor&#39;&gt;&lt;/circle&gt;
+&lt;/g&gt;
+
+      
+
+      &lt;style&gt;
+        svg circle[fill=&#34;#fff&#34;] {
+          fill: none;
+          stroke: var(--primary);
+        }
+        svg circle[fill=&#34;currentColor&#34;] {
+          fill: var(--primary);
+          stroke: var(--primary);
+        }
+      &lt;/style&gt;
+    &lt;/svg&gt;
+  
+&lt;/div&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Der eine oder andere hat vermutlich bemerkt, dass ich Hugo als CMS nutze. Hugo bringt im Kern bereits <a href="https://github.com/bep/goat" target="_blank" >GoAT</a> mit, ein ASCII-Tool für Diagramme. Damit lassen sich nicht nur klassische Schaubilder erstellen, sondern auch Pixel- oder Dotgrafiken. Damit habe ich ein wenig experimentiert.</p>
+<p>Happy <a href="https://www.kuriose-feiertage.de/tag-des-pandas/" target="_blank" >Panda Day</a>!</p>
+
+
+
+<div class="goat svg-container ">
+  
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      font-family="ui-monospace, SFMono-Regular, 'SF Mono',Menlo, Monaco, Consolas, monospace;"
+      
+        viewBox="0 0 368 409"
+      >
+      <g transform='translate(8,16)'>
+<circle cx='48' cy='112' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='48' cy='128' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='48' cy='144' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='48' cy='160' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='48' cy='176' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='48' cy='192' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='48' cy='320' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='48' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='64' cy='48' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='64' cy='64' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='64' cy='80' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='64' cy='96' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='64' cy='208' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='64' cy='272' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='64' cy='288' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='64' cy='304' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='64' cy='320' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='64' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='64' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='80' cy='32' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='80' cy='48' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='80' cy='64' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='80' cy='144' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='80' cy='160' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='80' cy='176' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='80' cy='208' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='80' cy='224' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='80' cy='240' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='80' cy='256' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='80' cy='272' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='80' cy='288' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='80' cy='304' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='80' cy='320' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='80' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='80' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='96' cy='32' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='96' cy='48' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='96' cy='128' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='96' cy='144' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='96' cy='160' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='96' cy='224' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='96' cy='240' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='96' cy='256' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='96' cy='272' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='96' cy='288' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='96' cy='304' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='96' cy='320' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='96' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='96' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='112' cy='48' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='112' cy='128' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='112' cy='224' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='112' cy='240' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='112' cy='256' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='112' cy='272' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='112' cy='320' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='112' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='112' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='128' cy='32' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='128' cy='176' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='128' cy='224' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='128' cy='240' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='128' cy='304' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='128' cy='320' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='128' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='128' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='144' cy='32' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='144' cy='176' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='144' cy='224' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='144' cy='240' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='144' cy='304' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='144' cy='320' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='144' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='144' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='160' cy='32' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='160' cy='224' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='160' cy='240' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='160' cy='304' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='160' cy='320' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='160' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='160' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='176' cy='32' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='176' cy='128' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='176' cy='144' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='176' cy='160' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='176' cy='224' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='176' cy='240' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='176' cy='304' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='176' cy='320' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='176' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='176' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='192' cy='32' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='192' cy='128' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='192' cy='144' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='192' cy='160' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='192' cy='176' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='192' cy='208' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='192' cy='224' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='192' cy='240' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='192' cy='304' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='192' cy='320' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='192' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='192' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='208' cy='32' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='208' cy='128' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='208' cy='144' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='208' cy='160' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='208' cy='176' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='208' cy='208' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='208' cy='224' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='208' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='224' cy='48' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='224' cy='208' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='224' cy='224' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='224' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='240' cy='48' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='240' cy='64' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='240' cy='192' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='240' cy='208' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='240' cy='224' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='240' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='256' cy='32' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='256' cy='48' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='256' cy='64' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='256' cy='80' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='256' cy='192' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='256' cy='208' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='256' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='256' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='272' cy='32' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='272' cy='48' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='272' cy='64' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='272' cy='96' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='272' cy='112' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='272' cy='128' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='272' cy='144' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='272' cy='160' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='272' cy='176' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='272' cy='192' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='272' cy='208' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='272' cy='320' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='272' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='288' cy='48' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='288' cy='208' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='288' cy='240' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='288' cy='256' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='288' cy='272' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='288' cy='288' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='288' cy='304' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='304' cy='208' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='304' cy='224' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='320' cy='208' r='6' stroke='currentColor' fill='currentColor'></circle>
+</g>
+
+      
+
+      <style>
+        svg circle[fill="#fff"] {
+          fill: none;
+          stroke: var(--primary);
+        }
+        svg circle[fill="currentColor"] {
+          fill: var(--primary);
+          stroke: var(--primary);
+        }
+      </style>
+    </svg>
+  
+</div>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>MapSCII</title>
+      <link>https://maik.io/notes/2019-07-06-mapscii/</link>
+      <pubDate>Sat, 06 Jul 2019 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2019-07-06-mapscii/</guid>
+      <description>&lt;p&gt;Google Maps für das Terminal ist mittels &lt;a href=&#34;https://github.com/rastapasta/mapscii&#34; target=&#34;_blank&#34; &gt;MapSCII&lt;/a&gt; möglich. MapSCII ist eine in Node.js geschriebene Oberfläche für &lt;a href=&#34;https://www.openstreetmap.org/&#34; target=&#34;_blank&#34; &gt;OpenStreetMap&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Nettes Projekt, mit dem man etwas rumspielen kann, sinnvoll nutzen kann man das aber wohl kaum.&lt;/p&gt;
+&lt;p&gt;Thank you &lt;a href=&#34;https://twitter.com/climagic/status/1147882211372175360&#34; target=&#34;_blank&#34; &gt;@climagic&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Google Maps für das Terminal ist mittels <a href="https://github.com/rastapasta/mapscii" target="_blank" >MapSCII</a> möglich. MapSCII ist eine in Node.js geschriebene Oberfläche für <a href="https://www.openstreetmap.org/" target="_blank" >OpenStreetMap</a>.</p>
+<p>Nettes Projekt, mit dem man etwas rumspielen kann, sinnvoll nutzen kann man das aber wohl kaum.</p>
+<p>Thank you <a href="https://twitter.com/climagic/status/1147882211372175360" target="_blank" >@climagic</a></p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Link: Visualisierungen in ASCII mit Asciiflow erstellen</title>
+      <link>https://maik.io/notes/2012-10-25-link-visualisierungen-in-ascii-mit-asciiflow-erstellen/</link>
+      <pubDate>Thu, 25 Oct 2012 16:45:23 +0000</pubDate>
+      <guid>https://maik.io/notes/2012-10-25-link-visualisierungen-in-ascii-mit-asciiflow-erstellen/</guid>
+      <description>&lt;h3 id=&#34;asciiflow-8211-ascii-flow-diagram-tool-&#34;&gt;&lt;a href=&#34;http://www.asciiflow.com&#34; target=&#34;_blank&#34; &gt;Asciiflow – ASCII Flow Diagram Tool →&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Aus meiner Sicht ist das Tool nicht nur eine Spielerei, sondern kann eine sehr gute Alternative zu Grafiken in Bild-Datein sein.&lt;/p&gt;
+&lt;p&gt;ASCII besteht nur aus Zeichen und ist damit wahrscheinlich deutlich kleiner als eine &lt;em&gt;.jpg&lt;/em&gt; oder ein &lt;em&gt;.png&lt;/em&gt; .&lt;/p&gt;
+&lt;p&gt;Wenn es jedoch etwas aufwendiger sein soll, empfehle ich immer noch die Bilddatei.&lt;/p&gt;
+&lt;p&gt;{Thank you &lt;a href=&#34;http://www.perun.net/2012/10/17/diagramme-und-skizzen-mit-textzeichen-ascii-erstellen/&#34; title=&#34;Diagramme und Skizzen mit Textzeichen (ascii) erstellen&#34; target=&#34;_blank&#34; &gt;Vladimir&lt;/a&gt;}&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<h3 id="asciiflow-8211-ascii-flow-diagram-tool-"><a href="http://www.asciiflow.com" target="_blank" >Asciiflow – ASCII Flow Diagram Tool →</a></h3>
+<p>Aus meiner Sicht ist das Tool nicht nur eine Spielerei, sondern kann eine sehr gute Alternative zu Grafiken in Bild-Datein sein.</p>
+<p>ASCII besteht nur aus Zeichen und ist damit wahrscheinlich deutlich kleiner als eine <em>.jpg</em> oder ein <em>.png</em> .</p>
+<p>Wenn es jedoch etwas aufwendiger sein soll, empfehle ich immer noch die Bilddatei.</p>
+<p>{Thank you <a href="http://www.perun.net/2012/10/17/diagramme-und-skizzen-mit-textzeichen-ascii-erstellen/" title="Diagramme und Skizzen mit Textzeichen (ascii) erstellen" target="_blank" >Vladimir</a>}</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

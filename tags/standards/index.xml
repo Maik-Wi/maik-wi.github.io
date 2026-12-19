@@ -1,0 +1,1574 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>standards on maik.io</title>
+    <link>https://maik.io/tags/standards/</link>
+    <description>Recent content in standards on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Thu, 19 Mar 2026 07:05:09 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/standards/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Als verpflichtend beschlossen</title>
+      <link>https://maik.io/notes/2026-03-19-als-verpflichtend-beschlossen/</link>
+      <pubDate>Thu, 19 Mar 2026 07:05:09 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-03-19-als-verpflichtend-beschlossen/</guid>
+      <description>&lt;p&gt;Zwei Punkte sind an dem folgenden Artikel bemerkenswert.&lt;/p&gt;
+&lt;p&gt;Benjamin Hilbricht und Elena Metz schreiben in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/it-planungsrat-beschliesst-verpflichtende-standards&#34; title=&#34;Deutschland-Stack: IT-Planungsrat beschließt verpflichtende Standards - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;Deutschland-Stack: IT-Planungsrat beschließt verpflichtende Standards&lt;/a&gt;« für tagesspiegel.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Der IT-Planungsrat hat auf seiner Frühjahrssitzung einstimmig die Standards des Deutschland-Stacks als verpflichtend beschlossen.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Bemerkenswert ist vor allem, dass die Standards tatsächlich verpflichtend für neue und bestehende Verfahren beschlossen wurden. Das war so nicht unbedingt zu erwarten.&lt;/p&gt;
+&lt;p&gt;Auffällig ist auch der letzte Absatz des Artikels:&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Zwei Punkte sind an dem folgenden Artikel bemerkenswert.</p>
+<p>Benjamin Hilbricht und Elena Metz schreiben in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/it-planungsrat-beschliesst-verpflichtende-standards" title="Deutschland-Stack: IT-Planungsrat beschließt verpflichtende Standards - Tagesspiegel Background" target="_blank" >Deutschland-Stack: IT-Planungsrat beschließt verpflichtende Standards</a>« für tagesspiegel.de:</p>
+<blockquote>
+<p>Der IT-Planungsrat hat auf seiner Frühjahrssitzung einstimmig die Standards des Deutschland-Stacks als verpflichtend beschlossen.</p>
+</blockquote>
+<p>Bemerkenswert ist vor allem, dass die Standards tatsächlich verpflichtend für neue und bestehende Verfahren beschlossen wurden. Das war so nicht unbedingt zu erwarten.</p>
+<p>Auffällig ist auch der letzte Absatz des Artikels:</p>
+<blockquote>
+<p>„Der Deutschland-Stack wird mehr und mehr eine gemeinsame Sache“, sagte Anke Pörksen (SPD), Digitalstaatssekretärin in Niedersachsen. Wichtig für den Erfolg des Deutschland-Stack sei, dass „wir ganz eng miteinander arbeiten und die Kommunen mitkommen und anschlussfähig sind“, betonte sie. Kooperation müsse viel konsequenter zu Ende gedacht werden. „Wir müssen aufhören, parallel zu arbeiten und parallel zu entwickeln“, sagte Pörksen. Dazu gelte es auch, die Konkurrenz der IT-Dienstleister aufzubrechen, wie es derzeit mit einer zentralen Beschaffung von Schnittstellen für Kommunen über die Govdigital geplant ist. Dieses Thema wolle sie weiterverfolgen, wenn Niedersachsen im kommenden Jahr Vorsitzland im IT-Planungsrat ist. Der Fachkongress 2027 findet in Marburg in Hessen statt.</p>
+</blockquote>
+<p>In der Praxis entsteht Konkurrenz nach dieser Wahrnehmung weniger zwischen IT-Dienstleistern selbst. Sie handeln im Auftrag politischer Entscheidungsträger. Dort treffen unterschiedliche Vorstellungen und Prioritäten aufeinander. Die Bereitschaft, bestehende Lösungen anderer mitzunutzen und sich bei Funktionen einzuordnen, ist nach bisherigen Erfahrungen gering.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Digitale Souveränität jenseits der Mythen</title>
+      <link>https://maik.io/notes/2026-02-10-digitale-souveraenitaet-jenseits-der-mythen/</link>
+      <pubDate>Tue, 10 Feb 2026 20:00:00 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-02-10-digitale-souveraenitaet-jenseits-der-mythen/</guid>
+      <description>In diesem Beitrag räume ich mit einigen Mythen auf, die mir seit Monaten immer wieder begegnen und die aus meiner Sicht grundlegend falsch sind.</description>
+      <content:encoded>
+      <![CDATA[
+
+
+<div class="goat svg-container ">
+  
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      font-family="ui-monospace, SFMono-Regular, 'SF Mono',Menlo, Monaco, Consolas, monospace;"
+      
+        viewBox="0 0 1104 793"
+      >
+      <g transform='translate(8,16)'>
+<circle cx='272' cy='320' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='272' cy='384' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='272' cy='400' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='272' cy='416' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='272' cy='480' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='272' cy='496' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='288' cy='320' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='288' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='288' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='288' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='288' cy='384' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='288' cy='400' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='288' cy='416' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='288' cy='432' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='288' cy='448' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='288' cy='464' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='288' cy='480' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='288' cy='496' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='288' cy='512' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='288' cy='528' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='288' cy='544' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='304' cy='240' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='304' cy='256' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='304' cy='288' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='304' cy='304' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='304' cy='320' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='304' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='304' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='304' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='304' cy='384' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='304' cy='400' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='304' cy='416' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='304' cy='432' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='304' cy='448' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='304' cy='464' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='304' cy='480' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='304' cy='496' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='304' cy='512' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='304' cy='528' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='304' cy='544' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='304' cy='560' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='320' cy='160' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='320' cy='176' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='320' cy='224' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='320' cy='240' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='320' cy='256' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='320' cy='272' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='320' cy='288' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='320' cy='304' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='320' cy='320' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='320' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='320' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='320' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='320' cy='384' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='320' cy='400' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='320' cy='416' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='320' cy='432' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='320' cy='448' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='320' cy='464' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='320' cy='480' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='320' cy='496' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='320' cy='512' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='320' cy='528' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='320' cy='544' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='320' cy='560' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='336' cy='144' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='336' cy='160' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='336' cy='176' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='336' cy='192' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='336' cy='208' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='336' cy='224' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='336' cy='240' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='336' cy='256' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='336' cy='272' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='336' cy='288' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='336' cy='304' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='336' cy='320' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='336' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='336' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='336' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='336' cy='384' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='336' cy='400' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='336' cy='416' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='336' cy='432' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='336' cy='448' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='336' cy='464' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='336' cy='480' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='336' cy='496' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='336' cy='512' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='336' cy='528' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='336' cy='544' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='336' cy='560' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='336' cy='576' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='352' cy='144' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='352' cy='160' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='352' cy='176' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='352' cy='192' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='352' cy='208' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='352' cy='224' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='352' cy='240' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='352' cy='256' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='352' cy='272' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='352' cy='288' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='352' cy='304' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='352' cy='320' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='352' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='352' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='352' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='352' cy='384' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='352' cy='400' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='352' cy='416' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='352' cy='432' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='352' cy='448' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='352' cy='464' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='352' cy='480' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='352' cy='496' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='352' cy='512' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='352' cy='528' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='352' cy='544' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='352' cy='560' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='352' cy='576' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='352' cy='704' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='352' cy='720' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='368' cy='144' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='368' cy='160' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='368' cy='176' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='368' cy='192' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='368' cy='208' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='368' cy='224' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='368' cy='240' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='368' cy='256' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='368' cy='272' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='368' cy='288' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='368' cy='304' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='368' cy='320' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='368' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='368' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='368' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='368' cy='384' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='368' cy='400' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='368' cy='416' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='368' cy='432' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='368' cy='448' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='368' cy='464' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='368' cy='480' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='368' cy='496' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='368' cy='512' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='368' cy='528' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='368' cy='544' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='368' cy='560' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='368' cy='576' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='368' cy='656' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='368' cy='672' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='368' cy='688' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='368' cy='704' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='368' cy='720' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='384' cy='160' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='384' cy='176' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='384' cy='192' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='384' cy='208' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='384' cy='224' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='384' cy='240' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='384' cy='256' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='384' cy='272' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='384' cy='288' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='384' cy='304' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='384' cy='320' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='384' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='384' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='384' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='384' cy='384' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='384' cy='400' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='384' cy='416' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='384' cy='432' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='384' cy='448' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='384' cy='464' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='384' cy='480' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='384' cy='496' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='384' cy='512' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='384' cy='528' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='384' cy='544' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='384' cy='560' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='384' cy='576' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='384' cy='592' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='384' cy='624' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='384' cy='640' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='384' cy='656' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='384' cy='672' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='384' cy='688' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='384' cy='704' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='384' cy='720' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='400' cy='16' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='400' cy='32' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='400' cy='48' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='400' cy='160' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='400' cy='176' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='400' cy='192' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='400' cy='208' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='400' cy='224' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='400' cy='240' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='400' cy='256' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='400' cy='272' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='400' cy='288' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='400' cy='304' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='400' cy='320' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='400' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='400' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='400' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='400' cy='384' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='400' cy='400' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='400' cy='416' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='400' cy='432' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='400' cy='448' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='400' cy='464' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='400' cy='480' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='400' cy='496' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='400' cy='512' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='400' cy='528' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='400' cy='544' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='400' cy='560' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='400' cy='576' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='400' cy='592' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='400' cy='608' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='400' cy='624' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='400' cy='640' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='400' cy='656' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='400' cy='672' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='400' cy='688' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='400' cy='704' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='400' cy='720' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='416' cy='32' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='416' cy='48' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='416' cy='64' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='416' cy='80' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='416' cy='128' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='416' cy='144' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='416' cy='160' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='416' cy='176' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='416' cy='192' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='416' cy='208' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='416' cy='224' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='416' cy='240' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='416' cy='256' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='416' cy='272' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='416' cy='288' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='416' cy='304' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='416' cy='320' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='416' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='416' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='416' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='416' cy='384' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='416' cy='400' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='416' cy='416' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='416' cy='432' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='416' cy='448' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='416' cy='464' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='416' cy='480' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='416' cy='496' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='416' cy='512' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='416' cy='528' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='416' cy='544' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='416' cy='560' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='416' cy='576' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='416' cy='592' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='416' cy='608' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='416' cy='624' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='416' cy='640' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='416' cy='656' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='416' cy='672' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='416' cy='688' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='416' cy='704' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='416' cy='720' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='432' cy='32' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='432' cy='48' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='432' cy='64' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='432' cy='80' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='432' cy='96' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='432' cy='112' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='432' cy='128' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='432' cy='144' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='432' cy='160' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='432' cy='176' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='432' cy='192' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='432' cy='208' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='432' cy='224' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='432' cy='240' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='432' cy='256' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='432' cy='272' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='432' cy='288' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='432' cy='304' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='432' cy='320' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='432' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='432' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='432' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='432' cy='384' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='432' cy='400' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='432' cy='416' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='432' cy='432' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='432' cy='448' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='432' cy='464' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='432' cy='480' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='432' cy='496' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='432' cy='512' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='432' cy='528' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='432' cy='544' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='432' cy='560' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='432' cy='576' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='432' cy='592' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='432' cy='608' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='432' cy='624' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='432' cy='640' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='432' cy='656' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='432' cy='672' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='432' cy='688' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='432' cy='704' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='448' cy='32' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='448' cy='48' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='448' cy='64' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='448' cy='80' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='448' cy='96' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='448' cy='112' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='448' cy='128' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='448' cy='144' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='448' cy='160' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='448' cy='176' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='448' cy='192' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='448' cy='208' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='448' cy='224' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='448' cy='240' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='448' cy='256' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='448' cy='272' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='448' cy='288' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='448' cy='304' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='448' cy='320' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='448' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='448' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='448' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='448' cy='384' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='448' cy='400' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='448' cy='416' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='448' cy='432' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='448' cy='448' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='448' cy='464' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='448' cy='480' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='448' cy='496' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='448' cy='512' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='448' cy='528' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='448' cy='544' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='448' cy='560' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='448' cy='576' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='448' cy='592' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='448' cy='608' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='448' cy='624' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='448' cy='640' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='448' cy='656' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='448' cy='672' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='448' cy='688' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='448' cy='704' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='448' cy='720' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='464' cy='32' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='464' cy='48' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='464' cy='64' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='464' cy='80' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='464' cy='96' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='464' cy='112' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='464' cy='128' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='464' cy='144' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='464' cy='160' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='464' cy='176' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='464' cy='192' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='464' cy='208' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='464' cy='224' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='464' cy='240' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='464' cy='256' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='464' cy='272' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='464' cy='288' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='464' cy='304' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='464' cy='320' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='464' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='464' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='464' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='464' cy='384' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='464' cy='400' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='464' cy='416' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='464' cy='432' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='464' cy='448' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='464' cy='464' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='464' cy='480' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='464' cy='496' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='464' cy='512' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='464' cy='528' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='464' cy='544' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='464' cy='560' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='464' cy='576' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='464' cy='592' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='464' cy='608' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='464' cy='624' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='464' cy='640' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='464' cy='656' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='464' cy='672' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='464' cy='688' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='464' cy='704' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='464' cy='720' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='480' cy='48' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='480' cy='64' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='480' cy='80' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='480' cy='96' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='480' cy='112' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='480' cy='128' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='480' cy='144' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='480' cy='160' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='480' cy='176' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='480' cy='192' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='480' cy='208' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='480' cy='224' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='480' cy='240' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='480' cy='256' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='480' cy='272' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='480' cy='288' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='480' cy='304' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='480' cy='320' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='480' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='480' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='480' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='480' cy='384' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='480' cy='400' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='480' cy='416' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='480' cy='432' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='480' cy='448' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='480' cy='464' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='480' cy='480' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='480' cy='496' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='480' cy='512' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='480' cy='528' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='480' cy='544' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='480' cy='560' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='480' cy='576' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='480' cy='592' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='480' cy='608' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='480' cy='624' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='480' cy='640' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='480' cy='656' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='480' cy='672' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='480' cy='688' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='480' cy='704' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='480' cy='720' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='496' cy='64' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='496' cy='80' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='496' cy='96' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='496' cy='112' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='496' cy='128' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='496' cy='144' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='496' cy='160' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='496' cy='176' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='496' cy='192' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='496' cy='208' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='496' cy='224' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='496' cy='240' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='496' cy='256' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='496' cy='272' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='496' cy='288' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='496' cy='304' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='496' cy='320' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='496' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='496' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='496' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='496' cy='384' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='496' cy='400' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='496' cy='416' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='496' cy='432' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='496' cy='448' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='496' cy='464' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='496' cy='480' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='496' cy='496' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='496' cy='512' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='496' cy='528' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='496' cy='544' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='496' cy='560' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='496' cy='576' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='496' cy='592' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='496' cy='608' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='496' cy='624' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='496' cy='640' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='496' cy='656' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='496' cy='672' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='496' cy='688' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='496' cy='704' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='496' cy='720' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='512' cy='80' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='512' cy='96' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='512' cy='112' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='512' cy='128' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='512' cy='144' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='512' cy='160' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='512' cy='176' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='512' cy='192' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='512' cy='208' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='512' cy='224' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='512' cy='240' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='512' cy='256' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='512' cy='272' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='512' cy='288' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='512' cy='304' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='512' cy='320' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='512' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='512' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='512' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='512' cy='384' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='512' cy='400' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='512' cy='416' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='512' cy='432' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='512' cy='448' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='512' cy='464' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='512' cy='480' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='512' cy='496' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='512' cy='512' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='512' cy='528' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='512' cy='544' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='512' cy='560' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='512' cy='576' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='512' cy='592' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='512' cy='608' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='512' cy='624' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='512' cy='640' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='512' cy='656' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='512' cy='672' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='512' cy='688' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='512' cy='704' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='512' cy='720' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='528' cy='80' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='528' cy='96' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='528' cy='112' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='528' cy='128' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='528' cy='144' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='528' cy='160' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='528' cy='176' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='528' cy='192' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='528' cy='208' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='528' cy='224' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='528' cy='240' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='528' cy='256' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='528' cy='272' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='528' cy='288' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='528' cy='304' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='528' cy='320' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='528' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='528' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='528' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='528' cy='384' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='528' cy='400' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='528' cy='416' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='528' cy='432' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='528' cy='448' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='528' cy='464' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='528' cy='480' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='528' cy='496' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='528' cy='512' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='528' cy='528' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='528' cy='544' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='528' cy='560' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='528' cy='576' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='528' cy='592' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='528' cy='608' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='528' cy='624' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='528' cy='640' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='528' cy='656' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='528' cy='672' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='528' cy='688' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='528' cy='704' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='528' cy='720' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='528' cy='736' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='528' cy='752' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='544' cy='64' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='544' cy='80' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='544' cy='96' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='544' cy='112' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='544' cy='128' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='544' cy='144' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='544' cy='160' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='544' cy='176' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='544' cy='192' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='544' cy='208' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='544' cy='224' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='544' cy='240' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='544' cy='256' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='544' cy='272' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='544' cy='288' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='544' cy='304' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='544' cy='320' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='544' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='544' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='544' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='544' cy='384' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='544' cy='400' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='544' cy='416' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='544' cy='432' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='544' cy='448' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='544' cy='464' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='544' cy='480' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='544' cy='496' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='544' cy='512' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='544' cy='528' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='544' cy='544' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='544' cy='560' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='544' cy='576' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='544' cy='592' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='544' cy='608' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='544' cy='624' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='544' cy='640' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='544' cy='656' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='544' cy='672' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='544' cy='688' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='544' cy='704' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='544' cy='720' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='544' cy='736' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='560' cy='64' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='560' cy='112' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='560' cy='128' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='560' cy='144' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='560' cy='160' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='560' cy='176' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='560' cy='192' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='560' cy='208' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='560' cy='224' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='560' cy='240' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='560' cy='256' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='560' cy='272' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='560' cy='288' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='560' cy='304' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='560' cy='320' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='560' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='560' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='560' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='560' cy='384' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='560' cy='400' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='560' cy='416' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='560' cy='432' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='560' cy='448' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='560' cy='464' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='560' cy='480' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='560' cy='496' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='560' cy='512' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='560' cy='528' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='560' cy='544' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='560' cy='560' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='560' cy='576' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='560' cy='592' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='560' cy='608' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='560' cy='624' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='560' cy='640' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='560' cy='656' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='560' cy='672' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='560' cy='688' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='560' cy='704' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='560' cy='720' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='576' cy='112' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='576' cy='128' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='576' cy='144' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='576' cy='160' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='576' cy='176' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='576' cy='192' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='576' cy='208' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='576' cy='224' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='576' cy='240' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='576' cy='256' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='576' cy='272' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='576' cy='288' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='576' cy='304' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='576' cy='320' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='576' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='576' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='576' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='576' cy='384' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='576' cy='400' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='576' cy='416' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='576' cy='432' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='576' cy='448' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='576' cy='464' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='576' cy='480' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='576' cy='496' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='576' cy='512' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='576' cy='528' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='576' cy='544' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='576' cy='560' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='576' cy='576' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='576' cy='592' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='576' cy='608' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='576' cy='624' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='576' cy='640' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='576' cy='656' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='576' cy='672' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='576' cy='688' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='576' cy='704' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='576' cy='720' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='576' cy='736' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='592' cy='96' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='592' cy='112' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='592' cy='128' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='592' cy='144' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='592' cy='160' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='592' cy='176' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='592' cy='192' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='592' cy='208' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='592' cy='224' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='592' cy='240' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='592' cy='256' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='592' cy='272' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='592' cy='288' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='592' cy='304' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='592' cy='320' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='592' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='592' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='592' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='592' cy='384' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='592' cy='400' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='592' cy='416' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='592' cy='432' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='592' cy='448' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='592' cy='464' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='592' cy='480' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='592' cy='496' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='592' cy='512' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='592' cy='528' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='592' cy='544' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='592' cy='560' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='592' cy='576' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='592' cy='592' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='592' cy='608' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='592' cy='624' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='592' cy='640' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='592' cy='656' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='592' cy='672' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='592' cy='688' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='592' cy='704' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='592' cy='720' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='592' cy='736' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='608' cy='96' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='608' cy='112' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='608' cy='128' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='608' cy='144' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='608' cy='160' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='608' cy='176' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='608' cy='192' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='608' cy='208' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='608' cy='224' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='608' cy='240' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='608' cy='256' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='608' cy='272' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='608' cy='288' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='608' cy='304' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='608' cy='320' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='608' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='608' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='608' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='608' cy='384' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='608' cy='400' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='608' cy='416' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='608' cy='432' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='608' cy='448' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='608' cy='464' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='608' cy='480' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='608' cy='496' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='608' cy='512' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='608' cy='528' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='608' cy='544' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='608' cy='560' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='608' cy='576' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='608' cy='592' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='608' cy='608' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='608' cy='624' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='608' cy='640' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='608' cy='656' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='608' cy='672' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='608' cy='688' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='608' cy='704' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='608' cy='720' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='608' cy='736' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='624' cy='80' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='624' cy='96' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='624' cy='112' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='624' cy='128' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='624' cy='144' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='624' cy='160' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='624' cy='176' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='624' cy='192' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='624' cy='208' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='624' cy='224' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='624' cy='240' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='624' cy='256' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='624' cy='272' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='624' cy='288' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='624' cy='304' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='624' cy='320' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='624' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='624' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='624' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='624' cy='384' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='624' cy='400' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='624' cy='416' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='624' cy='432' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='624' cy='448' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='624' cy='464' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='624' cy='480' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='624' cy='496' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='624' cy='512' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='624' cy='528' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='624' cy='544' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='624' cy='560' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='624' cy='576' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='624' cy='592' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='624' cy='608' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='624' cy='624' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='624' cy='640' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='624' cy='656' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='624' cy='672' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='624' cy='688' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='624' cy='704' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='624' cy='720' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='624' cy='736' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='640' cy='64' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='640' cy='80' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='640' cy='96' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='640' cy='112' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='640' cy='128' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='640' cy='144' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='640' cy='160' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='640' cy='176' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='640' cy='192' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='640' cy='208' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='640' cy='224' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='640' cy='240' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='640' cy='256' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='640' cy='272' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='640' cy='288' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='640' cy='304' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='640' cy='320' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='640' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='640' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='640' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='640' cy='384' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='640' cy='400' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='640' cy='416' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='640' cy='432' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='640' cy='448' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='640' cy='464' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='640' cy='480' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='640' cy='496' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='640' cy='512' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='640' cy='528' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='640' cy='544' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='640' cy='560' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='640' cy='576' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='640' cy='592' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='640' cy='608' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='640' cy='624' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='640' cy='640' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='640' cy='656' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='640' cy='672' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='640' cy='688' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='640' cy='704' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='640' cy='720' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='656' cy='64' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='656' cy='80' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='656' cy='96' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='656' cy='112' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='656' cy='128' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='656' cy='144' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='656' cy='160' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='656' cy='176' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='656' cy='192' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='656' cy='208' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='656' cy='224' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='656' cy='240' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='656' cy='256' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='656' cy='272' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='656' cy='288' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='656' cy='304' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='656' cy='320' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='656' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='656' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='656' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='656' cy='384' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='656' cy='400' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='656' cy='416' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='656' cy='432' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='656' cy='448' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='656' cy='464' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='656' cy='480' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='656' cy='496' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='656' cy='512' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='656' cy='528' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='656' cy='544' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='656' cy='560' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='656' cy='576' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='656' cy='592' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='656' cy='608' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='656' cy='624' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='656' cy='640' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='656' cy='656' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='656' cy='672' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='656' cy='688' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='656' cy='704' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='656' cy='720' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='664' cy='48' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='672' cy='64' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='672' cy='80' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='672' cy='96' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='672' cy='112' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='672' cy='128' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='672' cy='144' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='672' cy='160' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='672' cy='176' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='672' cy='192' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='672' cy='208' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='672' cy='224' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='672' cy='240' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='672' cy='256' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='672' cy='272' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='672' cy='288' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='672' cy='304' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='672' cy='320' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='672' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='672' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='672' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='672' cy='384' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='672' cy='400' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='672' cy='416' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='672' cy='432' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='672' cy='448' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='672' cy='464' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='672' cy='496' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='672' cy='512' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='672' cy='528' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='672' cy='544' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='672' cy='560' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='672' cy='576' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='672' cy='592' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='672' cy='608' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='672' cy='624' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='672' cy='640' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='672' cy='656' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='672' cy='672' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='672' cy='688' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='672' cy='704' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='680' cy='48' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='688' cy='64' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='688' cy='80' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='688' cy='96' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='688' cy='112' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='688' cy='128' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='688' cy='144' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='688' cy='160' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='688' cy='176' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='688' cy='192' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='688' cy='208' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='688' cy='224' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='688' cy='240' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='688' cy='256' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='688' cy='272' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='688' cy='288' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='688' cy='304' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='688' cy='320' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='688' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='688' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='688' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='688' cy='384' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='688' cy='400' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='688' cy='416' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='688' cy='432' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='688' cy='448' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='688' cy='544' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='688' cy='560' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='688' cy='576' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='688' cy='592' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='688' cy='608' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='688' cy='624' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='688' cy='640' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='688' cy='656' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='688' cy='672' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='688' cy='688' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='688' cy='704' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='688' cy='720' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='704' cy='96' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='704' cy='112' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='704' cy='128' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='704' cy='144' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='704' cy='160' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='704' cy='176' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='704' cy='192' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='704' cy='208' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='704' cy='224' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='704' cy='240' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='704' cy='256' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='704' cy='272' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='704' cy='288' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='704' cy='304' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='704' cy='320' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='704' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='704' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='704' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='704' cy='384' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='704' cy='400' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='704' cy='416' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='704' cy='432' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='704' cy='448' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='704' cy='560' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='704' cy='576' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='704' cy='592' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='704' cy='608' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='704' cy='624' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='704' cy='640' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='704' cy='656' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='704' cy='672' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='704' cy='688' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='704' cy='704' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='712' cy='720' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='720' cy='96' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='720' cy='112' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='720' cy='128' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='720' cy='144' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='720' cy='160' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='720' cy='176' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='720' cy='192' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='720' cy='208' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='720' cy='224' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='720' cy='240' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='720' cy='256' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='720' cy='272' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='720' cy='288' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='720' cy='304' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='720' cy='320' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='720' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='720' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='720' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='720' cy='384' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='720' cy='400' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='720' cy='416' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='720' cy='432' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='720' cy='560' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='720' cy='576' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='720' cy='592' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='720' cy='608' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='720' cy='624' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='720' cy='640' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='720' cy='656' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='720' cy='688' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='720' cy='704' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='736' cy='112' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='736' cy='144' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='736' cy='160' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='736' cy='176' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='736' cy='192' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='736' cy='208' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='736' cy='224' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='736' cy='240' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='736' cy='256' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='736' cy='272' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='736' cy='288' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='736' cy='304' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='736' cy='320' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='736' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='736' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='736' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='736' cy='384' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='736' cy='400' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='736' cy='416' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='736' cy='576' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='736' cy='592' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='736' cy='608' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='736' cy='624' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='736' cy='640' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='752' cy='160' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='752' cy='176' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='752' cy='192' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='752' cy='224' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='752' cy='240' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='752' cy='256' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='752' cy='272' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='752' cy='288' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='752' cy='304' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='752' cy='320' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='752' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='752' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='752' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='752' cy='384' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='752' cy='400' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='752' cy='416' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='752' cy='592' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='752' cy='608' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='752' cy='624' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='768' cy='240' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='768' cy='256' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='768' cy='272' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='768' cy='288' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='768' cy='304' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='768' cy='320' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='768' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='768' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='768' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='768' cy='384' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='768' cy='400' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='768' cy='608' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='768' cy='624' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='784' cy='272' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='784' cy='288' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='784' cy='304' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='784' cy='320' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='784' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='784' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='784' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='784' cy='384' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='784' cy='400' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='800' cy='320' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='800' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='800' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='800' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='800' cy='384' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='816' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='816' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='816' cy='384' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='816' cy='400' r='6' stroke='currentColor' fill='currentColor'></circle>
+</g>
+
+      
+
+      <style>
+        svg circle[fill="#fff"] {
+          fill: none;
+          stroke: var(--primary);
+        }
+        svg circle[fill="currentColor"] {
+          fill: var(--primary);
+          stroke: var(--primary);
+        }
+      </style>
+    </svg>
+  
+</div>
+<p>Ich befasse mich seit mehreren Jahren intensiv mit digitaler Souveränität. Das begann lange bevor der Begriff zum Modewort wurde und dabei an Kontur verlor.</p>
+<h2 id="mythos-1-digitale-souveränität-nur-mit-open-source">Mythos 1: Digitale Souveränität nur mit Open Source?</h2>
+<p>Open Source wird häufig mit digitaler Souveränität gleichgesetzt. Diese Gleichsetzung greift zu kurz. Open Source kann den Vendor Lock-in verringern, ihn aber nicht vollständig vermeiden.
+Der öffentliche Diskurs richtet sich oft auf große und vergleichsweise leicht umsetzbare Migrationen. Dazu zählen Groupware wie E-Mail, Kalender und Kontakte, Kommunikationsplattformen oder Office-Lösungen. Solche Wechsel lassen sich politisch gut vermitteln, auch weil es inzwischen ausreichend nutzbare Alternativen gibt. Die zentrale Herausforderung liegt dabei weniger in der Technik als in den finanziellen Rahmenbedingungen.</p>
+<p>Deutlich komplizierter ist die Lage bei hochspezialisierten Fachanwendungen. In diesen Bereichen gibt es häufig nur wenige oder gar keine Alternativen. Ein Grund ist, dass Open-Source-Software oft aus privaten Initiativen hervorgeht. Sobald spezielle Hardware erforderlich ist oder das Problem nur einen sehr kleinen Nutzerkreis betrifft, setzen sich meist proprietäre Lösungen durch.</p>
+<p>Das führt dazu, dass kleine und spezialisierte Anwendungen nur von wenigen Anbietern entwickelt und betrieben werden. Hinzu kommt spezifisches Domänenwissen über Technik, Prozesse oder auch veraltete Programmiersprachen und Systeme. Unter diesen Bedingungen spielt es praktisch keine Rolle, ob der Quellcode offen oder geschlossen ist. Realistisch können nur wenige Anbieter solche Produkte betreiben und weiterentwickeln.</p>
+<p>Häufig wird an dieser Stelle darauf verwiesen, dass Open Source grundsätzlich den Eigenbetrieb von Software ermögliche. Formal ist das richtig. In der Praxis bleibt es jedoch meist theoretisch. Das notwendige Spezialwissen ist selten und entsprechend teuer. Der Markt ist klein, wodurch faktisch erneut ein Vendor Lock-in entsteht, unabhängig vom Lizenzmodell.</p>
+<p>Open Source kann Abhängigkeiten reduzieren. Einen vollständigen Schutz vor Vendor Lock-in bietet es jedoch nicht.</p>
+<h2 id="mythos-2-souveränität-mit-proprietärer-software-ist-unmöglich-erreichbar">Mythos 2: Souveränität mit proprietärer Software ist unmöglich erreichbar</h2>
+<p>Häufig heißt es, digitale Souveränität lasse sich mit proprietärer Software grundsätzlich nicht erreichen, weil stets eine Abhängigkeit vom Hersteller bestehe. Dass solche Abhängigkeiten auch bei Open-Source-Software auftreten können, ist bereits beschrieben worden.
+Hilfreich ist es, den sperrigen Begriff der digitalen Souveränität durch „Selbstbestimmtheit“ zu ersetzen. Dann wird deutlicher, worum es geht und dass dieses Ziel unter bestimmten Voraussetzungen auch mit nicht freier Software erreichbar sein kann.</p>
+<p>Digitale Souveränität bedeutet nicht zwangsläufig freie Software. Im Kern geht es um die Vermeidung von Lock-in-Effekten, um Möglichkeiten zur Mitgestaltung und um Transparenz.</p>
+<p>Denkbar ist etwa ein Produkt, das auf offenen Standards basiert, sodass Daten jederzeit importiert und exportiert werden können. Offene Schnittstellen erlauben die freie Nutzung der eigenen Daten. Der Hersteller ist bereit, gegen ein angemessenes Entgelt individuelle Anforderungen umzusetzen, und gewährt Einblick in den Quellcode, ohne ihn unter eine freie Lizenz zu stellen. Juristisch wie kaufmännisch ist ein solches Modell möglich.</p>
+<p>Warum ist es dennoch selten? Unternehmen müssen nicht nur kurzfristig wirtschaftlich arbeiten, sondern auch langfristige Planungssicherheit gewährleisten. Insbesondere börsennotierte Firmen sind verpflichtet, verlässliche Perspektiven für Investoren zu bieten. Daraus entstehen Geschäftsmodelle, die auf wiederkehrende Einnahmen ausgerichtet sind.</p>
+<p>Unabhängig von Unternehmensphilosophie oder guten Absichten sind Hersteller darauf angewiesen, Kunden zu binden. Nur so lassen sich Weiterentwicklung, Personal und Betrieb finanzieren. Die beschriebenen offenen Modelle stellen für viele Anbieter daher ein erhebliches wirtschaftliches Risiko dar.</p>
+<p>Realistisch bleiben meist nur Geschäftsmodelle, wie sie teilweise im Open-Source-Umfeld zu finden sind, etwa über Dienstleistungen, Support oder individuelle Anpassungen.</p>
+<p>Zusammengefasst gilt: In der Theorie können auch proprietäre Produkte digitale Souveränität fördern. In der Praxis scheitert dies am Geschäftsmodell.</p>
+<h2 id="mythos-3-ist-open-source-automatisch-und-immer-sicherer">Mythos 3: Ist Open Source automatisch und immer sicherer?</h2>
+<p>Ein weiterer Mythos besagt, Open Source sei grundsätzlich sicherer als proprietäre Software. Auch diese Annahme greift zu kurz.
+Zwar ist offen einsehbarer Code grundsätzlich überprüfbar. Daraus ergibt sich jedoch nicht automatisch ein höheres Sicherheitsniveau. Sicherheit entsteht erst dann, wenn der Code tatsächlich geprüft wird. Ein Blick auf Plattformen wie GitHub zeigt, dass es Millionen von Projekten gibt, die nie auditiert wurden.</p>
+<p>Die Vorstellung, für jede Open-Source-Lösung stünden ausreichend qualifizierte Prüfer bereit, ist unrealistisch. Regelmäßige Sicherheitsprüfungen müssen organisiert oder eingekauft werden. Beides ist aufwendig und teuer.</p>
+<p>Bei proprietärer Software übernimmt der Hersteller diese Verantwortung gegen Bezahlung, auch bei Spezial- oder Nischenprodukten. Das setzt Vertrauen voraus, das nur eingeschränkt überprüfbar ist. Externe Audits unterscheiden sich darin jedoch kaum.</p>
+<p>Ausschlaggebend ist daher nicht die Lizenzform. Entscheidend ist, ob eine Software genug Verbreitung, Aufmerksamkeit und Ressourcen erhält, um dauerhaft geprüft und gepflegt zu werden.</p>
+<h2 id="mythos-4-digitale-souveränität-lässt-sich-durch-beschaffung-herstellen">Mythos 4: Digitale Souveränität lässt sich durch Beschaffung herstellen</h2>
+<p>Wie bereits beschrieben wird digitale Souveränität oft mit Selbstbestimmtheit im Digitalen gleichgesetzt. Schon daraus ergibt sich, dass reine Beschaffung nicht ausreicht.</p>
+<p>Souverän handeln kann nur, wer über Wissen verfügt. Ohne Klarheit über eingesetzte Dienste, Lock-in-Effekte, Architektur und Sicherheitsfragen ist selbstbestimmtes Handeln nicht möglich. Entscheidungen werden dann von äußeren Zwängen bestimmt.</p>
+<p>In diesem Zusammenhang stellen sich grundlegende Fragen:</p>
+<ul>
+<li>Wie funktioniert die eingesetzte Technik?</li>
+<li>Welche Daten liegen wo?</li>
+<li>Ist die Lieferkette langfristig abgesichert?</li>
+<li>Welche Abhängigkeiten bestehen?</li>
+<li>Wie aufwendig ist ein Technologiewechsel?</li>
+<li>Kann der Anbieter kurzfristig gewechselt werden, ohne die Organisation wirtschaftlich zu gefährden?</li>
+<li>Ist das notwendige Know-how vorhanden?</li>
+<li>Wie angreifbar ist die eingesetzte Software?</li>
+</ul>
+<p>Nur Organisationen, die diese Fragen für sich beantworten können, sind in der Lage, eigenständig Entscheidungen zu treffen. Das kann auch bedeuten, sich bewusst für proprietäre Systeme zu entscheiden, mit einem klaren Verständnis der Folgen. Ebenso kann es bedeuten, sich gezielt dagegen zu entscheiden.</p>
+<h2 id="mythos-5-vollständige-souveränität-scheitert-auf-chip-ebene">Mythos 5: Vollständige Souveränität scheitert auf Chip-Ebene</h2>
+<p>Häufig wird behauptet, vollständige Souveränität sei unmöglich, weil die Chipproduktion nicht im eigenen Land stattfindet. Das ist nicht falsch, greift aber zu kurz. Die Herstellung von Computerchips ist global organisiert und so groß, dass einzelne Akteure kaum vollständig ausgeschlossen oder dauerhaft vom Markt gedrängt werden können. Das zeigte sich in den vergangenen Monaten, als die USA versuchten, China von der Lieferung von KI-Chips abzuschneiden. Über Zwischenhändler gelangten die benötigten Komponenten dennoch ans Ziel. Und wo das nicht geschieht, entsteht in der Regel ein Markt, der die Lücke füllt.
+Deutlich schwieriger ist es, souveräne Alternativen dort aufzubauen, wo der Markt keine Lösungen hervorbringt. Das betrifft Bereiche mit geringem Bedarf. Der Fachkräftemangel verschärft diese Situation zusätzlich.</p>
+<p>Vollständige digitale Souveränität ist ohnehin nicht erreichbar. Die Computerindustrie befindet sich in ständigem technologischen und wirtschaftlichen Wandel. Dadurch verändert sich auch die Ausgangslage fortlaufend. Ähnlich wie in der IT-Sicherheit geht es weniger um einen festen Endzustand als um kontinuierliche Arbeit, um einen selbst definierten Stand zu halten.</p>
+<h2 id="aktuelle-lage-und-ein-ausblick">Aktuelle Lage und ein Ausblick</h2>
+<p>In Deutschland und Europa ist ein Teil der digitalen Souveränität verloren gegangen. Kompetenzen wurden nicht mehr aufgebaut oder gepflegt. Stattdessen kauften öffentliche und private Akteure Dienstleistungen und Produkte großer Tech-Anbieter ein, mit dem Hinweis auf angebliche wirtschaftliche Vorteile. Diese Annahme hat sich als falsch erwiesen. Die Abhängigkeit ist teuer geworden, zugleich ging Know-how verloren oder konnte mit der technischen Entwicklung nicht Schritt halten. Der Rückstand ist real und aufholbar. Alles, was es dafür braucht, ist politischer und privatwirtschaftlicher Wille.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Souveränitätsbarometer</title>
+      <link>https://maik.io/notes/2026-01-08-souveraenitaetsbarometer/</link>
+      <pubDate>Thu, 08 Jan 2026 21:28:43 +0100</pubDate>
+      <guid>https://maik.io/notes/2026-01-08-souveraenitaetsbarometer/</guid>
+      <description>&lt;p&gt;Die Next:Public GmbH hat gemeinsam mit Partnern aus der öffentlichen Verwaltung den »&lt;a href=&#34;https://nextpublic.de/studie/souveraenitaetsbarometer/&#34; title=&#34;Souveränitätsbarometer der öffentlichen IT&#34; target=&#34;_blank&#34; &gt;Souveränitätsbarometer der öffentlichen IT&lt;/a&gt;« veröffentlicht. Grundlage sind Befragungen in Bundes-, Landes- und Kommunalverwaltungen sowie bei öffentlichen IT-Dienstleistern und an Universitäten und Hochschulen.&lt;/p&gt;
+&lt;p&gt;Zentrale Erkenntnis der Studie ist die starke Abhängigkeit weiter Teile der Verwaltung von internationalen IT-Anbietern. Rund zwei Drittel der befragten Organisationen sind insbesondere bei Bürosoftware und Betriebssystemen auf solche Anbieter angewiesen. Wechselmöglichkeiten gelten häufig als begrenzt, die Cloud-Transformation wird zugleich als möglicher Ansatzpunkt gesehen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Die Next:Public GmbH hat gemeinsam mit Partnern aus der öffentlichen Verwaltung den »<a href="https://nextpublic.de/studie/souveraenitaetsbarometer/" title="Souveränitätsbarometer der öffentlichen IT" target="_blank" >Souveränitätsbarometer der öffentlichen IT</a>« veröffentlicht. Grundlage sind Befragungen in Bundes-, Landes- und Kommunalverwaltungen sowie bei öffentlichen IT-Dienstleistern und an Universitäten und Hochschulen.</p>
+<p>Zentrale Erkenntnis der Studie ist die starke Abhängigkeit weiter Teile der Verwaltung von internationalen IT-Anbietern. Rund zwei Drittel der befragten Organisationen sind insbesondere bei Bürosoftware und Betriebssystemen auf solche Anbieter angewiesen. Wechselmöglichkeiten gelten häufig als begrenzt, die Cloud-Transformation wird zugleich als möglicher Ansatzpunkt gesehen.</p>
+<p>Ein Detail der Ergebnisse verdeutlicht die Struktur dieser Abhängigkeiten:</p>
+<blockquote>
+<p><strong>Standardsoftware als Nadelöhr</strong>
+Die größten Abhängigkeiten bestehen dort, wo alltägliche Arbeit passiert: bei Bürosoft­ware (81 %), Betriebssystemen (77 %) und Kollaborationstools (47 %). Fachverfahren<br>
+bilden mit nur 19 % die Ausnahme – hier greifen Verwaltungen häufiger auf nationale<br>
+oder selbst entwickelte Lösungen zurück.</p>
+</blockquote>
+<p>Die Ergebnisse zeigen, dass nicht Fachanwendungen das Hauptproblem darstellen, sondern weit verbreitete Standardlösungen, die von nahezu allen Verwaltungen genutzt werden. Damit wird deutlich, dass gemeinsame Ansätze auf europäischer Ebene grundsätzlich möglich wären, etwa bei der Nutzung einheitlicher Standards für Bürosoftware und Betriebssysteme.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Globale Führungsaufgabe</title>
+      <link>https://maik.io/notes/2025-11-18-globale-fuehrungsaufgabe/</link>
+      <pubDate>Tue, 18 Nov 2025 23:51:33 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-11-18-globale-fuehrungsaufgabe/</guid>
+      <description>&lt;p&gt;deutschlandfunk.de schreibt in »&lt;a href=&#34;https://www.deutschlandfunk.de/cloud-ki-und-software-was-von-dem-gipfel-fuer-digitale-souveraenitaet-in-europa-zu-erwarten-ist-100.html&#34; title=&#34;Konferenz in Berlin - Cloud, KI und Software: Was von dem Gipfel für digitale Souveränität in Europa zu erwarten ist&#34; target=&#34;_blank&#34; &gt;Konferenz in Berlin - Cloud, KI und Software: Was von dem Gipfel für digitale Souveränität in Europa zu erwarten ist&lt;/a&gt;«&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Der Generalsekretär der Gesellschaft für Freiheitsrechte, Malte Spitz, stellt bei netzpolitik.org die Frage: „Doch warum eigentlich nur europäische digitale Souveränität?“ Diese sei von Chips über Code bis zu Produktionskapazitäten ein „gewaltiger Kraftakt“. Beim Code – also den Anwendungen wie KI-Modellen und Office-Software – habe Europa eine „solide Ausgangsbasis“. Darum die nächste Frage: „Warum den Code nur europäisch denken, wenn er universell sein kann? Wie beim Internet zu seinen Anfängen: offene Standards, weltweite Zugänglichkeit, gemeinsame Weiterentwicklung. Europa könnte digitale Souveränität als globale Führungsaufgabe begreifen – und zumindest auf der Code-Ebene weltweit bereitstellen.“&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>deutschlandfunk.de schreibt in »<a href="https://www.deutschlandfunk.de/cloud-ki-und-software-was-von-dem-gipfel-fuer-digitale-souveraenitaet-in-europa-zu-erwarten-ist-100.html" title="Konferenz in Berlin - Cloud, KI und Software: Was von dem Gipfel für digitale Souveränität in Europa zu erwarten ist" target="_blank" >Konferenz in Berlin - Cloud, KI und Software: Was von dem Gipfel für digitale Souveränität in Europa zu erwarten ist</a>«</p>
+<blockquote>
+<p>Der Generalsekretär der Gesellschaft für Freiheitsrechte, Malte Spitz, stellt bei netzpolitik.org die Frage: „Doch warum eigentlich nur europäische digitale Souveränität?“ Diese sei von Chips über Code bis zu Produktionskapazitäten ein „gewaltiger Kraftakt“. Beim Code – also den Anwendungen wie KI-Modellen und Office-Software – habe Europa eine „solide Ausgangsbasis“. Darum die nächste Frage: „Warum den Code nur europäisch denken, wenn er universell sein kann? Wie beim Internet zu seinen Anfängen: offene Standards, weltweite Zugänglichkeit, gemeinsame Weiterentwicklung. Europa könnte digitale Souveränität als globale Führungsaufgabe begreifen – und zumindest auf der Code-Ebene weltweit bereitstellen.“</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Besonders bequem</title>
+      <link>https://maik.io/notes/2025-11-11-besonders-bequem/</link>
+      <pubDate>Tue, 11 Nov 2025 06:17:06 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-11-11-besonders-bequem/</guid>
+      <description>&lt;p&gt;Andreas Kadler schreibt in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/europa-braucht-einen-verbindlichen-aktionsplan&#34; title=&#34;Deutsch-Französischer EU-Gipfel: Europa braucht einen verbindlichen Aktionsplan - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;Deutsch-Französischer EU-Gipfel: Europa braucht einen verbindlichen Aktionsplan&lt;/a&gt;« für tagesspiegel.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;Vorurteile abbauen, technologische Hürden beseitigen&lt;/strong&gt;
+Ein häufiges Argument lautet: „Kein souveräner Anbieter kann preislich und technisch mit den Hyperscalern mithalten.“ Der &lt;a href=&#34;https://www.bitkom.org/sites/main/files/2025-06/bitkom-pressekonferenz-cloud-report-2025-praesentation.pdf&#34; target=&#34;_blank&#34; &gt;Cloud Report 2025&lt;/a&gt; hat auch diesen Punkt erfasst. 97 Prozent der Unternehmen geben an, dass das Herkunftsland des Providers entscheidend ist, doch zugleich lehnen 65 Prozent Kompromisse bei Preis, Funktionen oder Service ab.&lt;/p&gt;
+&lt;p&gt;Genau hier müssen die Unternehmen und Anbieter ansetzen. Denn allein kann kein deutscher oder europäischer Provider mit den US-Größen mithalten. Europäische Anbieter müssen kooperieren, offene Schnittstellen schaffen und sich auf Standards verständigen. Quelloffene Technologien wie Open Stack oder Kubernetes verhindern Abhängigkeiten und geben Unternehmen die Freiheit, flexibel Services verschiedener Anbieter miteinander zu kombinieren, zwischen Anbietern zu wechseln oder selbst zu hosten. Es braucht keine US-Unternehmen, um die besten Lösungen zu finden. Die Hyperscaler machen es nur besonders bequem, sodass oftmals die Suche nach Alternativen ausbleibt.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Andreas Kadler schreibt in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/europa-braucht-einen-verbindlichen-aktionsplan" title="Deutsch-Französischer EU-Gipfel: Europa braucht einen verbindlichen Aktionsplan - Tagesspiegel Background" target="_blank" >Deutsch-Französischer EU-Gipfel: Europa braucht einen verbindlichen Aktionsplan</a>« für tagesspiegel.de</p>
+<blockquote>
+<p><strong>Vorurteile abbauen, technologische Hürden beseitigen</strong>
+Ein häufiges Argument lautet: „Kein souveräner Anbieter kann preislich und technisch mit den Hyperscalern mithalten.“ Der <a href="https://www.bitkom.org/sites/main/files/2025-06/bitkom-pressekonferenz-cloud-report-2025-praesentation.pdf" target="_blank" >Cloud Report 2025</a> hat auch diesen Punkt erfasst. 97 Prozent der Unternehmen geben an, dass das Herkunftsland des Providers entscheidend ist, doch zugleich lehnen 65 Prozent Kompromisse bei Preis, Funktionen oder Service ab.</p>
+<p>Genau hier müssen die Unternehmen und Anbieter ansetzen. Denn allein kann kein deutscher oder europäischer Provider mit den US-Größen mithalten. Europäische Anbieter müssen kooperieren, offene Schnittstellen schaffen und sich auf Standards verständigen. Quelloffene Technologien wie Open Stack oder Kubernetes verhindern Abhängigkeiten und geben Unternehmen die Freiheit, flexibel Services verschiedener Anbieter miteinander zu kombinieren, zwischen Anbietern zu wechseln oder selbst zu hosten. Es braucht keine US-Unternehmen, um die besten Lösungen zu finden. Die Hyperscaler machen es nur besonders bequem, sodass oftmals die Suche nach Alternativen ausbleibt.</p>
+</blockquote>
+<p>Souveränität? Gerne, aber bitte ohne Mehrkosten!</p>
+<p>Folgende Deffinition ist auch schön.</p>
+<blockquote>
+<p>Unsere Daten bleiben unter europäischer Kontrolle. Digitale Souveränität bedeutet, den Stecker notfalls selbst ziehen zu können. Und zwar, ohne dass das Land stillsteht.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Kostet doppelt</title>
+      <link>https://maik.io/notes/2025-10-24-kostet-doppelt/</link>
+      <pubDate>Fri, 24 Oct 2025 07:36:32 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-10-24-kostet-doppelt/</guid>
+      <description>&lt;p&gt;Yvonne Ruge schreibt in »&lt;a href=&#34;https://www.univention.de/blog-de/2025/10/offenes-iam-vs-vendor-lock-in/&#34; title=&#34;Offene IAM-Lösungen statt Lock-in: Mehr Freiheit &amp;amp; Kontrolle&#34; target=&#34;_blank&#34; &gt;Offene IAM-Lösungen statt Lock-in: Mehr Freiheit &amp;amp; Kontrolle&lt;/a&gt;« für univention.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Vendor-Lock-in kostet doppelt: Geld und Handlungsfreiheit. Wer digitale Identitäten nicht selbst in der Hand hat, passt seine Prozesse irgendwann automatisch an die Vorgaben eines einzelnen Anbieters an – statt an die eigenen Ziele.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Toll auf den Punkt gebracht.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Yvonne Ruge schreibt in »<a href="https://www.univention.de/blog-de/2025/10/offenes-iam-vs-vendor-lock-in/" title="Offene IAM-Lösungen statt Lock-in: Mehr Freiheit &amp; Kontrolle" target="_blank" >Offene IAM-Lösungen statt Lock-in: Mehr Freiheit &amp; Kontrolle</a>« für univention.de</p>
+<blockquote>
+<p>Vendor-Lock-in kostet doppelt: Geld und Handlungsfreiheit. Wer digitale Identitäten nicht selbst in der Hand hat, passt seine Prozesse irgendwann automatisch an die Vorgaben eines einzelnen Anbieters an – statt an die eigenen Ziele.</p>
+</blockquote>
+<p>Toll auf den Punkt gebracht.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Nicht die Postleitzahl des Rechenzentrums</title>
+      <link>https://maik.io/notes/2025-10-07-nicht-die-postleitzahl-des-rechenzentrums/</link>
+      <pubDate>Tue, 07 Oct 2025 06:10:29 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-10-07-nicht-die-postleitzahl-des-rechenzentrums/</guid>
+      <description>&lt;p&gt;Elias Schneider schreibt in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/digitale-souveraenitaet-ist-kein-selbstlaeufer&#34; title=&#34;Verschlüsselung und Datensicherheit: Digitale Souveränität ist kein Selbstläufer - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;Verschlüsselung und Datensicherheit: Digitale Souveränität ist kein Selbstläufer&lt;/a&gt;« für tagesspiegel.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Server können mitten in Deutschland stehen und dennoch außerhalb unserer Kontrolle sein. Zwar gilt auf Servern in Europa europäisches Datenschutzrecht, gleichzeitig aber greifen extraterritoriale Vorschriften wie der US Cloud Act oder Chinas Data Security Law. Sie verpflichten Anbieter, auf Anforderung der eigenen Behörden Daten herauszugeben, inklusive der Schlüssel, wenn diese beim Anbieter liegen. So entsteht eine paradoxe Situation: Die Daten stehen in Frankfurt oder Paris, aber die Kontrolle darüber kann in Washington oder Peking liegen. Das Problem ist nicht die Postleitzahl des Rechenzentrums, sondern fehlende technische Selbstbestimmung.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Elias Schneider schreibt in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/digitale-souveraenitaet-ist-kein-selbstlaeufer" title="Verschlüsselung und Datensicherheit: Digitale Souveränität ist kein Selbstläufer - Tagesspiegel Background" target="_blank" >Verschlüsselung und Datensicherheit: Digitale Souveränität ist kein Selbstläufer</a>« für tagesspiegel.de</p>
+<blockquote>
+<p>Server können mitten in Deutschland stehen und dennoch außerhalb unserer Kontrolle sein. Zwar gilt auf Servern in Europa europäisches Datenschutzrecht, gleichzeitig aber greifen extraterritoriale Vorschriften wie der US Cloud Act oder Chinas Data Security Law. Sie verpflichten Anbieter, auf Anforderung der eigenen Behörden Daten herauszugeben, inklusive der Schlüssel, wenn diese beim Anbieter liegen. So entsteht eine paradoxe Situation: Die Daten stehen in Frankfurt oder Paris, aber die Kontrolle darüber kann in Washington oder Peking liegen. Das Problem ist nicht die Postleitzahl des Rechenzentrums, sondern fehlende technische Selbstbestimmung.</p>
+</blockquote>
+<p>Starke Zusammenfassung, und auch die Schlussworte treffen genau ins Schwarze.</p>
+<blockquote>
+<p>Digitale Souveränität ist kein politisches Schlagwort, sondern ein technischer Zustand. Sie entsteht nicht durch Standortpolitik, sondern durch Verschlüsselung, offene Standards und den Mut, eigene Lösungen einzusetzen.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Bewertet und gewichtet</title>
+      <link>https://maik.io/notes/2025-10-02-bewertet-und-gewichtet/</link>
+      <pubDate>Thu, 02 Oct 2025 07:41:07 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-10-02-bewertet-und-gewichtet/</guid>
+      <description>&lt;p&gt;„Digitale Souveränität“ ist ein unscharfer Begriff. Der Eco-Verband beschreibt ihn so:&lt;/p&gt;
+&lt;p&gt;Tagesspiegel Background schreibt in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/eco-verband-legt-leitlinien-vor&#34; title=&#34;Deutschland-Stack : Eco-Verband legt Leitlinien vor - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;Deutschland-Stack : Eco-Verband legt Leitlinien vor&lt;/a&gt;«&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Ein zweiter Schwerpunkt liege auf der digitalen Souveränität. Darunter versteht der Verband rechtliche Kontrolle, Datenkontrolle, technologische Unabhängigkeit und die Überwachung von Lieferketten. Diese Dimensionen müssten je nach Anwendungsfall bewertet und gewichtet werden. Pauschale Maximalanforderungen lehnt der Verband ab. Diese könnten den Prozess verlangsamen und etablierte Lösungen ausschließen.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>„Digitale Souveränität“ ist ein unscharfer Begriff. Der Eco-Verband beschreibt ihn so:</p>
+<p>Tagesspiegel Background schreibt in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/eco-verband-legt-leitlinien-vor" title="Deutschland-Stack : Eco-Verband legt Leitlinien vor - Tagesspiegel Background" target="_blank" >Deutschland-Stack : Eco-Verband legt Leitlinien vor</a>«</p>
+<blockquote>
+<p>Ein zweiter Schwerpunkt liege auf der digitalen Souveränität. Darunter versteht der Verband rechtliche Kontrolle, Datenkontrolle, technologische Unabhängigkeit und die Überwachung von Lieferketten. Diese Dimensionen müssten je nach Anwendungsfall bewertet und gewichtet werden. Pauschale Maximalanforderungen lehnt der Verband ab. Diese könnten den Prozess verlangsamen und etablierte Lösungen ausschließen.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Einseitige digitale Abhängigkeiten</title>
+      <link>https://maik.io/notes/2025-09-13-einseitige-digitale-abhaengigkeiten/</link>
+      <pubDate>Sat, 13 Sep 2025 07:52:51 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-09-13-einseitige-digitale-abhaengigkeiten/</guid>
+      <description>&lt;p&gt;Eine spannende Frage: Wie versteht Deutschland eigentlich digitale Souveränität? Dazu bin ich auf folgenden Absatz gestoßen.&lt;/p&gt;
+&lt;p&gt;Johannes Kuhn und Eduard Müller schreiben in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/vor-der-souveraenitaet-kommt-die-semantik&#34; title=&#34;Ministertreffen in Wien: Vor der Souveränität kommt die Semantik - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;„Ministertreffen“ in Wien: Vor der Souveränität kommt die Semantik&lt;/a&gt;« für tagesspiegel.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Das Bundesministerium für Digitales und Staatsmodernisierung (BMDS) betont, dass es für Deutschland und Europa bei der digitalen Souveränität darum gehe, „einseitige digitale Abhängigkeiten reduzieren“ oder „im Idealfall gänzlich vermeiden“. Die notwendigen Voraussetzungen dafür müsse man mit den europäischen Partnern schaffen.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Eine spannende Frage: Wie versteht Deutschland eigentlich digitale Souveränität? Dazu bin ich auf folgenden Absatz gestoßen.</p>
+<p>Johannes Kuhn und Eduard Müller schreiben in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/vor-der-souveraenitaet-kommt-die-semantik" title="Ministertreffen in Wien: Vor der Souveränität kommt die Semantik - Tagesspiegel Background" target="_blank" >„Ministertreffen“ in Wien: Vor der Souveränität kommt die Semantik</a>« für tagesspiegel.de</p>
+<blockquote>
+<p>Das Bundesministerium für Digitales und Staatsmodernisierung (BMDS) betont, dass es für Deutschland und Europa bei der digitalen Souveränität darum gehe, „einseitige digitale Abhängigkeiten reduzieren“ oder „im Idealfall gänzlich vermeiden“. Die notwendigen Voraussetzungen dafür müsse man mit den europäischen Partnern schaffen.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Deutschland als Vorreiter</title>
+      <link>https://maik.io/notes/2025-08-01-deutschland-als-vorreiter/</link>
+      <pubDate>Fri, 01 Aug 2025 07:09:23 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-08-01-deutschland-als-vorreiter/</guid>
+      <description>&lt;p&gt;Peter Ganten schreibt in »&lt;a href=&#34;https://file.maik.io/2025/2025-08-osba-newsletter.html&#34; title=&#34;Newsletter: Die Open Source Week 2025 bei den Vereinten Nationen in New York&#34; target=&#34;_blank&#34; &gt;Die Open Source Week 2025 bei den Vereinten Nationen in New York&lt;/a&gt;« für den Newsletter der Open Source Business Alliance&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Am Haupttag der Konferenz gab es einen Abendempfang, wo die Sponsoren die Möglichkeit hatten, kleine Impulsvorträge zu geben. Ralph Dehner, Geschäftsführer der B1 Systems GmbH, Frank Karlitschek, CEO der Nextcloud GmbH und ich nutzten gemeinsam die Gelegenheit, um sowohl die Open Source Business Alliance als auch den Sovereign Cloud Stack und opendesk vorzustellen. In Summe kann ich sagen, dass wir als OSBA mit unseren Mitgliedern und Initiativen auf der Konferenz eine hohe Sichtbarkeit erzielt haben und auf dieser globalen Bühne sehr gut wahrgenommen wurden.&lt;/p&gt;
+&lt;p&gt;Bereits letztes Jahr kehrten wir mit der Erkenntnis aus New York zurück: Auch wenn uns die staatlichen Open-Source-Vorhaben in Deutschland viel zu langsam gehen, im internationalen Vergleich liegen wir damit trotzdem an der Spitze und viele Staaten dieser Welt sehen Deutschland als Vorreiter, was Open Source in der Verwaltung angeht. Das ist auch eine große Verantwortung, die wir tragen.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Peter Ganten schreibt in »<a href="https://file.maik.io/2025/2025-08-osba-newsletter.html" title="Newsletter: Die Open Source Week 2025 bei den Vereinten Nationen in New York" target="_blank" >Die Open Source Week 2025 bei den Vereinten Nationen in New York</a>« für den Newsletter der Open Source Business Alliance</p>
+<blockquote>
+<p>Am Haupttag der Konferenz gab es einen Abendempfang, wo die Sponsoren die Möglichkeit hatten, kleine Impulsvorträge zu geben. Ralph Dehner, Geschäftsführer der B1 Systems GmbH, Frank Karlitschek, CEO der Nextcloud GmbH und ich nutzten gemeinsam die Gelegenheit, um sowohl die Open Source Business Alliance als auch den Sovereign Cloud Stack und opendesk vorzustellen. In Summe kann ich sagen, dass wir als OSBA mit unseren Mitgliedern und Initiativen auf der Konferenz eine hohe Sichtbarkeit erzielt haben und auf dieser globalen Bühne sehr gut wahrgenommen wurden.</p>
+<p>Bereits letztes Jahr kehrten wir mit der Erkenntnis aus New York zurück: Auch wenn uns die staatlichen Open-Source-Vorhaben in Deutschland viel zu langsam gehen, im internationalen Vergleich liegen wir damit trotzdem an der Spitze und viele Staaten dieser Welt sehen Deutschland als Vorreiter, was Open Source in der Verwaltung angeht. Das ist auch eine große Verantwortung, die wir tragen.</p>
+</blockquote>
+<p>Schon auffällig, dass die Open-Source-Initiativen rund um die deutsche Verwaltung vor allem von Unternehmen getragen werden. Wer sollte es auch sonst machen. In Behörden fehlt für solche Veranstaltungen meistens das Budget. Natürlich handeln die Firmen nicht ganz ohne eigenes Interesse. Trotzdem ist es gut, dass sich überhaupt jemand für diese Projekte einsetzt.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Im Krisenfall</title>
+      <link>https://maik.io/notes/2025-07-04-im-risenfall/</link>
+      <pubDate>Fri, 04 Jul 2025 18:16:28 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-07-04-im-risenfall/</guid>
+      <description>&lt;p&gt;Während in der öffentlichen Diskussion vor allem der geplante Aufbau eines „Cyberdome“ im Fokus steht, weist der Bundesrechnungshof darauf hin, dass grundlegende Voraussetzungen im Bereich Cybersicherheit derzeit noch nicht erfüllt sind. Das lässt sich vergleichen mit dem Vorhaben, militärisch aufzurüsten, ohne zuvor einen grundlegenden Schutzwall errichtet zu haben.&lt;/p&gt;
+&lt;p&gt;Tagesspiegel Background schreibt in &lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/bundesrechnungshof-ruegt-cybersicherheit-des-bundes&#34; title=&#34;Bundesrechnungshof rügt Cybersicherheit des Bundes Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;Bundesrechnungshof rügt Cybersicherheit des Bundes&lt;/a&gt;&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Nicht einmal jedes zehnte davon erfülle die Mindestsicherheitsstandards, monieren die Prüfer. Zudem fehlten Georedundanzen: Es sei nicht gewährleistet, dass der Bund kritische Prozesse im Krisenfall aufrechterhalten kann. Der Rechnungshof sieht Bundesinnen- und Digitalministerium hier in der Verantwortung.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Während in der öffentlichen Diskussion vor allem der geplante Aufbau eines „Cyberdome“ im Fokus steht, weist der Bundesrechnungshof darauf hin, dass grundlegende Voraussetzungen im Bereich Cybersicherheit derzeit noch nicht erfüllt sind. Das lässt sich vergleichen mit dem Vorhaben, militärisch aufzurüsten, ohne zuvor einen grundlegenden Schutzwall errichtet zu haben.</p>
+<p>Tagesspiegel Background schreibt in <a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/bundesrechnungshof-ruegt-cybersicherheit-des-bundes" title="Bundesrechnungshof rügt Cybersicherheit des Bundes Tagesspiegel Background" target="_blank" >Bundesrechnungshof rügt Cybersicherheit des Bundes</a></p>
+<blockquote>
+<p>Nicht einmal jedes zehnte davon erfülle die Mindestsicherheitsstandards, monieren die Prüfer. Zudem fehlten Georedundanzen: Es sei nicht gewährleistet, dass der Bund kritische Prozesse im Krisenfall aufrechterhalten kann. Der Rechnungshof sieht Bundesinnen- und Digitalministerium hier in der Verantwortung.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Lippenbekenntnisse</title>
+      <link>https://maik.io/notes/2025-05-26-lippenbekenntnisse/</link>
+      <pubDate>Mon, 26 May 2025 19:35:34 +0000</pubDate>
+      <guid>https://maik.io/notes/2025-05-26-lippenbekenntnisse/</guid>
+      <description>&lt;p&gt;Jutta Horstmann schreibt in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/was-geschlechtergerechtigkeit-mit-digitaler-souveraenitaet-zu-tun-hat&#34; title=&#34;Was Geschlechtergerechtigkeit mit digitaler Souveränität zu tun hat - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;Was Geschlechtergerechtigkeit mit digitaler Souveränität zu tun hat&lt;/a&gt;« für tagesspiegel.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Doch nur monetäre Inzentivierung führt dazu, dass ein solches Ziel von allen ernst genommen und aktiv umgesetzt wird. Fehlt sie – und sie fehlt jetzt auch in Deutschland! – dann sind alle verbleibenden Maßnahmen zahnlos und nicht mehr als Lippenbekenntnisse.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Jutta Horstmann schreibt in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/was-geschlechtergerechtigkeit-mit-digitaler-souveraenitaet-zu-tun-hat" title="Was Geschlechtergerechtigkeit mit digitaler Souveränität zu tun hat - Tagesspiegel Background" target="_blank" >Was Geschlechtergerechtigkeit mit digitaler Souveränität zu tun hat</a>« für tagesspiegel.de</p>
+<blockquote>
+<p>Doch nur monetäre Inzentivierung führt dazu, dass ein solches Ziel von allen ernst genommen und aktiv umgesetzt wird. Fehlt sie – und sie fehlt jetzt auch in Deutschland! – dann sind alle verbleibenden Maßnahmen zahnlos und nicht mehr als Lippenbekenntnisse.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Souveränitätswashing</title>
+      <link>https://maik.io/notes/2025-05-22-souveraenitaetswashing/</link>
+      <pubDate>Thu, 22 May 2025 20:33:57 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-05-22-souveraenitaetswashing/</guid>
+      <description>&lt;p&gt;Markus Reuter schreibt in »&lt;a href=&#34;https://netzpolitik.org/2025/digitale-souveraenitaet-amazon-will-cloud-vertraege-in-der-schweiz-geheim-halten/&#34; title=&#34;Digitale Souveränität: Amazon will Cloud-Verträge in der Schweiz geheim halten&#34; target=&#34;_blank&#34; &gt;Digitale Souveränität: Amazon will Cloud-Verträge in der Schweiz geheim halten&lt;/a&gt;« für netzpolitik.org&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Das hält Amazon nicht davon ab, bis zum Jahr 2040 Milliardenbeträge in vermeintlich unabhängige Cloudstrukturen in Deutschland investieren zu wollen. Die „souveränen“ Produkte sind laut dem Bericht der Republik allerdings eine Mogelpackung, von „Souveränitätswashing“ ist die Rede: Statt einer unabhängigen Firma, die als Treuhänder fungieren würde und die damit die Hoheit über die Datenverwaltung hätte, würden für die „Sovereign Cloud“ einfach Amazon-Mitarbeiter:innen aus Europa anstelle von US-Personal eingesetzt, heißt es in dem Bericht. Die Technologie bleibe eine Black Box ohne offene Standards, der Quellcode geheim und unter Kontrolle des Konzerns.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Markus Reuter schreibt in »<a href="https://netzpolitik.org/2025/digitale-souveraenitaet-amazon-will-cloud-vertraege-in-der-schweiz-geheim-halten/" title="Digitale Souveränität: Amazon will Cloud-Verträge in der Schweiz geheim halten" target="_blank" >Digitale Souveränität: Amazon will Cloud-Verträge in der Schweiz geheim halten</a>« für netzpolitik.org</p>
+<blockquote>
+<p>Das hält Amazon nicht davon ab, bis zum Jahr 2040 Milliardenbeträge in vermeintlich unabhängige Cloudstrukturen in Deutschland investieren zu wollen. Die „souveränen“ Produkte sind laut dem Bericht der Republik allerdings eine Mogelpackung, von „Souveränitätswashing“ ist die Rede: Statt einer unabhängigen Firma, die als Treuhänder fungieren würde und die damit die Hoheit über die Datenverwaltung hätte, würden für die „Sovereign Cloud“ einfach Amazon-Mitarbeiter:innen aus Europa anstelle von US-Personal eingesetzt, heißt es in dem Bericht. Die Technologie bleibe eine Black Box ohne offene Standards, der Quellcode geheim und unter Kontrolle des Konzerns.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Separates commodity – or core – core-functionality</title>
+      <link>https://maik.io/notes/2025-04-09-separates-commodity-or-core-core-functionality/</link>
+      <pubDate>Wed, 09 Apr 2025 11:11:28 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-04-09-separates-commodity-or-core-core-functionality/</guid>
+      <description>&lt;p&gt;In »&lt;a href=&#34;https://opensource.net/open-source-capitalistic-value-engine/&#34; title=&#34;Open Source: A capitalistic value engine&#34; target=&#34;_blank&#34; &gt;Open Source: A capitalistic value engine&lt;/a&gt;« wurde Christian Paterson’ für opensource.net wie folgt zitiert:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Equally, clever engineering that separates commodity – or core – core-functionality with value-added functionality enables companies producing Open Source software to embrace an open and collaborative developer community whilst not providing a completely free lunch for competitors. Of course, if competitors start to feed back into the project because that makes operational sense for them, they effectively become co-investors. That may not stop them from obtaining an advantage, but it helps make the relationship less unidirectional. In this manner, one of the best defence tactics against competitors gaining an unfair advantage is to co-opt them into the project through a genuinely open and meritocratic governance structure.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>In »<a href="https://opensource.net/open-source-capitalistic-value-engine/" title="Open Source: A capitalistic value engine" target="_blank" >Open Source: A capitalistic value engine</a>« wurde Christian Paterson’ für opensource.net wie folgt zitiert:</p>
+<blockquote>
+<p>Equally, clever engineering that separates commodity – or core – core-functionality with value-added functionality enables companies producing Open Source software to embrace an open and collaborative developer community whilst not providing a completely free lunch for competitors. Of course, if competitors start to feed back into the project because that makes operational sense for them, they effectively become co-investors. That may not stop them from obtaining an advantage, but it helps make the relationship less unidirectional. In this manner, one of the best defence tactics against competitors gaining an unfair advantage is to co-opt them into the project through a genuinely open and meritocratic governance structure.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>ghostty</title>
+      <link>https://maik.io/notes/2025-02-08-ghostty/</link>
+      <pubDate>Sat, 08 Feb 2025 11:50:43 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-02-08-ghostty/</guid>
+      <description>&lt;p&gt;Für alle, die gerne Tools wie &lt;code&gt;tmux&lt;/code&gt; verwenden, um ihr Terminalfenster aufzuteilen, könnte ein Blick auf den Terminalemulator »&lt;a href=&#34;https://ghostty.org&#34; target=&#34;_blank&#34; &gt;ghostty&lt;/a&gt;« interessant sein. Ghostty bietet nicht nur Tabs, sondern ermöglicht auch die Aufteilung von Fenstern direkt im Terminal.&lt;/p&gt;
+&lt;p&gt;Das ist jedoch nur eines von vielen  Features. Ghostty ist vollständig &lt;a href=&#34;https://github.com/ghostty-org/ghostty&#34; title=&#34;Releases · ghostty-org/ghostty&#34; target=&#34;_blank&#34; &gt;Open Source&lt;/a&gt; und plattformübergreifend verfügbar.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Für alle, die gerne Tools wie <code>tmux</code> verwenden, um ihr Terminalfenster aufzuteilen, könnte ein Blick auf den Terminalemulator »<a href="https://ghostty.org" target="_blank" >ghostty</a>« interessant sein. Ghostty bietet nicht nur Tabs, sondern ermöglicht auch die Aufteilung von Fenstern direkt im Terminal.</p>
+<p>Das ist jedoch nur eines von vielen  Features. Ghostty ist vollständig <a href="https://github.com/ghostty-org/ghostty" title="Releases · ghostty-org/ghostty" target="_blank" >Open Source</a> und plattformübergreifend verfügbar.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Embrace, Extend and Extinguish</title>
+      <link>https://maik.io/notes/2024-12-26-embrace-extend-and-extinguish/</link>
+      <pubDate>Thu, 26 Dec 2024 18:51:04 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-12-26-embrace-extend-and-extinguish/</guid>
+      <description>&lt;p&gt;Heute habe ich gelernt, was sich hinter »&lt;a href=&#34;https://de.wikipedia.org/wiki/Embrace,_Extend_and_Extinguish&#34; title=&#34;Embrace, Extend and Extinguish&#34; target=&#34;_blank&#34; &gt;Embrace, Extend and Extinguish&lt;/a&gt;« verbirkt.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;Embrace (annehmen)&lt;/strong&gt;: Microsoft entwickelt Software, die weitgehend kompatibel zu Konkurrenzprodukten oder zu bereits etablierten offenen Standards ist.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Extend (erweitern):&lt;/strong&gt; Microsoft fügt zusätzliche Merkmale hinzu und bewirbt sie massiv, dokumentiert hingegen die Implementierung in den eigenen Produkten nicht, diese können folglich von den Konkurrenzprodukten auch nicht unterstützt werden, wodurch Interoperabilitäts-Probleme für Anwender der Konkurrenzprodukte entstehen.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Extinguish (auslöschen):&lt;/strong&gt; Microsofts Erweiterungen werden de facto Standard (durch ihre Marktdominanz), wodurch die Konkurrenz, die die Erweiterungen nicht unterstützen will oder kann, verdrängt wird und Barrieren für künftige Konkurrenten geschaffen werden.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Heute habe ich gelernt, was sich hinter »<a href="https://de.wikipedia.org/wiki/Embrace,_Extend_and_Extinguish" title="Embrace, Extend and Extinguish" target="_blank" >Embrace, Extend and Extinguish</a>« verbirkt.</p>
+<blockquote>
+<p><strong>Embrace (annehmen)</strong>: Microsoft entwickelt Software, die weitgehend kompatibel zu Konkurrenzprodukten oder zu bereits etablierten offenen Standards ist.</p>
+<p><strong>Extend (erweitern):</strong> Microsoft fügt zusätzliche Merkmale hinzu und bewirbt sie massiv, dokumentiert hingegen die Implementierung in den eigenen Produkten nicht, diese können folglich von den Konkurrenzprodukten auch nicht unterstützt werden, wodurch Interoperabilitäts-Probleme für Anwender der Konkurrenzprodukte entstehen.</p>
+<p><strong>Extinguish (auslöschen):</strong> Microsofts Erweiterungen werden de facto Standard (durch ihre Marktdominanz), wodurch die Konkurrenz, die die Erweiterungen nicht unterstützen will oder kann, verdrängt wird und Barrieren für künftige Konkurrenten geschaffen werden.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Investitionen in Open-Source-Software</title>
+      <link>https://maik.io/notes/2024-11-10-investitionen-in-open-source-software/</link>
+      <pubDate>Sun, 10 Nov 2024 19:41:12 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-11-10-investitionen-in-open-source-software/</guid>
+      <description>&lt;p&gt;Die Wikimedia Deutschland unterstreicht &lt;a href=&#34;https://www.wikimedia.de/press-releases/offener-brief-bundesregierung-muss-endlich-in-freie-und-offene-software-investieren/&#34; title=&#34;Offener Brief: Bundesregierung muss endlich in freie und offene Software investieren - Wikimedia&#34; target=&#34;_blank&#34; &gt;in einem offenen Brief&lt;/a&gt; die Notwendigkeit kontinuierlicher Investitionen in Open-Source-Software.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Die Wikimedia Deutschland unterstreicht <a href="https://www.wikimedia.de/press-releases/offener-brief-bundesregierung-muss-endlich-in-freie-und-offene-software-investieren/" title="Offener Brief: Bundesregierung muss endlich in freie und offene Software investieren - Wikimedia" target="_blank" >in einem offenen Brief</a> die Notwendigkeit kontinuierlicher Investitionen in Open-Source-Software.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Engagement aufzugeben</title>
+      <link>https://maik.io/notes/2024-09-21-engagement-aufzugeben/</link>
+      <pubDate>Sat, 21 Sep 2024 12:44:09 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-09-21-engagement-aufzugeben/</guid>
+      <description>&lt;p&gt;Robert Lippert schreibt in »&lt;a href=&#34;https://www.heise.de/news/Viele-Open-Source-Maintainer-schmeissen-hin-steigender-Druck-auf-Projekte-9904636.html?seite=all&#34; title=&#34;Viele Open-Source-Maintainer schmeißen hin – steigender Druck auf Projekte&#34; target=&#34;_blank&#34; &gt;Viele Open-Source-Maintainer schmeißen hin – steigender Druck auf Projekte&lt;/a&gt;« für heise.del&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Und so ziehen es auch 38 Prozent der Befragten in Erwägung, ihr Engagement aufzugeben. 22 Prozent hätten diese Überlegung bereits in die Tat umgesetzt, so die Umfrage.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Robert Lippert schreibt in »<a href="https://www.heise.de/news/Viele-Open-Source-Maintainer-schmeissen-hin-steigender-Druck-auf-Projekte-9904636.html?seite=all" title="Viele Open-Source-Maintainer schmeißen hin – steigender Druck auf Projekte" target="_blank" >Viele Open-Source-Maintainer schmeißen hin – steigender Druck auf Projekte</a>« für heise.del</p>
+<blockquote>
+<p>Und so ziehen es auch 38 Prozent der Befragten in Erwägung, ihr Engagement aufzugeben. 22 Prozent hätten diese Überlegung bereits in die Tat umgesetzt, so die Umfrage.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Wie eine Kantine</title>
+      <link>https://maik.io/notes/2018-08-12-wie-eine-kantine/</link>
+      <pubDate>Sun, 12 Aug 2018 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-08-12-wie-eine-kantine/</guid>
+      <description>&lt;p&gt;Nach dem &lt;a href=&#34;__GHOST_URL__/blog/remove-builtin-feed-support&#34; &gt;Mozilla RSS aus dem Firefox geworfen&lt;/a&gt; hat, gab es viele Artikel für das Für uns wieder von RSS. Eine super Analogie zum Newskonsum auf Facebook habe ich in der Süddeutschen Zeitung gelesen.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Facebook ist wie eine Kantine: Indem Sie bestimmten Seiten folgen und Ihre Freunde selbst auswählen, können Sie zumindest die Grundzutaten Ihres Medienmenüs selbst bestimmen. Sie haben die Wahl zwischen Fleisch, Vegetarisch und Salat. Manchmal schmeckt es, manchmal ist es versalzen. Wer RSS-Reader nutzt, kocht selbst: Er weiß genau, was in den Topf kommt, und kann jeden Tag neu entscheiden, worauf er Lust hat.  – Simon Hurtz am &lt;a href=&#34;https://www.sueddeutsche.de/digital/rss-reader-nachrichten-1.4091261&#34; target=&#34;_blank&#34; &gt;13. Aug 2018&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Nach dem <a href="__GHOST_URL__/blog/remove-builtin-feed-support" >Mozilla RSS aus dem Firefox geworfen</a> hat, gab es viele Artikel für das Für uns wieder von RSS. Eine super Analogie zum Newskonsum auf Facebook habe ich in der Süddeutschen Zeitung gelesen.</p>
+<blockquote>
+<p>Facebook ist wie eine Kantine: Indem Sie bestimmten Seiten folgen und Ihre Freunde selbst auswählen, können Sie zumindest die Grundzutaten Ihres Medienmenüs selbst bestimmen. Sie haben die Wahl zwischen Fleisch, Vegetarisch und Salat. Manchmal schmeckt es, manchmal ist es versalzen. Wer RSS-Reader nutzt, kocht selbst: Er weiß genau, was in den Topf kommt, und kann jeden Tag neu entscheiden, worauf er Lust hat.  – Simon Hurtz am <a href="https://www.sueddeutsche.de/digital/rss-reader-nachrichten-1.4091261" target="_blank" >13. Aug 2018</a></p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

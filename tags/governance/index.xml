@@ -1,0 +1,744 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>governance on maik.io</title>
+    <link>https://maik.io/tags/governance/</link>
+    <description>Recent content in governance on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Wed, 09 Sep 2026 19:42:50 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/governance/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Hohe Abhängigkeit und schwache Resilienz</title>
+      <link>https://maik.io/notes/2026-09-09-hohe-abhaengigkeit-und-schwache-resilienz/</link>
+      <pubDate>Wed, 09 Sep 2026 19:42:50 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-09-09-hohe-abhaengigkeit-und-schwache-resilienz/</guid>
+      <description>&lt;p&gt;Capgemini hat den Report »&lt;a href=&#34;https://www.capgemini.com/de-de/news/pressemitteilung/studie-digitale-souveraenitaet/&#34; title=&#34;Pragmatischer Weg zur digitalen Souveränität&#34; target=&#34;_blank&#34; &gt;Digital sovereignty. From policy ambition to executive imperative&lt;/a&gt;« als eine Art Bestandsaufnahme zur digitalen Souveränität veröffentlicht.&lt;/p&gt;
+&lt;p&gt;Die Kernaussage lautet, dass digitale Souveränität vom politischen Anspruch zur zentralen Aufgabe der Unternehmensführung geworden ist. Die Studie weist auf große Lücken zwischen Anspruch und Wirklichkeit hin.
+Kaum eine Organisation erreicht volle Kontrolle und Resilienz in allen kritischen Bereichen. Nur ein Prozent verfügt über eine starke Souveränität mit geringen Lücken. 86 Prozent weisen eine hohe Abhängigkeit und schwache Resilienz in kritischen Bereichen auf. 13 Prozent zeigen eine uneinheitliche Reife mit spürbaren Lücken.
+Der Report richtet sich an Organisationen, die ihre Abhängigkeiten wirklich reduzieren und digitale Souveränität aufbauen wollen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Capgemini hat den Report »<a href="https://www.capgemini.com/de-de/news/pressemitteilung/studie-digitale-souveraenitaet/" title="Pragmatischer Weg zur digitalen Souveränität" target="_blank" >Digital sovereignty. From policy ambition to executive imperative</a>« als eine Art Bestandsaufnahme zur digitalen Souveränität veröffentlicht.</p>
+<p>Die Kernaussage lautet, dass digitale Souveränität vom politischen Anspruch zur zentralen Aufgabe der Unternehmensführung geworden ist. Die Studie weist auf große Lücken zwischen Anspruch und Wirklichkeit hin.
+Kaum eine Organisation erreicht volle Kontrolle und Resilienz in allen kritischen Bereichen. Nur ein Prozent verfügt über eine starke Souveränität mit geringen Lücken. 86 Prozent weisen eine hohe Abhängigkeit und schwache Resilienz in kritischen Bereichen auf. 13 Prozent zeigen eine uneinheitliche Reife mit spürbaren Lücken.
+Der Report richtet sich an Organisationen, die ihre Abhängigkeiten wirklich reduzieren und digitale Souveränität aufbauen wollen.</p>
+<p>Ganz gut fand ich auch folgendes Zitat aus der Pressemeldung:</p>
+<blockquote>
+<p>„Unternehmen agieren heute in hochgradig vernetzten Technologieökosystemen. Digitale Souveränität bedeutet daher nicht vollständige Autonomie. Vielmehr geht es darum, ein klares Verständnis der eigenen Technologieabhängigkeiten zu entwickeln, um die notwendige Kontrolle und Flexibilität zur Steuerung von Risiken zurückzugewinnen&quot;, sagt Urs Krämer, Chief Sales Officer bei Capgemini in Deutschland.</p>
+</blockquote>
+<p>Ich finde es passend, weil es meine derzeitige Einstellung widerspiegelt. Vollständige Autonomie wäre zwar schön, ist aber operativ kaum umsetzbar. Die meisten Organisationen können sich unabhängiger machen aber nicht vollständig unabhängig sein.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Frei von den Fesseln</title>
+      <link>https://maik.io/notes/2026-05-12-frei-von-den-fesseln/</link>
+      <pubDate>Tue, 12 May 2026 23:13:16 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-05-12-frei-von-den-fesseln/</guid>
+      <description>&lt;p&gt;Stefan Krempl schreibt in »&lt;a href=&#34;https://www.heise.de/news/Muenchens-IT-Wende-Open-Source-ist-fuer-die-neue-Koalition-der-Normalfall-11292444.html?seite=all&#34; title=&#34;Münchens IT-Wende: Open Source ist für die neue Koalition der Normalfall&#34; target=&#34;_blank&#34; &gt;Münchens IT-Wende: Open Source ist für die neue Koalition der Normalfall&lt;/a&gt;« für heise.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Um diesen Anspruch in der komplexen Verwaltungswelt umzusetzen, soll das Anfang 2024 im Rahmen eines grün-roten 5-Punkte-Plans gegründete Open Source Program Office (OSPO) dem Vernehmen nach aufgewertet werden. Es fungiert als zentrale Steuerungseinheit, die Projekte sichtet, Zusammenarbeit mit der Community koordiniert und rechtliche Hürden bei der Veröffentlichung städtischer Eigenentwicklungen abbaut. Ziel ist eine IT-Infrastruktur, die frei von den Fesseln proprietärer Anbieter agiert und stattdessen konsequent auf offene Schnittstellen und herstellerunabhängige Standards setzt.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Stefan Krempl schreibt in »<a href="https://www.heise.de/news/Muenchens-IT-Wende-Open-Source-ist-fuer-die-neue-Koalition-der-Normalfall-11292444.html?seite=all" title="Münchens IT-Wende: Open Source ist für die neue Koalition der Normalfall" target="_blank" >Münchens IT-Wende: Open Source ist für die neue Koalition der Normalfall</a>« für heise.de</p>
+<blockquote>
+<p>Um diesen Anspruch in der komplexen Verwaltungswelt umzusetzen, soll das Anfang 2024 im Rahmen eines grün-roten 5-Punkte-Plans gegründete Open Source Program Office (OSPO) dem Vernehmen nach aufgewertet werden. Es fungiert als zentrale Steuerungseinheit, die Projekte sichtet, Zusammenarbeit mit der Community koordiniert und rechtliche Hürden bei der Veröffentlichung städtischer Eigenentwicklungen abbaut. Ziel ist eine IT-Infrastruktur, die frei von den Fesseln proprietärer Anbieter agiert und stattdessen konsequent auf offene Schnittstellen und herstellerunabhängige Standards setzt.</p>
+</blockquote>
+<p>München ist gut, Open Source in Bayern wäre noch besser.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>So selbstverständlich werden wie Office-Kenntnisse</title>
+      <link>https://maik.io/notes/2026-04-07-so-selbstverstaendlich-werden-wie-office-kenntnisse/</link>
+      <pubDate>Tue, 07 Apr 2026 09:15:17 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-04-07-so-selbstverstaendlich-werden-wie-office-kenntnisse/</guid>
+      <description>&lt;p&gt;Fabian Ulitzka schreibt in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/es-braucht-keine-eigenen-modelle-sondern-mehr-anwendung&#34; title=&#34;KI-Standort Deutschland: Es braucht keine eigenen Modelle, sondern mehr Anwendung - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;KI-Standort Deutschland: Es braucht keine eigenen Modelle, sondern mehr Anwendung&lt;/a&gt;« für tagesspiegel.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;Drei Aufgaben, die jetzt entscheiden&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Anwendung vor Symbolpolitik.&lt;/strong&gt;
+Kein Fokus auf „wir bauen das nächste Modell“, sondern auf produktive Nutzung in Industrie, Mittelstand und (öffentliche) Verwaltung: Prozessintegration, Standards, Beschaffung, Skalierung. Gerade in der öffentlichen Verwaltung ist das Transformationspotenzial mit Blick auf Produktivität und Effizienz besonders groß.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Regulatorische Klarheit für die Anwendungsebene.&lt;/strong&gt;
+DSGVO und EU-Regeln so operationalisieren, dass Unternehmen wissen, was sie tun können, inklusive Muster-Governance, Datenklassifizierung und Audit-Standards.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Breitenkompetenz als nationale Infrastruktur behandeln.&lt;/strong&gt;
+KI-Kompetenz muss so selbstverständlich werden wie Office-Kenntnisse – in Ausbildung, Umschulung, Verwaltung, Betrieben: schnell, niedrigschwellig, wirksam.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Fabian Ulitzka schreibt in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/es-braucht-keine-eigenen-modelle-sondern-mehr-anwendung" title="KI-Standort Deutschland: Es braucht keine eigenen Modelle, sondern mehr Anwendung - Tagesspiegel Background" target="_blank" >KI-Standort Deutschland: Es braucht keine eigenen Modelle, sondern mehr Anwendung</a>« für tagesspiegel.de</p>
+<blockquote>
+<p><strong>Drei Aufgaben, die jetzt entscheiden</strong></p>
+<ul>
+<li><strong>Anwendung vor Symbolpolitik.</strong>
+Kein Fokus auf „wir bauen das nächste Modell“, sondern auf produktive Nutzung in Industrie, Mittelstand und (öffentliche) Verwaltung: Prozessintegration, Standards, Beschaffung, Skalierung. Gerade in der öffentlichen Verwaltung ist das Transformationspotenzial mit Blick auf Produktivität und Effizienz besonders groß.</li>
+<li><strong>Regulatorische Klarheit für die Anwendungsebene.</strong>
+DSGVO und EU-Regeln so operationalisieren, dass Unternehmen wissen, was sie tun können, inklusive Muster-Governance, Datenklassifizierung und Audit-Standards.</li>
+<li><strong>Breitenkompetenz als nationale Infrastruktur behandeln.</strong>
+KI-Kompetenz muss so selbstverständlich werden wie Office-Kenntnisse – in Ausbildung, Umschulung, Verwaltung, Betrieben: schnell, niedrigschwellig, wirksam.</li>
+</ul>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Digitale Souveränität – vom Risiko zur Resilienz</title>
+      <link>https://maik.io/notes/2026-03-25-digitale-souveranitat-vom-risiko-zur-resilienz/</link>
+      <pubDate>Wed, 25 Mar 2026 19:18:57 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-03-25-digitale-souveranitat-vom-risiko-zur-resilienz/</guid>
+      <description>&lt;p&gt;Die Studie »&lt;a href=&#34;https://www.msg.group/de/trend/digitale-souveraenitaet/studie-digitale-souveraenitaet&#34; title=&#34;Studie: Digitale Souveränität – vom Risiko zur Resilienz - msg&#34; target=&#34;_blank&#34; &gt;Digitale Souveränität – vom Risiko zur Resilienz&lt;/a&gt;« von Lünendonk &amp;amp; Hossenfelder GmbH zeigt, dass digitale Souveränität für Unternehmen längst ein strategisches Kernthema ist. 87 Prozent sehen den Schutz vor extraterritorialen Gesetzen und unberechtigten Datenzugriffen als zentral an, 83 Prozent halten Exit-Fähigkeit für entscheidend, also die Möglichkeit, Anbieter mit vertretbarem Aufwand zu wechseln. Juristische Kontrolle und echte Wahlfreiheit gelten damit als Kernelemente digitaler Souveränität. Gleichzeitig wird deutlich, dass europäische Anbieter im Wettbewerb mit globalen Hyperscalern strukturelle Nachteile bei Innovationsgeschwindigkeit, Funktionsumfang und Reichweite haben. Die zentrale Aussage der Studie lautet daher, dass digitale Souveränität hohe Management-Relevanz besitzt, ihre praktische Umsetzung jedoch von klaren strategischen Entscheidungen und realistischen Marktbedingungen abhängt.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Die Studie »<a href="https://www.msg.group/de/trend/digitale-souveraenitaet/studie-digitale-souveraenitaet" title="Studie: Digitale Souveränität – vom Risiko zur Resilienz - msg" target="_blank" >Digitale Souveränität – vom Risiko zur Resilienz</a>« von Lünendonk &amp; Hossenfelder GmbH zeigt, dass digitale Souveränität für Unternehmen längst ein strategisches Kernthema ist. 87 Prozent sehen den Schutz vor extraterritorialen Gesetzen und unberechtigten Datenzugriffen als zentral an, 83 Prozent halten Exit-Fähigkeit für entscheidend, also die Möglichkeit, Anbieter mit vertretbarem Aufwand zu wechseln. Juristische Kontrolle und echte Wahlfreiheit gelten damit als Kernelemente digitaler Souveränität. Gleichzeitig wird deutlich, dass europäische Anbieter im Wettbewerb mit globalen Hyperscalern strukturelle Nachteile bei Innovationsgeschwindigkeit, Funktionsumfang und Reichweite haben. Die zentrale Aussage der Studie lautet daher, dass digitale Souveränität hohe Management-Relevanz besitzt, ihre praktische Umsetzung jedoch von klaren strategischen Entscheidungen und realistischen Marktbedingungen abhängt.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Als verpflichtend beschlossen</title>
+      <link>https://maik.io/notes/2026-03-19-als-verpflichtend-beschlossen/</link>
+      <pubDate>Thu, 19 Mar 2026 07:05:09 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-03-19-als-verpflichtend-beschlossen/</guid>
+      <description>&lt;p&gt;Zwei Punkte sind an dem folgenden Artikel bemerkenswert.&lt;/p&gt;
+&lt;p&gt;Benjamin Hilbricht und Elena Metz schreiben in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/it-planungsrat-beschliesst-verpflichtende-standards&#34; title=&#34;Deutschland-Stack: IT-Planungsrat beschließt verpflichtende Standards - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;Deutschland-Stack: IT-Planungsrat beschließt verpflichtende Standards&lt;/a&gt;« für tagesspiegel.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Der IT-Planungsrat hat auf seiner Frühjahrssitzung einstimmig die Standards des Deutschland-Stacks als verpflichtend beschlossen.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Bemerkenswert ist vor allem, dass die Standards tatsächlich verpflichtend für neue und bestehende Verfahren beschlossen wurden. Das war so nicht unbedingt zu erwarten.&lt;/p&gt;
+&lt;p&gt;Auffällig ist auch der letzte Absatz des Artikels:&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Zwei Punkte sind an dem folgenden Artikel bemerkenswert.</p>
+<p>Benjamin Hilbricht und Elena Metz schreiben in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/it-planungsrat-beschliesst-verpflichtende-standards" title="Deutschland-Stack: IT-Planungsrat beschließt verpflichtende Standards - Tagesspiegel Background" target="_blank" >Deutschland-Stack: IT-Planungsrat beschließt verpflichtende Standards</a>« für tagesspiegel.de:</p>
+<blockquote>
+<p>Der IT-Planungsrat hat auf seiner Frühjahrssitzung einstimmig die Standards des Deutschland-Stacks als verpflichtend beschlossen.</p>
+</blockquote>
+<p>Bemerkenswert ist vor allem, dass die Standards tatsächlich verpflichtend für neue und bestehende Verfahren beschlossen wurden. Das war so nicht unbedingt zu erwarten.</p>
+<p>Auffällig ist auch der letzte Absatz des Artikels:</p>
+<blockquote>
+<p>„Der Deutschland-Stack wird mehr und mehr eine gemeinsame Sache“, sagte Anke Pörksen (SPD), Digitalstaatssekretärin in Niedersachsen. Wichtig für den Erfolg des Deutschland-Stack sei, dass „wir ganz eng miteinander arbeiten und die Kommunen mitkommen und anschlussfähig sind“, betonte sie. Kooperation müsse viel konsequenter zu Ende gedacht werden. „Wir müssen aufhören, parallel zu arbeiten und parallel zu entwickeln“, sagte Pörksen. Dazu gelte es auch, die Konkurrenz der IT-Dienstleister aufzubrechen, wie es derzeit mit einer zentralen Beschaffung von Schnittstellen für Kommunen über die Govdigital geplant ist. Dieses Thema wolle sie weiterverfolgen, wenn Niedersachsen im kommenden Jahr Vorsitzland im IT-Planungsrat ist. Der Fachkongress 2027 findet in Marburg in Hessen statt.</p>
+</blockquote>
+<p>In der Praxis entsteht Konkurrenz nach dieser Wahrnehmung weniger zwischen IT-Dienstleistern selbst. Sie handeln im Auftrag politischer Entscheidungsträger. Dort treffen unterschiedliche Vorstellungen und Prioritäten aufeinander. Die Bereitschaft, bestehende Lösungen anderer mitzunutzen und sich bei Funktionen einzuordnen, ist nach bisherigen Erfahrungen gering.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>RIP MkDocs</title>
+      <link>https://maik.io/notes/2026-03-17-rip-mkdocs/</link>
+      <pubDate>Tue, 17 Mar 2026 21:54:42 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-03-17-rip-mkdocs/</guid>
+      <description>&lt;p&gt;Mit der Ankündigung »&lt;a href=&#34;https://squidfunk.github.io/mkdocs-material/blog/2026/02/18/mkdocs-2.0/&#34; title=&#34;What MkDocs 2.0 means for your documentation projects - Material for MkDocs&#34; target=&#34;_blank&#34; &gt;What MkDocs 2.0 means for your documentation projects&lt;/a&gt;« steht das bisherige MkDocs-Ökosystem vor einem tiefgreifenden Umbruch. Die neue Version ist ein kompletter Neuanfang. Sie ist weder mit MkDocs 1.x noch mit zentralen Erweiterungen wie Material for MkDocs kompatibel. Das Plugin-System entfällt vollständig. Hinzu kommen ein neues Theming- und Konfigurationsmodell ohne vorgesehenen Migrationspfad sowie ein deutlich eingeschränktes Beitragsmodell.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Mit der Ankündigung »<a href="https://squidfunk.github.io/mkdocs-material/blog/2026/02/18/mkdocs-2.0/" title="What MkDocs 2.0 means for your documentation projects - Material for MkDocs" target="_blank" >What MkDocs 2.0 means for your documentation projects</a>« steht das bisherige MkDocs-Ökosystem vor einem tiefgreifenden Umbruch. Die neue Version ist ein kompletter Neuanfang. Sie ist weder mit MkDocs 1.x noch mit zentralen Erweiterungen wie Material for MkDocs kompatibel. Das Plugin-System entfällt vollständig. Hinzu kommen ein neues Theming- und Konfigurationsmodell ohne vorgesehenen Migrationspfad sowie ein deutlich eingeschränktes Beitragsmodell.</p>
+<p>Gleichzeitig gilt MkDocs 1.x als faktisch nicht mehr gewartet. Für viele Teams entsteht dadurch ein Problem. Ihre Dokumentations-Workflows basieren auf Plugins, Themes und gewachsenen Integrationen. Für diese Bausteine gibt es nun keine verlässliche Perspektive.</p>
+<p>Statt einer schrittweisen Weiterentwicklung entsteht ein harter Bruch. Bestehende Projekte geraten unter Druck, bisherige Investitionen verlieren an Wert. Auch das Vertrauen in die langfristige Stabilität des Werkzeugs steht infrage.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Streben die Nutzung des Deutschland-Stack an</title>
+      <link>https://maik.io/notes/2026-03-18-deutschland-stack-doch-keine-verpflichtung---tagesspiegel-background/</link>
+      <pubDate>Mon, 16 Mar 2026 07:59:41 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-03-18-deutschland-stack-doch-keine-verpflichtung---tagesspiegel-background/</guid>
+      <description>&lt;p&gt;Viola Heeger schreibt in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/doch-keine-verpflichtung&#34; title=&#34;Deutschland-Stack: Doch keine Verpflichtung - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;Deutschland-Stack: Doch keine Verpflichtung&lt;/a&gt;« für tagesspiegel.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Was bei diesem Ringen konkret herausgekommen ist, lässt sich in der Änderungshistorie des D-Stack-Steckbriefs ablesen. Nach Informationen von Tagesspiegel Background gab es in einer Runde der Länder-CIOs erheblichen Widerspruch gegen den ersten Entwurf vom 5. März, woraufhin der Text nachgebessert wurde.&lt;/p&gt;
+&lt;p&gt;Die Änderungen sind aufschlussreich: Das Wort „Governance“ verschwand aus dem Titel. Die Reihenfolge der Beschlusspunkte wurde umgestellt – weg vom Bundesanspruch auf Standardsetzung, hin zu „gemeinsamem Vorgehen“. Und die ursprünglich geplante Verpflichtung zur Nutzung des Deutschland-Stacks wurde auf eine bloße Absichtserklärung heruntergehandelt: Bund, Länder und Kommunen „streben“ die Nutzung der D-Stack-Lösungen künftig lediglich „an“.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Viola Heeger schreibt in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/doch-keine-verpflichtung" title="Deutschland-Stack: Doch keine Verpflichtung - Tagesspiegel Background" target="_blank" >Deutschland-Stack: Doch keine Verpflichtung</a>« für tagesspiegel.de</p>
+<blockquote>
+<p>Was bei diesem Ringen konkret herausgekommen ist, lässt sich in der Änderungshistorie des D-Stack-Steckbriefs ablesen. Nach Informationen von Tagesspiegel Background gab es in einer Runde der Länder-CIOs erheblichen Widerspruch gegen den ersten Entwurf vom 5. März, woraufhin der Text nachgebessert wurde.</p>
+<p>Die Änderungen sind aufschlussreich: Das Wort „Governance“ verschwand aus dem Titel. Die Reihenfolge der Beschlusspunkte wurde umgestellt – weg vom Bundesanspruch auf Standardsetzung, hin zu „gemeinsamem Vorgehen“. Und die ursprünglich geplante Verpflichtung zur Nutzung des Deutschland-Stacks wurde auf eine bloße Absichtserklärung heruntergehandelt: Bund, Länder und Kommunen „streben“ die Nutzung der D-Stack-Lösungen künftig lediglich „an“.</p>
+</blockquote>
+<p>Das erinnert stark an die Lippenbekenntnisse zur vorrangigen Beschaffung von Open-Source-Software.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Hamburg nutzt weiterhin Microsoft-Produkte</title>
+      <link>https://maik.io/notes/2026-03-02-dmk-vorsitzender-jan-porksen-im-norden-sind-wir-in-vielen-dingen-vorn---tagesspiegel-background/</link>
+      <pubDate>Mon, 02 Mar 2026 06:27:07 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-03-02-dmk-vorsitzender-jan-porksen-im-norden-sind-wir-in-vielen-dingen-vorn---tagesspiegel-background/</guid>
+      <description>&lt;p&gt;Elena Metz und Benjamin Hilbricht schreiben in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/im-norden-sind-wir-in-vielen-dingen-vorn-1&#34; title=&#34;DMK-Vorsitzender Jan Pörksen: „Im Norden sind wir in vielen Dingen vorn“ - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;DMK-Vorsitzender Jan Pörksen: „Im Norden sind wir in vielen Dingen vorn“&lt;/a&gt;« für tagesspiegel.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;Stichwort digitale Souveränität: Open Desk setzen Sie nicht ein, wie sieht es mit digitaler Souveränität generell aus?&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Es ist ein Missverständnis zu denken, nur wer Open Desk benutzt, verwendet Open Source oder ist souverän. Wir verwenden ganz viel Open Source in zahlreichen Anwendungen. Im Moment wird in der zweifellos wichtigen Souveränitätsdebatte viel auf die Frage des Software-Einsatzes verengt. Das ergibt ein schiefes Bild.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Also bleiben Sie bei Microsoft?&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Wir werden weiterhin Microsoft-Produkte nutzen. Man muss bedenken, wir sind ein Stadtstaat. Wir sind kommunale und Landesebene gemeinschaftlich und haben daher ein viel breiteres Anwendungsspektrum. Insofern verfolgen wir eine hybride Strategie und gehen risikodiversifiziert vor.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Elena Metz und Benjamin Hilbricht schreiben in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/im-norden-sind-wir-in-vielen-dingen-vorn-1" title="DMK-Vorsitzender Jan Pörksen: „Im Norden sind wir in vielen Dingen vorn“ - Tagesspiegel Background" target="_blank" >DMK-Vorsitzender Jan Pörksen: „Im Norden sind wir in vielen Dingen vorn“</a>« für tagesspiegel.de</p>
+<blockquote>
+<p><strong>Stichwort digitale Souveränität: Open Desk setzen Sie nicht ein, wie sieht es mit digitaler Souveränität generell aus?</strong></p>
+<p>Es ist ein Missverständnis zu denken, nur wer Open Desk benutzt, verwendet Open Source oder ist souverän. Wir verwenden ganz viel Open Source in zahlreichen Anwendungen. Im Moment wird in der zweifellos wichtigen Souveränitätsdebatte viel auf die Frage des Software-Einsatzes verengt. Das ergibt ein schiefes Bild.</p>
+<p><strong>Also bleiben Sie bei Microsoft?</strong></p>
+<p>Wir werden weiterhin Microsoft-Produkte nutzen. Man muss bedenken, wir sind ein Stadtstaat. Wir sind kommunale und Landesebene gemeinschaftlich und haben daher ein viel breiteres Anwendungsspektrum. Insofern verfolgen wir eine hybride Strategie und gehen risikodiversifiziert vor.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Microsoft in der Delos Cloud</title>
+      <link>https://maik.io/notes/2026-02-22-delos/</link>
+      <pubDate>Sun, 22 Feb 2026 11:11:11 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-02-22-delos/</guid>
+      <description>Eine kleine Zusammenfassung mit dem Stand der Dinge und offene Fragen.</description>
+      <content:encoded>
+      <![CDATA[
+
+
+<div class="goat svg-container ">
+  
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      font-family="ui-monospace, SFMono-Regular, 'SF Mono',Menlo, Monaco, Consolas, monospace;"
+      
+        viewBox="0 0 656 313"
+      >
+      <g transform='translate(8,16)'>
+<circle cx='192' cy='16' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='192' cy='32' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='192' cy='48' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='192' cy='64' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='192' cy='80' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='192' cy='96' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='192' cy='112' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='192' cy='128' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='192' cy='160' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='192' cy='176' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='192' cy='192' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='192' cy='208' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='192' cy='224' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='192' cy='240' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='192' cy='256' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='192' cy='272' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='208' cy='16' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='208' cy='32' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='208' cy='48' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='208' cy='64' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='208' cy='80' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='208' cy='96' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='208' cy='112' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='208' cy='128' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='208' cy='160' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='208' cy='176' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='208' cy='192' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='208' cy='208' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='208' cy='224' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='208' cy='240' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='208' cy='256' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='208' cy='272' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='224' cy='16' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='224' cy='32' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='224' cy='48' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='224' cy='64' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='224' cy='80' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='224' cy='96' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='224' cy='112' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='224' cy='128' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='224' cy='160' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='224' cy='176' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='224' cy='192' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='224' cy='208' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='224' cy='224' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='224' cy='240' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='224' cy='256' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='224' cy='272' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='240' cy='16' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='240' cy='32' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='240' cy='48' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='240' cy='64' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='240' cy='80' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='240' cy='96' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='240' cy='112' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='240' cy='128' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='240' cy='160' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='240' cy='176' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='240' cy='192' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='240' cy='208' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='240' cy='224' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='240' cy='240' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='240' cy='256' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='240' cy='272' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='256' cy='16' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='256' cy='32' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='256' cy='48' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='256' cy='64' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='256' cy='80' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='256' cy='96' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='256' cy='112' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='256' cy='128' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='256' cy='160' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='256' cy='176' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='256' cy='192' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='256' cy='208' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='256' cy='224' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='256' cy='240' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='256' cy='256' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='256' cy='272' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='272' cy='16' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='272' cy='32' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='272' cy='48' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='272' cy='64' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='272' cy='80' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='272' cy='96' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='272' cy='112' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='272' cy='128' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='272' cy='160' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='272' cy='176' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='272' cy='192' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='272' cy='208' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='272' cy='224' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='272' cy='240' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='272' cy='256' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='272' cy='272' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='288' cy='16' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='288' cy='32' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='288' cy='48' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='288' cy='64' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='288' cy='80' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='288' cy='96' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='288' cy='112' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='288' cy='128' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='288' cy='160' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='288' cy='176' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='288' cy='192' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='288' cy='208' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='288' cy='224' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='288' cy='240' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='288' cy='256' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='288' cy='272' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='304' cy='16' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='304' cy='32' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='304' cy='48' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='304' cy='64' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='304' cy='80' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='304' cy='96' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='304' cy='112' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='304' cy='128' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='304' cy='160' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='304' cy='176' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='304' cy='192' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='304' cy='208' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='304' cy='224' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='304' cy='240' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='304' cy='256' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='304' cy='272' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='336' cy='16' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='336' cy='32' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='336' cy='48' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='336' cy='64' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='336' cy='80' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='336' cy='96' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='336' cy='112' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='336' cy='128' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='336' cy='160' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='336' cy='176' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='336' cy='192' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='336' cy='208' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='336' cy='224' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='336' cy='240' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='336' cy='256' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='336' cy='272' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='352' cy='16' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='352' cy='32' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='352' cy='48' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='352' cy='64' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='352' cy='80' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='352' cy='96' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='352' cy='112' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='352' cy='128' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='352' cy='160' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='352' cy='176' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='352' cy='192' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='352' cy='208' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='352' cy='224' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='352' cy='240' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='352' cy='256' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='352' cy='272' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='368' cy='16' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='368' cy='32' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='368' cy='48' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='368' cy='64' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='368' cy='80' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='368' cy='96' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='368' cy='112' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='368' cy='128' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='368' cy='160' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='368' cy='176' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='368' cy='192' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='368' cy='208' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='368' cy='224' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='368' cy='240' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='368' cy='256' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='368' cy='272' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='384' cy='16' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='384' cy='32' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='384' cy='48' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='384' cy='64' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='384' cy='80' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='384' cy='96' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='384' cy='112' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='384' cy='128' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='384' cy='160' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='384' cy='176' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='384' cy='192' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='384' cy='208' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='384' cy='224' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='384' cy='240' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='384' cy='256' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='384' cy='272' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='400' cy='16' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='400' cy='32' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='400' cy='48' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='400' cy='64' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='400' cy='80' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='400' cy='96' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='400' cy='112' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='400' cy='128' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='400' cy='160' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='400' cy='176' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='400' cy='192' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='400' cy='208' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='400' cy='224' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='400' cy='240' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='400' cy='256' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='400' cy='272' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='416' cy='16' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='416' cy='32' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='416' cy='48' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='416' cy='64' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='416' cy='80' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='416' cy='96' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='416' cy='112' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='416' cy='128' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='416' cy='160' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='416' cy='176' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='416' cy='192' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='416' cy='208' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='416' cy='224' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='416' cy='240' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='416' cy='256' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='416' cy='272' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='432' cy='16' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='432' cy='32' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='432' cy='48' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='432' cy='64' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='432' cy='80' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='432' cy='96' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='432' cy='112' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='432' cy='128' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='432' cy='160' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='432' cy='176' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='432' cy='192' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='432' cy='208' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='432' cy='224' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='432' cy='240' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='432' cy='256' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='432' cy='272' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='448' cy='16' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='448' cy='32' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='448' cy='48' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='448' cy='64' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='448' cy='80' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='448' cy='96' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='448' cy='112' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='448' cy='128' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='448' cy='160' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='448' cy='176' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='448' cy='192' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='448' cy='208' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='448' cy='224' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='448' cy='240' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='448' cy='256' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='448' cy='272' r='6' stroke='currentColor' fill='currentColor'></circle>
+</g>
+
+      
+
+      <style>
+        svg circle[fill="#fff"] {
+          fill: none;
+          stroke: var(--primary);
+        }
+        svg circle[fill="currentColor"] {
+          fill: var(--primary);
+          stroke: var(--primary);
+        }
+      </style>
+    </svg>
+  
+</div>
+<p>In den letzten Wochen ist es relativ ruhig um die Berichterstattung zu Delos Cloud geworden und wie das am ende des Tages alles funktionieren soll. In der Vergangenheit habe ich relavante Artikel hier kurz abgelegt und möchte nun kurz mal zusammenfassen was die Ist-Situation meiner Wahrnehmung nach ist.</p>
+<p>Ich habe das getan, weil ich wissen wollte welche Aussagen und Fragen in der Vergangenheit beantwortet bzw. wiederlegt wurden und was noch offen ist. Ich wollte das wissen um ein Gefühl dafür zu bekommen wie unsouverän die Delos Cloud denn nun wirklich ist.</p>
+<h2 id="was-ist-die-delos-cloud">Was ist die Delos Cloud?</h2>
+<p>Die <a href="https://www.deloscloud.de/index.html" target="_blank" >Delos Cloud</a> ist eine Plattform für die deutsche öffentliche Verwaltung. Technisch basiert sie auf Microsoft-Technologie. Der Betrieb soll in deutschen Rechenzentren mit sicherheitsüberprüftem Personal erfolgen.</p>
+<p>Delos beschreibt das Modell als eigenständigen Cloud-Betrieb ohne Zugriffsmöglichkeit durch Microsoft im operativen Betrieb. Auf der Website ist von „Unabhängigkeit von Microsoft“ sowie von „auditierten und behörden-kontrollierten Updates“ die Rede.</p>
+<p>Dieses Betriebsmodell ist der Kern des Souveränitätsversprechens. Die Idee ist, Microsoft-Technologie zu nutzen, ohne Microsoft operativen Zugriff auf die Plattform zu geben. Damit rückt zwangsläufig die Frage in den Mittelpunkt, wer die Kontrolle über den Quellcode hat und wie im Krisenfall ein Weiterbetrieb sichergestellt werden soll. Genau an dieser Stelle kommt das angekündigte Quellcode-Repository ins Spiel.</p>
+<h2 id="quellcode-repository-in-der-schweiz">Quellcode-Repository in der Schweiz</h2>
+<p>Microsoft hat im Rahmen seiner „European Digital Commitments“ <a href="https://blogs.microsoft.com/on-the-issues/2025/04/30/european-digital-commitments/" target="_blank" >angekündigt</a>, Backup-Kopien seines Codes in einem „secure repository in Switzerland“ vorzuhalten. Zudem sollen europäische Partner rechtliche Nutzungsrechte erhalten, falls dies für die Aufrechterhaltung des Betriebs erforderlich werde .</p>
+<p>Als Szenario wird beschrieben, dass Microsoft durch gerichtliche oder staatliche Anordnung gezwungen werden könnte, Dienste auszusetzen. Für diesen Fall soll ein Mechanismus bestehen, der den Weiterbetrieb ermöglicht.</p>
+<p>In der zitierten Quelle findet sich kein Hinweis darauf, in welchem zeitlichen Abstand dieses Repository aktualisiert wird. Auch zu vertraglich festgelegten Synchronisationsfristen habe ich dort keinen Hinweis gefunden.</p>
+<p>In der Meldung von Microsoft wird von „legal rights to access and use the code“ gesprochen.</p>
+<ul>
+<li>Es wird von „use“ (nutzen) gesprochen.</li>
+<li>Es wird nicht von Eigentumsübertragung gesprochen.</li>
+<li>Es wird nicht ausdrücklich von Weiterentwicklung oder Forking gesprochen.</li>
+</ul>
+<h2 id="update-prozess-in-der-laufenden-installation">Update-Prozess in der laufenden Installation</h2>
+<p>Delos spricht auf ihrer Website von „auditierten und behörden-kontrollierten Updates“.</p>
+<p>Die Bundesdruckerei <a href="https://www.bundesdruckerei.de/en/innovation-hub/case-study-delos-cloud-tls-certificates" target="_blank" >konkretisiert</a>, Updates würden erst nach Prüfung durch Delos Cloud und unter offizieller Aufsicht installiert.</p>
+<p>In den genannten Veröffentlichungen findet sich kein Hinweis auf definierte Fristen für sicherheitskritische Patches oder auf veröffentlichte Service-Level-Vereinbarungen zur Patch-Geschwindigkeit.</p>
+<p>In einem Bericht der Süddeutschen Zeitung wird Delos-Geschäftsführer Nikolaus Hagl mit der Aussage zitiert, man könne den Betrieb für <a href="https://www.sz-dossier.de/tiefgaenge/2025-03-25-wenn-trump-den-schalter-umlegt-wie-lange-laeuft-die-delos-cloud-83e34bce" target="_blank" >mindestens sechs Monate</a> aufrechterhalten, selbst wenn Microsoft keine Updates mehr liefern würde.</p>
+<h2 id="juristische-einordnung-zum-cloud-act">Juristische Einordnung zum CLOUD Act</h2>
+<p>Microsoft <a href="https://www.microsoft.com/en-us/corporate-responsibility/reports/government-requests/customer-data" target="_blank" >beschreibt</a> auf seiner Transparenzseite, wie staatliche Datenanfragen geprüft werden und unter welchen rechtlichen Voraussetzungen Daten herausgegeben werden.</p>
+<p>Die Wissenschaftlichen Dienste des Deutschen Bundestages weisen darauf hin, dass die Reichweite vom konkreten Kontrollverhältnis abhängt.</p>
+<p>In diesen <a href="https://www.bundestag.de/resource/blob/990440/baf5c0d018ff7cdbfc08edf0f4ce6e64/WD-3-105-23-pdf.pdf" target="_blank" >Dokumenten</a> findet sich kein Hinweis darauf, dass der CLOUD Act allein wegen eines Vertrags mit einer europäischen Gesellschaft nicht greife. Maßgeblich ist die Frage der Kontrolle.</p>
+<p>Ob der CLOUD Act angewendet werden darf, kann oder wird, lässt sich derzeit nicht abschließend beurteilen. Das wird sich erst im weiteren Verlauf der Auseinandersetzung zeigen.</p>
+<h2 id="preisgestaltung-produktstrategie-und-wirtschaftliche-abhängigkeit">Preisgestaltung, Produktstrategie und wirtschaftliche Abhängigkeit</h2>
+<p>Microsoft hat in den vergangenen Jahren mehrfach die Preise für Microsoft-365-Abonnements erhöht. Bereits 2022 wurden zahlreiche Business- und Enterprise-Pläne teurer, weitere Anpassungen folgten. Über Umfang und zeitliche Abfolge dieser Preiserhöhungen hat unter anderem Heise Online <a href="https://www.heise.de/news/Microsoft-erhoeht-Preise-fuer-Microsoft-365-ab-Juli-2026-deutlich-11103864.html" target="_blank" >berichtet</a>.
+Parallel dazu wurden neue Funktionen, darunter KI-Dienste wie Copilot, in die Produktlinien <a href="https://blogs.microsoft.com/blog/2023/03/16/introducing-microsoft-365-copilot/" target="_blank" >integriert</a>. Solche Erweiterungen verändern Funktionsumfang und Kostenstruktur der Angebote.</p>
+<p>Produkt- und Preisentscheidungen werden zentral für einen globalen Markt aus Privatnutzern und Unternehmen getroffen. Öffentliche Institutionen sind dabei eine Nutzergruppe unter vielen. Wenn Funktionen erweitert oder Pakete neu zugeschnitten werden, betrifft das grundsätzlich alle Lizenznehmer.</p>
+<p>Öffentliche Einrichtung möchte aber auch nur das bezahlen müssen was sie nutzen, im genannten Beispiel Copilot werden die meisten öffentlichen Einrichtungen keinen Nutzen davon haben, müssen die Entwicklung und den betrieb aber mitfinanzieren.</p>
+<p>Es ist daher nicht davon auszugehen, dass Microsoft die Bedürfnisse von Kunden mit Verwaltungsaufgaben berücksichtigt oder ihnen Einflussmöglichkeiten einräumt.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>openDesk und die Realität digitaler Souveränität</title>
+      <link>https://maik.io/notes/2026-02-16-opendesk-und-die-realitaet-digitaler-souveraenitaet/</link>
+      <pubDate>Mon, 16 Feb 2026 22:01:53 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-02-16-opendesk-und-die-realitaet-digitaler-souveraenitaet/</guid>
+      <description>&lt;p&gt;Seit dem politischen Kurswechsel im Weißen Haus werden die Forderungen nach digitaler Souveränität lauter. Unabhängig davon, wer dort regiert, ist es sinnvoll, dass sich ein Land technisch unabhängig machen kann.&lt;/p&gt;
+&lt;p&gt;In der Debatte fällt häufig der Name »&lt;a href=&#34;https://www.opendesk.eu/de&#34; title=&#34;Die Office-Suite für die Öffentliche Verwaltung | openDesk&#34; target=&#34;_blank&#34; &gt;openDesk&lt;/a&gt;«. Die Suite gilt vielen als Allzweckwaffe gegen Microsoft. Wer die Google Suite kennt, kann sich openDesk ähnlich vorstellen, allerdings mit weniger Funktionen. Das ist kein Mangel, sondern Folge des Konzepts. openDesk wurde für die Anforderungen deutscher Verwaltungen entwickelt, nicht für die private Nutzung.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Seit dem politischen Kurswechsel im Weißen Haus werden die Forderungen nach digitaler Souveränität lauter. Unabhängig davon, wer dort regiert, ist es sinnvoll, dass sich ein Land technisch unabhängig machen kann.</p>
+<p>In der Debatte fällt häufig der Name »<a href="https://www.opendesk.eu/de" title="Die Office-Suite für die Öffentliche Verwaltung | openDesk" target="_blank" >openDesk</a>«. Die Suite gilt vielen als Allzweckwaffe gegen Microsoft. Wer die Google Suite kennt, kann sich openDesk ähnlich vorstellen, allerdings mit weniger Funktionen. Das ist kein Mangel, sondern Folge des Konzepts. openDesk wurde für die Anforderungen deutscher Verwaltungen entwickelt, nicht für die private Nutzung.</p>
+<p>openDesk geht auf die <a href="https://www.youtube.com/watch?v=bpoGLz76-hY" target="_blank" >dPhoenixSuite</a> von Dataport zurück. Diese Suite war nicht vollständig Open Source. Von einer vierstelligen Zahl an Softwareartefakten standen drei nicht unter einer Open-Source-Lizenz. Es handelte sich um Komponenten derselben Hersteller, die heute auch in openDesk vertreten sind. Dafür gab es deutliche <a href="https://www.linux-magazin.de/ausgaben/2023/07/dataport-phoenix/" target="_blank" >Kritik</a>. Trotz <a href="https://www.ndr.de/nachrichten/schleswig-holstein/it-dienstleister-dataport-macht-90-millionen-euro-verlust,dataport-100.html" target="_blank" >hoher Kosten</a> brachte Dataport die dPhoenixSuite auf <a href="https://www.kommune21.de/k21-meldungen/dphoenixsuite-3-0-veroeffentlicht/" target="_blank" >drei</a> Hauptversionen. Zugunsten des openDesk wurde die Entwicklung <a href="https://www.dataport.de/nachricht/abschluss-des-programms-phoenix-dataport-uebergibt-digitalen-arbeitsplatz-an-zendis/" target="_blank" >eingestellt</a>.</p>
+<p>Seit <a href="https://download.fsfe.org/policy/Dataport_BMI_answers.pdf" target="_blank" >Anfang 2024</a> liegt die Weiterentwicklung von openDesk beim Zentrum für Digitale Souveränität der Öffentlichen Verwaltung, kurz Zendis. Bislang wurde <a href="https://opencode.de/de/software/open-desk-1317" target="_blank" >Version 1.12.0</a> veröffentlicht. Für <a href="https://web.archive.org/web/20250519175555/https://www.opendesk.eu/de/roadmap" target="_blank" >Oktober 2025</a> waren weitergehende Pläne angekündigt, darunter Version 2.1, eine mobile Anwendung und Funktionen mit künstlicher Intelligenz.</p>
+<p>Mit <a href="https://www.zendis.de/newsroom/presse/zendis-erteilt-zuschlag-fuer-rahmenvertrag-fuer-opendesk-enterprise-edition-und-saas-angebot" target="_blank" >StackIT und B1 Systems</a> stehen erfahrene Partner an der Seite des Projekts. Es fehlt nicht an fachlicher Kompetenz. Entscheidend sind politischer Wille und eine verlässliche Finanzierung. Diese Finanzierung kann man dem ZenDiS nur weiterhin wünschen.</p>
+<p>Wenn das Digitalministerium eine souveräne Lösung nicht ausreichend finanziert, liegt der Gedanke nahe, dass eine Verwaltungsgemeinschaft die Weiterentwicklung übernimmt. Für ein Open-Source-Projekt wäre das naheliegend. In der Praxis tun sich Verwaltungen damit schwer. Sie sind es gewohnt, Leistungen zu beschaffen. Eigene Entwicklungen entstehen oft isoliert statt in Kooperation. Open Source wird eingekauft, eine substanzielle Beteiligung bleibt selten.</p>
+<p>Das mag negativ klingen, ist jedoch so nicht gemeint. Es reicht nicht, nach openDesk zu rufen und damit digitale Souveränität zu erwarten. Das Problem ist komplex. Verantwortung tragen politische Mandatsträger auf allen Ebenen, vom Bürgermeister bis zum Bundeskanzler. Souveränität lässt sich nicht einkaufen. Sie entsteht durch eigenes Handeln.</p>
+<p>Über Ländergrenzen hinweg betrachtet gilt <a href="https://github.com/suitenumerique" target="_blank" >La Suite numérique</a> als französische Version von openDesk. Der Funktionsumfang ist kleiner, dafür wird die Plattform sehr aktiv weiterentwickelt.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Proprietäre Systeme würden immer eine strukturelle Abhängigkeit erzeugen</title>
+      <link>https://maik.io/notes/2026-02-09-proprietaere-systeme-wuerden-immer-eine-strukturelle-abhaengigkeit-erzeugen/</link>
+      <pubDate>Mon, 09 Feb 2026 12:01:15 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-02-09-proprietaere-systeme-wuerden-immer-eine-strukturelle-abhaengigkeit-erzeugen/</guid>
+      <description>&lt;p&gt;tagesspiegel.de schreibt in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/minister-schroedter-kritisiert-geplante-neudefinition-der-bundesregierung&#34; title=&#34;Digitale Souveränität: Minister Schrödter kritisiert geplante Neudefinition der Bundesregierung - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;Digitale Souveränität: Minister Schrödter kritisiert geplante Neudefinition der Bundesregierung&lt;/a&gt;«&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Wirkliche Souveränität ist daher nach Ansicht Schrödters nur mit Open Source erreichbar. „Digitale Souveränität ist schlicht keine Governancefrage, sondern eine der technischen Eigentums- und Kontrollarchitektur“, schreibt Schrödter. „Die Fähigkeiten und Möglichkeiten, die die Sicherung digitaler Souveränität erfordert, lassen sich nicht vertraglich herstellen und auch nicht regulatorisch erzwingen, solange der Quellcode und die Verfügungsgewalt über die zentrale technologische Basis außerhalb staatlicher Kontrolle liegen.“ Proprietäre Systeme würden immer eine strukturelle Abhängigkeit erzeugen, Open Source kehre dieses Verhältnis um.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>tagesspiegel.de schreibt in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/minister-schroedter-kritisiert-geplante-neudefinition-der-bundesregierung" title="Digitale Souveränität: Minister Schrödter kritisiert geplante Neudefinition der Bundesregierung - Tagesspiegel Background" target="_blank" >Digitale Souveränität: Minister Schrödter kritisiert geplante Neudefinition der Bundesregierung</a>«</p>
+<blockquote>
+<p>Wirkliche Souveränität ist daher nach Ansicht Schrödters nur mit Open Source erreichbar. „Digitale Souveränität ist schlicht keine Governancefrage, sondern eine der technischen Eigentums- und Kontrollarchitektur“, schreibt Schrödter. „Die Fähigkeiten und Möglichkeiten, die die Sicherung digitaler Souveränität erfordert, lassen sich nicht vertraglich herstellen und auch nicht regulatorisch erzwingen, solange der Quellcode und die Verfügungsgewalt über die zentrale technologische Basis außerhalb staatlicher Kontrolle liegen.“ Proprietäre Systeme würden immer eine strukturelle Abhängigkeit erzeugen, Open Source kehre dieses Verhältnis um.</p>
+</blockquote>
+<p>Ich halte es für sinnvoll, Dirk Schrödter in Debatten über digitale Souveränität und Open Source in der Verwaltung stärker einzubeziehen. Schleswig-Holstein ist bislang das einzige Bundesland, das diesen Weg konsequent verfolgt. Andere Länder beobachten die Entwicklung seit Jahren oder entscheiden sich bewusst gegen einen solchen Kurs.</p>
+<p>Gleichzeitig ist die Gleichsetzung von Open Source und digitaler Souveränität nicht zutreffend und die Aussagen &ldquo;Proprietäre Systeme würden immer eine strukturelle Abhängigkeit erzeugen&rdquo; ist nicht korrekt. Beides ist nicht identisch und schließt sich auch nicht gegenseitig ein. Diese Unterscheidung lässt sich nicht in einem kurzen Statement zu einer Pressemeldung erläutern. Dafür braucht es einen eigenen Text. To be continued.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Plan B</title>
+      <link>https://maik.io/notes/2026-02-04-plan-b/</link>
+      <pubDate>Wed, 04 Feb 2026 06:14:24 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-02-04-plan-b/</guid>
+      <description>&lt;p&gt;tagesspiegel.de schreibt in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/plan-b-fuer-digitale-souveraenitaet&#34; title=&#34;Neudefinition der Bundesregierung: Plan B für digitale Souveränität - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;Neudefinition der Bundesregierung: Plan B für digitale Souveränität&lt;/a&gt;«&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Inhaltlich entscheidend sei die Verfügbarkeit von Alternativen und Wahlmöglichkeiten. „Unsere Definition von Souveränität ist es, immer einen Plan B zu haben“, sagte Hölscher bei einer Veranstaltung des Bitkom. Schon im Januar hatte Tagesspiegel Background berichtet, dass die Wechselfähigkeit von Systemen ein wichtiges Element der Definition werden soll. Auch die Einflussfähigkeit auf Anbieter, technologische Gestaltungsfähigkeit, die Resilienz der Infrastruktur und die Förderung wirtschaftlicher Wertschöpfungsfähigkeit sind Teil der Begriffsbestimmung.&lt;/p&gt;
+&lt;p&gt;Die Neudefinition ist aber innerhalb der Bundesregierung noch nicht final abgestimmt. Im nächsten Schritt soll die Definition auch mit Frankreich diskutiert werden, Ziel ist eine gemeinsame Definition.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>tagesspiegel.de schreibt in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/plan-b-fuer-digitale-souveraenitaet" title="Neudefinition der Bundesregierung: Plan B für digitale Souveränität - Tagesspiegel Background" target="_blank" >Neudefinition der Bundesregierung: Plan B für digitale Souveränität</a>«</p>
+<blockquote>
+<p>Inhaltlich entscheidend sei die Verfügbarkeit von Alternativen und Wahlmöglichkeiten. „Unsere Definition von Souveränität ist es, immer einen Plan B zu haben“, sagte Hölscher bei einer Veranstaltung des Bitkom. Schon im Januar hatte Tagesspiegel Background berichtet, dass die Wechselfähigkeit von Systemen ein wichtiges Element der Definition werden soll. Auch die Einflussfähigkeit auf Anbieter, technologische Gestaltungsfähigkeit, die Resilienz der Infrastruktur und die Förderung wirtschaftlicher Wertschöpfungsfähigkeit sind Teil der Begriffsbestimmung.</p>
+<p>Die Neudefinition ist aber innerhalb der Bundesregierung noch nicht final abgestimmt. Im nächsten Schritt soll die Definition auch mit Frankreich diskutiert werden, Ziel ist eine gemeinsame Definition.</p>
+</blockquote>
+<h2 id="begriffserklärung">Begriffserklärung:</h2>
+<div class="md-columns">
+
+<div class="markdown-inner">
+
+
+<h3>deutsche digitale Souveränität, die</h3>
+<small>[ˈdɔʏ̯tʃə digiˈtaːlə zoveʁɛniˈtɛːt]</small>
+<br><br>
+<b>Bedeutung:</b><br>
+Überzeugung, dass ein Plan B zwingend existieren muss, selbst wenn feststeht, dass Plan A niemals verlassen wird.
+
+
+</div>
+
+<div class="markdown-inner">
+
+
+<h3>europeische digitale Souveränität, die</h3>
+<small>[ˌʔøʏ̯ʁoˈpɛːɪʃə digiˈtaːlə zoveʁɛniˈtɛːt]</small>
+<br><br>
+<b>Bedeutung:</b><br>
+Aufforderung, verdammt noch mal das zu tun, was Deutschland und Frankreich für richtig halten.
+
+
+</div>
+
+</div>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Langfristig in Deutschland halten</title>
+      <link>https://maik.io/notes/2026-02-02-langfristig-in-deutschland-halten/</link>
+      <pubDate>Mon, 02 Feb 2026 08:27:32 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-02-02-langfristig-in-deutschland-halten/</guid>
+      <description>&lt;p&gt;Christina Rieke Lang und Philip von Haehling schreiben in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/warum-aufgabenneuordnung-und-digitale-plattform-zusammengedacht-werden-muessen&#34; title=&#34;„Work and Stay“-Agentur: Warum Aufgabenneuordnung und digitale Plattform zusammengedacht werden müssen - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;„Work and Stay“-Agentur: Warum Aufgabenneuordnung und digitale Plattform zusammengedacht werden müssen&lt;/a&gt;« für tagesspiegel.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Wenn Deutschland seinen Wohlstand sichern will, sind wir auf die Einwanderung Hunderttausender qualifizierter Arbeitskräfte angewiesen – jedes Jahr. Und auf Verwaltungsprozesse, die das schnell und verlässlich ermöglichen.&lt;/p&gt;
+&lt;p&gt;Deutschland konkurriert mit attraktiven Industrieländern wie Kanada, Großbritannien, der Schweiz oder Australien um die besten Talente weltweit. Um da mitzuhalten, brauchen wir eine Vision, die darüber hinausgeht, Fachkräfte nur anzuwerben. Wir müssen Fachkräfte langfristig in Deutschland halten. Erwerbsmigration sollte daher als Gesamtprozess betrachtet werden: von der Anwerbung über Visa, Arbeitserlaubnis und Aufenthaltstitel bis zum Wechsel des Arbeitgebers und langfristige Perspektiven für Familienangehörige.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Christina Rieke Lang und Philip von Haehling schreiben in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/warum-aufgabenneuordnung-und-digitale-plattform-zusammengedacht-werden-muessen" title="„Work and Stay“-Agentur: Warum Aufgabenneuordnung und digitale Plattform zusammengedacht werden müssen - Tagesspiegel Background" target="_blank" >„Work and Stay“-Agentur: Warum Aufgabenneuordnung und digitale Plattform zusammengedacht werden müssen</a>« für tagesspiegel.de</p>
+<blockquote>
+<p>Wenn Deutschland seinen Wohlstand sichern will, sind wir auf die Einwanderung Hunderttausender qualifizierter Arbeitskräfte angewiesen – jedes Jahr. Und auf Verwaltungsprozesse, die das schnell und verlässlich ermöglichen.</p>
+<p>Deutschland konkurriert mit attraktiven Industrieländern wie Kanada, Großbritannien, der Schweiz oder Australien um die besten Talente weltweit. Um da mitzuhalten, brauchen wir eine Vision, die darüber hinausgeht, Fachkräfte nur anzuwerben. Wir müssen Fachkräfte langfristig in Deutschland halten. Erwerbsmigration sollte daher als Gesamtprozess betrachtet werden: von der Anwerbung über Visa, Arbeitserlaubnis und Aufenthaltstitel bis zum Wechsel des Arbeitgebers und langfristige Perspektiven für Familienangehörige.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Wir finanzieren unsere Abhängigkeit</title>
+      <link>https://maik.io/notes/2026-01-24-wir-finanzieren-unsere-abhaengigkeit/</link>
+      <pubDate>Sat, 24 Jan 2026 14:00:23 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-01-24-wir-finanzieren-unsere-abhaengigkeit/</guid>
+      <description>&lt;p&gt;Marcel Rosenbach interviewt Francesca Bria in »&lt;a href=&#34;https://www.spiegel.de/netzwelt/eurostack-initiatorin-francesca-bria-so-wird-der-deutsche-staat-digital-unabhaengig-a-02e4678c-a460-4acd-90e4-9ca6a820e64b&#34; title=&#34;EuroStack-Initiatorin Francesca Bria: So wird der deutsche Staat digital unabhängig - DER SPIEGEL&#34; target=&#34;_blank&#34; &gt;EuroStack-Initiatorin Francesca Bria: So wird der deutsche Staat digital unabhängig&lt;/a&gt;« für spiegel.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Wirkungsvoller wäre ohnehin etwas anderes: 300 Milliarden Euro an privatem Kapital verlassen Europa jährlich und fließen in die US-Kapitalmärkte. Und wir finanzieren unsere Abhängigkeit auch noch mit unseren Steuergeldern – durch öffentliche Aufträge an US‑Technologiekonzerne. Big Tech zu besteuern, ist richtig. Vor allem sollten wir diese Firmen aber nicht weiter mit öffentlichen Geldern für Dienstleistungen päppeln, die europäische Unternehmen genauso gut erbringen könnten. Die EU hat zudem ein wirkungsvolles Instrument, wenn ausländische Mächte Druck ausüben, um politische Veränderungen zu erzwingen – wie es die USA bei der EU-Digitalregulierung versuchen. Frankreich hat zu Recht gefordert, dieses »Anti-Zwang-Instrument« zu aktivieren, nicht nur für den Handel, auch für digitale Dienstleistungen.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Marcel Rosenbach interviewt Francesca Bria in »<a href="https://www.spiegel.de/netzwelt/eurostack-initiatorin-francesca-bria-so-wird-der-deutsche-staat-digital-unabhaengig-a-02e4678c-a460-4acd-90e4-9ca6a820e64b" title="EuroStack-Initiatorin Francesca Bria: So wird der deutsche Staat digital unabhängig - DER SPIEGEL" target="_blank" >EuroStack-Initiatorin Francesca Bria: So wird der deutsche Staat digital unabhängig</a>« für spiegel.de</p>
+<blockquote>
+<p>Wirkungsvoller wäre ohnehin etwas anderes: 300 Milliarden Euro an privatem Kapital verlassen Europa jährlich und fließen in die US-Kapitalmärkte. Und wir finanzieren unsere Abhängigkeit auch noch mit unseren Steuergeldern – durch öffentliche Aufträge an US‑Technologiekonzerne. Big Tech zu besteuern, ist richtig. Vor allem sollten wir diese Firmen aber nicht weiter mit öffentlichen Geldern für Dienstleistungen päppeln, die europäische Unternehmen genauso gut erbringen könnten. Die EU hat zudem ein wirkungsvolles Instrument, wenn ausländische Mächte Druck ausüben, um politische Veränderungen zu erzwingen – wie es die USA bei der EU-Digitalregulierung versuchen. Frankreich hat zu Recht gefordert, dieses »Anti-Zwang-Instrument« zu aktivieren, nicht nur für den Handel, auch für digitale Dienstleistungen.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Is the least important thing.</title>
+      <link>https://maik.io/notes/2026-01-21-nadella-talks-ai-sovereignty-at-the-world-economic-forum-the-register/</link>
+      <pubDate>Wed, 21 Jan 2026 21:04:26 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-01-21-nadella-talks-ai-sovereignty-at-the-world-economic-forum-the-register/</guid>
+      <description>&lt;p&gt;Richard Speed schreibt in »&lt;a href=&#34;https://www.theregister.com/2026/01/21/nadella_ai_sovereignty_wef/&#34; title=&#34;Nadella talks AI sovereignty at the World Economic Forum • The Register&#34; target=&#34;_blank&#34; &gt;Nadella talks AI sovereignty at the World Economic Forum&lt;/a&gt;« für theregister.com&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;He added: &amp;ldquo;In fact, the datacenter, where it runs, is the least important thing.&amp;rdquo;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Bemerkenswert ist, wie Microsoft gemeinsam mit SAP Delos ein souveränes Office aus einem deutschen Rechenzentrum vermarktet, während der eigene CEO an anderer Stelle erklärt, dass dies nichts mit Souveränität zu tun hat.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Richard Speed schreibt in »<a href="https://www.theregister.com/2026/01/21/nadella_ai_sovereignty_wef/" title="Nadella talks AI sovereignty at the World Economic Forum • The Register" target="_blank" >Nadella talks AI sovereignty at the World Economic Forum</a>« für theregister.com</p>
+<blockquote>
+<p>He added: &ldquo;In fact, the datacenter, where it runs, is the least important thing.&rdquo;</p>
+</blockquote>
+<p>Bemerkenswert ist, wie Microsoft gemeinsam mit SAP Delos ein souveränes Office aus einem deutschen Rechenzentrum vermarktet, während der eigene CEO an anderer Stelle erklärt, dass dies nichts mit Souveränität zu tun hat.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Souveränitätsbarometer</title>
+      <link>https://maik.io/notes/2026-01-08-souveraenitaetsbarometer/</link>
+      <pubDate>Thu, 08 Jan 2026 21:28:43 +0100</pubDate>
+      <guid>https://maik.io/notes/2026-01-08-souveraenitaetsbarometer/</guid>
+      <description>&lt;p&gt;Die Next:Public GmbH hat gemeinsam mit Partnern aus der öffentlichen Verwaltung den »&lt;a href=&#34;https://nextpublic.de/studie/souveraenitaetsbarometer/&#34; title=&#34;Souveränitätsbarometer der öffentlichen IT&#34; target=&#34;_blank&#34; &gt;Souveränitätsbarometer der öffentlichen IT&lt;/a&gt;« veröffentlicht. Grundlage sind Befragungen in Bundes-, Landes- und Kommunalverwaltungen sowie bei öffentlichen IT-Dienstleistern und an Universitäten und Hochschulen.&lt;/p&gt;
+&lt;p&gt;Zentrale Erkenntnis der Studie ist die starke Abhängigkeit weiter Teile der Verwaltung von internationalen IT-Anbietern. Rund zwei Drittel der befragten Organisationen sind insbesondere bei Bürosoftware und Betriebssystemen auf solche Anbieter angewiesen. Wechselmöglichkeiten gelten häufig als begrenzt, die Cloud-Transformation wird zugleich als möglicher Ansatzpunkt gesehen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Die Next:Public GmbH hat gemeinsam mit Partnern aus der öffentlichen Verwaltung den »<a href="https://nextpublic.de/studie/souveraenitaetsbarometer/" title="Souveränitätsbarometer der öffentlichen IT" target="_blank" >Souveränitätsbarometer der öffentlichen IT</a>« veröffentlicht. Grundlage sind Befragungen in Bundes-, Landes- und Kommunalverwaltungen sowie bei öffentlichen IT-Dienstleistern und an Universitäten und Hochschulen.</p>
+<p>Zentrale Erkenntnis der Studie ist die starke Abhängigkeit weiter Teile der Verwaltung von internationalen IT-Anbietern. Rund zwei Drittel der befragten Organisationen sind insbesondere bei Bürosoftware und Betriebssystemen auf solche Anbieter angewiesen. Wechselmöglichkeiten gelten häufig als begrenzt, die Cloud-Transformation wird zugleich als möglicher Ansatzpunkt gesehen.</p>
+<p>Ein Detail der Ergebnisse verdeutlicht die Struktur dieser Abhängigkeiten:</p>
+<blockquote>
+<p><strong>Standardsoftware als Nadelöhr</strong>
+Die größten Abhängigkeiten bestehen dort, wo alltägliche Arbeit passiert: bei Bürosoft­ware (81 %), Betriebssystemen (77 %) und Kollaborationstools (47 %). Fachverfahren<br>
+bilden mit nur 19 % die Ausnahme – hier greifen Verwaltungen häufiger auf nationale<br>
+oder selbst entwickelte Lösungen zurück.</p>
+</blockquote>
+<p>Die Ergebnisse zeigen, dass nicht Fachanwendungen das Hauptproblem darstellen, sondern weit verbreitete Standardlösungen, die von nahezu allen Verwaltungen genutzt werden. Damit wird deutlich, dass gemeinsame Ansätze auf europäischer Ebene grundsätzlich möglich wären, etwa bei der Nutzung einheitlicher Standards für Bürosoftware und Betriebssysteme.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>KI &amp; Salesforce</title>
+      <link>https://maik.io/notes/2026-01-06-ki-and-salesforce/</link>
+      <pubDate>Tue, 06 Jan 2026 17:53:22 +0100</pubDate>
+      <guid>https://maik.io/notes/2026-01-06-ki-and-salesforce/</guid>
+      <description>&lt;p&gt;Salesforce hat vor einiger Zeit in großem Umfang Stellen abgebaut und stark auf KI gesetzt. &lt;a href=&#34;https://timesofindia.indiatimes.com/technology/tech-news/after-laying-off-4000-employees-and-automating-with-ai-agents-salesforce-executives-admit-we-were-more-confident-about-/articleshow/126121875.cms&#34; title=&#34;After claiming to redeploy 4,000 employees and automating their work with AI agents, Salesforce executives admit: We were more confident about…. - The Times of India&#34; target=&#34;_blank&#34; &gt;Nun zeigt sich&lt;/a&gt;, dass die Technologie fehleranfällig ist. Unklar bleibt, ob das Management unfähig war, naiv gehandelt hat oder einem makaberen Humor folgte.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Salesforce hat vor einiger Zeit in großem Umfang Stellen abgebaut und stark auf KI gesetzt. <a href="https://timesofindia.indiatimes.com/technology/tech-news/after-laying-off-4000-employees-and-automating-with-ai-agents-salesforce-executives-admit-we-were-more-confident-about-/articleshow/126121875.cms" title="After claiming to redeploy 4,000 employees and automating their work with AI agents, Salesforce executives admit: We were more confident about…. - The Times of India" target="_blank" >Nun zeigt sich</a>, dass die Technologie fehleranfällig ist. Unklar bleibt, ob das Management unfähig war, naiv gehandelt hat oder einem makaberen Humor folgte.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Augenwischerei</title>
+      <link>https://maik.io/notes/2025-12-15-augenwischerei/</link>
+      <pubDate>Mon, 15 Dec 2025 06:45:43 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-12-15-augenwischerei/</guid>
+      <description>&lt;p&gt;Sheila Beladinejad schreibt in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/roaming-free-europas-paradoxon-der-ki-souveraenitaet&#34; title=&#34;KI-Souveränität: Roaming Free: Europas Paradoxon der KI-Souveränität - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;KI-Souveränität: Roaming Free: Europas Paradoxon der KI-Souveränität&lt;/a&gt;« für tagesspiegel.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;In Deutschland steht die Partnerschaft „Open AI for Germany” von SAP für den öffentlichen Sektor exemplarisch für dieses Problem. Vermarktet als Souveränität – „gebaut in Deutschland, für Deutschland” – entpuppt sich der Deal als Augenwischerei. Abhängigkeit von Anbietern wird als Unabhängigkeit verkauft. Der öffentliche Sektor wird aus Steuergeldern finanziert. Wenn er KI-Dienste einkauft, bezahlt er damit unmittelbar den Aufbau der Infrastruktur. Deshalb müssen auch die Vertragsbedingungen offengelegt werden – etwa die Regelungen zu Ausstiegsrechten, Interoperabilität und den Umweltauswirkungen.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Sheila Beladinejad schreibt in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/roaming-free-europas-paradoxon-der-ki-souveraenitaet" title="KI-Souveränität: Roaming Free: Europas Paradoxon der KI-Souveränität - Tagesspiegel Background" target="_blank" >KI-Souveränität: Roaming Free: Europas Paradoxon der KI-Souveränität</a>« für tagesspiegel.de</p>
+<blockquote>
+<p>In Deutschland steht die Partnerschaft „Open AI for Germany” von SAP für den öffentlichen Sektor exemplarisch für dieses Problem. Vermarktet als Souveränität – „gebaut in Deutschland, für Deutschland” – entpuppt sich der Deal als Augenwischerei. Abhängigkeit von Anbietern wird als Unabhängigkeit verkauft. Der öffentliche Sektor wird aus Steuergeldern finanziert. Wenn er KI-Dienste einkauft, bezahlt er damit unmittelbar den Aufbau der Infrastruktur. Deshalb müssen auch die Vertragsbedingungen offengelegt werden – etwa die Regelungen zu Ausstiegsrechten, Interoperabilität und den Umweltauswirkungen.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>In Open-Source-Software investieren</title>
+      <link>https://maik.io/notes/2025-12-10-in-open-source-software-investieren/</link>
+      <pubDate>Wed, 10 Dec 2025 12:58:23 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-12-10-in-open-source-software-investieren/</guid>
+      <description>&lt;p&gt;Bastian Hosan schreibt in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/berlin-hat-sich-eine-open-source-strategie-gegeben&#34; title=&#34;Public Money, Public Code: Berlin hat sich eine Open-Source-Strategie gegeben - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;Public Money, Public Code: Berlin hat sich eine Open-Source-Strategie gegeben&lt;/a&gt;« für tagesspiegel.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Im Jahr 2026 soll eine zentrale Funktion zur Koordination der Open-Source-Aktivitäten und zur Umsetzung der Strategie stehen. 2027 soll die aktuelle Software hinsichtlich ihres Risikos bewertet sein. 2028 sollen alle Mitarbeiter:innen der Berliner Verwaltung die für sie wichtigen Schulungen gemacht haben. 2029 sollen dann bereits die Hälfte der proprietären Softwareprodukte auf Open-Source-Alternativen untersucht worden sein. 2030 möchte Berlin an mindestens 30 Projekten auf Open Code des Zendis beteiligt sein. 2031 will Berlin 50 Prozent des für Software ausgegebenen Geldes in Open-Source-Software investieren.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Bastian Hosan schreibt in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/berlin-hat-sich-eine-open-source-strategie-gegeben" title="Public Money, Public Code: Berlin hat sich eine Open-Source-Strategie gegeben - Tagesspiegel Background" target="_blank" >Public Money, Public Code: Berlin hat sich eine Open-Source-Strategie gegeben</a>« für tagesspiegel.de</p>
+<blockquote>
+<p>Im Jahr 2026 soll eine zentrale Funktion zur Koordination der Open-Source-Aktivitäten und zur Umsetzung der Strategie stehen. 2027 soll die aktuelle Software hinsichtlich ihres Risikos bewertet sein. 2028 sollen alle Mitarbeiter:innen der Berliner Verwaltung die für sie wichtigen Schulungen gemacht haben. 2029 sollen dann bereits die Hälfte der proprietären Softwareprodukte auf Open-Source-Alternativen untersucht worden sein. 2030 möchte Berlin an mindestens 30 Projekten auf Open Code des Zendis beteiligt sein. 2031 will Berlin 50 Prozent des für Software ausgegebenen Geldes in Open-Source-Software investieren.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Der politische Wille</title>
+      <link>https://maik.io/notes/2025-11-28-der-politische-wille/</link>
+      <pubDate>Fri, 28 Nov 2025 21:22:24 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-11-28-der-politische-wille/</guid>
+      <description>&lt;p&gt;Für die meisten Arbeitsabläufe gibt es heute freie Alternativen. Trotzdem taucht immer wieder die Frage auf, ob sich Fachverfahren überhaupt umstellen lassen. Im Talk »&lt;a href=&#34;https://peertube.opencloud.lu/w/5UXCYp3bqWYs9HFC4vSZ6A&#34; title=&#34;Open Innovation and Open Source in Schleswig-Holstein – Practice for Europe&#34; target=&#34;_blank&#34; &gt;Open Innovation and Open Source in Schleswig-Holstein&lt;/a&gt;« hat Sven Thomsen gezeigt, worauf es dabei ankommt. Entscheidend ist vor allem der politische Wille. Ist er vorhanden, lassen sich die übrigen Hürden mit sehr hoher Wahrscheinlichkeit überwinden.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Für die meisten Arbeitsabläufe gibt es heute freie Alternativen. Trotzdem taucht immer wieder die Frage auf, ob sich Fachverfahren überhaupt umstellen lassen. Im Talk »<a href="https://peertube.opencloud.lu/w/5UXCYp3bqWYs9HFC4vSZ6A" title="Open Innovation and Open Source in Schleswig-Holstein – Practice for Europe" target="_blank" >Open Innovation and Open Source in Schleswig-Holstein</a>« hat Sven Thomsen gezeigt, worauf es dabei ankommt. Entscheidend ist vor allem der politische Wille. Ist er vorhanden, lassen sich die übrigen Hürden mit sehr hoher Wahrscheinlichkeit überwinden.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>abstraction on maik.io</title>
+    <link>https://maik.io/tags/abstraction/</link>
+    <description>Recent content in abstraction on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Fri, 14 Nov 2025 11:48:32 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/abstraction/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>~20%</title>
+      <link>https://maik.io/notes/2025-11-14-circa-20-percent/</link>
+      <pubDate>Fri, 14 Nov 2025 11:48:32 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-11-14-circa-20-percent/</guid>
+      <description>&lt;p&gt;Lea Verou schreibt in »&lt;a href=&#34;https://lea.verou.me/blog/2025/user-effort/&#34; title=&#34;In the economy of user effort, be a bargain, not a scam • Lea Verou&#34; target=&#34;_blank&#34; &gt;In the economy of user effort, be a bargain, not a scam&lt;/a&gt;« auf ihrem Blog&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;This distinction hinges on the distribution of use cases. Products often cut scope by identifying the ~20% of use cases that drive ~80% of usage — aka the Pareto Principle. Some products, however, have such diverse use cases that Pareto doesn’t meaningfully apply to the product as a whole. There are common use cases and niche use cases, but no clean 20-80 split. The tail of niche use cases is so long, it becomes significant in aggregate. For lack of a better term, I’ll call these long‑tail UIs.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Lea Verou schreibt in »<a href="https://lea.verou.me/blog/2025/user-effort/" title="In the economy of user effort, be a bargain, not a scam • Lea Verou" target="_blank" >In the economy of user effort, be a bargain, not a scam</a>« auf ihrem Blog</p>
+<blockquote>
+<p>This distinction hinges on the distribution of use cases. Products often cut scope by identifying the ~20% of use cases that drive ~80% of usage — aka the Pareto Principle. Some products, however, have such diverse use cases that Pareto doesn’t meaningfully apply to the product as a whole. There are common use cases and niche use cases, but no clean 20-80 split. The tail of niche use cases is so long, it becomes significant in aggregate. For lack of a better term, I’ll call these long‑tail UIs.</p>
+</blockquote>
+<p>Der Beitrag bündelt wichtiges Wissen. Für alle, die Software entwickeln, lohnt sich die Lektüre.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Huge source of technical debt</title>
+      <link>https://maik.io/notes/2025-07-13-huge-source-of-technical-debt/</link>
+      <pubDate>Sun, 13 Jul 2025 19:05:02 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-07-13-huge-source-of-technical-debt/</guid>
+      <description>&lt;p&gt;Darryl K. Taft zitiert in »&lt;a href=&#34;https://thenewstack.io/no-code-is-dead/&#34; title=&#34;No Code Is Dead&#34; target=&#34;_blank&#34; &gt;No Code Is Dead&lt;/a&gt;« David Mytton, CEO von Arcjet für thenewstack.io&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;I expect GenAI to make building these apps a lot faster and easier, but it’s still going to make a technical mess. Vibe coding internal apps is going to be a huge source of technical debt in the coming years!&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;In der öffentlichen Verwaltung gilt Low-Code und No-Code oft als Heilsbringer für den zunehmende Notwendigkeit zur Automatisierung um den demographischen Wandel etwas entgegen setzen zu können. Doch dieser Ansatz ist schon jetzt nicht mehr zeitgemäß. Der Artikel zeigt, warum No-Code schon heute überholt ist und welche Herausforderungen in Zukunft auf uns warten.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Darryl K. Taft zitiert in »<a href="https://thenewstack.io/no-code-is-dead/" title="No Code Is Dead" target="_blank" >No Code Is Dead</a>« David Mytton, CEO von Arcjet für thenewstack.io</p>
+<blockquote>
+<p>I expect GenAI to make building these apps a lot faster and easier, but it’s still going to make a technical mess. Vibe coding internal apps is going to be a huge source of technical debt in the coming years!</p>
+</blockquote>
+<p>In der öffentlichen Verwaltung gilt Low-Code und No-Code oft als Heilsbringer für den zunehmende Notwendigkeit zur Automatisierung um den demographischen Wandel etwas entgegen setzen zu können. Doch dieser Ansatz ist schon jetzt nicht mehr zeitgemäß. Der Artikel zeigt, warum No-Code schon heute überholt ist und welche Herausforderungen in Zukunft auf uns warten.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Gefragte menschliche Fähigkeit</title>
+      <link>https://maik.io/notes/2024-08-27-gefragte-menschliche-faehigkeit/</link>
+      <pubDate>Tue, 27 Aug 2024 07:01:00 +1000</pubDate>
+      <guid>https://maik.io/notes/2024-08-27-gefragte-menschliche-faehigkeit/</guid>
+      <description>&lt;p&gt;Stefan Krempl schreibt in »&lt;a href=&#34;https://www.heise.de/news/AWS-Chef-Viele-Programmierer-muessen-wohl-bald-wegen-KI-umsatteln-9846756.html?seite=all&#34; title=&#34;AWS-Chef: Viele Programmierer müssen wohl bald wegen KI umsatteln&#34; target=&#34;_blank&#34; &gt;Viele Programmierer müssen wohl bald wegen KI umsatteln&lt;/a&gt;« für heise.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&amp;ldquo;Programmieren ist so etwas wie die Sprache, in der wir uns mit Computern austauschen.&amp;rdquo; Diese Tätigkeit sei aber nicht unbedingt die an sich gefragte menschliche Fähigkeit. Diese liege vielmehr in der Innovation.&lt;/p&gt;
+&lt;p&gt;&amp;ldquo;Wie baue ich etwas, das für meine Endbenutzer interessant ist?&amp;rdquo;, brachte Garman laut dem Bericht ein Beispiel. Die aktuelle technische Entwicklung bedeute, dass sich der Job eines Programmierers ändern werde. &amp;ldquo;Jeder von uns&amp;rdquo; müsse sich mehr darauf einstellen, &amp;ldquo;was unsere Kunden brauchen und was das tatsächliche Endprodukt ist, das wir zu bauen versuchen&amp;rdquo;, betonte der Manager. Denn das werde künftig mehr und mehr der Kern menschlicher Arbeit sein. Sich hinzusetzen und tatsächlich Code zu schreiben, werde dagegen an Bedeutung verlieren.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Stefan Krempl schreibt in »<a href="https://www.heise.de/news/AWS-Chef-Viele-Programmierer-muessen-wohl-bald-wegen-KI-umsatteln-9846756.html?seite=all" title="AWS-Chef: Viele Programmierer müssen wohl bald wegen KI umsatteln" target="_blank" >Viele Programmierer müssen wohl bald wegen KI umsatteln</a>« für heise.de</p>
+<blockquote>
+<p>&ldquo;Programmieren ist so etwas wie die Sprache, in der wir uns mit Computern austauschen.&rdquo; Diese Tätigkeit sei aber nicht unbedingt die an sich gefragte menschliche Fähigkeit. Diese liege vielmehr in der Innovation.</p>
+<p>&ldquo;Wie baue ich etwas, das für meine Endbenutzer interessant ist?&rdquo;, brachte Garman laut dem Bericht ein Beispiel. Die aktuelle technische Entwicklung bedeute, dass sich der Job eines Programmierers ändern werde. &ldquo;Jeder von uns&rdquo; müsse sich mehr darauf einstellen, &ldquo;was unsere Kunden brauchen und was das tatsächliche Endprodukt ist, das wir zu bauen versuchen&rdquo;, betonte der Manager. Denn das werde künftig mehr und mehr der Kern menschlicher Arbeit sein. Sich hinzusetzen und tatsächlich Code zu schreiben, werde dagegen an Bedeutung verlieren.</p>
+</blockquote>
+<p>Ich bezweifle diese Argumentation, da echte Innovation nur durch Kreativität entstehen kann. Routineaufgaben lassen sich zweifellos reduzieren, aber es wird nicht möglich sein, 90 % oder sogar 100 % der Programmieraufgaben an Künstliche Intelligenz auszulagern. Wer neue Produkte und Dienstleistungen entwickeln und auf Marktveränderungen reagieren möchte, wird weiterhin echte Kreativität benötigen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Weihnachtsmarkt Abstrakt</title>
+      <link>https://maik.io/notes/2018-12-08-weihnachtsmarkt-abstrakt/</link>
+      <pubDate>Fri, 07 Dec 2018 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-12-08-weihnachtsmarkt-abstrakt/</guid>
+      <description>&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;https://file.maik.io/2018/2018-12-weihnachtsmarkt-abstrakt.jpeg&#34; alt=&#34;&#34;  /&gt;
+&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><img loading="lazy" src="https://file.maik.io/2018/2018-12-weihnachtsmarkt-abstrakt.jpeg" alt=""  />
+</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

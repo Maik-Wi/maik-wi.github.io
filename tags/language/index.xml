@@ -1,0 +1,301 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>language on maik.io</title>
+    <link>https://maik.io/tags/language/</link>
+    <description>Recent content in language on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Tue, 04 Feb 2025 21:51:00 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/language/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>OpenEuroLLM</title>
+      <link>https://maik.io/notes/2025-02-04-openeurollm/</link>
+      <pubDate>Tue, 04 Feb 2025 21:51:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-02-04-openeurollm/</guid>
+      <description>&lt;p&gt;Stefan Krempl Schreibt in »&lt;a href=&#34;https://www.heise.de/news/Sprachmodell-OpenEuroLLM-soll-KI-in-der-EU-unabhaengiger-und-vielfaeltiger-machen-10269667.html?seite=all&#34; title=&#34;Sprachmodell: OpenEuroLLM soll KI in der EU unabhängiger und vielfältiger machen&#34; target=&#34;_blank&#34; &gt;OpenEuroLLM soll KI in der EU unabhängiger und vielfältiger machen&lt;/a&gt;« für heise.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Im weltweiten Wettbewerb um leistungsfähige Systeme mit Künstlicher Intelligenz (KI) schickt Europa mit OpenEuroLLM ein weiteres Projekt ins Rennen. Dahinter steht ein Konsortium aus 20 europäischen Forschungseinrichtungen, Unternehmen und Hochleistungsrechenzentren (EuroHPC). Ziel ist es, auf Open-Source-Basis eine Familie leistungsfähiger, mehrsprachiger Large Language Models (LLMs) für kommerzielle, industrielle und öffentliche Dienste aufzubauen.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Stefan Krempl Schreibt in »<a href="https://www.heise.de/news/Sprachmodell-OpenEuroLLM-soll-KI-in-der-EU-unabhaengiger-und-vielfaeltiger-machen-10269667.html?seite=all" title="Sprachmodell: OpenEuroLLM soll KI in der EU unabhängiger und vielfältiger machen" target="_blank" >OpenEuroLLM soll KI in der EU unabhängiger und vielfältiger machen</a>« für heise.de</p>
+<blockquote>
+<p>Im weltweiten Wettbewerb um leistungsfähige Systeme mit Künstlicher Intelligenz (KI) schickt Europa mit OpenEuroLLM ein weiteres Projekt ins Rennen. Dahinter steht ein Konsortium aus 20 europäischen Forschungseinrichtungen, Unternehmen und Hochleistungsrechenzentren (EuroHPC). Ziel ist es, auf Open-Source-Basis eine Familie leistungsfähiger, mehrsprachiger Large Language Models (LLMs) für kommerzielle, industrielle und öffentliche Dienste aufzubauen.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>More data to train</title>
+      <link>https://maik.io/notes/2024-05-12-more-data-to-train/</link>
+      <pubDate>Sun, 12 May 2024 19:32:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-05-12-more-data-to-train/</guid>
+      <description>&lt;p&gt;Interessanter Fakt: Whisper von OpenAI wurde nur entwickelt, weil das Unternehmen bereits alle brauchbaren Texte im Internet kopiert, analysiert und zur Schulung ihres LLM genutzt hat. Mit Whisper konnten sie die Audiospuren von YouTube-Videos transkribieren und ebenfalls für ihre Schulung nutzen.&lt;/p&gt;
+&lt;p&gt;indiatimes.com schreibt in »&lt;a href=&#34;https://economictimes.indiatimes.com/tech/technology/how-tech-giants-cut-corners-to-harvest-data-for-ai/articleshow/109093168.cms&#34; title=&#34;How tech giants cut corners to harvest data for AI&#34; target=&#34;_blank&#34; &gt;How tech giants cut corners to harvest data for AI&lt;/a&gt;«&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;The artificial intelligence lab had exhausted every reservoir of reputable English-language text on the internet as it developed its latest AI system. It needed more data to train the next version of its technology &amp;ndash; lots more.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Interessanter Fakt: Whisper von OpenAI wurde nur entwickelt, weil das Unternehmen bereits alle brauchbaren Texte im Internet kopiert, analysiert und zur Schulung ihres LLM genutzt hat. Mit Whisper konnten sie die Audiospuren von YouTube-Videos transkribieren und ebenfalls für ihre Schulung nutzen.</p>
+<p>indiatimes.com schreibt in »<a href="https://economictimes.indiatimes.com/tech/technology/how-tech-giants-cut-corners-to-harvest-data-for-ai/articleshow/109093168.cms" title="How tech giants cut corners to harvest data for AI" target="_blank" >How tech giants cut corners to harvest data for AI</a>«</p>
+<blockquote>
+<p>The artificial intelligence lab had exhausted every reservoir of reputable English-language text on the internet as it developed its latest AI system. It needed more data to train the next version of its technology &ndash; lots more.</p>
+</blockquote>
+<p>Ich sehe voraus: Podcasts wurden vermutlich auch schon analysiert. Chats und Daten von Assistenten wie Alexa oder Siri könnten folgen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Nicht einfach reparieren</title>
+      <link>https://maik.io/notes/2024-05-02-nicht-einfach-reparieren/</link>
+      <pubDate>Thu, 02 May 2024 19:52:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-05-02-nicht-einfach-reparieren/</guid>
+      <description>&lt;p&gt;Ich habe etwas Neues gelernt! Obwohl es beinahe offensichtlich ist, war es mir nicht klar. Aktuell können wir fehlerhafte Large Language Models nicht einfach reparieren, wenn sie Fehler machen oder falsche Informationen verbreiten. Das liegt daran, dass LLMs mithilfe neuronaler Netze kreiert werden. Neuronale Netze lernen eigenständig und erstellen mathematische Wahrscheinlichkeiten, indem sie bestimmte Dinge wiederholt mit kleinen Abweichungen berechnen. Wenn man also etwas im LLM ändern möchte, müsste man unzählige dieser Wahrscheinlichkeiten anpassen. Dieser Prozess ist so aufwendig, dass es einfacher ist, ein neues LLM zu erstellen. Deshalb werden GPTs auch in größeren Versionssprüngen veröffentlicht.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Ich habe etwas Neues gelernt! Obwohl es beinahe offensichtlich ist, war es mir nicht klar. Aktuell können wir fehlerhafte Large Language Models nicht einfach reparieren, wenn sie Fehler machen oder falsche Informationen verbreiten. Das liegt daran, dass LLMs mithilfe neuronaler Netze kreiert werden. Neuronale Netze lernen eigenständig und erstellen mathematische Wahrscheinlichkeiten, indem sie bestimmte Dinge wiederholt mit kleinen Abweichungen berechnen. Wenn man also etwas im LLM ändern möchte, müsste man unzählige dieser Wahrscheinlichkeiten anpassen. Dieser Prozess ist so aufwendig, dass es einfacher ist, ein neues LLM zu erstellen. Deshalb werden GPTs auch in größeren Versionssprüngen veröffentlicht.</p>
+<p>Zu dem Thema schrieb Katharine Miller den interessanten Artikel »<a href="https://hai.stanford.edu/news/how-do-we-fix-and-update-large-language-models" title="Machine Learning - How Do We Fix and Update Large Language Models?" target="_blank" >How Do We Fix and Update Large Language Models?</a>« für stanford.edu schon im Februar 2023.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Weiterhin gefragt</title>
+      <link>https://maik.io/notes/2024-04-26-weiterhin-gefragt/</link>
+      <pubDate>Fri, 26 Apr 2024 15:21:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-04-26-weiterhin-gefragt/</guid>
+      <description>&lt;p&gt;David Gutensohn schreibt in »&lt;a href=&#34;https://www.zeit.de/arbeit/2024-04/chatgpt-remote-work-portale-stellenausschreibungen-einfluss&#34; title=&#34;ChatGPT: Welche Jobs ChatGPT bereits ersetzt&#34; target=&#34;_blank&#34; &gt;ChatGPT: Welche Jobs ChatGPT bereits ersetzt&lt;/a&gt;« für zeit.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Überraschend ist, dass sogar in manchen Branchen die Zahl der Anfragen zunehmen, in denen man einen negativen Effekt durch ChatGPT erwartet hätte. Beispielsweise im Kundenservice, der automatisiert werden könnte. Dort steigt die Zahl die Stellenausschreibungen an. Ähnlich wie in Jobs in der Videoproduktion, im Grafikdesign und sogar der Fotografie. Diese Tätigkeiten bleiben trotz ChatGPT weiterhin gefragt.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>David Gutensohn schreibt in »<a href="https://www.zeit.de/arbeit/2024-04/chatgpt-remote-work-portale-stellenausschreibungen-einfluss" title="ChatGPT: Welche Jobs ChatGPT bereits ersetzt" target="_blank" >ChatGPT: Welche Jobs ChatGPT bereits ersetzt</a>« für zeit.de</p>
+<blockquote>
+<p>Überraschend ist, dass sogar in manchen Branchen die Zahl der Anfragen zunehmen, in denen man einen negativen Effekt durch ChatGPT erwartet hätte. Beispielsweise im Kundenservice, der automatisiert werden könnte. Dort steigt die Zahl die Stellenausschreibungen an. Ähnlich wie in Jobs in der Videoproduktion, im Grafikdesign und sogar der Fotografie. Diese Tätigkeiten bleiben trotz ChatGPT weiterhin gefragt.</p>
+</blockquote>
+<p>Auch der Einbruch in der Produktion von Textinhalten wird sich wieder normalisieren. LLMs sind nicht das Allheilmittel, sie sind immer noch eine Blackbox was Urheberschaft angeht.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Grok</title>
+      <link>https://maik.io/notes/2024-03-18-grok/</link>
+      <pubDate>Mon, 18 Mar 2024 22:22:22 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-03-18-grok/</guid>
+      <description>&lt;p&gt;Grok ist ein LLM oder Chatbot, das von xAI entwickelt wurde. xAI hat angekündigt, den Quellcode von Grok zu veröffentlichen. Interessierte können das Projekt auf &lt;a href=&#34;https://github.com/xai-org/grok-1&#34; title=&#34;GitHub - xai-org/grok-1: Grok open release&#34; target=&#34;_blank&#34; &gt;GitHub&lt;/a&gt; finden und damit interagieren. Forscher und Entwickler können an dem Projekt teilnehmen und Einfluss darauf nehmen, in welche Richtung sich Grok entwickelt.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Grok ist ein LLM oder Chatbot, das von xAI entwickelt wurde. xAI hat angekündigt, den Quellcode von Grok zu veröffentlichen. Interessierte können das Projekt auf <a href="https://github.com/xai-org/grok-1" title="GitHub - xai-org/grok-1: Grok open release" target="_blank" >GitHub</a> finden und damit interagieren. Forscher und Entwickler können an dem Projekt teilnehmen und Einfluss darauf nehmen, in welche Richtung sich Grok entwickelt.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Keine KI</title>
+      <link>https://maik.io/notes/2023-12-10-keine-ki/</link>
+      <pubDate>Sun, 10 Dec 2023 16:52:50 +0100</pubDate>
+      <guid>https://maik.io/notes/2023-12-10-keine-ki/</guid>
+      <description>&lt;p&gt;Robbie Antenesse erklärt in seinem Artikel »&lt;a href=&#34;https://robbie.antenesse.net/2023/12/09/what-chatgpt-is-and-why-it-cant-replace-you.html&#34; title=&#34;How ChatGPT Works (In Simple Terms) and Why You Still Matter&#34; target=&#34;_blank&#34; &gt;How ChatGPT Works (In Simple Terms) and Why You Still Matter&lt;/a&gt;« sehr gut, was Large Languarge Models (LLM) und Generative Pretrained Transformer (GPT) sind und warum sie keine Künstliche Intelligenz (KI) sind.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Robbie Antenesse erklärt in seinem Artikel »<a href="https://robbie.antenesse.net/2023/12/09/what-chatgpt-is-and-why-it-cant-replace-you.html" title="How ChatGPT Works (In Simple Terms) and Why You Still Matter" target="_blank" >How ChatGPT Works (In Simple Terms) and Why You Still Matter</a>« sehr gut, was Large Languarge Models (LLM) und Generative Pretrained Transformer (GPT) sind und warum sie keine Künstliche Intelligenz (KI) sind.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>20 zufällige Zeichen</title>
+      <link>https://maik.io/notes/2023-05-04-20-zufaellige-zeichen/</link>
+      <pubDate>Fri, 05 May 2023 06:58:06 +0200</pubDate>
+      <guid>https://maik.io/notes/2023-05-04-20-zufaellige-zeichen/</guid>
+      <description>&lt;p&gt;&lt;a href=&#34;https://www.heise.de/autor/Dirk-Knop-3629568&#34; target=&#34;_blank&#34; &gt;Dirk Knop&lt;/a&gt; schreibt für &lt;a href=&#34;https://www.heise.de/news/Welt-Passwort-Tag-Auf-die-Laenge-kommt-es-an-8982187.html&#34; target=&#34;_blank&#34; &gt;heise.de&lt;/a&gt;:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Zudem speichern viele Dienste die Passwörter nur kodiert als Hashes. Diese lassen sich natürlich mit roher Rechengewalt, Wörterbüchern und Rainbow-Tables knacken. Um das zu erschweren, helfen insbesondere sehr lange Passwörter oder Passphrasen. Um c&amp;rsquo;t-Redakteur Sylvester Tremmel zu zitieren: &amp;ldquo;Auf der sicheren Seite ist aktuell, wer 20 wirklich zufällige Zeichen nutzt, 6 zufällig ausgewählte Wörter oder mehr“. Er berichtete, dass kürzlich das Gerücht aufkam, dass die französische Polizei einen mit LUKS verschlüsselten Container habe knacken können.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><a href="https://www.heise.de/autor/Dirk-Knop-3629568" target="_blank" >Dirk Knop</a> schreibt für <a href="https://www.heise.de/news/Welt-Passwort-Tag-Auf-die-Laenge-kommt-es-an-8982187.html" target="_blank" >heise.de</a>:</p>
+<blockquote>
+<p>Zudem speichern viele Dienste die Passwörter nur kodiert als Hashes. Diese lassen sich natürlich mit roher Rechengewalt, Wörterbüchern und Rainbow-Tables knacken. Um das zu erschweren, helfen insbesondere sehr lange Passwörter oder Passphrasen. Um c&rsquo;t-Redakteur Sylvester Tremmel zu zitieren: &ldquo;Auf der sicheren Seite ist aktuell, wer 20 wirklich zufällige Zeichen nutzt, 6 zufällig ausgewählte Wörter oder mehr“. Er berichtete, dass kürzlich das Gerücht aufkam, dass die französische Polizei einen mit LUKS verschlüsselten Container habe knacken können.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Gendersprache</title>
+      <link>https://maik.io/notes/2022-01-09-gendersprache/</link>
+      <pubDate>Sun, 09 Jan 2022 11:37:56 +0000</pubDate>
+      <guid>https://maik.io/notes/2022-01-09-gendersprache/</guid>
+      <description>&lt;p&gt;Ich habe keine Ahnung, ob gendern sinnvoll ist oder nicht. Ich kann das Gefühl der Ungerechtigkeit nachvollziehen und gleichzeitig empfinde ich die Sterne, Schrägstriche und Doppelpunkte beim Lesen und Schreiben als anstrengend.&lt;/p&gt;
+&lt;p&gt;Die YouTuberin &lt;a href=&#34;https://m.youtube.com/channel/UCUJueAUOgylAOq5SsFp6NyQ&#34; target=&#34;_blank&#34; &gt;Alicia Joe&lt;/a&gt; arbeitet das Thema in ihrem letzten Video verständlich auf. Neben der Historie und einigen Argumenten gegen das Gendern zeigt sie auf, wo die Herausforderungen in der praktischen Nutzung liegen.&lt;/p&gt;
+&lt;p&gt;Mir gefällt die von ihr beschriebene Lösung, einfach auf alle verweiblichenden oder vermännlichenden Formen zu verzichten und da, wo die Betonung auf männlich oder weiblich wichtig ist, mit Adjektiven zu arbeiten. Das ist erst einmal ein Umdenken in unser aller Köpfe, würde das Lesen und Schreiben von gendergerechten Texten aber deutlich vereinfachen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Ich habe keine Ahnung, ob gendern sinnvoll ist oder nicht. Ich kann das Gefühl der Ungerechtigkeit nachvollziehen und gleichzeitig empfinde ich die Sterne, Schrägstriche und Doppelpunkte beim Lesen und Schreiben als anstrengend.</p>
+<p>Die YouTuberin <a href="https://m.youtube.com/channel/UCUJueAUOgylAOq5SsFp6NyQ" target="_blank" >Alicia Joe</a> arbeitet das Thema in ihrem letzten Video verständlich auf. Neben der Historie und einigen Argumenten gegen das Gendern zeigt sie auf, wo die Herausforderungen in der praktischen Nutzung liegen.</p>
+<p>Mir gefällt die von ihr beschriebene Lösung, einfach auf alle verweiblichenden oder vermännlichenden Formen zu verzichten und da, wo die Betonung auf männlich oder weiblich wichtig ist, mit Adjektiven zu arbeiten. Das ist erst einmal ein Umdenken in unser aller Köpfe, würde das Lesen und Schreiben von gendergerechten Texten aber deutlich vereinfachen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>238 Wörtern in der Minute</title>
+      <link>https://maik.io/notes/2021-01-21-238-wortern-in-der-minute/</link>
+      <pubDate>Thu, 21 Jan 2021 23:00:00 +0200</pubDate>
+      <guid>https://maik.io/notes/2021-01-21-238-wortern-in-der-minute/</guid>
+      <description>&lt;p&gt;Wie andere coole Blogs habe ich nun auch eine hippe Anzeige für die durchschnittliche Lesezeit meiner Blogbeiträge. Aber wie errechnet man die durchschnittliche Lesezeit eigentlich?&lt;/p&gt;
+&lt;p&gt;Ich habe mir hier einfach die Frage gestellt, wie viele Wörter man pro Minute so lesen kann.&lt;/p&gt;
+&lt;p&gt;Laut dem Artikel von Eva Obermüller für &lt;a href=&#34;https://science.orf.at/v2/stories/2986819/&#34; target=&#34;_blank&#34; &gt;science.ORF.at&lt;/a&gt; sind es circa 240 Wörter.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Im Durchschnitt kam Brysbaert auf eine Lesegeschwindigkeit von 238 Wörtern in der Minute, bei fiktionalen Texten waren es etwas mehr, nämlich 260. Es gibt außerdem relativ große interindividuelle Unterschiede: Die Spannbreite reicht von 175 bis 300 Wörtern, bei fiktionalen Texten sind es 200 bis 320. Zum Vergleich: Laut gesprochen schaffen Leserinnen und Leser etwa 183 Wörter pro Minute, wie eine Auswertung von 77 Studien zeigt.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Wie andere coole Blogs habe ich nun auch eine hippe Anzeige für die durchschnittliche Lesezeit meiner Blogbeiträge. Aber wie errechnet man die durchschnittliche Lesezeit eigentlich?</p>
+<p>Ich habe mir hier einfach die Frage gestellt, wie viele Wörter man pro Minute so lesen kann.</p>
+<p>Laut dem Artikel von Eva Obermüller für <a href="https://science.orf.at/v2/stories/2986819/" target="_blank" >science.ORF.at</a> sind es circa 240 Wörter.</p>
+<blockquote>
+<p>Im Durchschnitt kam Brysbaert auf eine Lesegeschwindigkeit von 238 Wörtern in der Minute, bei fiktionalen Texten waren es etwas mehr, nämlich 260. Es gibt außerdem relativ große interindividuelle Unterschiede: Die Spannbreite reicht von 175 bis 300 Wörtern, bei fiktionalen Texten sind es 200 bis 320. Zum Vergleich: Laut gesprochen schaffen Leserinnen und Leser etwa 183 Wörter pro Minute, wie eine Auswertung von 77 Studien zeigt.</p>
+</blockquote>
+<p>Das ganze habe ich dann noch auf Minuten gerundet und fertig.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Athazagoraphobie</title>
+      <link>https://maik.io/notes/2018-10-04-athazagoraphobie/</link>
+      <pubDate>Thu, 04 Oct 2018 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-10-04-athazagoraphobie/</guid>
+      <description>&lt;p&gt;Heute googelte ich den Begriff Athazagoraphobie und lernte Folgendes.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Die Athazagoraphobie ist eine spezifische Angststörung und beschreibt die Angst davor, dass man übersehen, vergessen oder ignoriert wird bzw. dass man etwas vergisst. Die Betroffenen sind also immer darauf bedacht, im Gedächtnis anderer zu bleiben bzw. nichts zu vergessen, indem sie sich Notizen machen usw. – Claudia Wiegmann am &lt;a href=&#34;http://depressionen-depression.net/phobie/die-athazagoraphobie.shtml&#34; target=&#34;_blank&#34; &gt;1. September 2011&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Heute googelte ich den Begriff Athazagoraphobie und lernte Folgendes.</p>
+<blockquote>
+<p>Die Athazagoraphobie ist eine spezifische Angststörung und beschreibt die Angst davor, dass man übersehen, vergessen oder ignoriert wird bzw. dass man etwas vergisst. Die Betroffenen sind also immer darauf bedacht, im Gedächtnis anderer zu bleiben bzw. nichts zu vergessen, indem sie sich Notizen machen usw. – Claudia Wiegmann am <a href="http://depressionen-depression.net/phobie/die-athazagoraphobie.shtml" target="_blank" >1. September 2011</a></p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Aussprache besser</title>
+      <link>https://maik.io/notes/2017-10-18-aussprache-besser/</link>
+      <pubDate>Wed, 18 Oct 2017 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2017-10-18-aussprache-besser/</guid>
+      <description>&lt;h3 id=&#34;kommunikation-alkoholisiert-beherrschen-wir-fremdsprachen-besser-&#34;&gt;&lt;a href=&#34;http://www.spektrum.de/news/alkoholisiert-beherrschen-wir-fremdsprachen-besser/1512569&#34; target=&#34;_blank&#34; &gt;Kommunikation: Alkoholisiert beherrschen wir Fremdsprachen besser →&lt;/a&gt;&lt;/h3&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Im Ergebnis bekamen die Versuchspersonen, die zuvor Alkohol konsumiert hatten, von den Sprachprofis ein besseres Niederländisch bescheinigt. Dabei war vor allem ihre Aussprache besser als die jener Personen, die nur ein alkoholfreies Getränk geschlürft hatten. Im Hinblick auf ihre Selbsteinschätzung wichen die beiden Gruppen allerdings nicht voneinander ab, wie die Autoren im „Journal of Psychopharmacology“ schreiben.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<h3 id="kommunikation-alkoholisiert-beherrschen-wir-fremdsprachen-besser-"><a href="http://www.spektrum.de/news/alkoholisiert-beherrschen-wir-fremdsprachen-besser/1512569" target="_blank" >Kommunikation: Alkoholisiert beherrschen wir Fremdsprachen besser →</a></h3>
+<blockquote>
+<p>Im Ergebnis bekamen die Versuchspersonen, die zuvor Alkohol konsumiert hatten, von den Sprachprofis ein besseres Niederländisch bescheinigt. Dabei war vor allem ihre Aussprache besser als die jener Personen, die nur ein alkoholfreies Getränk geschlürft hatten. Im Hinblick auf ihre Selbsteinschätzung wichen die beiden Gruppen allerdings nicht voneinander ab, wie die Autoren im „Journal of Psychopharmacology“ schreiben.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Nächstes Wochenende</title>
+      <link>https://maik.io/notes/2017-06-06-nachstes-wochenende/</link>
+      <pubDate>Tue, 06 Jun 2017 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2017-06-06-nachstes-wochenende/</guid>
+      <description>&lt;p&gt;Was ist denn nun richtig, wenn wir vom nächsten Wochenende sprechen, das kommende oder das Wochenende der nächsten Woche? Hier mal ein paar Links zu dem Thema.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;http://www.spiegel.de/kultur/zwiebelfisch/zwiebelfisch-ein-ums-naechste-mal-a-379039.html&#34; target=&#34;_blank&#34; &gt;Ein ums nächste Mal&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;http://www.wer-weiss-was.de/t/naechstes-wochenende/950318&#34; target=&#34;_blank&#34; &gt;nächstes Wochenende&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;http://www.wer-weiss-was.de/t/redewendung-naechstes-wochenende/1724219&#34; target=&#34;_blank&#34; &gt;Redewendung ‘nächstes Wochenende’&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;http://definition-wochenende.de&#34; target=&#34;_blank&#34; &gt;Definition Wochenende – Vorschlag zur Begriffsabgrenzung: “Dieses”, “Nächstes”, “Letztes” Wochenende&lt;/a&gt;  &lt;em&gt;(Hier auch die Grafik beachten)&lt;/em&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Die einhellige Meinung scheint ja zu sein, dass nächstes Wochenende das kommende Wochenende ist. Hab ich auch immer falsch gemacht, aber ich werde mich bessern. Die beste Definition ist aus meiner Sicht übrigens folgende.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Was ist denn nun richtig, wenn wir vom nächsten Wochenende sprechen, das kommende oder das Wochenende der nächsten Woche? Hier mal ein paar Links zu dem Thema.</p>
+<ul>
+<li><a href="http://www.spiegel.de/kultur/zwiebelfisch/zwiebelfisch-ein-ums-naechste-mal-a-379039.html" target="_blank" >Ein ums nächste Mal</a></li>
+<li><a href="http://www.wer-weiss-was.de/t/naechstes-wochenende/950318" target="_blank" >nächstes Wochenende</a></li>
+<li><a href="http://www.wer-weiss-was.de/t/redewendung-naechstes-wochenende/1724219" target="_blank" >Redewendung ‘nächstes Wochenende’</a></li>
+<li><a href="http://definition-wochenende.de" target="_blank" >Definition Wochenende – Vorschlag zur Begriffsabgrenzung: “Dieses”, “Nächstes”, “Letztes” Wochenende</a>  <em>(Hier auch die Grafik beachten)</em></li>
+</ul>
+<p>Die einhellige Meinung scheint ja zu sein, dass nächstes Wochenende das kommende Wochenende ist. Hab ich auch immer falsch gemacht, aber ich werde mich bessern. Die beste Definition ist aus meiner Sicht übrigens folgende.</p>
+<h3 id="dieses-kommendes-oder-nächstes-wochenende"><a href="https://sprachlos.wordpress.com/2010/03/20/dieses-kommendes-oder-nachstes-wochenende/" target="_blank" >Dieses, kommendes oder nächstes Wochenende?</a></h3>
+<ul>
+<li>Das „nächste“ ist immer das, was von heute an am nächsten ist. Das, welches am ehesten naht. Das, was als erstes eintreten wird.</li>
+<li>Das „übernächste“ ist dann logischerweise das, was danach folgt.</li>
+<li>Von „diesem“ kann man eigentlich immer nur dann sprechen, wenn man sich gerade „darin“ befindet. Wenn also beispielsweise Samstag ist, kann man von „diesem“ Wochenende sprechen und damit das jetzige meinen. Dem entgegen ist es eher unangebracht, montags so etwas zu sagen wie: „Diesen Donnerstag gehe ich ins Kino.“ Denn damit meint man in Wirklichkeit den nächsten Donnerstag. Es ist schließlich der nächste, der kommt. Der nächste, den wir erleben werden.</li>
+</ul>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Balter</title>
+      <link>https://maik.io/notes/2017-01-08-balter/</link>
+      <pubDate>Sun, 08 Jan 2017 23:00:00 +0200</pubDate>
+      <guid>https://maik.io/notes/2017-01-08-balter/</guid>
+      <description>&lt;blockquote&gt;
+&lt;p&gt;Wörter, die im Deutschen fehlen: balter (englisch) - Tanzen, als ob keiner zusieht, ohne Anmut, aber mit viel Freude. (inspired by @stolper_herz) — frau neongrau (@juleika___) &lt;a href=&#34;https://twitter.com/juleika___/status/818472271304151040&#34; target=&#34;_blank&#34; &gt;9. Januar 2017&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<blockquote>
+<p>Wörter, die im Deutschen fehlen: balter (englisch) - Tanzen, als ob keiner zusieht, ohne Anmut, aber mit viel Freude. (inspired by @stolper_herz) — frau neongrau (@juleika___) <a href="https://twitter.com/juleika___/status/818472271304151040" target="_blank" >9. Januar 2017</a></p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Kalsarikännit</title>
+      <link>https://maik.io/notes/2015-07-19-kalsarikannit/</link>
+      <pubDate>Sun, 19 Jul 2015 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2015-07-19-kalsarikannit/</guid>
+      <description>&lt;h3 id=&#34;wie-ich-fast-ein-finnisches-wort-erfunden-habe-&#34;&gt;&lt;a href=&#34;https://www.severint.net/2015/07/12/wie-ich-fast-ein-finnisches-wort-erfunden-habe/&#34; target=&#34;_blank&#34; &gt;Wie ich fast ein finnisches Wort erfunden habe →&lt;/a&gt;&lt;/h3&gt;
+&lt;blockquote&gt;
+&lt;p&gt;In den letzten Tagen ging hier in Deutschland die schöne Vokabel “kalsarikännit” viral – meist übersetzt mit “sich allein in Unterhosen zuhause betrinken”. Naja – ganz exakt ist die Übersetzung nicht. An sich ist “kalsarikännit” nichts anderes als eine Komposition (yhdyssana) aus kalsarit (Unterwäsche) und “kännit”, was nichts anderes heißt als “betrinken”. Wörtlich übersetzt heißt es also eigentlich “in Unterhose betrinken”. Da Wörter aber oft mehr Hintergrund haben, gilt das dabei allein sein als gesetzt.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<h3 id="wie-ich-fast-ein-finnisches-wort-erfunden-habe-"><a href="https://www.severint.net/2015/07/12/wie-ich-fast-ein-finnisches-wort-erfunden-habe/" target="_blank" >Wie ich fast ein finnisches Wort erfunden habe →</a></h3>
+<blockquote>
+<p>In den letzten Tagen ging hier in Deutschland die schöne Vokabel “kalsarikännit” viral – meist übersetzt mit “sich allein in Unterhosen zuhause betrinken”. Naja – ganz exakt ist die Übersetzung nicht. An sich ist “kalsarikännit” nichts anderes als eine Komposition (yhdyssana) aus kalsarit (Unterwäsche) und “kännit”, was nichts anderes heißt als “betrinken”. Wörtlich übersetzt heißt es also eigentlich “in Unterhose betrinken”. Da Wörter aber oft mehr Hintergrund haben, gilt das dabei allein sein als gesetzt.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Ikigai</title>
+      <link>https://maik.io/notes/2013-06-17-ikigai/</link>
+      <pubDate>Mon, 17 Jun 2013 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2013-06-17-ikigai/</guid>
+      <description>&lt;p&gt;Neulich hörte ich das Wort &lt;em&gt;Ikigai&lt;/em&gt; und dessen Bedeutung. Ich fand das so wissenswert, dass ich dies hier noch mal ins Blog pinnen musste.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;em&gt;Ikigai&lt;/em&gt; (jap. 生き甲斐 ‚Lebenssinn‘) ist frei übersetzt „das, wofür es sich zu leben lohnt“, „die Freude und das Lebensziel“ oder salopp ausgedrückt „das Gefühl, etwas zu haben, für das es sich lohnt, morgens aufzustehen“.&lt;br&gt;
+&lt;a href=&#34;https://de.wikipedia.org/wiki/Ikigai&#34; target=&#34;_blank&#34; &gt;Wikipedia&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Neulich hörte ich das Wort <em>Ikigai</em> und dessen Bedeutung. Ich fand das so wissenswert, dass ich dies hier noch mal ins Blog pinnen musste.</p>
+<blockquote>
+<p><em>Ikigai</em> (jap. 生き甲斐 ‚Lebenssinn‘) ist frei übersetzt „das, wofür es sich zu leben lohnt“, „die Freude und das Lebensziel“ oder salopp ausgedrückt „das Gefühl, etwas zu haben, für das es sich lohnt, morgens aufzustehen“.<br>
+<a href="https://de.wikipedia.org/wiki/Ikigai" target="_blank" >Wikipedia</a></p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Da googlet man Thesaurus und was bekommt man als ersten Treffer?</title>
+      <link>https://maik.io/notes/2012-06-15-da-googlet-man-thesaurus-und-was-bekommt-man-als-ersten-treffer/</link>
+      <pubDate>Fri, 15 Jun 2012 16:26:04 +0000</pubDate>
+      <guid>https://maik.io/notes/2012-06-15-da-googlet-man-thesaurus-und-was-bekommt-man-als-ersten-treffer/</guid>
+      <description>&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;http://file.maik.io/2012/2012-da-googlet-man-thesaurus-und-was-bekommt-man-als-ersten-treffer-buntepixel.png&#34; alt=&#34;&#34;  /&gt;
+&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><img loading="lazy" src="http://file.maik.io/2012/2012-da-googlet-man-thesaurus-und-was-bekommt-man-als-ersten-treffer-buntepixel.png" alt=""  />
+</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

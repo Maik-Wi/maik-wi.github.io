@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>read later on maik.io</title>
+    <link>https://maik.io/tags/read-later/</link>
+    <description>Recent content in read later on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Tue, 19 Aug 2025 19:46:29 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/read-later/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Maik-Wi/readlater</title>
+      <link>https://maik.io/notes/2025-08-19-maik-wi-readlater/</link>
+      <pubDate>Tue, 19 Aug 2025 19:46:29 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-08-19-maik-wi-readlater/</guid>
+      <description>&lt;p&gt;Wer Bibbot nutzt und die Funktion „Später lesen“ in der Erweiterung verwenden will, hat jetzt eine einfache Lösung. Ich habe ein kleines Script gebaut. Es nimmt Artikel entgegen und stellt sie als RSS-Feed wieder bereit.&lt;/p&gt;
+&lt;p&gt;Den Code findet ihr hier: »&lt;a href=&#34;https://github.com/Maik-Wi/readlater&#34; title=&#34;Maik-Wi/readlater: This is a small Flask-based web application that provides a simple &amp;#39;read later&amp;#39; service. It allows you to save articles and then access them via an RSS feed.&#34; target=&#34;_blank&#34; &gt;Maik-Wi/readlater&lt;/a&gt;«. Schaut gern rein, probiert es aus, baut weiter daran oder lernt davon. Viel Spaß ♡&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Wer Bibbot nutzt und die Funktion „Später lesen“ in der Erweiterung verwenden will, hat jetzt eine einfache Lösung. Ich habe ein kleines Script gebaut. Es nimmt Artikel entgegen und stellt sie als RSS-Feed wieder bereit.</p>
+<p>Den Code findet ihr hier: »<a href="https://github.com/Maik-Wi/readlater" title="Maik-Wi/readlater: This is a small Flask-based web application that provides a simple &#39;read later&#39; service. It allows you to save articles and then access them via an RSS feed." target="_blank" >Maik-Wi/readlater</a>«. Schaut gern rein, probiert es aus, baut weiter daran oder lernt davon. Viel Spaß ♡</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

@@ -1,0 +1,454 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>computing on maik.io</title>
+    <link>https://maik.io/tags/computing/</link>
+    <description>Recent content in computing on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Tue, 30 Jun 2026 16:58:00 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/computing/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Quantencomputing in der Hightech Agenda Deutschland</title>
+      <link>https://maik.io/notes/2026-06-30-quantencomputing-in-der-hightech-agenda-deutschland/</link>
+      <pubDate>Tue, 30 Jun 2026 16:58:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2026-06-30-quantencomputing-in-der-hightech-agenda-deutschland/</guid>
+      <description>&lt;p&gt;Das Whitepaper »&lt;a href=&#34;https://hightech-agenda-deutschland.de/schluesseltechnologien/quantentechnologien/&#34; title=&#34;Quantentechnologien&#34; target=&#34;_blank&#34; &gt;Quantencomputing und die Hightech Agenda Deutschland&lt;/a&gt;« von QED untersucht den Stand der staatlich geförderten Quantencomputer-Entwicklung. Die Hightech Agenda Deutschland setzt auf drei Technologieplattformen, nämlich Supraleiter, Ionenfallen und Neutralatome, und will damit bis 2030 mindestens zwei fehlerkorrigierte Quantencomputer auf europäischem Spitzenniveau ermöglichen. Die Kernaussage fällt nüchtern aus. Keine der Plattformen ist bislang marktreif, kommerzielle Tragfähigkeit fehlt, und die Erwartungen industrieller Anwender werden noch nicht erfüllt. Bis Quantencomputer praktisch nutzbar sind, braucht es weiterhin erheblichen Forschungs- und Entwicklungsaufwand.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Das Whitepaper »<a href="https://hightech-agenda-deutschland.de/schluesseltechnologien/quantentechnologien/" title="Quantentechnologien" target="_blank" >Quantencomputing und die Hightech Agenda Deutschland</a>« von QED untersucht den Stand der staatlich geförderten Quantencomputer-Entwicklung. Die Hightech Agenda Deutschland setzt auf drei Technologieplattformen, nämlich Supraleiter, Ionenfallen und Neutralatome, und will damit bis 2030 mindestens zwei fehlerkorrigierte Quantencomputer auf europäischem Spitzenniveau ermöglichen. Die Kernaussage fällt nüchtern aus. Keine der Plattformen ist bislang marktreif, kommerzielle Tragfähigkeit fehlt, und die Erwartungen industrieller Anwender werden noch nicht erfüllt. Bis Quantencomputer praktisch nutzbar sind, braucht es weiterhin erheblichen Forschungs- und Entwicklungsaufwand.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Customer-Managed Encryption Keys</title>
+      <link>https://maik.io/notes/2026-05-12-customer-managed-encryption-keys/</link>
+      <pubDate>Tue, 12 May 2026 21:03:09 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-05-12-customer-managed-encryption-keys/</guid>
+      <description>&lt;p&gt;Ben Schwan schreibt in »&lt;a href=&#34;https://www.heise.de/hintergrund/Google-Cloud-Wenn-Anthropic-das-richtige-LLM-hat-sollen-Kunden-Claude-nutzen-11291278.html?seite=all&#34; title=&#34;Google Cloud: „Wenn Anthropic das richtige LLM hat, sollen Kunden Claude nutzen“&#34; target=&#34;_blank&#34; &gt;Google Cloud: „Wenn Anthropic das richtige LLM hat, sollen Kunden Claude nutzen“&lt;/a&gt;« für heise.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Das heißt: im eigenen Rechenzentrum oder im jeweiligen Land – und weiterhin verschlüsselt?&lt;/p&gt;
+&lt;p&gt;Alle Daten sind verschlüsselt: in transit, at rest und in process.&lt;/p&gt;
+&lt;p&gt;Also so, dass Google Cloud nicht hineinschauen kann?&lt;/p&gt;
+&lt;p&gt;Wir haben Verfahren wie Customer-Managed Encryption Keys. Dafür braucht es zwei Schlüssel. Google hält einen im Auftrag des Kunden, der Kunde hält den anderen. Solange nicht beide Schlüssel zusammenkommen, werden die Daten nicht offengelegt.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Ben Schwan schreibt in »<a href="https://www.heise.de/hintergrund/Google-Cloud-Wenn-Anthropic-das-richtige-LLM-hat-sollen-Kunden-Claude-nutzen-11291278.html?seite=all" title="Google Cloud: „Wenn Anthropic das richtige LLM hat, sollen Kunden Claude nutzen“" target="_blank" >Google Cloud: „Wenn Anthropic das richtige LLM hat, sollen Kunden Claude nutzen“</a>« für heise.de</p>
+<blockquote>
+<p>Das heißt: im eigenen Rechenzentrum oder im jeweiligen Land – und weiterhin verschlüsselt?</p>
+<p>Alle Daten sind verschlüsselt: in transit, at rest und in process.</p>
+<p>Also so, dass Google Cloud nicht hineinschauen kann?</p>
+<p>Wir haben Verfahren wie Customer-Managed Encryption Keys. Dafür braucht es zwei Schlüssel. Google hält einen im Auftrag des Kunden, der Kunde hält den anderen. Solange nicht beide Schlüssel zusammenkommen, werden die Daten nicht offengelegt.</p>
+</blockquote>
+<p>Auch wenn die politische Lage im Weißen Haus weiterhin für Unruhe sorgt, wird deutlich, dass US-Hyperscaler den Wunsch nach mehr digitaler Souveränität zunehmend ernst nehmen. Statt unverbindlicher Ankündigungen stellen sie langsam konkrete technische Lösungen vor.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>47 Prozent</title>
+      <link>https://maik.io/notes/2025-03-26-47-prozent/</link>
+      <pubDate>Wed, 26 Mar 2025 21:19:32 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-03-26-47-prozent/</guid>
+      <description>&lt;p&gt;Überraschung: Die Auslagerung von Kosten schlägt nicht für jeden positiv zu Buche.&lt;/p&gt;
+&lt;p&gt;Fabian Deitelhoff schreibt in »&lt;a href=&#34;https://www.golem.de/news/rueckzug-aus-der-cloud-ernuechterung-nach-der-euphorie-2503-194631.html&#34; title=&#34;Rückzug aus der Cloud: Ernüchterung nach der Euphorie - Golem.de&#34; target=&#34;_blank&#34; &gt;Rückzug aus der Cloud: Ernüchterung nach der Euphorie&lt;/a&gt;« für golem.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Statt Kosteneinsparungen stiegen die Ausgaben bei zahlreichen Unternehmen. Eine Studie von Vanson Bourne ergab, dass 92 Prozent der befragten Unternehmen höhere Cloudkosten als geplant verzeichneten, mit einer durchschnittlichen Budgetüberschreitung von 47 Prozent.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Es gibt zahlreiche Szenarien, in denen der Umzug in die Cloud zu erheblichen Kosteneinsparungen führen kann. Die Frage ist, von welchem Ausgangspunkt man startet. Wenn die Serverinfrastruktur bereits ineffizient und aufgebläht war, können sich die Kosten durch den Wechsel in die Cloud schnell regulieren. Sollte das bisherige System oder die Dienstleistung jedoch bereits kosteneffizient betrieben worden sein, ist die Wahrscheinlichkeit für eine zusätzliche Kostenreduktion geringer.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Überraschung: Die Auslagerung von Kosten schlägt nicht für jeden positiv zu Buche.</p>
+<p>Fabian Deitelhoff schreibt in »<a href="https://www.golem.de/news/rueckzug-aus-der-cloud-ernuechterung-nach-der-euphorie-2503-194631.html" title="Rückzug aus der Cloud: Ernüchterung nach der Euphorie - Golem.de" target="_blank" >Rückzug aus der Cloud: Ernüchterung nach der Euphorie</a>« für golem.de</p>
+<blockquote>
+<p>Statt Kosteneinsparungen stiegen die Ausgaben bei zahlreichen Unternehmen. Eine Studie von Vanson Bourne ergab, dass 92 Prozent der befragten Unternehmen höhere Cloudkosten als geplant verzeichneten, mit einer durchschnittlichen Budgetüberschreitung von 47 Prozent.</p>
+</blockquote>
+<p>Es gibt zahlreiche Szenarien, in denen der Umzug in die Cloud zu erheblichen Kosteneinsparungen führen kann. Die Frage ist, von welchem Ausgangspunkt man startet. Wenn die Serverinfrastruktur bereits ineffizient und aufgebläht war, können sich die Kosten durch den Wechsel in die Cloud schnell regulieren. Sollte das bisherige System oder die Dienstleistung jedoch bereits kosteneffizient betrieben worden sein, ist die Wahrscheinlichkeit für eine zusätzliche Kostenreduktion geringer.</p>
+<p>Den Unterschied zu erkennen, kann herausfordernd sein. Was für den einen ein einfaches Produkt ist, erscheint dem anderen als komplex. Schließlich hat sich das eigene Produkt am Markt behauptet. Auch die Effizienz der Serverwartung ist stets eine Frage der Perspektive, besonders in einer sich schnell wandelnden IT-Landschaft. Letztendlich bleibt der Wechsel in die Cloud zu Beginn oft eine strategische Entscheidung mit der Hoffnung auf langfristige Kosteneffizienz.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Nicht alle manuell angucken</title>
+      <link>https://maik.io/notes/2025-03-20-nicht-alle-manuell-angucken/</link>
+      <pubDate>Thu, 20 Mar 2025 19:11:11 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-03-20-nicht-alle-manuell-angucken/</guid>
+      <description>&lt;p&gt;Der Artikel »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/wie-viel-kooperation-passt-in-digitale-souveraenitaet&#34; title=&#34;Wie viel Kooperation passt in Digitale Souveränität? - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;Wie viel Kooperation passt in Digitale Souveränität?&lt;/a&gt;« von Johannes Steger und Oliver Voß auf tagesspiegel.de liefert einige bemerkenswerte Aussagen. Zunächst wird ausführlich erläutert, warum die Zusammenarbeit des BSI mit Google &amp;amp; Co. angeblich ein großer Gewinn ist – etwa in diesem Abschnitt:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Auf der Berliner Bühne sprach Plattner in Bezug auf die Vereinbarung von einem „NDA plus plus“, um tief reinschauen zu können. Auch Caspers sagt gegenüber Tagesspiegel Background: „Mit den Vereinbarungen schaffen wir den Rahmen, um mit den Unternehmen vertraulich reden zu können. Dadurch können wir technisch sehr tief einsteigen und grundlegende Architekturen prüfen.“ Auch die Meldung von Schwachstellen, sicherheitsrelevanten Vorfällen bis hin zu Fragen der Lieferkettensicherheit gehörten dazu, so der BSI-Vize: „So können wir am Ende sicher sein, dass wir alles wissen, was wir wissen müssen, um verlässliche technische Aussagen zur sicheren Nutzbarkeit der Cloudangebote treffen zu können.“&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Der Artikel »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/wie-viel-kooperation-passt-in-digitale-souveraenitaet" title="Wie viel Kooperation passt in Digitale Souveränität? - Tagesspiegel Background" target="_blank" >Wie viel Kooperation passt in Digitale Souveränität?</a>« von Johannes Steger und Oliver Voß auf tagesspiegel.de liefert einige bemerkenswerte Aussagen. Zunächst wird ausführlich erläutert, warum die Zusammenarbeit des BSI mit Google &amp; Co. angeblich ein großer Gewinn ist – etwa in diesem Abschnitt:</p>
+<blockquote>
+<p>Auf der Berliner Bühne sprach Plattner in Bezug auf die Vereinbarung von einem „NDA plus plus“, um tief reinschauen zu können. Auch Caspers sagt gegenüber Tagesspiegel Background: „Mit den Vereinbarungen schaffen wir den Rahmen, um mit den Unternehmen vertraulich reden zu können. Dadurch können wir technisch sehr tief einsteigen und grundlegende Architekturen prüfen.“ Auch die Meldung von Schwachstellen, sicherheitsrelevanten Vorfällen bis hin zu Fragen der Lieferkettensicherheit gehörten dazu, so der BSI-Vize: „So können wir am Ende sicher sein, dass wir alles wissen, was wir wissen müssen, um verlässliche technische Aussagen zur sicheren Nutzbarkeit der Cloudangebote treffen zu können.“</p>
+</blockquote>
+<p>Am Ende des Artikels folgt dann allerdings dieser bemerkenswerte Absatz:</p>
+<blockquote>
+<p>Wenn es dann mal soweit ist, endet die Arbeit jedoch nicht. Schließlich müsse sichergestellt werden, dass die geprüften Systeme auch sicher bleiben. „Die Anbieter müssen bei jedem einzelnen Update damit rechnen, dass wir uns das anschauen“, so Caspers. Allerdings seien 1000 Updates pro Woche in so einem Cloudsystem keine Seltenheit: „Damit muss man umgehen, und es ist klar, dass wir uns die nicht alle manuell angucken können.“ Viele Kontrollen müssten daher hoch automatisiert erfolgen, bei besonders kritischen Updates werde man auch gezielt prüfen und genau reinschauen, versichert Caspers: „Herausragende Schwachstellen, zum Beispiel in kryptografischen Bibliotheken, sind prädestiniert dafür.“</p>
+</blockquote>
+<p>Wer diesen Blog regelmäßig liest, weiß: Vertrauen in Big Tech – egal aus welchem Land – ist nur dann gerechtfertigt, wenn unabhängige Prüfungen möglich sind. Das BSI stellt hier jedoch selbst fest, dass es genau diese Prüfungen in vollem Umfang gar nicht leisten kann.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Schon lange</title>
+      <link>https://maik.io/notes/2025-03-18-schon-lange/</link>
+      <pubDate>Tue, 18 Mar 2025 21:31:25 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-03-18-schon-lange/</guid>
+      <description>&lt;p&gt;Susanne Ehneß schreibt in »&lt;a href=&#34;https://www.egovernment.de/bsi-und-schwarz-digits-arbeiten-zusammen-a-79b02d9d56e3e23496a598ec27696b0e/&#34; title=&#34;BSI und Schwarz Digits arbeiten zusammen&#34; target=&#34;_blank&#34; &gt;BSI und Schwarz Digits arbeiten zusammen&lt;/a&gt;« für egovernment.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Mit STACKIT von Schwarz Digits haben wir einen Kooperationspartner an unserer Seite, der das Thema Souveränität schon lange erfolgreich und zuverlässig adressiert&amp;quot;, erläutert Plattner.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Lange ist dabei sehr relativ.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Susanne Ehneß schreibt in »<a href="https://www.egovernment.de/bsi-und-schwarz-digits-arbeiten-zusammen-a-79b02d9d56e3e23496a598ec27696b0e/" title="BSI und Schwarz Digits arbeiten zusammen" target="_blank" >BSI und Schwarz Digits arbeiten zusammen</a>« für egovernment.de</p>
+<blockquote>
+<p>Mit STACKIT von Schwarz Digits haben wir einen Kooperationspartner an unserer Seite, der das Thema Souveränität schon lange erfolgreich und zuverlässig adressiert&quot;, erläutert Plattner.</p>
+</blockquote>
+<p>Lange ist dabei sehr relativ.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>No longer</title>
+      <link>https://maik.io/notes/2024-04-29-no-longer/</link>
+      <pubDate>Mon, 29 Apr 2024 19:33:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-04-29-no-longer/</guid>
+      <description>&lt;p&gt;Es gab bedeutende Modifikationen bei RHEL 8.10 und 9.40. Treiber für veraltete Hardware wird im Kernel ausgeschaltet. Das ist für dich erst mal unproblematisch. Aber Red Hat hat eine Anpassung implementiert, die eine spätere Reaktivierung verhindert.&lt;/p&gt;
+&lt;p&gt;ELRepo schreibt in »&lt;a href=&#34;https://elrepoproject.blogspot.com/2024/04/some-elrepo-kmod-packages-will-no.html&#34; title=&#34;Some elrepo kmod packages will no longer be available for RHEL 8.10 and 9.4&#34; target=&#34;_blank&#34; &gt;Some elrepo kmod packages will no longer be available for RHEL 8.10 and 9.4&lt;/a&gt;« auf elrepoproject.blogspot.com&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;The way that Red Hat have implemented these changes in the 8.10 and 9.4 releases means that the ELRepo Project will no longer be able to re-enable device IDs in our kmod packages for devices that have been disabled in the RHEL kernel.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Es gab bedeutende Modifikationen bei RHEL 8.10 und 9.40. Treiber für veraltete Hardware wird im Kernel ausgeschaltet. Das ist für dich erst mal unproblematisch. Aber Red Hat hat eine Anpassung implementiert, die eine spätere Reaktivierung verhindert.</p>
+<p>ELRepo schreibt in »<a href="https://elrepoproject.blogspot.com/2024/04/some-elrepo-kmod-packages-will-no.html" title="Some elrepo kmod packages will no longer be available for RHEL 8.10 and 9.4" target="_blank" >Some elrepo kmod packages will no longer be available for RHEL 8.10 and 9.4</a>« auf elrepoproject.blogspot.com</p>
+<blockquote>
+<p>The way that Red Hat have implemented these changes in the 8.10 and 9.4 releases means that the ELRepo Project will no longer be able to re-enable device IDs in our kmod packages for devices that have been disabled in the RHEL kernel.</p>
+</blockquote>
+<p>Diese Nachricht wirft Probleme auf. Dank vielfältiger Linux-Distributionen können wir funktionsfähige Hardware länger nutzen, statt sie vorzeitig zu entsorgen. Dies schont die Umwelt und ermöglicht Zugriff auf kostengünstige Hardware. Darüber hinaus verstößt Red Hat möglicherweise gegen eine der vier Open-Source-Freiheiten<sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup>. Die freie Nutzbarkeit von Software darf nicht künstlich beschränkt sein.</p>
+<div class="footnotes" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn:1">
+<p>Definition der <a href="https://fsfe.org/freesoftware/freesoftware.de.html" target="_blank" >vier Freiheiten</a> durch die FSFE.&#160;<a href="#fnref:1" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+</ol>
+</div>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>My First Mac</title>
+      <link>https://maik.io/notes/2024-01-24-my-first-mac/</link>
+      <pubDate>Wed, 24 Jan 2024 22:01:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-01-24-my-first-mac/</guid>
+      <description>&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;https://cdsassets.apple.com/live/I2F2FLC5/mac/powermacg4.240x240.png#center&#34; alt=&#34;Power Mac G4&#34;  /&gt;
+&lt;/p&gt;
+&lt;p&gt;Zum &lt;a href=&#34;https://www.theverge.com/24048479/apple-mac-40-anniversary&#34; title=&#34;The Mac turns 40 — and keeps on moving&#34; target=&#34;_blank&#34; &gt;40. Geburtstag des Apple Macs&lt;/a&gt; haben viele Leute&lt;sup id=&#34;fnref:1&#34;&gt;&lt;a href=&#34;#fn:1&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;1&lt;/a&gt;&lt;/sup&gt; im Internet über ihre ersten Erfahrungen mit dem Mac berichtet. Ich möchte mich dem anschließen und erzählen, wie es bei mir war.&lt;/p&gt;
+&lt;p&gt;Mein erster Mac war ein gebrauchter &lt;a href=&#34;https://en.wikipedia.org/wiki/Power_Mac_G4&#34; target=&#34;_blank&#34; &gt;Power Mac G4&lt;/a&gt;, den ich auf eBay gekauft habe. Eigentlich hatte ich schon einen leistungsstarken PC mit Windows XP. Aber ich war neugierig, was es außer Windows und Linux noch gibt. Nach nur wenigen Monaten habe ich meinen 3.2 GHz schnelleren Windows-PC verkauft und saß nur noch vor meinem Mac mit 400 Megahertz. Dort habe ich gelernt, mit Photoshop umzugehen, und mir einen iPod sowie eine gebrauchte Spiegelreflexkamera zugelegt.
+Das war eine aufregende Zeit, in der ich viel über Unix, die Shell und die Anpassung des Betriebssystems gelernt habe. Ich habe sogar das kleine Apple-Logo oben links in der Ecke gegen ein buntes Retro-Apple-Logo ausgetauscht, ohne dass das System jemals abgestürzt ist.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><img loading="lazy" src="https://cdsassets.apple.com/live/I2F2FLC5/mac/powermacg4.240x240.png#center" alt="Power Mac G4"  />
+</p>
+<p>Zum <a href="https://www.theverge.com/24048479/apple-mac-40-anniversary" title="The Mac turns 40 — and keeps on moving" target="_blank" >40. Geburtstag des Apple Macs</a> haben viele Leute<sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup> im Internet über ihre ersten Erfahrungen mit dem Mac berichtet. Ich möchte mich dem anschließen und erzählen, wie es bei mir war.</p>
+<p>Mein erster Mac war ein gebrauchter <a href="https://en.wikipedia.org/wiki/Power_Mac_G4" target="_blank" >Power Mac G4</a>, den ich auf eBay gekauft habe. Eigentlich hatte ich schon einen leistungsstarken PC mit Windows XP. Aber ich war neugierig, was es außer Windows und Linux noch gibt. Nach nur wenigen Monaten habe ich meinen 3.2 GHz schnelleren Windows-PC verkauft und saß nur noch vor meinem Mac mit 400 Megahertz. Dort habe ich gelernt, mit Photoshop umzugehen, und mir einen iPod sowie eine gebrauchte Spiegelreflexkamera zugelegt.
+Das war eine aufregende Zeit, in der ich viel über Unix, die Shell und die Anpassung des Betriebssystems gelernt habe. Ich habe sogar das kleine Apple-Logo oben links in der Ecke gegen ein buntes Retro-Apple-Logo ausgetauscht, ohne dass das System jemals abgestürzt ist.</p>
+<p>Vielleicht ist das der Grund, warum ich macOS so liebe. Es ist ein stabiles Unix-basiertes Betriebssystem, das auch noch gut aussieht und einfach zu bedienen ist, ohne mich einzuschränken. Wenn ich erweiterte Einstellungen suche, finde ich sie meistens nicht über die normale Benutzeroberfläche, sondern vielleicht über einen Befehl in der Kommandozeile, aber sie sind vorhanden.
+Keine Windows- oder Linux-Version war in den letzten Jahren so stabil wie macOS. Und selbst wenn mein System mal abgestürzt ist, wusste ich, dass ich immer ein Time Machine-Backup habe – etwas, das kein anderer Betriebssystemhersteller so leicht macht wie Apple.</p>
+<p>Auch wenn ich das Gefühl habe, dass sich macOS in den letzten Jahren mehr und mehr verschließt, bleibt es trotzdem mein bevorzugtes Betriebssystem.
+Ich wünschte mir nur, es gäbe eine Linux-Distribution, die genauso hübsch<sup id="fnref:2"><a href="#fn:2" class="footnote-ref" role="doc-noteref">2</a></sup> und stabil ist wie macOS seit Jahren.</p>
+<div class="footnotes" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn:1">
+<p><a href="https://mastodon.social/@iphoneblog/111812260812155162#" target="_blank" >Alex</a>, <a href="https://wormsandviruses.com/2024/01/my-first-macintosh/" target="_blank" >Jack</a>,
+<a href="https://marcel.io/posts/my-first-mac" target="_blank" >Marcel</a>, <a href="https://niklasbarning.de/2024/01/25/mein-erster-mac/" target="_blank" >Niklas</a>, <a href="https://knuspermagier.de/posts/2024/my-first-mac" target="_blank" >Philipp</a>, <a href="https://christowski.de/blog/2024/01/my-first-mac/" target="_blank" >Christoph</a>, <a href="https://maurice-renck.de/de/blog/2024/40-jahre-mac" target="_blank" >Maurice</a>&#160;<a href="#fnref:1" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+<li id="fn:2">
+<p>Bevor es jemand vorschlägt: Elementary mag zwar schick aussehen, aber ich habe es schon mehrmals zum Absturz gebracht.&#160;<a href="#fnref:2" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+</ol>
+</div>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Lose data</title>
+      <link>https://maik.io/notes/2024-01-07-lost-data/</link>
+      <pubDate>Sun, 07 Jan 2024 21:50:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-01-07-lost-data/</guid>
+      <description>&lt;p&gt;Es wurde festgestellt, dass die Spielekarten des Nintendo 3DS und der Nintendo Switch aufgrund ihres Architekturdesigns über einen längeren Zeitraum hinweg Daten verlieren können.&lt;/p&gt;
+&lt;p&gt;Wir und warum beschreibt &lt;a href=&#34;https://dragon.style/@kistaro/111706733652061084&#34; title=&#34;Kistaro Windrider (@kistaro@dragon.style)&#34; target=&#34;_blank&#34; &gt;Kistaro Windrider auf Mastodon&lt;/a&gt; wie folgt:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Nintendo Switch and Nintendo 3DS cartridges use NAND flash for storage , not mask ROMs. Like all Flash memory, they &amp;ldquo;leak&amp;rdquo; charge over time and eventually lose data.
+The Switch and 3DS card reader tells game cards to &amp;ldquo;refresh&amp;rdquo; themselves periodically. gbatemp.net/threads/nintendo-s…
+But, some users are reporting cartridges already dying, especially ones they haven&amp;rsquo;t used for years. I wonder which of mine already don&amp;rsquo;t work.
+Just a reminder that you don&amp;rsquo;t own any data you can&amp;rsquo;t back up. Buying physical cartridges and game cards isn&amp;rsquo;t enough if they&amp;rsquo;re using technology that inevitably deteriorates over time.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Es wurde festgestellt, dass die Spielekarten des Nintendo 3DS und der Nintendo Switch aufgrund ihres Architekturdesigns über einen längeren Zeitraum hinweg Daten verlieren können.</p>
+<p>Wir und warum beschreibt <a href="https://dragon.style/@kistaro/111706733652061084" title="Kistaro Windrider (@kistaro@dragon.style)" target="_blank" >Kistaro Windrider auf Mastodon</a> wie folgt:</p>
+<blockquote>
+<p>Nintendo Switch and Nintendo 3DS cartridges use NAND flash for storage , not mask ROMs. Like all Flash memory, they &ldquo;leak&rdquo; charge over time and eventually lose data.
+The Switch and 3DS card reader tells game cards to &ldquo;refresh&rdquo; themselves periodically. gbatemp.net/threads/nintendo-s…
+But, some users are reporting cartridges already dying, especially ones they haven&rsquo;t used for years. I wonder which of mine already don&rsquo;t work.
+Just a reminder that you don&rsquo;t own any data you can&rsquo;t back up. Buying physical cartridges and game cards isn&rsquo;t enough if they&rsquo;re using technology that inevitably deteriorates over time.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Most Famous LED Factory</title>
+      <link>https://maik.io/notes/2023-11-13-most-famous-led-factory/</link>
+      <pubDate>Mon, 13 Nov 2023 22:30:58 +0100</pubDate>
+      <guid>https://maik.io/notes/2023-11-13-most-famous-led-factory/</guid>
+      <description>&lt;p&gt;Fast jeder ist bekannt mit LEDs und die meisten haben auch schon von RGB-LEDs gehört. Es handelt sich hierbei um kleine Leuchtkörper, die ein breites Spektrum an Farben wiedergeben können. Beim genaueren Betrachten ist erkennbar, dass jede einzelne LED mit einem winzigen Microchip ausgestattet ist. Doch wie werden diese Bauteile hergestellt? Scotty Allen, bekannt unter dem Namen @strangeparts auf YouTube, enthüllt den genauen Prozess in seinem faszinierenden Video »&lt;a href=&#34;https://www.youtube.com/watch?v=pMjhJ9kcaU4&#34; title=&#34;China&amp;#39;s Most Famous LED Factory: A Glimpse Inside&#34; target=&#34;_blank&#34; &gt;Inside the World’s Most Famous LED Factory - in China&lt;/a&gt;«.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Fast jeder ist bekannt mit LEDs und die meisten haben auch schon von RGB-LEDs gehört. Es handelt sich hierbei um kleine Leuchtkörper, die ein breites Spektrum an Farben wiedergeben können. Beim genaueren Betrachten ist erkennbar, dass jede einzelne LED mit einem winzigen Microchip ausgestattet ist. Doch wie werden diese Bauteile hergestellt? Scotty Allen, bekannt unter dem Namen @strangeparts auf YouTube, enthüllt den genauen Prozess in seinem faszinierenden Video »<a href="https://www.youtube.com/watch?v=pMjhJ9kcaU4" title="China&#39;s Most Famous LED Factory: A Glimpse Inside" target="_blank" >Inside the World’s Most Famous LED Factory - in China</a>«.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>AVM steht vor dem Verkauf</title>
+      <link>https://maik.io/notes/2023-09-14-avm-steht-vor-dem-verkauf/</link>
+      <pubDate>Thu, 14 Sep 2023 21:16:13 +0200</pubDate>
+      <guid>https://maik.io/notes/2023-09-14-avm-steht-vor-dem-verkauf/</guid>
+      <description>&lt;p&gt;Arno Schütze und Christof Kerkmann schreiben in »&lt;a href=&#34;https://www.handelsblatt.com/technik/it-internet/elektronik-fritzbox-hersteller-avm-steht-vor-dem-verkauf/29391430.html#09&#34; title=&#34;Elektronik: Fritzbox-Hersteller AVM steht vor dem Verkauf&#34; target=&#34;_blank&#34; &gt;Elektronik: Fritzbox-Hersteller AVM steht vor dem Verkauf&lt;/a&gt;« für handelsblatt.com&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Der Hersteller von Netzwerktechnik erzielte im vergangenen Jahr nach eigenen Angaben einen Umsatz von 620 Millionen Euro, ein Plus von neun Prozent. Der Betriebsgewinn lag nach Einschätzung in Finanzkreisen bei 80 bis 90 Millionen Euro. Die Bewertung des Unternehmens könnte zwischen 750 Millionen und einer Milliarde Euro liegen.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Arno Schütze und Christof Kerkmann schreiben in »<a href="https://www.handelsblatt.com/technik/it-internet/elektronik-fritzbox-hersteller-avm-steht-vor-dem-verkauf/29391430.html#09" title="Elektronik: Fritzbox-Hersteller AVM steht vor dem Verkauf" target="_blank" >Elektronik: Fritzbox-Hersteller AVM steht vor dem Verkauf</a>« für handelsblatt.com</p>
+<blockquote>
+<p>Der Hersteller von Netzwerktechnik erzielte im vergangenen Jahr nach eigenen Angaben einen Umsatz von 620 Millionen Euro, ein Plus von neun Prozent. Der Betriebsgewinn lag nach Einschätzung in Finanzkreisen bei 80 bis 90 Millionen Euro. Die Bewertung des Unternehmens könnte zwischen 750 Millionen und einer Milliarde Euro liegen.</p>
+</blockquote>
+<p>Ich hoffe der Plan der Gründer geht auf und ACM bleibt als deutsches Produkt eigenständig.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Have a problem</title>
+      <link>https://maik.io/notes/2022-08-22-have-a-problem/</link>
+      <pubDate>Tue, 22 Aug 2023 09:47:37 +0200</pubDate>
+      <guid>https://maik.io/notes/2022-08-22-have-a-problem/</guid>
+      <description>&lt;p&gt;Jason Koebler in »&lt;a href=&#34;https://www.404media.co/airpods-max/&#34; title=&#34;Condensation Death&amp;#39; Is Breaking $550 AirPods Max and Driving Users Nuts&#34; target=&#34;_blank&#34; &gt;Condensation Death Is Breaking $550 AirPods Max and Driving Users Nuts&lt;/a&gt;« für 404media.co:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Apple’s $550 flagship headphones have a problem: They can malfunction, or suddenly stop working entirely, because of users’ sweat, or because of the condensation that can build up when people exercise in them or wear them for long periods of time.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Ich bin inzwischen auch gezwungen, neue Polster für die AirPods zu kaufen, da sie einen Schweißgeruch angenommen haben. Ich hoffe dennoch, die AirPods Max halten lange durch.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Jason Koebler in »<a href="https://www.404media.co/airpods-max/" title="Condensation Death&#39; Is Breaking $550 AirPods Max and Driving Users Nuts" target="_blank" >Condensation Death Is Breaking $550 AirPods Max and Driving Users Nuts</a>« für 404media.co:</p>
+<blockquote>
+<p>Apple’s $550 flagship headphones have a problem: They can malfunction, or suddenly stop working entirely, because of users’ sweat, or because of the condensation that can build up when people exercise in them or wear them for long periods of time.</p>
+</blockquote>
+<p>Ich bin inzwischen auch gezwungen, neue Polster für die AirPods zu kaufen, da sie einen Schweißgeruch angenommen haben. Ich hoffe dennoch, die AirPods Max halten lange durch.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Passwortmanager</title>
+      <link>https://maik.io/notes/2023-04-28-passwortmanager/</link>
+      <pubDate>Fri, 28 Apr 2023 08:49:33 +0200</pubDate>
+      <guid>https://maik.io/notes/2023-04-28-passwortmanager/</guid>
+      <description>&lt;p&gt;Im Familien- und Freundeskreis wurde ich in letzter Zeit immer wieder um Rat gefragt, was das Thema Passwortmanager angeht.&lt;/p&gt;
+&lt;p&gt;Nach einer kleinen Recherche lautet meine Empfehlung wie folgt.&lt;/p&gt;
+&lt;p&gt;Wenn ihr eure Passwörter alleine nutzen wollt und keine geteilten Passwörter mit der Familie benötigt, nutzt die eingebauten Passwortmanager von Apple und Google.&lt;/p&gt;
+&lt;h3 id=&#34;google&#34;&gt;Google&lt;/h3&gt;
+&lt;p&gt;In der Chrome-Hilfe schreibt Google unter &lt;a href=&#34;https://support.google.com/chrome/answer/95606?hl=de&amp;amp;co=GENIE.Platform%3DAndroid&#34; title=&#34;Passwörter verwalten - Android - Google Chrome-Hilfe&#34; target=&#34;_blank&#34; &gt;Passwörter verwalten&lt;/a&gt;&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Sie können die Passwörter für verschiedene Websites in Chrome speichern.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Im Familien- und Freundeskreis wurde ich in letzter Zeit immer wieder um Rat gefragt, was das Thema Passwortmanager angeht.</p>
+<p>Nach einer kleinen Recherche lautet meine Empfehlung wie folgt.</p>
+<p>Wenn ihr eure Passwörter alleine nutzen wollt und keine geteilten Passwörter mit der Familie benötigt, nutzt die eingebauten Passwortmanager von Apple und Google.</p>
+<h3 id="google">Google</h3>
+<p>In der Chrome-Hilfe schreibt Google unter <a href="https://support.google.com/chrome/answer/95606?hl=de&amp;co=GENIE.Platform%3DAndroid" title="Passwörter verwalten - Android - Google Chrome-Hilfe" target="_blank" >Passwörter verwalten</a></p>
+<blockquote>
+<p>Sie können die Passwörter für verschiedene Websites in Chrome speichern.</p>
+</blockquote>
+<p>Die Passwörter werden auch auf den PC oder Mac übertragen, sofern man den Chromebrowser nutzt. Nicht aber in die Passwortverwaltung von macOS übertragen.</p>
+<h3 id="apple">Apple</h3>
+<p>Apple schreibt in seinen <a href="https://support.apple.com/de-de/HT211146" title="Auf dem iPhone gespeicherte Passwörter und Passkeys finden" target="_blank" >Supportdokumenten</a></p>
+<blockquote>
+<p>Tippe auf &ldquo;Einstellungen&rdquo;, und wähle dann &ldquo;Passwörter&rdquo; aus. Wähle in iOS 13 oder älter &ldquo;Passwörter &amp; Accounts&rdquo; aus, und tippe dann auf &ldquo;Website- &amp; App-Passwörter&rdquo;.</p>
+</blockquote>
+<p>Die Passwörter werden durch iCloud auf den Mac übertragen.
+Unter Windows kann man die Passwörter ebenfalls einsehen, sofern man die <a href="https://support.apple.com/de-de/HT204283" title="iCloud für Windows laden" target="_blank" >iCloud für Windows</a>  installiert hat.</p>
+<h3 id="drittanbieterlösungen">Drittanbieterlösungen</h3>
+<p>Möchte man Passwörter mit der Familie oder den Kollegen teilen oder möchte man zwischen iOS und Android synchronisieren, kommt man um eine kostenpflichtige Lösung nicht herum.</p>
+<p>Hier würde ich zu <a href="https://bitwarden.com/de-DE/" target="_blank" >Bitwardem</a> als kostengünstige und quelloffene Lösung raten.
+Wer eine schickere Lösung wünscht, dem würde ich <a href="https://1password.com/de" target="_blank" >1Password</a> als Premiumanbieter ans Herz legen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>KI unter Kontrolle</title>
+      <link>https://maik.io/notes/2021-01-12-ki-unter-kontrolle/</link>
+      <pubDate>Tue, 12 Jan 2021 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2021-01-12-ki-unter-kontrolle/</guid>
+      <description>&lt;p&gt;Martin Holland für &lt;a href=&#34;https://www.heise.de/news/Forscher-Superintelligente-KI-fuer-Menschen-grundsaetzlich-nicht-zu-kontrollieren-5021651.html&#34; target=&#34;_blank&#34; &gt;heise.de&lt;/a&gt;&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Eine Möglichkeit, eine derartige superintelligente KI unter Kontrolle zu halten, sei es, ihr einfach von Anfang an Ressourcen vorzuenthalten, schreiben die Forscher. So könnte man ihr etwa den Zugang zum Internet verwehren und sie auch anderweitig von Maschinen getrennt betreiben. Ohne solch einen Kontakt zur Außenwelt wäre sie aber zu deutlich weniger fähig: “Die großen Menschheitsprobleme würde sie so nicht lösen.” Selbst minimale Kommunikationsmöglichkeiten könnten keine völlige Sicherheit garantieren, ohne solche Kommunikationswege wäre aber der ganze Zweck einer solchen Maschine ad absurdum geführt.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Martin Holland für <a href="https://www.heise.de/news/Forscher-Superintelligente-KI-fuer-Menschen-grundsaetzlich-nicht-zu-kontrollieren-5021651.html" target="_blank" >heise.de</a></p>
+<blockquote>
+<p>Eine Möglichkeit, eine derartige superintelligente KI unter Kontrolle zu halten, sei es, ihr einfach von Anfang an Ressourcen vorzuenthalten, schreiben die Forscher. So könnte man ihr etwa den Zugang zum Internet verwehren und sie auch anderweitig von Maschinen getrennt betreiben. Ohne solch einen Kontakt zur Außenwelt wäre sie aber zu deutlich weniger fähig: “Die großen Menschheitsprobleme würde sie so nicht lösen.” Selbst minimale Kommunikationsmöglichkeiten könnten keine völlige Sicherheit garantieren, ohne solche Kommunikationswege wäre aber der ganze Zweck einer solchen Maschine ad absurdum geführt.</p>
+</blockquote>
+<p>Selbstlernende Computer und künstliche Intelligenz ist und bleibt ein wahnsinnig spannendes Thema.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Caseology Parallax Hülle</title>
+      <link>https://maik.io/notes/2020-11-16-caseology-parallax-huelle/</link>
+      <pubDate>Mon, 16 Nov 2020 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2020-11-16-caseology-parallax-huelle/</guid>
+      <description>&lt;p&gt;Produktbeschreibung auf Amazon für &lt;a href=&#34;https://amzn.to/3q8A4T9&#34; target=&#34;_blank&#34; &gt;Caseology Parallax Hülle&lt;/a&gt;&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Das schlanke und funktionale 3D Design bietet verbesserte Ergonomie und sicheren Halt mit zusätzlichen erhöhten Rahmen für den BildschirmZweischichtige Stoßstangen bieten Schutz in Militärqualität, der für Falltests zertifiziert ist und einen stoßfesten Schutz ermöglicht&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Nach dem ich mein iPhone 12 Pro Max endlich bekommen habe, brauchte ich noch eine vernünftige Hülle.Das Case von Caseology gefällt mir dabei nicht nur optisch, seine Struktur bietet auch eine bessere Griffigkeit. Das Material fühlt sich wertig an und die gesamte Hülle ist gut verarbeitet.Kabelloses Laden funktioniert auch mit der Hülle ohne Probleme.★★★★★&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Produktbeschreibung auf Amazon für <a href="https://amzn.to/3q8A4T9" target="_blank" >Caseology Parallax Hülle</a></p>
+<blockquote>
+<p>Das schlanke und funktionale 3D Design bietet verbesserte Ergonomie und sicheren Halt mit zusätzlichen erhöhten Rahmen für den BildschirmZweischichtige Stoßstangen bieten Schutz in Militärqualität, der für Falltests zertifiziert ist und einen stoßfesten Schutz ermöglicht</p>
+</blockquote>
+<p>Nach dem ich mein iPhone 12 Pro Max endlich bekommen habe, brauchte ich noch eine vernünftige Hülle.Das Case von Caseology gefällt mir dabei nicht nur optisch, seine Struktur bietet auch eine bessere Griffigkeit. Das Material fühlt sich wertig an und die gesamte Hülle ist gut verarbeitet.Kabelloses Laden funktioniert auch mit der Hülle ohne Probleme.★★★★★</p>
+<p><strong>Update</strong> Leider ist die Hülle nach circa vier Monaten gebrochen. Da es keinen Ersatz mehr gab, hat Amazon mir den Artikel erstattet. Nun habe ich doch eine Hülle von Apple.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Recht auf Verschlüsselung</title>
+      <link>https://maik.io/notes/2020-01-27-recht-auf-verschluesselung/</link>
+      <pubDate>Mon, 27 Jan 2020 18:38:24 +0200</pubDate>
+      <guid>https://maik.io/notes/2020-01-27-recht-auf-verschluesselung/</guid>
+      <description>&lt;p&gt;Chaos Computer Club am &lt;a href=&#34;https://www.ccc.de/de/updates/2020/ccc-fordert-kompromissloses-recht-auf-verschlusselung&#34; title=&#34;CCC fordert kompromissloses Recht auf Verschlüsselung&#34; target=&#34;_blank&#34; &gt;27.01.2020&lt;/a&gt;&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Verschlüsselung muss die Regel werden, nicht die Ausnahme:
+Ein Recht auf Verschlüsselung muss nicht nur grundsätzlich gewährt, sondern auch aktiv ausgebaut und vorangetrieben werden.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Chaos Computer Club am <a href="https://www.ccc.de/de/updates/2020/ccc-fordert-kompromissloses-recht-auf-verschlusselung" title="CCC fordert kompromissloses Recht auf Verschlüsselung" target="_blank" >27.01.2020</a></p>
+<blockquote>
+<p>Verschlüsselung muss die Regel werden, nicht die Ausnahme:
+Ein Recht auf Verschlüsselung muss nicht nur grundsätzlich gewährt, sondern auch aktiv ausgebaut und vorangetrieben werden.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Hat rechter</title>
+      <link>https://maik.io/notes/2018-11-21-hat-rechter/</link>
+      <pubDate>Wed, 21 Nov 2018 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-11-21-hat-rechter/</guid>
+      <description>&lt;p&gt;Sascha verteufelte &lt;a href=&#34;http://www.spiegel.de/thema/spon_lobo/&#34; target=&#34;_blank&#34; &gt;diese Woche&lt;/a&gt; den Weg, den Apple in den letzten Monaten und Jahren eingeschlagen hat.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Apple war im Hardwaremarkt derart erfolgreich, dass die inneren Strukturen im Unternehmen sich auf Hardware ausgerichtet haben. Konzerne sind komplexe Organismen mit verschiedenen Machtzentren, die gegeneinander kämpfen. Und da gilt oft: Wer Umsatz macht, hat recht. Wer mehr Umsatz bringt, hat rechter. – Sascha Lobo am &lt;a href=&#34;http://www.spiegel.de/netzwelt/netzpolitik/apple-und-der-boersensturz-weg-von-hardware-hin-zu-software-a-1239605.html&#34; target=&#34;_blank&#34; &gt;20. November 2018&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Die AirPods sehe ich noch nicht als Nachfolger von iPod und iPhone, aber trotzdem sind seine Ansichten und Interpretationen spannend zu lesen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Sascha verteufelte <a href="http://www.spiegel.de/thema/spon_lobo/" target="_blank" >diese Woche</a> den Weg, den Apple in den letzten Monaten und Jahren eingeschlagen hat.</p>
+<blockquote>
+<p>Apple war im Hardwaremarkt derart erfolgreich, dass die inneren Strukturen im Unternehmen sich auf Hardware ausgerichtet haben. Konzerne sind komplexe Organismen mit verschiedenen Machtzentren, die gegeneinander kämpfen. Und da gilt oft: Wer Umsatz macht, hat recht. Wer mehr Umsatz bringt, hat rechter. – Sascha Lobo am <a href="http://www.spiegel.de/netzwelt/netzpolitik/apple-und-der-boersensturz-weg-von-hardware-hin-zu-software-a-1239605.html" target="_blank" >20. November 2018</a></p>
+</blockquote>
+<p>Die AirPods sehe ich noch nicht als Nachfolger von iPod und iPhone, aber trotzdem sind seine Ansichten und Interpretationen spannend zu lesen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>prefers-color-scheme</title>
+      <link>https://maik.io/notes/2018-10-23-prefers-color-scheme/</link>
+      <pubDate>Tue, 23 Oct 2018 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-10-23-prefers-color-scheme/</guid>
+      <description>&lt;p&gt;Mit macOS 10.14 führte Apple das dunkle Layout ein. Ich finde es deutlich angenehmer, wenn ich zur späten Stunde am Computer sitze. Websites halten sich daran aber noch nicht, da ein einheitlicher Standard fehlte.&lt;br&gt;
+Safari macht in der Preview-Version den Anfang.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Added prefers-color-scheme media query support for styling dark mode content (r237156) – Jon Davis am &lt;a href=&#34;https://webkit.org/blog/8475/release-notes-for-safari-technology-preview-68/&#34; title=&#34;Release Notes for Safari Technology Preview 68&#34; target=&#34;_blank&#34; &gt;24. Oktober 2018&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Dank der bereits bekannten Media Query sollte die Umsetzung für alle machbar sein.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Mit macOS 10.14 führte Apple das dunkle Layout ein. Ich finde es deutlich angenehmer, wenn ich zur späten Stunde am Computer sitze. Websites halten sich daran aber noch nicht, da ein einheitlicher Standard fehlte.<br>
+Safari macht in der Preview-Version den Anfang.</p>
+<blockquote>
+<p>Added prefers-color-scheme media query support for styling dark mode content (r237156) – Jon Davis am <a href="https://webkit.org/blog/8475/release-notes-for-safari-technology-preview-68/" title="Release Notes for Safari Technology Preview 68" target="_blank" >24. Oktober 2018</a></p>
+</blockquote>
+<p>Dank der bereits bekannten Media Query sollte die Umsetzung für alle machbar sein.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Mehr als 15 Grad</title>
+      <link>https://maik.io/notes/2018-10-12-mehr-als-15-grad/</link>
+      <pubDate>Fri, 12 Oct 2018 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-10-12-mehr-als-15-grad/</guid>
+      <description>&lt;p&gt;Der Chaos Computer Club (CCC) gibt seine &lt;a href=&#34;https://www.ccc.de/de/updates/2018/debakel-am-suedkreuz&#34; target=&#34;_blank&#34; &gt;Einschätzung&lt;/a&gt; zur Gesichtserkennung in Berlin am Südkreuz zum Besten.&lt;/p&gt;
+&lt;p&gt;Im letzten Absatz gibt es noch einen Hinweis zur Kompetenz des Systems…&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Der einzige Lichtblick im Bericht ist die Beschreibung, wie man sich am besten gegen die biometrische Rasterfahndung schützen kann: Man drehe einfach das eigene Gesicht um mehr als 15 Grad von der Kamera weg. Damit ist eigentlich alles gesagt, was die Sinnhaftigkeit und Einsatztauglichkeit solcher Systeme angeht. – Erdgeist am &lt;a href=&#34;https://www.ccc.de/de/updates/2018/debakel-am-suedkreuz&#34; target=&#34;_blank&#34; &gt;13. Oktober 2018&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Der Chaos Computer Club (CCC) gibt seine <a href="https://www.ccc.de/de/updates/2018/debakel-am-suedkreuz" target="_blank" >Einschätzung</a> zur Gesichtserkennung in Berlin am Südkreuz zum Besten.</p>
+<p>Im letzten Absatz gibt es noch einen Hinweis zur Kompetenz des Systems…</p>
+<blockquote>
+<p>Der einzige Lichtblick im Bericht ist die Beschreibung, wie man sich am besten gegen die biometrische Rasterfahndung schützen kann: Man drehe einfach das eigene Gesicht um mehr als 15 Grad von der Kamera weg. Damit ist eigentlich alles gesagt, was die Sinnhaftigkeit und Einsatztauglichkeit solcher Systeme angeht. – Erdgeist am <a href="https://www.ccc.de/de/updates/2018/debakel-am-suedkreuz" target="_blank" >13. Oktober 2018</a></p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Unterstützung für Shortcuts</title>
+      <link>https://maik.io/notes/2018-09-01-unterstutzung-fur-shortcuts/</link>
+      <pubDate>Sat, 01 Sep 2018 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-09-01-unterstutzung-fur-shortcuts/</guid>
+      <description>&lt;blockquote&gt;
+&lt;p&gt;Philips hat auf seiner Pressekonferenz nun die Unterstützung für Shortcuts für Ende des Jahres angekündigt. – Oliver Posselt am &lt;a href=&#34;https://stadt-bremerhaven.de/philips-kuendigt-siri-shortcuts-unterstuetzung-fuer-hue-an/&#34; target=&#34;_blank&#34; &gt;2. Sep 2018&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<blockquote>
+<p>Philips hat auf seiner Pressekonferenz nun die Unterstützung für Shortcuts für Ende des Jahres angekündigt. – Oliver Posselt am <a href="https://stadt-bremerhaven.de/philips-kuendigt-siri-shortcuts-unterstuetzung-fuer-hue-an/" target="_blank" >2. Sep 2018</a></p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Wireless charging to an older iPhone</title>
+      <link>https://maik.io/notes/2018-08-24-wireless-charging-to-an-older-iphone/</link>
+      <pubDate>Fri, 24 Aug 2018 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-08-24-wireless-charging-to-an-older-iphone/</guid>
+      <description>&lt;p&gt;Scotty kennen wir schon aus seinem &lt;a href=&#34;__GHOST_URL__/blog/have-a-headphone-jack&#34; &gt;Heatphone-Jack-Hack&lt;/a&gt; und nun rüstet er ein iPhone 7 mit Qi Wireless Charging aus. Auch bei diesem Video hatte ich großen Spaß beim Zusehen.&lt;/p&gt;
+&lt;h3 id=&#34;youtubecomwatchvyy5r-7dg&#34;&gt;&lt;a href=&#34;https://www.youtube.com/watch?v=YY5R-7dgbEA&#34; title=&#34;How We Added Wireless Charging to an iPhone - in China&#34; target=&#34;_blank&#34; &gt;youtube.com/watch?v=YY5R-7dg…&lt;/a&gt;&lt;/h3&gt;
+&lt;blockquote&gt;
+&lt;p&gt;You guys have been asking me for a long while now – Is it possible to add wireless charging to an older iPhone? Could you add wireless charging to an iPhone 7 or even a 6s? But it sounded pretty hard, so I held off. But I recently got a twitter DM from a Chinese guy named Yeke, who said he’d designed a circuit board (flex PCB) to do just this. So of course I had to go meet him, and try it for myself, which of course started me on an unexpect journey through the cell phone world of Huaqiangbei… – Michael FK Scotty Allen am &lt;a href=&#34;https://youtube.com/watch?v=YY5R-7dgbEA&#34; target=&#34;_blank&#34; &gt;22.08.2018&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Scotty kennen wir schon aus seinem <a href="__GHOST_URL__/blog/have-a-headphone-jack" >Heatphone-Jack-Hack</a> und nun rüstet er ein iPhone 7 mit Qi Wireless Charging aus. Auch bei diesem Video hatte ich großen Spaß beim Zusehen.</p>
+<h3 id="youtubecomwatchvyy5r-7dg"><a href="https://www.youtube.com/watch?v=YY5R-7dgbEA" title="How We Added Wireless Charging to an iPhone - in China" target="_blank" >youtube.com/watch?v=YY5R-7dg…</a></h3>
+<blockquote>
+<p>You guys have been asking me for a long while now – Is it possible to add wireless charging to an older iPhone? Could you add wireless charging to an iPhone 7 or even a 6s? But it sounded pretty hard, so I held off. But I recently got a twitter DM from a Chinese guy named Yeke, who said he’d designed a circuit board (flex PCB) to do just this. So of course I had to go meet him, and try it for myself, which of course started me on an unexpect journey through the cell phone world of Huaqiangbei… – Michael FK Scotty Allen am <a href="https://youtube.com/watch?v=YY5R-7dgbEA" target="_blank" >22.08.2018</a></p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

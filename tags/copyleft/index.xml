@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>copyleft on maik.io</title>
+    <link>https://maik.io/tags/copyleft/</link>
+    <description>Recent content in copyleft on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Wed, 11 Feb 2026 12:09:18 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/copyleft/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>freedom of action</title>
+      <link>https://maik.io/notes/2026-02-11-freedom-of-action/</link>
+      <pubDate>Wed, 11 Feb 2026 12:09:18 +0100</pubDate>
+      <guid>https://maik.io/notes/2026-02-11-freedom-of-action/</guid>
+      <description>&lt;p&gt;Dries Buytaert schreibt in »&lt;a href=&#34;https://dri.es/the-software-sovereignty-scale&#34; title=&#34;The Software Sovereignty Scale&#34; target=&#34;_blank&#34; &gt;The Software Sovereignty Scale&lt;/a&gt;« für dri.es&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Sovereignty is not about where a company is headquartered or where software was originally written. It is about whether you retain &amp;ldquo;freedom of action&amp;rdquo; over the technology you depend on, even if the vendor changes strategy, gets acquired, or disappears.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Der Artikel enthält viele zutreffende Überlegungen zum Thema Souveränität. Auch der vorgeschlagene Ansatz, Souveränität messbar zu machen, ist interessant.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Dries Buytaert schreibt in »<a href="https://dri.es/the-software-sovereignty-scale" title="The Software Sovereignty Scale" target="_blank" >The Software Sovereignty Scale</a>« für dri.es</p>
+<blockquote>
+<p>Sovereignty is not about where a company is headquartered or where software was originally written. It is about whether you retain &ldquo;freedom of action&rdquo; over the technology you depend on, even if the vendor changes strategy, gets acquired, or disappears.</p>
+</blockquote>
+<p>Der Artikel enthält viele zutreffende Überlegungen zum Thema Souveränität. Auch der vorgeschlagene Ansatz, Souveränität messbar zu machen, ist interessant.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Warum ich meinen Code lizenziere</title>
+      <link>https://maik.io/notes/2025-01-12-warum-ich-meinen-code-lizenziere/</link>
+      <pubDate>Sun, 12 Jan 2025 19:33:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-01-12-warum-ich-meinen-code-lizenziere/</guid>
+      <description>&lt;p&gt;Eine der besten Möglichkeiten, das Open-Source-Ökosystem zu unterstützen, besteht darin, den eigenen Code mit einer passenden Lizenz zu versehen und öffentlich zugänglich zu machen. Open Source bedeutet nicht nur, den Quellcode zu teilen, sondern auch klar zu regeln, wie dieser verwendet, geändert und weitergegeben werden darf. Ohne eine solche Lizenz bleibt der rechtliche Rahmen oft unklar, was viele potenzielle Nutzer abschreckt. Denn obwohl der Code vielleicht wichtige Probleme lösen könnte, zögern Unternehmen und Einzelpersonen, ihn zu verwenden, wenn rechtliche Unsicherheiten im Raum stehen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Eine der besten Möglichkeiten, das Open-Source-Ökosystem zu unterstützen, besteht darin, den eigenen Code mit einer passenden Lizenz zu versehen und öffentlich zugänglich zu machen. Open Source bedeutet nicht nur, den Quellcode zu teilen, sondern auch klar zu regeln, wie dieser verwendet, geändert und weitergegeben werden darf. Ohne eine solche Lizenz bleibt der rechtliche Rahmen oft unklar, was viele potenzielle Nutzer abschreckt. Denn obwohl der Code vielleicht wichtige Probleme lösen könnte, zögern Unternehmen und Einzelpersonen, ihn zu verwenden, wenn rechtliche Unsicherheiten im Raum stehen.</p>
+<p>Besonders wertvoll ist es, nicht nur große Projekte, sondern auch kleine Skripte und Werkzeuge Open Source zu machen. Diese mögen auf den ersten Blick unbedeutend erscheinen, doch sie haben oft das Potenzial, anderen Menschen in ähnlichen Situationen zu helfen. Ein kleines Skript, das eine sich wiederholende Aufgabe automatisiert oder ein häufig auftretendes Problem löst, kann für andere der entscheidende Baustein sein, um ihre Arbeit effizienter zu gestalten. Das Teilen solcher Lösungen stärkt das Open-Source-Ökosystem und zeigt, dass auch die kleinsten Beiträge eine große Wirkung haben können.</p>
+<p>Für mich ist es selbstverständlich, meine Skripte und Programme mit einer Lizenz zu veröffentlichen. Das liegt nicht nur daran, dass ich die Arbeit anderer nutze, sondern auch, weil ich möchte, dass meine Arbeit langfristig für die Community zugänglich bleibt. Dabei bevorzuge ich Copyleft-Lizenzen wie die GNU General Public License (GPL). Diese stellen sicher, dass auch abgeleitete Werke unter denselben Bedingungen veröffentlicht werden. Das stärkt das Open-Source-Ökosystem und fördert die Zusammenarbeit. Permissive Lizenzen wie die MIT- oder Apache-Lizenz bieten zwar größere Freiheiten und können in bestimmten Szenarien sinnvoll sein, bergen jedoch das Risiko, dass Code in proprietäre Systeme integriert wird, ohne dass etwas an die Community zurückfließt. Deshalb sollten sie mit Bedacht gewählt werden.</p>
+<p>Das Hinzufügen einer Lizenz ist oft einfacher, als es zunächst klingt. Ein Lizenz-Header im Code genügt häufig, um die grundlegenden Rechte und Pflichten der Nutzer zu klären. Ein Beispiel für einen solchen Header könnte folgendermaßen aussehen:</p>
+<pre tabindex="0"><code>/*
+ * Copyright (c) 2025 [Name des Entwickler oder Organisation]
+ *
+ * SPDX-License-Identifier: MIT
+ *
+ * Diese Datei ist Teil eines Open-Source-Projekts unter der MIT-Lizenz.
+ * Siehe die Datei LICENSE im Projektverzeichnis für Details.
+ */
+</code></pre><p>Wie der gültige SPDX-Identifier lautet kann man bei <a href="https://spdx.org/licenses/" target="_blank" >spdx.org</a> einsehen. SPDX-Identifier ermöglicht eine maschnielle Verarbeitung von Lizenzinformationen, was für UNternehmen und Organisationen wichtig ist, die große Mengen an Open-Source-Code verwalten.
+Die Lizenzdatei selbst sollte im Projektverzeichnis abgelegt werden und klare Anweisungen enthalten, wie der Code verwendet werden darf. GitHub bietet beispielsweise die Möglichkeit, eine Lizenzdatei automatisch zu erstellen,</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

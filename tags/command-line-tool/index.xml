@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>command-line-tool on maik.io</title>
+    <link>https://maik.io/tags/command-line-tool/</link>
+    <description>Recent content in command-line-tool on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Sat, 21 Sep 2024 11:03:32 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/command-line-tool/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>monolith</title>
+      <link>https://maik.io/notes/2024-09-21-monolith/</link>
+      <pubDate>Sat, 21 Sep 2024 11:03:32 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-09-21-monolith/</guid>
+      <description>&lt;p&gt;Das Command-Line-Tool »&lt;a href=&#34;https://github.com/Y2Z/monolith&#34; title=&#34;GitHub - Y2Z/monolith: CLI tool for saving complete web pages as a single HTML file vom &#34; target=&#34;_blank&#34; &gt;monolith&lt;/a&gt;« von &lt;a href=&#34;https://github.com/Y2Z/&#34; target=&#34;_blank&#34; &gt;Y2Z&lt;/a&gt; ermöglicht es, URLs als vollständige HTML-Seiten zu speichern. Dies ist besonders nützlich, wenn man Webseiten archivieren möchte. Im Gegensatz zu vielen anderen Tools, die oft nicht den gesamten vom Browser geladenen Inhalt speichern und stattdessen Inhalte beim Öffnen der Datei nachladen, speichert Monolith den gesamten Inhalt direkt. Dadurch ist dieses Tool deutlich effizienter.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Das Command-Line-Tool »<a href="https://github.com/Y2Z/monolith" title="GitHub - Y2Z/monolith: CLI tool for saving complete web pages as a single HTML file vom " target="_blank" >monolith</a>« von <a href="https://github.com/Y2Z/" target="_blank" >Y2Z</a> ermöglicht es, URLs als vollständige HTML-Seiten zu speichern. Dies ist besonders nützlich, wenn man Webseiten archivieren möchte. Im Gegensatz zu vielen anderen Tools, die oft nicht den gesamten vom Browser geladenen Inhalt speichern und stattdessen Inhalte beim Öffnen der Datei nachladen, speichert Monolith den gesamten Inhalt direkt. Dadurch ist dieses Tool deutlich effizienter.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

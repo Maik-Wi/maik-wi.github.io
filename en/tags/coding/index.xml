@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>coding on maik.io</title>
+    <link>https://maik.io/en/tags/coding/</link>
+    <description>Recent content in coding on maik.io</description>
+    <generator>maik.io</generator>
+    <language>en</language>
+    <lastBuildDate>Mon, 12 Jan 2026 19:42:04 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/en/tags/coding/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Micro Apps</title>
+      <link>https://maik.io/en/notes/2026-01-12-micro-apps/</link>
+      <pubDate>Mon, 12 Jan 2026 19:42:04 +0100</pubDate>
+      <guid>https://maik.io/en/notes/2026-01-12-micro-apps/</guid>
+      <description>&lt;p&gt;Matt Birchler &lt;a href=&#34;https://birchtree.me/blog/2026l-the-year-of-micro-apps/&#34; title=&#34;2026: the year of micro apps&#34; target=&#34;_blank&#34; &gt;says&lt;/a&gt; that this year will be the year of micro apps.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Matt Birchler <a href="https://birchtree.me/blog/2026l-the-year-of-micro-apps/" title="2026: the year of micro apps" target="_blank" >says</a> that this year will be the year of micro apps.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>StatiCrypt</title>
+      <link>https://maik.io/en/notes/2023-05-01-staticrypt/</link>
+      <pubDate>Mon, 01 May 2023 16:34:33 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2023-05-01-staticrypt/</guid>
+      <description>&lt;p&gt;With &lt;a href=&#34;https://robinmoisson.github.io/staticrypt&#34; target=&#34;_blank&#34; &gt;StatiCrypt&lt;/a&gt; you can encrypt static HTML pages. That way they can only be viewed after entering a password.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://robinmoisson.github.io/staticrypt&#34; target=&#34;_blank&#34; &gt;StatiCrypt - Password protect static HTML&lt;/a&gt;:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;StatiCrypt uses AES-256 with WebCrypto to encrypt your html string with your long password, in your browser (client side).
+Download your encrypted string in a HTML page with a password prompt you can upload anywhere (see example).&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;The text was automatically translated from German into English. The German quotations were also translated in sense.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>With <a href="https://robinmoisson.github.io/staticrypt" target="_blank" >StatiCrypt</a> you can encrypt static HTML pages. That way they can only be viewed after entering a password.</p>
+<p><a href="https://robinmoisson.github.io/staticrypt" target="_blank" >StatiCrypt - Password protect static HTML</a>:</p>
+<blockquote>
+<p>StatiCrypt uses AES-256 with WebCrypto to encrypt your html string with your long password, in your browser (client side).
+Download your encrypted string in a HTML page with a password prompt you can upload anywhere (see example).</p>
+</blockquote>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

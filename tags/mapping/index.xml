@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>mapping on maik.io</title>
+    <link>https://maik.io/tags/mapping/</link>
+    <description>Recent content in mapping on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Tue, 19 Nov 2024 21:51:08 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/mapping/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Foursquare Open Source Places</title>
+      <link>https://maik.io/notes/2024-11-19-foursquare-open-source-places/</link>
+      <pubDate>Tue, 19 Nov 2024 21:51:08 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-11-19-foursquare-open-source-places/</guid>
+      <description>&lt;p&gt;Foursquare macht Teile seiner Datenbank frei Verfügbar.&lt;/p&gt;
+&lt;p&gt;Gary Little schreibt in »&lt;a href=&#34;https://location.foursquare.com/resources/blog/products/foursquare-open-source-places-a-new-foundational-dataset-for-the-geospatial-community/&#34; title=&#34;Foursquare Open Source Places: A new foundational dataset for the geospatial community&#34; target=&#34;_blank&#34; &gt;Foursquare Open Source Places: A new foundational dataset for the geospatial community&lt;/a&gt;« für foursquare.com&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;In an effort to change that dynamic, we are announcing today the general availability of a foundational open data set, Foursquare Open Source Places (“FSQ OS Places”). This base layer of 100mm+ global places of interest (“POI”) includes 22 core attributes (see schema here) that will be updated monthly and available for commercial use under the Apache 2.0 license framework.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Foursquare macht Teile seiner Datenbank frei Verfügbar.</p>
+<p>Gary Little schreibt in »<a href="https://location.foursquare.com/resources/blog/products/foursquare-open-source-places-a-new-foundational-dataset-for-the-geospatial-community/" title="Foursquare Open Source Places: A new foundational dataset for the geospatial community" target="_blank" >Foursquare Open Source Places: A new foundational dataset for the geospatial community</a>« für foursquare.com</p>
+<blockquote>
+<p>In an effort to change that dynamic, we are announcing today the general availability of a foundational open data set, Foursquare Open Source Places (“FSQ OS Places”). This base layer of 100mm+ global places of interest (“POI”) includes 22 core attributes (see schema here) that will be updated monthly and available for commercial use under the Apache 2.0 license framework.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

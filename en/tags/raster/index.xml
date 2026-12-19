@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>raster on maik.io</title>
+    <link>https://maik.io/en/tags/raster/</link>
+    <description>Recent content in raster on maik.io</description>
+    <generator>maik.io</generator>
+    <language>en</language>
+    <lastBuildDate>Sat, 08 Nov 2025 10:45:16 +0000</lastBuildDate>
+    <atom:link href="https://maik.io/en/tags/raster/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Graphite</title>
+      <link>https://maik.io/en/notes/2025-11-08-graphite/</link>
+      <pubDate>Sat, 08 Nov 2025 10:45:16 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2025-11-08-graphite/</guid>
+      <description>&lt;p&gt;Haven’t written about open-source software here in a long time. I want to do that more regularly again. Kicking things off is the graphics editor &amp;ldquo;&lt;a href=&#34;https://github.com/GraphiteEditor/Graphite&#34; title=&#34;GitHub - GraphiteEditor/Graphite: An open source graphics editor for 2025: comprehensive 2D content creation tool suite for graphic design, digital art, and interactive real-time motion graphics — featuring node-based procedural editing&#34; target=&#34;_blank&#34; &gt;Graphite&lt;/a&gt;&amp;rdquo;.&lt;/p&gt;
+&lt;p&gt;Graphite is free software for graphics editing. It supports both vector and raster graphics and is also suitable for creating animations. What sets Graphite apart is its non-destructive workflow: changes can be adjusted at any time without altering the original. Editing is done via a node-based system in which graphical elements are controlled and combined through connections. The project aims to be more than a traditional graphics editor, bringing tools for design, painting, animation, and effects together on one platform.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Haven’t written about open-source software here in a long time. I want to do that more regularly again. Kicking things off is the graphics editor &ldquo;<a href="https://github.com/GraphiteEditor/Graphite" title="GitHub - GraphiteEditor/Graphite: An open source graphics editor for 2025: comprehensive 2D content creation tool suite for graphic design, digital art, and interactive real-time motion graphics — featuring node-based procedural editing" target="_blank" >Graphite</a>&rdquo;.</p>
+<p>Graphite is free software for graphics editing. It supports both vector and raster graphics and is also suitable for creating animations. What sets Graphite apart is its non-destructive workflow: changes can be adjusted at any time without altering the original. Editing is done via a node-based system in which graphical elements are controlled and combined through connections. The project aims to be more than a traditional graphics editor, bringing tools for design, painting, animation, and effects together on one platform.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

@@ -1,0 +1,381 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>cloud computing on maik.io</title>
+    <link>https://maik.io/tags/cloud-computing/</link>
+    <description>Recent content in cloud computing on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Tue, 12 Aug 2025 18:28:45 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/cloud-computing/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Kontrollfrage nicht trivial</title>
+      <link>https://maik.io/notes/2025-08-12-kontrollfrage-nicht-trivial/</link>
+      <pubDate>Tue, 12 Aug 2025 18:28:45 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-08-12-kontrollfrage-nicht-trivial/</guid>
+      <description>&lt;p&gt;Anne-Béatrice Clasmann schreibt in »&lt;a href=&#34;https://www.heise.de/news/BSI-Praesidentin-Digitale-Souveraenitaet-fuer-Deutschland-vorerst-unerreichbar-10517756.html?seite=all&#34; title=&#34;BSI-Präsidentin: Digitale Souveränität für Deutschland vorerst unerreichbar&#34; target=&#34;_blank&#34; &gt;BSI-Präsidentin: Digitale Souveränität für Deutschland vorerst unerreichbar&lt;/a&gt;« für heise.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Gleichzeitig gehe es darum, zu kontrollieren, was an Steuerbefehlen hineinkommt. „Denn theoretisch wäre es ja sonst möglich, alle Clouds, alle Solarpanels oder alle Elektrofahrzeuge eines Herstellers auf einen Schlag abzustellen.“ Da es aber sehr wohl Zugänge für Updates geben müsse, sei die Kontrollfrage nicht trivial. Das BSI kümmere sich daher intensiv um dieses Thema.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Anne-Béatrice Clasmann schreibt in »<a href="https://www.heise.de/news/BSI-Praesidentin-Digitale-Souveraenitaet-fuer-Deutschland-vorerst-unerreichbar-10517756.html?seite=all" title="BSI-Präsidentin: Digitale Souveränität für Deutschland vorerst unerreichbar" target="_blank" >BSI-Präsidentin: Digitale Souveränität für Deutschland vorerst unerreichbar</a>« für heise.de</p>
+<blockquote>
+<p>Gleichzeitig gehe es darum, zu kontrollieren, was an Steuerbefehlen hineinkommt. „Denn theoretisch wäre es ja sonst möglich, alle Clouds, alle Solarpanels oder alle Elektrofahrzeuge eines Herstellers auf einen Schlag abzustellen.“ Da es aber sehr wohl Zugänge für Updates geben müsse, sei die Kontrollfrage nicht trivial. Das BSI kümmere sich daher intensiv um dieses Thema.</p>
+</blockquote>
+<p>Es stimmt, Europa kann nicht von heute auf morgen vollständige digitale Souveränität erreichen. Dafür haben wir uns zu lange in Abhängigkeiten begeben und oft nicht über die Folgen nachgedacht.</p>
+<p>Es geht nicht darum, alle außereuropäischen Lösungen zu verbannen. Entscheidend ist, ein funktionierendes Fallback zu haben, um nicht erpressbar zu sein. Wir müssen jederzeit schnell und unkompliziert von Anbieter A zu Anbieter B wechseln können. Daten müssen sich problemlos exportieren lassen, besonders dann, wenn ein Handelspartner untragbare Bedingungen stellt oder die politische Lage es erzwingt.</p>
+<p>Wenn das gegeben ist, kann man abwägen, welchen Anbieter man wählt und ob das Risiko eines nicht europäischen Dienstes den Preis wert ist.</p>
+<p>Mein Lieblingsbeispiel dafür, wie es nicht laufen sollte, ist Delos. Die Server stehen zwar in Deutschland und vielleicht bekommt man sogar Quellcode und Zugangsrechte. Trotzdem lässt sich nicht sicherstellen, wer wirklich Zugriff hat. Außerdem ist es nur mit unverhältnismäßigem Aufwand möglich, die eigenen Daten herauszubekommen.</p>
+<p>Am Ende bedeutet digitale Souveränität fast immer offene Datenformate. Open Source bringt diese automatisch mit und ist deshalb ein zentraler Baustein für digitale Unabhängigkeit.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Souveränitätswashing</title>
+      <link>https://maik.io/notes/2025-05-22-souveraenitaetswashing/</link>
+      <pubDate>Thu, 22 May 2025 20:33:57 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-05-22-souveraenitaetswashing/</guid>
+      <description>&lt;p&gt;Markus Reuter schreibt in »&lt;a href=&#34;https://netzpolitik.org/2025/digitale-souveraenitaet-amazon-will-cloud-vertraege-in-der-schweiz-geheim-halten/&#34; title=&#34;Digitale Souveränität: Amazon will Cloud-Verträge in der Schweiz geheim halten&#34; target=&#34;_blank&#34; &gt;Digitale Souveränität: Amazon will Cloud-Verträge in der Schweiz geheim halten&lt;/a&gt;« für netzpolitik.org&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Das hält Amazon nicht davon ab, bis zum Jahr 2040 Milliardenbeträge in vermeintlich unabhängige Cloudstrukturen in Deutschland investieren zu wollen. Die „souveränen“ Produkte sind laut dem Bericht der Republik allerdings eine Mogelpackung, von „Souveränitätswashing“ ist die Rede: Statt einer unabhängigen Firma, die als Treuhänder fungieren würde und die damit die Hoheit über die Datenverwaltung hätte, würden für die „Sovereign Cloud“ einfach Amazon-Mitarbeiter:innen aus Europa anstelle von US-Personal eingesetzt, heißt es in dem Bericht. Die Technologie bleibe eine Black Box ohne offene Standards, der Quellcode geheim und unter Kontrolle des Konzerns.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Markus Reuter schreibt in »<a href="https://netzpolitik.org/2025/digitale-souveraenitaet-amazon-will-cloud-vertraege-in-der-schweiz-geheim-halten/" title="Digitale Souveränität: Amazon will Cloud-Verträge in der Schweiz geheim halten" target="_blank" >Digitale Souveränität: Amazon will Cloud-Verträge in der Schweiz geheim halten</a>« für netzpolitik.org</p>
+<blockquote>
+<p>Das hält Amazon nicht davon ab, bis zum Jahr 2040 Milliardenbeträge in vermeintlich unabhängige Cloudstrukturen in Deutschland investieren zu wollen. Die „souveränen“ Produkte sind laut dem Bericht der Republik allerdings eine Mogelpackung, von „Souveränitätswashing“ ist die Rede: Statt einer unabhängigen Firma, die als Treuhänder fungieren würde und die damit die Hoheit über die Datenverwaltung hätte, würden für die „Sovereign Cloud“ einfach Amazon-Mitarbeiter:innen aus Europa anstelle von US-Personal eingesetzt, heißt es in dem Bericht. Die Technologie bleibe eine Black Box ohne offene Standards, der Quellcode geheim und unter Kontrolle des Konzerns.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Keine Microsoft-Cloud</title>
+      <link>https://maik.io/notes/2025-03-27-keine-microsoft-cloud/</link>
+      <pubDate>Thu, 27 Mar 2025 07:20:59 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-03-27-keine-microsoft-cloud/</guid>
+      <description>&lt;p&gt;Christian Wölbert schreibt in »&lt;a href=&#34;https://www.heise.de/news/Anke-Domscheit-Berg-Der-allerwichtigste-Komplex-ist-die-digitale-Souveraenitaet-10328830.html?seite=all&#34; title=&#34;Domscheit-Berg: Scholz hatte null Interesse an Digitalthemen und null Ahnung&#34; target=&#34;_blank&#34; &gt;Domscheit-Berg: &amp;ldquo;Scholz hatte null Interesse an Digitalthemen und null Ahnung&amp;rdquo;&lt;/a&gt;« für heise.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Der allerwichtigste Komplex ist die digitale Souveränität und er wurde durch die Entwicklungen der letzten Wochen in den USA noch wichtiger. Zum Beispiel ist eine souveräne Cloud keine Microsoft-Cloud, die bei SAP steht. Wenn da die Updates ausbleiben, helfen uns auch keine Firewalls oder Ähnliches. Wir brauchen endlich wirklich souveräne Lösungen.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Christian Wölbert schreibt in »<a href="https://www.heise.de/news/Anke-Domscheit-Berg-Der-allerwichtigste-Komplex-ist-die-digitale-Souveraenitaet-10328830.html?seite=all" title="Domscheit-Berg: Scholz hatte null Interesse an Digitalthemen und null Ahnung" target="_blank" >Domscheit-Berg: &ldquo;Scholz hatte null Interesse an Digitalthemen und null Ahnung&rdquo;</a>« für heise.de</p>
+<blockquote>
+<p>Der allerwichtigste Komplex ist die digitale Souveränität und er wurde durch die Entwicklungen der letzten Wochen in den USA noch wichtiger. Zum Beispiel ist eine souveräne Cloud keine Microsoft-Cloud, die bei SAP steht. Wenn da die Updates ausbleiben, helfen uns auch keine Firewalls oder Ähnliches. Wir brauchen endlich wirklich souveräne Lösungen.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>500 percent</title>
+      <link>https://maik.io/notes/2025-01-14-500-percent/</link>
+      <pubDate>Tue, 14 Jan 2025 06:33:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-01-14-500-percent/</guid>
+      <description>&lt;p&gt;Simon Sharwood schreibt in »&lt;a href=&#34;https://www.theregister.com/2025/01/13/anexia_vmware_to_kvm_migration/&#34; title=&#34;Euro-cloud Anexia moves 12,000 VMs off VMware to homebrew KVM platform&#34; target=&#34;_blank&#34; &gt;Euro-cloud Anexia moves 12,000 VMs off VMware to homebrew KVM platform&lt;/a&gt;« für theregister.com&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;CEO Alexander Windbichler told The Register that after Broadcom acquired VMware, increased licensing costs, and made big changes to its partner program, Anexia remained eligible to operate a VMware-powered cloud.&lt;/p&gt;
+&lt;p&gt;But Windbichler felt he couldn’t afford to continue, because Broadcom offered new terms that saw the cost of VMware licenses rise sharply. The CEO preferred not to enumerate the increase precisely however The Register understands it exceeded 500 percent.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Simon Sharwood schreibt in »<a href="https://www.theregister.com/2025/01/13/anexia_vmware_to_kvm_migration/" title="Euro-cloud Anexia moves 12,000 VMs off VMware to homebrew KVM platform" target="_blank" >Euro-cloud Anexia moves 12,000 VMs off VMware to homebrew KVM platform</a>« für theregister.com</p>
+<blockquote>
+<p>CEO Alexander Windbichler told The Register that after Broadcom acquired VMware, increased licensing costs, and made big changes to its partner program, Anexia remained eligible to operate a VMware-powered cloud.</p>
+<p>But Windbichler felt he couldn’t afford to continue, because Broadcom offered new terms that saw the cost of VMware licenses rise sharply. The CEO preferred not to enumerate the increase precisely however The Register understands it exceeded 500 percent.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Sehr begrenztem Umfang</title>
+      <link>https://maik.io/notes/2025-01-13-sehr-begrenztem-umfang/</link>
+      <pubDate>Mon, 13 Jan 2025 22:21:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-01-13-sehr-begrenztem-umfang/</guid>
+      <description>&lt;p&gt;Das ist in zweierlei Hinsicht bemerkenswert: Zum einen misstraut die EU-Kommission offenbar ihrem eigenen Datenschutzbeauftragten, der versucht, die von der EU selbst geschaffenen Datenschutzvorschriften konsequent anzuwenden. Zum anderen scheint die Kommission selbst nicht an die digitale Souveränität der EU zu glauben.&lt;/p&gt;
+&lt;p&gt;Stefan Krempl schreibt in »&lt;a href=&#34;https://www.heise.de/news/EU-Datenschuetzer-und-Kommission-im-Clinch-ueber-Einsatz-von-Microsoft-365-10241029.html?seite=all&#34; title=&#34;EU-Datenschützer und Kommission im Clinch über Einsatz von Microsoft 365&#34; target=&#34;_blank&#34; &gt;EU-Datenschützer und Kommission im Clinch über Einsatz von Microsoft 365&lt;/a&gt;« für heise.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Die Generaldirektion lobt laut Euractiv zugleich Initiativen der Mitgliedstaaten zur Entwicklung offener und souveräner Alternativen zu Microsoft im Streben nach digitaler Souveränität. Sie bewerte dies intern aber nur als &amp;ldquo;mögliche Ergänzung&amp;rdquo; für kleine IT-Vorhaben mit &amp;ldquo;sehr begrenztem Umfang&amp;rdquo;.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Das ist in zweierlei Hinsicht bemerkenswert: Zum einen misstraut die EU-Kommission offenbar ihrem eigenen Datenschutzbeauftragten, der versucht, die von der EU selbst geschaffenen Datenschutzvorschriften konsequent anzuwenden. Zum anderen scheint die Kommission selbst nicht an die digitale Souveränität der EU zu glauben.</p>
+<p>Stefan Krempl schreibt in »<a href="https://www.heise.de/news/EU-Datenschuetzer-und-Kommission-im-Clinch-ueber-Einsatz-von-Microsoft-365-10241029.html?seite=all" title="EU-Datenschützer und Kommission im Clinch über Einsatz von Microsoft 365" target="_blank" >EU-Datenschützer und Kommission im Clinch über Einsatz von Microsoft 365</a>« für heise.de</p>
+<blockquote>
+<p>Die Generaldirektion lobt laut Euractiv zugleich Initiativen der Mitgliedstaaten zur Entwicklung offener und souveräner Alternativen zu Microsoft im Streben nach digitaler Souveränität. Sie bewerte dies intern aber nur als &ldquo;mögliche Ergänzung&rdquo; für kleine IT-Vorhaben mit &ldquo;sehr begrenztem Umfang&rdquo;.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Weltweiten Marktstandard</title>
+      <link>https://maik.io/notes/2024-09-30-weltweiten-marktstandard/</link>
+      <pubDate>Mon, 30 Sep 2024 19:15:42 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-09-30-weltweiten-marktstandard/</guid>
+      <description>&lt;p&gt;Das Bundeskartellamt schreibt in »&lt;a href=&#34;https://www.bundeskartellamt.de/SharedDocs/Meldung/DE/Pressemitteilungen/2024/30_09_2024_Microsoft.html&#34; title=&#34;Auch Microsoft unterliegt erweiterter Missbrauchsaufsicht des § 19a GWB – Bundeskartellamt stellt überragende marktübergreifende Bedeutung&#34; target=&#34;_blank&#34; &gt;Auch Microsoft unterliegt erweiterter Missbrauchsaufsicht des § 19a GWB – Bundeskartellamt stellt überragende marktübergreifende Bedeutung fest&lt;/a&gt;«&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Kern des von Microsoft geschaffenen digitalen Ökosystems ist das umfassende marktübergreifende Portfolio an vielfältig miteinander verbundenen Angeboten insbesondere für Unternehmenskunden, das große Teile deren Bedarfs abdeckt und viele Produkte enthält, die seit Jahren den weltweiten Marktstandard bilden. Mit dem Betriebssystem Windows beherrscht Microsoft seit vielen Jahren den Markt für PC-Betriebssysteme. Weitere sehr starke Marktstellungen bestehen bei Server-Betriebssystemen (Windows Server) und bei der Produktivitätssoftware (Office-Produkte, Microsoft 365). Microsofts Angebot war zunächst zugeschnitten auf eine Infrastruktur aus PCs und Servern, verlagert sich seit einigen Jahren jedoch zunehmend in die Cloud, wo Microsoft mit Azure neben Amazon Web Services (AWS) eine führende Rolle einnimmt.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Das Bundeskartellamt schreibt in »<a href="https://www.bundeskartellamt.de/SharedDocs/Meldung/DE/Pressemitteilungen/2024/30_09_2024_Microsoft.html" title="Auch Microsoft unterliegt erweiterter Missbrauchsaufsicht des § 19a GWB – Bundeskartellamt stellt überragende marktübergreifende Bedeutung" target="_blank" >Auch Microsoft unterliegt erweiterter Missbrauchsaufsicht des § 19a GWB – Bundeskartellamt stellt überragende marktübergreifende Bedeutung fest</a>«</p>
+<blockquote>
+<p>Kern des von Microsoft geschaffenen digitalen Ökosystems ist das umfassende marktübergreifende Portfolio an vielfältig miteinander verbundenen Angeboten insbesondere für Unternehmenskunden, das große Teile deren Bedarfs abdeckt und viele Produkte enthält, die seit Jahren den weltweiten Marktstandard bilden. Mit dem Betriebssystem Windows beherrscht Microsoft seit vielen Jahren den Markt für PC-Betriebssysteme. Weitere sehr starke Marktstellungen bestehen bei Server-Betriebssystemen (Windows Server) und bei der Produktivitätssoftware (Office-Produkte, Microsoft 365). Microsofts Angebot war zunächst zugeschnitten auf eine Infrastruktur aus PCs und Servern, verlagert sich seit einigen Jahren jedoch zunehmend in die Cloud, wo Microsoft mit Azure neben Amazon Web Services (AWS) eine führende Rolle einnimmt.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Kontrolliert die Digitalisierung</title>
+      <link>https://maik.io/notes/2024-06-08-kontrolliert-die-digitalisierung/</link>
+      <pubDate>Sat, 08 Jun 2024 11:33:45 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-06-08-kontrolliert-die-digitalisierung/</guid>
+      <description>&lt;p&gt;Prof. Dennis-Kenji Kipker schreibt in »&lt;a href=&#34;https://www.heise.de/meinung/Kommentar-Deutschland-muss-raus-aus-der-Abofalle-der-US-Techriesen-9753219.html&#34; title=&#34;Kommentar: Deutschland muss raus aus der Abofalle der US-Techriesen&#34; target=&#34;_blank&#34; &gt;Kommentar: Deutschland muss raus aus der Abofalle der US-Techriesen&lt;/a&gt;« für heise.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Wer die Cloud kontrolliert, kontrolliert die Digitalisierung&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Dabei gibt es mehr als genügend Möglichkeiten, um dieser Herausforderung Herr zu werden, wenn es denn nur den politischen Willen dazu gäbe. Das Problem aber ist, dass es nicht darum geht, die Anwender von neuen Wegen zu überzeugen, sondern die Entscheider. Und das ist eben etwas, das Big-Tech-Konzerne besonders gut können, mit ihren Marketingleuten, Werbetextern, Slide-Decks und bunten Prospekten.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Prof. Dennis-Kenji Kipker schreibt in »<a href="https://www.heise.de/meinung/Kommentar-Deutschland-muss-raus-aus-der-Abofalle-der-US-Techriesen-9753219.html" title="Kommentar: Deutschland muss raus aus der Abofalle der US-Techriesen" target="_blank" >Kommentar: Deutschland muss raus aus der Abofalle der US-Techriesen</a>« für heise.de</p>
+<blockquote>
+<p>Wer die Cloud kontrolliert, kontrolliert die Digitalisierung</p>
+</blockquote>
+<blockquote>
+<p>Dabei gibt es mehr als genügend Möglichkeiten, um dieser Herausforderung Herr zu werden, wenn es denn nur den politischen Willen dazu gäbe. Das Problem aber ist, dass es nicht darum geht, die Anwender von neuen Wegen zu überzeugen, sondern die Entscheider. Und das ist eben etwas, das Big-Tech-Konzerne besonders gut können, mit ihren Marketingleuten, Werbetextern, Slide-Decks und bunten Prospekten.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Versagen bei der Cybersicherheit</title>
+      <link>https://maik.io/notes/2024-04-04-versagen-bei-der-cybersicherheit/</link>
+      <pubDate>Thu, 04 Apr 2024 10:00:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-04-04-versagen-bei-der-cybersicherheit/</guid>
+      <description>&lt;p&gt;Dr. Oliver Diedrich schreibt in »&lt;a href=&#34;https://www.heise.de/news/Klatsche-fuer-Microsoft-US-Behoerde-wirft-MS-Sicherheitsversagen-vor-9674431.html&#34; title=&#34;Gestohlener Azure-Master-Key: Microsofts Sicherheitsversagen ist jetzt amtlich&#34; target=&#34;_blank&#34; &gt;Gestohlener Azure-Master-Key: Microsofts Sicherheitsversagen ist jetzt amtlich&lt;/a&gt;« für heise.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Das Cyber Safety Review Board der US-amerikanischen Cybersecurity and Infrastructure Security Agency (CISA) hat seinen Bericht zu dem Diebstahl eines Master-Key für Azure im Sommer letzten Jahres veröffentlicht. Und der hat es in sich: Die US-Regierungsbehörde für Cybersecurity wirft Microsoft vielfaches Versagen bei der Cybersicherheit vor und empfiehlt, die Entwicklung neuer Features für die Cloud zurückzustellen, bis substanzielle Sicherheitsverbesserungen gemacht sind.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Dr. Oliver Diedrich schreibt in »<a href="https://www.heise.de/news/Klatsche-fuer-Microsoft-US-Behoerde-wirft-MS-Sicherheitsversagen-vor-9674431.html" title="Gestohlener Azure-Master-Key: Microsofts Sicherheitsversagen ist jetzt amtlich" target="_blank" >Gestohlener Azure-Master-Key: Microsofts Sicherheitsversagen ist jetzt amtlich</a>« für heise.de</p>
+<blockquote>
+<p>Das Cyber Safety Review Board der US-amerikanischen Cybersecurity and Infrastructure Security Agency (CISA) hat seinen Bericht zu dem Diebstahl eines Master-Key für Azure im Sommer letzten Jahres veröffentlicht. Und der hat es in sich: Die US-Regierungsbehörde für Cybersecurity wirft Microsoft vielfaches Versagen bei der Cybersicherheit vor und empfiehlt, die Entwicklung neuer Features für die Cloud zurückzustellen, bis substanzielle Sicherheitsverbesserungen gemacht sind.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Nicht mit dem öffentlichen Internet verbunden</title>
+      <link>https://maik.io/notes/2024-04-02-nicht-mit-dem-oeffentlichen-internet-verbunden/</link>
+      <pubDate>Tue, 02 Apr 2024 10:14:00 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-04-02-nicht-mit-dem-oeffentlichen-internet-verbunden/</guid>
+      <description>&lt;p&gt;tagesschau.de schreibt in »&lt;a href=&#34;https://www.tagesschau.de/wirtschaft/ionos-cloud-bund-100.html&#34; title=&#34;Digitalisierung: Bund lässt sichere Cloud von Ionos aufbauen&#34; target=&#34;_blank&#34; &gt;Digitalisierung: Bund lässt sichere Cloud von Ionos aufbauen&lt;/a&gt;«&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Die &amp;ldquo;private Enterprise-Cloud&amp;rdquo;, die unter anderem vom Bundesamt für Sicherheit in der Informationstechnik (BSI) zertifiziert wurde, soll in den Rechenzentren des Informationstechnikzentrums Bund (ITZBund) betrieben werden. Das Besondere an der Ionos-Lösung ist, dass diese Plattform nicht mit dem öffentlichen Internet verbunden ist. Dabei wird ein Konzept verwendet, das als &amp;ldquo;Air Gapping&amp;rdquo; bekannt ist. Das soll es für Außenstehende nahezu unmöglich machen, auf sensible Informationen zuzugreifen.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>tagesschau.de schreibt in »<a href="https://www.tagesschau.de/wirtschaft/ionos-cloud-bund-100.html" title="Digitalisierung: Bund lässt sichere Cloud von Ionos aufbauen" target="_blank" >Digitalisierung: Bund lässt sichere Cloud von Ionos aufbauen</a>«</p>
+<blockquote>
+<p>Die &ldquo;private Enterprise-Cloud&rdquo;, die unter anderem vom Bundesamt für Sicherheit in der Informationstechnik (BSI) zertifiziert wurde, soll in den Rechenzentren des Informationstechnikzentrums Bund (ITZBund) betrieben werden. Das Besondere an der Ionos-Lösung ist, dass diese Plattform nicht mit dem öffentlichen Internet verbunden ist. Dabei wird ein Konzept verwendet, das als &ldquo;Air Gapping&rdquo; bekannt ist. Das soll es für Außenstehende nahezu unmöglich machen, auf sensible Informationen zuzugreifen.</p>
+</blockquote>
+<p>Auch das Air-Gap-Konzept ist nicht komplett sicher vor Angriffen. Ein Angreifer könnte physischen Zugriff auf einen Computer bekommen und das System manipulieren oder Daten kopieren. Zudem gibt es Möglichkeiten, eine Air Gap durch Seitenkanalattacken zu überwinden, zum Beispiel durch das Erfassen von <a href="https://arxiv.org/abs/1608.03431" target="_blank" >Geräuschen der Festplatte</a> oder <a href="https://www.heise.de/news/Cyber-Angriffe-durch-Stoerstrahlen-1785145.html" target="_blank" >elektromagnetischer Abstrahlung</a>.
+Das größte Risiko geht jedoch oft vom Menschen aus. Sollte ein physischer Datenträger einmal in ein anderes System eingesteckt worden sein, muss das ganze System als infiziert betrachtet. Was zunächst nach Science-Fiction klingt, wurde mit dem Wurm <a href="https://de.m.wikipedia.org/wiki/Stuxnet" target="_blank" >Stuxnet</a> bereits Realität.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>RSAL &amp; SSPL</title>
+      <link>https://maik.io/notes/2024-03-21-rsal-and-sspl/</link>
+      <pubDate>Thu, 21 Mar 2024 21:41:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-03-21-rsal-and-sspl/</guid>
+      <description>&lt;p&gt;Matthias Parbel schreibt in »&lt;a href=&#34;https://www.heise.de/news/Datenbankanbieter-Redis-aendert-sein-Lizenzmodell-erneut-9661949.html?seite=all&#34; title=&#34;Datenbankanbieter Redis ändert sein Lizenzmodell – erneut&#34; target=&#34;_blank&#34; &gt;Datenbankanbieter Redis ändert sein Lizenzmodell – erneut&lt;/a&gt;« für heise.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Auf Basis der Redis Community Edition bleibt der Quellcode für Developer, Kunden und Partner des Unternehmens weiterhin frei verfügbar, Cloud-Dienstleister und andere Anbieter, die Redis im Rahmen kommerzieller Angebote nutzen wollen, müssen individuelle Vereinbarungen mit dem Anbieter treffen.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Matthias Parbel schreibt in »<a href="https://www.heise.de/news/Datenbankanbieter-Redis-aendert-sein-Lizenzmodell-erneut-9661949.html?seite=all" title="Datenbankanbieter Redis ändert sein Lizenzmodell – erneut" target="_blank" >Datenbankanbieter Redis ändert sein Lizenzmodell – erneut</a>« für heise.de</p>
+<blockquote>
+<p>Auf Basis der Redis Community Edition bleibt der Quellcode für Developer, Kunden und Partner des Unternehmens weiterhin frei verfügbar, Cloud-Dienstleister und andere Anbieter, die Redis im Rahmen kommerzieller Angebote nutzen wollen, müssen individuelle Vereinbarungen mit dem Anbieter treffen.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Gleichzeitig kompromittiert</title>
+      <link>https://maik.io/notes/2024-03-16-gleichzeitig-kompromittiert/</link>
+      <pubDate>Sat, 16 Mar 2024 23:24:18 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-03-16-gleichzeitig-kompromittiert/</guid>
+      <description>&lt;p&gt;Stefan Schumacher präsentierte auf den Chemnitzer Linux-Tagen 2024 einen tollen Vortrag mit dem Titel »&lt;a href=&#34;https://chemnitzer.linux-tage.de/2024/de/programm/beitrag/211&#34; target=&#34;_blank&#34; &gt;Sichere Datenhaltung und Backup in der Cloud&lt;/a&gt;«, der mich zum nachdenken brachte.&lt;/p&gt;
+&lt;p&gt;Während Stefan seine Expertise teilte, tauchten in meinem Verstand Fragen auf bezüglich der Sicherheit von Cloud-Backups. Angesichts der unvermeidlichen Existenz von Sicherheitslücken in Software ist es eine berechtigte Sorge, dass jede Verschlüsselung früher oder später geknackt werden könnte. Dieses Risiko ist zwar nicht zu unterschätzen, birgt jedoch auch Potenzial, wie im Falle von Ransomware-Angriffen, bei denen erfolgreiche Entschlüsselungen möglich sind.&lt;sup id=&#34;fnref:1&#34;&gt;&lt;a href=&#34;#fn:1&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;1&lt;/a&gt;&lt;/sup&gt;&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Stefan Schumacher präsentierte auf den Chemnitzer Linux-Tagen 2024 einen tollen Vortrag mit dem Titel »<a href="https://chemnitzer.linux-tage.de/2024/de/programm/beitrag/211" target="_blank" >Sichere Datenhaltung und Backup in der Cloud</a>«, der mich zum nachdenken brachte.</p>
+<p>Während Stefan seine Expertise teilte, tauchten in meinem Verstand Fragen auf bezüglich der Sicherheit von Cloud-Backups. Angesichts der unvermeidlichen Existenz von Sicherheitslücken in Software ist es eine berechtigte Sorge, dass jede Verschlüsselung früher oder später geknackt werden könnte. Dieses Risiko ist zwar nicht zu unterschätzen, birgt jedoch auch Potenzial, wie im Falle von Ransomware-Angriffen, bei denen erfolgreiche Entschlüsselungen möglich sind.<sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup></p>
+<p>Zudem ist das Erraten des richtigen Schlüssels durch Social Engineering eine reale Gefahr. Die alleinige Speicherung von Daten lokal ist ebenfalls keine ideale Lösung, da sie bei Katastrophen wie Bränden oder Naturkatastrophen verloren gehen können.</p>
+<p>Welche Lösung bietet sich also an? Eine vielversprechende Option könnte darin bestehen, eine Festplatte bei vertrauenswürdigen Familienmitgliedern oder Freunden zu lagern. Die Wahrscheinlichkeit, dass gleichzeitig zwei Wohnsitze von einer Katastrophe betroffen sind, ist äußerst gering.
+Für diejenigen, die sich für die Cloud entscheiden, könnte eine doppelte Verschlüsselung mit verschiedenen Algorithmen und Schlüsseln eine sinnvolle Strategie sein. Auch hier ist die Wahrscheinlichkeit gering, dass zwei Algorithmen gleichzeitig kompromittiert werden.</p>
+<p>Ich möchte jedoch betonen, dass ich kein Experte auf dem Gebiet der Informationssicherheit bin. Dies  sind lediglich lose Gedanken nach dem Vortrag von Stefan.</p>
+<div class="footnotes" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn:1">
+<p>bleib-Virenfrei pflegt eine <a href="https://www.bleib-virenfrei.de/it-sicherheit/ransomware/liste/" target="_blank" >Liste</a> mit Entschlüsselungstools&#160;<a href="#fnref:1" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+</ol>
+</div>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Erstellung der Inhalte</title>
+      <link>https://maik.io/notes/2023-06-01-erstellung-der-inhalte/</link>
+      <pubDate>Thu, 01 Jun 2023 17:55:55 +0200</pubDate>
+      <guid>https://maik.io/notes/2023-06-01-erstellung-der-inhalte/</guid>
+      <description>&lt;p&gt;Ja 55 Millionen Euro für eine Cloud mit KI, die Wissenstände Abfragen soll und individuell beim Lernen helfen kann.&lt;/p&gt;
+&lt;p&gt;Trotz der Buzzwords klingt es eigentlich nach einer guten Idee, aber folgender Absatz hat mich zum Schmunzeln gebracht.&lt;/p&gt;
+&lt;p&gt;Kay Nordenbrockschreibt in »&lt;a href=&#34;https://t3n.de/news/schulcloud-chatgpt-1556271/&#34; title=&#34;8 Bundesländer planen Schulcloud, die Leistungsstand von Schülern misst&#34; target=&#34;_blank&#34; &gt;8 Bundesländer planen Schulcloud, die Leistungsstand von Schülern misst&lt;/a&gt;« für t3n.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Bei der Erstellung der Inhalte für die Cloud soll die generative KI von ChatGPT zum Einsatz kommen. Die Länder wollen insgesamt 55 Millionen Euro in das Projekt investieren.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Ja 55 Millionen Euro für eine Cloud mit KI, die Wissenstände Abfragen soll und individuell beim Lernen helfen kann.</p>
+<p>Trotz der Buzzwords klingt es eigentlich nach einer guten Idee, aber folgender Absatz hat mich zum Schmunzeln gebracht.</p>
+<p>Kay Nordenbrockschreibt in »<a href="https://t3n.de/news/schulcloud-chatgpt-1556271/" title="8 Bundesländer planen Schulcloud, die Leistungsstand von Schülern misst" target="_blank" >8 Bundesländer planen Schulcloud, die Leistungsstand von Schülern misst</a>« für t3n.de:</p>
+<blockquote>
+<p>Bei der Erstellung der Inhalte für die Cloud soll die generative KI von ChatGPT zum Einsatz kommen. Die Länder wollen insgesamt 55 Millionen Euro in das Projekt investieren.</p>
+</blockquote>
+<p>In der Vergangenheit haben wir schon mehrfach gesehen, dass man ChatGPT nicht blind vertrauen kann. Wenn ein Kind also lernt, was ChatGPT ihm falsch vermittelt hat, wer schützt es dann vor schlechten Noten?</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Passwörter knackt</title>
+      <link>https://maik.io/notes/2023-05-17-passwoerter-knackt/</link>
+      <pubDate>Wed, 17 May 2023 16:56:24 +0200</pubDate>
+      <guid>https://maik.io/notes/2023-05-17-passwoerter-knackt/</guid>
+      <description>&lt;p&gt;Kay Nordenbrock schreibt in »&lt;a href=&#34;https://t3n.de/news/microsoft-scannt-zip-dateien-cloud-1553352/&#34; title=&#34;Microsoft scannt passwortgeschützte ZIP-Dateien in der Cloud&#34; target=&#34;_blank&#34; &gt;Microsoft scannt passwortgeschützte ZIP-Dateien in der Cloud&lt;/a&gt;« für t3n.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Wie genau Microsoft die Passwörter knackt, ist nicht bekannt. Der Forscher Kevin Beaumont hat allerdings einige Ideen: Das Unternehmen könnte zum Beispiel E-Mails nach dem Passwort für die Datei scannen und diese verwenden. Eine andere Methode ist, dass das Programm eine Liste von Passwörtern durchgeht und diese auf Dateien anwendet.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Kay Nordenbrock schreibt in »<a href="https://t3n.de/news/microsoft-scannt-zip-dateien-cloud-1553352/" title="Microsoft scannt passwortgeschützte ZIP-Dateien in der Cloud" target="_blank" >Microsoft scannt passwortgeschützte ZIP-Dateien in der Cloud</a>« für t3n.de:</p>
+<blockquote>
+<p>Wie genau Microsoft die Passwörter knackt, ist nicht bekannt. Der Forscher Kevin Beaumont hat allerdings einige Ideen: Das Unternehmen könnte zum Beispiel E-Mails nach dem Passwort für die Datei scannen und diese verwenden. Eine andere Methode ist, dass das Programm eine Liste von Passwörtern durchgeht und diese auf Dateien anwendet.</p>
+</blockquote>
+<p>Ein weiterer Eingriff in die Privatsphäre der Nutzer.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Digitale Souveränität</title>
+      <link>https://maik.io/notes/2023-05-01-digitale-souveraenitaet/</link>
+      <pubDate>Mon, 01 May 2023 00:00:00 +0200</pubDate>
+      <guid>https://maik.io/notes/2023-05-01-digitale-souveraenitaet/</guid>
+      <description>Was ist digitale Souveränität und was haben Verwaltungen und Open Source damit zu tun?</description>
+      <content:encoded>
+      <![CDATA[<p><img loading="lazy" src="https://images.unsplash.com/photo-1732037809399-2db97d5f6267?fm=jpg&amp;q=60&amp;w=2000&amp;&amp;ixlib=rb-4.1.0&amp;ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Digital screen displaying an article titled Digitale Souveränität"  title="The image shows a digital screen displaying an article titled Digitale Souveränität (Digital Sovereignty) in German. The screen includes a graphic of Germany connected by a network of nodes and an outline of topics in the table of contents below the title. The device is set on a wooden surface."  />
+</p>
+<p>Digitale Souveränität. Zwei Wörter, die auf den ersten Blick harmlos klingen, beinahe technokratisch. Doch wer genauer hinsieht, erkennt: Sie stehen im Zentrum eines stillen Machtkampfs. Es geht um Kontrolle. Um Unabhängigkeit. Und letztlich um nichts Geringeres als die Fähigkeit eines Staates und seiner Bürger, sich in einer digitalen Welt selbstbestimmt zu bewegen.</p>
+<p>Was heißt das konkret? Wer souverän ist, entscheidet selbst, welche Technologien er nutzt, wem er vertraut, wo seine Daten liegen und wer Zugriff darauf hat. Ein digital souveräner Staat betreibt kritische Infrastrukturen nicht über Software, die aus dem Silicon Valley stammt, sondern über Systeme, die er versteht, kontrolliert und notfalls reparieren kann. Ohne Hintertüren, ohne Zwangsupdates, ohne Abhängigkeiten von multinationalen Konzernen, deren Interesse vor allem darin liegt, Quartalszahlen zu erfüllen.</p>
+<p>Und hier kommt die Verwaltung ins Spiel.</p>
+<p>Denn dort, in Behörden, Ministerien, Rathäusern und Ämtern, werden täglich Millionen Entscheidungen getroffen, Daten erhoben, gespeichert, verarbeitet. Sie sind das digitale Rückgrat der Demokratie. Wenn Verwaltungen Software nutzen, dann ist das keine rein technische Entscheidung, es ist eine politische. Wer Microsoft Office einführt, holt sich die USA ins Haus. Wer Cloud-Dienste aus China verwendet, gibt Kontrolle ab. Wer SAP, Oracle oder Google einsetzt, zahlt nicht nur Lizenzgebühren, sondern auch mit Unabhängigkeit.</p>
+<p>Es klingt hart, aber es ist die Realität: Europas öffentliche Institutionen laufen auf fremden Betriebssystemen, mit fremder Software und fremden Standards. Digitale Leibeigenschaft, erkauft mit Bequemlichkeit.</p>
+<p>Dabei gäbe es Alternativen.</p>
+<p>Open Source ist eine davon. Die Idee dahinter ist so simpel wie revolutionär: Software, deren Quellcode offen liegt. Die jeder prüfen, verändern, verbessern darf. Die von Gemeinschaften getragen wird, nicht von Aktionären. Open Source bedeutet Transparenz, Anpassbarkeit, Kontrolle. Und ja: auch Sicherheit. Denn was viele Augen sehen, können viele Hände reparieren.</p>
+<p>Open Source ist keine Wunderwaffe. Aber sie ist ein Schritt in Richtung Unabhängigkeit. Viele Kommunen in Deutschland (München, Dortmund, Schleswig-Holstein) haben das erkannt und experimentieren mit Linux-Desktops, mit LibreOffice, mit offenen Fachverfahren. Manche scheitern, andere lernen. Es ist ein zäher Weg. Aber einer, der gegangen werden muss, wenn Europa im 21. Jahrhundert nicht digital kolonialisiert werden will.</p>
+<p>Am Ende ist digitale Souveränität keine Frage der Technik. Es ist eine Frage des politischen Willens. Wer sich abhängig macht, verliert Handlungsspielräume. Wer Kontrolle über seine digitalen Werkzeuge hat, kann gestalten. Für eine Demokratie, die sich nicht auf fremde Server verlässt, sondern auf eigene Stärke.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>In verschiedenen Containern gespeichert</title>
+      <link>https://maik.io/notes/2018-10-02-in-verschiedenen-containern-gespeichert/</link>
+      <pubDate>Tue, 02 Oct 2018 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-10-02-in-verschiedenen-containern-gespeichert/</guid>
+      <description>&lt;p&gt;Der Erfinder des Internets erfindet es neu. Statt Datenbanken bei Plattformbetreibern sollen die Datenbanken (folgend &lt;em&gt;Pods&lt;/em&gt; genannt) bei den Usern liegen. T3N schrieb dazu bereits im Februar Folgendes:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Persönliche und soziale Daten wie Kontakte, Freundeslisten, Blogposts, Gesundheitsdaten oder auch Bankbewegungen sollen in verschiedenen Containern gespeichert werden, so genannten Pods. Jeder Pod kann irgendwo liegen: auf der lokalen Festplatte, dem Firmenserver, im eigenen Webspace oder bei einem Cloud-Anbieter. Für jeden Pod lässt sich einstellen, wer darauf zugreifen darf. – Enno Park am &lt;a href=&#34;https://t3n.de/news/solid-www-erfinder-tim-955024/&#34; target=&#34;_blank&#34; &gt;20. Februar 2018&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Der Erfinder des Internets erfindet es neu. Statt Datenbanken bei Plattformbetreibern sollen die Datenbanken (folgend <em>Pods</em> genannt) bei den Usern liegen. T3N schrieb dazu bereits im Februar Folgendes:</p>
+<blockquote>
+<p>Persönliche und soziale Daten wie Kontakte, Freundeslisten, Blogposts, Gesundheitsdaten oder auch Bankbewegungen sollen in verschiedenen Containern gespeichert werden, so genannten Pods. Jeder Pod kann irgendwo liegen: auf der lokalen Festplatte, dem Firmenserver, im eigenen Webspace oder bei einem Cloud-Anbieter. Für jeden Pod lässt sich einstellen, wer darauf zugreifen darf. – Enno Park am <a href="https://t3n.de/news/solid-www-erfinder-tim-955024/" target="_blank" >20. Februar 2018</a></p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Ins Wanken</title>
+      <link>https://maik.io/notes/2018-01-22-ins-wanken/</link>
+      <pubDate>Mon, 22 Jan 2018 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-01-22-ins-wanken/</guid>
+      <description>&lt;h3 id=&#34;microsoft-großer-widerstand-gegen-us-zugriff-auf-weltweite-cloud-daten-&#34;&gt;&lt;a href=&#34;https://www.golem.de/news/microsoft-grosser-widerstand-gegen-us-zugriff-auf-weltweite-cloud-daten-1801-132279.html&#34; target=&#34;_blank&#34; &gt;Microsoft: Großer Widerstand gegen US-Zugriff auf weltweite Cloud-Daten →&lt;/a&gt;&lt;/h3&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Sie möchte durchsetzen, dass die US-Justiz global mit einer nationalen Richteranordnung auf Nutzerdaten von US-Firmen in der Cloud zugreifen darf – auch dann, wenn die Server im Ausland stehen. Laut der überwältigenden Mehrheit der Eingaben an den Supreme Court befindet sich die US-Regierung mit dem Ansinnen aber komplett auf der falschen Spur und brächte damit neben dem Datenschutz das internationale Rechtssystem ins Wanken.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<h3 id="microsoft-großer-widerstand-gegen-us-zugriff-auf-weltweite-cloud-daten-"><a href="https://www.golem.de/news/microsoft-grosser-widerstand-gegen-us-zugriff-auf-weltweite-cloud-daten-1801-132279.html" target="_blank" >Microsoft: Großer Widerstand gegen US-Zugriff auf weltweite Cloud-Daten →</a></h3>
+<blockquote>
+<p>Sie möchte durchsetzen, dass die US-Justiz global mit einer nationalen Richteranordnung auf Nutzerdaten von US-Firmen in der Cloud zugreifen darf – auch dann, wenn die Server im Ausland stehen. Laut der überwältigenden Mehrheit der Eingaben an den Supreme Court befindet sich die US-Regierung mit dem Ansinnen aber komplett auf der falschen Spur und brächte damit neben dem Datenschutz das internationale Rechtssystem ins Wanken.</p>
+</blockquote>
+<p>Das wäre ja noch schöner. Dann kann <a href="https://cloud.telekom.de/software/office-365/" target="_blank" >Microsoft mit seiner Kooperation mit der Telekom</a> hier in Deutschland auch gleich einpacken.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Content Caching in macOS 10.13</title>
+      <link>https://maik.io/notes/2017-12-19-content-caching-in-macos-10-13/</link>
+      <pubDate>Tue, 19 Dec 2017 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2017-12-19-content-caching-in-macos-10-13/</guid>
+      <description>&lt;p&gt;Wer mehrere Macs oder iOS-Geräte in seiner Firma oder in seinem Heim verwaltet, sollte die Funktion Content Caching in den Systemeinstellungen aktivieren.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;macOS 10.13 Tip: have lots of iOS / Mac devices in your house? And a Mac that’s usually on? Turn on “Content Caching” in Sharing prefs, and updates will be downloaded to all your devices from your Mac, saving time and bandwidth. &lt;a href=&#34;https://t.co/xHCK8Fuot8&#34; target=&#34;_blank&#34; &gt;https://t.co/xHCK8Fuot8&lt;/a&gt; &lt;a href=&#34;https://t.co/WeewCtcnnH&#34; target=&#34;_blank&#34; &gt;pic.twitter.com/WeewCtcnnH&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;— Cabel Sasser (@cabel) &lt;a href=&#34;https://twitter.com/cabel/status/943260941092667392?ref_src=twsrc%5Etfw&#34; target=&#34;_blank&#34; &gt;19. Dezember 2017&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Wer mehrere Macs oder iOS-Geräte in seiner Firma oder in seinem Heim verwaltet, sollte die Funktion Content Caching in den Systemeinstellungen aktivieren.</p>
+<blockquote>
+<p>macOS 10.13 Tip: have lots of iOS / Mac devices in your house? And a Mac that’s usually on? Turn on “Content Caching” in Sharing prefs, and updates will be downloaded to all your devices from your Mac, saving time and bandwidth. <a href="https://t.co/xHCK8Fuot8" target="_blank" >https://t.co/xHCK8Fuot8</a> <a href="https://t.co/WeewCtcnnH" target="_blank" >pic.twitter.com/WeewCtcnnH</a></p>
+<p>— Cabel Sasser (@cabel) <a href="https://twitter.com/cabel/status/943260941092667392?ref_src=twsrc%5Etfw" target="_blank" >19. Dezember 2017</a></p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>iCloud Betriebssystem</title>
+      <link>https://maik.io/notes/2009-05-08-icloud-betriebssystem/</link>
+      <pubDate>Fri, 08 May 2009 00:00:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2009-05-08-icloud-betriebssystem/</guid>
+      <description>&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;https://file.maik.io/2009/2009-05-icloud1-550x344.jpg&#34; alt=&#34;Screenshot&#34;  /&gt;
+&lt;/p&gt;
+&lt;p&gt;Schon eine ganze Weile gibt es die Vorstellung, immer und überall seinen PC nutzen zu können. Es ist völlig egal, ob man bei Freunden oder auf der Arbeit ist.&lt;/p&gt;
+&lt;p&gt;Die Lösung nennt sich Cloud-Computering. Dabei spielt sich das komplette Betriebssystem im Browser ab. In der Vergangenheit habe ich bereits von EyeOS berichtet.&lt;/p&gt;
+&lt;p&gt;EyeOS muss man selber installieren und bietet verhältnismäßig wenig Funktionen. Nun gibt es einen Anbieter, der dir die Aufgabe der Installation abnimmt und Dir einen online Speicher zur Verfügung stellt und das alles auch noch kostenfrei.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><img loading="lazy" src="https://file.maik.io/2009/2009-05-icloud1-550x344.jpg" alt="Screenshot"  />
+</p>
+<p>Schon eine ganze Weile gibt es die Vorstellung, immer und überall seinen PC nutzen zu können. Es ist völlig egal, ob man bei Freunden oder auf der Arbeit ist.</p>
+<p>Die Lösung nennt sich Cloud-Computering. Dabei spielt sich das komplette Betriebssystem im Browser ab. In der Vergangenheit habe ich bereits von EyeOS berichtet.</p>
+<p>EyeOS muss man selber installieren und bietet verhältnismäßig wenig Funktionen. Nun gibt es einen Anbieter, der dir die Aufgabe der Installation abnimmt und Dir einen online Speicher zur Verfügung stellt und das alles auch noch kostenfrei.</p>
+<p>Der Anbieter und das Betriebssystem nennen sich iCloud. Noch ist das Projekt in der Alphaphase, soll aber auch später kostenfrei bleiben. Bisher funktioniert iCloud nur im Internetexplorer wirklich gut, aber an der Kompatibilität zu anderen Browsern wird gearbeitet.</p>
+<p>iCloud kommt mit einer schönen Sidebar und im Sil von Windows Vista daher.
+Ich bin wirklich gespannt, wie das weiter geht. 😊</p>
+<p>Finden könnt ihr das ganze unter <a href="http://icloud.com/" target="_blank" >icloud.com</a>.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

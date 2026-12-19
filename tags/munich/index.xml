@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>munich on maik.io</title>
+    <link>https://maik.io/tags/munich/</link>
+    <description>Recent content in munich on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Wed, 05 Jun 2024 18:49:00 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/munich/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Leichter etwas zu kaufen</title>
+      <link>https://maik.io/notes/2024-06-05-leichter-etwas-zu-kaufen/</link>
+      <pubDate>Wed, 05 Jun 2024 18:49:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-06-05-leichter-etwas-zu-kaufen/</guid>
+      <description>&lt;p&gt;Wenn ein nicht auf Technik spezialisiertes Nachrichtenportal, wie Zeit Online, über die Sicherheit von Webex-Installationen berichtet, steht Cisco vor der Herausforderung, das Ansehen von Webex wiederherzustellen.&lt;/p&gt;
+&lt;p&gt;Aber das ist nicht der eigentliche Grund, warum ich auf diesen Artikel verweise. Besonders die abschließenden Abschnitte des Artikels haben bei mir für Verstimmung gesorgt.&lt;/p&gt;
+&lt;p&gt;Eva Wolfangel schreibt in »&lt;a href=&#34;https://www.zeit.de/digital/datenschutz/2024-06/webex-sicherheitsluecke-ministerien-cybersicherheit-it&#34; title=&#34;Webex: Mithören, wenn Beamte sprechen&#34; target=&#34;_blank&#34; &gt;Webex: Mithören, wenn Beamte sprechen&lt;/a&gt;« für zeit.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Ändert sich das nach dem aktuellen Vorfall? Mit der Kommunikation zur aktuellen Sicherheitslücke seitens Cisco sei sie nicht besonders glücklich, sagt Dornheim. Aber noch sehe sie keine Alternative, zumal Cisco bisher viel für die Stadt getan habe. Eine eigene Open-Source-Lösung zu hosten, sei aufwendig und teuer: &amp;ldquo;Es ist leichter, etwas zu kaufen als die Menschen zu finden, die eine eigene Lösung betreuen können.&amp;rdquo; Schließlich müsse diese rund um die Uhr verfügbar sein.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Wenn ein nicht auf Technik spezialisiertes Nachrichtenportal, wie Zeit Online, über die Sicherheit von Webex-Installationen berichtet, steht Cisco vor der Herausforderung, das Ansehen von Webex wiederherzustellen.</p>
+<p>Aber das ist nicht der eigentliche Grund, warum ich auf diesen Artikel verweise. Besonders die abschließenden Abschnitte des Artikels haben bei mir für Verstimmung gesorgt.</p>
+<p>Eva Wolfangel schreibt in »<a href="https://www.zeit.de/digital/datenschutz/2024-06/webex-sicherheitsluecke-ministerien-cybersicherheit-it" title="Webex: Mithören, wenn Beamte sprechen" target="_blank" >Webex: Mithören, wenn Beamte sprechen</a>« für zeit.de:</p>
+<blockquote>
+<p>Ändert sich das nach dem aktuellen Vorfall? Mit der Kommunikation zur aktuellen Sicherheitslücke seitens Cisco sei sie nicht besonders glücklich, sagt Dornheim. Aber noch sehe sie keine Alternative, zumal Cisco bisher viel für die Stadt getan habe. Eine eigene Open-Source-Lösung zu hosten, sei aufwendig und teuer: &ldquo;Es ist leichter, etwas zu kaufen als die Menschen zu finden, die eine eigene Lösung betreuen können.&rdquo; Schließlich müsse diese rund um die Uhr verfügbar sein.</p>
+</blockquote>
+<blockquote>
+<p>Aber immerhin, Dornheim verspricht: &ldquo;Wir monitoren die Entwicklungen im Bereich Open Source sehr genau. Sobald es eine Lösung gibt, die unsere Anforderungen erfüllt und die wir mit vergleichbarem Aufwand betreiben können, werde ich einen Umstieg anstoßen.&rdquo;</p>
+</blockquote>
+<p>Zunächst ärgert mich die These, dass man sich unbedingt auf Cisco verlassen sollte, nur weil es bereits viel für München geleistet hat. Des Weiteren wird durch die Aussage nahelegt, dass eigenständiges Hosting zwangsläufig teurer sein muss. Dieser Annahme stehe ich skeptisch gegenüber. Insbesondere bei Kommunikationslösungen existieren zahlreiche Open-Source-Alternativen, die sich oftmals intuitiver bedienen lassen als Webex.</p>
+<p>Um Missverständnisse zu vermeiden - die Arbeit von Laura Sophie Dornheim zur Förderung von Frauen in Führungspositionen schätze ich sehr. Dennoch empfinde ich ihre oben genannten Aussagen als unpräzise.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

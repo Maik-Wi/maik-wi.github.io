@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>performance on maik.io</title>
+    <link>https://maik.io/en/tags/performance/</link>
+    <description>Recent content in performance on maik.io</description>
+    <generator>maik.io</generator>
+    <language>en</language>
+    <lastBuildDate>Sat, 19 Jul 2025 06:02:07 +0000</lastBuildDate>
+    <atom:link href="https://maik.io/en/tags/performance/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Neither artificial, nor intelligent</title>
+      <link>https://maik.io/en/notes/2025-07-19-neither-artificial-nor-intelligent/</link>
+      <pubDate>Sat, 19 Jul 2025 06:02:07 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2025-07-19-neither-artificial-nor-intelligent/</guid>
+      <description>&lt;p&gt;Hidde de Vries writes in »&lt;a href=&#34;https://hidde.blog/ai-hype/&#34; title=&#34;How to avoid that your post about AI helps the hype&#34; target=&#34;_blank&#34; &gt;How to avoid that your post about AI helps the hype&lt;/a&gt;« for hidde.blog&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;The term “artificial intelligence” was coined as a way to make a branch of scientific research more attractive to potential funders. A lot of the tech we see today is neither artificial nor intelligent. It’s powerful and impressive technology, sure, but it’s machines.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Hidde de Vries writes in »<a href="https://hidde.blog/ai-hype/" title="How to avoid that your post about AI helps the hype" target="_blank" >How to avoid that your post about AI helps the hype</a>« for hidde.blog</p>
+<blockquote>
+<p>The term “artificial intelligence” was coined as a way to make a branch of scientific research more attractive to potential funders. A lot of the tech we see today is neither artificial nor intelligent. It’s powerful and impressive technology, sure, but it’s machines.</p>
+</blockquote>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>NeoHtop</title>
+      <link>https://maik.io/en/notes/2025-03-15-neohtop/</link>
+      <pubDate>Sat, 15 Mar 2025 10:46:48 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2025-03-15-neohtop/</guid>
+      <description>&lt;p&gt;Command-line tools like &lt;code&gt;top&lt;/code&gt; and &lt;code&gt;htop&lt;/code&gt; enable monitoring of system resources such as CPU and memory usage. As a standalone, nice-looking graphical user interface, &amp;ldquo;&lt;a href=&#34;https://abdenasser.github.io/neohtop/&#34; title=&#34;Monitor Your System With Style - A beautiful, lightning-fast cross-platform system monitor.&#34; target=&#34;_blank&#34; &gt;NeoHtop&lt;/a&gt;&amp;rdquo; offers an appealing and informative alternative, similar to the features of &lt;code&gt;htop&lt;/code&gt;.&lt;/p&gt;
+&lt;p&gt;NeoHtop is &lt;a href=&#34;https://github.com/Abdenasser/neohtop&#34; title=&#34;Abdenasser/neohtop: 💪🏻 system monitoring on steroids&#34; target=&#34;_blank&#34; &gt;Open Source&lt;/a&gt; and compatible with Unix-based systems.&lt;/p&gt;
+&lt;p&gt;The text was automatically translated from German into English. The German quotations were also translated in sense.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Command-line tools like <code>top</code> and <code>htop</code> enable monitoring of system resources such as CPU and memory usage. As a standalone, nice-looking graphical user interface, &ldquo;<a href="https://abdenasser.github.io/neohtop/" title="Monitor Your System With Style - A beautiful, lightning-fast cross-platform system monitor." target="_blank" >NeoHtop</a>&rdquo; offers an appealing and informative alternative, similar to the features of <code>htop</code>.</p>
+<p>NeoHtop is <a href="https://github.com/Abdenasser/neohtop" title="Abdenasser/neohtop: 💪🏻 system monitoring on steroids" target="_blank" >Open Source</a> and compatible with Unix-based systems.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>ghostty</title>
+      <link>https://maik.io/en/notes/2025-02-08-ghostty/</link>
+      <pubDate>Sat, 08 Feb 2025 10:50:43 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2025-02-08-ghostty/</guid>
+      <description>&lt;p&gt;For anyone who likes using tools like &lt;code&gt;tmux&lt;/code&gt; to split their terminal window, a look at the terminal emulator &amp;lsquo;&lt;a href=&#34;https://ghostty.org&#34; target=&#34;_blank&#34; &gt;ghostty&lt;/a&gt;&amp;rsquo; might be of interest. Ghostty not only provides tabs, but also lets you split windows directly within the terminal.&lt;/p&gt;
+&lt;p&gt;But that&amp;rsquo;s only one of many features. Ghostty is fully &lt;a href=&#34;https://github.com/ghostty-org/ghostty&#34; title=&#34;Releases · ghostty-org/ghostty&#34; target=&#34;_blank&#34; &gt;Open Source&lt;/a&gt; and available cross-platform.&lt;/p&gt;
+&lt;p&gt;The text was automatically translated from German into English. The German quotations were also translated in sense.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>For anyone who likes using tools like <code>tmux</code> to split their terminal window, a look at the terminal emulator &lsquo;<a href="https://ghostty.org" target="_blank" >ghostty</a>&rsquo; might be of interest. Ghostty not only provides tabs, but also lets you split windows directly within the terminal.</p>
+<p>But that&rsquo;s only one of many features. Ghostty is fully <a href="https://github.com/ghostty-org/ghostty" title="Releases · ghostty-org/ghostty" target="_blank" >Open Source</a> and available cross-platform.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Acquired by Apple</title>
+      <link>https://maik.io/en/notes/2024-11-01-acquired-by-apple/</link>
+      <pubDate>Fri, 01 Nov 2024 16:45:34 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2024-11-01-acquired-by-apple/</guid>
+      <description>&lt;p&gt;Apple plans to acquire the team behind Pixelmator. The apps will remain unchanged for the time being, but it will be exciting to see what the future brings.&lt;/p&gt;
+&lt;p&gt;The Pixelmator Team writes in »&lt;a href=&#34;https://www.pixelmator.com/blog/2024/11/01/a-new-home-for-pixelmator/&#34; title=&#34;A new home for Pixelmator - Pixelmator Blog&#34; target=&#34;_blank&#34; &gt;A new home for Pixelmator&lt;/a&gt;«&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Pixelmator has signed an agreement to be acquired by Apple, subject to regulatory approval. There will be no material changes to the Pixelmator Pro, Pixelmator for iOS, and Photomator apps at this time. Stay tuned for exciting updates to come.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Apple plans to acquire the team behind Pixelmator. The apps will remain unchanged for the time being, but it will be exciting to see what the future brings.</p>
+<p>The Pixelmator Team writes in »<a href="https://www.pixelmator.com/blog/2024/11/01/a-new-home-for-pixelmator/" title="A new home for Pixelmator - Pixelmator Blog" target="_blank" >A new home for Pixelmator</a>«</p>
+<blockquote>
+<p>Pixelmator has signed an agreement to be acquired by Apple, subject to regulatory approval. There will be no material changes to the Pixelmator Pro, Pixelmator for iOS, and Photomator apps at this time. Stay tuned for exciting updates to come.</p>
+</blockquote>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Waydroid</title>
+      <link>https://maik.io/en/notes/2024-08-31-waydroid/</link>
+      <pubDate>Sat, 31 Aug 2024 11:43:07 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2024-08-31-waydroid/</guid>
+      <description>&lt;p&gt;&amp;ldquo;&lt;a href=&#34;https://waydro.id/&#34; title=&#34;Waydroid | Android in a Linux container&#34; target=&#34;_blank&#34; &gt;Waydroid&lt;/a&gt;&amp;rdquo; is an exciting project that provides a full Android system in a Linux container. It runs on ARM, ARM64, x86, and x86_64 CPUs and has direct access to the hardware, since it is not a virtual machine (VM).&lt;/p&gt;
+&lt;p&gt;Although it may seem obvious, I still want to mention it: this project is &lt;a href=&#34;https://github.com/waydroid&#34; target=&#34;_blank&#34; &gt;Open Source&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;The text was automatically translated from German into English. The German quotations were also translated in sense.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>&ldquo;<a href="https://waydro.id/" title="Waydroid | Android in a Linux container" target="_blank" >Waydroid</a>&rdquo; is an exciting project that provides a full Android system in a Linux container. It runs on ARM, ARM64, x86, and x86_64 CPUs and has direct access to the hardware, since it is not a virtual machine (VM).</p>
+<p>Although it may seem obvious, I still want to mention it: this project is <a href="https://github.com/waydroid" target="_blank" >Open Source</a>.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Security as a Core Priority</title>
+      <link>https://maik.io/en/notes/2024-08-06-security-as-a-core-priority/</link>
+      <pubDate>Tue, 06 Aug 2024 15:31:31 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2024-08-06-security-as-a-core-priority/</guid>
+      <description>&lt;p&gt;Given the numerous security issues Microsoft has faced, this at least points to an improvement in the situation. However, Kathleen Hogan will have to be held to these statements over the coming year.&lt;/p&gt;
+&lt;p&gt;Tom Warren writes in &amp;lsquo;&lt;a href=&#34;https://www.theverge.com/2024/8/5/24213774/microsoft-security-performance-reviews-employees-top-priority&#34; title=&#34;Every Microsoft employee is now being judged on their security work&#34; target=&#34;_blank&#34; &gt;Every Microsoft employee is now being judged on their security work&lt;/a&gt;&amp;rsquo; for theverge.com&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Kathleen Hogan, Microsoft’s chief people officer, has outlined what the company expects of employees in an internal memo obtained by The Verge. “Everyone at Microsoft will have security as a Core Priority,” says Hogan. “When faced with a tradeoff, the answer is clear and simple: security above all else.”&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Given the numerous security issues Microsoft has faced, this at least points to an improvement in the situation. However, Kathleen Hogan will have to be held to these statements over the coming year.</p>
+<p>Tom Warren writes in &lsquo;<a href="https://www.theverge.com/2024/8/5/24213774/microsoft-security-performance-reviews-employees-top-priority" title="Every Microsoft employee is now being judged on their security work" target="_blank" >Every Microsoft employee is now being judged on their security work</a>&rsquo; for theverge.com</p>
+<blockquote>
+<p>Kathleen Hogan, Microsoft’s chief people officer, has outlined what the company expects of employees in an internal memo obtained by The Verge. “Everyone at Microsoft will have security as a Core Priority,” says Hogan. “When faced with a tradeoff, the answer is clear and simple: security above all else.”</p>
+</blockquote>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

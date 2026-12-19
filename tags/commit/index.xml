@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>commit on maik.io</title>
+    <link>https://maik.io/tags/commit/</link>
+    <description>Recent content in commit on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Tue, 07 May 2024 17:02:00 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/commit/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Integrität der Codebasis</title>
+      <link>https://maik.io/notes/2024-05-07-integritaet-der-codebasis/</link>
+      <pubDate>Tue, 07 May 2024 17:02:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-05-07-integritaet-der-codebasis/</guid>
+      <description>&lt;p&gt;Der Supply-Chain-Angriff auf XZ Utils hat unsere Alarmglocken schrillen lassen. Janosch Deurer erklärt die Vorteile kryptographisch abgesicherter Commits in Projekten auf heise.de. Der Artikel »&lt;a href=&#34;https://www.heise.de/hintergrund/Vertrauen-durch-Verifizierung-Commit-Signierung-in-Git-9709200.html?seite=all&#34; title=&#34;Vertrauen durch Verifizierung: Commit-Signierung in Git&#34; target=&#34;_blank&#34; &gt;Vertrauen durch Verifizierung: Commit-Signierung in Git&lt;/a&gt;« beleuchtet, warum die Umsetzung knifflig sein kann.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Git kennt mit dem Commit-Hash eine Funktion, um die Integrität der Codebasis und der gesamten Commit-Historie kryptografisch sicherzustellen. Das garantiert, dass bei zwei Commits mit demselben Commit-Hash die Historien ebenfalls identisch sind. Signierung stellt zusätzlich sicher, dass die enthaltenen Commits von den angegebenen Autoren stammen.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Der Supply-Chain-Angriff auf XZ Utils hat unsere Alarmglocken schrillen lassen. Janosch Deurer erklärt die Vorteile kryptographisch abgesicherter Commits in Projekten auf heise.de. Der Artikel »<a href="https://www.heise.de/hintergrund/Vertrauen-durch-Verifizierung-Commit-Signierung-in-Git-9709200.html?seite=all" title="Vertrauen durch Verifizierung: Commit-Signierung in Git" target="_blank" >Vertrauen durch Verifizierung: Commit-Signierung in Git</a>« beleuchtet, warum die Umsetzung knifflig sein kann.</p>
+<blockquote>
+<p>Git kennt mit dem Commit-Hash eine Funktion, um die Integrität der Codebasis und der gesamten Commit-Historie kryptografisch sicherzustellen. Das garantiert, dass bei zwei Commits mit demselben Commit-Hash die Historien ebenfalls identisch sind. Signierung stellt zusätzlich sicher, dass die enthaltenen Commits von den angegebenen Autoren stammen.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

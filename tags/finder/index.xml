@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>finder on maik.io</title>
+    <link>https://maik.io/tags/finder/</link>
+    <description>Recent content in finder on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Sun, 11 Mar 2018 23:00:00 +0000</lastBuildDate>
+    <atom:link href="https://maik.io/tags/finder/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>iCloud control</title>
+      <link>https://maik.io/notes/2018-03-11-icloud-control/</link>
+      <pubDate>Sun, 11 Mar 2018 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-03-11-icloud-control/</guid>
+      <description>&lt;p&gt;Kleiner Softwaretipp an alle, die sich ein größeres iCloud-Paket gegönnt haben und unnötige Clouddaten vom Mac entfernen möchten.&lt;/p&gt;
+&lt;p&gt;Die quelloffene Software &lt;a href=&#34;https://github.com/Obbut/iCloud-Control&#34; target=&#34;_blank&#34; &gt;iCloud Control&lt;/a&gt; integriert sich in den Finder und ermöglicht genau dies.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Adds a menu to the Finder that allows control over files stored in iCloud, allowing user-controlled selective synchronization.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Einfach die Dateien markieren, die lokal gelöscht werden sollen, auf die kleine Wolke im Finder klicken und &lt;em&gt;Remove selected item locally&lt;/em&gt; wählen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Kleiner Softwaretipp an alle, die sich ein größeres iCloud-Paket gegönnt haben und unnötige Clouddaten vom Mac entfernen möchten.</p>
+<p>Die quelloffene Software <a href="https://github.com/Obbut/iCloud-Control" target="_blank" >iCloud Control</a> integriert sich in den Finder und ermöglicht genau dies.</p>
+<blockquote>
+<p>Adds a menu to the Finder that allows control over files stored in iCloud, allowing user-controlled selective synchronization.</p>
+</blockquote>
+<p>Einfach die Dateien markieren, die lokal gelöscht werden sollen, auf die kleine Wolke im Finder klicken und <em>Remove selected item locally</em> wählen.</p>
+<p>Hier geht es <a href="https://github.com/Obbut/iCloud-Control/releases" target="_blank" >zum Download</a> der Software.</p>
+<p>Thank you <a href="https://stadt-bremerhaven.de/icloud-control-erlaubt-lokales-entfernen-von-dateien" target="_blank" >Casten</a>.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

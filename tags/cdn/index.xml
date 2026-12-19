@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>cdn on maik.io</title>
+    <link>https://maik.io/tags/cdn/</link>
+    <description>Recent content in cdn on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Sun, 07 Jul 2024 08:33:04 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/cdn/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>400.000</title>
+      <link>https://maik.io/notes/2024-07-07-400000/</link>
+      <pubDate>Sun, 07 Jul 2024 08:33:04 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-07-07-400000/</guid>
+      <description>&lt;p&gt;Hier die Kurzbeschreibung des Supply-Chain-Angriffs: Die Open-Source-Bibliothek &lt;code&gt;Polyfill&lt;/code&gt; wurde verwaist, und die Domain Polyfill.io wurde nicht verlängert. Chinesische Angreifer nutzten die Gelegenheit, kauften die Domain und übernahmen somit das Repository. Daraufhin schlichen sie fast unbemerkt Schadcode ein und rollten diesen aus.&lt;/p&gt;
+&lt;p&gt;Marc Stöck schreibt in »&lt;a href=&#34;https://www.golem.de/news/grossteil-aus-deutschland-fast-400-000-webhosts-verbreiten-malware-via-polyfill-io-2407-186716.html&#34; title=&#34;Großteil aus Deutschland: Fast 400.000 Webhosts verbreiten Malware via Polyfill.io - Golem.de vom 04.07.24, 13:05&#34; target=&#34;_blank&#34; &gt;Fast 400.000 Webhosts verbreiten Malware via Polyfill.io&lt;/a&gt;« für golem.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Ende Juni warnten Sicherheitsforscher von Sansec vor einem Supply-Chain-Angriff über das weitverbreitete JavaScript-Projekt Polyfill.io, das im Februar von einem chinesischen Unternehmen namens Funnull übernommen wurde. Weitere Untersuchungen von Censys zeigen nun, dass derzeit fast 400.000 Hosts von dem Projekt Gebrauch machen. Ein Großteil davon befindet sich in Deutschland.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Hier die Kurzbeschreibung des Supply-Chain-Angriffs: Die Open-Source-Bibliothek <code>Polyfill</code> wurde verwaist, und die Domain Polyfill.io wurde nicht verlängert. Chinesische Angreifer nutzten die Gelegenheit, kauften die Domain und übernahmen somit das Repository. Daraufhin schlichen sie fast unbemerkt Schadcode ein und rollten diesen aus.</p>
+<p>Marc Stöck schreibt in »<a href="https://www.golem.de/news/grossteil-aus-deutschland-fast-400-000-webhosts-verbreiten-malware-via-polyfill-io-2407-186716.html" title="Großteil aus Deutschland: Fast 400.000 Webhosts verbreiten Malware via Polyfill.io - Golem.de vom 04.07.24, 13:05" target="_blank" >Fast 400.000 Webhosts verbreiten Malware via Polyfill.io</a>« für golem.de:</p>
+<blockquote>
+<p>Ende Juni warnten Sicherheitsforscher von Sansec vor einem Supply-Chain-Angriff über das weitverbreitete JavaScript-Projekt Polyfill.io, das im Februar von einem chinesischen Unternehmen namens Funnull übernommen wurde. Weitere Untersuchungen von Censys zeigen nun, dass derzeit fast 400.000 Hosts von dem Projekt Gebrauch machen. Ein Großteil davon befindet sich in Deutschland.</p>
+</blockquote>
+<p>The Morpheus hat das gesamte Geschehen in <a href="https://www.youtube.com/watch?v=rXFSkDWVE6Y" title="Wie eine chinesische Firma über 100.000 Websites gehackt hat" target="_blank" >einem Video zusammengefasst</a>.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

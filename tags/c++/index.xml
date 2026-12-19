@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>c&#43;&#43; on maik.io</title>
+    <link>https://maik.io/tags/c&#43;&#43;/</link>
+    <description>Recent content in c&#43;&#43; on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Sun, 04 Aug 2024 19:17:53 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/c++/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Selbstständig in die moderne Programmiersprache</title>
+      <link>https://maik.io/notes/2024-08-04-selbststaendig-in-die-moderne-programmiersprache/</link>
+      <pubDate>Sun, 04 Aug 2024 19:17:53 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-08-04-selbststaendig-in-die-moderne-programmiersprache/</guid>
+      <description>&lt;p&gt;Tilman Wittenhorst schreibt in »&lt;a href=&#34;https://www.heise.de/news/DARPA-sagt-Speicherfehlern-den-Kampf-an-KI-soll-alten-C-Code-in-Rust-uebertragen-9823374.html&#34; title=&#34;DARPA sagt Speicherfehlern den Kampf an: KI soll alten C-Code in Rust übertragen&#34; target=&#34;_blank&#34; &gt;KI soll alten C-Code in Rust übertragen&lt;/a&gt;« für heise.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Die US-Bundesbehörde DARPA legt ein Förderprogramm auf, bei dem künstliche Intelligenz (KI) vorhandenen C- und C++-Code selbstständig in die moderne Programmiersprache Rust übertragen soll – und zwar auf einem Niveau, das dem Resultat eines erfahrenen Rust-Programmierers entsprechen soll.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Der Gedanke mag auf den ersten Blick absurd erscheinen, zeigt bei näherer Betrachtung jedoch Potenzial: Kann eine KI wirklich erfahrene Rust-Entwickler ersetzen? Rust ist bekannt für seine strengen Regeln und die Herausforderung, fehlerfreien Code zu schreiben zu müssen.
+Trotz der starren Regel halte ich es für unklug eine KI sämtlichen Quellcode zu übersetzen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Tilman Wittenhorst schreibt in »<a href="https://www.heise.de/news/DARPA-sagt-Speicherfehlern-den-Kampf-an-KI-soll-alten-C-Code-in-Rust-uebertragen-9823374.html" title="DARPA sagt Speicherfehlern den Kampf an: KI soll alten C-Code in Rust übertragen" target="_blank" >KI soll alten C-Code in Rust übertragen</a>« für heise.de</p>
+<blockquote>
+<p>Die US-Bundesbehörde DARPA legt ein Förderprogramm auf, bei dem künstliche Intelligenz (KI) vorhandenen C- und C++-Code selbstständig in die moderne Programmiersprache Rust übertragen soll – und zwar auf einem Niveau, das dem Resultat eines erfahrenen Rust-Programmierers entsprechen soll.</p>
+</blockquote>
+<p>Der Gedanke mag auf den ersten Blick absurd erscheinen, zeigt bei näherer Betrachtung jedoch Potenzial: Kann eine KI wirklich erfahrene Rust-Entwickler ersetzen? Rust ist bekannt für seine strengen Regeln und die Herausforderung, fehlerfreien Code zu schreiben zu müssen.
+Trotz der starren Regel halte ich es für unklug eine KI sämtlichen Quellcode zu übersetzen.</p>
+<p>Um eine KI zu trainieren, braucht man hochwertigen Code als Ausgangsmaterial. Doch wann ist ein Quellcode qualitativ gut genug, um als Grundlage für eine KI zu dienen?</p>
+<p>Wenn ein Code Fehler enthält – sei es durch Unachtsamkeit oder Nachlässigkeit – könnte die KI diese Fehler übernehmen und reproduzieren. Die Gefahr besteht darin, dass Bugs vervielfältigt werden. Jedes Softwareprogramm hat vermutlich Sicherheitslücken durch Bugs, das ist normal. Das Problem tritt aber dann auf, wenn mehrere Programme denselben Bug enthalten. In solchen Fällen wäre der Schaden beträchtlich, weil alle Programme entweder neu geschrieben oder manuell behoben werden müssten.</p>
+<p>Zusätzlich bleibt die KI in vielerlei Hinsicht eine Blackbox, deren Funktionsweise und Entscheidungsprozesse oft undurchsichtig sind. Sie kann einige Probleme lösen, aber bestimmt nicht alle. Ein erfahrener Entwickler bringt tiefes Wissen, Verständnis und Kreativität mit, die eine KI derzeit nicht erreichen kann.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

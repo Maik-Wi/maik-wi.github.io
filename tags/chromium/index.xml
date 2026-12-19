@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>chromium on maik.io</title>
+    <link>https://maik.io/tags/chromium/</link>
+    <description>Recent content in chromium on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Sat, 10 Aug 2024 11:21:41 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/chromium/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>0.0.0.0 Day</title>
+      <link>https://maik.io/notes/2024-08-10-0-0-0-0-day/</link>
+      <pubDate>Sat, 10 Aug 2024 11:21:41 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-08-10-0-0-0-0-day/</guid>
+      <description>&lt;p&gt;Marc Stöckel schreibt in »&lt;a href=&#34;https://www.golem.de/news/chrome-firefox-und-safari-18-jahre-alte-browser-luecke-wird-aktiv-ausgenutzt-2408-187882.html&#34; title=&#34;Chrome, Firefox und Safari: 18 Jahre alte Browser-Lücke wird aktiv ausgenutzt&#34; target=&#34;_blank&#34; &gt;Chrome, Firefox und Safari: 18 Jahre alte Browser-Lücke wird aktiv ausgenutzt&lt;/a&gt;« für golem.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Betroffen sind laut Oligo alle Webbrowser, die auf Chromium basieren, sowie Firefox und Safari. Die Sicherheitslücke beschränkt sich jedoch auf Geräte mit Linux und MacOS. Windows-Systeme sind von dem Problem nicht betroffen.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Der Zugriff auf die lokalen Dienste erfolgt dabei über die IP-Adresse 0.0.0.0. Passend dazu, dass es sich aufgrund der aktiven Ausnutzung vor der Verfügbarkeit von Patches um eine Zero-Day-Schwachstelle handelt, bezeichnen die Forscher die Lücke als 0.0.0.0 Day.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Marc Stöckel schreibt in »<a href="https://www.golem.de/news/chrome-firefox-und-safari-18-jahre-alte-browser-luecke-wird-aktiv-ausgenutzt-2408-187882.html" title="Chrome, Firefox und Safari: 18 Jahre alte Browser-Lücke wird aktiv ausgenutzt" target="_blank" >Chrome, Firefox und Safari: 18 Jahre alte Browser-Lücke wird aktiv ausgenutzt</a>« für golem.de</p>
+<blockquote>
+<p>Betroffen sind laut Oligo alle Webbrowser, die auf Chromium basieren, sowie Firefox und Safari. Die Sicherheitslücke beschränkt sich jedoch auf Geräte mit Linux und MacOS. Windows-Systeme sind von dem Problem nicht betroffen.</p>
+</blockquote>
+<blockquote>
+<p>Der Zugriff auf die lokalen Dienste erfolgt dabei über die IP-Adresse 0.0.0.0. Passend dazu, dass es sich aufgrund der aktiven Ausnutzung vor der Verfügbarkeit von Patches um eine Zero-Day-Schwachstelle handelt, bezeichnen die Forscher die Lücke als 0.0.0.0 Day.</p>
+</blockquote>
+<p>Erstaunlicherweise ist Microsoft diesmal nicht betroffen - und das, obwohl die Sicherheitslücke bereits seit 18 Jahren bekannt und ausgenutzt wird.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

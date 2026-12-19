@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>memory on maik.io</title>
+    <link>https://maik.io/tags/memory/</link>
+    <description>Recent content in memory on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Wed, 12 Feb 2025 06:23:00 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/memory/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>To some pretty great advancements</title>
+      <link>https://maik.io/notes/2025-02-12-to-some-pretty-great-advancements/</link>
+      <pubDate>Wed, 12 Feb 2025 06:23:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-02-12-to-some-pretty-great-advancements/</guid>
+      <description>&lt;p&gt;Ich fand folgenden Absatz ermutigend und hilfreich im Umgang mit einer düsteren Weltpolitik.&lt;/p&gt;
+&lt;p&gt;Justin Harter schreibt in »&lt;a href=&#34;https://justinharter.com/lived-experiences/&#34; title=&#34;Lived experiences&#34; target=&#34;_blank&#34; &gt;Lived experiences&lt;/a&gt;«&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;But I’m optimistic, insofar as great turmoil has generally led to some pretty great advancements. People are generally pretty conservative by and large, and America is a pretty conservative country. So it takes a pretty big kick in the teeth, but you sometimes get good things on the other side. Like the end of slavery, busting up trusts, and the New Deal.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Ich fand folgenden Absatz ermutigend und hilfreich im Umgang mit einer düsteren Weltpolitik.</p>
+<p>Justin Harter schreibt in »<a href="https://justinharter.com/lived-experiences/" title="Lived experiences" target="_blank" >Lived experiences</a>«</p>
+<blockquote>
+<p>But I’m optimistic, insofar as great turmoil has generally led to some pretty great advancements. People are generally pretty conservative by and large, and America is a pretty conservative country. So it takes a pretty big kick in the teeth, but you sometimes get good things on the other side. Like the end of slavery, busting up trusts, and the New Deal.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Selbstständig in die moderne Programmiersprache</title>
+      <link>https://maik.io/notes/2024-08-04-selbststaendig-in-die-moderne-programmiersprache/</link>
+      <pubDate>Sun, 04 Aug 2024 19:17:53 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-08-04-selbststaendig-in-die-moderne-programmiersprache/</guid>
+      <description>&lt;p&gt;Tilman Wittenhorst schreibt in »&lt;a href=&#34;https://www.heise.de/news/DARPA-sagt-Speicherfehlern-den-Kampf-an-KI-soll-alten-C-Code-in-Rust-uebertragen-9823374.html&#34; title=&#34;DARPA sagt Speicherfehlern den Kampf an: KI soll alten C-Code in Rust übertragen&#34; target=&#34;_blank&#34; &gt;KI soll alten C-Code in Rust übertragen&lt;/a&gt;« für heise.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Die US-Bundesbehörde DARPA legt ein Förderprogramm auf, bei dem künstliche Intelligenz (KI) vorhandenen C- und C++-Code selbstständig in die moderne Programmiersprache Rust übertragen soll – und zwar auf einem Niveau, das dem Resultat eines erfahrenen Rust-Programmierers entsprechen soll.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Der Gedanke mag auf den ersten Blick absurd erscheinen, zeigt bei näherer Betrachtung jedoch Potenzial: Kann eine KI wirklich erfahrene Rust-Entwickler ersetzen? Rust ist bekannt für seine strengen Regeln und die Herausforderung, fehlerfreien Code zu schreiben zu müssen.
+Trotz der starren Regel halte ich es für unklug eine KI sämtlichen Quellcode zu übersetzen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Tilman Wittenhorst schreibt in »<a href="https://www.heise.de/news/DARPA-sagt-Speicherfehlern-den-Kampf-an-KI-soll-alten-C-Code-in-Rust-uebertragen-9823374.html" title="DARPA sagt Speicherfehlern den Kampf an: KI soll alten C-Code in Rust übertragen" target="_blank" >KI soll alten C-Code in Rust übertragen</a>« für heise.de</p>
+<blockquote>
+<p>Die US-Bundesbehörde DARPA legt ein Förderprogramm auf, bei dem künstliche Intelligenz (KI) vorhandenen C- und C++-Code selbstständig in die moderne Programmiersprache Rust übertragen soll – und zwar auf einem Niveau, das dem Resultat eines erfahrenen Rust-Programmierers entsprechen soll.</p>
+</blockquote>
+<p>Der Gedanke mag auf den ersten Blick absurd erscheinen, zeigt bei näherer Betrachtung jedoch Potenzial: Kann eine KI wirklich erfahrene Rust-Entwickler ersetzen? Rust ist bekannt für seine strengen Regeln und die Herausforderung, fehlerfreien Code zu schreiben zu müssen.
+Trotz der starren Regel halte ich es für unklug eine KI sämtlichen Quellcode zu übersetzen.</p>
+<p>Um eine KI zu trainieren, braucht man hochwertigen Code als Ausgangsmaterial. Doch wann ist ein Quellcode qualitativ gut genug, um als Grundlage für eine KI zu dienen?</p>
+<p>Wenn ein Code Fehler enthält – sei es durch Unachtsamkeit oder Nachlässigkeit – könnte die KI diese Fehler übernehmen und reproduzieren. Die Gefahr besteht darin, dass Bugs vervielfältigt werden. Jedes Softwareprogramm hat vermutlich Sicherheitslücken durch Bugs, das ist normal. Das Problem tritt aber dann auf, wenn mehrere Programme denselben Bug enthalten. In solchen Fällen wäre der Schaden beträchtlich, weil alle Programme entweder neu geschrieben oder manuell behoben werden müssten.</p>
+<p>Zusätzlich bleibt die KI in vielerlei Hinsicht eine Blackbox, deren Funktionsweise und Entscheidungsprozesse oft undurchsichtig sind. Sie kann einige Probleme lösen, aber bestimmt nicht alle. Ein erfahrener Entwickler bringt tiefes Wissen, Verständnis und Kreativität mit, die eine KI derzeit nicht erreichen kann.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Calling it iPhone</title>
+      <link>https://maik.io/notes/2022-01-09-calling-it-iphone/</link>
+      <pubDate>Sun, 09 Jan 2022 15:16:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2022-01-09-calling-it-iphone/</guid>
+      <description>&lt;blockquote&gt;
+&lt;p&gt;An iPod, a phone, and an internet communicator. An iPod, a phone… are you getting it? These are not three separate devices: This is one device, and we are calling it iPhone. - Steve Jobs, January 09, 2007&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Als das erste iPhone vorgestellt wurde, habe ich den Hype zwar erlebt, aber nicht verstanden. Ich war schon viele Monate glücklich mit dem &lt;a href=&#34;https://www.inside-digital.de/handys/telekom-mda-vario&#34; target=&#34;_blank&#34; &gt;MDA Vario&lt;/a&gt; und wartete auf die Vorstellung des &lt;a href=&#34;https://www.inside-digital.de/handys/telekom-mda-vario-iii&#34; target=&#34;_blank&#34; &gt;MDA Vario III&lt;/a&gt;.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<blockquote>
+<p>An iPod, a phone, and an internet communicator. An iPod, a phone… are you getting it? These are not three separate devices: This is one device, and we are calling it iPhone. - Steve Jobs, January 09, 2007</p>
+</blockquote>
+<p>Als das erste iPhone vorgestellt wurde, habe ich den Hype zwar erlebt, aber nicht verstanden. Ich war schon viele Monate glücklich mit dem <a href="https://www.inside-digital.de/handys/telekom-mda-vario" target="_blank" >MDA Vario</a> und wartete auf die Vorstellung des <a href="https://www.inside-digital.de/handys/telekom-mda-vario-iii" target="_blank" >MDA Vario III</a>.</p>
+<p>Ein knappes Jahr später hatte ich regelmäßig ein iPhone in der Hand verstand und vor allem fühlte ich den Unterschied zu den Windows Mobile Devices.</p>
+<p>Nach der Vorstellung des iPhone 3G bin ich durch einen Glücksfall an ein günstiges iPhone 3G gekommen und seit her nicht mehr vom iPhone abgerückt.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Athazagoraphobie</title>
+      <link>https://maik.io/notes/2018-10-04-athazagoraphobie/</link>
+      <pubDate>Thu, 04 Oct 2018 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-10-04-athazagoraphobie/</guid>
+      <description>&lt;p&gt;Heute googelte ich den Begriff Athazagoraphobie und lernte Folgendes.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Die Athazagoraphobie ist eine spezifische Angststörung und beschreibt die Angst davor, dass man übersehen, vergessen oder ignoriert wird bzw. dass man etwas vergisst. Die Betroffenen sind also immer darauf bedacht, im Gedächtnis anderer zu bleiben bzw. nichts zu vergessen, indem sie sich Notizen machen usw. – Claudia Wiegmann am &lt;a href=&#34;http://depressionen-depression.net/phobie/die-athazagoraphobie.shtml&#34; target=&#34;_blank&#34; &gt;1. September 2011&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Heute googelte ich den Begriff Athazagoraphobie und lernte Folgendes.</p>
+<blockquote>
+<p>Die Athazagoraphobie ist eine spezifische Angststörung und beschreibt die Angst davor, dass man übersehen, vergessen oder ignoriert wird bzw. dass man etwas vergisst. Die Betroffenen sind also immer darauf bedacht, im Gedächtnis anderer zu bleiben bzw. nichts zu vergessen, indem sie sich Notizen machen usw. – Claudia Wiegmann am <a href="http://depressionen-depression.net/phobie/die-athazagoraphobie.shtml" target="_blank" >1. September 2011</a></p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Awwwtikel</title>
+      <link>https://maik.io/notes/2012-07-03-awwwtikel/</link>
+      <pubDate>Tue, 03 Jul 2012 11:58:04 +0000</pubDate>
+      <guid>https://maik.io/notes/2012-07-03-awwwtikel/</guid>
+      <description>&lt;h3 id=&#34;selbstschutz-&#34;&gt;&lt;a href=&#34;http://lydiajaeger.blogspot.de/2012/07/selbstschutz.html&#34; target=&#34;_blank&#34; &gt;Selbstschutz →&lt;/a&gt;&lt;/h3&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Alles wäre nur halb so schlimm, wenn man bloß nicht vergessen würde, dass auch die anderen vergessen können. Jeder Fehler eine Momentaufnahme, deren Existenz für uns eine Ewigkeit bedeutet.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;— lydia Jaeger&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Ein wirklich schön geschriebener Artikel.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<h3 id="selbstschutz-"><a href="http://lydiajaeger.blogspot.de/2012/07/selbstschutz.html" target="_blank" >Selbstschutz →</a></h3>
+<blockquote>
+<p>Alles wäre nur halb so schlimm, wenn man bloß nicht vergessen würde, dass auch die anderen vergessen können. Jeder Fehler eine Momentaufnahme, deren Existenz für uns eine Ewigkeit bedeutet.</p>
+</blockquote>
+<blockquote>
+<p>— lydia Jaeger</p>
+</blockquote>
+<p>Ein wirklich schön geschriebener Artikel.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

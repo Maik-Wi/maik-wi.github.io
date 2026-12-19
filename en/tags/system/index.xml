@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>system on maik.io</title>
+    <link>https://maik.io/en/tags/system/</link>
+    <description>Recent content in system on maik.io</description>
+    <generator>maik.io</generator>
+    <language>en</language>
+    <lastBuildDate>Mon, 24 Mar 2025 06:14:16 +0000</lastBuildDate>
+    <atom:link href="https://maik.io/en/tags/system/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>EU OS</title>
+      <link>https://maik.io/en/notes/2025-03-24-eu-os/</link>
+      <pubDate>Mon, 24 Mar 2025 06:14:16 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2025-03-24-eu-os/</guid>
+      <description>&lt;p&gt;A Linux distribution for public administration in Europe. The project &amp;ldquo;&lt;a href=&#34;https://eu-os.gitlab.io/&#34; title=&#34;EU OS&#34; target=&#34;_blank&#34; &gt;EU OS&lt;/a&gt;&amp;rdquo; is one to watch.&lt;/p&gt;
+&lt;p&gt;The text was automatically translated from German into English. The German quotations were also translated in sense.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>A Linux distribution for public administration in Europe. The project &ldquo;<a href="https://eu-os.gitlab.io/" title="EU OS" target="_blank" >EU OS</a>&rdquo; is one to watch.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>NeoHtop</title>
+      <link>https://maik.io/en/notes/2025-03-15-neohtop/</link>
+      <pubDate>Sat, 15 Mar 2025 10:46:48 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2025-03-15-neohtop/</guid>
+      <description>&lt;p&gt;Command-line tools like &lt;code&gt;top&lt;/code&gt; and &lt;code&gt;htop&lt;/code&gt; enable monitoring of system resources such as CPU and memory usage. As a standalone, nice-looking graphical user interface, &amp;ldquo;&lt;a href=&#34;https://abdenasser.github.io/neohtop/&#34; title=&#34;Monitor Your System With Style - A beautiful, lightning-fast cross-platform system monitor.&#34; target=&#34;_blank&#34; &gt;NeoHtop&lt;/a&gt;&amp;rdquo; offers an appealing and informative alternative, similar to the features of &lt;code&gt;htop&lt;/code&gt;.&lt;/p&gt;
+&lt;p&gt;NeoHtop is &lt;a href=&#34;https://github.com/Abdenasser/neohtop&#34; title=&#34;Abdenasser/neohtop: 💪🏻 system monitoring on steroids&#34; target=&#34;_blank&#34; &gt;Open Source&lt;/a&gt; and compatible with Unix-based systems.&lt;/p&gt;
+&lt;p&gt;The text was automatically translated from German into English. The German quotations were also translated in sense.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Command-line tools like <code>top</code> and <code>htop</code> enable monitoring of system resources such as CPU and memory usage. As a standalone, nice-looking graphical user interface, &ldquo;<a href="https://abdenasser.github.io/neohtop/" title="Monitor Your System With Style - A beautiful, lightning-fast cross-platform system monitor." target="_blank" >NeoHtop</a>&rdquo; offers an appealing and informative alternative, similar to the features of <code>htop</code>.</p>
+<p>NeoHtop is <a href="https://github.com/Abdenasser/neohtop" title="Abdenasser/neohtop: 💪🏻 system monitoring on steroids" target="_blank" >Open Source</a> and compatible with Unix-based systems.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Hyfetch</title>
+      <link>https://maik.io/en/notes/2024-05-01-hyfetch/</link>
+      <pubDate>Wed, 01 May 2024 08:56:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2024-05-01-hyfetch/</guid>
+      <description>&lt;p&gt;The tool &lt;code&gt;neofetch‌&lt;/code&gt; displays system information attractively on the command line. After development of &lt;a href=&#34;https://github.com/dylanaraps/neofetch&#34; title=&#34;GitHub - dylanaraps/neofetch: A command-line system information tool written in bash 3.2&amp;#43;&#34; target=&#34;_blank&#34; &gt;Neofetch&lt;/a&gt; had stalled, the developer archived the repository on April 26, 2024, which means the tool is no longer being actively developed. A recommended alternative is &lt;code&gt;hyfetch&lt;/code&gt;, a fork of Neofetch that is actively maintained. For more information, see &lt;a href=&#34;https://github.com/hykilpikonna/hyfetch&#34; target=&#34;_blank&#34; &gt;Hyfetch&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;The text was automatically translated from German into English. The German quotations were also translated in sense.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>The tool <code>neofetch‌</code> displays system information attractively on the command line. After development of <a href="https://github.com/dylanaraps/neofetch" title="GitHub - dylanaraps/neofetch: A command-line system information tool written in bash 3.2&#43;" target="_blank" >Neofetch</a> had stalled, the developer archived the repository on April 26, 2024, which means the tool is no longer being actively developed. A recommended alternative is <code>hyfetch</code>, a fork of Neofetch that is actively maintained. For more information, see <a href="https://github.com/hykilpikonna/hyfetch" target="_blank" >Hyfetch</a>.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

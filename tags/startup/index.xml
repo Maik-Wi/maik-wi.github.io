@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>startup on maik.io</title>
+    <link>https://maik.io/tags/startup/</link>
+    <description>Recent content in startup on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Fri, 31 Jan 2025 17:27:00 +0000</lastBuildDate>
+    <atom:link href="https://maik.io/tags/startup/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Don&#39;t start</title>
+      <link>https://maik.io/notes/2025-01-31-dont-start-my-macbook/</link>
+      <pubDate>Fri, 31 Jan 2025 17:27:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2025-01-31-dont-start-my-macbook/</guid>
+      <description>&lt;p&gt;Das folgende Support Dokument macht das leben für MacBook besitzer so viel besser.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://support.apple.com/de-de/120622&#34; title=&#34;Prevent a Mac laptop from turning on when opening its lid or connecting to power - Apple Support (DE)&#34; target=&#34;_blank&#34; &gt;Prevent a Mac laptop from turning on when opening its lid or connecting to power&lt;/a&gt; auf apple.com&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;To prevent startup when opening the lid or connecting to power: sudo nvram BootPreference=%00
+To prevent startup only when opening the lid: sudo nvram BootPreference=%01
+To prevent startup only when connecting to power: sudo nvram BootPreference=%02&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Das folgende Support Dokument macht das leben für MacBook besitzer so viel besser.</p>
+<p><a href="https://support.apple.com/de-de/120622" title="Prevent a Mac laptop from turning on when opening its lid or connecting to power - Apple Support (DE)" target="_blank" >Prevent a Mac laptop from turning on when opening its lid or connecting to power</a> auf apple.com</p>
+<blockquote>
+<p>To prevent startup when opening the lid or connecting to power: sudo nvram BootPreference=%00
+To prevent startup only when opening the lid: sudo nvram BootPreference=%01
+To prevent startup only when connecting to power: sudo nvram BootPreference=%02</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>a stunning reversal</title>
+      <link>https://maik.io/notes/2024-05-08-a-stunning-reversal/</link>
+      <pubDate>Wed, 08 May 2024 21:00:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-05-08-a-stunning-reversal/</guid>
+      <description>&lt;p&gt;In »&lt;a href=&#34;https://indiadispatch.com/2024/05/08/venture-firms-double-then-halve-in-stunning-reversal/&#34; title=&#34;Venture firms double, then halve, in stunning reversal - India Dispatch&#34; target=&#34;_blank&#34; &gt;Venture firms double, then halve, in stunning reversal&lt;/a&gt;« für indiadispatch.com hat Manish Singh kürzlich eine aufschlussreiche Statistik vorgestellt. Sie lässt erkennen, dass die Investitionsbereitschaft von Risikokapitalgebern in Startups auf das Niveau von 2014 zurückgefallen ist.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;According to data analyzed by Morgan Stanley and Pitchbook, the number of active venture capital firms worldwide surged from 2014 levels, more than doubling by 2021, before sharply contracting to below 2014 figures in a stunning reversal.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>In »<a href="https://indiadispatch.com/2024/05/08/venture-firms-double-then-halve-in-stunning-reversal/" title="Venture firms double, then halve, in stunning reversal - India Dispatch" target="_blank" >Venture firms double, then halve, in stunning reversal</a>« für indiadispatch.com hat Manish Singh kürzlich eine aufschlussreiche Statistik vorgestellt. Sie lässt erkennen, dass die Investitionsbereitschaft von Risikokapitalgebern in Startups auf das Niveau von 2014 zurückgefallen ist.</p>
+<blockquote>
+<p>According to data analyzed by Morgan Stanley and Pitchbook, the number of active venture capital firms worldwide surged from 2014 levels, more than doubling by 2021, before sharply contracting to below 2014 figures in a stunning reversal.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

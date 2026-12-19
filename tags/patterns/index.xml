@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>patterns on maik.io</title>
+    <link>https://maik.io/tags/patterns/</link>
+    <description>Recent content in patterns on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Thu, 15 Jan 2026 13:00:10 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/patterns/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Laternen</title>
+      <link>https://maik.io/notes/2026-01-15-laternen/</link>
+      <pubDate>Thu, 15 Jan 2026 13:00:10 +0100</pubDate>
+      <guid>https://maik.io/notes/2026-01-15-laternen/</guid>
+      <description>&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;https://images.unsplash.com/photo-1762552523995-bed319994aa4?ixid=M3w2NjYyNTZ8MHwxfGFsbHwxfHx8fHx8Mnx8MTc2MjU1MjgwMHw&amp;amp;ixlib=rb-4.1.0&#34; alt=&#34;Laternen&#34;  /&gt;
+&lt;/p&gt;
+&lt;p&gt;Dieses Foto zeigt eine lebendige Darstellung farbenfroher Laternen, die mit komplexen Blumenmustern in Rot-, Blau- und Gelbtönen verziert sind und von der Decke hängen. Der warme Schein erzeugt eine einladende und festliche Atmosphäre.&lt;/p&gt;
+&lt;p&gt;Dies und weitere Fotos kannst du kostenfrei und in voller Auflösung auf &lt;a href=&#34;https://unsplash.com/de/@maik_wi&#34; target=&#34;_blank&#34; &gt;unsplash.com&lt;/a&gt; runterladen. &lt;a href=&#34;https://unsplash.com/photos/0jD7BqeG7xs&#34; target=&#34;_blank&#34; &gt;Hier geht es  zum Foto&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><img loading="lazy" src="https://images.unsplash.com/photo-1762552523995-bed319994aa4?ixid=M3w2NjYyNTZ8MHwxfGFsbHwxfHx8fHx8Mnx8MTc2MjU1MjgwMHw&amp;ixlib=rb-4.1.0" alt="Laternen"  />
+</p>
+<p>Dieses Foto zeigt eine lebendige Darstellung farbenfroher Laternen, die mit komplexen Blumenmustern in Rot-, Blau- und Gelbtönen verziert sind und von der Decke hängen. Der warme Schein erzeugt eine einladende und festliche Atmosphäre.</p>
+<p>Dies und weitere Fotos kannst du kostenfrei und in voller Auflösung auf <a href="https://unsplash.com/de/@maik_wi" target="_blank" >unsplash.com</a> runterladen. <a href="https://unsplash.com/photos/0jD7BqeG7xs" target="_blank" >Hier geht es  zum Foto</a></p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>AI makes mistakes</title>
+      <link>https://maik.io/notes/2024-11-04-ai-makes-mistakes/</link>
+      <pubDate>Mon, 04 Nov 2024 17:18:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2024-11-04-ai-makes-mistakes/</guid>
+      <description>&lt;p&gt;Im Mozilla Blog beleuchtet Kristina Bravo die kritischen Aspekte rund um das Thema Künstliche Intelligenz. Ein Gedanke, der mich besonders beschäftigt: Vielen Menschen ist vermutlich gar nicht bewusst, wie sehr KI bereits ihr tägliches Leben beeinflusst.&lt;/p&gt;
+&lt;p&gt;Kristina Bravo schreibt in »&lt;a href=&#34;https://blog.mozilla.org/en/mozilla/ai/ai-bias-gemma-galdon-clavell/&#34; title=&#34;The AI problem we can’t ignore | The Mozilla Blog&#34; target=&#34;_blank&#34; &gt;The AI problem we can’t ignore&lt;/a&gt;« für mozilla.org&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;What can someone do if an AI system affects them, but they don’t fully understand how it works?&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Unfortunately, not much right now. Often, people don’t even know an AI system made a decision about their lives. And there aren’t many mechanisms in place for contesting those decisions. It’s different from buying a faulty product, where you have recourse. If AI makes a decision you don’t agree with, there’s very little you can do. That’s one of the biggest challenges we need to address — creating systems of accountability for when AI makes mistakes.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Im Mozilla Blog beleuchtet Kristina Bravo die kritischen Aspekte rund um das Thema Künstliche Intelligenz. Ein Gedanke, der mich besonders beschäftigt: Vielen Menschen ist vermutlich gar nicht bewusst, wie sehr KI bereits ihr tägliches Leben beeinflusst.</p>
+<p>Kristina Bravo schreibt in »<a href="https://blog.mozilla.org/en/mozilla/ai/ai-bias-gemma-galdon-clavell/" title="The AI problem we can’t ignore | The Mozilla Blog" target="_blank" >The AI problem we can’t ignore</a>« für mozilla.org</p>
+<blockquote>
+<p><strong>What can someone do if an AI system affects them, but they don’t fully understand how it works?</strong></p>
+<p>Unfortunately, not much right now. Often, people don’t even know an AI system made a decision about their lives. And there aren’t many mechanisms in place for contesting those decisions. It’s different from buying a faulty product, where you have recourse. If AI makes a decision you don’t agree with, there’s very little you can do. That’s one of the biggest challenges we need to address — creating systems of accountability for when AI makes mistakes.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

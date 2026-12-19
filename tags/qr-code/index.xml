@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>qr code on maik.io</title>
+    <link>https://maik.io/tags/qr-code/</link>
+    <description>Recent content in qr code on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Fri, 07 Mar 2025 16:37:53 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/qr-code/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Hintergrunddaten</title>
+      <link>https://maik.io/notes/2025-03-07-hintergrunddaten/</link>
+      <pubDate>Fri, 07 Mar 2025 16:37:53 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-03-07-hintergrunddaten/</guid>
+      <description>&lt;p&gt;Lutz Labs schreibt in »&lt;a href=&#34;https://www.heise.de/news/Festplatten-Betrug-Groessere-Platten-mit-falschen-FARM-Werten-aufgetaucht-10307901.html?seite=all&#34; title=&#34;Noch raffinierter: Seagate-Festplatten mit manipulierten FARM-Werten verkauft&#34; target=&#34;_blank&#34; &gt;Noch raffinierter: Seagate-Festplatten mit manipulierten FARM-Werten verkauft&lt;/a&gt;« für heise.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Die Gauner haben es anscheinend geschafft, einen Wert zu ändern, der bislang als deutliches Indiz für einen Betrug galt: die Anzahl der Betriebsstunden in den FARM-Werten. Nach Angaben von Seagate zieht das Farm-Protokoll „Daten aus mehreren internen Protokollen, um einen Überblick über die Laufwerksnutzung und den Gesundheitszustand zu geben. Je nach Kenntnisstand und Fähigkeiten können die Protokolle gelöscht werden, und wenn eine der Hintergrunddaten, die das Farm-Log abruft, gelöscht wurde, hat dies Auswirkungen.“&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Lutz Labs schreibt in »<a href="https://www.heise.de/news/Festplatten-Betrug-Groessere-Platten-mit-falschen-FARM-Werten-aufgetaucht-10307901.html?seite=all" title="Noch raffinierter: Seagate-Festplatten mit manipulierten FARM-Werten verkauft" target="_blank" >Noch raffinierter: Seagate-Festplatten mit manipulierten FARM-Werten verkauft</a>« für heise.de</p>
+<blockquote>
+<p>Die Gauner haben es anscheinend geschafft, einen Wert zu ändern, der bislang als deutliches Indiz für einen Betrug galt: die Anzahl der Betriebsstunden in den FARM-Werten. Nach Angaben von Seagate zieht das Farm-Protokoll „Daten aus mehreren internen Protokollen, um einen Überblick über die Laufwerksnutzung und den Gesundheitszustand zu geben. Je nach Kenntnisstand und Fähigkeiten können die Protokolle gelöscht werden, und wenn eine der Hintergrunddaten, die das Farm-Log abruft, gelöscht wurde, hat dies Auswirkungen.“</p>
+</blockquote>
+<p>Der Festplattenbetrug, der vermutlich seinen Ursprung in Fernost hat, ist nicht nur skandalös, sondern auch aufschlussreich. Er zeigt eindrücklich, wie wenig Vertrauen wir in Software haben können. Besonders alarmierend ist, dass die Logdaten innerhalb der Firmware mehrfach manipuliert wurden. Bisher galten diese als zuverlässig, was nun stark infrage gestellt wird. Digitale Souveränität auf Hardwareebene scheint kaum erreichbar, es sei denn, man entwickelt und implementiert die Firmware selbst.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>QR designer</title>
+      <link>https://maik.io/notes/2023-06-13-qr-designer/</link>
+      <pubDate>Tue, 13 Jun 2023 16:47:09 +0200</pubDate>
+      <guid>https://maik.io/notes/2023-06-13-qr-designer/</guid>
+      <description>&lt;p&gt;Mit dem &lt;a href=&#34;https://github.com/kochrt/qr-designer&#34; title=&#34;GitHub - kochrt/qr-designer: QR designer web app with a novel method of designing qr codes that does not take advantage of error correction&#34; target=&#34;_blank&#34; &gt;QR designer&lt;/a&gt; lassen sich schöne QR-Codes erstellen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Mit dem <a href="https://github.com/kochrt/qr-designer" title="GitHub - kochrt/qr-designer: QR designer web app with a novel method of designing qr codes that does not take advantage of error correction" target="_blank" >QR designer</a> lassen sich schöne QR-Codes erstellen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

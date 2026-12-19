@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>monospace on maik.io</title>
+    <link>https://maik.io/tags/monospace/</link>
+    <description>Recent content in monospace on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Sun, 08 Nov 2026 20:24:35 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/monospace/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Comic Mono Font</title>
+      <link>https://maik.io/notes/2026-11-08-comic-mono-font/</link>
+      <pubDate>Sun, 08 Nov 2026 20:24:35 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-11-08-comic-mono-font/</guid>
+      <description>&lt;p&gt;»&lt;a href=&#34;https://dtinth.github.io/comic-mono-font/&#34; title=&#34;Comic Mono Font&#34; target=&#34;_blank&#34; &gt;Comic Mono Font&lt;/a&gt;« ist eine freie Monospace-Schrift und ein Fork von Comic Shanns von Shannon Miwa. Ihr Vorteil liegt in der Kombination aus comicartiger Lesbarkeit und festen Zeichenbreiten, wodurch Code und Tabellen im Raster bleiben. Alle Zeichen sind gleich breit, die Abstände sind so angepasst, dass sie neben gängigen Systemschriften stimmig wirkt.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>»<a href="https://dtinth.github.io/comic-mono-font/" title="Comic Mono Font" target="_blank" >Comic Mono Font</a>« ist eine freie Monospace-Schrift und ein Fork von Comic Shanns von Shannon Miwa. Ihr Vorteil liegt in der Kombination aus comicartiger Lesbarkeit und festen Zeichenbreiten, wodurch Code und Tabellen im Raster bleiben. Alle Zeichen sind gleich breit, die Abstände sind so angepasst, dass sie neben gängigen Systemschriften stimmig wirkt.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Better Monospace</title>
+      <link>https://maik.io/notes/2026-01-20-better-monospace/</link>
+      <pubDate>Tue, 20 Jan 2026 18:07:08 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-01-20-better-monospace/</guid>
+      <description>&lt;p&gt;Vor &lt;a href=&#34;https://maik.io/notes/2009-08-12-better-helvetica/&#34; title=&#34;Better Helvetica | maik.io&#34; target=&#34;_blank&#34; &gt;langer Zeit&lt;/a&gt; hatte ich mir einmal CSS-Code notiert, der Helvetica oder ähnliche Schriftarten nutzt, sofern sie lokal auf dem jeweiligen System verfügbar sind. Kürzlich brauchte ich etwas Vergleichbares für Code, also Schriftarten mit fester Laufweite. Nach etwas Recherche bin ich auf folgenden Code gekommen.&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-css&#34; data-lang=&#34;css&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;nt&#34;&gt;font-family&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;:&lt;/span&gt; &lt;span class=&#34;nt&#34;&gt;ui-monospace&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;nt&#34;&gt;SFMono-Regular&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;s2&#34;&gt;&amp;#34;SF Mono&amp;#34;&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;,&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;             &lt;span class=&#34;nt&#34;&gt;Menlo&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;nt&#34;&gt;Monaco&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;,&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;             &lt;span class=&#34;nt&#34;&gt;Consolas&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;s2&#34;&gt;&amp;#34;Cascadia Mono&amp;#34;&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;,&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;             &lt;span class=&#34;s2&#34;&gt;&amp;#34;Liberation Mono&amp;#34;&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;s2&#34;&gt;&amp;#34;DejaVu Sans Mono&amp;#34;&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;,&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;             &lt;span class=&#34;s2&#34;&gt;&amp;#34;Courier New&amp;#34;&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;nt&#34;&gt;monospace&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Vor <a href="https://maik.io/notes/2009-08-12-better-helvetica/" title="Better Helvetica | maik.io" target="_blank" >langer Zeit</a> hatte ich mir einmal CSS-Code notiert, der Helvetica oder ähnliche Schriftarten nutzt, sofern sie lokal auf dem jeweiligen System verfügbar sind. Kürzlich brauchte ich etwas Vergleichbares für Code, also Schriftarten mit fester Laufweite. Nach etwas Recherche bin ich auf folgenden Code gekommen.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-css" data-lang="css"><span class="line"><span class="cl"><span class="nt">font-family</span><span class="o">:</span> <span class="nt">ui-monospace</span><span class="o">,</span> <span class="nt">SFMono-Regular</span><span class="o">,</span> <span class="s2">&#34;SF Mono&#34;</span><span class="o">,</span>
+</span></span><span class="line"><span class="cl">             <span class="nt">Menlo</span><span class="o">,</span> <span class="nt">Monaco</span><span class="o">,</span>
+</span></span><span class="line"><span class="cl">             <span class="nt">Consolas</span><span class="o">,</span> <span class="s2">&#34;Cascadia Mono&#34;</span><span class="o">,</span>
+</span></span><span class="line"><span class="cl">             <span class="s2">&#34;Liberation Mono&#34;</span><span class="o">,</span> <span class="s2">&#34;DejaVu Sans Mono&#34;</span><span class="o">,</span>
+</span></span><span class="line"><span class="cl">             <span class="s2">&#34;Courier New&#34;</span><span class="o">,</span> <span class="nt">monospace</span><span class="o">;</span>
+</span></span></code></pre></div>]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Programming Fonts</title>
+      <link>https://maik.io/notes/2022-03-24-programming-fonts/</link>
+      <pubDate>Thu, 24 Mar 2022 14:46:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2022-03-24-programming-fonts/</guid>
+      <description>&lt;p&gt;Ich würde mal behaupten, jeder, der hin und wieder programmiert, hat auch seine favorisierte Schriftart und sicher auch ein Farbtemplate. Aber welche Schriftart passt gut zum Farblayout?&lt;/p&gt;
+&lt;p&gt;Das folgende Tool bietet euch einen schnellen Überblick und lässt euch schnell verschiedene Kombinationen durchtesten. Was gefällt, kann dann heruntergeladen werden.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://www.programmingfonts.org/&#34; title=&#34;Try out the best and newest monospace fonts for code&#34; target=&#34;_blank&#34; &gt;Programming Fonts - Test Drive&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Ich würde mal behaupten, jeder, der hin und wieder programmiert, hat auch seine favorisierte Schriftart und sicher auch ein Farbtemplate. Aber welche Schriftart passt gut zum Farblayout?</p>
+<p>Das folgende Tool bietet euch einen schnellen Überblick und lässt euch schnell verschiedene Kombinationen durchtesten. Was gefällt, kann dann heruntergeladen werden.</p>
+<p><a href="https://www.programmingfonts.org/" title="Try out the best and newest monospace fonts for code" target="_blank" >Programming Fonts - Test Drive</a></p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>
