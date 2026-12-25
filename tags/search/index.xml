@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>search on maik.io</title>
+    <link>https://maik.io/tags/search/</link>
+    <description>Recent content in search on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Sat, 15 Aug 2026 11:25:24 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/search/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>My Tech Origin</title>
+      <link>https://maik.io/notes/2026-08-15-my-tech-origin/</link>
+      <pubDate>Sat, 15 Aug 2026 11:25:24 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-08-15-my-tech-origin/</guid>
+      <description>&lt;p&gt;Das Webtool »&lt;a href=&#34;https://fingolas.eu/MyTech/&#34; title=&#34;My Tech Origin&#34; target=&#34;_blank&#34; &gt;My Tech Origin&lt;/a&gt;« visualisiert die persönliche Abhängigkeit von ausländischen IT-Infrastrukturen.&lt;/p&gt;
+&lt;p&gt;Obwohl ich viel Open-Source-Software nutze und viele Dienste selbst hoste, bleibt eine gewisse Abhängigkeit bestehen.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;This is where my tech comes from:&lt;/p&gt;
+&lt;p&gt;OS PC/Laptop: 🇺🇸 🇺🇸 🌍&lt;/p&gt;
+&lt;p&gt;OS Smartphone: 🇺🇸&lt;/p&gt;
+&lt;p&gt;Browser: 🇺🇸 🇺🇸 🇺🇸
+Messaging: 🇺🇸 🇺🇸&lt;/p&gt;
+&lt;p&gt;E-Mail: 🇺🇸&lt;/p&gt;
+&lt;p&gt;Search: 🇺🇸 🇺🇸&lt;/p&gt;
+&lt;p&gt;Microblogging: 🇺🇸 🇩🇪&lt;/p&gt;
+&lt;p&gt;Office Software: 🇩🇪 🇺🇸&lt;/p&gt;
+&lt;p&gt;Cloud: 🇺🇸 🇺🇸 🇩🇪&lt;/p&gt;
+&lt;p&gt;Payment Service: 🇺🇸 🇺🇸&lt;/p&gt;
+&lt;p&gt;Streaming: 🇩🇪 🇸🇪 🇺🇸&lt;/p&gt;
+&lt;p&gt;AI: 🇺🇸 🇺🇸&lt;/p&gt;
+&lt;p&gt;Percentage of 🇺🇸: 77%&lt;/p&gt;
+&lt;p&gt;Created @ fingolas.eu/MyTech&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Das Webtool »<a href="https://fingolas.eu/MyTech/" title="My Tech Origin" target="_blank" >My Tech Origin</a>« visualisiert die persönliche Abhängigkeit von ausländischen IT-Infrastrukturen.</p>
+<p>Obwohl ich viel Open-Source-Software nutze und viele Dienste selbst hoste, bleibt eine gewisse Abhängigkeit bestehen.</p>
+<blockquote>
+<p>This is where my tech comes from:</p>
+<p>OS PC/Laptop: 🇺🇸 🇺🇸 🌍</p>
+<p>OS Smartphone: 🇺🇸</p>
+<p>Browser: 🇺🇸 🇺🇸 🇺🇸
+Messaging: 🇺🇸 🇺🇸</p>
+<p>E-Mail: 🇺🇸</p>
+<p>Search: 🇺🇸 🇺🇸</p>
+<p>Microblogging: 🇺🇸 🇩🇪</p>
+<p>Office Software: 🇩🇪 🇺🇸</p>
+<p>Cloud: 🇺🇸 🇺🇸 🇩🇪</p>
+<p>Payment Service: 🇺🇸 🇺🇸</p>
+<p>Streaming: 🇩🇪 🇸🇪 🇺🇸</p>
+<p>AI: 🇺🇸 🇺🇸</p>
+<p>Percentage of 🇺🇸: 77%</p>
+<p>Created @ fingolas.eu/MyTech</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Block AI crawlers</title>
+      <link>https://maik.io/notes/2025-07-02-block-ai-crawlers/</link>
+      <pubDate>Wed, 02 Jul 2025 19:51:27 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-07-02-block-ai-crawlers/</guid>
+      <description>&lt;p&gt;Matthew Prince schreibt in »&lt;a href=&#34;https://blog.cloudflare.com/content-independence-day-no-ai-crawl-without-compensation/&#34; title=&#34;Content Independence Day: no AI crawl without compensation!&#34; target=&#34;_blank&#34; &gt;Content Independence Day: no AI crawl without compensation!&lt;/a&gt;« für cloudflare.com:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;That changes today, July 1, what we’re calling Content Independence Day. Cloudflare, along with a majority of the world’s leading publishers and AI companies, is changing the default to block AI crawlers unless they pay creators for their content. That content is the fuel that powers AI engines, and so it’s only fair that content creators are compensated directly for it.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Matthew Prince schreibt in »<a href="https://blog.cloudflare.com/content-independence-day-no-ai-crawl-without-compensation/" title="Content Independence Day: no AI crawl without compensation!" target="_blank" >Content Independence Day: no AI crawl without compensation!</a>« für cloudflare.com:</p>
+<blockquote>
+<p>That changes today, July 1, what we’re calling Content Independence Day. Cloudflare, along with a majority of the world’s leading publishers and AI companies, is changing the default to block AI crawlers unless they pay creators for their content. That content is the fuel that powers AI engines, and so it’s only fair that content creators are compensated directly for it.</p>
+</blockquote>
+<p>Das ist spannend, denn über Cloudflare läuft rund ein Fünftel des gesamten Internetverkehrs. Wenn das funktioniert, ziehen andere Anbieter wahrscheinlich nach. Für Hostinganbieter könnte das ein echter Vorteil sein. Ihre Server würden entlastet und vielleicht ließe sich das Ganze sogar querfinanzieren, vorausgesetzt, die Rechteinhaber machen mit. Möglich, dass sich daraus ein Katz-und-Maus-Spiel entwickelt. Auf jeden Fall bleibt es interessant.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Vulgäre Perspektive</title>
+      <link>https://maik.io/notes/2025-03-19-vulgaere-perspektive/</link>
+      <pubDate>Wed, 19 Mar 2025 06:33:32 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-03-19-vulgaere-perspektive/</guid>
+      <description>&lt;p&gt;Der Artikel »&lt;a href=&#34;https://www.wheresyoured.at/what-were-fighting-for/&#34; title=&#34;What We’re Fighting For&#34; target=&#34;_blank&#34; &gt;What We’re Fighting For&lt;/a&gt;« von Edward Zitron bietet eine herrlich vulgäre Perspektive auf die digitalen Produkte und Dienstleistungen unserer Zeit. Der Artikel enthält viele gute Gedanken und wertvolle Aspekte, die zum Nachdenken anregen.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Meta made $20.8 billion dollars of profit in its last reported quarterly earnings off the back of products that are bordering on non-functional, Microsoft made $24.11 billion in profit with an increasingly-deteriorating series of productivity products and cloud-based solutions that its customers hate, and Google made $26.5 billion in profit from multiple monopolies and making its core search product worse as a means of increasing the amount of times that people search for stuff.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Der Artikel »<a href="https://www.wheresyoured.at/what-were-fighting-for/" title="What We’re Fighting For" target="_blank" >What We’re Fighting For</a>« von Edward Zitron bietet eine herrlich vulgäre Perspektive auf die digitalen Produkte und Dienstleistungen unserer Zeit. Der Artikel enthält viele gute Gedanken und wertvolle Aspekte, die zum Nachdenken anregen.</p>
+<blockquote>
+<p>Meta made $20.8 billion dollars of profit in its last reported quarterly earnings off the back of products that are bordering on non-functional, Microsoft made $24.11 billion in profit with an increasingly-deteriorating series of productivity products and cloud-based solutions that its customers hate, and Google made $26.5 billion in profit from multiple monopolies and making its core search product worse as a means of increasing the amount of times that people search for stuff.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Textpod</title>
+      <link>https://maik.io/notes/2024-12-21-textpod/</link>
+      <pubDate>Sat, 21 Dec 2024 12:06:55 +0000</pubDate>
+      <guid>https://maik.io/notes/2024-12-21-textpod/</guid>
+      <description>&lt;p&gt;Vor kurzem bin ich auf die quelloffene Anwendung »&lt;a href=&#34;https://github.com/freetonik/textpod?tab=readme-ov-file&#34; title=&#34;freetonik/textpod: Extremely simple note-taking app inspired by One Big Text File&#34; target=&#34;_blank&#34; &gt;textpod&lt;/a&gt;« gestoßen. Diese äußerst einfache Notiz-App speichert alle Informationen in einer einzigen Textdatei. Dieses minimale Konzept gefällt mir sehr.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Vor kurzem bin ich auf die quelloffene Anwendung »<a href="https://github.com/freetonik/textpod?tab=readme-ov-file" title="freetonik/textpod: Extremely simple note-taking app inspired by One Big Text File" target="_blank" >textpod</a>« gestoßen. Diese äußerst einfache Notiz-App speichert alle Informationen in einer einzigen Textdatei. Dieses minimale Konzept gefällt mir sehr.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Docmost</title>
+      <link>https://maik.io/notes/2024-11-23-docmost/</link>
+      <pubDate>Sat, 23 Nov 2024 11:46:58 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-11-23-docmost/</guid>
+      <description>&lt;p&gt;»&lt;a href=&#34;https://docmost.com/&#34; title=&#34;Open-source collaborative wiki and documentation software&#34; target=&#34;_blank&#34; &gt;Docmost&lt;/a&gt;« ist ein modernes Tool, das sich ideal für das Erstellen von Notizen und die Zusammenarbeit im Team eignet. Es ist quelloffen und ist sehr aufgeräumt gestaltet.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>»<a href="https://docmost.com/" title="Open-source collaborative wiki and documentation software" target="_blank" >Docmost</a>« ist ein modernes Tool, das sich ideal für das Erstellen von Notizen und die Zusammenarbeit im Team eignet. Es ist quelloffen und ist sehr aufgeräumt gestaltet.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Zukunft der Technologie gefährden</title>
+      <link>https://maik.io/notes/2024-04-25-zukunft-der-technologie-gefaehrden/</link>
+      <pubDate>Thu, 25 Apr 2024 21:56:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-04-25-zukunft-der-technologie-gefaehrden/</guid>
+      <description>&lt;p&gt;Der Artikel »&lt;a href=&#34;https://www.wheresyoured.at/the-men-who-killed-google/&#34; title=&#34;The Man Who Killed Google Search&#34; target=&#34;_blank&#34; &gt;The Man Who Killed Google Search&lt;/a&gt;« von Edward Zitron beleuchtet, wie interne Entscheidungen bei Google dazu führten, dass die Qualität der Google-Suche drastisch abnahm. Manager wie Prabhakar Raghavan, angetrieben von kurzfristigen Gewinnzielen, verdrängten Visionäre wie Ben Gomes, was zu einer Zunahme von Spam und einer Verschlechterung der Suchergebnisse führte. Die Geschichte verdeutlicht, wie Managerkultur Innovation ersticken kann.&lt;/p&gt;
+&lt;p&gt;Ich kann nur empfehlen, den Artikel zu lesen, um die tiefgreifenden Probleme und Dynamiken zu verstehen, was zur Verschlechterung der Google-Suche führte. Es ist eine alarmierende Story darüber, wie Managerinteressen die Zukunft der Technologie gefährden können.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Der Artikel »<a href="https://www.wheresyoured.at/the-men-who-killed-google/" title="The Man Who Killed Google Search" target="_blank" >The Man Who Killed Google Search</a>« von Edward Zitron beleuchtet, wie interne Entscheidungen bei Google dazu führten, dass die Qualität der Google-Suche drastisch abnahm. Manager wie Prabhakar Raghavan, angetrieben von kurzfristigen Gewinnzielen, verdrängten Visionäre wie Ben Gomes, was zu einer Zunahme von Spam und einer Verschlechterung der Suchergebnisse führte. Die Geschichte verdeutlicht, wie Managerkultur Innovation ersticken kann.</p>
+<p>Ich kann nur empfehlen, den Artikel zu lesen, um die tiefgreifenden Probleme und Dynamiken zu verstehen, was zur Verschlechterung der Google-Suche führte. Es ist eine alarmierende Story darüber, wie Managerinteressen die Zukunft der Technologie gefährden können.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Ersten fünf Ergebnissen</title>
+      <link>https://maik.io/notes/2018-08-26-ersten-funf-ergebnissen/</link>
+      <pubDate>Sun, 26 Aug 2018 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-08-26-ersten-funf-ergebnissen/</guid>
+      <description>&lt;p&gt;Die Wirtschaftswoche nimmt die &lt;a href=&#34;http://www.webmarketinggroup.co.uk/infographic-the-power-of-search/&#34; target=&#34;_blank&#34; &gt;Statistik &lt;em&gt;The Power of Search&lt;/em&gt;&lt;/a&gt; von der Webmarketinggroup &lt;a href=&#34;http://blog.wiwo.de/look-at-it/2018/08/15/345-milliarden-suchanfragen-am-tag-86-prozent-schauen-nur-auf-1-google-ergebnisseite/&#34; target=&#34;_blank&#34; &gt;unter die Lupe&lt;/a&gt; und schreibt folgendes:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Auffällig: Fast neun von zehn Internet-Nutzern schauen niemals jenseits der ersten Seite der Google-Ergebnisse (86 Prozent). Mehr noch: Zwei Drittel aller Nutzer geben sich sogar ausschließlich mit den ersten fünf Ergebnissen zufrieden – und ignorieren den großen Rest (68 Prozent). – Michael Kroker am &lt;a href=&#34;http://blog.wiwo.de/look-at-it/2018/08/15/345-milliarden-suchanfragen-am-tag-86-prozent-schauen-nur-auf-1-google-ergebnisseite/&#34; target=&#34;_blank&#34; &gt;15. August 2018&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Mir war bewusst, dass niemand™ die zweite oder dritte Seite einer Google-Suche besucht, aber dass die Lage so prekär ist, hätte ich nicht erwartet.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Die Wirtschaftswoche nimmt die <a href="http://www.webmarketinggroup.co.uk/infographic-the-power-of-search/" target="_blank" >Statistik <em>The Power of Search</em></a> von der Webmarketinggroup <a href="http://blog.wiwo.de/look-at-it/2018/08/15/345-milliarden-suchanfragen-am-tag-86-prozent-schauen-nur-auf-1-google-ergebnisseite/" target="_blank" >unter die Lupe</a> und schreibt folgendes:</p>
+<blockquote>
+<p>Auffällig: Fast neun von zehn Internet-Nutzern schauen niemals jenseits der ersten Seite der Google-Ergebnisse (86 Prozent). Mehr noch: Zwei Drittel aller Nutzer geben sich sogar ausschließlich mit den ersten fünf Ergebnissen zufrieden – und ignorieren den großen Rest (68 Prozent). – Michael Kroker am <a href="http://blog.wiwo.de/look-at-it/2018/08/15/345-milliarden-suchanfragen-am-tag-86-prozent-schauen-nur-auf-1-google-ergebnisseite/" target="_blank" >15. August 2018</a></p>
+</blockquote>
+<p>Mir war bewusst, dass niemand™ die zweite oder dritte Seite einer Google-Suche besucht, aber dass die Lage so prekär ist, hätte ich nicht erwartet.</p>
+<p>Will man in den Suchergebnissen weit oben stehen, um überhaupt gefunden zu werden, muss man zu den fünf besten Treffern gehören.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Weltweiten Löschen</title>
+      <link>https://maik.io/notes/2017-11-07-weltweiten-loschen/</link>
+      <pubDate>Tue, 07 Nov 2017 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2017-11-07-weltweiten-loschen/</guid>
+      <description>&lt;p&gt;golem.de schreibt in »&lt;a href=&#34;https://www.golem.de/news/google-urteil-us-gericht-lehnt-weltweite-loeschung-von-suchergebnissen-ab-1711-131006.html&#34; target=&#34;_blank&#34; &gt;Google-Urteil: US-Gericht lehnt weltweite Löschung von Suchergebnissen ab&lt;/a&gt;«:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Der höchste Gerichtshof Kanadas hatte in seinem Urteil vom 28. Juni 2017 entschieden, dass kanadische Gerichte durchaus das Recht haben, Google zum weltweiten Löschen von Links zu zwingen. Eine einstweilige Verfügung habe nur durch die weltweite Umsetzung ihr Ziel erreichen können.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Die Frage ist, wer darf Google, Facebook oder Amazon &lt;strong&gt;weltweite&lt;/strong&gt; Vorschriften machen? Kanada alleine sicher nicht.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>golem.de schreibt in »<a href="https://www.golem.de/news/google-urteil-us-gericht-lehnt-weltweite-loeschung-von-suchergebnissen-ab-1711-131006.html" target="_blank" >Google-Urteil: US-Gericht lehnt weltweite Löschung von Suchergebnissen ab</a>«:</p>
+<blockquote>
+<p>Der höchste Gerichtshof Kanadas hatte in seinem Urteil vom 28. Juni 2017 entschieden, dass kanadische Gerichte durchaus das Recht haben, Google zum weltweiten Löschen von Links zu zwingen. Eine einstweilige Verfügung habe nur durch die weltweite Umsetzung ihr Ziel erreichen können.</p>
+</blockquote>
+<p>Die Frage ist, wer darf Google, Facebook oder Amazon <strong>weltweite</strong> Vorschriften machen? Kanada alleine sicher nicht.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>china on maik.io</title>
+    <link>https://maik.io/tags/china/</link>
+    <description>Recent content in china on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Mon, 07 Dec 2026 17:21:12 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/china/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Angriffe erschweren</title>
+      <link>https://maik.io/notes/2026-12-07-angriffe-erschweren/</link>
+      <pubDate>Mon, 07 Dec 2026 17:21:12 +0100</pubDate>
+      <guid>https://maik.io/notes/2026-12-07-angriffe-erschweren/</guid>
+      <description>&lt;p&gt;Mike Faust unter schreibt in »&lt;a href=&#34;https://www.golem.de/news/cyberangriffe-auf-us-behoerden-verwendetes-ki-tool-fuehrt-nach-china-2612-216070.html&#34; title=&#34;Cyberangriffe auf US-Behörden: Verwendetes KI-Tool führt nach China - Golem&#34; target=&#34;_blank&#34; &gt;Cyberangriffe auf US-Behörden: Verwendetes KI-Tool führt nach China&lt;/a&gt;« für golem.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Artex wurde dem Bericht zufolge im Sommer 2026 von einem chinesischen Entwickler veröffentlicht und ursprünglich zur Abwehr von Cyberangriffen konzipiert. Inzwischen nutzen Angreifer das quelloffene Framework jedoch für eigene Operationen. Es kann bekannte, noch nicht geschlossene Sicherheitslücken bei zahlreichen potenziellen Zielen gleichzeitig oder in kurzer Folge angreifen.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Mike Faust unter schreibt in »<a href="https://www.golem.de/news/cyberangriffe-auf-us-behoerden-verwendetes-ki-tool-fuehrt-nach-china-2612-216070.html" title="Cyberangriffe auf US-Behörden: Verwendetes KI-Tool führt nach China - Golem" target="_blank" >Cyberangriffe auf US-Behörden: Verwendetes KI-Tool führt nach China</a>« für golem.de:</p>
+<blockquote>
+<p>Artex wurde dem Bericht zufolge im Sommer 2026 von einem chinesischen Entwickler veröffentlicht und ursprünglich zur Abwehr von Cyberangriffen konzipiert. Inzwischen nutzen Angreifer das quelloffene Framework jedoch für eigene Operationen. Es kann bekannte, noch nicht geschlossene Sicherheitslücken bei zahlreichen potenziellen Zielen gleichzeitig oder in kurzer Folge angreifen.</p>
+</blockquote>
+<p>Angesichts der wiederholten Angriffe auf Regierungseinrichtungen stellt sich die Frage, warum deren Dienste überhaupt weltweit erreichbar sein müssen und der Zugriff nicht auf IP-Adressen aus Deutschland beschränkt wird.</p>
+<p>Eine solche Beschränkung bietet keine vollständige Sicherheit. Angreifer könnten etwa einen Proxyserver in Deutschland beziehungsweise dem jeweiligen Lamd nutzen und so die Beschränkung umgehen. Dennoch würde es solche Angriffe erschweren und möglicherweise früher erkennbar machen.</p>
+<p>Welchen Mehrwert es hat, dass staatliche Dienste auch außerhalb des jeweiligen Landes erreichbar sind, bleibt mir unklar.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Politische Ideologien in den Daten</title>
+      <link>https://maik.io/notes/2026-08-26-politische-ideologien-in-den-daten/</link>
+      <pubDate>Wed, 26 Aug 2026 17:56:09 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-08-26-politische-ideologien-in-den-daten/</guid>
+      <description>&lt;p&gt;Lisa Oder, Alexandra Ketterer &amp;amp; Bastian Hosan schreiben in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/eignen-sich-chinesische-modelle-als-alternative?utm_source=product&amp;amp;utm_medium=email&amp;amp;utm_campaign=di-briefing-vollprodukt&amp;amp;utm_term=2026-08-26&amp;amp;utm_content=article-briefing&#34; title=&#34;KI-Nutzung: Eignen sich chinesische Modelle als Alternative? - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;KI-Nutzung: Eignen sich chinesische Modelle als Alternative?&lt;/a&gt;« für tagesspiegel.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Küsters hebt hervor, dass solche Risiken nicht nur theoretisch sind. Das zeige eine Untersuchung der Sicherheitsfirma Crowdstrike vom Ende vergangenen Jahres, auf die Küsters verweist. Demnach produzierte das Deepseek-Modell R1 unsichereren Code, sobald es annahm, für Nutzer in Tibet oder die uigurische Gemeinschaft zu arbeiten. Am Reasoning des Modells sei teils erkennbar gewesen, dass es die sichere Lösung kannte, sie aber nicht auslieferte. Für den Wissenschaftler stellt sich daher die Frage: „Wollen wir uns von Modellen abhängig machen, die so starke politische Ideologien in den Daten, in der Architektur und im Output haben, nur weil es günstiger und effizienter ist?“&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Lisa Oder, Alexandra Ketterer &amp; Bastian Hosan schreiben in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/eignen-sich-chinesische-modelle-als-alternative?utm_source=product&amp;utm_medium=email&amp;utm_campaign=di-briefing-vollprodukt&amp;utm_term=2026-08-26&amp;utm_content=article-briefing" title="KI-Nutzung: Eignen sich chinesische Modelle als Alternative? - Tagesspiegel Background" target="_blank" >KI-Nutzung: Eignen sich chinesische Modelle als Alternative?</a>« für tagesspiegel.de:</p>
+<blockquote>
+<p>Küsters hebt hervor, dass solche Risiken nicht nur theoretisch sind. Das zeige eine Untersuchung der Sicherheitsfirma Crowdstrike vom Ende vergangenen Jahres, auf die Küsters verweist. Demnach produzierte das Deepseek-Modell R1 unsichereren Code, sobald es annahm, für Nutzer in Tibet oder die uigurische Gemeinschaft zu arbeiten. Am Reasoning des Modells sei teils erkennbar gewesen, dass es die sichere Lösung kannte, sie aber nicht auslieferte. Für den Wissenschaftler stellt sich daher die Frage: „Wollen wir uns von Modellen abhängig machen, die so starke politische Ideologien in den Daten, in der Architektur und im Output haben, nur weil es günstiger und effizienter ist?“</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Hafenruhe</title>
+      <link>https://maik.io/notes/2026-04-03-hafenruhe/</link>
+      <pubDate>Fri, 03 Apr 2026 11:11:11 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-04-03-hafenruhe/</guid>
+      <description>&lt;p&gt;&lt;img loading=&#34;lazy&#34; decoding=&#34;async&#34; src=&#34;https://images.unsplash.com/photo-1771224858474-67519afcc54b?ixid=M3w2NjYyNTZ8MHwxfGFsbHwxfHx8fHx8Mnx8MTc3MTIyNTIwMHw&amp;amp;ixlib=rb-4.1.0&#34; alt=&#34;Hafenruhe&#34;&gt;
+&lt;/p&gt;
+&lt;p&gt;Das Foto zeigt einen ruhigen Sonnenuntergang über einem Hafen. Die Kulisse wird geprägt von schwarzen Silhouetten von Kränen und Windturbinen vor einem leuchtenden Himmel, der von Orange zu Blau übergeht. Das Wasser spiegelt die Farben des Himmels wider. Über dem Hafen fliegen einige Vögel, die die friedliche Stimmung der Szene unterstreichen.&lt;/p&gt;
+&lt;p&gt;Dies und weitere Fotos kannst du kostenfrei und in voller Auflösung auf &lt;a href=&#34;https://unsplash.com/de/@maik_wi&#34; target=&#34;_blank&#34; &gt;unsplash.com&lt;/a&gt; runterladen. &lt;a href=&#34;https://unsplash.com/photos/gQ0mgUaB2Hc&#34; target=&#34;_blank&#34; &gt;Hier geht es  zum Foto&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1771224858474-67519afcc54b?ixid=M3w2NjYyNTZ8MHwxfGFsbHwxfHx8fHx8Mnx8MTc3MTIyNTIwMHw&amp;ixlib=rb-4.1.0" alt="Hafenruhe">
+</p>
+<p>Das Foto zeigt einen ruhigen Sonnenuntergang über einem Hafen. Die Kulisse wird geprägt von schwarzen Silhouetten von Kränen und Windturbinen vor einem leuchtenden Himmel, der von Orange zu Blau übergeht. Das Wasser spiegelt die Farben des Himmels wider. Über dem Hafen fliegen einige Vögel, die die friedliche Stimmung der Szene unterstreichen.</p>
+<p>Dies und weitere Fotos kannst du kostenfrei und in voller Auflösung auf <a href="https://unsplash.com/de/@maik_wi" target="_blank" >unsplash.com</a> runterladen. <a href="https://unsplash.com/photos/gQ0mgUaB2Hc" target="_blank" >Hier geht es  zum Foto</a></p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>whole—has recognized</title>
+      <link>https://maik.io/notes/2025-09-18-wholehas-recognized/</link>
+      <pubDate>Thu, 18 Sep 2025 12:54:34 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-09-18-wholehas-recognized/</guid>
+      <description>&lt;p&gt;Dr. Sharinee Jagtiani schreibt in »&lt;a href=&#34;https://www.gmfus.org/news/risky-configuration-chinas-footprint-germanys-technology-stack&#34; title=&#34;Risky Configuration: China’s Footprint in Germany’s Technology Stack | German Marshall Fund of the United States&#34; target=&#34;_blank&#34; &gt;Risky Configuration: China’s Footprint in Germany’s Technology Stack&lt;/a&gt;« für gmfus.org:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Germany—just like the EU as a whole—has recognized the strategic importance of reducing unilateral dependencies in digital technologies. In the face of geopolitical threats and economic uncertainty, the new German government has vowed to strengthen the country’s technological growth and resilience.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Dr. Sharinee Jagtiani schreibt in »<a href="https://www.gmfus.org/news/risky-configuration-chinas-footprint-germanys-technology-stack" title="Risky Configuration: China’s Footprint in Germany’s Technology Stack | German Marshall Fund of the United States" target="_blank" >Risky Configuration: China’s Footprint in Germany’s Technology Stack</a>« für gmfus.org:</p>
+<blockquote>
+<p>Germany—just like the EU as a whole—has recognized the strategic importance of reducing unilateral dependencies in digital technologies. In the face of geopolitical threats and economic uncertainty, the new German government has vowed to strengthen the country’s technological growth and resilience.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Missbrauch von Markt- oder Politmacht</title>
+      <link>https://maik.io/notes/2025-08-04-missbrauch-von-markt--oder-politmacht/</link>
+      <pubDate>Mon, 04 Aug 2025 07:59:27 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-08-04-missbrauch-von-markt--oder-politmacht/</guid>
+      <description>&lt;p&gt;Sascha Lobo schreibt in »&lt;a href=&#34;https://www.spiegel.de/netzwelt/netzpolitik/digitalisierung-in-europa-wege-zur-abgrenzung-vom-toxischen-tech-nationalismus-a-be4e44a9-9779-4403-9747-c07956c4fa81&#34; title=&#34;Meinung: Sascha Lobo erklärt, wie sich Europa vom toxischen Tech-Nationalismus abgrenzen kann&#34; target=&#34;_blank&#34; &gt;Meinung: Sascha Lobo erklärt, wie sich Europa vom toxischen Tech-Nationalismus abgrenzen kann&lt;/a&gt;« für spiegel.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Wer nicht digital erpressbar sein will, muss zumindest einen eigenen, produktiven Umgang mit dem Technologiekomplex finden. An dieser Stelle ist es essenziell, digitale Souveränität von toxischem Tech-Nationalismus abzugrenzen. Es geht nicht darum gehen, etwa keine US-amerikanischen Digitalprodukte mehr zu verwenden. Es geht aber sehr wohl darum, dass nicht jeder Missbrauch von Markt- oder Politmacht hingenommen werden muss.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Sascha Lobo schreibt in »<a href="https://www.spiegel.de/netzwelt/netzpolitik/digitalisierung-in-europa-wege-zur-abgrenzung-vom-toxischen-tech-nationalismus-a-be4e44a9-9779-4403-9747-c07956c4fa81" title="Meinung: Sascha Lobo erklärt, wie sich Europa vom toxischen Tech-Nationalismus abgrenzen kann" target="_blank" >Meinung: Sascha Lobo erklärt, wie sich Europa vom toxischen Tech-Nationalismus abgrenzen kann</a>« für spiegel.de:</p>
+<blockquote>
+<p>Wer nicht digital erpressbar sein will, muss zumindest einen eigenen, produktiven Umgang mit dem Technologiekomplex finden. An dieser Stelle ist es essenziell, digitale Souveränität von toxischem Tech-Nationalismus abzugrenzen. Es geht nicht darum gehen, etwa keine US-amerikanischen Digitalprodukte mehr zu verwenden. Es geht aber sehr wohl darum, dass nicht jeder Missbrauch von Markt- oder Politmacht hingenommen werden muss.</p>
+</blockquote>
+<p>Exakter hätte ich es nicht beschreiben können. ☝🏻</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Wahrscheinlich auch weiter</title>
+      <link>https://maik.io/notes/2025-06-24-wahrscheinlich-auch-weiter/</link>
+      <pubDate>Tue, 24 Jun 2025 06:58:00 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-06-24-wahrscheinlich-auch-weiter/</guid>
+      <description>&lt;p&gt;Daniel AJ Sokolov schreibt in »&lt;a href=&#34;https://www.heise.de/news/Deepseek-soll-heimlich-Chinas-Volksarmee-helfen-10456869.html?seite=all&#34; title=&#34;Deepseek soll Nutzerdaten an chinesische Geheimdienste weiterreichen - heise.de&#34; target=&#34;_blank&#34; &gt;Deepseek soll Nutzerdaten an chinesische Geheimdienste weiterreichen&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Einerseits versucht Deepseek laut dem Bericht, über Briefkastenfirmen im Ausland US-Sanktionen gegen die Volksrepublik zu umgehen. Andererseits reiche Deepseek Daten über seine Nutzer sowie Statistiken freizügig an chinesische Geheimdienste weiter. &amp;ldquo;Nach unserem Wissensstand hat Deepseek willentlich Chinas Militär- und Geheimdienstunterfangen unterstützt und wird das wahrscheinlich auch weiter tun&amp;rdquo;, zitiert die Nachrichtenagentur den Beamten aus dem US-Außenministerium, ohne seinen Namen zu nennen.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Daniel AJ Sokolov schreibt in »<a href="https://www.heise.de/news/Deepseek-soll-heimlich-Chinas-Volksarmee-helfen-10456869.html?seite=all" title="Deepseek soll Nutzerdaten an chinesische Geheimdienste weiterreichen - heise.de" target="_blank" >Deepseek soll Nutzerdaten an chinesische Geheimdienste weiterreichen</a>« für heise.de:</p>
+<blockquote>
+<p>Einerseits versucht Deepseek laut dem Bericht, über Briefkastenfirmen im Ausland US-Sanktionen gegen die Volksrepublik zu umgehen. Andererseits reiche Deepseek Daten über seine Nutzer sowie Statistiken freizügig an chinesische Geheimdienste weiter. &ldquo;Nach unserem Wissensstand hat Deepseek willentlich Chinas Militär- und Geheimdienstunterfangen unterstützt und wird das wahrscheinlich auch weiter tun&rdquo;, zitiert die Nachrichtenagentur den Beamten aus dem US-Außenministerium, ohne seinen Namen zu nennen.</p>
+</blockquote>
+<p>Überrasschung! Daten, die wir in ein kostenloses LLM eingeben, werden ausgelesen und weitergegeben. Aus meiner Sicht ist das erst der Anfang. Auch bei kostenpflichtigen LLMs wird es künftig so sein, dass Nutzerdaten verarbeitet werden. Es ist nur eine Frage der Zeit, bis gesponserte Inhalte und Werbung eingeblendet werden. Meistens werden dabei nicht die eigentlichen Kundendaten, sondern nur Metadaten weitergegeben. Die Art der Monetarisierung bleibt also überall ähnlich. Egal ob bei Apps, Spielen, Videostreaming oder LLMs.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Der technische Abstand</title>
+      <link>https://maik.io/notes/2025-01-16-der-technische-abstand/</link>
+      <pubDate>Thu, 16 Jan 2025 06:57:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-01-16-der-technische-abstand/</guid>
+      <description>&lt;p&gt;Während die Europäische Kommission nur wenig Dringlichkeit für eine stärkere digitale Souveränität sieht, spüren Unternehmen aufgrund ihrer Abhängigkeiten einen deutlich stärkeren Druck.&lt;/p&gt;
+&lt;p&gt;Falk Steiner schreibt in »&lt;a href=&#34;https://www.heise.de/news/Abhaengigkeit-von-USA-und-China-Deutsche-Wirtschaft-will-digitale-Souveraenitaet-10244453.html?seite=all&#34; title=&#34;Abhängigkeit von USA und China: Deutsche Wirtschaft will digitale Souveränität&#34; target=&#34;_blank&#34; &gt;Abhängigkeit von USA und China: Deutsche Wirtschaft will digitale Souveränität&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Fast alle vom Bitkom befragten Unternehmen (95 Prozent) halten den Ausgang der US-Präsidentschaftswahl für einen Anlass, neu auf Beziehungen zu schauen. Die Hälfte meint, dass sie ihre Lieferketten angesichts der Regierung Trump II wohl ändern müsse. Forscher der Stiftung Wissenschaft und Politik sind zu dem Schluss gekommen, dass es für Europa vorerst darum gehen müsse, &amp;ldquo;möglichst gute Deals&amp;rdquo; mit Trump zu erreichen. Mittelfristig müsse der technische Abstand zu den USA wieder verringert werden, was eine schwierige Aufgabe sei.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Während die Europäische Kommission nur wenig Dringlichkeit für eine stärkere digitale Souveränität sieht, spüren Unternehmen aufgrund ihrer Abhängigkeiten einen deutlich stärkeren Druck.</p>
+<p>Falk Steiner schreibt in »<a href="https://www.heise.de/news/Abhaengigkeit-von-USA-und-China-Deutsche-Wirtschaft-will-digitale-Souveraenitaet-10244453.html?seite=all" title="Abhängigkeit von USA und China: Deutsche Wirtschaft will digitale Souveränität" target="_blank" >Abhängigkeit von USA und China: Deutsche Wirtschaft will digitale Souveränität</a>« für heise.de:</p>
+<blockquote>
+<p>Fast alle vom Bitkom befragten Unternehmen (95 Prozent) halten den Ausgang der US-Präsidentschaftswahl für einen Anlass, neu auf Beziehungen zu schauen. Die Hälfte meint, dass sie ihre Lieferketten angesichts der Regierung Trump II wohl ändern müsse. Forscher der Stiftung Wissenschaft und Politik sind zu dem Schluss gekommen, dass es für Europa vorerst darum gehen müsse, &ldquo;möglichst gute Deals&rdquo; mit Trump zu erreichen. Mittelfristig müsse der technische Abstand zu den USA wieder verringert werden, was eine schwierige Aufgabe sei.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Mit zunehmender Rücksichtslosigkeit</title>
+      <link>https://maik.io/notes/2024-11-08-mit-zunehmender-ruecksichtslosigkeit/</link>
+      <pubDate>Fri, 08 Nov 2024 06:23:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-11-08-mit-zunehmender-ruecksichtslosigkeit/</guid>
+      <description>&lt;p&gt;Michael Kimmage argumentiert in »&lt;a href=&#34;https://www.zeit.de/politik/deutschland/2024-10/us-wahl-folgen-deutsche-perspektive-kamala-harris-donald-trump/komplettansicht&#34; title=&#34;US-Wahl: Deutschlands amerikanisches Dilemma&#34; target=&#34;_blank&#34; &gt;US-Wahl: Deutschlands amerikanisches Dilemma&lt;/a&gt;« für zeit.de warum sich deutschland unabhäniger machen muss.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Drei Jahre später ist das Verhältnis nach wie vor gut, doch Deutschland ist ständig mit Unsicherheiten behaftet. Die Ukraine ist offensichtlich nicht in der Lage, den größten und folgenschwersten Krieg in Europa seit 1945 zu gewinnen. Russische Geheimdienste richten in Deutschland mit zunehmender Rücksichtslosigkeit Schaden an. Der Krieg in der Ukraine zwingt Deutschland zu einer improvisierten Energiepolitik, die der in die Rezession gerutschten deutschen Wirtschaft heftig zu schaffen macht. Aus Eigeninteresse und um in der Gunst der USA zu bleiben, tastet sich Deutschland an China als geopolitische Herausforderung heran – und nicht nur als Markt.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Michael Kimmage argumentiert in »<a href="https://www.zeit.de/politik/deutschland/2024-10/us-wahl-folgen-deutsche-perspektive-kamala-harris-donald-trump/komplettansicht" title="US-Wahl: Deutschlands amerikanisches Dilemma" target="_blank" >US-Wahl: Deutschlands amerikanisches Dilemma</a>« für zeit.de warum sich deutschland unabhäniger machen muss.</p>
+<blockquote>
+<p>Drei Jahre später ist das Verhältnis nach wie vor gut, doch Deutschland ist ständig mit Unsicherheiten behaftet. Die Ukraine ist offensichtlich nicht in der Lage, den größten und folgenschwersten Krieg in Europa seit 1945 zu gewinnen. Russische Geheimdienste richten in Deutschland mit zunehmender Rücksichtslosigkeit Schaden an. Der Krieg in der Ukraine zwingt Deutschland zu einer improvisierten Energiepolitik, die der in die Rezession gerutschten deutschen Wirtschaft heftig zu schaffen macht. Aus Eigeninteresse und um in der Gunst der USA zu bleiben, tastet sich Deutschland an China als geopolitische Herausforderung heran – und nicht nur als Markt.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Zunehmend aktiver</title>
+      <link>https://maik.io/notes/2024-08-27-zunehmend-aktiver/</link>
+      <pubDate>Tue, 27 Aug 2024 19:01:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-08-27-zunehmend-aktiver/</guid>
+      <description>&lt;p&gt;Stefan Krempl schreibt in &lt;a href=&#34;https://www.heise.de/news/Lobbycontrol-Chinas-Big-Tech-verstaerkt-seine-Truppen-in-Bruessel-und-Berlin-9840109.html?seite=all&#34; title=&#34;Chinesische Konzerne: Lobbycontrol beklagt undurchsichtiges Lobbynetzwerk | Stefan Krempl (494)&#34; target=&#34;_blank&#34; &gt;Chinesische Konzerne: Lobbycontrol beklagt &amp;ldquo;undurchsichtiges Lobbynetzwerk&amp;rdquo;&lt;/a&gt; für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Im Vergleich zur besonders &amp;ldquo;aggressiven&amp;rdquo; Politikbeeinflussung von Big Tech aus den USA sei das alles noch überschaubar, so das Fazit von Lobbycontrol: Allein Google, Amazon und Meta ließen dafür in Brüssel derzeit zusammen 19,5 Millionen Euro jährlich springen. Dennoch agierten Huawei &amp;amp; Co. &amp;ldquo;zunehmend aktiver und äußerst einflussreich&amp;rdquo;.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Stefan Krempl schreibt in <a href="https://www.heise.de/news/Lobbycontrol-Chinas-Big-Tech-verstaerkt-seine-Truppen-in-Bruessel-und-Berlin-9840109.html?seite=all" title="Chinesische Konzerne: Lobbycontrol beklagt undurchsichtiges Lobbynetzwerk | Stefan Krempl (494)" target="_blank" >Chinesische Konzerne: Lobbycontrol beklagt &ldquo;undurchsichtiges Lobbynetzwerk&rdquo;</a> für heise.de:</p>
+<blockquote>
+<p>Im Vergleich zur besonders &ldquo;aggressiven&rdquo; Politikbeeinflussung von Big Tech aus den USA sei das alles noch überschaubar, so das Fazit von Lobbycontrol: Allein Google, Amazon und Meta ließen dafür in Brüssel derzeit zusammen 19,5 Millionen Euro jährlich springen. Dennoch agierten Huawei &amp; Co. &ldquo;zunehmend aktiver und äußerst einflussreich&rdquo;.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Porto verlangen</title>
+      <link>https://maik.io/notes/2017-10-08-porto-verlangen/</link>
+      <pubDate>Sun, 08 Oct 2017 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2017-10-08-porto-verlangen/</guid>
+      <description>&lt;p&gt;mein-deal.com schreibt in »&lt;a href=&#34;https://www.mein-deal.com/post-aus-china-wird-teurer/&#34; target=&#34;_blank&#34; &gt;Post aus China wird voraussichtlich ab 2018 teurer&lt;/a&gt;«:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Auch soll es dann möglich sein, dass die Deutsche Post vom Empfänger das Porto verlangen kann. Zahlt dieser nicht innerhalb von 6 Wochen, darf das Paket/Päckchen sogar vernichtet werden! Das betrifft aber nur die Pakete, die als „Brief“ versendet werden.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>mein-deal.com schreibt in »<a href="https://www.mein-deal.com/post-aus-china-wird-teurer/" target="_blank" >Post aus China wird voraussichtlich ab 2018 teurer</a>«:</p>
+<blockquote>
+<p>Auch soll es dann möglich sein, dass die Deutsche Post vom Empfänger das Porto verlangen kann. Zahlt dieser nicht innerhalb von 6 Wochen, darf das Paket/Päckchen sogar vernichtet werden! Das betrifft aber nur die Pakete, die als „Brief“ versendet werden.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

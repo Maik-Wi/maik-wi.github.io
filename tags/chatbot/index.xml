@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>chatbot on maik.io</title>
+    <link>https://maik.io/tags/chatbot/</link>
+    <description>Recent content in chatbot on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Thu, 19 Nov 2026 19:50:00 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/chatbot/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Wettbewerbsfähigkeit</title>
+      <link>https://maik.io/notes/2026-11-19-wettbewerbsfaehigkeit/</link>
+      <pubDate>Thu, 19 Nov 2026 19:50:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2026-11-19-wettbewerbsfaehigkeit/</guid>
+      <description>&lt;p&gt;Die Tagesschau schreibt in »&lt;a href=&#34;https://www.tagesschau.de/wirtschaft/finanzen/mistral-telekom-ki-anthropic-marktbericht-100.html&#34; title=&#34;Marktbericht: Deutsche Telekom steigt bei KI-Start-up Mistral ein&#34; target=&#34;_blank&#34; &gt;Marktbericht: Deutsche Telekom steigt bei KI-Start-up Mistral ein&lt;/a&gt;«:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Mistrals Finanzvorstand Johan Bergqvist hob hervor, dass Deutschland das &amp;ldquo;industrielle Rückgrat Europas&amp;rdquo; sei - und KI &amp;ldquo;mittlerweile von zentraler Bedeutung für die industrielle Wettbewerbsfähigkeit&amp;rdquo;.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Die Tagesschau schreibt in »<a href="https://www.tagesschau.de/wirtschaft/finanzen/mistral-telekom-ki-anthropic-marktbericht-100.html" title="Marktbericht: Deutsche Telekom steigt bei KI-Start-up Mistral ein" target="_blank" >Marktbericht: Deutsche Telekom steigt bei KI-Start-up Mistral ein</a>«:</p>
+<blockquote>
+<p>Mistrals Finanzvorstand Johan Bergqvist hob hervor, dass Deutschland das &ldquo;industrielle Rückgrat Europas&rdquo; sei - und KI &ldquo;mittlerweile von zentraler Bedeutung für die industrielle Wettbewerbsfähigkeit&rdquo;.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Ist keine Open Source</title>
+      <link>https://maik.io/notes/2025-07-25-ist-keine-open-source/</link>
+      <pubDate>Fri, 25 Jul 2025 19:38:30 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-07-25-ist-keine-open-source/</guid>
+      <description>&lt;p&gt;Nicola Hauptmann schreibt in »&lt;a href=&#34;https://www.egovernment.de/ki-assistenz-f13-steht-als-open-source-bereit-a-1e8fb78dbf61f2edba98b39e94d5b823/&#34; title=&#34;KI-Assistenz F13 steht als Open Source bereit&#34; target=&#34;_blank&#34; &gt;KI-Assistenz F13 steht als Open Source bereit&lt;/a&gt;« für egovernment.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;F13, die KI-Assistenz aus Baden-Württemberg, steht jetzt als Open-Source-Software für Bund, Ländern und Kommunen zur Verfügung. Das Land lädt alle Interessierten zur Zusammenarbeit und Weiterentwicklung in der neuen Open-Source-Community ein.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Der verlinkte Artikel vermittelt den Eindruck, es handle sich um ein offenes System. Doch laut der &lt;a href=&#34;https://f13-os.de/faq/#hintergrund-zu-ki-sprachmodellen-und-die-datengrundlage-von-f13&#34; target=&#34;_blank&#34; &gt;Dokumentation von F13&lt;/a&gt; steckt hinter dem Frontend ein Sprachmodell von OpenAI und das ist nicht offen zugänglich. Ob das wirklich Open Source ist, bleibt fraglich. In der Open-Source-Community gilt: Software, die auf nicht einsehbare Binärdateien angewiesen ist, ist keine Open Source.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Nicola Hauptmann schreibt in »<a href="https://www.egovernment.de/ki-assistenz-f13-steht-als-open-source-bereit-a-1e8fb78dbf61f2edba98b39e94d5b823/" title="KI-Assistenz F13 steht als Open Source bereit" target="_blank" >KI-Assistenz F13 steht als Open Source bereit</a>« für egovernment.de:</p>
+<blockquote>
+<p>F13, die KI-Assistenz aus Baden-Württemberg, steht jetzt als Open-Source-Software für Bund, Ländern und Kommunen zur Verfügung. Das Land lädt alle Interessierten zur Zusammenarbeit und Weiterentwicklung in der neuen Open-Source-Community ein.</p>
+</blockquote>
+<p>Der verlinkte Artikel vermittelt den Eindruck, es handle sich um ein offenes System. Doch laut der <a href="https://f13-os.de/faq/#hintergrund-zu-ki-sprachmodellen-und-die-datengrundlage-von-f13" target="_blank" >Dokumentation von F13</a> steckt hinter dem Frontend ein Sprachmodell von OpenAI und das ist nicht offen zugänglich. Ob das wirklich Open Source ist, bleibt fraglich. In der Open-Source-Community gilt: Software, die auf nicht einsehbare Binärdateien angewiesen ist, ist keine Open Source.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Botshit</title>
+      <link>https://maik.io/notes/2024-07-17-botshit/</link>
+      <pubDate>Wed, 17 Jul 2024 21:52:32 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-07-17-botshit/</guid>
+      <description>&lt;p&gt;Der Artikel »&lt;a href=&#34;https://hbr.org/2024/07/the-risks-of-botshit&#34; title=&#34;The Risks of Botshit&#34; target=&#34;_blank&#34; &gt;The Risks of Botshit&lt;/a&gt;« von Ian P. McCarthy, Timothy R. Hannigan und André Spicer beleuchtet die Risiken und möglichen Einsatzgebiete von Chatbots in Unternehmen. Zusammengefasst lässt sich daraus folgende Empfehlung ableiten:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;In these contexts, this risk can be managed through training and limiting the range of responses and vocabulary of the chatbot’s LLM model. To ensure reliability and avoid botshit risks, the scope of chatbot use should be more confined and the guardrails (i.e., rules, guidelines, or limitations for chatbot use) more restrictive.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Der Artikel »<a href="https://hbr.org/2024/07/the-risks-of-botshit" title="The Risks of Botshit" target="_blank" >The Risks of Botshit</a>« von Ian P. McCarthy, Timothy R. Hannigan und André Spicer beleuchtet die Risiken und möglichen Einsatzgebiete von Chatbots in Unternehmen. Zusammengefasst lässt sich daraus folgende Empfehlung ableiten:</p>
+<blockquote>
+<p>In these contexts, this risk can be managed through training and limiting the range of responses and vocabulary of the chatbot’s LLM model. To ensure reliability and avoid botshit risks, the scope of chatbot use should be more confined and the guardrails (i.e., rules, guidelines, or limitations for chatbot use) more restrictive.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Who would pay</title>
+      <link>https://maik.io/notes/2023-05-08-who-would-pay/</link>
+      <pubDate>Mon, 08 May 2023 22:56:51 +0200</pubDate>
+      <guid>https://maik.io/notes/2023-05-08-who-would-pay/</guid>
+      <description>&lt;p&gt;Dylan Patelschreibt für &lt;a href=&#34;https://www.semianalysis.com/p/google-we-have-no-moat-and-neither&#34; target=&#34;_blank&#34; &gt;Google &amp;ldquo;We Have No Moat, And Neither Does OpenAI&amp;rdquo;&lt;/a&gt;&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;This recent progress has direct, immediate implications for our business strategy. Who would pay for a Google product with usage restrictions if there is a free, high quality alternative without them?&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;And we should not expect to be able to catch up. The modern internet runs on open source for a reason. Open source has some significant advantages that we cannot replicate.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Dylan Patelschreibt für <a href="https://www.semianalysis.com/p/google-we-have-no-moat-and-neither" target="_blank" >Google &ldquo;We Have No Moat, And Neither Does OpenAI&rdquo;</a></p>
+<blockquote>
+<p>This recent progress has direct, immediate implications for our business strategy. Who would pay for a Google product with usage restrictions if there is a free, high quality alternative without them?</p>
+</blockquote>
+<blockquote>
+<p>And we should not expect to be able to catch up. The modern internet runs on open source for a reason. Open source has some significant advantages that we cannot replicate.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

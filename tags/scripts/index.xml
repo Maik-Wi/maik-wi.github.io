@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>scripts on maik.io</title>
+    <link>https://maik.io/tags/scripts/</link>
+    <description>Recent content in scripts on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Sun, 15 Jul 2012 22:52:54 +0000</lastBuildDate>
+    <atom:link href="https://maik.io/tags/scripts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>iPhone Live veröffentlicht automatisiert Screenshots</title>
+      <link>https://maik.io/notes/2012-07-15-iphone-live-veroffentlicht-automatisiert-screenshots/</link>
+      <pubDate>Sun, 15 Jul 2012 22:52:54 +0000</pubDate>
+      <guid>https://maik.io/notes/2012-07-15-iphone-live-veroffentlicht-automatisiert-screenshots/</guid>
+      <description>&lt;p&gt;»&lt;a href=&#34;http://iphone-live.net/&#34; target=&#34;_blank&#34; &gt;iPhone live&lt;/a&gt;« auf iphone-live.net&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Each time its home button is pressed an iPhone automatically takes a screenshot of the current app to display a zooming effect.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Einerseits verdammt cooles Projekt, Johannes hat auf seinem gejailbreakten iPhone ein paar Scripts installiert, die immer ein Screenshot machen, wenn er den Homebutton drückt. Der Screenshot wird automatisch in sein Blog geladen.&lt;/p&gt;
+&lt;p&gt;Auch wenn ich das Projekt ziemlich cool finde, könnte ich das nicht. Ich hätte nicht nur angst um meine eigene Privacy, sondern auch der meiner Freunde.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>»<a href="http://iphone-live.net/" target="_blank" >iPhone live</a>« auf iphone-live.net</p>
+<blockquote>
+<p>Each time its home button is pressed an iPhone automatically takes a screenshot of the current app to display a zooming effect.</p>
+</blockquote>
+<p>Einerseits verdammt cooles Projekt, Johannes hat auf seinem gejailbreakten iPhone ein paar Scripts installiert, die immer ein Screenshot machen, wenn er den Homebutton drückt. Der Screenshot wird automatisch in sein Blog geladen.</p>
+<p>Auch wenn ich das Projekt ziemlich cool finde, könnte ich das nicht. Ich hätte nicht nur angst um meine eigene Privacy, sondern auch der meiner Freunde.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

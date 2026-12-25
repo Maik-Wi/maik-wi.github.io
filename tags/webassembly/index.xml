@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>webassembly on maik.io</title>
+    <link>https://maik.io/tags/webassembly/</link>
+    <description>Recent content in webassembly on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Sun, 06 Dec 2026 08:00:51 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/webassembly/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>unkernel</title>
+      <link>https://maik.io/notes/2026-12-06-unkernel/</link>
+      <pubDate>Sun, 06 Dec 2026 08:00:51 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-12-06-unkernel/</guid>
+      <description>&lt;p&gt;Neulich bin ich auf »&lt;a href=&#34;https://github.com/pithings/unkernel&#34; title=&#34;pithings/unkernel: A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second.&#34; target=&#34;_blank&#34; &gt;pithings/unkernel&lt;/a&gt;« gestoßen. Dabei handelt es sich um ein Linux Kernel der im Browser läuft. Ich habe kein Anwendungsfall dafür, finde es aber spannend.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Neulich bin ich auf »<a href="https://github.com/pithings/unkernel" title="pithings/unkernel: A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second." target="_blank" >pithings/unkernel</a>« gestoßen. Dabei handelt es sich um ein Linux Kernel der im Browser läuft. Ich habe kein Anwendungsfall dafür, finde es aber spannend.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Ein Experiment</title>
+      <link>https://maik.io/notes/2026-10-13-ein-xperiment/</link>
+      <pubDate>Tue, 13 Oct 2026 19:20:19 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-10-13-ein-xperiment/</guid>
+      <description>&lt;p&gt;Udo M. schreibt in »&lt;a href=&#34;https://gnulinux.ch/artcraft-baut-mit-ki-und-viel-momentum-eine-offene-anwendungssuite&#34; title=&#34;ArtCraft baut mit KI und viel Momentum eine offene Anwendungssuite&#34; target=&#34;_blank&#34; &gt;ArtCraft baut mit KI und viel Momentum eine offene Anwendungssuite&lt;/a&gt;« für gnulinux.ch:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;ArtCraft ist damit weniger ein fertiger Adobe-Ersatz als ein Experiment über die neue Ökonomie der Softwareentwicklung. Die These lautet: Wenn KI-Agenten den Großteil der ersten Implementierung übernehmen, verschiebt sich der Engpass von „Code schreiben“ zu Spezifikation, Architektur, Testabdeckung, Wartung und dem ausdauernden Testen ungewöhnlicher Anwendungsfälle.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Udo M. schreibt in »<a href="https://gnulinux.ch/artcraft-baut-mit-ki-und-viel-momentum-eine-offene-anwendungssuite" title="ArtCraft baut mit KI und viel Momentum eine offene Anwendungssuite" target="_blank" >ArtCraft baut mit KI und viel Momentum eine offene Anwendungssuite</a>« für gnulinux.ch:</p>
+<blockquote>
+<p>ArtCraft ist damit weniger ein fertiger Adobe-Ersatz als ein Experiment über die neue Ökonomie der Softwareentwicklung. Die These lautet: Wenn KI-Agenten den Großteil der ersten Implementierung übernehmen, verschiebt sich der Engpass von „Code schreiben“ zu Spezifikation, Architektur, Testabdeckung, Wartung und dem ausdauernden Testen ungewöhnlicher Anwendungsfälle.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>image-compressor</title>
+      <link>https://maik.io/notes/2026-03-15-image-compressor/</link>
+      <pubDate>Sun, 15 Mar 2026 11:07:27 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-03-15-image-compressor/</guid>
+      <description>&lt;p&gt;Auf GitHub bin ich auf »&lt;a href=&#34;https://img-compress.pages.dev&#34; target=&#34;_blank&#34; &gt;image-compressor&lt;/a&gt;« (&lt;a href=&#34;https://github.com/Sethispr/image-compressor&#34; title=&#34;Sethispr/image-compressor at opensourceprojects.dev&#34; target=&#34;_blank&#34; &gt;source code&lt;/a&gt;) gestoßen. Der Dienst verarbeitet Bilder direkt im Browser und verkleinert sie lokal. Das stärkt die Privatsphäre und spart Serverressourcen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Auf GitHub bin ich auf »<a href="https://img-compress.pages.dev" target="_blank" >image-compressor</a>« (<a href="https://github.com/Sethispr/image-compressor" title="Sethispr/image-compressor at opensourceprojects.dev" target="_blank" >source code</a>) gestoßen. Der Dienst verarbeitet Bilder direkt im Browser und verkleinert sie lokal. Das stärkt die Privatsphäre und spart Serverressourcen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

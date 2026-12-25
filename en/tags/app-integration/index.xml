@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>app integration on maik.io</title>
+    <link>https://maik.io/en/tags/app-integration/</link>
+    <description>Recent content in app integration on maik.io</description>
+    <generator>maik.io</generator>
+    <language>en</language>
+    <lastBuildDate>Sat, 31 Aug 2024 11:43:07 +0000</lastBuildDate>
+    <atom:link href="https://maik.io/en/tags/app-integration/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Waydroid</title>
+      <link>https://maik.io/en/notes/2024-08-31-waydroid/</link>
+      <pubDate>Sat, 31 Aug 2024 11:43:07 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2024-08-31-waydroid/</guid>
+      <description>&lt;p&gt;&amp;ldquo;&lt;a href=&#34;https://waydro.id/&#34; title=&#34;Waydroid | Android in a Linux container&#34; target=&#34;_blank&#34; &gt;Waydroid&lt;/a&gt;&amp;rdquo; is an exciting project that provides a full Android system in a Linux container. It runs on ARM, ARM64, x86, and x86_64 CPUs and has direct access to the hardware, since it is not a virtual machine (VM).&lt;/p&gt;
+&lt;p&gt;Although it may seem obvious, I still want to mention it: this project is &lt;a href=&#34;https://github.com/waydroid&#34; target=&#34;_blank&#34; &gt;Open Source&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;The text was automatically translated from German into English. The German quotations were also translated in sense.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>&ldquo;<a href="https://waydro.id/" title="Waydroid | Android in a Linux container" target="_blank" >Waydroid</a>&rdquo; is an exciting project that provides a full Android system in a Linux container. It runs on ARM, ARM64, x86, and x86_64 CPUs and has direct access to the hardware, since it is not a virtual machine (VM).</p>
+<p>Although it may seem obvious, I still want to mention it: this project is <a href="https://github.com/waydroid" target="_blank" >Open Source</a>.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

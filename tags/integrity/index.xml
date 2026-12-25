@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>integrity on maik.io</title>
+    <link>https://maik.io/tags/integrity/</link>
+    <description>Recent content in integrity on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Mon, 14 Apr 2025 06:36:50 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/integrity/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Digitale Souveränität durch sichere Softwarelieferketten</title>
+      <link>https://maik.io/notes/2025-04-14-digitale-souveraenitaet-durch-sichere-softwarelieferketten/</link>
+      <pubDate>Mon, 14 Apr 2025 06:36:50 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-04-14-digitale-souveraenitaet-durch-sichere-softwarelieferketten/</guid>
+      <description>&lt;p&gt;Das Zentrum für Digitale Souveränität (ZenDiS) und das Bundesamt für Sicherheit in der Informationstechnik (BSI) haben ein gemeinsames &lt;a href=&#34;https://opencode.de/de/ssdlc&#34; title=&#34;sSDLC Strategiepapier | openCode.de&#34; target=&#34;_blank&#34; &gt;Strategiepapier&lt;/a&gt; vorgelegt, das aufzeigt, wie Deutschland digitale Souveränität durch sichere Softwarelieferketten stärken kann. Kern des Konzepts ist die Open-Source-Plattform openCode, die Transparenz, Sicherheit und Nachvollziehbarkeit in der Softwarebereitstellung schaffen soll.&lt;/p&gt;
+&lt;p&gt;Geplant ist der Aufbau einer souveränen Container-Registry mit geprüften Softwarepaketen, die unabhängig von nicht-europäischen Anbietern funktioniert. Ergänzt wird dies durch automatisierte Sicherheitsprüfungen, einheitliche Qualitätsstandards und ein öffentlich einsehbares Bewertungssystem – das sogenannte Badge-Programm. Behörden sollen künftig nicht nur warnen, sondern konkret betroffene Systeme identifizieren und gezielt reagieren können.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Das Zentrum für Digitale Souveränität (ZenDiS) und das Bundesamt für Sicherheit in der Informationstechnik (BSI) haben ein gemeinsames <a href="https://opencode.de/de/ssdlc" title="sSDLC Strategiepapier | openCode.de" target="_blank" >Strategiepapier</a> vorgelegt, das aufzeigt, wie Deutschland digitale Souveränität durch sichere Softwarelieferketten stärken kann. Kern des Konzepts ist die Open-Source-Plattform openCode, die Transparenz, Sicherheit und Nachvollziehbarkeit in der Softwarebereitstellung schaffen soll.</p>
+<p>Geplant ist der Aufbau einer souveränen Container-Registry mit geprüften Softwarepaketen, die unabhängig von nicht-europäischen Anbietern funktioniert. Ergänzt wird dies durch automatisierte Sicherheitsprüfungen, einheitliche Qualitätsstandards und ein öffentlich einsehbares Bewertungssystem – das sogenannte Badge-Programm. Behörden sollen künftig nicht nur warnen, sondern konkret betroffene Systeme identifizieren und gezielt reagieren können.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

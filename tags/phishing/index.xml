@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>phishing on maik.io</title>
+    <link>https://maik.io/tags/phishing/</link>
+    <description>Recent content in phishing on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Wed, 22 Apr 2026 06:14:37 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/phishing/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Nicht so sicher</title>
+      <link>https://maik.io/notes/2026-04-22-nicht-so-sicher/</link>
+      <pubDate>Wed, 22 Apr 2026 06:14:37 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-04-22-nicht-so-sicher/</guid>
+      <description>&lt;p&gt;Es stellt sich raus, Signal ist doch gar &lt;a href=&#34;https://www.spiegel.de/politik/deutschland/phishing-alarm-in-berliner-regierungsviertel-julia-kloeckner-opfer-des-signal-hacks-a-7f5fc795-d0c2-4325-b726-4109531270bc&#34; title=&#34;Bundestagspräsidentin Klöckner ist Opfer des Signal-Hacks&#34; target=&#34;_blank&#34; &gt;nicht so sicher&lt;/a&gt;. Zwar ist hier erneut menschliches versagen das einfallstor aber trotzdem bemerkenswert, da der Messenger als sicher behandelt wird. Sicher im Sinne der verschlüsselung vielleicht, aber was genau hat er getan damit man sich nicht als Support ausgeben kann? Was hat er genau getan um seine User zu informieren?&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Es stellt sich raus, Signal ist doch gar <a href="https://www.spiegel.de/politik/deutschland/phishing-alarm-in-berliner-regierungsviertel-julia-kloeckner-opfer-des-signal-hacks-a-7f5fc795-d0c2-4325-b726-4109531270bc" title="Bundestagspräsidentin Klöckner ist Opfer des Signal-Hacks" target="_blank" >nicht so sicher</a>. Zwar ist hier erneut menschliches versagen das einfallstor aber trotzdem bemerkenswert, da der Messenger als sicher behandelt wird. Sicher im Sinne der verschlüsselung vielleicht, aber was genau hat er getan damit man sich nicht als Support ausgeben kann? Was hat er genau getan um seine User zu informieren?</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Branded Calls</title>
+      <link>https://maik.io/notes/2026-01-07-brandes-calls/</link>
+      <pubDate>Wed, 07 Jan 2026 08:41:21 +0100</pubDate>
+      <guid>https://maik.io/notes/2026-01-07-brandes-calls/</guid>
+      <description>&lt;p&gt;caschy schreibt in »&lt;a href=&#34;https://stadt-bremerhaven.de/telekom-startet-branded-calls-fuer-mehr-transparenz-bei-anrufen/&#34; title=&#34;Telekom startet Branded Calls für mehr Transparenz bei Anrufen&#34; target=&#34;_blank&#34; &gt;Telekom startet Branded Calls für mehr Transparenz bei Anrufen&lt;/a&gt;« für stadt-bremerhaven.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Das Prinzip ist simpel und dürfte vielen gefallen, die gerne wissen, wer da eigentlich anklopft. Statt nur der nackten Rufnummer erscheint jetzt zusätzlich der Firmenname im Display. Das verifiziert den Anrufer direkt und schafft Klarheit, ob ein berechtigtes Interesse vorliegt. Für diesen Service müssen Nutzer keine extra App installieren und auch nirgendwo zustimmen, das funktioniert netzseitig auf allen gängigen Mobiltelefonen. Damit das Ganze irgendwann netzübergreifend läuft, arbeitet die Telekom mit Dienstleistern wie First Orion und Hiya zusammen.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>caschy schreibt in »<a href="https://stadt-bremerhaven.de/telekom-startet-branded-calls-fuer-mehr-transparenz-bei-anrufen/" title="Telekom startet Branded Calls für mehr Transparenz bei Anrufen" target="_blank" >Telekom startet Branded Calls für mehr Transparenz bei Anrufen</a>« für stadt-bremerhaven.de:</p>
+<blockquote>
+<p>Das Prinzip ist simpel und dürfte vielen gefallen, die gerne wissen, wer da eigentlich anklopft. Statt nur der nackten Rufnummer erscheint jetzt zusätzlich der Firmenname im Display. Das verifiziert den Anrufer direkt und schafft Klarheit, ob ein berechtigtes Interesse vorliegt. Für diesen Service müssen Nutzer keine extra App installieren und auch nirgendwo zustimmen, das funktioniert netzseitig auf allen gängigen Mobiltelefonen. Damit das Ganze irgendwann netzübergreifend läuft, arbeitet die Telekom mit Dienstleistern wie First Orion und Hiya zusammen.</p>
+</blockquote>
+<p>Das erinnert an <a href="https://de.wikipedia.org/wiki/Caller_ID_Spoofing" target="_blank" >Caller ID Spoofing</a> das durch CLIP-no-Screening ermöglicht wird und weckt die Sorge vor einem möglichen Missbrauch der neuen Funktion. Die Telekom greift damit bewusst in eine zentrale Schutzfunktion moderner Smartphones ein, nämlich unbekannte Anrufer gar nicht erst durchzustellen. Wie seriös die Angebote von First Orion und Hiya sind, ist bislang unklar. Das wird sich erst mit der Zeit zeigen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Autark oder komplett unabhängig</title>
+      <link>https://maik.io/notes/2025-09-19-autark-oder-komplett-unabhaengig/</link>
+      <pubDate>Fri, 19 Sep 2025 07:13:15 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-09-19-autark-oder-komplett-unabhaengig/</guid>
+      <description>&lt;p&gt;Christiane Rebhan schreibt in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/russland-und-china-deutsche-wirtschaft-meldet-rekordschaden&#34; title=&#34;Sabotage, Spionage, Diebstahl: Russland und China: Deutsche Wirtschaft meldet Rekordschaden - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;Sabotage, Spionage, Diebstahl: Russland und China: Deutsche Wirtschaft meldet Rekordschaden&lt;/a&gt;« für tagesspiegel.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Bitkom-Präsident Ralf Wintergerst hält in diesem Zusammenhang die Abhängigkeit deutscher Unternehmen von IT-Dienstleistungen und Produkten aus dem Nicht-EU-Ausland für problematisch (Tagesspiegel Background berichtete). Eine Umfrage des Verbands hatte kürzlich gezeigt, dass deutsche Unternehmen aufgrund der aktuellen geopolitischen Spannungen vor allem Abhängigkeiten von China und den USA fürchten. Auch Wintergerst formulierte das Ziel digitaler Souveränität: Deutsche Unternehmen sollen frei entscheiden können, mit welchen Technologiepartnern sie arbeiten – und im Zweifelsfall zu einem anderen Anbieter wechseln. Auch der Bitkom-Chef rechnet gleichwohl – ähnlich wie BSI-Chefin Claudia Plattner – nicht damit, dass es Deutschland in den nächsten zehn Jahren gelingt, autark oder komplett unabhängig von Techkonzernen aus dem Ausland zu sein.&lt;/p&gt;
+&lt;p&gt;Um hier voranzukommen, brauche es die richtigen politischen Rahmenbedingungen und wirtschaftlichen Mut. Der Bitkom-Präsident appellierte an Unternehmen und Behörden, auch „deutsche Produkte einzusetzen, die vielleicht noch nicht das hundert Prozent gleiche Niveau haben. Denn sonst haben sie nie die Chance, am Ziel anzukommen“. Das gelte sowohl für Unternehmen als auch für staatliche Auftraggeber (Tagesspiegel Background berichtete).&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Christiane Rebhan schreibt in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/russland-und-china-deutsche-wirtschaft-meldet-rekordschaden" title="Sabotage, Spionage, Diebstahl: Russland und China: Deutsche Wirtschaft meldet Rekordschaden - Tagesspiegel Background" target="_blank" >Sabotage, Spionage, Diebstahl: Russland und China: Deutsche Wirtschaft meldet Rekordschaden</a>« für tagesspiegel.de:</p>
+<blockquote>
+<p>Bitkom-Präsident Ralf Wintergerst hält in diesem Zusammenhang die Abhängigkeit deutscher Unternehmen von IT-Dienstleistungen und Produkten aus dem Nicht-EU-Ausland für problematisch (Tagesspiegel Background berichtete). Eine Umfrage des Verbands hatte kürzlich gezeigt, dass deutsche Unternehmen aufgrund der aktuellen geopolitischen Spannungen vor allem Abhängigkeiten von China und den USA fürchten. Auch Wintergerst formulierte das Ziel digitaler Souveränität: Deutsche Unternehmen sollen frei entscheiden können, mit welchen Technologiepartnern sie arbeiten – und im Zweifelsfall zu einem anderen Anbieter wechseln. Auch der Bitkom-Chef rechnet gleichwohl – ähnlich wie BSI-Chefin Claudia Plattner – nicht damit, dass es Deutschland in den nächsten zehn Jahren gelingt, autark oder komplett unabhängig von Techkonzernen aus dem Ausland zu sein.</p>
+<p>Um hier voranzukommen, brauche es die richtigen politischen Rahmenbedingungen und wirtschaftlichen Mut. Der Bitkom-Präsident appellierte an Unternehmen und Behörden, auch „deutsche Produkte einzusetzen, die vielleicht noch nicht das hundert Prozent gleiche Niveau haben. Denn sonst haben sie nie die Chance, am Ziel anzukommen“. Das gelte sowohl für Unternehmen als auch für staatliche Auftraggeber (Tagesspiegel Background berichtete).</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Fehlende Transparenz beim Schutz</title>
+      <link>https://maik.io/notes/2025-06-23-fehlende-transparenz-beim-schutz/</link>
+      <pubDate>Mon, 23 Jun 2025 19:22:33 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-06-23-fehlende-transparenz-beim-schutz/</guid>
+      <description>&lt;p&gt;Malte Kirchner schreibt in »&lt;a href=&#34;https://www.heise.de/news/WhatsApp-Verbot-US-Kongressmitarbeiter-muessen-den-Messenger-loeschen-10456589.html?seite=all&#34; target=&#34;_blank&#34; &gt;Kein WhatsApp mehr: US-Kongressmitarbeiter müssen den Messenger wechseln&lt;/a&gt;«:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;In der Begründung führt das Office of Cybersecurity drei zentrale Kritikpunkte an: die fehlende Transparenz beim Schutz von Nutzerdaten, das Fehlen einer Verschlüsselung gespeicherter Daten sowie potenzielle Sicherheitsrisiken bei der Verwendung der Anwendung.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Selbst die US-Regierung misstraut Big Tech. Warum vertrauen wir ihnen eigentlich noch?&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Malte Kirchner schreibt in »<a href="https://www.heise.de/news/WhatsApp-Verbot-US-Kongressmitarbeiter-muessen-den-Messenger-loeschen-10456589.html?seite=all" target="_blank" >Kein WhatsApp mehr: US-Kongressmitarbeiter müssen den Messenger wechseln</a>«:</p>
+<blockquote>
+<p>In der Begründung führt das Office of Cybersecurity drei zentrale Kritikpunkte an: die fehlende Transparenz beim Schutz von Nutzerdaten, das Fehlen einer Verschlüsselung gespeicherter Daten sowie potenzielle Sicherheitsrisiken bei der Verwendung der Anwendung.</p>
+</blockquote>
+<p>Selbst die US-Regierung misstraut Big Tech. Warum vertrauen wir ihnen eigentlich noch?</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Kommunikation möglichst zu verschlüsseln</title>
+      <link>https://maik.io/notes/2024-12-04-kommunikation-moeglichst-zu-verschluesseln/</link>
+      <pubDate>Wed, 04 Dec 2024 20:26:45 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-12-04-kommunikation-moeglichst-zu-verschluesseln/</guid>
+      <description>&lt;p&gt;Breaking News: Das FBI – genau die, die einst von Apple verlangten, ihre &lt;a href=&#34;https://en.m.wikipedia.org/wiki/Apple%e2%80%93FBI_encryption_dispute&#34; target=&#34;_blank&#34; &gt;Verschlüsselung zu schwächen&lt;/a&gt; – empfehlen nun, so viel wie möglich zu verschlüsseln.&lt;/p&gt;
+&lt;p&gt;Martin Holland schreibt in »&lt;a href=&#34;https://www.heise.de/news/Wegem-schwerem-Cyberangriff-auf-US-Provider-FBI-wirbt-fuer-Verschluesselung-10187110.html?seite=all&#34; title=&#34;Wegem schwerem Cyberangriff auf US-Provider: FBI wirbt für Verschlüsselung&#34; target=&#34;_blank&#34; &gt;Wegem schwerem Cyberangriff auf US-Provider: FBI wirbt für Verschlüsselung&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Angesichts eines verheerenden Cyberangriffs auf US-Provider haben die US-Bundespolizei FBI und die Cybersicherheitsbehörde CISA die Menschen in den Vereinigten Staaten aufgefordert, ihre Kommunikation möglichst zu verschlüsseln.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Breaking News: Das FBI – genau die, die einst von Apple verlangten, ihre <a href="https://en.m.wikipedia.org/wiki/Apple%e2%80%93FBI_encryption_dispute" target="_blank" >Verschlüsselung zu schwächen</a> – empfehlen nun, so viel wie möglich zu verschlüsseln.</p>
+<p>Martin Holland schreibt in »<a href="https://www.heise.de/news/Wegem-schwerem-Cyberangriff-auf-US-Provider-FBI-wirbt-fuer-Verschluesselung-10187110.html?seite=all" title="Wegem schwerem Cyberangriff auf US-Provider: FBI wirbt für Verschlüsselung" target="_blank" >Wegem schwerem Cyberangriff auf US-Provider: FBI wirbt für Verschlüsselung</a>« für heise.de:</p>
+<blockquote>
+<p>Angesichts eines verheerenden Cyberangriffs auf US-Provider haben die US-Bundespolizei FBI und die Cybersicherheitsbehörde CISA die Menschen in den Vereinigten Staaten aufgefordert, ihre Kommunikation möglichst zu verschlüsseln.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Sensibilisiert genug</title>
+      <link>https://maik.io/notes/2024-10-27-sensibilisiert-genug/</link>
+      <pubDate>Sun, 27 Oct 2024 09:03:33 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-10-27-sensibilisiert-genug/</guid>
+      <description>&lt;p&gt;Der Bundestag testet die Medienkompetenz seiner Mitarbeitenden, indem er ihnen gefälschte Phishing-Mails zusendet. Die Resultate dieser Überprüfung sind erfreulich und zeigen eine hohe Sensibilität im Umgang mit digitalen Bedrohungen.&lt;/p&gt;
+&lt;p&gt;Stefan Krempl schreibt in »&lt;a href=&#34;https://www.heise.de/news/IT-Sicherheit-Bundestag-testet-heimlich-Phishing-Resilienz-von-Abgeordneten-9995453.html?seite=all&#34; title=&#34;IT-Sicherheit: Bundestag testet heimlich Phishing-Resilienz von Abgeordneten vom 26.10.24, 18:27&#34; target=&#34;_blank&#34; &gt;IT-Sicherheit: Bundestag testet heimlich Phishing-Resilienz von Abgeordneten&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Viele Empfänger sind auf die verdächtigen E-Mails nicht hereingefallen. Sie hätten diese &amp;ldquo;wie vorgesehen&amp;rdquo; an eine Meldestelle weitergeleitet oder sich an die IT-Hotline des Bundestags gewandt, zitiert der Spiegel aus dem Schreiben. Ein solcher Umgang sei für eine wirkungsvolle Abwehr wirklicher Phishing-Kampagnen &amp;ldquo;unbedingt notwendig&amp;rdquo;. Offenbar waren aber nicht alle Betroffenen sensibilisiert genug: An all diejenigen, &amp;ldquo;die Links in den E-Mails angeklickt&amp;rdquo; und dabei gegebenenfalls Anmeldeinformationen eingegeben haben, geht der Appell, &amp;ldquo;das Passwort vorsorglich zu ändern&amp;rdquo;.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Der Bundestag testet die Medienkompetenz seiner Mitarbeitenden, indem er ihnen gefälschte Phishing-Mails zusendet. Die Resultate dieser Überprüfung sind erfreulich und zeigen eine hohe Sensibilität im Umgang mit digitalen Bedrohungen.</p>
+<p>Stefan Krempl schreibt in »<a href="https://www.heise.de/news/IT-Sicherheit-Bundestag-testet-heimlich-Phishing-Resilienz-von-Abgeordneten-9995453.html?seite=all" title="IT-Sicherheit: Bundestag testet heimlich Phishing-Resilienz von Abgeordneten vom 26.10.24, 18:27" target="_blank" >IT-Sicherheit: Bundestag testet heimlich Phishing-Resilienz von Abgeordneten</a>« für heise.de:</p>
+<blockquote>
+<p>Viele Empfänger sind auf die verdächtigen E-Mails nicht hereingefallen. Sie hätten diese &ldquo;wie vorgesehen&rdquo; an eine Meldestelle weitergeleitet oder sich an die IT-Hotline des Bundestags gewandt, zitiert der Spiegel aus dem Schreiben. Ein solcher Umgang sei für eine wirkungsvolle Abwehr wirklicher Phishing-Kampagnen &ldquo;unbedingt notwendig&rdquo;. Offenbar waren aber nicht alle Betroffenen sensibilisiert genug: An all diejenigen, &ldquo;die Links in den E-Mails angeklickt&rdquo; und dabei gegebenenfalls Anmeldeinformationen eingegeben haben, geht der Appell, &ldquo;das Passwort vorsorglich zu ändern&rdquo;.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Passwortalternative Passkey</title>
+      <link>https://maik.io/notes/2024-09-11-passwortalternative-passkey/</link>
+      <pubDate>Wed, 11 Sep 2024 11:33:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-09-11-passwortalternative-passkey/</guid>
+      <description>&lt;p&gt;Falls das Thema Passkeys noch unbekannt ist, bietet der Artikel »&lt;a href=&#34;https://www.dr-datenschutz.de/passwortalternative-passkey-als-loesung-gegen-phishing/&#34; title=&#34;Passwortalternative Passkey als Lösung gegen Phishing?&#34; target=&#34;_blank&#34; &gt;Passwortalternative „Passkey&amp;quot; als Lösung gegen Phishing?&lt;/a&gt;« auf dr-datenschutz.de eine anschauliche Erklärung und Zusammenfassung.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Falls das Thema Passkeys noch unbekannt ist, bietet der Artikel »<a href="https://www.dr-datenschutz.de/passwortalternative-passkey-als-loesung-gegen-phishing/" title="Passwortalternative Passkey als Lösung gegen Phishing?" target="_blank" >Passwortalternative „Passkey&quot; als Lösung gegen Phishing?</a>« auf dr-datenschutz.de eine anschauliche Erklärung und Zusammenfassung.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

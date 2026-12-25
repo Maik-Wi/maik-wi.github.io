@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>gitlab on maik.io</title>
+    <link>https://maik.io/en/tags/gitlab/</link>
+    <description>Recent content in gitlab on maik.io</description>
+    <generator>maik.io</generator>
+    <language>en</language>
+    <lastBuildDate>Mon, 11 May 2020 22:00:00 +0000</lastBuildDate>
+    <atom:link href="https://maik.io/en/tags/gitlab/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Falsisign</title>
+      <link>https://maik.io/en/notes/2020-05-11-falsisign/</link>
+      <pubDate>Mon, 11 May 2020 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2020-05-11-falsisign/</guid>
+      <description>&lt;p&gt;I recently came across the script &lt;code&gt;falsisign.sh&lt;/code&gt; (&lt;a href=&#34;https://gitlab.com/edouardklein/falsisign&#34; target=&#34;_blank&#34; &gt;source code on GitLab&lt;/a&gt;) and found it interesting.&lt;/p&gt;
+&lt;p&gt;Some inflexible bureaucrats in government agencies still refuse to accept digital signatures. With the &lt;code&gt;falsisign.sh&lt;/code&gt; script, you can add a digital signature to a PDF and apply filters to make it look as if it were printed out and scanned again.&lt;/p&gt;
+&lt;p&gt;The text was automatically translated from German into English. The German quotations were also translated in sense.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>I recently came across the script <code>falsisign.sh</code> (<a href="https://gitlab.com/edouardklein/falsisign" target="_blank" >source code on GitLab</a>) and found it interesting.</p>
+<p>Some inflexible bureaucrats in government agencies still refuse to accept digital signatures. With the <code>falsisign.sh</code> script, you can add a digital signature to a PDF and apply filters to make it look as if it were printed out and scanned again.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

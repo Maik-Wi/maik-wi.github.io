@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>documents on maik.io</title>
+    <link>https://maik.io/tags/documents/</link>
+    <description>Recent content in documents on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Sat, 24 Aug 2024 11:43:00 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/documents/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>.log</title>
+      <link>https://maik.io/notes/2024-08-24--log/</link>
+      <pubDate>Sat, 24 Aug 2024 11:43:00 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-08-24--log/</guid>
+      <description>&lt;p&gt;&lt;a href=&#34;https://www.youtube.com/@ThioJoe&#34; target=&#34;_blank&#34; &gt;Thio Joe&lt;/a&gt; hat ein neues YouTube-Video veröffentlicht: »&lt;a href=&#34;https://www.youtube.com/watch?v=B5C7CH_A8Xo&#34; title=&#34;Secrets of Windows Notepad&#34; target=&#34;_blank&#34; &gt;Secrets of Windows Notepad&lt;/a&gt;«. Darin stellt er einige weniger bekannte Funktionen von Microsofts Notepad vor.&lt;/p&gt;
+&lt;p&gt;Zum Beispiel fügt Notepad automatisch Datum und Uhrzeit hinzu, wenn ein Dokument mit &lt;code&gt;.log&lt;/code&gt; beginnt und geöffnet wird. Die meisten dieser Features waren mir bisher unbekannt.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><a href="https://www.youtube.com/@ThioJoe" target="_blank" >Thio Joe</a> hat ein neues YouTube-Video veröffentlicht: »<a href="https://www.youtube.com/watch?v=B5C7CH_A8Xo" title="Secrets of Windows Notepad" target="_blank" >Secrets of Windows Notepad</a>«. Darin stellt er einige weniger bekannte Funktionen von Microsofts Notepad vor.</p>
+<p>Zum Beispiel fügt Notepad automatisch Datum und Uhrzeit hinzu, wenn ein Dokument mit <code>.log</code> beginnt und geöffnet wird. Die meisten dieser Features waren mir bisher unbekannt.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>OCRmyPDF</title>
+      <link>https://maik.io/notes/2024-04-03-ocrmypdf/</link>
+      <pubDate>Wed, 03 Apr 2024 22:01:00 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-04-03-ocrmypdf/</guid>
+      <description>&lt;p&gt;Für Personen, die regelmäßig mit gescannten Dokumenten arbeiten, ist es von Vorteil, wenn diese durchsuchbar sind. Das Kommandozeilen-Tool &lt;a href=&#34;https://github.com/ocrmypdf/OCRmyPDF&#34; title=&#34;GitHub - ocrmypdf/OCRmyPDF: OCRmyPDF adds an OCR text layer to scanned PDF files, allowing them to be searched&#34; target=&#34;_blank&#34; &gt;OCRmyPDF&lt;/a&gt; ermöglicht es, PDFs nachträglich um eine unsichtbare, aber maschinenlesbare Textschicht zu erweitern. Dadurch wird das Auffinden von Dokumenten erleichtert.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Für Personen, die regelmäßig mit gescannten Dokumenten arbeiten, ist es von Vorteil, wenn diese durchsuchbar sind. Das Kommandozeilen-Tool <a href="https://github.com/ocrmypdf/OCRmyPDF" title="GitHub - ocrmypdf/OCRmyPDF: OCRmyPDF adds an OCR text layer to scanned PDF files, allowing them to be searched" target="_blank" >OCRmyPDF</a> ermöglicht es, PDFs nachträglich um eine unsichtbare, aber maschinenlesbare Textschicht zu erweitern. Dadurch wird das Auffinden von Dokumenten erleichtert.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>PDFTool</title>
+      <link>https://maik.io/notes/2023-11-10-pdftool/</link>
+      <pubDate>Fri, 10 Nov 2023 19:25:50 +0100</pubDate>
+      <guid>https://maik.io/notes/2023-11-10-pdftool/</guid>
+      <description>&lt;p&gt;Der Dienst &lt;a href=&#34;https://www.pdftool.org/de&#34; title=&#34;PDFTool: sichere und nahtlose Online-PDF-Änderungen&#34; target=&#34;_blank&#34; &gt;PDFTool&lt;/a&gt; ermöglicht es PDFs im Browser und &lt;strong&gt;offline&lt;/strong&gt; zu bearbeiten.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Der Dienst <a href="https://www.pdftool.org/de" title="PDFTool: sichere und nahtlose Online-PDF-Änderungen" target="_blank" >PDFTool</a> ermöglicht es PDFs im Browser und <strong>offline</strong> zu bearbeiten.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Falsisign</title>
+      <link>https://maik.io/notes/2020-05-11-falsisign/</link>
+      <pubDate>Mon, 11 May 2020 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2020-05-11-falsisign/</guid>
+      <description>&lt;p&gt;Vor kurzem bin ich über das Skript &lt;code&gt;falsisign.sh&lt;/code&gt; (&lt;a href=&#34;https://gitlab.com/edouardklein/falsisign&#34; target=&#34;_blank&#34; &gt;Quellcode auf GitLab&lt;/a&gt;) &lt;a href=&#34;https://mkln.org/2020/04/so-tun-als-ob-es-ausgedruckt-unterschrieben-und-wieder-eingescannt-waere/&#34; target=&#34;_blank&#34; &gt;gestolpert&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Manche festgefahrene Behördenhengste akzeptieren digitale Unterschriften nicht. Mit diesem Skript &lt;code&gt;falsisign.sh&lt;/code&gt; kann man eine digitale Unterschrift auf ein PDF setzen und Filter auf das PDF anwenden, sodass es aussieht, als wäre es gedruckt und erneut gescannt worden.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Vor kurzem bin ich über das Skript <code>falsisign.sh</code> (<a href="https://gitlab.com/edouardklein/falsisign" target="_blank" >Quellcode auf GitLab</a>) <a href="https://mkln.org/2020/04/so-tun-als-ob-es-ausgedruckt-unterschrieben-und-wieder-eingescannt-waere/" target="_blank" >gestolpert</a>.</p>
+<p>Manche festgefahrene Behördenhengste akzeptieren digitale Unterschriften nicht. Mit diesem Skript <code>falsisign.sh</code> kann man eine digitale Unterschrift auf ein PDF setzen und Filter auf das PDF anwenden, sodass es aussieht, als wäre es gedruckt und erneut gescannt worden.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>WEISSE WÖLFE Download</title>
+      <link>https://maik.io/notes/2018-11-27-weisse-wolfe-download/</link>
+      <pubDate>Tue, 27 Nov 2018 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-11-27-weisse-wolfe-download/</guid>
+      <description>&lt;p&gt;Schon lange habe ich den Comic &lt;a href=&#34;http://weisse-woelfe-comic.de&#34; target=&#34;_blank&#34; &gt;WEISSE WÖLFE&lt;/a&gt; auf meiner To-Read-Liste. Leider kann man den Comic nur &lt;a href=&#34;http://weisse-woelfe-comic.de/lesen&#34; target=&#34;_blank&#34; &gt;online kostenfrei lesen&lt;/a&gt; oder kaufen. Ich würde den Comic aber gerne unterwegs auf meinem iPad lesen. Es folgt also eine kleine Anleitung, wie man den Comic herunterladen und als PDF speichern kann. Wie gewohnt ist die Voraussetzung ein Mac.&lt;/p&gt;
+&lt;p&gt;Als Erstes müsst ihr die Bilder von der Website laden, das kann man mit den folgenden Befehlen im Terminal sehr gut erledigen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Schon lange habe ich den Comic <a href="http://weisse-woelfe-comic.de" target="_blank" >WEISSE WÖLFE</a> auf meiner To-Read-Liste. Leider kann man den Comic nur <a href="http://weisse-woelfe-comic.de/lesen" target="_blank" >online kostenfrei lesen</a> oder kaufen. Ich würde den Comic aber gerne unterwegs auf meinem iPad lesen. Es folgt also eine kleine Anleitung, wie man den Comic herunterladen und als PDF speichern kann. Wie gewohnt ist die Voraussetzung ein Mac.</p>
+<p>Als Erstes müsst ihr die Bilder von der Website laden, das kann man mit den folgenden Befehlen im Terminal sehr gut erledigen.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">mkdir ~/books
+</span></span><span class="line"><span class="cl"><span class="nb">cd</span> ~/books
+</span></span><span class="line"><span class="cl">curl -o http://weisse-woelfe-comic.de/lesen/imgs/pages/page-<span class="o">[</span>1-213<span class="o">]</span>.jpg
+</span></span></code></pre></div><p>Nun öffnet ihr die <code>page-1.jpg</code> in Vorschau und aktiviert die Miniaturen. Jetzt zieht ihr <code>page-2.jpg</code> bis <code>page-213.jpg</code> in die Miniaturen.</p>
+<p>Abschließend noch <code>Ablage &gt; Als PDF exportieren…</code> auswählen und wie gewohnt speichern.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>doc.new</title>
+      <link>https://maik.io/notes/2018-10-28-doc-new/</link>
+      <pubDate>Sun, 28 Oct 2018 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-10-28-doc-new/</guid>
+      <description>&lt;p&gt;Google hat sich neue Domains gesichert. Mit den URLs soll das schnellere Erstellen von Dokumenten in ihrer Online-Office-Suite möglich sein.&lt;/p&gt;
+&lt;p&gt;Es handelt sich dabei um folgende Domains:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;doc.new
+docs.new
+documents.new
+form.new
+forms.new
+sheet.new
+sheets.new
+spreadsheet.new
+site.new
+sites.new
+website.new
+slide.new
+slides.new
+deck.new
+presentation.new
+– Sascha Ostermaier am &lt;a href=&#34;https://stadt-bremerhaven.de/google-stellt-neue-domains-fuer-direkte-erstellung-von-office-dokumenten-bereit/&#34; target=&#34;_blank&#34; &gt;26. Oktober 2018&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Ich bin zwiegespalten, einerseits finde ich es gut und richtig, dass sich jeder seine Wunschdomains registrieren kann, solange sie das Markenrecht nicht verletzen. Andererseits finde ich es befremdlich, dass sich ein Unternehmen wie Google so allgemeine Domains sichern kann, um noch mehr Kunden an sich zu binden. Schwierig, hier nicht mit zweierlei Maß zu messen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Google hat sich neue Domains gesichert. Mit den URLs soll das schnellere Erstellen von Dokumenten in ihrer Online-Office-Suite möglich sein.</p>
+<p>Es handelt sich dabei um folgende Domains:</p>
+<blockquote>
+<p>doc.new
+docs.new
+documents.new
+form.new
+forms.new
+sheet.new
+sheets.new
+spreadsheet.new
+site.new
+sites.new
+website.new
+slide.new
+slides.new
+deck.new
+presentation.new
+– Sascha Ostermaier am <a href="https://stadt-bremerhaven.de/google-stellt-neue-domains-fuer-direkte-erstellung-von-office-dokumenten-bereit/" target="_blank" >26. Oktober 2018</a></p>
+</blockquote>
+<p>Ich bin zwiegespalten, einerseits finde ich es gut und richtig, dass sich jeder seine Wunschdomains registrieren kann, solange sie das Markenrecht nicht verletzen. Andererseits finde ich es befremdlich, dass sich ein Unternehmen wie Google so allgemeine Domains sichern kann, um noch mehr Kunden an sich zu binden. Schwierig, hier nicht mit zweierlei Maß zu messen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>openssf on maik.io</title>
+    <link>https://maik.io/tags/openssf/</link>
+    <description>Recent content in openssf on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Fri, 21 Mar 2025 07:32:58 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/openssf/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Analyse des Unternehmenscodes</title>
+      <link>https://maik.io/notes/2025-03-20-analyse-des-unternehmenscodes/</link>
+      <pubDate>Fri, 21 Mar 2025 07:32:58 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-03-20-analyse-des-unternehmenscodes/</guid>
+      <description>&lt;p&gt;Dr. Rüdiger Berlich schreibt in »&lt;a href=&#34;https://www.heise.de/news/FOSS-Backstage-So-abhaengig-ist-kommerzielle-Softwareentwicklung-von-Open-Source-10320841.html?seite=all&#34; title=&#34;FOSS Backstage: So abhängig ist kommerzielle Softwareentwicklung von Open Source&#34; target=&#34;_blank&#34; &gt;FOSS Backstage: So abhängig ist kommerzielle Softwareentwicklung von Open Source&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Eine Risikoeinschätzung beginnt mit einer ausführlichen Analyse des Unternehmenscodes, der wiederum eine Software Bill of Materials (SBOM) zugrunde liegt, also eine Zusammenstellung aller direkten und indirekten Abhängigkeiten von Softwareprojekten, einschließlich zugehöriger Versionen und Lizenzen.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Dr. Rüdiger Berlich schreibt in »<a href="https://www.heise.de/news/FOSS-Backstage-So-abhaengig-ist-kommerzielle-Softwareentwicklung-von-Open-Source-10320841.html?seite=all" title="FOSS Backstage: So abhängig ist kommerzielle Softwareentwicklung von Open Source" target="_blank" >FOSS Backstage: So abhängig ist kommerzielle Softwareentwicklung von Open Source</a>« für heise.de:</p>
+<blockquote>
+<p>Eine Risikoeinschätzung beginnt mit einer ausführlichen Analyse des Unternehmenscodes, der wiederum eine Software Bill of Materials (SBOM) zugrunde liegt, also eine Zusammenstellung aller direkten und indirekten Abhängigkeiten von Softwareprojekten, einschließlich zugehöriger Versionen und Lizenzen.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

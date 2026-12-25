@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>scott hanselman on maik.io</title>
+    <link>https://maik.io/tags/scott-hanselman/</link>
+    <description>Recent content in scott hanselman on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Fri, 26 Apr 2024 15:03:00 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/scott-hanselman/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>MS-DOS 4.0 ist Open Source</title>
+      <link>https://maik.io/notes/2024-04-26-ms-dos-4-0-ist-open-source/</link>
+      <pubDate>Fri, 26 Apr 2024 15:03:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-04-26-ms-dos-4-0-ist-open-source/</guid>
+      <description>&lt;p&gt;Scott Hanselman und Jeff Wilcox schreiben in »&lt;a href=&#34;https://cloudblogs.microsoft.com/opensource/2024/04/25/open-sourcing-ms-dos-4-0/&#34; title=&#34;Open sourcing MS-DOS 4.0  - Microsoft Open Source Blog&#34; target=&#34;_blank&#34; &gt;Open sourcing MS-DOS 4.0&lt;/a&gt;« für microsoft.com:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Today, in partnership with IBM and in the spirit of open innovation, we’re releasing the source code to MS-DOS 4.00 under the MIT license. There’s a somewhat complex and fascinating history behind the 4.0 versions of DOS, as Microsoft partnered with IBM for portions of the code but also created a branch of DOS called Multitasking DOS that did not see a wide release.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Scott Hanselman und Jeff Wilcox schreiben in »<a href="https://cloudblogs.microsoft.com/opensource/2024/04/25/open-sourcing-ms-dos-4-0/" title="Open sourcing MS-DOS 4.0  - Microsoft Open Source Blog" target="_blank" >Open sourcing MS-DOS 4.0</a>« für microsoft.com:</p>
+<blockquote>
+<p>Today, in partnership with IBM and in the spirit of open innovation, we’re releasing the source code to MS-DOS 4.00 under the MIT license. There’s a somewhat complex and fascinating history behind the 4.0 versions of DOS, as Microsoft partnered with IBM for portions of the code but also created a branch of DOS called Multitasking DOS that did not see a wide release.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>share sheet on maik.io</title>
+    <link>https://maik.io/tags/share-sheet/</link>
+    <description>Recent content in share sheet on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Wed, 20 Dec 2023 12:00:00 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/share-sheet/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Shortcuts im Share-Menu verschwunden</title>
+      <link>https://maik.io/notes/2023-12-20-shortcuts-im-share-menu-verschwunden/</link>
+      <pubDate>Wed, 20 Dec 2023 12:00:00 +0200</pubDate>
+      <guid>https://maik.io/notes/2023-12-20-shortcuts-im-share-menu-verschwunden/</guid>
+      <description>&lt;p&gt;&lt;img loading=&#34;lazy&#34; decoding=&#34;async&#34; src=&#34;https://i.ibb.co/cFjnD4M/IMG-0472-optimized.jpg&#34; alt=&#34;Screenshots von Shortcuts&#34;&gt;
+&lt;/p&gt;
+&lt;p&gt;Mit dem neuesten iOS-Update auf Version 17.1.2 können einige Nutzer feststellen, dass alle ihre Shortcuts im Share-Menu verschwunden sind, obwohl sie korrekt in den Einstellungen des Kurzbefehles festgelegt wurden.&lt;/p&gt;
+&lt;p&gt;Diese lästige Störung ist &lt;a href=&#34;https://www.reddit.com/r/shortcuts/comments/j2oojj/no_shortcuts_appearing_in_share_sheet_ios_14/&#34; title=&#34;No shortcuts appearing in share sheet. iOS 14.&#34; target=&#34;_blank&#34; &gt;kein unbekanntes Problem&lt;/a&gt;, glücklicherweise gibt es jedoch eine einfache Lösung. Startet das iPhone einfach neu, erstellt einen neuen Kurzbefehl und konfiguriert die Freigabeoptionen im Teilen-Menü.&lt;/p&gt;
+&lt;p&gt;Nachdem ihr diesen Schritten gefolgt sind, sollten eure Shortcuts wieder wie gewohnt erscheinen und einsatzbereit sein.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><img loading="lazy" decoding="async" src="https://i.ibb.co/cFjnD4M/IMG-0472-optimized.jpg" alt="Screenshots von Shortcuts">
+</p>
+<p>Mit dem neuesten iOS-Update auf Version 17.1.2 können einige Nutzer feststellen, dass alle ihre Shortcuts im Share-Menu verschwunden sind, obwohl sie korrekt in den Einstellungen des Kurzbefehles festgelegt wurden.</p>
+<p>Diese lästige Störung ist <a href="https://www.reddit.com/r/shortcuts/comments/j2oojj/no_shortcuts_appearing_in_share_sheet_ios_14/" title="No shortcuts appearing in share sheet. iOS 14." target="_blank" >kein unbekanntes Problem</a>, glücklicherweise gibt es jedoch eine einfache Lösung. Startet das iPhone einfach neu, erstellt einen neuen Kurzbefehl und konfiguriert die Freigabeoptionen im Teilen-Menü.</p>
+<p>Nachdem ihr diesen Schritten gefolgt sind, sollten eure Shortcuts wieder wie gewohnt erscheinen und einsatzbereit sein.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

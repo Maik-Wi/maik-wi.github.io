@@ -1,0 +1,268 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>independence on maik.io</title>
+    <link>https://maik.io/tags/independence/</link>
+    <description>Recent content in independence on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Tue, 13 Oct 2026 07:43:26 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/independence/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Januar 2027</title>
+      <link>https://maik.io/notes/2026-10-13-januar-2027/</link>
+      <pubDate>Tue, 13 Oct 2026 07:43:26 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-10-13-januar-2027/</guid>
+      <description>&lt;p&gt;Tagesspiegel Background schreibt in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/digitalministerium-will-open-desk-ab-2027-regulaer-nutzen&#34; title=&#34;Digitale Souveränität: Digitalministerium will Open Desk ab 2027 regulär nutzen - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;Digitale Souveränität: Digitalministerium will Open Desk ab 2027 regulär nutzen&lt;/a&gt;«:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Ab Januar 2027 soll die SaaS-Lösung von Open Desk für alle Landesverwaltungen und einen Großteil der Kommunen in Deutschland über den Marktplatz Deutschland Digital buchbar sein.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Ich bin gespannt, ob openDesk dann durch die Decke geht oder die Abnahmemengen überschaubar bleiben.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Tagesspiegel Background schreibt in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/digitalministerium-will-open-desk-ab-2027-regulaer-nutzen" title="Digitale Souveränität: Digitalministerium will Open Desk ab 2027 regulär nutzen - Tagesspiegel Background" target="_blank" >Digitale Souveränität: Digitalministerium will Open Desk ab 2027 regulär nutzen</a>«:</p>
+<blockquote>
+<p>Ab Januar 2027 soll die SaaS-Lösung von Open Desk für alle Landesverwaltungen und einen Großteil der Kommunen in Deutschland über den Marktplatz Deutschland Digital buchbar sein.</p>
+</blockquote>
+<p>Ich bin gespannt, ob openDesk dann durch die Decke geht oder die Abnahmemengen überschaubar bleiben.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>openDesk und die Realität digitaler Souveränität</title>
+      <link>https://maik.io/notes/2026-02-16-opendesk-und-die-realitaet-digitaler-souveraenitaet/</link>
+      <pubDate>Mon, 16 Feb 2026 22:01:53 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-02-16-opendesk-und-die-realitaet-digitaler-souveraenitaet/</guid>
+      <description>&lt;p&gt;Seit dem politischen Kurswechsel im Weißen Haus werden die Forderungen nach digitaler Souveränität lauter. Unabhängig davon, wer dort regiert, ist es sinnvoll, dass sich ein Land technisch unabhängig machen kann.&lt;/p&gt;
+&lt;p&gt;In der Debatte fällt häufig der Name »&lt;a href=&#34;https://www.opendesk.eu/de&#34; title=&#34;Die Office-Suite für die Öffentliche Verwaltung | openDesk&#34; target=&#34;_blank&#34; &gt;openDesk&lt;/a&gt;«. Die Suite gilt vielen als Allzweckwaffe gegen Microsoft. Wer die Google Suite kennt, kann sich openDesk ähnlich vorstellen, allerdings mit weniger Funktionen. Das ist kein Mangel, sondern Folge des Konzepts. openDesk wurde für die Anforderungen deutscher Verwaltungen entwickelt, nicht für die private Nutzung.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Seit dem politischen Kurswechsel im Weißen Haus werden die Forderungen nach digitaler Souveränität lauter. Unabhängig davon, wer dort regiert, ist es sinnvoll, dass sich ein Land technisch unabhängig machen kann.</p>
+<p>In der Debatte fällt häufig der Name »<a href="https://www.opendesk.eu/de" title="Die Office-Suite für die Öffentliche Verwaltung | openDesk" target="_blank" >openDesk</a>«. Die Suite gilt vielen als Allzweckwaffe gegen Microsoft. Wer die Google Suite kennt, kann sich openDesk ähnlich vorstellen, allerdings mit weniger Funktionen. Das ist kein Mangel, sondern Folge des Konzepts. openDesk wurde für die Anforderungen deutscher Verwaltungen entwickelt, nicht für die private Nutzung.</p>
+<p>openDesk geht auf die <a href="https://www.youtube.com/watch?v=bpoGLz76-hY" target="_blank" >dPhoenixSuite</a> von Dataport zurück. Diese Suite war nicht vollständig Open Source. Von einer vierstelligen Zahl an Softwareartefakten standen drei nicht unter einer Open-Source-Lizenz. Es handelte sich um Komponenten derselben Hersteller, die heute auch in openDesk vertreten sind. Dafür gab es deutliche <a href="https://www.linux-magazin.de/ausgaben/2023/07/dataport-phoenix/" target="_blank" >Kritik</a>. Trotz <a href="https://www.ndr.de/nachrichten/schleswig-holstein/it-dienstleister-dataport-macht-90-millionen-euro-verlust,dataport-100.html" target="_blank" >hoher Kosten</a> brachte Dataport die dPhoenixSuite auf <a href="https://www.kommune21.de/k21-meldungen/dphoenixsuite-3-0-veroeffentlicht/" target="_blank" >drei</a> Hauptversionen. Zugunsten des openDesk wurde die Entwicklung <a href="https://www.dataport.de/nachricht/abschluss-des-programms-phoenix-dataport-uebergibt-digitalen-arbeitsplatz-an-zendis/" target="_blank" >eingestellt</a>.</p>
+<p>Seit <a href="https://download.fsfe.org/policy/Dataport_BMI_answers.pdf" target="_blank" >Anfang 2024</a> liegt die Weiterentwicklung von openDesk beim Zentrum für Digitale Souveränität der Öffentlichen Verwaltung, kurz Zendis. Bislang wurde <a href="https://opencode.de/de/software/open-desk-1317" target="_blank" >Version 1.12.0</a> veröffentlicht. Für <a href="https://web.archive.org/web/20250519175555/https://www.opendesk.eu/de/roadmap" target="_blank" >Oktober 2025</a> waren weitergehende Pläne angekündigt, darunter Version 2.1, eine mobile Anwendung und Funktionen mit künstlicher Intelligenz.</p>
+<p>Mit <a href="https://www.zendis.de/newsroom/presse/zendis-erteilt-zuschlag-fuer-rahmenvertrag-fuer-opendesk-enterprise-edition-und-saas-angebot" target="_blank" >StackIT und B1 Systems</a> stehen erfahrene Partner an der Seite des Projekts. Es fehlt nicht an fachlicher Kompetenz. Entscheidend sind politischer Wille und eine verlässliche Finanzierung. Diese Finanzierung kann man dem ZenDiS nur weiterhin wünschen.</p>
+<p>Wenn das Digitalministerium eine souveräne Lösung nicht ausreichend finanziert, liegt der Gedanke nahe, dass eine Verwaltungsgemeinschaft die Weiterentwicklung übernimmt. Für ein Open-Source-Projekt wäre das naheliegend. In der Praxis tun sich Verwaltungen damit schwer. Sie sind es gewohnt, Leistungen zu beschaffen. Eigene Entwicklungen entstehen oft isoliert statt in Kooperation. Open Source wird eingekauft, eine substanzielle Beteiligung bleibt selten.</p>
+<p>Das mag negativ klingen, ist jedoch so nicht gemeint. Es reicht nicht, nach openDesk zu rufen und damit digitale Souveränität zu erwarten. Das Problem ist komplex. Verantwortung tragen politische Mandatsträger auf allen Ebenen, vom Bürgermeister bis zum Bundeskanzler. Souveränität lässt sich nicht einkaufen. Sie entsteht durch eigenes Handeln.</p>
+<p>Über Ländergrenzen hinweg betrachtet gilt <a href="https://github.com/suitenumerique" target="_blank" >La Suite numérique</a> als französische Version von openDesk. Der Funktionsumfang ist kleiner, dafür wird die Plattform sehr aktiv weiterentwickelt.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Wir finanzieren unsere Abhängigkeit</title>
+      <link>https://maik.io/notes/2026-01-24-wir-finanzieren-unsere-abhaengigkeit/</link>
+      <pubDate>Sat, 24 Jan 2026 14:00:23 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-01-24-wir-finanzieren-unsere-abhaengigkeit/</guid>
+      <description>&lt;p&gt;Marcel Rosenbach interviewt Francesca Bria in »&lt;a href=&#34;https://www.spiegel.de/netzwelt/eurostack-initiatorin-francesca-bria-so-wird-der-deutsche-staat-digital-unabhaengig-a-02e4678c-a460-4acd-90e4-9ca6a820e64b&#34; title=&#34;EuroStack-Initiatorin Francesca Bria: So wird der deutsche Staat digital unabhängig - DER SPIEGEL&#34; target=&#34;_blank&#34; &gt;EuroStack-Initiatorin Francesca Bria: So wird der deutsche Staat digital unabhängig&lt;/a&gt;« für spiegel.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Wirkungsvoller wäre ohnehin etwas anderes: 300 Milliarden Euro an privatem Kapital verlassen Europa jährlich und fließen in die US-Kapitalmärkte. Und wir finanzieren unsere Abhängigkeit auch noch mit unseren Steuergeldern – durch öffentliche Aufträge an US‑Technologiekonzerne. Big Tech zu besteuern, ist richtig. Vor allem sollten wir diese Firmen aber nicht weiter mit öffentlichen Geldern für Dienstleistungen päppeln, die europäische Unternehmen genauso gut erbringen könnten. Die EU hat zudem ein wirkungsvolles Instrument, wenn ausländische Mächte Druck ausüben, um politische Veränderungen zu erzwingen – wie es die USA bei der EU-Digitalregulierung versuchen. Frankreich hat zu Recht gefordert, dieses »Anti-Zwang-Instrument« zu aktivieren, nicht nur für den Handel, auch für digitale Dienstleistungen.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Marcel Rosenbach interviewt Francesca Bria in »<a href="https://www.spiegel.de/netzwelt/eurostack-initiatorin-francesca-bria-so-wird-der-deutsche-staat-digital-unabhaengig-a-02e4678c-a460-4acd-90e4-9ca6a820e64b" title="EuroStack-Initiatorin Francesca Bria: So wird der deutsche Staat digital unabhängig - DER SPIEGEL" target="_blank" >EuroStack-Initiatorin Francesca Bria: So wird der deutsche Staat digital unabhängig</a>« für spiegel.de</p>
+<blockquote>
+<p>Wirkungsvoller wäre ohnehin etwas anderes: 300 Milliarden Euro an privatem Kapital verlassen Europa jährlich und fließen in die US-Kapitalmärkte. Und wir finanzieren unsere Abhängigkeit auch noch mit unseren Steuergeldern – durch öffentliche Aufträge an US‑Technologiekonzerne. Big Tech zu besteuern, ist richtig. Vor allem sollten wir diese Firmen aber nicht weiter mit öffentlichen Geldern für Dienstleistungen päppeln, die europäische Unternehmen genauso gut erbringen könnten. Die EU hat zudem ein wirkungsvolles Instrument, wenn ausländische Mächte Druck ausüben, um politische Veränderungen zu erzwingen – wie es die USA bei der EU-Digitalregulierung versuchen. Frankreich hat zu Recht gefordert, dieses »Anti-Zwang-Instrument« zu aktivieren, nicht nur für den Handel, auch für digitale Dienstleistungen.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>In Open-Source-Software investieren</title>
+      <link>https://maik.io/notes/2025-12-10-in-open-source-software-investieren/</link>
+      <pubDate>Wed, 10 Dec 2025 12:58:23 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-12-10-in-open-source-software-investieren/</guid>
+      <description>&lt;p&gt;Bastian Hosan schreibt in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/berlin-hat-sich-eine-open-source-strategie-gegeben&#34; title=&#34;Public Money, Public Code: Berlin hat sich eine Open-Source-Strategie gegeben - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;Public Money, Public Code: Berlin hat sich eine Open-Source-Strategie gegeben&lt;/a&gt;« für tagesspiegel.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Im Jahr 2026 soll eine zentrale Funktion zur Koordination der Open-Source-Aktivitäten und zur Umsetzung der Strategie stehen. 2027 soll die aktuelle Software hinsichtlich ihres Risikos bewertet sein. 2028 sollen alle Mitarbeiter:innen der Berliner Verwaltung die für sie wichtigen Schulungen gemacht haben. 2029 sollen dann bereits die Hälfte der proprietären Softwareprodukte auf Open-Source-Alternativen untersucht worden sein. 2030 möchte Berlin an mindestens 30 Projekten auf Open Code des Zendis beteiligt sein. 2031 will Berlin 50 Prozent des für Software ausgegebenen Geldes in Open-Source-Software investieren.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Bastian Hosan schreibt in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/berlin-hat-sich-eine-open-source-strategie-gegeben" title="Public Money, Public Code: Berlin hat sich eine Open-Source-Strategie gegeben - Tagesspiegel Background" target="_blank" >Public Money, Public Code: Berlin hat sich eine Open-Source-Strategie gegeben</a>« für tagesspiegel.de:</p>
+<blockquote>
+<p>Im Jahr 2026 soll eine zentrale Funktion zur Koordination der Open-Source-Aktivitäten und zur Umsetzung der Strategie stehen. 2027 soll die aktuelle Software hinsichtlich ihres Risikos bewertet sein. 2028 sollen alle Mitarbeiter:innen der Berliner Verwaltung die für sie wichtigen Schulungen gemacht haben. 2029 sollen dann bereits die Hälfte der proprietären Softwareprodukte auf Open-Source-Alternativen untersucht worden sein. 2030 möchte Berlin an mindestens 30 Projekten auf Open Code des Zendis beteiligt sein. 2031 will Berlin 50 Prozent des für Software ausgegebenen Geldes in Open-Source-Software investieren.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>In weniger als einem Jahr</title>
+      <link>https://maik.io/notes/2025-12-07-in-weniger-als-einem-jahr/</link>
+      <pubDate>Sun, 07 Dec 2025 08:30:53 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-12-07-in-weniger-als-einem-jahr/</guid>
+      <description>&lt;p&gt;Stefan Krempl schreibt in »&lt;a href=&#34;https://www.heise.de/news/Adieu-Microsoft-Schleswig-Holstein-setzt-auf-Open-Source-und-spart-Millionen-11105389.html?seite=all&#34; title=&#34;Adieu Microsoft: Schleswig-Holstein setzt auf Open Source und spart Millionen&#34; target=&#34;_blank&#34; &gt;Adieu Microsoft: Schleswig-Holstein setzt auf Open Source und spart Millionen&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Demgegenüber stünden 2026 einmalige Investitionen in Höhe von neun Millionen Euro, erklärte das Digitalministerium gegenüber den Kieler Nachrichten. Diese müssten für die Umrüstung der Arbeitsplätze und die Weiterentwicklung der Lösungen mit freier Software in den nächsten 12 Monaten getätigt werden. Angesichts der jährlichen Einsparungen amortisiert sich diese Geldsumme in weniger als einem Jahr. In der Vergangenheit hatte das Land Millionenbeträge an den US-Konzern Microsoft vor allem für die Nutzung von Bürosoftware und weiteren Programmen überwiesen.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Stefan Krempl schreibt in »<a href="https://www.heise.de/news/Adieu-Microsoft-Schleswig-Holstein-setzt-auf-Open-Source-und-spart-Millionen-11105389.html?seite=all" title="Adieu Microsoft: Schleswig-Holstein setzt auf Open Source und spart Millionen" target="_blank" >Adieu Microsoft: Schleswig-Holstein setzt auf Open Source und spart Millionen</a>« für heise.de:</p>
+<blockquote>
+<p>Demgegenüber stünden 2026 einmalige Investitionen in Höhe von neun Millionen Euro, erklärte das Digitalministerium gegenüber den Kieler Nachrichten. Diese müssten für die Umrüstung der Arbeitsplätze und die Weiterentwicklung der Lösungen mit freier Software in den nächsten 12 Monaten getätigt werden. Angesichts der jährlichen Einsparungen amortisiert sich diese Geldsumme in weniger als einem Jahr. In der Vergangenheit hatte das Land Millionenbeträge an den US-Konzern Microsoft vor allem für die Nutzung von Bürosoftware und weiteren Programmen überwiesen.</p>
+</blockquote>
+<p>Aussagen dieser Art wirken faktisch. Ob das gegebene Versprechen in dieser Form eingelöst werden kann, bleibt offen. Die Investitionskosten dürften sich langfristig amortisieren. Ob dies in der prognostizierten Geschwindigkeit gelingt, ist aus meiner Sicht noch unklar.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Commercial-Open-Source-Software</title>
+      <link>https://maik.io/notes/2025-11-11-commercial-open-source-software/</link>
+      <pubDate>Tue, 11 Nov 2025 07:08:09 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-11-11-commercial-open-source-software/</guid>
+      <description>&lt;p&gt;Elmar Eperiesi-Beck schreibt in »&lt;a href=&#34;https://www.egovernment.de/open-source-fuer-eine-souveraene-oeffentliche-hand-a-22e7ff0d24b0e479c4f9bf566692db9c/&#34; title=&#34;Open Source für eine souveräne öffentliche Hand&#34; target=&#34;_blank&#34; &gt;Open Source für eine souveräne öffentliche Hand&lt;/a&gt;« für egovernment.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Um Open-Source-Software erfolgreich einzusetzen und so das Fundament digitaler Souveränität zu legen, sind professioneller Support und Service in Form von Commercial-Open-Source-Software (COSS) oftmals entscheidend. Bei COSS kombiniert ein zuverlässiger Partner aus Deutschland die Vorteile von Open-Source mit wichtigen Erweiterungen und abgestimmten professionellen Dienstleistungen für Management, Wartung und Sicherheit, die über klassisches Hosting hinausgehen.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Elmar Eperiesi-Beck schreibt in »<a href="https://www.egovernment.de/open-source-fuer-eine-souveraene-oeffentliche-hand-a-22e7ff0d24b0e479c4f9bf566692db9c/" title="Open Source für eine souveräne öffentliche Hand" target="_blank" >Open Source für eine souveräne öffentliche Hand</a>« für egovernment.de:</p>
+<blockquote>
+<p>Um Open-Source-Software erfolgreich einzusetzen und so das Fundament digitaler Souveränität zu legen, sind professioneller Support und Service in Form von Commercial-Open-Source-Software (COSS) oftmals entscheidend. Bei COSS kombiniert ein zuverlässiger Partner aus Deutschland die Vorteile von Open-Source mit wichtigen Erweiterungen und abgestimmten professionellen Dienstleistungen für Management, Wartung und Sicherheit, die über klassisches Hosting hinausgehen.</p>
+</blockquote>
+<p>Der Begriff war mir neu, das Vorgehen jedoch nicht und es ist völlig korrekt. Dass der Quellcode frei einsehbar ist, reicht nicht aus. Es braucht Dienstleister, die in der Lage sind, die Software auf professionellem Niveau zu supporten. Das muss nicht zwingend der Maintainer sein, ist aber meist das zuverlässigere Angebot.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Besonders bequem</title>
+      <link>https://maik.io/notes/2025-11-11-besonders-bequem/</link>
+      <pubDate>Tue, 11 Nov 2025 06:17:06 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-11-11-besonders-bequem/</guid>
+      <description>&lt;p&gt;Andreas Kadler schreibt in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/europa-braucht-einen-verbindlichen-aktionsplan&#34; title=&#34;Deutsch-Französischer EU-Gipfel: Europa braucht einen verbindlichen Aktionsplan - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;Deutsch-Französischer EU-Gipfel: Europa braucht einen verbindlichen Aktionsplan&lt;/a&gt;« für tagesspiegel.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;Vorurteile abbauen, technologische Hürden beseitigen&lt;/strong&gt;
+Ein häufiges Argument lautet: „Kein souveräner Anbieter kann preislich und technisch mit den Hyperscalern mithalten.“ Der &lt;a href=&#34;https://www.bitkom.org/sites/main/files/2025-06/bitkom-pressekonferenz-cloud-report-2025-praesentation.pdf&#34; target=&#34;_blank&#34; &gt;Cloud Report 2025&lt;/a&gt; hat auch diesen Punkt erfasst. 97 Prozent der Unternehmen geben an, dass das Herkunftsland des Providers entscheidend ist, doch zugleich lehnen 65 Prozent Kompromisse bei Preis, Funktionen oder Service ab.&lt;/p&gt;
+&lt;p&gt;Genau hier müssen die Unternehmen und Anbieter ansetzen. Denn allein kann kein deutscher oder europäischer Provider mit den US-Größen mithalten. Europäische Anbieter müssen kooperieren, offene Schnittstellen schaffen und sich auf Standards verständigen. Quelloffene Technologien wie Open Stack oder Kubernetes verhindern Abhängigkeiten und geben Unternehmen die Freiheit, flexibel Services verschiedener Anbieter miteinander zu kombinieren, zwischen Anbietern zu wechseln oder selbst zu hosten. Es braucht keine US-Unternehmen, um die besten Lösungen zu finden. Die Hyperscaler machen es nur besonders bequem, sodass oftmals die Suche nach Alternativen ausbleibt.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Andreas Kadler schreibt in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/europa-braucht-einen-verbindlichen-aktionsplan" title="Deutsch-Französischer EU-Gipfel: Europa braucht einen verbindlichen Aktionsplan - Tagesspiegel Background" target="_blank" >Deutsch-Französischer EU-Gipfel: Europa braucht einen verbindlichen Aktionsplan</a>« für tagesspiegel.de:</p>
+<blockquote>
+<p><strong>Vorurteile abbauen, technologische Hürden beseitigen</strong>
+Ein häufiges Argument lautet: „Kein souveräner Anbieter kann preislich und technisch mit den Hyperscalern mithalten.“ Der <a href="https://www.bitkom.org/sites/main/files/2025-06/bitkom-pressekonferenz-cloud-report-2025-praesentation.pdf" target="_blank" >Cloud Report 2025</a> hat auch diesen Punkt erfasst. 97 Prozent der Unternehmen geben an, dass das Herkunftsland des Providers entscheidend ist, doch zugleich lehnen 65 Prozent Kompromisse bei Preis, Funktionen oder Service ab.</p>
+<p>Genau hier müssen die Unternehmen und Anbieter ansetzen. Denn allein kann kein deutscher oder europäischer Provider mit den US-Größen mithalten. Europäische Anbieter müssen kooperieren, offene Schnittstellen schaffen und sich auf Standards verständigen. Quelloffene Technologien wie Open Stack oder Kubernetes verhindern Abhängigkeiten und geben Unternehmen die Freiheit, flexibel Services verschiedener Anbieter miteinander zu kombinieren, zwischen Anbietern zu wechseln oder selbst zu hosten. Es braucht keine US-Unternehmen, um die besten Lösungen zu finden. Die Hyperscaler machen es nur besonders bequem, sodass oftmals die Suche nach Alternativen ausbleibt.</p>
+</blockquote>
+<p>Souveränität? Gerne, aber bitte ohne Mehrkosten!</p>
+<p>Folgende Deffinition ist auch schön.</p>
+<blockquote>
+<p>Unsere Daten bleiben unter europäischer Kontrolle. Digitale Souveränität bedeutet, den Stecker notfalls selbst ziehen zu können. Und zwar, ohne dass das Land stillsteht.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>very vulnerable</title>
+      <link>https://maik.io/notes/2025-11-01-very-vulnerable/</link>
+      <pubDate>Sat, 01 Nov 2025 23:05:00 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-11-01-very-vulnerable/</guid>
+      <description>&lt;p&gt;Richard Speed schreibt in »&lt;a href=&#34;https://www.theregister.com/2025/10/31/resilience_openinfra_summit/&#34; title=&#34;OpenStack community finds new strength in resilience • The Register&#34; target=&#34;_blank&#34; &gt;OpenStack community finds new strength in resilience&lt;/a&gt;« für theregister.com:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&amp;ldquo;Europe has a very strong dependency on US hyperscale providers, services&amp;hellip; and they realize now that that dependency is potentially going to be leveraged against them, and so they want more local capacity.&amp;rdquo;&lt;/p&gt;
+&lt;p&gt;&amp;ldquo;We spent a decade telling developers to ignore infrastructure because &amp;rsquo;those hyperscalers are going to solve that for us,&amp;rsquo; and now we realize that makes us very vulnerable to a lot of non-desirable outcomes.&amp;rdquo;&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Richard Speed schreibt in »<a href="https://www.theregister.com/2025/10/31/resilience_openinfra_summit/" title="OpenStack community finds new strength in resilience • The Register" target="_blank" >OpenStack community finds new strength in resilience</a>« für theregister.com:</p>
+<blockquote>
+<p>&ldquo;Europe has a very strong dependency on US hyperscale providers, services&hellip; and they realize now that that dependency is potentially going to be leveraged against them, and so they want more local capacity.&rdquo;</p>
+<p>&ldquo;We spent a decade telling developers to ignore infrastructure because &rsquo;those hyperscalers are going to solve that for us,&rsquo; and now we realize that makes us very vulnerable to a lot of non-desirable outcomes.&rdquo;</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Ist nicht beantwortet</title>
+      <link>https://maik.io/notes/2025-10-29-ist-nicht-beantwortet/</link>
+      <pubDate>Wed, 29 Oct 2025 06:20:28 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-10-29-ist-nicht-beantwortet/</guid>
+      <description>&lt;p&gt;Tagesspiegel Background schreibt in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/merz-technologische-souveraenitaet-wird-zur-sicherheitsfrage&#34; title=&#34;Chiphersteller erweitert Produktion: Merz: Technologische Souveränität wird zur Sicherheitsfrage - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;Chiphersteller erweitert Produktion: Merz: Technologische Souveränität wird zur Sicherheitsfrage&lt;/a&gt;«:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Technologische Souveränität sei zu einer zentralen Sicherheitsfrage geworden, sagte der Kanzler. „Ob wir Europäer eine Chance haben, in dieser sich so dramatisch verändernden Zeit unsere Freiheit zu bewahren, unsere Sicherheit zu schützen, unseren Wohlstand zu erhalten und nicht zuletzt auch unsere Demokratien zu erhalten – diese Frage ist nicht beantwortet“, warnte er.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Tagesspiegel Background schreibt in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/merz-technologische-souveraenitaet-wird-zur-sicherheitsfrage" title="Chiphersteller erweitert Produktion: Merz: Technologische Souveränität wird zur Sicherheitsfrage - Tagesspiegel Background" target="_blank" >Chiphersteller erweitert Produktion: Merz: Technologische Souveränität wird zur Sicherheitsfrage</a>«:</p>
+<blockquote>
+<p>Technologische Souveränität sei zu einer zentralen Sicherheitsfrage geworden, sagte der Kanzler. „Ob wir Europäer eine Chance haben, in dieser sich so dramatisch verändernden Zeit unsere Freiheit zu bewahren, unsere Sicherheit zu schützen, unseren Wohlstand zu erhalten und nicht zuletzt auch unsere Demokratien zu erhalten – diese Frage ist nicht beantwortet“, warnte er.</p>
+</blockquote>
+<p>Auch wenn die Aussage zutrifft, bestehen Zweifel an der Integrität des Sprechers.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Provider-Diversifizierung</title>
+      <link>https://maik.io/notes/2025-10-23-provider-diversifizierung/</link>
+      <pubDate>Thu, 23 Oct 2025 16:37:05 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-10-23-provider-diversifizierung/</guid>
+      <description>&lt;p&gt;Achim Sawall schreibt in »&lt;a href=&#34;https://www.golem.de/news/aws-ausfall-bahn-und-telefonica-brauchen-exit-optionen-bei-aws-2510-201442.html&#34; title=&#34;AWS-Ausfall: Bahn und Telefónica brauchen Exit-Optionen bei AWS&#34; target=&#34;_blank&#34; &gt;AWS-Ausfall: Bahn und Telefónica brauchen Exit-Optionen bei AWS&lt;/a&gt;« für golem.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Momentan bestehe kaum eine andere Wahl, weil die Umstellung auf diese Cloudsysteme bereits beschlossen und umgesetzt worden sei. „Die ist nicht ohne größere Aufwände umkehrbar. Allerdings können die Unternehmen schrittweise die Verbindungen lösen“ , sagte er. Dazu gehöre Provider-Diversifizierung: Für Kritis-Funktionen brauche man technische Fallbacks außerhalb von AWS, etwa auf eigenem Bare Metal / Private Cloud oder bei einem zweiten Hyperscaler.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Achim Sawall schreibt in »<a href="https://www.golem.de/news/aws-ausfall-bahn-und-telefonica-brauchen-exit-optionen-bei-aws-2510-201442.html" title="AWS-Ausfall: Bahn und Telefónica brauchen Exit-Optionen bei AWS" target="_blank" >AWS-Ausfall: Bahn und Telefónica brauchen Exit-Optionen bei AWS</a>« für golem.de:</p>
+<blockquote>
+<p>Momentan bestehe kaum eine andere Wahl, weil die Umstellung auf diese Cloudsysteme bereits beschlossen und umgesetzt worden sei. „Die ist nicht ohne größere Aufwände umkehrbar. Allerdings können die Unternehmen schrittweise die Verbindungen lösen“ , sagte er. Dazu gehöre Provider-Diversifizierung: Für Kritis-Funktionen brauche man technische Fallbacks außerhalb von AWS, etwa auf eigenem Bare Metal / Private Cloud oder bei einem zweiten Hyperscaler.</p>
+</blockquote>
+<p>So ist es. In der Debatte um digitale Souveränität geht es nicht darum, amerikanische oder chinesische Anbieter zu meiden. Es geht um Unabhängigkeit und Entscheidungsfreiheit. Ein einfacher Fallback hätte die Ausfälle bei AWS schon abgemildert. Dafür muss man nicht jede Infrastruktur doppelt aufbauen. Vielleicht reicht es, Verträge zu schließen, die nur dann greifen, wenn sie wirklich gebraucht werden.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Nicht die Postleitzahl des Rechenzentrums</title>
+      <link>https://maik.io/notes/2025-10-07-nicht-die-postleitzahl-des-rechenzentrums/</link>
+      <pubDate>Tue, 07 Oct 2025 06:10:29 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-10-07-nicht-die-postleitzahl-des-rechenzentrums/</guid>
+      <description>&lt;p&gt;Elias Schneider schreibt in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/digitale-souveraenitaet-ist-kein-selbstlaeufer&#34; title=&#34;Verschlüsselung und Datensicherheit: Digitale Souveränität ist kein Selbstläufer - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;Verschlüsselung und Datensicherheit: Digitale Souveränität ist kein Selbstläufer&lt;/a&gt;« für tagesspiegel.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Server können mitten in Deutschland stehen und dennoch außerhalb unserer Kontrolle sein. Zwar gilt auf Servern in Europa europäisches Datenschutzrecht, gleichzeitig aber greifen extraterritoriale Vorschriften wie der US Cloud Act oder Chinas Data Security Law. Sie verpflichten Anbieter, auf Anforderung der eigenen Behörden Daten herauszugeben, inklusive der Schlüssel, wenn diese beim Anbieter liegen. So entsteht eine paradoxe Situation: Die Daten stehen in Frankfurt oder Paris, aber die Kontrolle darüber kann in Washington oder Peking liegen. Das Problem ist nicht die Postleitzahl des Rechenzentrums, sondern fehlende technische Selbstbestimmung.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Elias Schneider schreibt in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/digitale-souveraenitaet-ist-kein-selbstlaeufer" title="Verschlüsselung und Datensicherheit: Digitale Souveränität ist kein Selbstläufer - Tagesspiegel Background" target="_blank" >Verschlüsselung und Datensicherheit: Digitale Souveränität ist kein Selbstläufer</a>« für tagesspiegel.de:</p>
+<blockquote>
+<p>Server können mitten in Deutschland stehen und dennoch außerhalb unserer Kontrolle sein. Zwar gilt auf Servern in Europa europäisches Datenschutzrecht, gleichzeitig aber greifen extraterritoriale Vorschriften wie der US Cloud Act oder Chinas Data Security Law. Sie verpflichten Anbieter, auf Anforderung der eigenen Behörden Daten herauszugeben, inklusive der Schlüssel, wenn diese beim Anbieter liegen. So entsteht eine paradoxe Situation: Die Daten stehen in Frankfurt oder Paris, aber die Kontrolle darüber kann in Washington oder Peking liegen. Das Problem ist nicht die Postleitzahl des Rechenzentrums, sondern fehlende technische Selbstbestimmung.</p>
+</blockquote>
+<p>Starke Zusammenfassung, und auch die Schlussworte treffen genau ins Schwarze.</p>
+<blockquote>
+<p>Digitale Souveränität ist kein politisches Schlagwort, sondern ein technischer Zustand. Sie entsteht nicht durch Standortpolitik, sondern durch Verschlüsselung, offene Standards und den Mut, eigene Lösungen einzusetzen.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Willen zur Umsetzung</title>
+      <link>https://maik.io/notes/2025-08-21-willen-zur-umsetzung/</link>
+      <pubDate>Thu, 21 Aug 2025 16:44:18 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-08-21-willen-zur-umsetzung/</guid>
+      <description>&lt;p&gt;Björn Wessel schreibt in »&lt;a href=&#34;https://www.egovernment.de/souveraene-verwaltungs-it-von-der-strategie-zur-praxis-a-dfd43cf75070a39ddcee43174087b61e/&#34; title=&#34;Souveräne Verwaltungs-IT – von der Strategie zur Praxis&#34; target=&#34;_blank&#34; &gt;Souveräne Verwaltungs-IT – von der Strategie zur Praxis&lt;/a&gt;« für egovernment.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Souveränität entsteht durch klare Strategien, verlässliche Strukturen und den festen Willen zur Umsetzung. Technisch basiert sie auf Offenheit, Transparenz, Kontrolle und Unabhängigkeit. Wer diese Grundsätze verfolgt, schafft eine digitale Verwaltung, die sicher, anpassungsfähig und zukunftsfähig ist.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Eine wirklich gelungene Zusammenfassung. Der Artikel ist wertvoll, weil er die Dinge klar und verständlich auf den Punkt bringt.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Björn Wessel schreibt in »<a href="https://www.egovernment.de/souveraene-verwaltungs-it-von-der-strategie-zur-praxis-a-dfd43cf75070a39ddcee43174087b61e/" title="Souveräne Verwaltungs-IT – von der Strategie zur Praxis" target="_blank" >Souveräne Verwaltungs-IT – von der Strategie zur Praxis</a>« für egovernment.de:</p>
+<blockquote>
+<p>Souveränität entsteht durch klare Strategien, verlässliche Strukturen und den festen Willen zur Umsetzung. Technisch basiert sie auf Offenheit, Transparenz, Kontrolle und Unabhängigkeit. Wer diese Grundsätze verfolgt, schafft eine digitale Verwaltung, die sicher, anpassungsfähig und zukunftsfähig ist.</p>
+</blockquote>
+<p>Eine wirklich gelungene Zusammenfassung. Der Artikel ist wertvoll, weil er die Dinge klar und verständlich auf den Punkt bringt.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Eigene digitale Souveränität</title>
+      <link>https://maik.io/notes/2025-06-19-eigene-digitale-souveraenitaet/</link>
+      <pubDate>Thu, 19 Jun 2025 06:50:22 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-06-19-eigene-digitale-souveraenitaet/</guid>
+      <description>&lt;p&gt;Die EU-Kommission will ihre Cloud-Dienste schrittweise von Microsoft Azure auf europäische Anbieter wie OVH Cloud umstellen, um die eigene digitale Souveränität zu stärken. Details gibt im Artikel, leider hinter einer Paywall.
+&lt;a href=&#34;https://www.euractiv.com/section/tech/news/scoop-commission-eyes-ditching-microsoft-azure-for-frances-ovhcloud-over-digital-sovereignty-fears/&#34; title=&#34;EXCLUSIVE: Commission eyes ditching Microsoft Azure for France&amp;#39;s OVHcloud over digital sovereignty fears&#34; target=&#34;_blank&#34; &gt;Commission eyes ditching Microsoft Azure for France&amp;rsquo;s OVHcloud over digital sovereignty fears&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Die EU-Kommission will ihre Cloud-Dienste schrittweise von Microsoft Azure auf europäische Anbieter wie OVH Cloud umstellen, um die eigene digitale Souveränität zu stärken. Details gibt im Artikel, leider hinter einer Paywall.
+<a href="https://www.euractiv.com/section/tech/news/scoop-commission-eyes-ditching-microsoft-azure-for-frances-ovhcloud-over-digital-sovereignty-fears/" title="EXCLUSIVE: Commission eyes ditching Microsoft Azure for France&#39;s OVHcloud over digital sovereignty fears" target="_blank" >Commission eyes ditching Microsoft Azure for France&rsquo;s OVHcloud over digital sovereignty fears</a></p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

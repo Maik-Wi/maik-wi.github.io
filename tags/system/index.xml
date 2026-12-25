@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>system on maik.io</title>
+    <link>https://maik.io/tags/system/</link>
+    <description>Recent content in system on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Mon, 24 Mar 2025 07:14:16 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/system/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>EU OS</title>
+      <link>https://maik.io/notes/2025-03-24-eu-os/</link>
+      <pubDate>Mon, 24 Mar 2025 07:14:16 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-03-24-eu-os/</guid>
+      <description>&lt;p&gt;Eine Linux Distribution für die öffentliche Verwaltung in Europa. Das Peojekt »&lt;a href=&#34;https://eu-os.gitlab.io/&#34; title=&#34;EU OS&#34; target=&#34;_blank&#34; &gt;EU OS&lt;/a&gt;« sollte man im Auge behalten.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Eine Linux Distribution für die öffentliche Verwaltung in Europa. Das Peojekt »<a href="https://eu-os.gitlab.io/" title="EU OS" target="_blank" >EU OS</a>« sollte man im Auge behalten.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>NeoHtop</title>
+      <link>https://maik.io/notes/2025-03-15-neohtop/</link>
+      <pubDate>Sat, 15 Mar 2025 12:46:48 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-03-15-neohtop/</guid>
+      <description>&lt;p&gt;Kommandozeilenwerkzeuge wie &lt;code&gt;top&lt;/code&gt; und &lt;code&gt;htop&lt;/code&gt; ermöglichen die Überwachung von Systemressourcen wie CPU- und Speichernutzung. Als eigenständige hübsche grafische Benutzeroberfläche bietet »&lt;a href=&#34;https://abdenasser.github.io/neohtop/&#34; title=&#34;Monitor Your System With Style - A beautiful, lightning-fast cross-platform system monitor.&#34; target=&#34;_blank&#34; &gt;NeoHtop&lt;/a&gt;« eine ansprechende und informative Alternative, ähnlich den Funktionen von &lt;code&gt;htop&lt;/code&gt;.&lt;/p&gt;
+&lt;p&gt;NeoHtop ist &lt;a href=&#34;https://github.com/Abdenasser/neohtop&#34; title=&#34;Abdenasser/neohtop: 💪🏻 system monitoring on steroids&#34; target=&#34;_blank&#34; &gt;Open Source&lt;/a&gt; und kompatibel mit Unix-basierten Systemen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Kommandozeilenwerkzeuge wie <code>top</code> und <code>htop</code> ermöglichen die Überwachung von Systemressourcen wie CPU- und Speichernutzung. Als eigenständige hübsche grafische Benutzeroberfläche bietet »<a href="https://abdenasser.github.io/neohtop/" title="Monitor Your System With Style - A beautiful, lightning-fast cross-platform system monitor." target="_blank" >NeoHtop</a>« eine ansprechende und informative Alternative, ähnlich den Funktionen von <code>htop</code>.</p>
+<p>NeoHtop ist <a href="https://github.com/Abdenasser/neohtop" title="Abdenasser/neohtop: 💪🏻 system monitoring on steroids" target="_blank" >Open Source</a> und kompatibel mit Unix-basierten Systemen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Als unzustellbar abstempeln</title>
+      <link>https://maik.io/notes/2024-11-07-als-unzustellbar-abstempeln/</link>
+      <pubDate>Thu, 07 Nov 2024 06:22:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-11-07-als-unzustellbar-abstempeln/</guid>
+      <description>&lt;p&gt;Diese Meldung zeigt uns zwei wichtige Aspekte: Erstens ist die Zeitumstellung in der IT immer noch eine ungelöste Herausforderung. Zweitens haben Digitalisierung und Automatisierung bei der Post bisher keinen nennenswerten Einzug gehalten.&lt;/p&gt;
+&lt;p&gt;Werner Pluta schreibt in »&lt;a href=&#34;https://www.golem.de/news/systemfehler-bei-zeitumstellung-finanzverwaltung-verschickt-1-700-identische-briefe-2411-190533.html&#34; title=&#34;Systemfehler bei Zeitumstellung: Finanzverwaltung verschickt 1.700 identische Briefe&#34; target=&#34;_blank&#34; &gt;Systemfehler bei Zeitumstellung: Finanzverwaltung verschickt 1.700 identische Briefe&lt;/a&gt;« für golem.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Er müsste dann alle Briefe als unzustellbar abstempeln, das sei zeitlich nicht zu schaffen, begründete er die Ablehnung.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Diese Meldung zeigt uns zwei wichtige Aspekte: Erstens ist die Zeitumstellung in der IT immer noch eine ungelöste Herausforderung. Zweitens haben Digitalisierung und Automatisierung bei der Post bisher keinen nennenswerten Einzug gehalten.</p>
+<p>Werner Pluta schreibt in »<a href="https://www.golem.de/news/systemfehler-bei-zeitumstellung-finanzverwaltung-verschickt-1-700-identische-briefe-2411-190533.html" title="Systemfehler bei Zeitumstellung: Finanzverwaltung verschickt 1.700 identische Briefe" target="_blank" >Systemfehler bei Zeitumstellung: Finanzverwaltung verschickt 1.700 identische Briefe</a>« für golem.de</p>
+<blockquote>
+<p>Er müsste dann alle Briefe als unzustellbar abstempeln, das sei zeitlich nicht zu schaffen, begründete er die Ablehnung.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>AI makes mistakes</title>
+      <link>https://maik.io/notes/2024-11-04-ai-makes-mistakes/</link>
+      <pubDate>Mon, 04 Nov 2024 17:18:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2024-11-04-ai-makes-mistakes/</guid>
+      <description>&lt;p&gt;Im Mozilla Blog beleuchtet Kristina Bravo die kritischen Aspekte rund um das Thema Künstliche Intelligenz. Ein Gedanke, der mich besonders beschäftigt: Vielen Menschen ist vermutlich gar nicht bewusst, wie sehr KI bereits ihr tägliches Leben beeinflusst.&lt;/p&gt;
+&lt;p&gt;Kristina Bravo schreibt in »&lt;a href=&#34;https://blog.mozilla.org/en/mozilla/ai/ai-bias-gemma-galdon-clavell/&#34; title=&#34;The AI problem we can’t ignore | The Mozilla Blog&#34; target=&#34;_blank&#34; &gt;The AI problem we can’t ignore&lt;/a&gt;« für mozilla.org&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;What can someone do if an AI system affects them, but they don’t fully understand how it works?&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Unfortunately, not much right now. Often, people don’t even know an AI system made a decision about their lives. And there aren’t many mechanisms in place for contesting those decisions. It’s different from buying a faulty product, where you have recourse. If AI makes a decision you don’t agree with, there’s very little you can do. That’s one of the biggest challenges we need to address — creating systems of accountability for when AI makes mistakes.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Im Mozilla Blog beleuchtet Kristina Bravo die kritischen Aspekte rund um das Thema Künstliche Intelligenz. Ein Gedanke, der mich besonders beschäftigt: Vielen Menschen ist vermutlich gar nicht bewusst, wie sehr KI bereits ihr tägliches Leben beeinflusst.</p>
+<p>Kristina Bravo schreibt in »<a href="https://blog.mozilla.org/en/mozilla/ai/ai-bias-gemma-galdon-clavell/" title="The AI problem we can’t ignore | The Mozilla Blog" target="_blank" >The AI problem we can’t ignore</a>« für mozilla.org</p>
+<blockquote>
+<p><strong>What can someone do if an AI system affects them, but they don’t fully understand how it works?</strong></p>
+<p>Unfortunately, not much right now. Often, people don’t even know an AI system made a decision about their lives. And there aren’t many mechanisms in place for contesting those decisions. It’s different from buying a faulty product, where you have recourse. If AI makes a decision you don’t agree with, there’s very little you can do. That’s one of the biggest challenges we need to address — creating systems of accountability for when AI makes mistakes.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Verändert sich schneller</title>
+      <link>https://maik.io/notes/2024-08-31-veraendert-sich-schneller/</link>
+      <pubDate>Sat, 31 Aug 2024 22:24:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-08-31-veraendert-sich-schneller/</guid>
+      <description>&lt;p&gt;David Zauner schreibt in »&lt;a href=&#34;https://www.klimareporter.de/erdsystem/wenn-klimaforscher-innen-nervoes-werden&#34; title=&#34;Wenn Klimaforscher:innen nervös werden&#34; target=&#34;_blank&#34; &gt;Wenn Klimaforscher:innen nervös werden&lt;/a&gt;« für klimareporter.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Es ist besonders ein Satz, auf den Rockström in seinem Vortrag immer wieder zurückkehrt. &amp;ldquo;Erdsystem- und Klimawissenschaftler werden immer nervöser.&amp;rdquo; Denn der Planet, so Rockström, verändert sich schneller, als sie erwartet hätten.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>David Zauner schreibt in »<a href="https://www.klimareporter.de/erdsystem/wenn-klimaforscher-innen-nervoes-werden" title="Wenn Klimaforscher:innen nervös werden" target="_blank" >Wenn Klimaforscher:innen nervös werden</a>« für klimareporter.de</p>
+<blockquote>
+<p>Es ist besonders ein Satz, auf den Rockström in seinem Vortrag immer wieder zurückkehrt. &ldquo;Erdsystem- und Klimawissenschaftler werden immer nervöser.&rdquo; Denn der Planet, so Rockström, verändert sich schneller, als sie erwartet hätten.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Hyfetch</title>
+      <link>https://maik.io/notes/2024-05-01-hyfetch/</link>
+      <pubDate>Wed, 01 May 2024 09:56:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-05-01-hyfetch/</guid>
+      <description>&lt;p&gt;Das Tool &lt;code&gt;neofetch‌&lt;/code&gt; stellt Systeminformationen auf der Kommandozeile ansprechend dar. Nachdem die Entwicklung von &lt;a href=&#34;https://github.com/dylanaraps/neofetch&#34; title=&#34;GitHub - dylanaraps/neofetch: A command-line system information tool written in bash 3.2&amp;#43;&#34; target=&#34;_blank&#34; &gt;Neofetch&lt;/a&gt; ins Stocken geraten war, hat der Entwickler am 26. April 2024 das Repository archiviert, was bedeutet, dass das Tool nicht mehr aktiv weiterentwickelt wird. Eine empfehlenswerte Alternative ist &lt;code&gt;hyfetch&lt;/code&gt;, ein Fork von Neofetch, der aktiv weiterentwickelt wird. Weitere Informationen finden Sie unter &lt;a href=&#34;https://github.com/hykilpikonna/hyfetch&#34; target=&#34;_blank&#34; &gt;Hyfetch&lt;/a&gt;.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Das Tool <code>neofetch‌</code> stellt Systeminformationen auf der Kommandozeile ansprechend dar. Nachdem die Entwicklung von <a href="https://github.com/dylanaraps/neofetch" title="GitHub - dylanaraps/neofetch: A command-line system information tool written in bash 3.2&#43;" target="_blank" >Neofetch</a> ins Stocken geraten war, hat der Entwickler am 26. April 2024 das Repository archiviert, was bedeutet, dass das Tool nicht mehr aktiv weiterentwickelt wird. Eine empfehlenswerte Alternative ist <code>hyfetch</code>, ein Fork von Neofetch, der aktiv weiterentwickelt wird. Weitere Informationen finden Sie unter <a href="https://github.com/hykilpikonna/hyfetch" target="_blank" >Hyfetch</a>.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

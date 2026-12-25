@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>reminders on maik.io</title>
+    <link>https://maik.io/tags/reminders/</link>
+    <description>Recent content in reminders on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Sat, 26 Oct 2024 12:58:24 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/reminders/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Reminders MenuBar</title>
+      <link>https://maik.io/notes/2024-10-26-reminders-menubar/</link>
+      <pubDate>Sat, 26 Oct 2024 12:58:24 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-10-26-reminders-menubar/</guid>
+      <description>&lt;p&gt;Für alle, die macOS nutzen und gerne mit der Erinnerungen-App arbeiten, habe ich einen hilfreichen Tipp für eine praktische Open-Source-Anwendung:&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://github.com/DamascenoRafael/reminders-menubar&#34; target=&#34;_blank&#34; &gt;Reminders MenuBar&lt;/a&gt; ist eine einfache Menüleisten-App für macOS. Mit dieser Anwendung kannst du schnell und unkompliziert neue Erinnerungen hinzufügen oder bestehende abhaken. Entwickelt wurde sie mit SwiftUI, und sie nutzt die Apple Erinnerungen als Quelle.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Für alle, die macOS nutzen und gerne mit der Erinnerungen-App arbeiten, habe ich einen hilfreichen Tipp für eine praktische Open-Source-Anwendung:</p>
+<p><a href="https://github.com/DamascenoRafael/reminders-menubar" target="_blank" >Reminders MenuBar</a> ist eine einfache Menüleisten-App für macOS. Mit dieser Anwendung kannst du schnell und unkompliziert neue Erinnerungen hinzufügen oder bestehende abhaken. Entwickelt wurde sie mit SwiftUI, und sie nutzt die Apple Erinnerungen als Quelle.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

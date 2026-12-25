@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>fonts on maik.io</title>
+    <link>https://maik.io/tags/fonts/</link>
+    <description>Recent content in fonts on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Sun, 15 Nov 2026 10:38:50 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/fonts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>PixelFonts</title>
+      <link>https://maik.io/notes/2026-11-15-pixelfonts/</link>
+      <pubDate>Sun, 15 Nov 2026 10:38:50 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-11-15-pixelfonts/</guid>
+      <description>&lt;p&gt;Bei kleinen Displays ist der Platz für Text begrenzt. »&lt;a href=&#34;https://github.com/mcer12/PixelFonts&#34; title=&#34;PixelFonts&#34; target=&#34;_blank&#34; &gt;PixelFonts&lt;/a&gt;« bietet dafür schmale, kompakte Schriftarten, die mit AdafruitGFX und u8g2 kompatibel sind und mehr Zeichen pro Zeile ermöglichen. Durch Skalierung und größere Abstände zwischen den Pixeln lässt sich das Erscheinungsbild anpassen, etwa für eine Retro-Arcade-Optik. Die Schriften unterstützen mehrere Sprachen und steht unter MIT License.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Bei kleinen Displays ist der Platz für Text begrenzt. »<a href="https://github.com/mcer12/PixelFonts" title="PixelFonts" target="_blank" >PixelFonts</a>« bietet dafür schmale, kompakte Schriftarten, die mit AdafruitGFX und u8g2 kompatibel sind und mehr Zeichen pro Zeile ermöglichen. Durch Skalierung und größere Abstände zwischen den Pixeln lässt sich das Erscheinungsbild anpassen, etwa für eine Retro-Arcade-Optik. Die Schriften unterstützen mehrere Sprachen und steht unter MIT License.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Better Monospace</title>
+      <link>https://maik.io/notes/2026-01-20-better-monospace/</link>
+      <pubDate>Tue, 20 Jan 2026 18:07:08 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-01-20-better-monospace/</guid>
+      <description>&lt;p&gt;Vor &lt;a href=&#34;https://maik.io/notes/2009-08-12-better-helvetica/&#34; title=&#34;Better Helvetica | maik.io&#34; target=&#34;_blank&#34; &gt;langer Zeit&lt;/a&gt; hatte ich mir einmal CSS-Code notiert, der Helvetica oder ähnliche Schriftarten nutzt, sofern sie lokal auf dem jeweiligen System verfügbar sind. Kürzlich brauchte ich etwas Vergleichbares für Code, also Schriftarten mit fester Laufweite. Nach etwas Recherche bin ich auf folgenden Code gekommen.&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-css&#34; data-lang=&#34;css&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;nt&#34;&gt;font-family&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;:&lt;/span&gt; &lt;span class=&#34;nt&#34;&gt;ui-monospace&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;nt&#34;&gt;SFMono-Regular&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;s2&#34;&gt;&amp;#34;SF Mono&amp;#34;&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;,&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;             &lt;span class=&#34;nt&#34;&gt;Menlo&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;nt&#34;&gt;Monaco&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;,&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;             &lt;span class=&#34;nt&#34;&gt;Consolas&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;s2&#34;&gt;&amp;#34;Cascadia Mono&amp;#34;&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;,&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;             &lt;span class=&#34;s2&#34;&gt;&amp;#34;Liberation Mono&amp;#34;&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;s2&#34;&gt;&amp;#34;DejaVu Sans Mono&amp;#34;&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;,&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;             &lt;span class=&#34;s2&#34;&gt;&amp;#34;Courier New&amp;#34;&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;nt&#34;&gt;monospace&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Vor <a href="https://maik.io/notes/2009-08-12-better-helvetica/" title="Better Helvetica | maik.io" target="_blank" >langer Zeit</a> hatte ich mir einmal CSS-Code notiert, der Helvetica oder ähnliche Schriftarten nutzt, sofern sie lokal auf dem jeweiligen System verfügbar sind. Kürzlich brauchte ich etwas Vergleichbares für Code, also Schriftarten mit fester Laufweite. Nach etwas Recherche bin ich auf folgenden Code gekommen.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-css" data-lang="css"><span class="line"><span class="cl"><span class="nt">font-family</span><span class="o">:</span> <span class="nt">ui-monospace</span><span class="o">,</span> <span class="nt">SFMono-Regular</span><span class="o">,</span> <span class="s2">&#34;SF Mono&#34;</span><span class="o">,</span>
+</span></span><span class="line"><span class="cl">             <span class="nt">Menlo</span><span class="o">,</span> <span class="nt">Monaco</span><span class="o">,</span>
+</span></span><span class="line"><span class="cl">             <span class="nt">Consolas</span><span class="o">,</span> <span class="s2">&#34;Cascadia Mono&#34;</span><span class="o">,</span>
+</span></span><span class="line"><span class="cl">             <span class="s2">&#34;Liberation Mono&#34;</span><span class="o">,</span> <span class="s2">&#34;DejaVu Sans Mono&#34;</span><span class="o">,</span>
+</span></span><span class="line"><span class="cl">             <span class="s2">&#34;Courier New&#34;</span><span class="o">,</span> <span class="nt">monospace</span><span class="o">;</span>
+</span></span></code></pre></div>]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Testen von Mailanwendungen</title>
+      <link>https://maik.io/notes/2025-01-04-testen-von-mailanwendungen/</link>
+      <pubDate>Sat, 04 Jan 2025 21:43:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-01-04-testen-von-mailanwendungen/</guid>
+      <description>&lt;p&gt;Durch den Einsatz von CSS ist es möglich, Nutzer eindeutig zu identifizieren. Unabhängig davon, ob die Nutzung von Cookies weiterhin reguliert oder verboten werden, zeichnet sich bereits ab, dass Nachfolgetechnologien bereitstehen, um ähnliche Funktionen zu übernehmen.&lt;/p&gt;
+&lt;p&gt;Annabelle Theobald schreibt in »&lt;a href=&#34;https://idw-online.de/de/news845262&#34; title=&#34;Digitaler Fingerabdruck: CSS eröffnet neue Möglichkeiten zum Nutzer:innen-Tracking&#34; target=&#34;_blank&#34; &gt;Digitaler Fingerabdruck: CSS eröffnet neue Möglichkeiten zum Nutzer:innen-Tracking&lt;/a&gt;« für idw-online.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Noch spannender war für ihn aber das Testen von Mailanwendungen. Denn während JavaScript von vielen Mailclients standardmäßig blockiert wird, ist der Einsatz von CSS bislang nicht begrenzt. „Wir haben 21 Mailclients untersucht, darunter sowohl Android- und iOS- als auch Desktop und Web-Clients. In neun Fällen konnten wir alle unsere Techniken erfolgreich einsetzen und so Informationen über die Nutzenden sammeln. 18 der 21 Mailclients davon waren für mindestens eine bestimmte Technik anfällig“, erklärt&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Durch den Einsatz von CSS ist es möglich, Nutzer eindeutig zu identifizieren. Unabhängig davon, ob die Nutzung von Cookies weiterhin reguliert oder verboten werden, zeichnet sich bereits ab, dass Nachfolgetechnologien bereitstehen, um ähnliche Funktionen zu übernehmen.</p>
+<p>Annabelle Theobald schreibt in »<a href="https://idw-online.de/de/news845262" title="Digitaler Fingerabdruck: CSS eröffnet neue Möglichkeiten zum Nutzer:innen-Tracking" target="_blank" >Digitaler Fingerabdruck: CSS eröffnet neue Möglichkeiten zum Nutzer:innen-Tracking</a>« für idw-online.de</p>
+<blockquote>
+<p>Noch spannender war für ihn aber das Testen von Mailanwendungen. Denn während JavaScript von vielen Mailclients standardmäßig blockiert wird, ist der Einsatz von CSS bislang nicht begrenzt. „Wir haben 21 Mailclients untersucht, darunter sowohl Android- und iOS- als auch Desktop und Web-Clients. In neun Fällen konnten wir alle unsere Techniken erfolgreich einsetzen und so Informationen über die Nutzenden sammeln. 18 der 21 Mailclients davon waren für mindestens eine bestimmte Technik anfällig“, erklärt</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Dyslexie</title>
+      <link>https://maik.io/notes/2022-06-24-dyslexie/</link>
+      <pubDate>Fri, 24 Jun 2022 22:00:36 +0100</pubDate>
+      <guid>https://maik.io/notes/2022-06-24-dyslexie/</guid>
+      <description>&lt;p&gt;Entgegen mancher Annahmen hilft die spezielle Schriftart „Dyslexie“ Menschen mit Legasthenie laut einer Studie statistisch nicht beim Lesen.&lt;/p&gt;
+&lt;p&gt;Youki Terada schreibt in »&lt;a href=&#34;https://www.edutopia.org/article/do-dyslexia-fonts-actually-work&#34; title=&#34;Do Dyslexia Fonts Actually Work?&#34; target=&#34;_blank&#34; &gt;Do Dyslexia Fonts Actually Work?&lt;/a&gt;« für edutopia.org:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;In a separate 2018 study, researchers compared another popular dyslexia font—Dyslexie, which charges a fee for usage—with Arial and Times New Roman and found no benefit to reading accuracy and speed. As with the previous dyslexia font, children expressed a preference for the mainstream fonts. “All in all, the font Dyslexie, developed to facilitate the reading of dyslexic people, does not have the desired effect,” the researchers concluded. “Children with dyslexia do not read better when text is printed in the font Dyslexie than when text is printed in Arial or Times New Roman.”&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Entgegen mancher Annahmen hilft die spezielle Schriftart „Dyslexie“ Menschen mit Legasthenie laut einer Studie statistisch nicht beim Lesen.</p>
+<p>Youki Terada schreibt in »<a href="https://www.edutopia.org/article/do-dyslexia-fonts-actually-work" title="Do Dyslexia Fonts Actually Work?" target="_blank" >Do Dyslexia Fonts Actually Work?</a>« für edutopia.org:</p>
+<blockquote>
+<p>In a separate 2018 study, researchers compared another popular dyslexia font—Dyslexie, which charges a fee for usage—with Arial and Times New Roman and found no benefit to reading accuracy and speed. As with the previous dyslexia font, children expressed a preference for the mainstream fonts. “All in all, the font Dyslexie, developed to facilitate the reading of dyslexic people, does not have the desired effect,” the researchers concluded. “Children with dyslexia do not read better when text is printed in the font Dyslexie than when text is printed in Arial or Times New Roman.”</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Programming Fonts</title>
+      <link>https://maik.io/notes/2022-03-24-programming-fonts/</link>
+      <pubDate>Thu, 24 Mar 2022 14:46:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2022-03-24-programming-fonts/</guid>
+      <description>&lt;p&gt;Ich würde mal behaupten, jeder, der hin und wieder programmiert, hat auch seine favorisierte Schriftart und sicher auch ein Farbtemplate. Aber welche Schriftart passt gut zum Farblayout?&lt;/p&gt;
+&lt;p&gt;Das folgende Tool bietet euch einen schnellen Überblick und lässt euch schnell verschiedene Kombinationen durchtesten. Was gefällt, kann dann heruntergeladen werden.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://www.programmingfonts.org/&#34; title=&#34;Try out the best and newest monospace fonts for code&#34; target=&#34;_blank&#34; &gt;Programming Fonts - Test Drive&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Ich würde mal behaupten, jeder, der hin und wieder programmiert, hat auch seine favorisierte Schriftart und sicher auch ein Farbtemplate. Aber welche Schriftart passt gut zum Farblayout?</p>
+<p>Das folgende Tool bietet euch einen schnellen Überblick und lässt euch schnell verschiedene Kombinationen durchtesten. Was gefällt, kann dann heruntergeladen werden.</p>
+<p><a href="https://www.programmingfonts.org/" title="Try out the best and newest monospace fonts for code" target="_blank" >Programming Fonts - Test Drive</a></p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>IBM Plex</title>
+      <link>https://maik.io/notes/2017-11-24-ibm-plex/</link>
+      <pubDate>Fri, 24 Nov 2017 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2017-11-24-ibm-plex/</guid>
+      <description>&lt;p&gt;IBM stellt mit &lt;a href=&#34;https://ibm.github.io/type/&#34; target=&#34;_blank&#34; &gt;IBM Plex&lt;/a&gt; eine wirklich hübsche und Helvetica-ähnliche Schrift zur Verfügung.&lt;/p&gt;
+&lt;p&gt;Die Schriftart ist &lt;a href=&#34;https://github.com/IBM/type&#34; target=&#34;_blank&#34; &gt;Open Source&lt;/a&gt; und darf heruntergeladen und genutzt werden. IBM wünscht sich eine möglichst weite Verbreitung der Schriftart.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://www.designtagebuch.de/wird-ibm-plex-die-neue-helvetica/&#34; target=&#34;_blank&#34; &gt;Thanks Achim&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>IBM stellt mit <a href="https://ibm.github.io/type/" target="_blank" >IBM Plex</a> eine wirklich hübsche und Helvetica-ähnliche Schrift zur Verfügung.</p>
+<p>Die Schriftart ist <a href="https://github.com/IBM/type" target="_blank" >Open Source</a> und darf heruntergeladen und genutzt werden. IBM wünscht sich eine möglichst weite Verbreitung der Schriftart.</p>
+<p><a href="https://www.designtagebuch.de/wird-ibm-plex-die-neue-helvetica/" target="_blank" >Thanks Achim</a></p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>WOFF endlich Webstandart</title>
+      <link>https://maik.io/notes/2012-12-14-woff-endlich-webstandart/</link>
+      <pubDate>Fri, 14 Dec 2012 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2012-12-14-woff-endlich-webstandart/</guid>
+      <description>&lt;p&gt;heise.de schreibt in »&lt;a href=&#34;http://www.heise.de/ix/meldung/Webfonts-WOFF-endlich-verabschiedet-1769371.html&#34; target=&#34;_blank&#34; &gt;Webfonts: WOFF endlich verabschiedet&lt;/a&gt;«:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Heute sind es nach den Angaben von caniuse.com lediglich noch Opera Mini und der Android-Browser, die mit den Webschriften nicht umgehen können. Der Internet Explorer ist seit Version 9.0 dabei.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Zuallererst einmal &lt;a href=&#34;http://youtu.be/n_w4oSCJIQk&#34; target=&#34;_blank&#34; &gt;Yay!&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Damit werde ich ab jetzt nur noch WOFF als Font in Websites implementieren. Scheiß auf alte Browser und den Opera Mini.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>heise.de schreibt in »<a href="http://www.heise.de/ix/meldung/Webfonts-WOFF-endlich-verabschiedet-1769371.html" target="_blank" >Webfonts: WOFF endlich verabschiedet</a>«:</p>
+<blockquote>
+<p>Heute sind es nach den Angaben von caniuse.com lediglich noch Opera Mini und der Android-Browser, die mit den Webschriften nicht umgehen können. Der Internet Explorer ist seit Version 9.0 dabei.</p>
+</blockquote>
+<p>Zuallererst einmal <a href="http://youtu.be/n_w4oSCJIQk" target="_blank" >Yay!</a></p>
+<p>Damit werde ich ab jetzt nur noch WOFF als Font in Websites implementieren. Scheiß auf alte Browser und den Opera Mini.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Adobes erste freie Font bei Google Webfonts</title>
+      <link>https://maik.io/notes/2012-08-06-adobes-erste-freie-font-bei-google-webfonts/</link>
+      <pubDate>Mon, 06 Aug 2012 09:32:45 +0000</pubDate>
+      <guid>https://maik.io/notes/2012-08-06-adobes-erste-freie-font-bei-google-webfonts/</guid>
+      <description>&lt;p&gt;»&lt;a href=&#34;http://www.google.com/webfonts/specimen/Source&amp;#43;Sans&amp;#43;Pro&#34; target=&#34;_blank&#34; &gt;Google Web Fonts Source Sans Pro&lt;/a&gt;« auf google.com&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Source® Sans Pro, Adobe’s first open source typeface family, was designed by Paul D. Hunt. It is a sans serif typeface intended to work well in user interfaces.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Schön das auch ein Software-Riese wie Adobe frei Schriftarten für die Nutzung im Web anbietet. Nur so kann es eine bessere Zukunft für Webentwicklung geben. &amp;lt;3&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>»<a href="http://www.google.com/webfonts/specimen/Source&#43;Sans&#43;Pro" target="_blank" >Google Web Fonts Source Sans Pro</a>« auf google.com</p>
+<blockquote>
+<p>Source® Sans Pro, Adobe’s first open source typeface family, was designed by Paul D. Hunt. It is a sans serif typeface intended to work well in user interfaces.</p>
+</blockquote>
+<p>Schön das auch ein Software-Riese wie Adobe frei Schriftarten für die Nutzung im Web anbietet. Nur so kann es eine bessere Zukunft für Webentwicklung geben. &lt;3</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

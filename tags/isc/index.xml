@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>isc on maik.io</title>
+    <link>https://maik.io/tags/isc/</link>
+    <description>Recent content in isc on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Fri, 27 Dec 2024 17:02:43 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/isc/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Open-Source-Lizenzen des Jahres 2024</title>
+      <link>https://maik.io/notes/2024-12-27-open-source-lizenzen-des-jahres-2024/</link>
+      <pubDate>Fri, 27 Dec 2024 17:02:43 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-12-27-open-source-lizenzen-des-jahres-2024/</guid>
+      <description>&lt;p&gt;Die Open Source Initiative hat die meistgenutzten &lt;a href=&#34;https://opensource.org/blog/top-open-source-licenses-in-2024&#34; title=&#34;Top Open Source licenses in 2024&#34; target=&#34;_blank&#34; &gt;Open-Source-Lizenzen des Jahres 2024&lt;/a&gt; veröffentlicht. Wenig überraschend dominieren permissive Lizenzen die Liste.&lt;/p&gt;
+&lt;p&gt;Diese Lizenzen zeichnen sich dadurch aus, dass sie die kommerzielle Nutzung des Codes erlauben und einen Gewährleistungsausschluss beinhalten. Im Gegensatz zu Copyleft-Lizenzen verpflichten sie jedoch nicht zur Offenlegung des Quellcodes in proprietären Projekten. Dadurch können Unternehmen Open-Source-Code nutzen, ohne selbst etwas zum Ökosystem zurückzugeben, was langfristig dem Open-Source-Gedanken schaden kann.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Die Open Source Initiative hat die meistgenutzten <a href="https://opensource.org/blog/top-open-source-licenses-in-2024" title="Top Open Source licenses in 2024" target="_blank" >Open-Source-Lizenzen des Jahres 2024</a> veröffentlicht. Wenig überraschend dominieren permissive Lizenzen die Liste.</p>
+<p>Diese Lizenzen zeichnen sich dadurch aus, dass sie die kommerzielle Nutzung des Codes erlauben und einen Gewährleistungsausschluss beinhalten. Im Gegensatz zu Copyleft-Lizenzen verpflichten sie jedoch nicht zur Offenlegung des Quellcodes in proprietären Projekten. Dadurch können Unternehmen Open-Source-Code nutzen, ohne selbst etwas zum Ökosystem zurückzugeben, was langfristig dem Open-Source-Gedanken schaden kann.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

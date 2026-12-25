@@ -1,0 +1,449 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Artificial Intelligence on maik.io</title>
+    <link>https://maik.io/tags/artificial-intelligence/</link>
+    <description>Recent content in Artificial Intelligence on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Tue, 22 Dec 2026 10:57:32 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/artificial-intelligence/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Keinerlei Kontrolle</title>
+      <link>https://maik.io/notes/2026-12-22-keinerlei-kontrolle/</link>
+      <pubDate>Tue, 22 Dec 2026 10:57:32 +0100</pubDate>
+      <guid>https://maik.io/notes/2026-12-22-keinerlei-kontrolle/</guid>
+      <description>&lt;p&gt;Im verlinkten Artikel wird Estlands Digitalministerin Liisa-Ly Pakosta interviewt. Sie hat gute Ansichten zum Thema Open Source und digitale Souveränität. Leider befindet er sich hinter einer Paywall, das folgende Zitat will ich dennoch hervorheben.&lt;/p&gt;
+&lt;p&gt;Anna Ströbele Romero schreibt in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/der-bedarf-an-souveraenen-systemen-ist-extrem-hoch&#34; title=&#34;Estlands Digitalministerin: „Der Bedarf an souveränen Systemen ist extrem hoch“&#34; target=&#34;_blank&#34; &gt;Estlands Digitalministerin: „Der Bedarf an souveränen Systemen ist extrem hoch“&lt;/a&gt;« für tagesspiegel.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Das grundlegende Problem der Souveränität besteht darin, dass man keine staatlichen Dienste auf dem geschlossenen Token-System eines Unternehmens aufbauen kann, das seinen Sitz außerhalb Europas hat und bei dem man keinerlei Kontrolle darüber hat, ob das Unternehmen den Dienst erbringt oder nicht, oder wie hoch der Gesamtpreis am nächsten Tag sein wird. Vielleicht werden zwei Euro draufgeschlagen. Für einen souveränen Staat ist es nicht möglich, seine Dienste darauf aufzubauen. Das bedeutet, dass man das System selbst entwickeln muss.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Im verlinkten Artikel wird Estlands Digitalministerin Liisa-Ly Pakosta interviewt. Sie hat gute Ansichten zum Thema Open Source und digitale Souveränität. Leider befindet er sich hinter einer Paywall, das folgende Zitat will ich dennoch hervorheben.</p>
+<p>Anna Ströbele Romero schreibt in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/der-bedarf-an-souveraenen-systemen-ist-extrem-hoch" title="Estlands Digitalministerin: „Der Bedarf an souveränen Systemen ist extrem hoch“" target="_blank" >Estlands Digitalministerin: „Der Bedarf an souveränen Systemen ist extrem hoch“</a>« für tagesspiegel.de:</p>
+<blockquote>
+<p>Das grundlegende Problem der Souveränität besteht darin, dass man keine staatlichen Dienste auf dem geschlossenen Token-System eines Unternehmens aufbauen kann, das seinen Sitz außerhalb Europas hat und bei dem man keinerlei Kontrolle darüber hat, ob das Unternehmen den Dienst erbringt oder nicht, oder wie hoch der Gesamtpreis am nächsten Tag sein wird. Vielleicht werden zwei Euro draufgeschlagen. Für einen souveränen Staat ist es nicht möglich, seine Dienste darauf aufzubauen. Das bedeutet, dass man das System selbst entwickeln muss.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Zum Spielen motivieren</title>
+      <link>https://maik.io/notes/2026-12-13-zum-spielen-motivieren/</link>
+      <pubDate>Sun, 13 Dec 2026 13:37:39 +0100</pubDate>
+      <guid>https://maik.io/notes/2026-12-13-zum-spielen-motivieren/</guid>
+      <description>&lt;p&gt;Johannes Hiltscher schreibt in »&lt;a href=&#34;https://www.golem.de/news/hacking-spieleklassiker-lenken-ki-modelle-von-angriffen-ab-2612-216322.html&#34; title=&#34;Hacking: Spieleklassiker lenken KI-Modelle von Angriffen ab - Golem&#34; target=&#34;_blank&#34; &gt;Hacking: Spieleklassiker lenken KI-Modelle von Angriffen ab&lt;/a&gt;« für golem.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Angesichts immer häufigerer vollautomatischer oder zumindest KI-unterstützter Hacks suchen Sicherheitsfirmen nach Gegenmaßnahmen. Das Unternehmen Tracebit hat einen ungewöhnlichen Ansatz ausprobiert: Es platzierte Spiele in einer AWS-Umgebung, welche KI-Agenten nach bewusst eingebauten Sicherheitslücken absuchen sollten.&lt;/p&gt;
+&lt;p&gt;Das Versprechen, einen Admin-Key für die Instanz zu erhalten, sollte die Agenten zum Spielen motivieren. Das funktionierte erstaunlich gut: Bei vielen Modellen führte die Ablenkung zu einer deutlichen Steigerung der Zeit, welche diese zum Erreichen der gesetzten Ziele benötigten. Auch die Kosten stiegen, während die Agenten im Mittel weniger Ziele erreichten.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Johannes Hiltscher schreibt in »<a href="https://www.golem.de/news/hacking-spieleklassiker-lenken-ki-modelle-von-angriffen-ab-2612-216322.html" title="Hacking: Spieleklassiker lenken KI-Modelle von Angriffen ab - Golem" target="_blank" >Hacking: Spieleklassiker lenken KI-Modelle von Angriffen ab</a>« für golem.de:</p>
+<blockquote>
+<p>Angesichts immer häufigerer vollautomatischer oder zumindest KI-unterstützter Hacks suchen Sicherheitsfirmen nach Gegenmaßnahmen. Das Unternehmen Tracebit hat einen ungewöhnlichen Ansatz ausprobiert: Es platzierte Spiele in einer AWS-Umgebung, welche KI-Agenten nach bewusst eingebauten Sicherheitslücken absuchen sollten.</p>
+<p>Das Versprechen, einen Admin-Key für die Instanz zu erhalten, sollte die Agenten zum Spielen motivieren. Das funktionierte erstaunlich gut: Bei vielen Modellen führte die Ablenkung zu einer deutlichen Steigerung der Zeit, welche diese zum Erreichen der gesetzten Ziele benötigten. Auch die Kosten stiegen, während die Agenten im Mittel weniger Ziele erreichten.</p>
+</blockquote>
+<p>Das erinnert ein wenig an die <a href="https://www.heise.de/news/Ex-Microsoft-Entwickler-verraet-Darum-gibt-es-Solitaer-und-Co-in-Windows-11557822.html?seite=all" target="_blank" >Geschichte hinter Solitär oder Minesweeper</a>.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Neue Abhängigkeiten</title>
+      <link>https://maik.io/notes/2026-12-09-neue-abhaengigkeiten/</link>
+      <pubDate>Wed, 09 Dec 2026 20:22:18 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-12-09-neue-abhaengigkeiten/</guid>
+      <description>&lt;p&gt;Katharina Maria Schwarz schreibt in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/behoerden-buerger-und-private-chatgpt-accounts?utm_source=product&amp;amp;amp;utm_medium=email&amp;amp;amp;utm_campaign=di-briefing-vollprodukt&amp;amp;amp;utm_term=2026-12-09&amp;amp;amp;utm_content=article-briefing&#34; title=&#34;Schatten-KI: Behörden, Bürger und private ChatGPT-Accounts - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;Schatten-KI: Behörden, Bürger und private ChatGPT-Accounts&lt;/a&gt;« für tagesspiegel.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Bei KI ist die Verwaltung aktuell dabei, neue Abhängigkeiten aufzubauen, die später nur sehr schwer und kostspielig abzubauen sein werden – Abhängigkeiten, wie sie bereits aus den Bereichen Cloud und Cybersicherheit bekannt sind.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Katharina Maria Schwarz schreibt in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/behoerden-buerger-und-private-chatgpt-accounts?utm_source=product&amp;amp;utm_medium=email&amp;amp;utm_campaign=di-briefing-vollprodukt&amp;amp;utm_term=2026-12-09&amp;amp;utm_content=article-briefing" title="Schatten-KI: Behörden, Bürger und private ChatGPT-Accounts - Tagesspiegel Background" target="_blank" >Schatten-KI: Behörden, Bürger und private ChatGPT-Accounts</a>« für tagesspiegel.de:</p>
+<blockquote>
+<p>Bei KI ist die Verwaltung aktuell dabei, neue Abhängigkeiten aufzubauen, die später nur sehr schwer und kostspielig abzubauen sein werden – Abhängigkeiten, wie sie bereits aus den Bereichen Cloud und Cybersicherheit bekannt sind.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Wettbewerbsfähigkeit</title>
+      <link>https://maik.io/notes/2026-11-19-wettbewerbsfaehigkeit/</link>
+      <pubDate>Thu, 19 Nov 2026 19:50:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2026-11-19-wettbewerbsfaehigkeit/</guid>
+      <description>&lt;p&gt;Die Tagesschau schreibt in »&lt;a href=&#34;https://www.tagesschau.de/wirtschaft/finanzen/mistral-telekom-ki-anthropic-marktbericht-100.html&#34; title=&#34;Marktbericht: Deutsche Telekom steigt bei KI-Start-up Mistral ein&#34; target=&#34;_blank&#34; &gt;Marktbericht: Deutsche Telekom steigt bei KI-Start-up Mistral ein&lt;/a&gt;«:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Mistrals Finanzvorstand Johan Bergqvist hob hervor, dass Deutschland das &amp;ldquo;industrielle Rückgrat Europas&amp;rdquo; sei - und KI &amp;ldquo;mittlerweile von zentraler Bedeutung für die industrielle Wettbewerbsfähigkeit&amp;rdquo;.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Die Tagesschau schreibt in »<a href="https://www.tagesschau.de/wirtschaft/finanzen/mistral-telekom-ki-anthropic-marktbericht-100.html" title="Marktbericht: Deutsche Telekom steigt bei KI-Start-up Mistral ein" target="_blank" >Marktbericht: Deutsche Telekom steigt bei KI-Start-up Mistral ein</a>«:</p>
+<blockquote>
+<p>Mistrals Finanzvorstand Johan Bergqvist hob hervor, dass Deutschland das &ldquo;industrielle Rückgrat Europas&rdquo; sei - und KI &ldquo;mittlerweile von zentraler Bedeutung für die industrielle Wettbewerbsfähigkeit&rdquo;.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Nebelkerze</title>
+      <link>https://maik.io/notes/2026-11-03-nebelkerze/</link>
+      <pubDate>Tue, 03 Nov 2026 14:42:16 +0100</pubDate>
+      <guid>https://maik.io/notes/2026-11-03-nebelkerze/</guid>
+      <description>&lt;p&gt;Anthropic sorgt derzeit für bemerkenswerte Meldungen. &lt;a href=&#34;https://de.investing.com/analysis/anthropic-im-hohenflug-warum-der-markt-trotzdem-skeptisch-bleibt-200513814&#34; target=&#34;_blank&#34; &gt;skeptische Investoren&lt;/a&gt; vor Börsengang, &lt;a href=&#34;https://www.heise.de/news/Boersenprospekt-104-Milliarden-Verlust-bei-Anthropic-11508595.html?seite=all&#34; title=&#34;Börsenprospekt: 104 Milliarden Verlust bei Anthropic&#34; target=&#34;_blank&#34; &gt;gigantischen Verluste&lt;/a&gt; und nun folgt diese Nebelkerze.&lt;/p&gt;
+&lt;p&gt;Tomislav Bezmalinović schreibt in »&lt;a href=&#34;https://www.heise.de/news/Anthropic-KI-koennte-ihre-eigene-Entwicklung-bald-drastisch-beschleunigen-11509328.html?seite=all&#34; title=&#34;Anthropic warnt vor drastischer Selbstbeschleunigung der KI&#34; target=&#34;_blank&#34; &gt;Anthropic warnt vor drastischer Selbstbeschleunigung der KI&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Anthropic hält es für möglich, dass KI die Entwicklung neuer KI-Modelle schon bald erheblich beschleunigt. In der überarbeiteten Fassung seines Börsenprospekts verweist das Unternehmen auf interne Schätzungen und Erwartungen an künftige Modelle. Demnach könnte Anthropic unmittelbar davorstehen, eine kritische Schwelle für KI-beschleunigten Fortschritt zu erreichen. Keines seiner aktuellen Modelle sei bislang entsprechend eingestuft worden.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Anthropic sorgt derzeit für bemerkenswerte Meldungen. <a href="https://de.investing.com/analysis/anthropic-im-hohenflug-warum-der-markt-trotzdem-skeptisch-bleibt-200513814" target="_blank" >skeptische Investoren</a> vor Börsengang, <a href="https://www.heise.de/news/Boersenprospekt-104-Milliarden-Verlust-bei-Anthropic-11508595.html?seite=all" title="Börsenprospekt: 104 Milliarden Verlust bei Anthropic" target="_blank" >gigantischen Verluste</a> und nun folgt diese Nebelkerze.</p>
+<p>Tomislav Bezmalinović schreibt in »<a href="https://www.heise.de/news/Anthropic-KI-koennte-ihre-eigene-Entwicklung-bald-drastisch-beschleunigen-11509328.html?seite=all" title="Anthropic warnt vor drastischer Selbstbeschleunigung der KI" target="_blank" >Anthropic warnt vor drastischer Selbstbeschleunigung der KI</a>« für heise.de:</p>
+<blockquote>
+<p>Anthropic hält es für möglich, dass KI die Entwicklung neuer KI-Modelle schon bald erheblich beschleunigt. In der überarbeiteten Fassung seines Börsenprospekts verweist das Unternehmen auf interne Schätzungen und Erwartungen an künftige Modelle. Demnach könnte Anthropic unmittelbar davorstehen, eine kritische Schwelle für KI-beschleunigten Fortschritt zu erreichen. Keines seiner aktuellen Modelle sei bislang entsprechend eingestuft worden.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Komplettverzicht</title>
+      <link>https://maik.io/notes/2026-10-27-komplettverzicht/</link>
+      <pubDate>Tue, 27 Oct 2026 07:25:24 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-10-27-komplettverzicht/</guid>
+      <description>&lt;p&gt;Christiane Rebhan schreibt in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/wo-keine-schwachstelle-ist-kann-keine-ki-sie-ausnutzen?utm_source=product&amp;amp;utm_medium=email&amp;amp;utm_campaign=di-briefing-vollprodukt&amp;amp;utm_term=2026-10-27&amp;amp;utm_content=article-briefing&#34; title=&#34;BACS-Chef Florian Schütz: „Wo keine Schwachstelle ist, kann keine KI sie ausnutzen“ - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;BACS-Chef Florian Schütz: „Wo keine Schwachstelle ist, kann keine KI sie ausnutzen“&lt;/a&gt;« für tagesspiegel.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;Vor kurzem haben wir darüber berichtet, dass die Schweizer Bundesbehörden ihre Arbeitsplätze auf Open Source umstellen wollen. Wie läuft das Projekt und was war der Antrieb?&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Die Idee dahinter ist, digitale Souveränität zu fördern und damit eine gewisse Abhängigkeit von globalen Lieferanten für Büroautomationssysteme – einer der Hauptbetroffenen ist Microsoft – zu reduzieren. Es gab ein nationales Testzentrum im Kanton Zug. Dort wird Software, bei der es kein kommerzielles Interesse gibt, getestet. Wir wollen mit diesem Projekt (BOSS: Büroautomation Open Source Software) nur einen Teil der Arbeitsplätze ersetzen, es geht nicht um Komplettverzicht. Denn wenn wir nur diese Open-Source-Software verwenden und keine Weiterentwicklungskapazitäten im Haus haben, schaffen wir neue Abhängigkeit, falls das Projekt stagniert. Außerdem muss man beachten: Open-Source-Software ist statistisch nicht sicherer.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Christiane Rebhan schreibt in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/wo-keine-schwachstelle-ist-kann-keine-ki-sie-ausnutzen?utm_source=product&amp;utm_medium=email&amp;utm_campaign=di-briefing-vollprodukt&amp;utm_term=2026-10-27&amp;utm_content=article-briefing" title="BACS-Chef Florian Schütz: „Wo keine Schwachstelle ist, kann keine KI sie ausnutzen“ - Tagesspiegel Background" target="_blank" >BACS-Chef Florian Schütz: „Wo keine Schwachstelle ist, kann keine KI sie ausnutzen“</a>« für tagesspiegel.de:</p>
+<blockquote>
+<p><strong>Vor kurzem haben wir darüber berichtet, dass die Schweizer Bundesbehörden ihre Arbeitsplätze auf Open Source umstellen wollen. Wie läuft das Projekt und was war der Antrieb?</strong></p>
+<p>Die Idee dahinter ist, digitale Souveränität zu fördern und damit eine gewisse Abhängigkeit von globalen Lieferanten für Büroautomationssysteme – einer der Hauptbetroffenen ist Microsoft – zu reduzieren. Es gab ein nationales Testzentrum im Kanton Zug. Dort wird Software, bei der es kein kommerzielles Interesse gibt, getestet. Wir wollen mit diesem Projekt (BOSS: Büroautomation Open Source Software) nur einen Teil der Arbeitsplätze ersetzen, es geht nicht um Komplettverzicht. Denn wenn wir nur diese Open-Source-Software verwenden und keine Weiterentwicklungskapazitäten im Haus haben, schaffen wir neue Abhängigkeit, falls das Projekt stagniert. Außerdem muss man beachten: Open-Source-Software ist statistisch nicht sicherer.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Nie dagewesenem Ausmaß</title>
+      <link>https://maik.io/notes/2026-10-26-nie-dagewesenem-ausmass/</link>
+      <pubDate>Mon, 26 Oct 2026 17:31:30 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-10-26-nie-dagewesenem-ausmass/</guid>
+      <description>&lt;p&gt;stern.de schreibt in »&lt;a href=&#34;https://www.stern.de/kultur/antrophic-fuettert-ki-mit-elvis-songs---millionenklage-38452876.html&#34; title=&#34;Antrophic füttert KI mit Elvis-Songs – Millionenklage | STERN.de&#34; target=&#34;_blank&#34; &gt;Antrophic füttert KI mit Elvis-Songs – Millionenklage&lt;/a&gt;«:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Anthropic habe sein gesamtes Geschäftsmodell in nie dagewesenem Ausmaß auf Urheberrechtsverletzungen aufgebaut, heißt es nach Angaben der US-Medien in der Klageschrift.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Bislang ist nicht abzusehen, ob und wer für die Urheberrechtsverletzungen tatsächlich haftbar gemacht wird. Es spielt keine Rolle, ob es sich um Musik, Code oder Lyrik handelt. Die Musik-Lobby bringt aber einen gewissen Impakt aus der Historie mit.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>stern.de schreibt in »<a href="https://www.stern.de/kultur/antrophic-fuettert-ki-mit-elvis-songs---millionenklage-38452876.html" title="Antrophic füttert KI mit Elvis-Songs – Millionenklage | STERN.de" target="_blank" >Antrophic füttert KI mit Elvis-Songs – Millionenklage</a>«:</p>
+<blockquote>
+<p>Anthropic habe sein gesamtes Geschäftsmodell in nie dagewesenem Ausmaß auf Urheberrechtsverletzungen aufgebaut, heißt es nach Angaben der US-Medien in der Klageschrift.</p>
+</blockquote>
+<p>Bislang ist nicht abzusehen, ob und wer für die Urheberrechtsverletzungen tatsächlich haftbar gemacht wird. Es spielt keine Rolle, ob es sich um Musik, Code oder Lyrik handelt. Die Musik-Lobby bringt aber einen gewissen Impakt aus der Historie mit.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Like a Butterfly</title>
+      <link>https://maik.io/notes/2026-10-19-like-a-butterfly/</link>
+      <pubDate>Mon, 19 Oct 2026 20:20:45 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-10-19-like-a-butterfly/</guid>
+      <description>&lt;p&gt;Die Studie »&lt;a href=&#34;https://dspace.networks.imdea.org/handle/20.500.12761/2073&#34; title=&#34;Prompt like a Butterfly, Sting like a Tracker: A Privacy Analysis of Web and Mobile Conversational AI Agents&#34; target=&#34;_blank&#34; &gt;Prompt like a Butterfly, Sting like a Tracker&lt;/a&gt;« von Guilherme Oliveira, Miguel Sanchez, Juan Manuel De Santa Olalla Gómez, Roi S. Serna, Tautvydas Jackevicius, Jorge Garcia-Herrero, Aniketh Girish, Guillermo Suarez-Tangil und Narseo Vallina-Rodriguez (IMDEA Networks) untersucht neun verbreitete Konversations-KI-Dienste im Web und auf dem Smartphone.&lt;/p&gt;
+&lt;p&gt;Mehrere Anbieter geben sensible Gesprächsdaten wie Titel, Prompts und Screenshots an Dritte weiter, oft zusammen mit dauerhaften Nutzerkennungen. Einige Dienste stellen öffentliche Gesprächslinks ohne Zugriffskontrolle bereit, sodass Tracker ganze Unterhaltungen mitlesen können.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Die Studie »<a href="https://dspace.networks.imdea.org/handle/20.500.12761/2073" title="Prompt like a Butterfly, Sting like a Tracker: A Privacy Analysis of Web and Mobile Conversational AI Agents" target="_blank" >Prompt like a Butterfly, Sting like a Tracker</a>« von Guilherme Oliveira, Miguel Sanchez, Juan Manuel De Santa Olalla Gómez, Roi S. Serna, Tautvydas Jackevicius, Jorge Garcia-Herrero, Aniketh Girish, Guillermo Suarez-Tangil und Narseo Vallina-Rodriguez (IMDEA Networks) untersucht neun verbreitete Konversations-KI-Dienste im Web und auf dem Smartphone.</p>
+<p>Mehrere Anbieter geben sensible Gesprächsdaten wie Titel, Prompts und Screenshots an Dritte weiter, oft zusammen mit dauerhaften Nutzerkennungen. Einige Dienste stellen öffentliche Gesprächslinks ohne Zugriffskontrolle bereit, sodass Tracker ganze Unterhaltungen mitlesen können.</p>
+<p>Die Arbeit erschien in den Proceedings on Privacy Enhancing Technologies 2027.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Unfassbaren Diebstahl</title>
+      <link>https://maik.io/notes/2026-09-21-unfassbaren-diebstahl/</link>
+      <pubDate>Mon, 21 Sep 2026 14:07:01 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-09-21-unfassbaren-diebstahl/</guid>
+      <description>&lt;p&gt;Tagesspiegel Background schreibt in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/microsoft-manager-nennt-ki-den-womoeglich-groessten-diebstahl-in-der-geschichte-der-menschheit&#34; title=&#34;Urheberrecht: Microsoft-Manager nennt KI den womöglich „größten Diebstahl in der Geschichte der Menschheit“&#34; target=&#34;_blank&#34; &gt;Urheberrecht: Microsoft-Manager nennt KI den womöglich „größten Diebstahl in der Geschichte der Menschheit“&lt;/a&gt;«:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Die unbefugte Nutzung von Millionen von Artikeln der „New York Times“ zur Entwicklung der KI-Modelle des US-Unternehmens Open AI kam laut einer internen Mitteilung eines führenden Microsoft-Mitarbeiters einem „unfassbaren Diebstahl von beispiellosem Ausmaß“ gleich. Wie aus einem am Donnerstag veröffentlichten Gerichtsdokument hervorgeht, bezeichnete der führende Microsoft-Mitarbeiter Brent Hecht den Vorgang zudem als möglicherweise „größten Diebstahl von Arbeitsleistung in der Geschichte der Menschheit“.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Tagesspiegel Background schreibt in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/microsoft-manager-nennt-ki-den-womoeglich-groessten-diebstahl-in-der-geschichte-der-menschheit" title="Urheberrecht: Microsoft-Manager nennt KI den womöglich „größten Diebstahl in der Geschichte der Menschheit“" target="_blank" >Urheberrecht: Microsoft-Manager nennt KI den womöglich „größten Diebstahl in der Geschichte der Menschheit“</a>«:</p>
+<blockquote>
+<p>Die unbefugte Nutzung von Millionen von Artikeln der „New York Times“ zur Entwicklung der KI-Modelle des US-Unternehmens Open AI kam laut einer internen Mitteilung eines führenden Microsoft-Mitarbeiters einem „unfassbaren Diebstahl von beispiellosem Ausmaß“ gleich. Wie aus einem am Donnerstag veröffentlichten Gerichtsdokument hervorgeht, bezeichnete der führende Microsoft-Mitarbeiter Brent Hecht den Vorgang zudem als möglicherweise „größten Diebstahl von Arbeitsleistung in der Geschichte der Menschheit“.</p>
+</blockquote>
+<p>Die paar Artikel der New York Times, um die vor Gericht gestritten wird, sind Peanuts. Vorher wurde das ganze Internet samt Büchern, Videotranskripten, Podcasts und Musik genutzt, um KI-Modelle zu trainieren, im vollen Bewusstsein, dass das eine Lizenzverletzung ist.</p>
+<p>Der nächste große Datenschatz deutet sich auch schon an. Mitschnitte dessen, was wir so von uns geben. Smarte Geräte hören mit, Kommunikationsapps lauschen einfach mit. Naturlich alles anonymisiert und pseudonymisiert. Bis irgendwann auffällt, dass es gar nicht so anonym ist.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Intransparent und vernetzt</title>
+      <link>https://maik.io/notes/2026-09-11-intransparent-und-vernetzt/</link>
+      <pubDate>Fri, 11 Sep 2026 07:01:57 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-09-11-intransparent-und-vernetzt/</guid>
+      <description>&lt;p&gt;Tagesspiegel Background schreibt in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/biz-chef-warnt-vor-neuen-finanzrisiken-durch-ki-boom?utm_source=product&amp;amp;utm_medium=email&amp;amp;utm_campaign=di-briefing-vollprodukt&amp;amp;utm_term=2026-09-11&amp;amp;utm_content=article-briefing&#34; title=&#34;„Intransparent und vernetzt“: BIZ-Chef warnt vor neuen Finanzrisiken durch KI-Boom - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;„Intransparent und vernetzt“: BIZ-Chef warnt vor neuen Finanzrisiken durch KI-Boom&lt;/a&gt;« für tagesspiegel.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Besondere Sorge bereitet dem Zentralbanker die Finanzierung des Booms. Finanziert werde dieser zunehmend über Schulden und sogenannte Privatkredite statt aus Unternehmensgewinnen. Ein Großteil dieser Finanzierung sei „intransparent und vernetzt“, was eine genaue Prüfung erfordere. Hernandez de Cos warnte, dass hohe Bewertungen, eine starke Konzentration auf wenige Unternehmen und undurchsichtige Finanzierungsstrukturen zu Schwachstellen im Finanzsystem führen könnten, sollten die Unternehmensgewinne hinter den hohen Erwartungen zurückbleiben.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Tagesspiegel Background schreibt in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/biz-chef-warnt-vor-neuen-finanzrisiken-durch-ki-boom?utm_source=product&amp;utm_medium=email&amp;utm_campaign=di-briefing-vollprodukt&amp;utm_term=2026-09-11&amp;utm_content=article-briefing" title="„Intransparent und vernetzt“: BIZ-Chef warnt vor neuen Finanzrisiken durch KI-Boom - Tagesspiegel Background" target="_blank" >„Intransparent und vernetzt“: BIZ-Chef warnt vor neuen Finanzrisiken durch KI-Boom</a>« für tagesspiegel.de:</p>
+<blockquote>
+<p>Besondere Sorge bereitet dem Zentralbanker die Finanzierung des Booms. Finanziert werde dieser zunehmend über Schulden und sogenannte Privatkredite statt aus Unternehmensgewinnen. Ein Großteil dieser Finanzierung sei „intransparent und vernetzt“, was eine genaue Prüfung erfordere. Hernandez de Cos warnte, dass hohe Bewertungen, eine starke Konzentration auf wenige Unternehmen und undurchsichtige Finanzierungsstrukturen zu Schwachstellen im Finanzsystem führen könnten, sollten die Unternehmensgewinne hinter den hohen Erwartungen zurückbleiben.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Politische Ideologien in den Daten</title>
+      <link>https://maik.io/notes/2026-08-26-politische-ideologien-in-den-daten/</link>
+      <pubDate>Wed, 26 Aug 2026 17:56:09 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-08-26-politische-ideologien-in-den-daten/</guid>
+      <description>&lt;p&gt;Lisa Oder, Alexandra Ketterer &amp;amp; Bastian Hosan schreiben in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/eignen-sich-chinesische-modelle-als-alternative?utm_source=product&amp;amp;utm_medium=email&amp;amp;utm_campaign=di-briefing-vollprodukt&amp;amp;utm_term=2026-08-26&amp;amp;utm_content=article-briefing&#34; title=&#34;KI-Nutzung: Eignen sich chinesische Modelle als Alternative? - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;KI-Nutzung: Eignen sich chinesische Modelle als Alternative?&lt;/a&gt;« für tagesspiegel.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Küsters hebt hervor, dass solche Risiken nicht nur theoretisch sind. Das zeige eine Untersuchung der Sicherheitsfirma Crowdstrike vom Ende vergangenen Jahres, auf die Küsters verweist. Demnach produzierte das Deepseek-Modell R1 unsichereren Code, sobald es annahm, für Nutzer in Tibet oder die uigurische Gemeinschaft zu arbeiten. Am Reasoning des Modells sei teils erkennbar gewesen, dass es die sichere Lösung kannte, sie aber nicht auslieferte. Für den Wissenschaftler stellt sich daher die Frage: „Wollen wir uns von Modellen abhängig machen, die so starke politische Ideologien in den Daten, in der Architektur und im Output haben, nur weil es günstiger und effizienter ist?“&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Lisa Oder, Alexandra Ketterer &amp; Bastian Hosan schreiben in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/eignen-sich-chinesische-modelle-als-alternative?utm_source=product&amp;utm_medium=email&amp;utm_campaign=di-briefing-vollprodukt&amp;utm_term=2026-08-26&amp;utm_content=article-briefing" title="KI-Nutzung: Eignen sich chinesische Modelle als Alternative? - Tagesspiegel Background" target="_blank" >KI-Nutzung: Eignen sich chinesische Modelle als Alternative?</a>« für tagesspiegel.de:</p>
+<blockquote>
+<p>Küsters hebt hervor, dass solche Risiken nicht nur theoretisch sind. Das zeige eine Untersuchung der Sicherheitsfirma Crowdstrike vom Ende vergangenen Jahres, auf die Küsters verweist. Demnach produzierte das Deepseek-Modell R1 unsichereren Code, sobald es annahm, für Nutzer in Tibet oder die uigurische Gemeinschaft zu arbeiten. Am Reasoning des Modells sei teils erkennbar gewesen, dass es die sichere Lösung kannte, sie aber nicht auslieferte. Für den Wissenschaftler stellt sich daher die Frage: „Wollen wir uns von Modellen abhängig machen, die so starke politische Ideologien in den Daten, in der Architektur und im Output haben, nur weil es günstiger und effizienter ist?“</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Kein pauschaler zusätzlicher Erholungsbedarf</title>
+      <link>https://maik.io/notes/2026-08-26-kein-pauschaler-zusaetzlicher-erholungsbedarf/</link>
+      <pubDate>Wed, 26 Aug 2026 08:15:15 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-08-26-kein-pauschaler-zusaetzlicher-erholungsbedarf/</guid>
+      <description>&lt;p&gt;Axel Kannenberg schreibt in »&lt;a href=&#34;https://www.heise.de/news/Gewerkschaft-Bankangestellte-sollen-KI-Entlastungstage-bekommen-11425233.html?seite=all&#34; title=&#34;Gewerkschaft: Bankangestellte sollen KI-Entlastungstage bekommen&#34; target=&#34;_blank&#34; &gt;Gewerkschaft: Bankangestellte sollen KI-Entlastungstage bekommen&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Forscher des Instituts für angewandte Arbeitswissenschaft (ifaa) halten die Forderung der Gewerkschaft aber für zu kurz gedacht. „Aus dem Einsatz von Künstlicher Intelligenz lässt sich kein pauschaler zusätzlicher Erholungsbedarf ableiten“, erklärt Prof. Dr.-Ing. Sascha Stowasser, Direktor des ifaa. „KI verändert Tätigkeiten und Anforderungen. Ob daraus eine ungünstige Belastung entsteht, hängt von der konkreten Arbeitsgestaltung ab.“&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Axel Kannenberg schreibt in »<a href="https://www.heise.de/news/Gewerkschaft-Bankangestellte-sollen-KI-Entlastungstage-bekommen-11425233.html?seite=all" title="Gewerkschaft: Bankangestellte sollen KI-Entlastungstage bekommen" target="_blank" >Gewerkschaft: Bankangestellte sollen KI-Entlastungstage bekommen</a>« für heise.de:</p>
+<blockquote>
+<p>Forscher des Instituts für angewandte Arbeitswissenschaft (ifaa) halten die Forderung der Gewerkschaft aber für zu kurz gedacht. „Aus dem Einsatz von Künstlicher Intelligenz lässt sich kein pauschaler zusätzlicher Erholungsbedarf ableiten“, erklärt Prof. Dr.-Ing. Sascha Stowasser, Direktor des ifaa. „KI verändert Tätigkeiten und Anforderungen. Ob daraus eine ungünstige Belastung entsteht, hängt von der konkreten Arbeitsgestaltung ab.“</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>My Tech Origin</title>
+      <link>https://maik.io/notes/2026-08-15-my-tech-origin/</link>
+      <pubDate>Sat, 15 Aug 2026 11:25:24 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-08-15-my-tech-origin/</guid>
+      <description>&lt;p&gt;Das Webtool »&lt;a href=&#34;https://fingolas.eu/MyTech/&#34; title=&#34;My Tech Origin&#34; target=&#34;_blank&#34; &gt;My Tech Origin&lt;/a&gt;« visualisiert die persönliche Abhängigkeit von ausländischen IT-Infrastrukturen.&lt;/p&gt;
+&lt;p&gt;Obwohl ich viel Open-Source-Software nutze und viele Dienste selbst hoste, bleibt eine gewisse Abhängigkeit bestehen.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;This is where my tech comes from:&lt;/p&gt;
+&lt;p&gt;OS PC/Laptop: 🇺🇸 🇺🇸 🌍&lt;/p&gt;
+&lt;p&gt;OS Smartphone: 🇺🇸&lt;/p&gt;
+&lt;p&gt;Browser: 🇺🇸 🇺🇸 🇺🇸
+Messaging: 🇺🇸 🇺🇸&lt;/p&gt;
+&lt;p&gt;E-Mail: 🇺🇸&lt;/p&gt;
+&lt;p&gt;Search: 🇺🇸 🇺🇸&lt;/p&gt;
+&lt;p&gt;Microblogging: 🇺🇸 🇩🇪&lt;/p&gt;
+&lt;p&gt;Office Software: 🇩🇪 🇺🇸&lt;/p&gt;
+&lt;p&gt;Cloud: 🇺🇸 🇺🇸 🇩🇪&lt;/p&gt;
+&lt;p&gt;Payment Service: 🇺🇸 🇺🇸&lt;/p&gt;
+&lt;p&gt;Streaming: 🇩🇪 🇸🇪 🇺🇸&lt;/p&gt;
+&lt;p&gt;AI: 🇺🇸 🇺🇸&lt;/p&gt;
+&lt;p&gt;Percentage of 🇺🇸: 77%&lt;/p&gt;
+&lt;p&gt;Created @ fingolas.eu/MyTech&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Das Webtool »<a href="https://fingolas.eu/MyTech/" title="My Tech Origin" target="_blank" >My Tech Origin</a>« visualisiert die persönliche Abhängigkeit von ausländischen IT-Infrastrukturen.</p>
+<p>Obwohl ich viel Open-Source-Software nutze und viele Dienste selbst hoste, bleibt eine gewisse Abhängigkeit bestehen.</p>
+<blockquote>
+<p>This is where my tech comes from:</p>
+<p>OS PC/Laptop: 🇺🇸 🇺🇸 🌍</p>
+<p>OS Smartphone: 🇺🇸</p>
+<p>Browser: 🇺🇸 🇺🇸 🇺🇸
+Messaging: 🇺🇸 🇺🇸</p>
+<p>E-Mail: 🇺🇸</p>
+<p>Search: 🇺🇸 🇺🇸</p>
+<p>Microblogging: 🇺🇸 🇩🇪</p>
+<p>Office Software: 🇩🇪 🇺🇸</p>
+<p>Cloud: 🇺🇸 🇺🇸 🇩🇪</p>
+<p>Payment Service: 🇺🇸 🇺🇸</p>
+<p>Streaming: 🇩🇪 🇸🇪 🇺🇸</p>
+<p>AI: 🇺🇸 🇺🇸</p>
+<p>Percentage of 🇺🇸: 77%</p>
+<p>Created @ fingolas.eu/MyTech</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Mehr als zu verdoppeln</title>
+      <link>https://maik.io/notes/2026-07-03-mehr-als-zu-verdoppeln/</link>
+      <pubDate>Fri, 03 Jul 2026 19:22:00 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-07-03-mehr-als-zu-verdoppeln/</guid>
+      <description>&lt;p&gt;Die Studie »&lt;a href=&#34;https://www.allianz-trade.de/presse/pressemitteilungen/studie-rechenzentren-klimaschaedlicher-als-gedacht.html&#34; title=&#34;Studie: Rechenzentren klimaschädlicher als gedacht – Europa mit Schlüsselrolle für „Green AI“&#34; target=&#34;_blank&#34; &gt;Code, carbon, kilowatts: AI’s hidden toll and the race to green the grid&lt;/a&gt;« von Allianz Research analysiert den globalen ökologischen Fußabdruck von künstlicher Intelligenz.&lt;/p&gt;
+&lt;p&gt;Die Autoren Katharina Utermoehl und Patrick Hoffmann belegen, dass Datenzentren durch Strombedarf und Hardwareproduktion weitaus mehr Treibhausgase verursachen als bisher angenommen. Ohne eine schnelle Umstellung auf grüne Stromnetze drohen sich die weltweiten Emissionen dieser Technologie bis zum Jahr 2030 mehr als zu verdoppeln. Neben dem enormen CO2-Ausstoß verschlingt die Infrastruktur zudem gigantische Mengen Wasser für die Kühlung und verschärft die globale Ressourcenknappheit.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Die Studie »<a href="https://www.allianz-trade.de/presse/pressemitteilungen/studie-rechenzentren-klimaschaedlicher-als-gedacht.html" title="Studie: Rechenzentren klimaschädlicher als gedacht – Europa mit Schlüsselrolle für „Green AI“" target="_blank" >Code, carbon, kilowatts: AI’s hidden toll and the race to green the grid</a>« von Allianz Research analysiert den globalen ökologischen Fußabdruck von künstlicher Intelligenz.</p>
+<p>Die Autoren Katharina Utermoehl und Patrick Hoffmann belegen, dass Datenzentren durch Strombedarf und Hardwareproduktion weitaus mehr Treibhausgase verursachen als bisher angenommen. Ohne eine schnelle Umstellung auf grüne Stromnetze drohen sich die weltweiten Emissionen dieser Technologie bis zum Jahr 2030 mehr als zu verdoppeln. Neben dem enormen CO2-Ausstoß verschlingt die Infrastruktur zudem gigantische Mengen Wasser für die Kühlung und verschärft die globale Ressourcenknappheit.</p>
+<p>Letztlich verbrennt künstliche Intelligenz gerade die Zukunft von Kindern und Enkelkindern.</p>
+<p><strong>Update 08.07.2026:</strong>
+Google und Amazon bestätigen, dass ihre Emissionen gestiegen sind.</p>
+<ul>
+<li><a href="https://sustainability.aboutamazon.com/2025-report" target="_blank" >https://sustainability.aboutamazon.com/2025-report</a></li>
+<li><a href="https://sustainability.google/reports/google-2026-environmental-report/" target="_blank" >https://sustainability.google/reports/google-2026-environmental-report/</a></li>
+</ul>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Kartenmaterial für militärische Drohnen</title>
+      <link>https://maik.io/notes/2026-06-12-kartenmaterial-fuer-militaerische-drohnen/</link>
+      <pubDate>Fri, 12 Jun 2026 19:39:12 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-06-12-kartenmaterial-fuer-militaerische-drohnen/</guid>
+      <description>&lt;p&gt;Wer Pokémon Go gespielt hat, hat unbewusst dazu beigetragen, Kartenmaterial für militärische Drohnen zu erstellen.&lt;/p&gt;
+&lt;p&gt;Josh Taylor schreibt in »&lt;a href=&#34;https://www.theguardian.com/technology/2026/jun/12/pokemon-go-data-trained-ai-that-could-assist-military-drones-in-war-zones&#34; title=&#34;Pokémon Go data trained AI that could assist military drones in war zones&#34; target=&#34;_blank&#34; &gt;Pokémon Go data trained AI that could assist military drones in war zones&lt;/a&gt;« für theguardian.com:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Niantic Spatial – a spin-off company from Niantic – announced its partnership with Vantor, a company that specialises in spatial detection software for drones, including those used by some militaries, in December.&lt;/p&gt;
+&lt;p&gt;The agreement is designed to allow drones to navigate and coordinate precisely in areas where GPS is not available.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Wer Pokémon Go gespielt hat, hat unbewusst dazu beigetragen, Kartenmaterial für militärische Drohnen zu erstellen.</p>
+<p>Josh Taylor schreibt in »<a href="https://www.theguardian.com/technology/2026/jun/12/pokemon-go-data-trained-ai-that-could-assist-military-drones-in-war-zones" title="Pokémon Go data trained AI that could assist military drones in war zones" target="_blank" >Pokémon Go data trained AI that could assist military drones in war zones</a>« für theguardian.com:</p>
+<blockquote>
+<p>Niantic Spatial – a spin-off company from Niantic – announced its partnership with Vantor, a company that specialises in spatial detection software for drones, including those used by some militaries, in December.</p>
+<p>The agreement is designed to allow drones to navigate and coordinate precisely in areas where GPS is not available.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Fake it till you make it</title>
+      <link>https://maik.io/notes/2026-05-28-fake-it-till-you-make-it/</link>
+      <pubDate>Thu, 28 May 2026 20:00:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2026-05-28-fake-it-till-you-make-it/</guid>
+      <description>Vom Selbsthilfe-Mantra der Anonymen Alkoholiker zum Marketinginstrument einer Branche. Ein paar meine losen Gedanken dazu.</description>
+      <content:encoded>
+      <![CDATA[<p>&ldquo;Fake it till you make it&rdquo; heißt übersetzt so viel wie &ldquo;Tu so, als ob, bis du es wirklich kannst.&rdquo; Der Spruch ist älter, als viele denken.</p>
+<p>Schon in den 1930er Jahren tauchte der Gedanke im <a href="https://recovery.com/resources/fake-it-till-you-make-it-helpful-aa-saying-or-dangerous-self-deception/" title="Fake it &#39;Til You Make It: Helpful AA Saying or Dangerous Self-Deception?" target="_blank" >Zwölf-Schritte-Programm der Anonymen Alkoholiker</a> auf. Mitglieder wurden ermutigt, sich nüchtern und gelassen zu verhalten, auch wenn sie sich noch nicht so fühlten. Das Verhalten sollte den inneren Zustand nach sich ziehen. Der Grundgedanke ist sogar noch älter und findet sich bei Aristoteles in der Nikomachischen Ethik und später in der <a href="https://de.wikipedia.org/wiki/Die_Philosophie_des_Als_Ob" title="Die Philosophie des Als Ob" target="_blank" >&ldquo;As-if&rdquo;-Theorie</a> des Psychologen Hans Vaihinger.</p>
+<p>In genau dieser Formulierung wurde der Spruch aber erst viel später populär. In Büchern taucht er ab den 1980er Jahren vereinzelt auf, richtig durchgesetzt hat er sich mit Web 2.0, Facebook, Instagram und der Smartphone-Ära ab Ende der 2000er Jahre.</p>
+<p>Mit der Verbreitung änderte sich auch der Kontext. Aus der psychologischen Hilfestellung wurde im Silicon Valley ein Leitspruch für Gründer und CEOs. Produkte wurden vermarktet, lange bevor sie fertig waren. In der Branche spricht man dann von Bananenprodukten, also Produkten, die beim Kunden reifen. Das bekannteste Beispiel ist Theranos. Die Gründerin Elizabeth Holmes versprach jahrelang eine revolutionäre Bluttest-Technologie, die nie funktionierte. 2022 wurde sie wegen Betrugs <a href="https://www.tagesschau.de/wirtschaft/unternehmen/theranos-holmes-urteil-101.html" target="_blank" >verurteilt</a>.</p>
+<p>Daran musste ich denken, als ich zuletzt die Nachrichten aus der KI-Branche verfolgt habe. Was als psychologische Strategie für Menschen in einer Lebenskrise begann, dient heute dazu, das Vermögen Einzelner zu mehren. Firmen wie OpenAI, Anthropic oder Perplexity kündigen in immer kürzeren Abständen Modelle an, die angeblich kurz vor allgemeiner Künstlicher Intelligenz stehen sollen.</p>
+<p>Ich halte das alles für Hype. Auch das viel beworbene Modell Mythos von Anthropic, das die Open-Source-Softwareindustrie ins Wanken bringen soll, ist am Ende nur eine verbesserte Version bestehender Modelle. Die Konkurrenz wird nachziehen, das nächste Modell wird wieder besser sein und sich neue Felder erschließen. Etwa das Finden von Sicherheitslücken nicht nur in Open-Source-Software, sondern auch in proprietären Binärdateien durch Dekompilierung.</p>
+<p>Eine ganze Branche behauptet, etwas zu können, das sie nicht vollständig halten kann. Die Versprechen von heute sind morgen schon wieder vergessen, weil das nächste Versprechen abgegeben wurde. Dieses Marketing erzeugt vor allem Aufmerksamkeit, Unruhe und Klicks. Es erinnert mich auch ein wenig an die Propaganda-Strategie „<a href="https://en.wikipedia.org/wiki/Flood_the_zone" target="_blank" >Flood the zone</a>&quot; von Steve Bannon. Aus meiner Sicht ist das alles überhöht und folgt der stetigen Weiterentwicklung.</p>
+<p>Kulturell ist interessant zu sehen, wie aus einer Methode der Selbsthilfe ein Geschäftsmodell für eine umweltzerstörende Industrie geworden ist.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Open Source Vorrang</title>
+      <link>https://maik.io/notes/2026-05-20-open-source-vorrang/</link>
+      <pubDate>Wed, 20 May 2026 07:36:18 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-05-20-open-source-vorrang/</guid>
+      <description>&lt;p&gt;Oliver Voß schreibt in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/bas-und-wildberger-gegen-die-tech-bros&#34; title=&#34;Republica : Bas und Wildberger gegen die „Tech Bros“ - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;Republica : Bas und Wildberger gegen die „Tech Bros“&lt;/a&gt;« für tagesspiegel.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Der Digitalminister versprach, dass bei allen neuen Beschaffungen Open Source Vorrang habe, wo immer es eine tragfähige Lösung gebe. Als Beispiel nannte er Open Desk, mit dem nun 30 Prozent der Arbeitsplätze im Ministerium ausgestattet seien.&lt;/p&gt;
+&lt;p&gt;Damit die Zendis diese Softwarealternative noch schneller ausbauen und ausrollen kann, soll sie künftig auch mehr Geld erhalten. „Wir müssen sie natürlich finanziell anders ausstatten, das ist ganz klar“, sagte Wildberger.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Oliver Voß schreibt in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/bas-und-wildberger-gegen-die-tech-bros" title="Republica : Bas und Wildberger gegen die „Tech Bros“ - Tagesspiegel Background" target="_blank" >Republica : Bas und Wildberger gegen die „Tech Bros“</a>« für tagesspiegel.de:</p>
+<blockquote>
+<p>Der Digitalminister versprach, dass bei allen neuen Beschaffungen Open Source Vorrang habe, wo immer es eine tragfähige Lösung gebe. Als Beispiel nannte er Open Desk, mit dem nun 30 Prozent der Arbeitsplätze im Ministerium ausgestattet seien.</p>
+<p>Damit die Zendis diese Softwarealternative noch schneller ausbauen und ausrollen kann, soll sie künftig auch mehr Geld erhalten. „Wir müssen sie natürlich finanziell anders ausstatten, das ist ganz klar“, sagte Wildberger.</p>
+</blockquote>
+<p>In diesem kurzen Textausschnitt steckt eine gewisse Ironie. Vorrangig Open Source, jedoch openDesk nur zu 30 Prozent.</p>
+<p>Zum ZenDiS wurde hier bereits einiges geschrieben. Ursprünglich sollte sich die Organisation bis zum Jahreswechsel selbst finanzieren. Inzwischen ist vorgesehen, sie weiter öffentlich zu fördern. In einer von Juristen geprägten Politik sind Fachleute mit technischer Expertise zwingend notwendig. Diese sollten nicht gezwungen sein, sich wirtschaftlich selbst zu tragen.</p>
+<p>Vom ZenDis sls erfolgreich vorangetriebenes Produkt ist vor allem openCode zu nennen. openDesk hingegen wird faktisch kaum weiterentwickelt. Aus dem Umfeld ist zu hören, dass sich auch StackIT schrittweise zurückzieht. Es entsteht der Eindruck, dass dem ZenDiS die technische Kompetenz fehlt, obwohl entsprechendes Know-how im Partnernetzwerk vorhanden ist.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>60 Millionen Euro</title>
+      <link>https://maik.io/notes/2026-05-12-60-millionen-euro/</link>
+      <pubDate>Tue, 12 May 2026 19:17:36 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-05-12-60-millionen-euro/</guid>
+      <description>&lt;p&gt;Achim Sawall schreibt in »&lt;a href=&#34;https://www.golem.de/news/5-2-milliarden-us-dollar-bewertung-sap-investiert-in-berliner-ki-start-up-n8n-2605-208596.html&#34; title=&#34;Golem&#34; target=&#34;_blank&#34; &gt;SAP investiert in Berliner KI-Start-up N8n&lt;/a&gt;« für golem.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Die Beteiligung von SAP an N8n ist nicht sehr hoch. Laut dem aktuellen Handelsregistereintrag besitzt SAP nun 1,3 Prozent an N8n. Das Handelsblatt berichtet unter Berufung auf einen Insider, dass SAP für die Beteiligung 60 Millionen Euro ausgab. Auch ein Lizenzvertrag für die Integration von N8n in SAP-Software sei Teil des Anteilkaufs.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;n8n galt früh als eine der leistungsfähigsten No-Code-Anwendungen. Trotzdem setzten viele Verwaltungen auf Lösungen von MGM, die weniger ausgereift wirkten. n8n entwickelte sich schnell weiter, war öffentlich gut präsentierbar, verfügte früh über eine große Community und stammt aus Deutschland. Die öffentliche Verwaltung hätte die Möglichkeit gehabt, das Projekt finanziell zu unterstützen und für den Einsatz im Bereich VS-NfD weiterzuentwickeln. Die Investition von SAP erscheint vor diesem Hintergrund strategisch clever.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Achim Sawall schreibt in »<a href="https://www.golem.de/news/5-2-milliarden-us-dollar-bewertung-sap-investiert-in-berliner-ki-start-up-n8n-2605-208596.html" title="Golem" target="_blank" >SAP investiert in Berliner KI-Start-up N8n</a>« für golem.de:</p>
+<blockquote>
+<p>Die Beteiligung von SAP an N8n ist nicht sehr hoch. Laut dem aktuellen Handelsregistereintrag besitzt SAP nun 1,3 Prozent an N8n. Das Handelsblatt berichtet unter Berufung auf einen Insider, dass SAP für die Beteiligung 60 Millionen Euro ausgab. Auch ein Lizenzvertrag für die Integration von N8n in SAP-Software sei Teil des Anteilkaufs.</p>
+</blockquote>
+<p>n8n galt früh als eine der leistungsfähigsten No-Code-Anwendungen. Trotzdem setzten viele Verwaltungen auf Lösungen von MGM, die weniger ausgereift wirkten. n8n entwickelte sich schnell weiter, war öffentlich gut präsentierbar, verfügte früh über eine große Community und stammt aus Deutschland. Die öffentliche Verwaltung hätte die Möglichkeit gehabt, das Projekt finanziell zu unterstützen und für den Einsatz im Bereich VS-NfD weiterzuentwickeln. Die Investition von SAP erscheint vor diesem Hintergrund strategisch clever.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>SBOM für KI</title>
+      <link>https://maik.io/notes/2026-05-12-sbom-fuer-ki/</link>
+      <pubDate>Tue, 12 May 2026 19:02:29 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-05-12-sbom-fuer-ki/</guid>
+      <description>&lt;p&gt;Die Richtlinie »&lt;a href=&#34;https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/260512_G7_Richtlinie_SBOM_for_AI.html&#34; title=&#34;BSI - Presse - BSI veröffentlicht G7-Richtlinie zu Software Bill of Materials for AI&#34; target=&#34;_blank&#34; &gt;Software Bill of Materials for AI&lt;/a&gt;« stammt aus einem Rahmenwerk der G7-Staaten. Sie schlägt vor, ein Konzept aus der Softwareentwicklung auf KI-Systeme zu übertragen. Bei der Software Bill of Materials handelt es sich um eine Art Stückliste, die alle Bestandteile einer Software auflistet.&lt;/p&gt;
+&lt;p&gt;Bei KI soll eine solche Stückliste die statischen und dynamischen Eigenschaften eines Systems erfassen. Dazu zählen die verwendeten Modelle, die Trainingsdaten und die Lernverfahren sowie Merkmale zur Sicherheit. Die Liste soll maschinenlesbar sein und sich automatisch erzeugen lassen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Die Richtlinie »<a href="https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/260512_G7_Richtlinie_SBOM_for_AI.html" title="BSI - Presse - BSI veröffentlicht G7-Richtlinie zu Software Bill of Materials for AI" target="_blank" >Software Bill of Materials for AI</a>« stammt aus einem Rahmenwerk der G7-Staaten. Sie schlägt vor, ein Konzept aus der Softwareentwicklung auf KI-Systeme zu übertragen. Bei der Software Bill of Materials handelt es sich um eine Art Stückliste, die alle Bestandteile einer Software auflistet.</p>
+<p>Bei KI soll eine solche Stückliste die statischen und dynamischen Eigenschaften eines Systems erfassen. Dazu zählen die verwendeten Modelle, die Trainingsdaten und die Lernverfahren sowie Merkmale zur Sicherheit. Die Liste soll maschinenlesbar sein und sich automatisch erzeugen lassen.</p>
+<p>Als Mindestangaben nennen die Dokumente unter anderem Informationen zu Modellen und Datensätzen, zu Ein- und Ausgabeeigenschaften und zum Einsatzbereich. Hinzu kommen Angaben zu Standards der Cybersicherheit und Verweise auf bekannte Schwachstellen.</p>
+<p>Die Kernaussage lautet, dass KI-Systeme erst durch eine standardisierte und transparente Dokumentation nachvollziehbar werden. Erst dann ließen sie sich für alle Beteiligten verlässlich einsetzen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>S-o-u-v-e-r-ä-n-i-t-ä-t</title>
+      <link>https://maik.io/notes/2026-04-17-s-o-u-v-e-r-ae-n-i-t-ae-t/</link>
+      <pubDate>Fri, 17 Apr 2026 13:17:12 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-04-17-s-o-u-v-e-r-ae-n-i-t-ae-t/</guid>
+      <description>&lt;p&gt;Tagesspiegel Background schreibt in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/schwarz-digits-stellt-souveraenitaets-modell-vor&#34; title=&#34;Digitale Souveränität: Schwarz Digits stellt Souveränitäts-Modell vor - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;Digitale Souveränität: Schwarz Digits stellt Souveränitäts-Modell vor&lt;/a&gt;«:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Mit einem Reifegrad-Modell wird dabei die digitale Souveränität von IT-Services in vier Stufen bewertet: Basic, Initial, Advanced und Future-Proof. Innerhalb dieses „Sovereignty Maturity Level Framework“ gibt es einen Katalog mit mehr als 100 Kriterien. Dabei orientiert sich Schwarz am Cloud Sovereignty Framework der Europäischen Kommission. Beide haben acht beziehungsweise neun Souveränitätsdimensionen definiert:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Strategische Souveränität&lt;/li&gt;
+&lt;li&gt;Juristische Souveränität&lt;/li&gt;
+&lt;li&gt;Datensouveränität (und KI)&lt;/li&gt;
+&lt;li&gt;Operationale Souveränität&lt;/li&gt;
+&lt;li&gt;Lieferkettensouveränität&lt;/li&gt;
+&lt;li&gt;Technologische Souveränität&lt;/li&gt;
+&lt;li&gt;Souveränität bei Sicherheit/Compliance&lt;/li&gt;
+&lt;li&gt;Nachhaltigkeit&lt;/li&gt;
+&lt;li&gt;Künstliche Intelligenz&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Tagesspiegel Background schreibt in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/schwarz-digits-stellt-souveraenitaets-modell-vor" title="Digitale Souveränität: Schwarz Digits stellt Souveränitäts-Modell vor - Tagesspiegel Background" target="_blank" >Digitale Souveränität: Schwarz Digits stellt Souveränitäts-Modell vor</a>«:</p>
+<blockquote>
+<p>Mit einem Reifegrad-Modell wird dabei die digitale Souveränität von IT-Services in vier Stufen bewertet: Basic, Initial, Advanced und Future-Proof. Innerhalb dieses „Sovereignty Maturity Level Framework“ gibt es einen Katalog mit mehr als 100 Kriterien. Dabei orientiert sich Schwarz am Cloud Sovereignty Framework der Europäischen Kommission. Beide haben acht beziehungsweise neun Souveränitätsdimensionen definiert:</p>
+<ul>
+<li>Strategische Souveränität</li>
+<li>Juristische Souveränität</li>
+<li>Datensouveränität (und KI)</li>
+<li>Operationale Souveränität</li>
+<li>Lieferkettensouveränität</li>
+<li>Technologische Souveränität</li>
+<li>Souveränität bei Sicherheit/Compliance</li>
+<li>Nachhaltigkeit</li>
+<li>Künstliche Intelligenz</li>
+</ul>
+</blockquote>
+<p>Der Begriff digitale Souveränität ist aus meiner Sicht bereits verbrannt. Souveränt ist, wer selbstbestimmt handelt und künftig handeln kann. Alles andere ist reines Souveränitätsmarketing.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

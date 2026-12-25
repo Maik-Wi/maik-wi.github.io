@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>output on maik.io</title>
+    <link>https://maik.io/en/tags/output/</link>
+    <description>Recent content in output on maik.io</description>
+    <generator>maik.io</generator>
+    <language>en</language>
+    <lastBuildDate>Fri, 23 Aug 2024 16:31:58 +0000</lastBuildDate>
+    <atom:link href="https://maik.io/en/tags/output/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Output wird zunehmend unsinniger</title>
+      <link>https://maik.io/en/notes/2024-08-23-output-wird-zunehmend-unsinniger/</link>
+      <pubDate>Fri, 23 Aug 2024 16:31:58 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2024-08-23-output-wird-zunehmend-unsinniger/</guid>
+      <description>&lt;p&gt;This study »&lt;a href=&#34;https://www.nature.com/articles/s41586-024-07566-y&#34; title=&#34;AI models collapse when trained on recursively generated data - Nature&#34; target=&#34;_blank&#34; &gt;AI models collapse when trained on recursively generated data&lt;/a&gt;« compellingly shows what happens when an AI uses its own texts as a basis. If this process is repeated — i.e., the AI is repeatedly fed its own generated texts — a clear pattern emerges by the ninth iteration at the latest: the output becomes increasingly nonsensical.&lt;/p&gt;
+&lt;p&gt;Therefore, developers of AI models must carefully weigh which sources are truly valuable and which are better avoided. In this context, applying digital fingerprints to texts could make sense, if not become essential, to prevent AIs from consuming their own output&lt;sup id=&#34;fnref:1&#34;&gt;&lt;a href=&#34;#fn:1&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;1&lt;/a&gt;&lt;/sup&gt;. Technically, however, this will not provide complete protection, since these mechanisms could be circumvented by using different GPT models. Even if AI providers agree on common fingerprinting methods, truly free chatbots running on local hardware will always be able to bypass such measures.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>This study »<a href="https://www.nature.com/articles/s41586-024-07566-y" title="AI models collapse when trained on recursively generated data - Nature" target="_blank" >AI models collapse when trained on recursively generated data</a>« compellingly shows what happens when an AI uses its own texts as a basis. If this process is repeated — i.e., the AI is repeatedly fed its own generated texts — a clear pattern emerges by the ninth iteration at the latest: the output becomes increasingly nonsensical.</p>
+<p>Therefore, developers of AI models must carefully weigh which sources are truly valuable and which are better avoided. In this context, applying digital fingerprints to texts could make sense, if not become essential, to prevent AIs from consuming their own output<sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup>. Technically, however, this will not provide complete protection, since these mechanisms could be circumvented by using different GPT models. Even if AI providers agree on common fingerprinting methods, truly free chatbots running on local hardware will always be able to bypass such measures.</p>
+<p>Maybe this technology is also doomed to fail — time will tell.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+<div class="footnotes" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn:1">
+<p>The proverb &ldquo;eat your own dog food&rdquo; rings truer here than ever.&#160;<a href="#fnref:1" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+</ol>
+</div>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

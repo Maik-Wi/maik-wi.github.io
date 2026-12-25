@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>homekit on maik.io</title>
+    <link>https://maik.io/tags/homekit/</link>
+    <description>Recent content in homekit on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Sun, 25 Feb 2018 23:00:00 +0000</lastBuildDate>
+    <atom:link href="https://maik.io/tags/homekit/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Native HomeKit support</title>
+      <link>https://maik.io/notes/2018-02-25-native-homekit-support/</link>
+      <pubDate>Sun, 25 Feb 2018 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-02-25-native-homekit-support/</guid>
+      <description>&lt;p&gt;home-assistant.io schreibt in »&lt;a href=&#34;https://home-assistant.io/blog/2018/02/26/release-64/&#34; target=&#34;_blank&#34; &gt;0.64: Over 1000 integrations! New: HomeKit, BMW, August.&lt;/a&gt;«:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Native HomeKit support has arrived! Thanks to @cdce8p It is now possible to expose some devices over HomeKit to allow control via Siri and other things speaking the HomeKit protocol. Initial support has been added for temperature sensors and cover devices. Expect more devices to be added soon.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Jetzt könnte ich es vielleicht mal mit Homebridge versuchen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>home-assistant.io schreibt in »<a href="https://home-assistant.io/blog/2018/02/26/release-64/" target="_blank" >0.64: Over 1000 integrations! New: HomeKit, BMW, August.</a>«:</p>
+<blockquote>
+<p>Native HomeKit support has arrived! Thanks to @cdce8p It is now possible to expose some devices over HomeKit to allow control via Siri and other things speaking the HomeKit protocol. Initial support has been added for temperature sensors and cover devices. Expect more devices to be added soon.</p>
+</blockquote>
+<p>Jetzt könnte ich es vielleicht mal mit Homebridge versuchen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Philips Hue &#43; Apple HomeKit</title>
+      <link>https://maik.io/notes/2017-10-02-philips-hue-apple-homekit/</link>
+      <pubDate>Mon, 02 Oct 2017 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2017-10-02-philips-hue-apple-homekit/</guid>
+      <description>&lt;p&gt;stadt-bremerhaven.de schreibt in »&lt;a href=&#34;http://stadt-bremerhaven.de/philips-hue-zubehoer-arbeitet-mit-apple-homekit-zusammen/&#34; target=&#34;_blank&#34; &gt;Philips-Hue-Zubehör arbeitet mit Apple HomeKit zusammen&lt;/a&gt;«:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Philips nennt konkret den Hue Tap, den Hue Dimmer Switch und den Hue Bewegungssensor. Mit den Zubehör-Lösungen kann man beispielsweise Szenen aktivieren, aber auch Routinen von Drittanbietern lassen sich nun nutzen. Zu finden sind diese im Bereich „Routinen &amp;gt; aus anderen Apps“.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Endlich kann ich mit meinen Lichtschaltern alles auf einmal ausschalten&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>stadt-bremerhaven.de schreibt in »<a href="http://stadt-bremerhaven.de/philips-hue-zubehoer-arbeitet-mit-apple-homekit-zusammen/" target="_blank" >Philips-Hue-Zubehör arbeitet mit Apple HomeKit zusammen</a>«:</p>
+<blockquote>
+<p>Philips nennt konkret den Hue Tap, den Hue Dimmer Switch und den Hue Bewegungssensor. Mit den Zubehör-Lösungen kann man beispielsweise Szenen aktivieren, aber auch Routinen von Drittanbietern lassen sich nun nutzen. Zu finden sind diese im Bereich „Routinen &gt; aus anderen Apps“.</p>
+</blockquote>
+<p>Endlich kann ich mit meinen Lichtschaltern alles auf einmal ausschalten</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Collects all accessories</title>
+      <link>https://maik.io/notes/2017-09-29-collects-all-accessories/</link>
+      <pubDate>Fri, 29 Sep 2017 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2017-09-29-collects-all-accessories/</guid>
+      <description>&lt;p&gt;&lt;a href=&#34;https://de.wikipedia.org/wiki/HomeKit&#34; target=&#34;_blank&#34; &gt;HomeKit&lt;/a&gt; wird von immer mehr IoT-Herstellern unterstützt. Welche Geräte aber konkret auf HomeKit setzen, war bisher nicht einfach herauszufinden.&lt;/p&gt;
+&lt;p&gt;Mit dem &lt;a href=&#34;https://homekitty.world/&#34; target=&#34;_blank&#34; &gt;Projekt HomeKitty&lt;/a&gt; bekommt man nun aber eine schöne Übersicht aller HomeKit-fähigen Geräte auf dem Markt.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;HomeKitty is a a crowdsourced website that collects all accessories that support the HomeKit protocol. — &lt;a href=&#34;https://homekitty.world/about&#34; target=&#34;_blank&#34; &gt;HomeKitty&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Da es im Wikipedia-Prinzip von Usern für User gefüllt wird, sind neue Produkte meist recht schnell erfasst. Tolles Projekt.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><a href="https://de.wikipedia.org/wiki/HomeKit" target="_blank" >HomeKit</a> wird von immer mehr IoT-Herstellern unterstützt. Welche Geräte aber konkret auf HomeKit setzen, war bisher nicht einfach herauszufinden.</p>
+<p>Mit dem <a href="https://homekitty.world/" target="_blank" >Projekt HomeKitty</a> bekommt man nun aber eine schöne Übersicht aller HomeKit-fähigen Geräte auf dem Markt.</p>
+<blockquote>
+<p>HomeKitty is a a crowdsourced website that collects all accessories that support the HomeKit protocol. — <a href="https://homekitty.world/about" target="_blank" >HomeKitty</a></p>
+</blockquote>
+<p>Da es im Wikipedia-Prinzip von Usern für User gefüllt wird, sind neue Produkte meist recht schnell erfasst. Tolles Projekt.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

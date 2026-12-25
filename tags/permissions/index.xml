@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>permissions on maik.io</title>
+    <link>https://maik.io/tags/permissions/</link>
+    <description>Recent content in permissions on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Thu, 20 Nov 2025 13:47:16 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/permissions/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Feature File</title>
+      <link>https://maik.io/notes/2025-11-20-feature-file/</link>
+      <pubDate>Thu, 20 Nov 2025 13:47:16 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-11-20-feature-file/</guid>
+      <description>&lt;p&gt;Die Lage der digitalen Souveränität ist absurder, als man denkt. Ein Teil der Infrastruktur großer Techkonzerne läuft nicht nur über Cloudflare, sondern hängt faktisch an einem einzelnen Menschen, der die Updates einspielt. Ein globales System mit Milliarden Nutzern, gestützt von genau einer Datei.&lt;/p&gt;
+&lt;p&gt;Tagesspiegel Background schreibt in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/update-fehler-legte-cloudflare-lahm&#34; title=&#34;Ausfall am Dienstag: Update-Fehler legte Cloudflare lahm - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;Ausfall am Dienstag: Update-Fehler legte Cloudflare lahm&lt;/a&gt;«:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Das sogenannte „Feature File“ verdoppelte sich in der Größe und wurde anschließend auf alle Server des globalen Cloudflare-Netzes verteilt. Die Software, die den Datenverkehr durch das Netzwerk leitet, konnte die unerwartet große Datei jedoch nicht verarbeiten und stürzte ab. In der Folge kam es zu weitreichenden Störungen – unter anderem bei X, ChatGPT, Energie- und Verkehrsbehörden in den USA sowie bei zahlreichen Konzernen und öffentlichen Diensten.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Die Lage der digitalen Souveränität ist absurder, als man denkt. Ein Teil der Infrastruktur großer Techkonzerne läuft nicht nur über Cloudflare, sondern hängt faktisch an einem einzelnen Menschen, der die Updates einspielt. Ein globales System mit Milliarden Nutzern, gestützt von genau einer Datei.</p>
+<p>Tagesspiegel Background schreibt in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/update-fehler-legte-cloudflare-lahm" title="Ausfall am Dienstag: Update-Fehler legte Cloudflare lahm - Tagesspiegel Background" target="_blank" >Ausfall am Dienstag: Update-Fehler legte Cloudflare lahm</a>«:</p>
+<blockquote>
+<p>Das sogenannte „Feature File“ verdoppelte sich in der Größe und wurde anschließend auf alle Server des globalen Cloudflare-Netzes verteilt. Die Software, die den Datenverkehr durch das Netzwerk leitet, konnte die unerwartet große Datei jedoch nicht verarbeiten und stürzte ab. In der Folge kam es zu weitreichenden Störungen – unter anderem bei X, ChatGPT, Energie- und Verkehrsbehörden in den USA sowie bei zahlreichen Konzernen und öffentlichen Diensten.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

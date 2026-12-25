@@ -1,0 +1,401 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>surveillance on maik.io</title>
+    <link>https://maik.io/tags/surveillance/</link>
+    <description>Recent content in surveillance on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Fri, 11 Sep 2026 07:07:07 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/surveillance/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>25 9/11</title>
+      <link>https://maik.io/notes/2026-09-11-25-911/</link>
+      <pubDate>Fri, 11 Sep 2026 07:07:07 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-09-11-25-911/</guid>
+      <description>&lt;p&gt;Der 11. September hat sich in das kollektive Bewusstsein unserer Zeit eingebrannt. Was vor fast 25 Jahren geschah, wirkt aus meiner Sicht bis heute nach.&lt;/p&gt;
+&lt;p&gt;Meine These ist, der Ruf nach unabhängiger IT-Infrastruktur (#DigitaleSouveränität) ist eine Folge aus 9/11. Ich habe die Berichte und Studien der letzten Jahre leider nicht systematisch gesammelt, daher kann das nur eine These bzw. Meinung sein. Ich will sie hier aber gerne festhalten.&lt;/p&gt;
+&lt;p&gt;Nach 9/11 etablierte sich in der amerikanischen Politik ein Denken, das Misstrauen gegenüber anderen in den Mittelpunkt stellte. Die USA bauten politisch und ökonomisch ihre Haltung auf Überlegenheit zunehmend aus.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Der 11. September hat sich in das kollektive Bewusstsein unserer Zeit eingebrannt. Was vor fast 25 Jahren geschah, wirkt aus meiner Sicht bis heute nach.</p>
+<p>Meine These ist, der Ruf nach unabhängiger IT-Infrastruktur (#DigitaleSouveränität) ist eine Folge aus 9/11. Ich habe die Berichte und Studien der letzten Jahre leider nicht systematisch gesammelt, daher kann das nur eine These bzw. Meinung sein. Ich will sie hier aber gerne festhalten.</p>
+<p>Nach 9/11 etablierte sich in der amerikanischen Politik ein Denken, das Misstrauen gegenüber anderen in den Mittelpunkt stellte. Die USA bauten politisch und ökonomisch ihre Haltung auf Überlegenheit zunehmend aus.</p>
+<p>Die Veröffentlichungen von WikiLeaks machten sichtbar, wie weit das Misstrauen reichte. Edward Snowden legte 2013 offen, dass die USA auch ihre Verbündeten abhörten, bis in die Handys von Regierungschefs.</p>
+<p>Mit Donald Trump zog 2017 ein Präsident ins Weiße Haus, der Bündnisse als Last bezeichnete. Er stellte die NATO infrage und begann Handelskonflikte mit Europa. Seine zweite Amtszeit ab 2025 setzt diese Linie fort. Die USA bzw. die aktuelle US-Regierung beanspruchen inzwischen offen die Führung der westlichen Welt und erwarten, dass sich die Verbündeten unterordnen.</p>
+<p>Europa hat auf diese Entwicklung reagiert, indem es neue Gesetze schuf. Die Datenschutz-Grundverordnung (DSGVO) trat 2018 in Kraft, der Digital Services Act (DSA) und der Digital Markets Act (DMA) folgten. Diese Gesetze begrenzen die Macht großer US-Plattformen und schützen Europäische Werte. Sie sind Ergebnis der Haltung, sich nicht dem Kurs der USA zu unterwerfen.</p>
+<p>Der Wunsch nach digitaler Souveränität geht auf den gleichen Grund zurück. Das Bemühen zielt auf eigene Infrastruktur, eigene Cloud-Dienste und eigene Halbleiterfertigung. Was klingt wie eine Frage für Nerds, ist inzwischen viel mehr eine Frage nach der politischen Haltung.</p>
+<p>Solange sich die Fronten verhärten, werden die Staaten nicht auf Augenhöhe miteinander kommunizieren. Wer ausschließlich eigene Interessen verfolgt und sich selbst in den Mittelpunkt stellt, schafft die Grundlage für Wirtschaftskriege und militärische Konflikte. Es wird erst besser, wenn die Staaten wieder auf Augenhöhe miteinander reden, handeln, kollaborieren und insgesamt gemeinsame Interessen verfolgen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Langfristig eine Baustelle</title>
+      <link>https://maik.io/notes/2026-05-29-langfristig-eine-baustelle/</link>
+      <pubDate>Fri, 29 May 2026 09:41:06 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-05-29-langfristig-eine-baustelle/</guid>
+      <description>&lt;p&gt;Achim Sawall schreibt in »&lt;a href=&#34;https://www.golem.de/news/cloud-eu-will-us-hyperscaler-bei-sensiblen-daten-ausschliessen-2605-209160.html&#34; title=&#34;EU will US-Hyperscaler bei sensiblen Daten ausschließen - Golem&#34; target=&#34;_blank&#34; &gt;EU will US-Hyperscaler bei sensiblen Daten ausschließen&lt;/a&gt;« für golem.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Bekannt ist, dass alle US-Cloudanbieter nach dem Patriot Act und dem Cloud Act auch im Ausland zur Zusammenarbeit mit der US-Regierung, dem FBI und anderen US-Geheimdiensten verpflichtet sind. Dazu kommt auch bei eigenem Hosting mit US-Cloudsoftware und Tools wie bei der Delos Cloud die Gefahr eines langsamen Abschaltens der Cloudversorgung, indem es auf US-Anordnung keine Updates mehr gibt. Ein deutscher Experte sagte Golem dazu: &amp;ldquo;Das kann man zum Teil managen, aber wenn man dauerhaft keine BMS Updates (Firmware der Server) kriegt, ist das langfristig eine Baustelle.&amp;rdquo;&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Achim Sawall schreibt in »<a href="https://www.golem.de/news/cloud-eu-will-us-hyperscaler-bei-sensiblen-daten-ausschliessen-2605-209160.html" title="EU will US-Hyperscaler bei sensiblen Daten ausschließen - Golem" target="_blank" >EU will US-Hyperscaler bei sensiblen Daten ausschließen</a>« für golem.de:</p>
+<blockquote>
+<p>Bekannt ist, dass alle US-Cloudanbieter nach dem Patriot Act und dem Cloud Act auch im Ausland zur Zusammenarbeit mit der US-Regierung, dem FBI und anderen US-Geheimdiensten verpflichtet sind. Dazu kommt auch bei eigenem Hosting mit US-Cloudsoftware und Tools wie bei der Delos Cloud die Gefahr eines langsamen Abschaltens der Cloudversorgung, indem es auf US-Anordnung keine Updates mehr gibt. Ein deutscher Experte sagte Golem dazu: &ldquo;Das kann man zum Teil managen, aber wenn man dauerhaft keine BMS Updates (Firmware der Server) kriegt, ist das langfristig eine Baustelle.&rdquo;</p>
+</blockquote>
+<p>Das ist nicht neu und wurde hier bereits mehrfach verlinkt. Der Patriot Act und der Cloud Act sind nicht das Ausschlusskriterium. Ausschlaggebend ist das Risiko, das durch ausbleibende Updates entsteht.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Open Source Vorrang</title>
+      <link>https://maik.io/notes/2026-05-20-open-source-vorrang/</link>
+      <pubDate>Wed, 20 May 2026 07:36:18 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-05-20-open-source-vorrang/</guid>
+      <description>&lt;p&gt;Oliver Voß schreibt in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/bas-und-wildberger-gegen-die-tech-bros&#34; title=&#34;Republica : Bas und Wildberger gegen die „Tech Bros“ - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;Republica : Bas und Wildberger gegen die „Tech Bros“&lt;/a&gt;« für tagesspiegel.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Der Digitalminister versprach, dass bei allen neuen Beschaffungen Open Source Vorrang habe, wo immer es eine tragfähige Lösung gebe. Als Beispiel nannte er Open Desk, mit dem nun 30 Prozent der Arbeitsplätze im Ministerium ausgestattet seien.&lt;/p&gt;
+&lt;p&gt;Damit die Zendis diese Softwarealternative noch schneller ausbauen und ausrollen kann, soll sie künftig auch mehr Geld erhalten. „Wir müssen sie natürlich finanziell anders ausstatten, das ist ganz klar“, sagte Wildberger.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Oliver Voß schreibt in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/bas-und-wildberger-gegen-die-tech-bros" title="Republica : Bas und Wildberger gegen die „Tech Bros“ - Tagesspiegel Background" target="_blank" >Republica : Bas und Wildberger gegen die „Tech Bros“</a>« für tagesspiegel.de:</p>
+<blockquote>
+<p>Der Digitalminister versprach, dass bei allen neuen Beschaffungen Open Source Vorrang habe, wo immer es eine tragfähige Lösung gebe. Als Beispiel nannte er Open Desk, mit dem nun 30 Prozent der Arbeitsplätze im Ministerium ausgestattet seien.</p>
+<p>Damit die Zendis diese Softwarealternative noch schneller ausbauen und ausrollen kann, soll sie künftig auch mehr Geld erhalten. „Wir müssen sie natürlich finanziell anders ausstatten, das ist ganz klar“, sagte Wildberger.</p>
+</blockquote>
+<p>In diesem kurzen Textausschnitt steckt eine gewisse Ironie. Vorrangig Open Source, jedoch openDesk nur zu 30 Prozent.</p>
+<p>Zum ZenDiS wurde hier bereits einiges geschrieben. Ursprünglich sollte sich die Organisation bis zum Jahreswechsel selbst finanzieren. Inzwischen ist vorgesehen, sie weiter öffentlich zu fördern. In einer von Juristen geprägten Politik sind Fachleute mit technischer Expertise zwingend notwendig. Diese sollten nicht gezwungen sein, sich wirtschaftlich selbst zu tragen.</p>
+<p>Vom ZenDis sls erfolgreich vorangetriebenes Produkt ist vor allem openCode zu nennen. openDesk hingegen wird faktisch kaum weiterentwickelt. Aus dem Umfeld ist zu hören, dass sich auch StackIT schrittweise zurückzieht. Es entsteht der Eindruck, dass dem ZenDiS die technische Kompetenz fehlt, obwohl entsprechendes Know-how im Partnernetzwerk vorhanden ist.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Missachtung der staatlichen Schutzpflicht</title>
+      <link>https://maik.io/notes/2026-01-21-missachtung-der-staatlichen-schutzpflicht/</link>
+      <pubDate>Wed, 21 Jan 2026 20:28:37 +0100</pubDate>
+      <guid>https://maik.io/notes/2026-01-21-missachtung-der-staatlichen-schutzpflicht/</guid>
+      <description>&lt;p&gt;Stefan Krempl schreibt in »&lt;a href=&#34;https://www.heise.de/news/Staatstrojaner-Buergerrechtler-rufen-den-Menschenrechtsgerichtshof-an-11147999.html?seite=all&#34; title=&#34;Staatstrojaner: Bürgerrechtler rufen den Menschenrechtsgerichtshof an&#34; target=&#34;_blank&#34; &gt;Staatstrojaner: Bürgerrechtler rufen den Menschenrechtsgerichtshof an&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Ein zentrales Argument betrifft die allgemeine IT-Sicherheit. Staatstrojaner funktionieren meist durch das Ausnutzen von Sicherheitslücken. Dies schafft für den Staat einen problematischen Anreiz: Anstatt solche Hintertüren den Herstellern zu melden, damit sie zum Schutz aller Nutzer geschlossen werden, halten die Dienste sie geheim. Die GFF sieht darin eine Missachtung der staatlichen Schutzpflicht. Mit ihrer Initiative SpywareShield fordert die Organisation auch ein verbindliches Schwachstellenmanagement durch den Staat.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Stefan Krempl schreibt in »<a href="https://www.heise.de/news/Staatstrojaner-Buergerrechtler-rufen-den-Menschenrechtsgerichtshof-an-11147999.html?seite=all" title="Staatstrojaner: Bürgerrechtler rufen den Menschenrechtsgerichtshof an" target="_blank" >Staatstrojaner: Bürgerrechtler rufen den Menschenrechtsgerichtshof an</a>« für heise.de:</p>
+<blockquote>
+<p>Ein zentrales Argument betrifft die allgemeine IT-Sicherheit. Staatstrojaner funktionieren meist durch das Ausnutzen von Sicherheitslücken. Dies schafft für den Staat einen problematischen Anreiz: Anstatt solche Hintertüren den Herstellern zu melden, damit sie zum Schutz aller Nutzer geschlossen werden, halten die Dienste sie geheim. Die GFF sieht darin eine Missachtung der staatlichen Schutzpflicht. Mit ihrer Initiative SpywareShield fordert die Organisation auch ein verbindliches Schwachstellenmanagement durch den Staat.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Reichweite der US-Gesetze</title>
+      <link>https://maik.io/notes/2025-12-11-reichweite-der-us-gesetze/</link>
+      <pubDate>Thu, 11 Dec 2025 07:17:56 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-12-11-reichweite-der-us-gesetze/</guid>
+      <description>&lt;p&gt;Stefan Krempl schreibt in »&lt;a href=&#34;https://www.heise.de/news/Gutachten-US-Behoerden-haben-weitreichenden-Zugriff-auf-europaeische-Cloud-Daten-11111043.html?seite=all&#34; title=&#34;Gutachten: US-Behörden haben weitreichenden Zugriff auf europäische Cloud-Daten&#34; target=&#34;_blank&#34; &gt;Gutachten: US-Behörden haben weitreichenden Zugriff auf europäische Cloud-Daten&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Die Reichweite der US-Gesetze endet hier jedoch nicht. Die Jurisdiktion der Vereinigten Staaten kann laut dem Gutachten nicht nur europäische Tochtergesellschaften US-amerikanischer Unternehmen erfassen. Sie hat auch das Potenzial, rein europäische Unternehmen zu treffen, sofern diese relevante geschäftliche Verbindungen in die USA unterhalten. Damit wird die Gefahr eines indirekten oder direkten Datenzugriffs auf einen weiten Kreis von Unternehmen ausgedehnt, die im europäischen Binnenmarkt operieren.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Stefan Krempl schreibt in »<a href="https://www.heise.de/news/Gutachten-US-Behoerden-haben-weitreichenden-Zugriff-auf-europaeische-Cloud-Daten-11111043.html?seite=all" title="Gutachten: US-Behörden haben weitreichenden Zugriff auf europäische Cloud-Daten" target="_blank" >Gutachten: US-Behörden haben weitreichenden Zugriff auf europäische Cloud-Daten</a>« für heise.de:</p>
+<blockquote>
+<p>Die Reichweite der US-Gesetze endet hier jedoch nicht. Die Jurisdiktion der Vereinigten Staaten kann laut dem Gutachten nicht nur europäische Tochtergesellschaften US-amerikanischer Unternehmen erfassen. Sie hat auch das Potenzial, rein europäische Unternehmen zu treffen, sofern diese relevante geschäftliche Verbindungen in die USA unterhalten. Damit wird die Gefahr eines indirekten oder direkten Datenzugriffs auf einen weiten Kreis von Unternehmen ausgedehnt, die im europäischen Binnenmarkt operieren.</p>
+</blockquote>
+<p>Golem berichtet in »<a href="https://www.golem.de/news/bundesinnenministerium-fuer-us-zugriff-auf-deutsche-firmen-genuegt-us-niederlassung-2512-203104.html" target="_blank" >Bundesinnenministerium: Für US-Zugriff auf deutsche Firmen genügt US-Niederlassung</a>« ebenfalls und etwas ausführlicher.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Zwecke ihres Einsatzes</title>
+      <link>https://maik.io/notes/2025-11-10-zwecke-ihres-einsatzes/</link>
+      <pubDate>Mon, 10 Nov 2025 19:04:14 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-11-10-zwecke-ihres-einsatzes/</guid>
+      <description>&lt;p&gt;Marie-Claire Koch schreibt in »&lt;a href=&#34;https://www.heise.de/news/Philosoph-KI-ist-kein-Werkzeug-sondern-ein-Machtinstrument-11071893.html?seite=all&#34; title=&#34;Philosoph: KI ist kein Werkzeug, sondern ein Machtinstrument&#34; target=&#34;_blank&#34; &gt;Philosoph: KI ist kein Werkzeug, sondern ein Machtinstrument&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Oft ist auch von KI als &amp;ldquo;bloßem Werkzeug&amp;rdquo; die Rede, das ist Mühlhoff zufolge nicht so. Technologie präge die Zwecke ihres Einsatzes selbst mit und sei nicht neutral. Transparenz sei wichtig, aber keine Garantie – denn in komplexen Gesellschaften könne nicht jeder die inneren Mechanismen verstehen. Entscheidend sei vielmehr Prüfbarkeit durch unabhängige Akteure und Institutionen.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Marie-Claire Koch schreibt in »<a href="https://www.heise.de/news/Philosoph-KI-ist-kein-Werkzeug-sondern-ein-Machtinstrument-11071893.html?seite=all" title="Philosoph: KI ist kein Werkzeug, sondern ein Machtinstrument" target="_blank" >Philosoph: KI ist kein Werkzeug, sondern ein Machtinstrument</a>« für heise.de:</p>
+<blockquote>
+<p>Oft ist auch von KI als &ldquo;bloßem Werkzeug&rdquo; die Rede, das ist Mühlhoff zufolge nicht so. Technologie präge die Zwecke ihres Einsatzes selbst mit und sei nicht neutral. Transparenz sei wichtig, aber keine Garantie – denn in komplexen Gesellschaften könne nicht jeder die inneren Mechanismen verstehen. Entscheidend sei vielmehr Prüfbarkeit durch unabhängige Akteure und Institutionen.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Chancen auf Innovation</title>
+      <link>https://maik.io/notes/2025-11-10-chancen-auf-innovation/</link>
+      <pubDate>Mon, 10 Nov 2025 18:19:40 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-11-10-chancen-auf-innovation/</guid>
+      <description>&lt;p&gt;Auch wenn das Detail, dass Updates per DVD eingespielt werden, etwas amüsiert, geht es mir hier um die Frage der digitalen Souveränität. Ganz teilen kann ich die Sicht der Authoren nicht teilen, aber der folgende Absatz ist dennoch interessant.&lt;/p&gt;
+&lt;p&gt;Haya Schulmann und Michael Waidner schreiben in »&lt;a href=&#34;https://www.faz.net/aktuell/wirtschaft/kuenstliche-intelligenz/digitale-souveraenitaet-und-palantir-wer-alles-will-bekommt-nichts-accg-110772211.html&#34; title=&#34;Digitale Souveränität: Was wir aus der uninformierten Debatte über Palantir lernen können&#34; target=&#34;_blank&#34; &gt;Digitale Souveränität: Was wir aus der uninformierten Debatte über Palantir lernen können&lt;/a&gt;« für faz.net:&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Auch wenn das Detail, dass Updates per DVD eingespielt werden, etwas amüsiert, geht es mir hier um die Frage der digitalen Souveränität. Ganz teilen kann ich die Sicht der Authoren nicht teilen, aber der folgende Absatz ist dennoch interessant.</p>
+<p>Haya Schulmann und Michael Waidner schreiben in »<a href="https://www.faz.net/aktuell/wirtschaft/kuenstliche-intelligenz/digitale-souveraenitaet-und-palantir-wer-alles-will-bekommt-nichts-accg-110772211.html" title="Digitale Souveränität: Was wir aus der uninformierten Debatte über Palantir lernen können" target="_blank" >Digitale Souveränität: Was wir aus der uninformierten Debatte über Palantir lernen können</a>« für faz.net:</p>
+<blockquote>
+<p>Die Lehre aus dieser Analyse: Deutschland benötigt eine deutlich strategischere Sicht auf digitale Souveränität, die Risiken fremder Technologien ebenso rational einschätzt wie den potentiellen Nutzen von Eigenentwicklungen. Nur so kann das Land seine knappen staatlichen und wirtschaftlichen Ressourcen dort einsetzen, wo die Risiken es tatsächlich erfordern und die Chancen auf Innovation und Absicherung der Zukunft es rechtfertigen.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Vollständige Kontrolle</title>
+      <link>https://maik.io/notes/2025-11-09-vollstaendige--kontrolle/</link>
+      <pubDate>Sun, 09 Nov 2025 09:49:55 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-11-09-vollstaendige--kontrolle/</guid>
+      <description>&lt;p&gt;Achim Sawall schreibt in »&lt;a href=&#34;https://www.golem.de/news/petition-palantir-des-faschisten-thiel-kein-partner-deutschlands-2511-201934.html&#34; title=&#34;PETITION:
+Palantir ist „kein Partner“ Deutschlands - Achim Sawall&#34; target=&#34;_blank&#34; &gt;Palantir ist „kein Partner“ Deutschlands&lt;/a&gt;« für golem.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Es sei an der Zeit, „unsere gesamte Software im Bereich der kritischen Infrastrukturen auf freie Software umzustellen, über die wir die vollständige Kontrolle haben“ , und diese verfassungskonform einzusetzen.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Achim Sawall schreibt in »<a href="https://www.golem.de/news/petition-palantir-des-faschisten-thiel-kein-partner-deutschlands-2511-201934.html" title="PETITION:
+Palantir ist „kein Partner“ Deutschlands - Achim Sawall" target="_blank" >Palantir ist „kein Partner“ Deutschlands</a>« für golem.de</p>
+<blockquote>
+<p>Es sei an der Zeit, „unsere gesamte Software im Bereich der kritischen Infrastrukturen auf freie Software umzustellen, über die wir die vollständige Kontrolle haben“ , und diese verfassungskonform einzusetzen.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Verwicklung russischer Bürger in Sabotageakte</title>
+      <link>https://maik.io/notes/2025-10-23-verwicklung-russischer-buerger-in-sabotageakte/</link>
+      <pubDate>Thu, 23 Oct 2025 09:37:32 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-10-23-verwicklung-russischer-buerger-in-sabotageakte/</guid>
+      <description>&lt;p&gt;Mein Tag startet mit einem Joke.&lt;/p&gt;
+&lt;p&gt;Tagesspiegel Background schreibt in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/whatsapp-und-telegram-eingeschraenkt-nutzbar&#34; title=&#34;Russland: Whatsapp und Telegram eingeschränkt nutzbar - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;Russland: Whatsapp und Telegram eingeschränkt nutzbar&lt;/a&gt;«:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Whatsapp und Telegram seien wichtige Dienste für Erpressung, Betrug und Verwicklung russischer Bürger in Sabotageakte, hieß es.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Mein Tag startet mit einem Joke.</p>
+<p>Tagesspiegel Background schreibt in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/whatsapp-und-telegram-eingeschraenkt-nutzbar" title="Russland: Whatsapp und Telegram eingeschränkt nutzbar - Tagesspiegel Background" target="_blank" >Russland: Whatsapp und Telegram eingeschränkt nutzbar</a>«:</p>
+<blockquote>
+<p>Whatsapp und Telegram seien wichtige Dienste für Erpressung, Betrug und Verwicklung russischer Bürger in Sabotageakte, hieß es.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Fühlen sich allein</title>
+      <link>https://maik.io/notes/2025-09-26-fuehlen-sich-allein/</link>
+      <pubDate>Fri, 26 Sep 2025 07:14:38 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-09-26-fuehlen-sich-allein/</guid>
+      <description>&lt;p&gt;Der Artikel »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/sicherheitsfragen-bestimmen-die-haushaltsdebatte-im-bundestag&#34; title=&#34;Haushalt 2026: Sicherheitsfragen bestimmen die Haushaltsdebatte im Bundestag - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;Haushalt 2026: Sicherheitsfragen bestimmen die Haushaltsdebatte im Bundestag&lt;/a&gt;« von Christiane Rebhan und Benjamin Hilbricht auf tagesspiegel.de startet mit einer starken Analyse&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Von Amerika verlassen, von Russland bedroht und abhängig von China. Deutschland und Europa fühlen sich allein in einer unsicheren Welt.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Besonders spannend finde ich den Abschnitt zu Open Source und digitaler Souveränität&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Aber neben Regulierung setzt Brinkhaus auch auf harte Technik. So lobte er die Open-Source-Strategie Schleswig-Holsteins. Als einziges Bundesland will es die IT der Landesverwaltung komplett auf Open Source umstellen. „Da müssen wir als Bund auch hin“, sagte Brinkhaus.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Schwächen bei Open Source&lt;/strong&gt;
+Rebecca Lenhard, digitalpolitische Sprecherin der Grünen, wies daraufhin, dass der Haushalt 2026 gerade hier Schwächen habe. „Zendis, Open Desk und Open Code brauchen dringend &amp;gt; Geld“, zählte Lenhard die wichtigsten Open-Source-Projekte der Bundesregierung auf.&lt;/p&gt;
+&lt;p&gt;Der Etat des Zendis (Zentrum Digitale Souveränität) ist laut Carolin Wagner (SPD) um eine Million Euro auf 1,6 Millionen Euro für das Jahr 2026 gekürzt worden. „Das ist zu wenig“, betonte Wagner. Das Zendis entwickele ja gerade die Produkte, die Deutschland brauche, um sich unabhängiger von den USA zu machen. So ist im Digitalministerium gerade ein Test der vom Zendis betriebenen Office-Alternative Open Desk gestartet. Allerdings hatte BMDS-Staatssekretär Thomas Jarzombek kürzlich die Leistungsfähigkeit des Zendis angezweifelt: „Das ist eine Truppe, die mit 30 Mitarbeitern Microsoft schlagen soll.“&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Der Artikel »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/sicherheitsfragen-bestimmen-die-haushaltsdebatte-im-bundestag" title="Haushalt 2026: Sicherheitsfragen bestimmen die Haushaltsdebatte im Bundestag - Tagesspiegel Background" target="_blank" >Haushalt 2026: Sicherheitsfragen bestimmen die Haushaltsdebatte im Bundestag</a>« von Christiane Rebhan und Benjamin Hilbricht auf tagesspiegel.de startet mit einer starken Analyse</p>
+<blockquote>
+<p>Von Amerika verlassen, von Russland bedroht und abhängig von China. Deutschland und Europa fühlen sich allein in einer unsicheren Welt.</p>
+</blockquote>
+<p>Besonders spannend finde ich den Abschnitt zu Open Source und digitaler Souveränität</p>
+<blockquote>
+<p>Aber neben Regulierung setzt Brinkhaus auch auf harte Technik. So lobte er die Open-Source-Strategie Schleswig-Holsteins. Als einziges Bundesland will es die IT der Landesverwaltung komplett auf Open Source umstellen. „Da müssen wir als Bund auch hin“, sagte Brinkhaus.</p>
+<p><strong>Schwächen bei Open Source</strong>
+Rebecca Lenhard, digitalpolitische Sprecherin der Grünen, wies daraufhin, dass der Haushalt 2026 gerade hier Schwächen habe. „Zendis, Open Desk und Open Code brauchen dringend &gt; Geld“, zählte Lenhard die wichtigsten Open-Source-Projekte der Bundesregierung auf.</p>
+<p>Der Etat des Zendis (Zentrum Digitale Souveränität) ist laut Carolin Wagner (SPD) um eine Million Euro auf 1,6 Millionen Euro für das Jahr 2026 gekürzt worden. „Das ist zu wenig“, betonte Wagner. Das Zendis entwickele ja gerade die Produkte, die Deutschland brauche, um sich unabhängiger von den USA zu machen. So ist im Digitalministerium gerade ein Test der vom Zendis betriebenen Office-Alternative Open Desk gestartet. Allerdings hatte BMDS-Staatssekretär Thomas Jarzombek kürzlich die Leistungsfähigkeit des Zendis angezweifelt: „Das ist eine Truppe, die mit 30 Mitarbeitern Microsoft schlagen soll.“</p>
+</blockquote>
+<p>Mein Eindruck ist dass der Artikel die Lage sehr klar beschreibt und die politischen Konflikte greifbar macht. Genau so wünsche ich mir Journalismus</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Gangerkennung per Software</title>
+      <link>https://maik.io/notes/2025-09-17-gangerkennung-per-software/</link>
+      <pubDate>Wed, 17 Sep 2025 16:09:11 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-09-17-gangerkennung-per-software/</guid>
+      <description>&lt;p&gt;Karoline Tanck schreibt in »&lt;a href=&#34;https://netzpolitik.org/2025/biometrische-gangerkennung-zeige-mir-wie-du-gehst-und-ich-sage-dir-wer-du-bist/&#34; title=&#34;Biometrische Gangerkennung: Zeige mir, wie du gehst, und ich sage dir, wer du bist&#34; target=&#34;_blank&#34; &gt;Biometrische Gangerkennung: Zeige mir, wie du gehst, und ich sage dir, wer du bist&lt;/a&gt;« für netzpolitik.org:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Im Gespräch mit netzpolitik.org beschreibt er eine Art, wie Gangerkennung per Software heutzutage funktionieren kann: Zuerst zerlegt die Software das Video einer laufenden Person in einzelne Frames, also Momentaufnahmen. So lassen sich etwa die Phasen eines Schritts nachvollziehen, die Bewegungen von Armen und Beinen. Danach stellt die Software die Umrisse der Person frei. Sie sieht dann so ähnlich aus wie ein Ampelmännchen. Schließlich legt die Software die Umrisse aus mehreren Frames in Graustufen übereinander. Das sieht dann aus wie ein Ampelmännchen mit vielen Armen und Beinen.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Karoline Tanck schreibt in »<a href="https://netzpolitik.org/2025/biometrische-gangerkennung-zeige-mir-wie-du-gehst-und-ich-sage-dir-wer-du-bist/" title="Biometrische Gangerkennung: Zeige mir, wie du gehst, und ich sage dir, wer du bist" target="_blank" >Biometrische Gangerkennung: Zeige mir, wie du gehst, und ich sage dir, wer du bist</a>« für netzpolitik.org:</p>
+<blockquote>
+<p>Im Gespräch mit netzpolitik.org beschreibt er eine Art, wie Gangerkennung per Software heutzutage funktionieren kann: Zuerst zerlegt die Software das Video einer laufenden Person in einzelne Frames, also Momentaufnahmen. So lassen sich etwa die Phasen eines Schritts nachvollziehen, die Bewegungen von Armen und Beinen. Danach stellt die Software die Umrisse der Person frei. Sie sieht dann so ähnlich aus wie ein Ampelmännchen. Schließlich legt die Software die Umrisse aus mehreren Frames in Graustufen übereinander. Das sieht dann aus wie ein Ampelmännchen mit vielen Armen und Beinen.</p>
+</blockquote>
+<p>Bereits 2008 hat Cory Doctorow in seinem Roman »<a href="https://de.m.wikipedia.org/wiki/Little_Brother_%28Roman%29" target="_blank" >Little Brother</a>« darüber geschrieben.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>propaganda feedback loop</title>
+      <link>https://maik.io/notes/2025-08-22-propaganda-feedback-loop/</link>
+      <pubDate>Fri, 22 Aug 2025 07:42:57 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-08-22-propaganda-feedback-loop/</guid>
+      <description>&lt;p&gt;Marion Fourcade schreibt in »&lt;a href=&#34;https://aeon.co/essays/the-sovereign-individual-and-the-paradox-of-the-digital-age&#34; title=&#34;The sovereign individual and the paradox of the digital age | Aeon Essays&#34; target=&#34;_blank&#34; &gt;The sovereign individual and the paradox of the digital age&lt;/a&gt;« für aeon.co:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;The weakening of these conventional structures and the ability to individualise political messaging also produces highly personalised forms of social domination. Populist leaders thrive on perceptions that they have a direct connection to the public – even though this connection is often attended to by an entire ecosystem, a carefully constructed ‘propaganda feedback loop’. Owners of social media can even force this connection onto users via self-serving algorithmic manipulation, as Elon Musk and Donald Trump have both reportedly done on their respective platforms. Intoxicated by the ideal figure of the ‘sovereign individual’ unconstrained by national borders, social norms or the law, a small cadre of ultra-wealthy men have been able to reclaim control over the state and traditional elites through a direct appeal to the masses and to market freedom. Pushing the logic of sovereign individuality to its logical extreme, some are busy trying to carve out independent territories for themselves, complete with their own rules and possibly their own currencies. Others invest in revolutionising existing institutions from within. Until he withdrew from his government role, Musk hoped to oversee a radical remaking of the state as a centralised and largely automated computing infrastructure. Trump made himself into a digital token, offering his own status and reputation as an investment opportunity to enthusiastic followers and anyone striving for access, while his sons leveraged their father’s position to build (or attempt to build) a cryptocurrency empire.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Marion Fourcade schreibt in »<a href="https://aeon.co/essays/the-sovereign-individual-and-the-paradox-of-the-digital-age" title="The sovereign individual and the paradox of the digital age | Aeon Essays" target="_blank" >The sovereign individual and the paradox of the digital age</a>« für aeon.co:</p>
+<blockquote>
+<p>The weakening of these conventional structures and the ability to individualise political messaging also produces highly personalised forms of social domination. Populist leaders thrive on perceptions that they have a direct connection to the public – even though this connection is often attended to by an entire ecosystem, a carefully constructed ‘propaganda feedback loop’. Owners of social media can even force this connection onto users via self-serving algorithmic manipulation, as Elon Musk and Donald Trump have both reportedly done on their respective platforms. Intoxicated by the ideal figure of the ‘sovereign individual’ unconstrained by national borders, social norms or the law, a small cadre of ultra-wealthy men have been able to reclaim control over the state and traditional elites through a direct appeal to the masses and to market freedom. Pushing the logic of sovereign individuality to its logical extreme, some are busy trying to carve out independent territories for themselves, complete with their own rules and possibly their own currencies. Others invest in revolutionising existing institutions from within. Until he withdrew from his government role, Musk hoped to oversee a radical remaking of the state as a centralised and largely automated computing infrastructure. Trump made himself into a digital token, offering his own status and reputation as an investment opportunity to enthusiastic followers and anyone striving for access, while his sons leveraged their father’s position to build (or attempt to build) a cryptocurrency empire.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Gesetzen und Überwachungsbefugnissen der USA</title>
+      <link>https://maik.io/notes/2025-07-01-gesetzen-und-ueberwachungsbefugnissen-der-usa/</link>
+      <pubDate>Tue, 01 Jul 2025 16:51:44 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-07-01-gesetzen-und-ueberwachungsbefugnissen-der-usa/</guid>
+      <description>&lt;p&gt;Hanna schreibt in »&lt;a href=&#34;https://tuta.com/de/blog/sovereign-washing&#34; title=&#34;Sovereign Cloud oder Sovereign Washing? Ein trojanisches Pferd vor Europas digitalen Toren.&#34; target=&#34;_blank&#34; &gt;Sovereign Cloud oder Sovereign Washing? Ein trojanisches Pferd vor Europas digitalen Toren.&lt;/a&gt;« für tuta.com:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Während US-amerikanische Cloud-Anbieter den europäischen Markt weiterhin dominieren, können US-amerikanische Technologieunternehmen die Versprechen, die sie in Bezug auf die digitale Souveränität machen, nicht garantieren. Die US-Angebote mögen nun eine europäische Flagge auf dem Ärmel tragen, aber das Etikett der Souveränität ist nichts weiter als ein Etikett: Die Unternehmen, die diese so genannten “souveränen Clouds” anbieten, unterliegen weiterhin den Gesetzen und Überwachungsbefugnissen der USA - und das lässt sich nicht wegwaschen. Der CLOUD Act und FISA 702 gelten also weiterhin, auch wenn der Server in Frankfurt, Brüssel oder Paris steht.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Hanna schreibt in »<a href="https://tuta.com/de/blog/sovereign-washing" title="Sovereign Cloud oder Sovereign Washing? Ein trojanisches Pferd vor Europas digitalen Toren." target="_blank" >Sovereign Cloud oder Sovereign Washing? Ein trojanisches Pferd vor Europas digitalen Toren.</a>« für tuta.com:</p>
+<blockquote>
+<p>Während US-amerikanische Cloud-Anbieter den europäischen Markt weiterhin dominieren, können US-amerikanische Technologieunternehmen die Versprechen, die sie in Bezug auf die digitale Souveränität machen, nicht garantieren. Die US-Angebote mögen nun eine europäische Flagge auf dem Ärmel tragen, aber das Etikett der Souveränität ist nichts weiter als ein Etikett: Die Unternehmen, die diese so genannten “souveränen Clouds” anbieten, unterliegen weiterhin den Gesetzen und Überwachungsbefugnissen der USA - und das lässt sich nicht wegwaschen. Der CLOUD Act und FISA 702 gelten also weiterhin, auch wenn der Server in Frankfurt, Brüssel oder Paris steht.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Auch auf US-Boden</title>
+      <link>https://maik.io/notes/2025-06-17-auch-auf-us-boden/</link>
+      <pubDate>Tue, 17 Jun 2025 21:21:17 +0000</pubDate>
+      <guid>https://maik.io/notes/2025-06-17-auch-auf-us-boden/</guid>
+      <description>&lt;p&gt;Adrienne Fichter schreibt in »&lt;a href=&#34;https://www.republik.ch/2025/06/16/microsoft-es-knallt-in-den-kantonen&#34; title=&#34;Es knallt in den Kantonen – Republik&#34; target=&#34;_blank&#34; &gt;Es knallt in den Kantonen&lt;/a&gt;« für republik.ch:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Kantone wie Luzern, aber auch Bundes­behörden lassen sich von Microsoft noch immer vorgaukeln, dank vertraglichen Verpflichtungen die volle Kontrolle über den geografischen Speicherort ihrer Daten zu haben. Damit gemeint ist, dass alle Daten in Schweizer oder europäischen Microsoft-Zentren gespeichert sind und damit den Kontinent angeblich nicht verlassen.&lt;/p&gt;
+&lt;p&gt;Doch auch dieses Versprechen kann der Konzern nicht erfüllen, wie ein Blick nach Schottland zeigt: Dort haben vertiefte Abklärungen der schottischen Polizei ergeben, dass der IT-Konzern bei Microsoft 365 keine Daten­souveränität garantieren kann. Das heisst: Sind die Daten einmal in der Cloud von Microsoft, werden sie auf alle Rechen­zentren des Konzerns und auf alle Kontinente verteilt. Somit landen diese sicher auch auf US-Boden und können je nachdem der US-Jurisdiktion unterstellt werden.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Adrienne Fichter schreibt in »<a href="https://www.republik.ch/2025/06/16/microsoft-es-knallt-in-den-kantonen" title="Es knallt in den Kantonen – Republik" target="_blank" >Es knallt in den Kantonen</a>« für republik.ch:</p>
+<blockquote>
+<p>Kantone wie Luzern, aber auch Bundes­behörden lassen sich von Microsoft noch immer vorgaukeln, dank vertraglichen Verpflichtungen die volle Kontrolle über den geografischen Speicherort ihrer Daten zu haben. Damit gemeint ist, dass alle Daten in Schweizer oder europäischen Microsoft-Zentren gespeichert sind und damit den Kontinent angeblich nicht verlassen.</p>
+<p>Doch auch dieses Versprechen kann der Konzern nicht erfüllen, wie ein Blick nach Schottland zeigt: Dort haben vertiefte Abklärungen der schottischen Polizei ergeben, dass der IT-Konzern bei Microsoft 365 keine Daten­souveränität garantieren kann. Das heisst: Sind die Daten einmal in der Cloud von Microsoft, werden sie auf alle Rechen­zentren des Konzerns und auf alle Kontinente verteilt. Somit landen diese sicher auch auf US-Boden und können je nachdem der US-Jurisdiktion unterstellt werden.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Macht mit Attraktivität verwechselt</title>
+      <link>https://maik.io/notes/2025-06-17-macht-mit-attraktivitaet-verwechselt/</link>
+      <pubDate>Tue, 17 Jun 2025 18:36:33 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-06-17-macht-mit-attraktivitaet-verwechselt/</guid>
+      <description>&lt;p&gt;Sophie Gilberts Buch Girl on Girl zeigt eindrucksvoll, wie die Popkultur der 2000er Mädchen und junge Frauen geprägt hat – mit sexualisierter Werbung, Reality-TV und einem Frauenbild, das Macht mit Attraktivität verwechselt. Der Artikel im New Yorker macht klar, warum diese Ära bis heute nachwirkt. Klug, wütend und voller Aha-Momente. Unbedingt lesen: »[What Did the Pop Culture of the Two-Thousands Do to Millennial Women?](&lt;a href=&#34;https://www.newyorker.com/magazine/2025/06/16/girl-on-girl-sophie-gilbert-book-review&#34; target=&#34;_blank&#34; &gt;https://www.newyorker.com/magazine/2025/06/16/girl-on-girl-sophie-gilbert-book-review&lt;/a&gt; „What Did the Pop Culture of the Two-Thousands Do to Millennial Women?“)« von Dayna Tortorici.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Sophie Gilberts Buch Girl on Girl zeigt eindrucksvoll, wie die Popkultur der 2000er Mädchen und junge Frauen geprägt hat – mit sexualisierter Werbung, Reality-TV und einem Frauenbild, das Macht mit Attraktivität verwechselt. Der Artikel im New Yorker macht klar, warum diese Ära bis heute nachwirkt. Klug, wütend und voller Aha-Momente. Unbedingt lesen: »[What Did the Pop Culture of the Two-Thousands Do to Millennial Women?](<a href="https://www.newyorker.com/magazine/2025/06/16/girl-on-girl-sophie-gilbert-book-review" target="_blank" >https://www.newyorker.com/magazine/2025/06/16/girl-on-girl-sophie-gilbert-book-review</a> „What Did the Pop Culture of the Two-Thousands Do to Millennial Women?“)« von Dayna Tortorici.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Unverzichtbares Fundament</title>
+      <link>https://maik.io/notes/2025-06-16-unverzichtbares-fundament/</link>
+      <pubDate>Mon, 16 Jun 2025 19:55:00 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-06-16-unverzichtbares-fundament/</guid>
+      <description>&lt;p&gt;erdgeist schreibt in »&lt;a href=&#34;https://www.ccc.de/de/updates/2025/ccc-fordert-von-dobrindt-klare-kante-gegen-chatkontrolle&#34; title=&#34;CCC fordert von Dobrindt klare Kante gegen Chatkontrolle&#34; target=&#34;_blank&#34; &gt;CCC fordert von Dobrindt klare Kante gegen Chatkontrolle&lt;/a&gt;«:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Die Ende-zu-Ende-Verschlüsselung ist ein unverzichtbares Fundament für die digitale Sicherheit. Sie schützt die vertrauliche Kommunikation aller Menschen, Unternehmen und Behörden und sichert die Integrität demokratischer Institutionen. Wer die Verschlüsselung absichtlich schwächt, untergräbt das Vertrauen in digitale Infrastrukturen – und öffnet Angriffsvektoren für staatliche und kriminelle Akteure.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>erdgeist schreibt in »<a href="https://www.ccc.de/de/updates/2025/ccc-fordert-von-dobrindt-klare-kante-gegen-chatkontrolle" title="CCC fordert von Dobrindt klare Kante gegen Chatkontrolle" target="_blank" >CCC fordert von Dobrindt klare Kante gegen Chatkontrolle</a>«:</p>
+<blockquote>
+<p>Die Ende-zu-Ende-Verschlüsselung ist ein unverzichtbares Fundament für die digitale Sicherheit. Sie schützt die vertrauliche Kommunikation aller Menschen, Unternehmen und Behörden und sichert die Integrität demokratischer Institutionen. Wer die Verschlüsselung absichtlich schwächt, untergräbt das Vertrauen in digitale Infrastrukturen – und öffnet Angriffsvektoren für staatliche und kriminelle Akteure.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Schleichen sich ein</title>
+      <link>https://maik.io/notes/2025-06-06-schleichen-sich-ein/</link>
+      <pubDate>Fri, 06 Jun 2025 21:22:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-06-06-schleichen-sich-ein/</guid>
+      <description>&lt;p&gt;Esther Menhard schreibt in »&lt;a href=&#34;https://netzpolitik.org/2025/ki-ideologie-wie-digitaler-faschismus-in-den-mainstream-vordringt/&#34; target=&#34;_blank&#34; &gt;KI-Ideologie: Wie digitaler Faschismus in den Mainstream vordringt&lt;/a&gt;« für netzpolitik.org:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Faschistische KI-Ideologien schleichen sich zunehmend in den Mainstream ein. Deswegen sollten wir wachsam verfolgen, wo sie bereits wirksam werden und welches Ziel sie verfolgen. Und wir sollten die Tech-Konzerne, insbesondere die KI-Branche, weitaus strenger regulieren und so ihren Einfluss auf Politik und Gesellschaft begrenzen.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Wer hier regelmäßig mitliest, dem kommt das vielleicht bekannt vor – sowas in die Richtung hatte ich schon mal vorhergesagt.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Esther Menhard schreibt in »<a href="https://netzpolitik.org/2025/ki-ideologie-wie-digitaler-faschismus-in-den-mainstream-vordringt/" target="_blank" >KI-Ideologie: Wie digitaler Faschismus in den Mainstream vordringt</a>« für netzpolitik.org:</p>
+<blockquote>
+<p>Faschistische KI-Ideologien schleichen sich zunehmend in den Mainstream ein. Deswegen sollten wir wachsam verfolgen, wo sie bereits wirksam werden und welches Ziel sie verfolgen. Und wir sollten die Tech-Konzerne, insbesondere die KI-Branche, weitaus strenger regulieren und so ihren Einfluss auf Politik und Gesellschaft begrenzen.</p>
+</blockquote>
+<p>Wer hier regelmäßig mitliest, dem kommt das vielleicht bekannt vor – sowas in die Richtung hatte ich schon mal vorhergesagt.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Open-Source-Anteil von 50%</title>
+      <link>https://maik.io/notes/2025-03-25-open-source-anteil-von-50-prozent/</link>
+      <pubDate>Tue, 25 Mar 2025 19:52:07 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-03-25-open-source-anteil-von-50-prozent/</guid>
+      <description>&lt;p&gt;Ingo Dachwitz, Chris Köver und Daniel Leisegang schreiben in »&lt;a href=&#34;https://netzpolitik.org/2025/koalitionsverhandlungen-wo-union-und-spd-bei-der-digitalpolitik-streiten/&#34; title=&#34;Koalitionsverhandlungen: Wo Union und SPD bei der Digitalpolitik streiten&#34; target=&#34;_blank&#34; &gt;Koalitionsverhandlungen: Wo Union und SPD bei der Digitalpolitik streiten&lt;/a&gt;« für netzpolitik.org:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Bei IT-Sicherheit und Open Source will die SPD offenbar ambitioniertere Ziele festlegen, als es der Union lieb ist. So wollen die Sozialdemokrat:innen bei der Bundes-IT gerne „bis 2029 einen Open-Source-Anteil von 50%&amp;quot; erreichen, während die Union nur vage über „ambitionierte Zielmarken&amp;quot; schreiben will.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Ingo Dachwitz, Chris Köver und Daniel Leisegang schreiben in »<a href="https://netzpolitik.org/2025/koalitionsverhandlungen-wo-union-und-spd-bei-der-digitalpolitik-streiten/" title="Koalitionsverhandlungen: Wo Union und SPD bei der Digitalpolitik streiten" target="_blank" >Koalitionsverhandlungen: Wo Union und SPD bei der Digitalpolitik streiten</a>« für netzpolitik.org:</p>
+<blockquote>
+<p>Bei IT-Sicherheit und Open Source will die SPD offenbar ambitioniertere Ziele festlegen, als es der Union lieb ist. So wollen die Sozialdemokrat:innen bei der Bundes-IT gerne „bis 2029 einen Open-Source-Anteil von 50%&quot; erreichen, während die Union nur vage über „ambitionierte Zielmarken&quot; schreiben will.</p>
+</blockquote>
+<p>In der Tat wäre das ein ehrgeiziges Ziel und wahrscheinlich nicht bis 2029 erreichbar. Zukünftige Themen liegen der Union ohnehin nicht besonders.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Verliert die Kontrolle</title>
+      <link>https://maik.io/notes/2025-03-11-verliert-die-kontrolle/</link>
+      <pubDate>Tue, 11 Mar 2025 08:31:39 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-03-11-verliert-die-kontrolle/</guid>
+      <description>&lt;p&gt;Josefine Kulbatzki schreibt in &lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/vermeintliche-sicherheit-durch-vorratsdatenspeicherung-und-hintertueren&#34; title=&#34;Vermeintliche Sicherheit durch Vorratsdatenspeicherung und Hintertüren - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;Vermeintliche Sicherheit durch Vorratsdatenspeicherung und Hintertüren&lt;/a&gt; für tagesspiegel.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Die Digitalexpertinnen und Digitalexperten des Cep bewerten die Entwicklungen kritisch. Durch den Ansatz seien die Grundrechte und der Datenschutz in Europa gefährdet, außerdem würde durch Lücken allgemein die Cybersicherheit geschwächt. „Wer einmal eine Hintertür einbaut, verliert die Kontrolle darüber, wer sie nutzt“, sagt Anselm Küsters.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Josefine Kulbatzki schreibt in <a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/vermeintliche-sicherheit-durch-vorratsdatenspeicherung-und-hintertueren" title="Vermeintliche Sicherheit durch Vorratsdatenspeicherung und Hintertüren - Tagesspiegel Background" target="_blank" >Vermeintliche Sicherheit durch Vorratsdatenspeicherung und Hintertüren</a> für tagesspiegel.de:</p>
+<blockquote>
+<p>Die Digitalexpertinnen und Digitalexperten des Cep bewerten die Entwicklungen kritisch. Durch den Ansatz seien die Grundrechte und der Datenschutz in Europa gefährdet, außerdem würde durch Lücken allgemein die Cybersicherheit geschwächt. „Wer einmal eine Hintertür einbaut, verliert die Kontrolle darüber, wer sie nutzt“, sagt Anselm Küsters.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Für alle Nutzer</title>
+      <link>https://maik.io/notes/2025-02-11-fuer-alle-nutzer/</link>
+      <pubDate>Tue, 11 Feb 2025 19:33:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-02-11-fuer-alle-nutzer/</guid>
+      <description>&lt;p&gt;Stefan Krempl schreibt in »&lt;a href=&#34;https://www.heise.de/news/Crypto-Wars-Scharfe-Kritik-an-britischer-Schnueffel-Auflage-fuer-Apples-iCloud-10276463.html?seite=all&#34; target=&#34;_blank&#34; &gt;&amp;ldquo;Beispielloser Angriff&amp;rdquo;: Bürgerrechtler reagieren auf iCloud-Anordnung in UK&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Die EFF warnt: &amp;ldquo;Es gibt keinen technologischen Kompromiss zwischen starker Verschlüsselung, die die Daten schützt, und einem Mechanismus, der der Regierung einen Sonderzugriff auf diese Daten gewährt.&amp;rdquo; Jede eingebaute Hintertür erhöhe das Risiko von Cyberangriffen, Identitätsdiebstahl und Betrug für alle Nutzer. Einige der Backup-Optionen von Google sowie andere Messaging-Apps verwenden ähnliche Schutzmechanismen wie ADP. Gebe es erst einmal den Zugriff auf die verschlüsselten Daten von Apple-Nutzern, &amp;ldquo;ist jedes andere sichere Tool für Filesharing, Kommunikation und Backup gefährdet&amp;rdquo;.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Stefan Krempl schreibt in »<a href="https://www.heise.de/news/Crypto-Wars-Scharfe-Kritik-an-britischer-Schnueffel-Auflage-fuer-Apples-iCloud-10276463.html?seite=all" target="_blank" >&ldquo;Beispielloser Angriff&rdquo;: Bürgerrechtler reagieren auf iCloud-Anordnung in UK</a>« für heise.de:</p>
+<blockquote>
+<p>Die EFF warnt: &ldquo;Es gibt keinen technologischen Kompromiss zwischen starker Verschlüsselung, die die Daten schützt, und einem Mechanismus, der der Regierung einen Sonderzugriff auf diese Daten gewährt.&rdquo; Jede eingebaute Hintertür erhöhe das Risiko von Cyberangriffen, Identitätsdiebstahl und Betrug für alle Nutzer. Einige der Backup-Optionen von Google sowie andere Messaging-Apps verwenden ähnliche Schutzmechanismen wie ADP. Gebe es erst einmal den Zugriff auf die verschlüsselten Daten von Apple-Nutzern, &ldquo;ist jedes andere sichere Tool für Filesharing, Kommunikation und Backup gefährdet&rdquo;.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

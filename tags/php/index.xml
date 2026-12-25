@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>php on maik.io</title>
+    <link>https://maik.io/tags/php/</link>
+    <description>Recent content in php on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Thu, 09 Oct 2025 07:37:54 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/php/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Mitgestalten und unterstützen</title>
+      <link>https://maik.io/notes/2025-10-09-mitgestalten-und-unterstuetzen/</link>
+      <pubDate>Thu, 09 Oct 2025 07:37:54 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-10-09-mitgestalten-und-unterstuetzen/</guid>
+      <description>&lt;p&gt;Ich finde es gut, wenn Unternehmen, die Open Source nutzen oder darauf angewiesen sind, auch etwas zurückgeben. Wer von diesem Ökosystem profitiert, sollte es mitgestalten und unterstützen.&lt;/p&gt;
+&lt;p&gt;Madeleine Domogalla schreibt in »&lt;a href=&#34;https://www.heise.de/news/JetBrains-startet-neue-Open-Source-Foerderrunde-fuer-PHP-Projekte-10714995.html?seite=all&#34; title=&#34;JetBrains startet neue Open-Source-Förderrunde für PHP-Projekte&#34; target=&#34;_blank&#34; &gt;JetBrains startet neue Open-Source-Förderrunde für PHP-Projekte&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;JetBrains ruft andere Unternehmen und Entwickler auf, sich ebenfalls finanziell an der Open-Source-Förderung zu beteiligen: „Wir glauben an die Kraft von Open Source. Lasst uns gemeinsam PHP noch besser machen.“&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Ich finde es gut, wenn Unternehmen, die Open Source nutzen oder darauf angewiesen sind, auch etwas zurückgeben. Wer von diesem Ökosystem profitiert, sollte es mitgestalten und unterstützen.</p>
+<p>Madeleine Domogalla schreibt in »<a href="https://www.heise.de/news/JetBrains-startet-neue-Open-Source-Foerderrunde-fuer-PHP-Projekte-10714995.html?seite=all" title="JetBrains startet neue Open-Source-Förderrunde für PHP-Projekte" target="_blank" >JetBrains startet neue Open-Source-Förderrunde für PHP-Projekte</a>« für heise.de:</p>
+<blockquote>
+<p>JetBrains ruft andere Unternehmen und Entwickler auf, sich ebenfalls finanziell an der Open-Source-Förderung zu beteiligen: „Wir glauben an die Kraft von Open Source. Lasst uns gemeinsam PHP noch besser machen.“</p>
+</blockquote>
+<p>Aber wann war PHP eigentlich jemals gut? 🤡</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Kalte Schulter</title>
+      <link>https://maik.io/notes/2025-03-29-kalte-schulter/</link>
+      <pubDate>Sat, 29 Mar 2025 16:32:50 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-03-29-kalte-schulter/</guid>
+      <description>&lt;p&gt;Manuel Masiero schreibt in »&lt;a href=&#34;https://www.heise.de/news/PHP-Trend-geht-zu-eigenen-Clouds-PHP-8-und-Alpine-Linux-10332545.html?seite=all&#34; title=&#34;Immer mehr Entwickler nutzten PHP in der eigenen Infrastruktur&#34; target=&#34;_blank&#34; &gt;Immer mehr Entwickler nutzten PHP in der eigenen Infrastruktur&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Immer mehr Unternehmen stellen ihre Webanwendungen von Cloud auf On-Premises um und zeigen damit Hyperscalern wie Amazon Webservices (AWS) oder Microsoft Azure die kalte Schulter. Zu diesem Schluss kommt der aktuelle PHP Landscape Report für das Jahr 2024, den PHP-Herausgeber Zend jährlich veröffentlicht.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Manuel Masiero schreibt in »<a href="https://www.heise.de/news/PHP-Trend-geht-zu-eigenen-Clouds-PHP-8-und-Alpine-Linux-10332545.html?seite=all" title="Immer mehr Entwickler nutzten PHP in der eigenen Infrastruktur" target="_blank" >Immer mehr Entwickler nutzten PHP in der eigenen Infrastruktur</a>« für heise.de:</p>
+<blockquote>
+<p>Immer mehr Unternehmen stellen ihre Webanwendungen von Cloud auf On-Premises um und zeigen damit Hyperscalern wie Amazon Webservices (AWS) oder Microsoft Azure die kalte Schulter. Zu diesem Schluss kommt der aktuelle PHP Landscape Report für das Jahr 2024, den PHP-Herausgeber Zend jährlich veröffentlicht.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>website-monitor</title>
+      <link>https://maik.io/notes/2025-02-15-website-monitor/</link>
+      <pubDate>Sat, 15 Feb 2025 11:13:11 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-02-15-website-monitor/</guid>
+      <description>&lt;p&gt;Die meisten kennen wahrscheinlich bereits &lt;a href=&#34;https://github.com/louislam/uptime-kuma&#34; target=&#34;_blank&#34; &gt;Uptime Kuma&lt;/a&gt;. Wer jedoch etwas Neues ausprobieren möchte, sollte sich »&lt;a href=&#34;https://neatnik.net/dispenser/?project=website-monitor&#34; target=&#34;_blank&#34; &gt;website-monitor&lt;/a&gt;« ansehen. Dieses Tool ist deutlich einfacher gestaltet und kommt ohne unnötigen Ballast aus.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Update 2025-02-15 19:14&lt;/strong&gt;
+Das Projekt wurde auf GitHub gelöscht, den Link habe ich aktualisiert.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Die meisten kennen wahrscheinlich bereits <a href="https://github.com/louislam/uptime-kuma" target="_blank" >Uptime Kuma</a>. Wer jedoch etwas Neues ausprobieren möchte, sollte sich »<a href="https://neatnik.net/dispenser/?project=website-monitor" target="_blank" >website-monitor</a>« ansehen. Dieses Tool ist deutlich einfacher gestaltet und kommt ohne unnötigen Ballast aus.</p>
+<p><strong>Update 2025-02-15 19:14</strong>
+Das Projekt wurde auf GitHub gelöscht, den Link habe ich aktualisiert.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>netstat.php</title>
+      <link>https://maik.io/notes/2020-07-08-netstat-php/</link>
+      <pubDate>Wed, 08 Jul 2020 08:10:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2020-07-08-netstat-php/</guid>
+      <description>&lt;p&gt;Nicht gerade brandneu, aber dennoch ein guter Tipp. &lt;a href=&#34;https://fam.tuwien.ac.at/~schamane/_/netstat_php&#34; target=&#34;_blank&#34; &gt;netstats.php&lt;/a&gt; ist ein kleiner Netzwerkmonitor von &lt;a href=&#34;https://fam.tuwien.ac.at/~schamane/&#34; target=&#34;_blank&#34; &gt;Andreas&lt;/a&gt;. Beim Aufrufen der Seite prüft das Script, ob die definierten Dienste erreichbar sind.&lt;/p&gt;
+&lt;p&gt;Ich habe das Script minimal angepasst und lasse mir im Heimnetzwerk anzeigen, ob &lt;a href=&#34;https://homebridge.io&#34; target=&#34;_blank&#34; &gt;Homebridge&lt;/a&gt;, &lt;a href=&#34;https://pi-hole.net&#34; target=&#34;_blank&#34; &gt;Pi-hole&lt;/a&gt; oder &lt;a href=&#34;https://de.wikipedia.org/wiki/Network_Attached_Storage&#34; target=&#34;_blank&#34; &gt;NAS&lt;/a&gt; erreichbar sind.&lt;/p&gt;
+&lt;p&gt;Läuft seit ca. sechs Monaten problemlos und ressourcensparend.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Nicht gerade brandneu, aber dennoch ein guter Tipp. <a href="https://fam.tuwien.ac.at/~schamane/_/netstat_php" target="_blank" >netstats.php</a> ist ein kleiner Netzwerkmonitor von <a href="https://fam.tuwien.ac.at/~schamane/" target="_blank" >Andreas</a>. Beim Aufrufen der Seite prüft das Script, ob die definierten Dienste erreichbar sind.</p>
+<p>Ich habe das Script minimal angepasst und lasse mir im Heimnetzwerk anzeigen, ob <a href="https://homebridge.io" target="_blank" >Homebridge</a>, <a href="https://pi-hole.net" target="_blank" >Pi-hole</a> oder <a href="https://de.wikipedia.org/wiki/Network_Attached_Storage" target="_blank" >NAS</a> erreichbar sind.</p>
+<p>Läuft seit ca. sechs Monaten problemlos und ressourcensparend.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Twitter Cards in WordPress</title>
+      <link>https://maik.io/notes/2014-03-03-twitter-cards-in-wordpress/</link>
+      <pubDate>Mon, 03 Mar 2014 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2014-03-03-twitter-cards-in-wordpress/</guid>
+      <description>&lt;p&gt;Seit etwa Mitte 2012 unterstützt Twitter die &lt;a href=&#34;https://dev.twitter.com/docs/cards&#34; target=&#34;_blank&#34; &gt;Twitter Cards&lt;/a&gt;. Die Twitter Cards sollen Twitter-Usern einen Vorgeschmack auf gepostete Links geben. Dabei kann man Video, Bilder oder Text-Snippets als Vorschau präsentieren.Der folgende Code ermöglicht es WordPress-Usern ihr Theme für Twitter Cards zu optimieren.&lt;/p&gt;
+&lt;p&gt;Als Erstes fügt ihr folgenden Code in die &lt;code&gt;function.php&lt;/code&gt; eures WordPress-Themes ein, wenn ihr das getan habt, müsst ihr euch noch für die Cards bei Twitter &lt;a href=&#34;https://dev.twitter.com/docs/cards&#34; target=&#34;_blank&#34; &gt;registrieren&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Sobald Twitter sein Okay gegeben hat, werden die Twitter Cards automatisch angezeigt, wenn jemand einen Artikel von euch bei Twitter postet.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Seit etwa Mitte 2012 unterstützt Twitter die <a href="https://dev.twitter.com/docs/cards" target="_blank" >Twitter Cards</a>. Die Twitter Cards sollen Twitter-Usern einen Vorgeschmack auf gepostete Links geben. Dabei kann man Video, Bilder oder Text-Snippets als Vorschau präsentieren.Der folgende Code ermöglicht es WordPress-Usern ihr Theme für Twitter Cards zu optimieren.</p>
+<p>Als Erstes fügt ihr folgenden Code in die <code>function.php</code> eures WordPress-Themes ein, wenn ihr das getan habt, müsst ihr euch noch für die Cards bei Twitter <a href="https://dev.twitter.com/docs/cards" target="_blank" >registrieren</a>.</p>
+<p>Sobald Twitter sein Okay gegeben hat, werden die Twitter Cards automatisch angezeigt, wenn jemand einen Artikel von euch bei Twitter postet.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-HTML" data-lang="HTML"><span class="line"><span class="cl">//Add Twitter Cards Meta Info
+</span></span><span class="line"><span class="cl">function add_twitter_card_info() {
+</span></span><span class="line"><span class="cl">global $post;
+</span></span><span class="line"><span class="cl">if ( !is_singular())
+</span></span><span class="line"><span class="cl">return;
+</span></span><span class="line"><span class="cl">echo &#39;<span class="p">&lt;</span><span class="nt">meta</span> <span class="na">name</span><span class="o">=</span><span class="s">&#34;twitter:card&#34;</span> <span class="na">content</span><span class="o">=</span><span class="s">&#34;summary&#34;</span><span class="p">/&gt;</span>&#39;;
+</span></span><span class="line"><span class="cl">echo &#39;<span class="p">&lt;</span><span class="nt">meta</span> <span class="na">name</span><span class="o">=</span><span class="s">&#34;twitter:url&#34;</span> <span class="na">content</span><span class="o">=</span><span class="s">&#34;&#39; . get_permalink() . &#39;&#34;</span><span class="p">/&gt;</span>&#39;;
+</span></span><span class="line"><span class="cl">echo &#39;<span class="p">&lt;</span><span class="nt">meta</span> <span class="na">name</span><span class="o">=</span><span class="s">&#34;twitter:title&#34;</span> <span class="na">content</span><span class="o">=</span><span class="s">&#34;&#39; . get_the_title() . &#39;&#34;</span><span class="p">/&gt;</span>&#39;;
+</span></span><span class="line"><span class="cl">echo &#39;<span class="p">&lt;</span><span class="nt">meta</span> <span class="na">name</span><span class="o">=</span><span class="s">&#34;twitter:description&#34;</span> <span class="na">content</span><span class="o">=</span><span class="s">&#34;&#39; . get_the_excerpt() . &#39;&#34;</span><span class="p">/&gt;</span>&#39;;
+</span></span><span class="line"><span class="cl">echo &#39;<span class="p">&lt;</span><span class="nt">meta</span> <span class="na">name</span><span class="o">=</span><span class="s">&#34;twitter:site&#34;</span> <span class="na">content</span><span class="o">=</span><span class="s">&#34;SumTips&#34;</span><span class="p">/&gt;</span>&#39;; //optional: Username des Blogs
+</span></span><span class="line"><span class="cl">echo &#39;<span class="p">&lt;</span><span class="nt">meta</span> <span class="na">name</span><span class="o">=</span><span class="s">&#34;twitter:creator&#34;</span> <span class="na">content</span><span class="o">=</span><span class="s">&#34;SumTips&#34;</span><span class="p">/&gt;</span>&#39;; //optional: Username des Autors
+</span></span><span class="line"><span class="cl">if(!has_post_thumbnail( $post-&gt;ID )) { //Bild das angezeigt werden soll, wenn es kein Artikelbild gibt
+</span></span><span class="line"><span class="cl">$default_image=&#34;http://example.com/image.jpg&#34;; //gib hier die URL für das Alternativbild an
+</span></span><span class="line"><span class="cl">echo &#39;<span class="p">&lt;</span><span class="nt">meta</span> <span class="na">name</span><span class="o">=</span><span class="s">&#34;twitter:image&#34;</span> <span class="na">content</span><span class="o">=</span><span class="s">&#34;&#39; . $default_image . &#39;&#34;</span><span class="p">/&gt;</span>&#39;;
+</span></span><span class="line"><span class="cl">}
+</span></span><span class="line"><span class="cl">else{
+</span></span><span class="line"><span class="cl">$thumbnail_src = wp_get_attachment_image_src( get_post_thumbnail_id( $post-&gt;ID ), &#39;medium&#39; );
+</span></span><span class="line"><span class="cl">echo &#39;<span class="p">&lt;</span><span class="nt">meta</span> <span class="na">name</span><span class="o">=</span><span class="s">&#34;twitter:image&#34;</span> <span class="na">content</span><span class="o">=</span><span class="s">&#34;&#39; . esc_attr( $thumbnail_src[0] ) . &#39;&#34;</span><span class="p">/&gt;</span>&#39;;
+</span></span><span class="line"><span class="cl">}
+</span></span><span class="line"><span class="cl">echo &#34;n&#34;;
+</span></span><span class="line"><span class="cl">}
+</span></span><span class="line"><span class="cl">add_action( &#39;wp_head&#39;, &#39;add_twitter_card_info&#39;);
+</span></span></code></pre></div><p>Noch eine kurze Zusammenfassung des Codes. Der Code nimmt einen Auszug eures Beitrags, nimmt euren Namen als Autor und nutzt das Artikelbild. Für den Fall, dass kein Artikelbild vorhanden ist, muss noch ein alternatives Bild im Code hinterlegt werden.Der gesamte Code wird beim Seiten Aufruf, dann im  eures Themes geladen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>WordPress: Entwürfe in der Artikelübersicht farblich abheben</title>
+      <link>https://maik.io/notes/2014-02-14-wordpress-entwurfe-in-der-artikelubersicht-farblich-abheben/</link>
+      <pubDate>Thu, 13 Feb 2014 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2014-02-14-wordpress-entwurfe-in-der-artikelubersicht-farblich-abheben/</guid>
+      <description>&lt;p&gt;Mit der Version 3.8 hielt ein neues Interface Einzug in WordPress, welches flacher und etwas farbiger ist.&lt;/p&gt;
+&lt;p&gt;Sehr gelungen finde ich die farbliche Abhebung in der Plugin-View, wenn ein Plugin geupdatet werden muss oder deaktiviert ist. Das gleiche Farbschema wünsche ich mir auch für die Post-View.&lt;br&gt;
+Auf &lt;a href=&#34;http://wpsnipp.com/index.php/functions-php/change-admin-postpage-color-by-status-draft-pending-published-future-private/&#34; target=&#34;_blank&#34; &gt;wpsnipp.com&lt;/a&gt; fand ich ein Snippet für die &lt;code&gt;function.php&lt;/code&gt;, welches es möglich macht, die View mittels CSS etwas zu verändern. Ich habe das Snippet so angepasst, dass Entwürfe, Beiträge in der Zukunft und private Posts farblich gekennzeichnet sind, ähnlich wie im Plugin-View.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Mit der Version 3.8 hielt ein neues Interface Einzug in WordPress, welches flacher und etwas farbiger ist.</p>
+<p>Sehr gelungen finde ich die farbliche Abhebung in der Plugin-View, wenn ein Plugin geupdatet werden muss oder deaktiviert ist. Das gleiche Farbschema wünsche ich mir auch für die Post-View.<br>
+Auf <a href="http://wpsnipp.com/index.php/functions-php/change-admin-postpage-color-by-status-draft-pending-published-future-private/" target="_blank" >wpsnipp.com</a> fand ich ein Snippet für die <code>function.php</code>, welches es möglich macht, die View mittels CSS etwas zu verändern. Ich habe das Snippet so angepasst, dass Entwürfe, Beiträge in der Zukunft und private Posts farblich gekennzeichnet sind, ähnlich wie im Plugin-View.</p>
+<p><img loading="lazy" decoding="async" src="https://file.maik.io/2014/2014-02-wordpress-entwurfe-in-der-artikelubersicht-farblich-abheben.png" alt="Screenshot Beispiel">
+</p>
+<p>Wer das auch haben möchte, muss den folgenden Code in die <code>function.php</code> des aktiven Themes kopieren.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-php" data-lang="php"><span class="line"><span class="cl"><span class="nx">add_action</span><span class="p">(</span><span class="s1">&#39;admin_footer&#39;</span><span class="p">,</span><span class="s1">&#39;posts_status_color&#39;</span><span class="p">);</span>
+</span></span><span class="line"><span class="cl"><span class="k">function</span> <span class="nf">posts_status_color</span><span class="p">(){</span>
+</span></span><span class="line"><span class="cl"><span class="cp">?&gt;</span><span class="err">
+</span></span></span><span class="line"><span class="cl"><span class="err">&lt;style&gt;
+</span></span></span><span class="line"><span class="cl"><span class="err">.status-draft { background: #fefaf7 !important; }
+</span></span></span><span class="line"><span class="cl"><span class="err">.status-draft .check-column { border-left: 4px solid #d54e21 !important; }
+</span></span></span><span class="line"><span class="cl"><span class="err">.status-pending { background: #f7fcfe !important; }
+</span></span></span><span class="line"><span class="cl"><span class="err">.status-pending .check-column { border-left: 4px solid #3ea3c9 !important; }
+</span></span></span><span class="line"><span class="cl"><span class="err">.status-publish { /* no background keep wp alternating colors */ }
+</span></span></span><span class="line"><span class="cl"><span class="err">.status-future { background: #f7fcfe !important; }
+</span></span></span><span class="line"><span class="cl"><span class="err">.status-future .check-column { border-left: 4px solid #3ea3c9 !important; }
+</span></span></span><span class="line"><span class="cl"><span class="err">.status-private { background: #f5ffeb !important; }
+</span></span></span><span class="line"><span class="cl"><span class="err">.status-private .check-column { border-left: 4px solid #7fcf4c !important; }
+</span></span></span><span class="line"><span class="cl"><span class="err">&lt;/style&gt;
+</span></span></span><span class="line"><span class="cl"><span class="err">&lt;?php
+</span></span></span><span class="line"><span class="cl"><span class="err">}
+</span></span></span></code></pre></div>]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

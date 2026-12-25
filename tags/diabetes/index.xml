@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>diabetes on maik.io</title>
+    <link>https://maik.io/tags/diabetes/</link>
+    <description>Recent content in diabetes on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Mon, 24 Jun 2024 14:33:00 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/diabetes/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Bedeutung des väterlichen Gesundheitszustandes</title>
+      <link>https://maik.io/notes/2024-06-24-bedeutung-des-vaeterlichen-gesundheitszustandes/</link>
+      <pubDate>Mon, 24 Jun 2024 14:33:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-06-24-bedeutung-des-vaeterlichen-gesundheitszustandes/</guid>
+      <description>&lt;p&gt;Ben Schwan schreibt in »&lt;a href=&#34;https://www.heise.de/news/Epigenetik-Lebenswandel-von-Vaetern-beeinflusst-Gesundheit-ihrer-Nachkoemmlinge-9771329.html?seite=all&#34; title=&#34;Epigenetik: Lebenswandel von Vätern beeinflusst Gesundheit ihrer Nachkömmlinge&#34; target=&#34;_blank&#34; &gt;Epigenetik: Lebenswandel von Vätern beeinflusst Gesundheit ihrer Nachkömmlinge&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Bemerkenswert ist, dass dieser Einfluss unabhängig von anderen potenziell beeinflussenden Faktoren beobachtet wurde. Weder das Gewicht der Mutter, noch die genetische Veranlagung der Eltern oder Umwelteinflüsse konnten diesen Zusammenhang erklären. Diese Erkenntnisse unterstreichen die Bedeutung des väterlichen Gesundheitszustandes für die metabolische Gesundheit der Nachkommen und weisen auf einen bisher möglicherweise unterschätzten Aspekt in der Entwicklung von Stoffwechselerkrankungen hin.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Ben Schwan schreibt in »<a href="https://www.heise.de/news/Epigenetik-Lebenswandel-von-Vaetern-beeinflusst-Gesundheit-ihrer-Nachkoemmlinge-9771329.html?seite=all" title="Epigenetik: Lebenswandel von Vätern beeinflusst Gesundheit ihrer Nachkömmlinge" target="_blank" >Epigenetik: Lebenswandel von Vätern beeinflusst Gesundheit ihrer Nachkömmlinge</a>« für heise.de:</p>
+<blockquote>
+<p>Bemerkenswert ist, dass dieser Einfluss unabhängig von anderen potenziell beeinflussenden Faktoren beobachtet wurde. Weder das Gewicht der Mutter, noch die genetische Veranlagung der Eltern oder Umwelteinflüsse konnten diesen Zusammenhang erklären. Diese Erkenntnisse unterstreichen die Bedeutung des väterlichen Gesundheitszustandes für die metabolische Gesundheit der Nachkommen und weisen auf einen bisher möglicherweise unterschätzten Aspekt in der Entwicklung von Stoffwechselerkrankungen hin.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Excessive Bluetooth communication</title>
+      <link>https://maik.io/notes/2024-05-10-excessive-bluetooth-communication/</link>
+      <pubDate>Fri, 10 May 2024 10:05:39 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-05-10-excessive-bluetooth-communication/</guid>
+      <description>&lt;p&gt;Denken wir uns eine Hochglanz-Zukunft aus, in der dein Überleben von der Qualität einer Smartphone-App abhängt. In dieses Szenario umgewandelt, würde ein kleiner Softwarefehler nicht mehr lediglich eine Sicherheitslücke darstellen, sondern zu einer existenziellen Gefahr mutieren. Futuristisch anmutend, ist dies jedoch bereits unsere Realität. So kam es vor, dass die Applikation t:connect den Akku der zugehörigen Insulinpumpe &lt;a href=&#34;https://die-clevere-insulinpumpe.de/&#34; target=&#34;_blank&#34; &gt;t:slim X2&lt;/a&gt; über Nacht entleert und das lebenserhaltende Gerät fast zur Todesfalle wurde.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Denken wir uns eine Hochglanz-Zukunft aus, in der dein Überleben von der Qualität einer Smartphone-App abhängt. In dieses Szenario umgewandelt, würde ein kleiner Softwarefehler nicht mehr lediglich eine Sicherheitslücke darstellen, sondern zu einer existenziellen Gefahr mutieren. Futuristisch anmutend, ist dies jedoch bereits unsere Realität. So kam es vor, dass die Applikation t:connect den Akku der zugehörigen Insulinpumpe <a href="https://die-clevere-insulinpumpe.de/" target="_blank" >t:slim X2</a> über Nacht entleert und das lebenserhaltende Gerät fast zur Todesfalle wurde.</p>
+<p>Matt Novak schreibt in »<a href="https://gizmodo.com/fda-recall-injured-faulty-diabetes-app-insulin-pump-1851467117" target="_blank" >224 Injured After Glitchy Diabetes App Drains Insulin Pump Batteries</a>« für gizmodo.com:</p>
+<blockquote>
+<p>“The reason for the recall is due to an issue with the software that may cause the mobile app to crash and be automatically relaunched by the iOS operating system,” the FDA recall explained. “This cycle intermittently repeats, which leads to excessive Bluetooth communication that may result in pump battery drain and may lead to the pump shutting down sooner than typically expected.”</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Metabolischen Nutzen</title>
+      <link>https://maik.io/notes/2024-02-23-metabolischen-nutzen/</link>
+      <pubDate>Fri, 23 Feb 2024 20:33:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-02-23-metabolischen-nutzen/</guid>
+      <description>&lt;p&gt;Im Artikel »&lt;a href=&#34;https://www.zeit.de/gesundheit/2024-02/blutzuckerspiegel-messen-blutzuckerspitzen-essen-gesundheit&#34; title=&#34;Blutzuckerspiegel: Was passiert, wenn der Blutzucker schnell steigt? | ZEIT ONLINE&#34; target=&#34;_blank&#34; &gt;Blutzuckerspiegel: Was passiert, wenn der Blutzucker schnell steigt?&lt;/a&gt;« wird ein spannendes Interview zwischen der Autorin Anna Scholz und dem Stoffwechselmediziner Stefan Kabisch von der Charité geführt. Folgendes Zitat habe ich examplarisch herausgegriffen:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;ZEIT ONLINE: Die Influencerin Jessie Inchauspé teilt auf ihrem Instagram-Account Glucose Goddess regelmäßig ihre &amp;ldquo;Glucose Hacks&amp;rdquo; - also Tipps, mit denen man Blutzuckerspitzen vermeiden oder abflachen können soll. Der erste Tipp: Die Mahlzeit in ihre jeweiligen Komponenten aufteilen: Zuerst das Gemüse essen, dann Eiweiße und Fette und erst am Schluss die Kohlenhydrate.&lt;/p&gt;
+&lt;p&gt;Kabisch: So vorzugehen, ist stressig und aufwendig, hat aber tatsächlich einen metabolischen Nutzen. Eiweiße vor den Kohlenhydraten sorgen dafür, dass die Kohlenhydrate, die man isst, langsamer im Blutkreislauf ankommen und man eben nicht so eine schnelle, hohe Blutzuckerspitze bekommt. Auch die Ballaststoffe im Gemüse sind daran beteiligt. Zudem können Gemüse und Proteine dazu beitragen, dass man vor den Kohlenhydraten schon satter ist, sodass man gar nicht die gesamte geplante Kohlenhydratmenge aufisst. Der langfristige Nutzen für gesunde Menschen ohne Risikoprofil ist allerdings fraglich.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Im Artikel »<a href="https://www.zeit.de/gesundheit/2024-02/blutzuckerspiegel-messen-blutzuckerspitzen-essen-gesundheit" title="Blutzuckerspiegel: Was passiert, wenn der Blutzucker schnell steigt? | ZEIT ONLINE" target="_blank" >Blutzuckerspiegel: Was passiert, wenn der Blutzucker schnell steigt?</a>« wird ein spannendes Interview zwischen der Autorin Anna Scholz und dem Stoffwechselmediziner Stefan Kabisch von der Charité geführt. Folgendes Zitat habe ich examplarisch herausgegriffen:</p>
+<blockquote>
+<p>ZEIT ONLINE: Die Influencerin Jessie Inchauspé teilt auf ihrem Instagram-Account Glucose Goddess regelmäßig ihre &ldquo;Glucose Hacks&rdquo; - also Tipps, mit denen man Blutzuckerspitzen vermeiden oder abflachen können soll. Der erste Tipp: Die Mahlzeit in ihre jeweiligen Komponenten aufteilen: Zuerst das Gemüse essen, dann Eiweiße und Fette und erst am Schluss die Kohlenhydrate.</p>
+<p>Kabisch: So vorzugehen, ist stressig und aufwendig, hat aber tatsächlich einen metabolischen Nutzen. Eiweiße vor den Kohlenhydraten sorgen dafür, dass die Kohlenhydrate, die man isst, langsamer im Blutkreislauf ankommen und man eben nicht so eine schnelle, hohe Blutzuckerspitze bekommt. Auch die Ballaststoffe im Gemüse sind daran beteiligt. Zudem können Gemüse und Proteine dazu beitragen, dass man vor den Kohlenhydraten schon satter ist, sodass man gar nicht die gesamte geplante Kohlenhydratmenge aufisst. Der langfristige Nutzen für gesunde Menschen ohne Risikoprofil ist allerdings fraglich.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Sport gegen Diabetes</title>
+      <link>https://maik.io/notes/2020-06-08-sport-gegen-diabetes/</link>
+      <pubDate>Mon, 08 Jun 2020 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2020-06-08-sport-gegen-diabetes/</guid>
+      <description>&lt;blockquote&gt;
+&lt;p&gt;Einer der wichtigsten Effekte von regelmäßigem Sport: Man baut Muskelmasse auf. Das lässt uns nicht nur besser aussehen, &lt;strong&gt;sondern kurbelt auch unseren Stoffwechsel an. Wir reagieren sensibler auf Insulin, jenes Hormon, das die Zuckeraufnahme in unsere Zellen steuert. Dieser Mechanismus ist bei Menschen mit Diabetes gestört.&lt;/strong&gt; – Annika Röcker für spektrum.de am &lt;a href=&#34;https://www.spektrum.de/news/wie-sport-unsere-zellen-veraendert/1735906&#34; title=&#34;Epigenetik: Wie Sport unsere Zellen verändert&#34; target=&#34;_blank&#34; &gt;28. Mai 2020&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<blockquote>
+<p>Einer der wichtigsten Effekte von regelmäßigem Sport: Man baut Muskelmasse auf. Das lässt uns nicht nur besser aussehen, <strong>sondern kurbelt auch unseren Stoffwechsel an. Wir reagieren sensibler auf Insulin, jenes Hormon, das die Zuckeraufnahme in unsere Zellen steuert. Dieser Mechanismus ist bei Menschen mit Diabetes gestört.</strong> – Annika Röcker für spektrum.de am <a href="https://www.spektrum.de/news/wie-sport-unsere-zellen-veraendert/1735906" title="Epigenetik: Wie Sport unsere Zellen verändert" target="_blank" >28. Mai 2020</a></p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Vier Millionen Menschen</title>
+      <link>https://maik.io/notes/2017-07-01-vier-millionen-menschen/</link>
+      <pubDate>Sat, 01 Jul 2017 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2017-07-01-vier-millionen-menschen/</guid>
+      <description>&lt;p&gt;zeit.de schreibt in »&lt;a href=&#34;http://www.zeit.de/wissen/gesundheit/2017-06/uebergewicht-studie-fettleibigkeit-gesundheit-folgen&#34; target=&#34;_blank&#34; &gt;Übergewicht: Fast jeder dritte Mensch ist dick&lt;/a&gt;«:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Damit habe sich der Prozentsatz adipöser Menschen von 1980 bis 2015 in mehr als 70 Ländern verdoppelt, berichten Forscher im New England Journal of Medicine. Studien konnten zeigen, dass die Lebenserwartung mit zunehmendem Gewicht abnimmt. Wer einen BMI von 30-35 hat, lebt im Schnitt 2-4 Jahre weniger, ab einem BMI von 40 verkürzt sich das Leben sogar um bis zu zehn Jahre. Die Forscher der aktuellen Studie errechneten zudem, dass 2015 weltweit vier Millionen Menschen an den Folgen ihres Übergewichts starben. Zwei Drittel von ihnen erlagen einer Herz-Kreislauf-Erkrankung, gefolgt von Diabetes mit etwa 15 Prozent sowie chronischen Nierenerkrankungen und Krebs mit jeweils unter 10 Prozent.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>zeit.de schreibt in »<a href="http://www.zeit.de/wissen/gesundheit/2017-06/uebergewicht-studie-fettleibigkeit-gesundheit-folgen" target="_blank" >Übergewicht: Fast jeder dritte Mensch ist dick</a>«:</p>
+<blockquote>
+<p>Damit habe sich der Prozentsatz adipöser Menschen von 1980 bis 2015 in mehr als 70 Ländern verdoppelt, berichten Forscher im New England Journal of Medicine. Studien konnten zeigen, dass die Lebenserwartung mit zunehmendem Gewicht abnimmt. Wer einen BMI von 30-35 hat, lebt im Schnitt 2-4 Jahre weniger, ab einem BMI von 40 verkürzt sich das Leben sogar um bis zu zehn Jahre. Die Forscher der aktuellen Studie errechneten zudem, dass 2015 weltweit vier Millionen Menschen an den Folgen ihres Übergewichts starben. Zwei Drittel von ihnen erlagen einer Herz-Kreislauf-Erkrankung, gefolgt von Diabetes mit etwa 15 Prozent sowie chronischen Nierenerkrankungen und Krebs mit jeweils unter 10 Prozent.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

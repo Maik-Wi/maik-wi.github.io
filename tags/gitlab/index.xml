@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>gitlab on maik.io</title>
+    <link>https://maik.io/tags/gitlab/</link>
+    <description>Recent content in gitlab on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Sun, 23 Jan 2022 05:40:25 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/gitlab/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Kaum etwas verstecken</title>
+      <link>https://maik.io/notes/2022-01-23-kaum-etwas-verstecken/</link>
+      <pubDate>Sun, 23 Jan 2022 05:40:25 +0200</pubDate>
+      <guid>https://maik.io/notes/2022-01-23-kaum-etwas-verstecken/</guid>
+      <description>&lt;p&gt;zammad.com schreibt in »&lt;a href=&#34;https://zammad.com/de/blog/zammad-tools&#34; title=&#34;Tools im Einsatz bei Zammad: Im Zweifel Open Source!&#34; target=&#34;_blank&#34; &gt;Tools im Einsatz bei Zammad: Im Zweifel Open Source!&lt;/a&gt;«:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Wer alles öffentlich macht, kann kaum etwas verstecken, und so tendiert das Risiko einer unschönen Überraschung gen Null.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>zammad.com schreibt in »<a href="https://zammad.com/de/blog/zammad-tools" title="Tools im Einsatz bei Zammad: Im Zweifel Open Source!" target="_blank" >Tools im Einsatz bei Zammad: Im Zweifel Open Source!</a>«:</p>
+<blockquote>
+<p>Wer alles öffentlich macht, kann kaum etwas verstecken, und so tendiert das Risiko einer unschönen Überraschung gen Null.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Falsisign</title>
+      <link>https://maik.io/notes/2020-05-11-falsisign/</link>
+      <pubDate>Mon, 11 May 2020 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2020-05-11-falsisign/</guid>
+      <description>&lt;p&gt;Vor kurzem bin ich über das Skript &lt;code&gt;falsisign.sh&lt;/code&gt; (&lt;a href=&#34;https://gitlab.com/edouardklein/falsisign&#34; target=&#34;_blank&#34; &gt;Quellcode auf GitLab&lt;/a&gt;) &lt;a href=&#34;https://mkln.org/2020/04/so-tun-als-ob-es-ausgedruckt-unterschrieben-und-wieder-eingescannt-waere/&#34; target=&#34;_blank&#34; &gt;gestolpert&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Manche festgefahrene Behördenhengste akzeptieren digitale Unterschriften nicht. Mit diesem Skript &lt;code&gt;falsisign.sh&lt;/code&gt; kann man eine digitale Unterschrift auf ein PDF setzen und Filter auf das PDF anwenden, sodass es aussieht, als wäre es gedruckt und erneut gescannt worden.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Vor kurzem bin ich über das Skript <code>falsisign.sh</code> (<a href="https://gitlab.com/edouardklein/falsisign" target="_blank" >Quellcode auf GitLab</a>) <a href="https://mkln.org/2020/04/so-tun-als-ob-es-ausgedruckt-unterschrieben-und-wieder-eingescannt-waere/" target="_blank" >gestolpert</a>.</p>
+<p>Manche festgefahrene Behördenhengste akzeptieren digitale Unterschriften nicht. Mit diesem Skript <code>falsisign.sh</code> kann man eine digitale Unterschrift auf ein PDF setzen und Filter auf das PDF anwenden, sodass es aussieht, als wäre es gedruckt und erneut gescannt worden.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

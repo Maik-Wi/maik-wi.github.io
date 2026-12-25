@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>wwdc on maik.io</title>
+    <link>https://maik.io/tags/wwdc/</link>
+    <description>Recent content in wwdc on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Sun, 05 Jan 2025 10:04:37 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/wwdc/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Privaten Frameworks</title>
+      <link>https://maik.io/notes/2025-01-05-privaten-frameworks/</link>
+      <pubDate>Sun, 05 Jan 2025 10:04:37 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-01-05-privaten-frameworks/</guid>
+      <description>&lt;p&gt;In den letzten Jahren hat sich Microsoft zunehmend geöffnet, während macOS scheinbar immer mehr verschlossen wirkt.&lt;/p&gt;
+&lt;p&gt;Malte Kirchner schreibt in »&lt;a href=&#34;https://www.heise.de/news/Immer-verschlossener-Anteil-privater-Frameworks-in-macOS-deutlich-gestiegen-10224427.html?seite=all&#34; title=&#34;Dateianalyse: Apple schottet macOS-Funktionen systematisch ab&#34; target=&#34;_blank&#34; &gt;Dateianalyse: Apple schottet macOS-Funktionen systematisch ab&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Apple agiert bei seinem Mac-Betriebssystem immer verschlossener: Eine Analyse der Systemdateien verschiedener Versionen von macOS, die in den vergangenen fünf Jahren erschienen sind, zeigt eine klare Verschiebung hin zu privaten Frameworks. Deren Anzahl hat sich mit einer Steigerung auf 245 Prozent mehr als verdoppelt, während die Zahl öffentlicher Frameworks zwar auch anstieg, aber nur auf 147 Prozent.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>In den letzten Jahren hat sich Microsoft zunehmend geöffnet, während macOS scheinbar immer mehr verschlossen wirkt.</p>
+<p>Malte Kirchner schreibt in »<a href="https://www.heise.de/news/Immer-verschlossener-Anteil-privater-Frameworks-in-macOS-deutlich-gestiegen-10224427.html?seite=all" title="Dateianalyse: Apple schottet macOS-Funktionen systematisch ab" target="_blank" >Dateianalyse: Apple schottet macOS-Funktionen systematisch ab</a>« für heise.de:</p>
+<blockquote>
+<p>Apple agiert bei seinem Mac-Betriebssystem immer verschlossener: Eine Analyse der Systemdateien verschiedener Versionen von macOS, die in den vergangenen fünf Jahren erschienen sind, zeigt eine klare Verschiebung hin zu privaten Frameworks. Deren Anzahl hat sich mit einer Steigerung auf 245 Prozent mehr als verdoppelt, während die Zahl öffentlicher Frameworks zwar auch anstieg, aber nur auf 147 Prozent.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>HomePod with YouTube Music</title>
+      <link>https://maik.io/notes/2023-06-07-homepod-with-youtube-music/</link>
+      <pubDate>Wed, 07 Jun 2023 15:09:47 +0200</pubDate>
+      <guid>https://maik.io/notes/2023-06-07-homepod-with-youtube-music/</guid>
+      <description>&lt;p&gt;Abner Li schreibt in &lt;a href=&#34;https://9to5google.com/2023/06/06/youtube-music-apps-apple-tv-homepod/&#34; title=&#34;Source: YouTube Music planning more apps, including for Apple TV and Garmin&#34; target=&#34;_blank&#34; &gt;Source: YouTube Music planning more apps, including for Apple TV and Garmin&lt;/a&gt; für 9to5google.com:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Another target for Google is supporting how the HomePod can play music from non-Apple Music services, like Pandora, that have taken the time to build out the media integration. Those third-party services can be set as the default for voice commands. This comes as Apple at WWDC announced Siri support for AirPlay on HomePod, with YouTube Music shown as a partner.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Abner Li schreibt in <a href="https://9to5google.com/2023/06/06/youtube-music-apps-apple-tv-homepod/" title="Source: YouTube Music planning more apps, including for Apple TV and Garmin" target="_blank" >Source: YouTube Music planning more apps, including for Apple TV and Garmin</a> für 9to5google.com:</p>
+<blockquote>
+<p>Another target for Google is supporting how the HomePod can play music from non-Apple Music services, like Pandora, that have taken the time to build out the media integration. Those third-party services can be set as the default for voice commands. This comes as Apple at WWDC announced Siri support for AirPlay on HomePod, with YouTube Music shown as a partner.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

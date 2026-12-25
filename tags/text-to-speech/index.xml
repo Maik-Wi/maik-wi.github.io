@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Text-to-Speech on maik.io</title>
+    <link>https://maik.io/tags/text-to-speech/</link>
+    <description>Recent content in Text-to-Speech on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Wed, 23 Dec 2026 10:57:32 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/text-to-speech/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Update Modern MiniFlux Theme</title>
+      <link>https://maik.io/notes/2026-12-23-update-modern-miniflux-theme/</link>
+      <pubDate>Wed, 23 Dec 2026 10:57:32 +0100</pubDate>
+      <guid>https://maik.io/notes/2026-12-23-update-modern-miniflux-theme/</guid>
+      <description>&lt;p&gt;Ich habe mein &lt;a href=&#34;https://github.com/Maik-Wi/modern-mini-flux-theme&#34; target=&#34;_blank&#34; &gt;Modern MiniFlux Theme&lt;/a&gt; aktualisiert und um eine Vorlesefunktion ergänzt. Über das Play-Symbol in der schwebenden Aktionsleiste lässt sich der aktuelle Artikel vorlesen. Das Sprechtempo kann während der Wiedergabe in vier Stufen angepasst werden.&lt;/p&gt;
+&lt;p&gt;Der Browser speichert die Leseposition und das gewählte Tempo lokal. So lässt sich die Wiedergabe auch nach erneutem Öffnen des Artikels fortsetzen. Je nach Systemstimme kann sich dabei der zuletzt begonnene Textabschnitt wiederholen.&lt;/p&gt;
+&lt;p&gt;Die Funktion nutzt die Web Speech API und die verfügbaren Systemstimmen. Ein zusätzlicher Sprachdienst ist nicht eingebunden. Die Sprachverarbeitung hängt vom Browser und der gewählten Stimme ab.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Ich habe mein <a href="https://github.com/Maik-Wi/modern-mini-flux-theme" target="_blank" >Modern MiniFlux Theme</a> aktualisiert und um eine Vorlesefunktion ergänzt. Über das Play-Symbol in der schwebenden Aktionsleiste lässt sich der aktuelle Artikel vorlesen. Das Sprechtempo kann während der Wiedergabe in vier Stufen angepasst werden.</p>
+<p>Der Browser speichert die Leseposition und das gewählte Tempo lokal. So lässt sich die Wiedergabe auch nach erneutem Öffnen des Artikels fortsetzen. Je nach Systemstimme kann sich dabei der zuletzt begonnene Textabschnitt wiederholen.</p>
+<p>Die Funktion nutzt die Web Speech API und die verfügbaren Systemstimmen. Ein zusätzlicher Sprachdienst ist nicht eingebunden. Die Sprachverarbeitung hängt vom Browser und der gewählten Stimme ab.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

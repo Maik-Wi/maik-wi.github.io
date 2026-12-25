@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>git on maik.io</title>
+    <link>https://maik.io/tags/git/</link>
+    <description>Recent content in git on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Fri, 25 Oct 2024 16:19:35 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/git/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Auto Squash in GitHub Respository</title>
+      <link>https://maik.io/notes/2024-10-25-auto-squash-in-github-respository/</link>
+      <pubDate>Fri, 25 Oct 2024 16:19:35 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-10-25-auto-squash-in-github-respository/</guid>
+      <description>&lt;p&gt;Das Blog wird mit dem CMS Hugo betrieben und die Inhalte versioniert auf GitHub abgelegt. Gelegentlich werden auf GitHub auch Dateien abgelegt, die im Blog verlinkt werden sollen. Diese Dateien befinden sich in einem anderen &lt;a href=&#34;https://github.com/Maik-Wi/maik-wi.github.io&#34; target=&#34;_blank&#34; &gt;öffentlichen Repository&lt;/a&gt;, für das eine Versionierung nicht erforderlich ist.&lt;/p&gt;
+&lt;p&gt;Um die Anzahl der Commits zu reduzieren, wurde eine Automatisierung mittels &lt;code&gt;Squash Commits&lt;/code&gt; implementiert. Dies geschieht durch den Einsatz von GitHub Actions, wodurch alle Änderungen auf einen einzigen Commit zusammengeführt werden. Im Folgenden wird der Prozess beschrieben.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Das Blog wird mit dem CMS Hugo betrieben und die Inhalte versioniert auf GitHub abgelegt. Gelegentlich werden auf GitHub auch Dateien abgelegt, die im Blog verlinkt werden sollen. Diese Dateien befinden sich in einem anderen <a href="https://github.com/Maik-Wi/maik-wi.github.io" target="_blank" >öffentlichen Repository</a>, für das eine Versionierung nicht erforderlich ist.</p>
+<p>Um die Anzahl der Commits zu reduzieren, wurde eine Automatisierung mittels <code>Squash Commits</code> implementiert. Dies geschieht durch den Einsatz von GitHub Actions, wodurch alle Änderungen auf einen einzigen Commit zusammengeführt werden. Im Folgenden wird der Prozess beschrieben.</p>
+<p>Zunächst ist der Zugriff auf die Repository-Einstellungen erforderlich. Unter dem Abschnitt „Actions&quot; findet sich die Option „Actions Permissions&quot;, mit der die Erlaubnis zur Verwendung von Actions von Drittanbietern oder aus dem GitHub Marketplace festgelegt werden kann. Diese Einstellung kann allerdings durch Organisationsrichtlinien oder Sicherheitsvorgaben eingeschränkt sein, um mögliche Sicherheitsrisiken zu minimieren.</p>
+<p>Nach erfolgreicher Konfiguration lässt sich die Funktionalität überprüfen, indem die GitHub Action getestet und in das eigene Repository integriert wird.</p>
+<p>Nachfolgend ist der Code für die GitHub Action aufgeführt.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-yaml" data-lang="yaml"><span class="line"><span class="cl"><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l">Squash Commits</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="nt">on</span><span class="p">:</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">  </span><span class="nt">push</span><span class="p">:</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">    </span><span class="nt">branches</span><span class="p">:</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">      </span>- <span class="l">main</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="nt">jobs</span><span class="p">:</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">  </span><span class="nt">squash_commits</span><span class="p">:</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">    </span><span class="nt">runs-on</span><span class="p">:</span><span class="w"> </span><span class="l">ubuntu-latest</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">    </span><span class="nt">steps</span><span class="p">:</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">      </span>- <span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l">Checkout Repository</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">        </span><span class="nt">uses</span><span class="p">:</span><span class="w"> </span><span class="l">actions/checkout@v2</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">      </span>- <span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l">Configure Git</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">        </span><span class="nt">run</span><span class="p">:</span><span class="w"> </span><span class="p">|</span><span class="sd">
+</span></span></span><span class="line"><span class="cl"><span class="sd">          git config --global user.email &#34;your-email@example.com&#34;
+</span></span></span><span class="line"><span class="cl"><span class="sd">          git config --global user.name &#34;Your Name&#34;</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">      </span>- <span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l">Squash all commits</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">        </span><span class="nt">run</span><span class="p">:</span><span class="w"> </span><span class="p">|</span><span class="sd">
+</span></span></span><span class="line"><span class="cl"><span class="sd">          git reset --soft $(git commit-tree HEAD^{tree} -m &#34;Single commit&#34;)
+</span></span></span><span class="line"><span class="cl"><span class="sd">          git commit --amend -m &#34;Squashed commit&#34;</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">      </span>- <span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l">Push changes</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">        </span><span class="nt">run</span><span class="p">:</span><span class="w"> </span><span class="p">|</span><span class="sd">
+</span></span></span><span class="line"><span class="cl"><span class="sd">          git push --force</span><span class="w">
+</span></span></span></code></pre></div>]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Integrität der Codebasis</title>
+      <link>https://maik.io/notes/2024-05-07-integritaet-der-codebasis/</link>
+      <pubDate>Tue, 07 May 2024 17:02:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-05-07-integritaet-der-codebasis/</guid>
+      <description>&lt;p&gt;Der Supply-Chain-Angriff auf XZ Utils hat unsere Alarmglocken schrillen lassen. Janosch Deurer erklärt die Vorteile kryptographisch abgesicherter Commits in Projekten auf heise.de. Der Artikel »&lt;a href=&#34;https://www.heise.de/hintergrund/Vertrauen-durch-Verifizierung-Commit-Signierung-in-Git-9709200.html?seite=all&#34; title=&#34;Vertrauen durch Verifizierung: Commit-Signierung in Git&#34; target=&#34;_blank&#34; &gt;Vertrauen durch Verifizierung: Commit-Signierung in Git&lt;/a&gt;« beleuchtet, warum die Umsetzung knifflig sein kann.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Git kennt mit dem Commit-Hash eine Funktion, um die Integrität der Codebasis und der gesamten Commit-Historie kryptografisch sicherzustellen. Das garantiert, dass bei zwei Commits mit demselben Commit-Hash die Historien ebenfalls identisch sind. Signierung stellt zusätzlich sicher, dass die enthaltenen Commits von den angegebenen Autoren stammen.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Der Supply-Chain-Angriff auf XZ Utils hat unsere Alarmglocken schrillen lassen. Janosch Deurer erklärt die Vorteile kryptographisch abgesicherter Commits in Projekten auf heise.de. Der Artikel »<a href="https://www.heise.de/hintergrund/Vertrauen-durch-Verifizierung-Commit-Signierung-in-Git-9709200.html?seite=all" title="Vertrauen durch Verifizierung: Commit-Signierung in Git" target="_blank" >Vertrauen durch Verifizierung: Commit-Signierung in Git</a>« beleuchtet, warum die Umsetzung knifflig sein kann.</p>
+<blockquote>
+<p>Git kennt mit dem Commit-Hash eine Funktion, um die Integrität der Codebasis und der gesamten Commit-Historie kryptografisch sicherzustellen. Das garantiert, dass bei zwei Commits mit demselben Commit-Hash die Historien ebenfalls identisch sind. Signierung stellt zusätzlich sicher, dass die enthaltenen Commits von den angegebenen Autoren stammen.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

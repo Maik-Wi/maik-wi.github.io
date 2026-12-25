@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>maintenance on maik.io</title>
+    <link>https://maik.io/en/tags/maintenance/</link>
+    <description>Recent content in maintenance on maik.io</description>
+    <generator>maik.io</generator>
+    <language>en</language>
+    <lastBuildDate>Thu, 24 Jul 2025 17:14:11 +0000</lastBuildDate>
+    <atom:link href="https://maik.io/en/tags/maintenance/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>8.8 trillion</title>
+      <link>https://maik.io/en/notes/2025-07-19-8-8-trillion/</link>
+      <pubDate>Thu, 24 Jul 2025 17:14:11 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2025-07-19-8-8-trillion/</guid>
+      <description>&lt;p&gt;GitHub has come out in favor of a Sovereign Tech Fund. Such a funding model is also used by the Sovereign Tech Agency.&lt;/p&gt;
+&lt;p&gt;Felix Reda writes in »&lt;a href=&#34;https://github.blog/open-source/maintainers/we-need-a-european-sovereign-tech-fund/&#34; title=&#34;We need a European Sovereign Tech Fund&#34; target=&#34;_blank&#34; &gt;We need a European Sovereign Tech Fund&lt;/a&gt;« on github.blog:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;There is a profound mismatch between the importance of open source maintenance and the public attention it receives. The demand-side value of open source software to the global economy is estimated at $8.8 trillion, and the European Commission’s own research shows that OSS contributes a minimum of €65-95 billion to the EU economy annually. Basic open source technologies, such as libraries, programming languages, or software development tools, are used in all sectors of the economy, society, and public administrations.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>GitHub has come out in favor of a Sovereign Tech Fund. Such a funding model is also used by the Sovereign Tech Agency.</p>
+<p>Felix Reda writes in »<a href="https://github.blog/open-source/maintainers/we-need-a-european-sovereign-tech-fund/" title="We need a European Sovereign Tech Fund" target="_blank" >We need a European Sovereign Tech Fund</a>« on github.blog:</p>
+<blockquote>
+<p>There is a profound mismatch between the importance of open source maintenance and the public attention it receives. The demand-side value of open source software to the global economy is estimated at $8.8 trillion, and the European Commission’s own research shows that OSS contributes a minimum of €65-95 billion to the EU economy annually. Basic open source technologies, such as libraries, programming languages, or software development tools, are used in all sectors of the economy, society, and public administrations.</p>
+</blockquote>
+<p>I reproduced the following table because I found the numbers interesting.</p>
+<table>
+	<thead>
+			<tr>
+					<th>Open source is everywhere</th>
+					<th>Open source is valuable</th>
+					<th>Open source is underfinanced</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>96% of all code bases contain OSS</td>
+					<td>$8.8T demand-side value to global economy</td>
+					<td>1/3 of OSS maintainers are unpaid</td>
+			</tr>
+			<tr>
+					<td>77% of a given code base is OSS</td>
+					<td>€65-95M minimum contribution to annual EU GDP</td>
+					<td>1/3 are the only maintainer of their OSS project</td>
+			</tr>
+	</tbody>
+</table>
+<p>GitHub cites a study that they commissioned themselves.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>PlexDBRepair</title>
+      <link>https://maik.io/en/notes/2025-03-22-plexdbrepair/</link>
+      <pubDate>Sat, 22 Mar 2025 17:59:27 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2025-03-22-plexdbrepair/</guid>
+      <description>&lt;p&gt;I&amp;rsquo;ve been using Plex for several years, initially on a Mac mini and more recently running it in a Docker container. Every so often a problem with the database crops up. Until now I had to search forums for fixes to repair a corrupted database. Recently the issue reappeared, and someone has simplified the repair process with an automated script. The script is available at »&lt;a href=&#34;https://github.com/ChuckPa/PlexDBRepair&#34; title=&#34;ChuckPa/PlexDBRepair: Database repair utility for Plex Media Server databases&#34; target=&#34;_blank&#34; &gt;ChuckPa/PlexDBRepair&lt;/a&gt;«. The procedure is straightforward: clone the repository, run &lt;code&gt;./DBRepair.sh&lt;/code&gt;, choose the option &lt;code&gt;1&lt;/code&gt; to stop the Plex Media Server, and then select &lt;code&gt;2&lt;/code&gt; for the automatic repair. The whole process takes only a few minutes and requires no further input, except at the end to choose option &lt;code&gt;7&lt;/code&gt; to restart the Plex Media Server.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>I&rsquo;ve been using Plex for several years, initially on a Mac mini and more recently running it in a Docker container. Every so often a problem with the database crops up. Until now I had to search forums for fixes to repair a corrupted database. Recently the issue reappeared, and someone has simplified the repair process with an automated script. The script is available at »<a href="https://github.com/ChuckPa/PlexDBRepair" title="ChuckPa/PlexDBRepair: Database repair utility for Plex Media Server databases" target="_blank" >ChuckPa/PlexDBRepair</a>«. The procedure is straightforward: clone the repository, run <code>./DBRepair.sh</code>, choose the option <code>1</code> to stop the Plex Media Server, and then select <code>2</code> for the automatic repair. The whole process takes only a few minutes and requires no further input, except at the end to choose option <code>7</code> to restart the Plex Media Server.</p>
+<p>Wonderful piece of software that saved me another hour I could spend on more interesting things.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

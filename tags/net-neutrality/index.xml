@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>net neutrality on maik.io</title>
+    <link>https://maik.io/tags/net-neutrality/</link>
+    <description>Recent content in net neutrality on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Sat, 21 Mar 2020 23:00:00 +0000</lastBuildDate>
+    <atom:link href="https://maik.io/tags/net-neutrality/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Trafficpriorisierung</title>
+      <link>https://maik.io/notes/2020-03-21-trafficpriorisierung/</link>
+      <pubDate>Sat, 21 Mar 2020 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2020-03-21-trafficpriorisierung/</guid>
+      <description>&lt;p&gt;Fefe &lt;a href=&#34;http://blog.fefe.de/?ts=a08a4c6e&#34; target=&#34;_blank&#34; &gt;erklärt&lt;/a&gt; in seinem Blog ganz gut, warum das Ändern der Bitrate bei den Streaminganbietern eigentlich totaler Quatsch ist.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Trafficpriorisierung funktioniert in der Praxis gerne so, dass lange Bulk-Verbindungen (Downloads, Backups) die kleinste Priorität kriegen, dann Streaming-Dienste, dann Videokonferenzen und Fernwartung, dann DNS und interaktive Dienste wie SSH und die höchste Priorität haben ACKs. – Fefes (Felix von Leitner) am &lt;a href=&#34;http://blog.fefe.de/?ts=a08a4c6e&#34; target=&#34;_blank&#34; &gt;20. März 2020&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Fefe <a href="http://blog.fefe.de/?ts=a08a4c6e" target="_blank" >erklärt</a> in seinem Blog ganz gut, warum das Ändern der Bitrate bei den Streaminganbietern eigentlich totaler Quatsch ist.</p>
+<blockquote>
+<p>Trafficpriorisierung funktioniert in der Praxis gerne so, dass lange Bulk-Verbindungen (Downloads, Backups) die kleinste Priorität kriegen, dann Streaming-Dienste, dann Videokonferenzen und Fernwartung, dann DNS und interaktive Dienste wie SSH und die höchste Priorität haben ACKs. – Fefes (Felix von Leitner) am <a href="http://blog.fefe.de/?ts=a08a4c6e" target="_blank" >20. März 2020</a></p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Internet als eine Basisinfrastruktur</title>
+      <link>https://maik.io/notes/2014-02-17-internet-als-eine-basisinfrastruktur/</link>
+      <pubDate>Mon, 17 Feb 2014 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2014-02-17-internet-als-eine-basisinfrastruktur/</guid>
+      <description>&lt;p&gt;Nachdem die Pläne der Telekom gescheitert sind, die Netzneutralität durch unechte Flatrates zu unterwandern, plant man in Brüssel ein Gesetz, das das Zwei-Klassen-Internet möglich machen soll. Der Journalist &lt;a href=&#34;http://www.jonasrest.com/&#34; target=&#34;_blank&#34; &gt;Jonas Rest&lt;/a&gt; schrieb Folgendes:&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;http://freitag.de/autoren/der-freitag/zappeln-im-netz&#34; target=&#34;_blank&#34; &gt;Jonas Rest für freitag.de:&lt;/a&gt;&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Aus Sicht von Markus Beckedahl ist die Kernfrage jedoch, ob man das Internet als eine kommerzielle Infrastruktur sieht – betrieben von privaten Unternehmen, die machen könnten, was sie wollten – oder ob man es als eine Basisinfrastruktur betrachtet, „für die es ebenso wie für die Wasser- oder Stromversorgung klare Regeln gibt“. Im Kampf für die Netzneutralität sei auf die Bundesregierung leider kein Verlass.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Nachdem die Pläne der Telekom gescheitert sind, die Netzneutralität durch unechte Flatrates zu unterwandern, plant man in Brüssel ein Gesetz, das das Zwei-Klassen-Internet möglich machen soll. Der Journalist <a href="http://www.jonasrest.com/" target="_blank" >Jonas Rest</a> schrieb Folgendes:</p>
+<p><a href="http://freitag.de/autoren/der-freitag/zappeln-im-netz" target="_blank" >Jonas Rest für freitag.de:</a></p>
+<blockquote>
+<p>Aus Sicht von Markus Beckedahl ist die Kernfrage jedoch, ob man das Internet als eine kommerzielle Infrastruktur sieht – betrieben von privaten Unternehmen, die machen könnten, was sie wollten – oder ob man es als eine Basisinfrastruktur betrachtet, „für die es ebenso wie für die Wasser- oder Stromversorgung klare Regeln gibt“. Im Kampf für die Netzneutralität sei auf die Bundesregierung leider kein Verlass.</p>
+</blockquote>
+<p>Ich schrieb es schon einmal, aus meiner Sicht sollte die Internetversorgung genauso sichergestellt werden wie die Stromversorgung. Jeder bekommt Internet in angemessener Geschwindigkeit und keiner wird in der Menge benachteiligt.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Widerspruch zur Vodafail-Kampagne</title>
+      <link>https://maik.io/notes/2012-11-29-widerspruch-zur-vodafail-kampagne/</link>
+      <pubDate>Thu, 29 Nov 2012 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2012-11-29-widerspruch-zur-vodafail-kampagne/</guid>
+      <description>&lt;p&gt;heise.de schreibt in »&lt;a href=&#34;http://heise.de/-1760047/ftw&#34; target=&#34;_blank&#34; &gt;Netzneutralität: Vodafone widerspricht der Vodafail-Kampagne&lt;/a&gt;«:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Gerade dass unterschiedliche Internet-Dienste mit zusätzlichen Kosten verbunden werden sollen, wird an den Angriffen auf die Netzneutralität immer wieder kritisiert. Ein Zweiklassen-Internet ist für die Carrier gerade deswegen sinnvoll, weil sie, statt nur reine Datentransporteure zu sein, selbst wieder zum Diensteanbieter werden wollen – und sich so neue Geschäftsfelder erschließen möchten. heise.de&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Das Thema Netzneutralität wurde nun wirklich sehr oft debattiert, und ich dachte, es wäre klar geworden, dass wir ein neutrales Web brauchen und wollen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>heise.de schreibt in »<a href="http://heise.de/-1760047/ftw" target="_blank" >Netzneutralität: Vodafone widerspricht der Vodafail-Kampagne</a>«:</p>
+<blockquote>
+<p>Gerade dass unterschiedliche Internet-Dienste mit zusätzlichen Kosten verbunden werden sollen, wird an den Angriffen auf die Netzneutralität immer wieder kritisiert. Ein Zweiklassen-Internet ist für die Carrier gerade deswegen sinnvoll, weil sie, statt nur reine Datentransporteure zu sein, selbst wieder zum Diensteanbieter werden wollen – und sich so neue Geschäftsfelder erschließen möchten. heise.de</p>
+</blockquote>
+<p>Das Thema Netzneutralität wurde nun wirklich sehr oft debattiert, und ich dachte, es wäre klar geworden, dass wir ein neutrales Web brauchen und wollen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>coding on maik.io</title>
+    <link>https://maik.io/tags/coding/</link>
+    <description>Recent content in coding on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Mon, 12 Jan 2026 19:42:04 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/coding/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Micro-Apps</title>
+      <link>https://maik.io/notes/2026-01-12-micro-apps/</link>
+      <pubDate>Mon, 12 Jan 2026 19:42:04 +0100</pubDate>
+      <guid>https://maik.io/notes/2026-01-12-micro-apps/</guid>
+      <description>&lt;p&gt;Matt Birchler &lt;a href=&#34;https://birchtree.me/blog/2026l-the-year-of-micro-apps/&#34; title=&#34;2026: the year of micro apps&#34; target=&#34;_blank&#34; &gt;sagt&lt;/a&gt;, dieses Jahr werde das Jahr der Micro-Apps.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Matt Birchler <a href="https://birchtree.me/blog/2026l-the-year-of-micro-apps/" title="2026: the year of micro apps" target="_blank" >sagt</a>, dieses Jahr werde das Jahr der Micro-Apps.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Integrität der Codebasis</title>
+      <link>https://maik.io/notes/2024-05-07-integritaet-der-codebasis/</link>
+      <pubDate>Tue, 07 May 2024 17:02:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-05-07-integritaet-der-codebasis/</guid>
+      <description>&lt;p&gt;Der Supply-Chain-Angriff auf XZ Utils hat unsere Alarmglocken schrillen lassen. Janosch Deurer erklärt die Vorteile kryptographisch abgesicherter Commits in Projekten auf heise.de. Der Artikel »&lt;a href=&#34;https://www.heise.de/hintergrund/Vertrauen-durch-Verifizierung-Commit-Signierung-in-Git-9709200.html?seite=all&#34; title=&#34;Vertrauen durch Verifizierung: Commit-Signierung in Git&#34; target=&#34;_blank&#34; &gt;Vertrauen durch Verifizierung: Commit-Signierung in Git&lt;/a&gt;« beleuchtet, warum die Umsetzung knifflig sein kann.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Git kennt mit dem Commit-Hash eine Funktion, um die Integrität der Codebasis und der gesamten Commit-Historie kryptografisch sicherzustellen. Das garantiert, dass bei zwei Commits mit demselben Commit-Hash die Historien ebenfalls identisch sind. Signierung stellt zusätzlich sicher, dass die enthaltenen Commits von den angegebenen Autoren stammen.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Der Supply-Chain-Angriff auf XZ Utils hat unsere Alarmglocken schrillen lassen. Janosch Deurer erklärt die Vorteile kryptographisch abgesicherter Commits in Projekten auf heise.de. Der Artikel »<a href="https://www.heise.de/hintergrund/Vertrauen-durch-Verifizierung-Commit-Signierung-in-Git-9709200.html?seite=all" title="Vertrauen durch Verifizierung: Commit-Signierung in Git" target="_blank" >Vertrauen durch Verifizierung: Commit-Signierung in Git</a>« beleuchtet, warum die Umsetzung knifflig sein kann.</p>
+<blockquote>
+<p>Git kennt mit dem Commit-Hash eine Funktion, um die Integrität der Codebasis und der gesamten Commit-Historie kryptografisch sicherzustellen. Das garantiert, dass bei zwei Commits mit demselben Commit-Hash die Historien ebenfalls identisch sind. Signierung stellt zusätzlich sicher, dass die enthaltenen Commits von den angegebenen Autoren stammen.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Monaspace</title>
+      <link>https://maik.io/notes/2023-11-19-monaspace/</link>
+      <pubDate>Sun, 19 Nov 2023 21:47:07 +0100</pubDate>
+      <guid>https://maik.io/notes/2023-11-19-monaspace/</guid>
+      <description>&lt;p&gt;»&lt;a href=&#34;https://monaspace.githubnext.com/&#34; title=&#34;Monaspace&#34; target=&#34;_blank&#34; &gt;Monaspace&lt;/a&gt; Krypton« ist meine aktuelle Schriftart im Terminal meines Linux-Laptops. Auf GitHub kann man sie runterladen, weiterentwickeln oder forken.&lt;/p&gt;
+&lt;p&gt;Als Theme kommt bei mir zur Zeit »&lt;a href=&#34;https://github.com/catppuccin/catppuccin&#34; target=&#34;_blank&#34; &gt;Catppuccin&lt;/a&gt; Mocha« zum Einsatz.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>»<a href="https://monaspace.githubnext.com/" title="Monaspace" target="_blank" >Monaspace</a> Krypton« ist meine aktuelle Schriftart im Terminal meines Linux-Laptops. Auf GitHub kann man sie runterladen, weiterentwickeln oder forken.</p>
+<p>Als Theme kommt bei mir zur Zeit »<a href="https://github.com/catppuccin/catppuccin" target="_blank" >Catppuccin</a> Mocha« zum Einsatz.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>StatiCrypt</title>
+      <link>https://maik.io/notes/2023-05-01-staticrypt/</link>
+      <pubDate>Mon, 01 May 2023 18:34:33 +0200</pubDate>
+      <guid>https://maik.io/notes/2023-05-01-staticrypt/</guid>
+      <description>&lt;p&gt;Mit &lt;a href=&#34;https://robinmoisson.github.io/staticrypt&#34; target=&#34;_blank&#34; &gt;StatiCrypt&lt;/a&gt; verschlüsselt man statische HTML Seiten. So kann man sie nur nach Eingabe eines Kennworts besichtigen.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://robinmoisson.github.io/staticrypt&#34; target=&#34;_blank&#34; &gt;StatiCrypt - Password protect static HTML&lt;/a&gt;:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;StatiCrypt uses AES-256 with WebCrypto to encrypt your html string with your long password, in your browser (client side).
+Download your encrypted string in a HTML page with a password prompt you can upload anywhere (see example).&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Mit <a href="https://robinmoisson.github.io/staticrypt" target="_blank" >StatiCrypt</a> verschlüsselt man statische HTML Seiten. So kann man sie nur nach Eingabe eines Kennworts besichtigen.</p>
+<p><a href="https://robinmoisson.github.io/staticrypt" target="_blank" >StatiCrypt - Password protect static HTML</a>:</p>
+<blockquote>
+<p>StatiCrypt uses AES-256 with WebCrypto to encrypt your html string with your long password, in your browser (client side).
+Download your encrypted string in a HTML page with a password prompt you can upload anywhere (see example).</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Programming Fonts</title>
+      <link>https://maik.io/notes/2022-03-24-programming-fonts/</link>
+      <pubDate>Thu, 24 Mar 2022 14:46:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2022-03-24-programming-fonts/</guid>
+      <description>&lt;p&gt;Ich würde mal behaupten, jeder, der hin und wieder programmiert, hat auch seine favorisierte Schriftart und sicher auch ein Farbtemplate. Aber welche Schriftart passt gut zum Farblayout?&lt;/p&gt;
+&lt;p&gt;Das folgende Tool bietet euch einen schnellen Überblick und lässt euch schnell verschiedene Kombinationen durchtesten. Was gefällt, kann dann heruntergeladen werden.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://www.programmingfonts.org/&#34; title=&#34;Try out the best and newest monospace fonts for code&#34; target=&#34;_blank&#34; &gt;Programming Fonts - Test Drive&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Ich würde mal behaupten, jeder, der hin und wieder programmiert, hat auch seine favorisierte Schriftart und sicher auch ein Farbtemplate. Aber welche Schriftart passt gut zum Farblayout?</p>
+<p>Das folgende Tool bietet euch einen schnellen Überblick und lässt euch schnell verschiedene Kombinationen durchtesten. Was gefällt, kann dann heruntergeladen werden.</p>
+<p><a href="https://www.programmingfonts.org/" title="Try out the best and newest monospace fonts for code" target="_blank" >Programming Fonts - Test Drive</a></p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>raspberry pi on maik.io</title>
+    <link>https://maik.io/tags/raspberry-pi/</link>
+    <description>Recent content in raspberry pi on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Sat, 13 Dec 2025 11:44:38 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/raspberry-pi/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Backup-System für iOS</title>
+      <link>https://maik.io/notes/2025-12-13-backup-system-fuer-ios/</link>
+      <pubDate>Sat, 13 Dec 2025 11:44:38 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-12-13-backup-system-fuer-ios/</guid>
+      <description>&lt;p&gt;Der User &lt;a href=&#34;https://github.com/giovi321&#34; target=&#34;_blank&#34; &gt;giovi321&lt;/a&gt; hat ein Gadget entwickelt, das als &lt;a href=&#34;https://github.com/giovi321/ios-backup-machine&#34; title=&#34;GitHub - giovi321/ios-backup-machine: Offline, portable and automatic iPhone backup system&#34; target=&#34;_blank&#34; &gt;Backup-System für iOS&lt;/a&gt; gedacht ist. Es funktioniert offline und kommt ohne iCloud oder iTunes aus. Als Hardware-Hacker-Projekt für die Weihnachtszeit könnte das für manche interessant sein.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Der User <a href="https://github.com/giovi321" target="_blank" >giovi321</a> hat ein Gadget entwickelt, das als <a href="https://github.com/giovi321/ios-backup-machine" title="GitHub - giovi321/ios-backup-machine: Offline, portable and automatic iPhone backup system" target="_blank" >Backup-System für iOS</a> gedacht ist. Es funktioniert offline und kommt ohne iCloud oder iTunes aus. Als Hardware-Hacker-Projekt für die Weihnachtszeit könnte das für manche interessant sein.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>PiFI</title>
+      <link>https://maik.io/notes/2024-10-19-pifi/</link>
+      <pubDate>Sat, 19 Oct 2024 10:54:49 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-10-19-pifi/</guid>
+      <description>&lt;p&gt;Für alle, die nach einer Alternative zu RaspAP suchen, lohnt sich ein Blick auf »&lt;a href=&#34;https://github.com/pifi-org/pifi-openwrt-raspberry-pi&#34; title=&#34;GitHub - pifi-org/pifi-openwrt-raspberry-pi: Firmware Files for Raspberry Pi&#34; target=&#34;_blank&#34; &gt;PiFI&lt;/a&gt;«. Die Router-Konfiguration erfolgt dabei zeitgemäß über eine Smartphone-App. Im Hintergrund arbeitet das leistungsstarke OpenWrt. Die Firmware ist Open Source, allerdings gibt es auch eine kostenpflichtige Version namens &lt;a href=&#34;https://www.pifi.org/pifi-kit&#34; target=&#34;_blank&#34; &gt;PiFi Kid&lt;/a&gt;.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Für alle, die nach einer Alternative zu RaspAP suchen, lohnt sich ein Blick auf »<a href="https://github.com/pifi-org/pifi-openwrt-raspberry-pi" title="GitHub - pifi-org/pifi-openwrt-raspberry-pi: Firmware Files for Raspberry Pi" target="_blank" >PiFI</a>«. Die Router-Konfiguration erfolgt dabei zeitgemäß über eine Smartphone-App. Im Hintergrund arbeitet das leistungsstarke OpenWrt. Die Firmware ist Open Source, allerdings gibt es auch eine kostenpflichtige Version namens <a href="https://www.pifi.org/pifi-kit" target="_blank" >PiFi Kid</a>.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Hackberry</title>
+      <link>https://maik.io/notes/2024-08-22-hackberry/</link>
+      <pubDate>Thu, 22 Aug 2024 17:05:53 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-08-22-hackberry/</guid>
+      <description>&lt;p&gt;Beim Durchsehen meiner Notizen ist mir aufgefallen, dass ich das Projekt »&lt;a href=&#34;https://github.com/ZitaoTech/Hackberry-Pi_Zero&#34; target=&#34;_blank&#34; &gt;Hackberry-Pi_Zero&lt;/a&gt;« von &lt;a href=&#34;https://github.com/ZitaoTech/&#34; target=&#34;_blank&#34; &gt;ZitaoTech&lt;/a&gt; hier noch gar nicht verlinkt habe.&lt;/p&gt;
+&lt;p&gt;Wie der Name bereits andeutet, handelt es sich um ein Projekt, bei dem ein Raspberry Pi Zero mit einem 720x720 Pixel Display in einem gehäuse integriert ist, das an ein Blackberry erinnert und eine Tastatur umfasst. Dieses Gerät ist ein äußerst portables und vollwertiges Linux-System, das sich wie ein Smartphone überallhin mitnehmen lässt.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Beim Durchsehen meiner Notizen ist mir aufgefallen, dass ich das Projekt »<a href="https://github.com/ZitaoTech/Hackberry-Pi_Zero" target="_blank" >Hackberry-Pi_Zero</a>« von <a href="https://github.com/ZitaoTech/" target="_blank" >ZitaoTech</a> hier noch gar nicht verlinkt habe.</p>
+<p>Wie der Name bereits andeutet, handelt es sich um ein Projekt, bei dem ein Raspberry Pi Zero mit einem 720x720 Pixel Display in einem gehäuse integriert ist, das an ein Blackberry erinnert und eine Tastatur umfasst. Dieses Gerät ist ein äußerst portables und vollwertiges Linux-System, das sich wie ein Smartphone überallhin mitnehmen lässt.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Raspberry Pi AI Kit</title>
+      <link>https://maik.io/notes/2024-06-04-raspberry-pi-ai-kit/</link>
+      <pubDate>Tue, 04 Jun 2024 22:44:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-06-04-raspberry-pi-ai-kit/</guid>
+      <description>&lt;p&gt;Die Raspberry Pi Ltd. hat kürzlich die Einführung ihres »&lt;a href=&#34;https://www.raspberrypi.com/products/ai-kit/&#34; title=&#34;Buy a Raspberry Pi AI Kit – Raspberry Pi&#34; target=&#34;_blank&#34; &gt;Raspberry Pi AI Kit&lt;/a&gt;« bekannt gegeben. Dieses beinhaltet ein M.2 HAT+ mit einem Hailo-8L KI-Beschleunigermodul. Es harmoniert perfekt mit dem Raspberry Pi 5 und zielt darauf ab, sowohl Privatnutzern als auch Forschern die Entwicklung von KI-Anwendungen zu ermöglichen.&lt;/p&gt;
+&lt;p&gt;Trotz der Existenz von Beschleunigermodulen seit etlichen Jahren, sehe ich diese Ankündigung als bemerkenswert an. Der Gebrauch von KI-Chips ist in einem überschaubaren Bereich, wobei die meisten Aufgaben auf der GPU berechnet werden. Ich bin zuversichtlich, dass die progressiv kreative Community rund um den Raspberry Pi hier Anwendungsfälle ermitteln wird, wo ein solcher Chip deutlich effizienter arbeitet als eine dedizierte Grafikkarte.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Die Raspberry Pi Ltd. hat kürzlich die Einführung ihres »<a href="https://www.raspberrypi.com/products/ai-kit/" title="Buy a Raspberry Pi AI Kit – Raspberry Pi" target="_blank" >Raspberry Pi AI Kit</a>« bekannt gegeben. Dieses beinhaltet ein M.2 HAT+ mit einem Hailo-8L KI-Beschleunigermodul. Es harmoniert perfekt mit dem Raspberry Pi 5 und zielt darauf ab, sowohl Privatnutzern als auch Forschern die Entwicklung von KI-Anwendungen zu ermöglichen.</p>
+<p>Trotz der Existenz von Beschleunigermodulen seit etlichen Jahren, sehe ich diese Ankündigung als bemerkenswert an. Der Gebrauch von KI-Chips ist in einem überschaubaren Bereich, wobei die meisten Aufgaben auf der GPU berechnet werden. Ich bin zuversichtlich, dass die progressiv kreative Community rund um den Raspberry Pi hier Anwendungsfälle ermitteln wird, wo ein solcher Chip deutlich effizienter arbeitet als eine dedizierte Grafikkarte.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Raspberry Pi Connect</title>
+      <link>https://maik.io/notes/2024-05-07-raspberry-pi-connect/</link>
+      <pubDate>Tue, 07 May 2024 21:34:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-05-07-raspberry-pi-connect/</guid>
+      <description>&lt;p&gt;Die Raspberry Pi-Entwickler bieten bald eine kostenlose Web-basierte Remote-Desktop-Funktion.&lt;/p&gt;
+&lt;p&gt;Gordon Hollingworth schreibt in »&lt;a href=&#34;https://www.raspberrypi.com/news/raspberry-pi-connect/&#34; title=&#34;Raspberry Pi Connect - Raspberry Pi&#34; target=&#34;_blank&#34; &gt;Raspberry Pi Connect&lt;/a&gt;« für raspberrypi.com:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Our intention is that Raspberry Pi Connect will remain free (as in beer) for individual users with non-relayed connections, with no limit on the number of devices. We don’t yet know how many people will need to relay their traffic through our TURN servers; we’ll keep an eye on the use of bandwidth and decide how to treat these connections in future.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Die Raspberry Pi-Entwickler bieten bald eine kostenlose Web-basierte Remote-Desktop-Funktion.</p>
+<p>Gordon Hollingworth schreibt in »<a href="https://www.raspberrypi.com/news/raspberry-pi-connect/" title="Raspberry Pi Connect - Raspberry Pi" target="_blank" >Raspberry Pi Connect</a>« für raspberrypi.com:</p>
+<blockquote>
+<p>Our intention is that Raspberry Pi Connect will remain free (as in beer) for individual users with non-relayed connections, with no limit on the number of devices. We don’t yet know how many people will need to relay their traffic through our TURN servers; we’ll keep an eye on the use of bandwidth and decide how to treat these connections in future.</p>
+</blockquote>
+<p>Wahrhaft charmant und innovativ.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>MacBook Pi</title>
+      <link>https://maik.io/notes/2021-05-05-macbook-pi/</link>
+      <pubDate>Wed, 05 May 2021 19:05:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2021-05-05-macbook-pi/</guid>
+      <description>&lt;p&gt;Der User &lt;a href=&#34;https://www.reddit.com/user/littlespleen/&#34; target=&#34;_blank&#34; &gt;littlespleen&lt;/a&gt; hat auf &lt;a href=&#34;https://www.reddit.com/r/raspberry_pi/comments/n4xzd0/macbook_pi_from_an_old_a1181_and_rpi4/&#34; title=&#34;Macbook Pi from an old A1181 and rpi4&#34; target=&#34;_blank&#34; &gt;reddit.net&lt;/a&gt; ein Projekt vorgestellt, bei dem er einen Raspberry Pi 4 in ein altes MacBook eingebaut hat.&lt;/p&gt;
+&lt;p&gt;Das Display steuert er mittels Controller-Board an, im CD-Laufwerk steckt eine Verlängerung des Kartenlesers.&lt;br&gt;
+Den Power-Button hat er mit den GPIO-Pins verbunden, und der Strom kommt aus einem kleinen Akku beziehungsweise von einem USB-C-Ladekabel.&lt;/p&gt;
+&lt;p&gt;Auf &lt;a href=&#34;https://youtu.be/q96JgvMsuWc&#34; target=&#34;_blank&#34; &gt;YouTube&lt;/a&gt; gibt es auch noch ein Video dazu. Ziemlich cool.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Der User <a href="https://www.reddit.com/user/littlespleen/" target="_blank" >littlespleen</a> hat auf <a href="https://www.reddit.com/r/raspberry_pi/comments/n4xzd0/macbook_pi_from_an_old_a1181_and_rpi4/" title="Macbook Pi from an old A1181 and rpi4" target="_blank" >reddit.net</a> ein Projekt vorgestellt, bei dem er einen Raspberry Pi 4 in ein altes MacBook eingebaut hat.</p>
+<p>Das Display steuert er mittels Controller-Board an, im CD-Laufwerk steckt eine Verlängerung des Kartenlesers.<br>
+Den Power-Button hat er mit den GPIO-Pins verbunden, und der Strom kommt aus einem kleinen Akku beziehungsweise von einem USB-C-Ladekabel.</p>
+<p>Auf <a href="https://youtu.be/q96JgvMsuWc" target="_blank" >YouTube</a> gibt es auch noch ein Video dazu. Ziemlich cool.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Power-LED</title>
+      <link>https://maik.io/notes/2021-03-06-power-led/</link>
+      <pubDate>Sat, 06 Mar 2021 16:04:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2021-03-06-power-led/</guid>
+      <description>&lt;p&gt;Nachdem ich das UnicornHat montiert und samt Raspberry in ein Gehäuse gepackt habe, störte mich die rote Power-LED. Ich habe mich gefragt, ob man sie auch ausschalten kann oder ob ich sie abkleben muss.&lt;/p&gt;
+&lt;p&gt;Auf dem Blog von Michael Kofler habe ich die &lt;a href=&#34;https://kofler.info/on-board-leds-des-raspberry-pi-steuern/&#34; title=&#34;On-Board-LEDs des Raspberry Pi steuern&#34; target=&#34;_blank&#34; &gt;Antwort gefunden&lt;/a&gt;. Mit folgendem kurzen Befehl kann man die rote Power-LED im laufenden Betrieb deaktivieren.&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;sudo sh -c &lt;span class=&#34;s1&#34;&gt;&amp;#39;echo 0 &amp;gt; /sys/class/leds/led1/brightness&amp;#39;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Die grüne LED könnte man mit folgendem Befehl deaktivieren.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Nachdem ich das UnicornHat montiert und samt Raspberry in ein Gehäuse gepackt habe, störte mich die rote Power-LED. Ich habe mich gefragt, ob man sie auch ausschalten kann oder ob ich sie abkleben muss.</p>
+<p>Auf dem Blog von Michael Kofler habe ich die <a href="https://kofler.info/on-board-leds-des-raspberry-pi-steuern/" title="On-Board-LEDs des Raspberry Pi steuern" target="_blank" >Antwort gefunden</a>. Mit folgendem kurzen Befehl kann man die rote Power-LED im laufenden Betrieb deaktivieren.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">sudo sh -c <span class="s1">&#39;echo 0 &gt; /sys/class/leds/led1/brightness&#39;</span>
+</span></span></code></pre></div><p>Die grüne LED könnte man mit folgendem Befehl deaktivieren.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">sudo sh -c <span class="s1">&#39;echo 0 &gt; /sys/class/leds/led0/brightness&#39;</span>
+</span></span></code></pre></div><p>Ich finde die grüne LED aber nicht so störend.</p>
+<p>Damit die LED dauerhaft deaktiviert ist, lasse ich den Befehl einfach bei jedem Systemstart per Cron ausführen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Auto Updates Homebridge &amp; Pi-Hole</title>
+      <link>https://maik.io/notes/2019-02-25-auto-updates-homebridge-pi-hole/</link>
+      <pubDate>Mon, 25 Feb 2019 08:02:00 +0200</pubDate>
+      <guid>https://maik.io/notes/2019-02-25-auto-updates-homebridge-pi-hole/</guid>
+      <description>&lt;p&gt;Nachdem ich etwas recherchiert habe, habe ich keinen Grund gefunden, warum man seinen Raspberry Pi und die Services &lt;a href=&#34;https://pi-hole.net&#34; target=&#34;_blank&#34; &gt;Pi-Hole&lt;/a&gt; und &lt;a href=&#34;https://homebridge.io&#34; target=&#34;_blank&#34; &gt;Homebridge&lt;/a&gt; nicht automatisch updaten sollte. Das führt zu mehr Sicherheit und außerdem muss man sich dann nicht immer wieder ins System einloggen und kann faktisch &lt;code&gt;SSH&lt;/code&gt; deaktivieren.&lt;/p&gt;
+&lt;p&gt;Ich habe mir folgendes Script geschrieben und lasse es einmal pro Tag per &lt;code&gt;Cron&lt;/code&gt; ausführen.&lt;/p&gt;
+&lt;p&gt;Vielleicht braucht das noch jemand. Wenn du Gründe hast, die gegen ein automatisches Update sprechen, sprich &lt;a href=&#34;https://twitter.com/maik_wi?lang=de&#34; target=&#34;_blank&#34; &gt;mich auf Twitter&lt;/a&gt; an.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Nachdem ich etwas recherchiert habe, habe ich keinen Grund gefunden, warum man seinen Raspberry Pi und die Services <a href="https://pi-hole.net" target="_blank" >Pi-Hole</a> und <a href="https://homebridge.io" target="_blank" >Homebridge</a> nicht automatisch updaten sollte. Das führt zu mehr Sicherheit und außerdem muss man sich dann nicht immer wieder ins System einloggen und kann faktisch <code>SSH</code> deaktivieren.</p>
+<p>Ich habe mir folgendes Script geschrieben und lasse es einmal pro Tag per <code>Cron</code> ausführen.</p>
+<p>Vielleicht braucht das noch jemand. Wenn du Gründe hast, die gegen ein automatisches Update sprechen, sprich <a href="https://twitter.com/maik_wi?lang=de" target="_blank" >mich auf Twitter</a> an.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl"><span class="nb">echo</span> <span class="s2">&#34;####### UPDATE DES SYSTEMS #######&#34;</span>
+</span></span><span class="line"><span class="cl">sudo apt-get update
+</span></span><span class="line"><span class="cl">sudo apt-get upgrade -y
+</span></span><span class="line"><span class="cl">sudo apt-get autoremove -y
+</span></span><span class="line"><span class="cl">sudo apt-get dist-upgrade -y
+</span></span><span class="line"><span class="cl">sudo apt-get autoclean
+</span></span><span class="line"><span class="cl"><span class="nb">echo</span> <span class="s2">&#34;####### UPDATE VON PI-HOLE #######&#34;</span>
+</span></span><span class="line"><span class="cl">pihole -up
+</span></span><span class="line"><span class="cl">pihole updateGravity
+</span></span></code></pre></div><p>Den Homebridge-Teil müsstet ihr auf eure Plugins anpassen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Resin.io</title>
+      <link>https://maik.io/notes/2017-12-25-resin-io/</link>
+      <pubDate>Mon, 25 Dec 2017 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2017-12-25-resin-io/</guid>
+      <description>&lt;p&gt;heise.de schreibt in »&lt;a href=&#34;https://www.heise.de/developer/artikel/Ein-Container-voller-Himbeeren-Docker-auf-dem-Raspberry-Pi-2572533.html&#34; target=&#34;_blank&#34; &gt;Ein Container voller Himbeeren: Docker auf dem Raspberry Pi&lt;/a&gt;«:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Hypriot und Resin.io führen Docker auf dem Raspberry Pi aus. Hypriot legt den Schwerpunkt eher auf die Entwicklung, Resin.io auf das Deployment. Wer Docker auf der ARM-Plattform ausführen will, sollte sich die beiden Projekte daher näher ansehen.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;&lt;a href=&#34;__GHOST_URL__/blog/hypriotos&#34; &gt;Noch ein Grund&lt;/a&gt; Docker auf dem Raspberry Pi zu testen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>heise.de schreibt in »<a href="https://www.heise.de/developer/artikel/Ein-Container-voller-Himbeeren-Docker-auf-dem-Raspberry-Pi-2572533.html" target="_blank" >Ein Container voller Himbeeren: Docker auf dem Raspberry Pi</a>«:</p>
+<blockquote>
+<p>Hypriot und Resin.io führen Docker auf dem Raspberry Pi aus. Hypriot legt den Schwerpunkt eher auf die Entwicklung, Resin.io auf das Deployment. Wer Docker auf der ARM-Plattform ausführen will, sollte sich die beiden Projekte daher näher ansehen.</p>
+</blockquote>
+<p><a href="__GHOST_URL__/blog/hypriotos" >Noch ein Grund</a> Docker auf dem Raspberry Pi zu testen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>HypriotOS</title>
+      <link>https://maik.io/notes/2017-11-01-hypriotos/</link>
+      <pubDate>Wed, 01 Nov 2017 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2017-11-01-hypriotos/</guid>
+      <description>&lt;p&gt;golem.de schreibt in »&lt;a href=&#34;https://www.golem.de/news/docker-auf-dem-raspberry-pi-mit-hypriot-gut-verpackt-1711-130639.html&#34; target=&#34;_blank&#34; &gt;Docker auf dem Raspberry Pi mit Hypriot: Gut verpackt&lt;/a&gt;«:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;HypriotOS hat von Haus aus bereits alle wichtigen Docker-Werkzeuge. Die ressourcenschonende Konzeption des Betriebssystems gestattet es, selbst auf schwächeren ARM-Rechnern bis zu mehrere Hundert Docker-Instanzen simultan zu betreiben. Das macht den Raspberry Pi als Docker-Plattform im Markt der Embedded Systems und des Internet of Things (IoT) hochinteressant.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Damit sollte es noch einmal einfacher werden, Dienste wie &lt;a href=&#34;https://home-assistant.io&#34; target=&#34;_blank&#34; &gt;Home Assistant&lt;/a&gt; oder &lt;a href=&#34;https://github.com/nfarina/homebridge&#34; target=&#34;_blank&#34; &gt;Homebridge&lt;/a&gt; zu installieren und zu betreiben.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>golem.de schreibt in »<a href="https://www.golem.de/news/docker-auf-dem-raspberry-pi-mit-hypriot-gut-verpackt-1711-130639.html" target="_blank" >Docker auf dem Raspberry Pi mit Hypriot: Gut verpackt</a>«:</p>
+<blockquote>
+<p>HypriotOS hat von Haus aus bereits alle wichtigen Docker-Werkzeuge. Die ressourcenschonende Konzeption des Betriebssystems gestattet es, selbst auf schwächeren ARM-Rechnern bis zu mehrere Hundert Docker-Instanzen simultan zu betreiben. Das macht den Raspberry Pi als Docker-Plattform im Markt der Embedded Systems und des Internet of Things (IoT) hochinteressant.</p>
+</blockquote>
+<p>Damit sollte es noch einmal einfacher werden, Dienste wie <a href="https://home-assistant.io" target="_blank" >Home Assistant</a> oder <a href="https://github.com/nfarina/homebridge" target="_blank" >Homebridge</a> zu installieren und zu betreiben.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>PIP auf dem Raspberry Pi installieren</title>
+      <link>https://maik.io/notes/2017-09-01-pip-auf-dem-raspberry-pi-installieren/</link>
+      <pubDate>Fri, 01 Sep 2017 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2017-09-01-pip-auf-dem-raspberry-pi-installieren/</guid>
+      <description>&lt;p&gt;Die einzige Programmiersprache, die ich rudimentär schreiben kann, ist Python. Beim Schreiben von Scripts oder kleinen Programmen macht es Sinn, auf bereits fertige Bibliotheken zuzugreifen. Um Bibliotheken bequem nutzen zu können, müssen sie in die Python-Umgebung installiert werden. Das kann man wiederum mit der PIP-Bibliothek sehr gut machen.&lt;/p&gt;
+&lt;p&gt;Wenn ich ein Programm schreibe, dann meist für den Raspberry Pi. Standardmäßig kommt der zwar mit Python, aber ohne PIP.&lt;/p&gt;
+&lt;p&gt;Die Installation ist jedoch supereinfach und trotzdem kann ich sie mir nicht merken. Daher schreibe ich diesen kleinen Beitrag als Gedächtnisstütze.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Die einzige Programmiersprache, die ich rudimentär schreiben kann, ist Python. Beim Schreiben von Scripts oder kleinen Programmen macht es Sinn, auf bereits fertige Bibliotheken zuzugreifen. Um Bibliotheken bequem nutzen zu können, müssen sie in die Python-Umgebung installiert werden. Das kann man wiederum mit der PIP-Bibliothek sehr gut machen.</p>
+<p>Wenn ich ein Programm schreibe, dann meist für den Raspberry Pi. Standardmäßig kommt der zwar mit Python, aber ohne PIP.</p>
+<p>Die Installation ist jedoch supereinfach und trotzdem kann ich sie mir nicht merken. Daher schreibe ich diesen kleinen Beitrag als Gedächtnisstütze.</p>
+<p>Ihr müsst euch dazu auf euren Raspberry per SSH einloggen oder in der Desktopumgebung das Programm Terminal öffnen.</p>
+<p>Im Betriebssystem des Raspberrys ist Python 2 standardmäßig voreingestellt. Um PIP nachzuinstallieren, müsst ihr folgenden Befehl eingeben:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">sudo apt-get install python-pip
+</span></span></code></pre></div><p>Nun fragt der Raspberry euch, ob ihr das Paket wirklich installieren wollt. Dies müsst ihr nur mit <strong>y</strong> bestätigen.</p>
+<p>Solltet ihr Python 3 für euch voreingestellt haben, müsst ihr euch mit folgendem Befehl behelfen:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">sudo apt-get install python3-pip
+</span></span></code></pre></div><p>Das war einfach, oder?</p>
+<p>Quelle: <a href="https://www.raspberrypi.org/documentation/linux/software/python.md" target="_blank" >Raspberry Pi Documentation</a></p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Foto vom 17. April 2015</title>
+      <link>https://maik.io/notes/2015-04-17-foto-vom-17-april-2015/</link>
+      <pubDate>Fri, 17 Apr 2015 18:35:12 +0200</pubDate>
+      <guid>https://maik.io/notes/2015-04-17-foto-vom-17-april-2015/</guid>
+      <description>Raspberry Pi mit Kamera und Temperatursendor.</description>
+      <content:encoded>
+      <![CDATA[<p><img loading="lazy" decoding="async" src="https://file.maik.io/2015/2015-04-rasberry-pi-smart-home.jpg" alt="Raspberry Pi mit Kamera und Temperatursendor.">
+</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

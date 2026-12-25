@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>crontab on maik.io</title>
+    <link>https://maik.io/tags/crontab/</link>
+    <description>Recent content in crontab on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Sat, 15 Feb 2025 11:13:11 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/crontab/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>website-monitor</title>
+      <link>https://maik.io/notes/2025-02-15-website-monitor/</link>
+      <pubDate>Sat, 15 Feb 2025 11:13:11 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-02-15-website-monitor/</guid>
+      <description>&lt;p&gt;Die meisten kennen wahrscheinlich bereits &lt;a href=&#34;https://github.com/louislam/uptime-kuma&#34; target=&#34;_blank&#34; &gt;Uptime Kuma&lt;/a&gt;. Wer jedoch etwas Neues ausprobieren möchte, sollte sich »&lt;a href=&#34;https://neatnik.net/dispenser/?project=website-monitor&#34; target=&#34;_blank&#34; &gt;website-monitor&lt;/a&gt;« ansehen. Dieses Tool ist deutlich einfacher gestaltet und kommt ohne unnötigen Ballast aus.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Update 2025-02-15 19:14&lt;/strong&gt;
+Das Projekt wurde auf GitHub gelöscht, den Link habe ich aktualisiert.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Die meisten kennen wahrscheinlich bereits <a href="https://github.com/louislam/uptime-kuma" target="_blank" >Uptime Kuma</a>. Wer jedoch etwas Neues ausprobieren möchte, sollte sich »<a href="https://neatnik.net/dispenser/?project=website-monitor" target="_blank" >website-monitor</a>« ansehen. Dieses Tool ist deutlich einfacher gestaltet und kommt ohne unnötigen Ballast aus.</p>
+<p><strong>Update 2025-02-15 19:14</strong>
+Das Projekt wurde auf GitHub gelöscht, den Link habe ich aktualisiert.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

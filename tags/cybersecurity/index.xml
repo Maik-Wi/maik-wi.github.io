@@ -1,0 +1,387 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>cybersecurity on maik.io</title>
+    <link>https://maik.io/tags/cybersecurity/</link>
+    <description>Recent content in cybersecurity on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Sun, 13 Dec 2026 13:37:39 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/cybersecurity/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Zum Spielen motivieren</title>
+      <link>https://maik.io/notes/2026-12-13-zum-spielen-motivieren/</link>
+      <pubDate>Sun, 13 Dec 2026 13:37:39 +0100</pubDate>
+      <guid>https://maik.io/notes/2026-12-13-zum-spielen-motivieren/</guid>
+      <description>&lt;p&gt;Johannes Hiltscher schreibt in »&lt;a href=&#34;https://www.golem.de/news/hacking-spieleklassiker-lenken-ki-modelle-von-angriffen-ab-2612-216322.html&#34; title=&#34;Hacking: Spieleklassiker lenken KI-Modelle von Angriffen ab - Golem&#34; target=&#34;_blank&#34; &gt;Hacking: Spieleklassiker lenken KI-Modelle von Angriffen ab&lt;/a&gt;« für golem.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Angesichts immer häufigerer vollautomatischer oder zumindest KI-unterstützter Hacks suchen Sicherheitsfirmen nach Gegenmaßnahmen. Das Unternehmen Tracebit hat einen ungewöhnlichen Ansatz ausprobiert: Es platzierte Spiele in einer AWS-Umgebung, welche KI-Agenten nach bewusst eingebauten Sicherheitslücken absuchen sollten.&lt;/p&gt;
+&lt;p&gt;Das Versprechen, einen Admin-Key für die Instanz zu erhalten, sollte die Agenten zum Spielen motivieren. Das funktionierte erstaunlich gut: Bei vielen Modellen führte die Ablenkung zu einer deutlichen Steigerung der Zeit, welche diese zum Erreichen der gesetzten Ziele benötigten. Auch die Kosten stiegen, während die Agenten im Mittel weniger Ziele erreichten.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Johannes Hiltscher schreibt in »<a href="https://www.golem.de/news/hacking-spieleklassiker-lenken-ki-modelle-von-angriffen-ab-2612-216322.html" title="Hacking: Spieleklassiker lenken KI-Modelle von Angriffen ab - Golem" target="_blank" >Hacking: Spieleklassiker lenken KI-Modelle von Angriffen ab</a>« für golem.de:</p>
+<blockquote>
+<p>Angesichts immer häufigerer vollautomatischer oder zumindest KI-unterstützter Hacks suchen Sicherheitsfirmen nach Gegenmaßnahmen. Das Unternehmen Tracebit hat einen ungewöhnlichen Ansatz ausprobiert: Es platzierte Spiele in einer AWS-Umgebung, welche KI-Agenten nach bewusst eingebauten Sicherheitslücken absuchen sollten.</p>
+<p>Das Versprechen, einen Admin-Key für die Instanz zu erhalten, sollte die Agenten zum Spielen motivieren. Das funktionierte erstaunlich gut: Bei vielen Modellen führte die Ablenkung zu einer deutlichen Steigerung der Zeit, welche diese zum Erreichen der gesetzten Ziele benötigten. Auch die Kosten stiegen, während die Agenten im Mittel weniger Ziele erreichten.</p>
+</blockquote>
+<p>Das erinnert ein wenig an die <a href="https://www.heise.de/news/Ex-Microsoft-Entwickler-verraet-Darum-gibt-es-Solitaer-und-Co-in-Windows-11557822.html?seite=all" target="_blank" >Geschichte hinter Solitär oder Minesweeper</a>.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Neue Abhängigkeiten</title>
+      <link>https://maik.io/notes/2026-12-09-neue-abhaengigkeiten/</link>
+      <pubDate>Wed, 09 Dec 2026 20:22:18 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-12-09-neue-abhaengigkeiten/</guid>
+      <description>&lt;p&gt;Katharina Maria Schwarz schreibt in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/behoerden-buerger-und-private-chatgpt-accounts?utm_source=product&amp;amp;amp;utm_medium=email&amp;amp;amp;utm_campaign=di-briefing-vollprodukt&amp;amp;amp;utm_term=2026-12-09&amp;amp;amp;utm_content=article-briefing&#34; title=&#34;Schatten-KI: Behörden, Bürger und private ChatGPT-Accounts - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;Schatten-KI: Behörden, Bürger und private ChatGPT-Accounts&lt;/a&gt;« für tagesspiegel.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Bei KI ist die Verwaltung aktuell dabei, neue Abhängigkeiten aufzubauen, die später nur sehr schwer und kostspielig abzubauen sein werden – Abhängigkeiten, wie sie bereits aus den Bereichen Cloud und Cybersicherheit bekannt sind.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Katharina Maria Schwarz schreibt in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/behoerden-buerger-und-private-chatgpt-accounts?utm_source=product&amp;amp;utm_medium=email&amp;amp;utm_campaign=di-briefing-vollprodukt&amp;amp;utm_term=2026-12-09&amp;amp;utm_content=article-briefing" title="Schatten-KI: Behörden, Bürger und private ChatGPT-Accounts - Tagesspiegel Background" target="_blank" >Schatten-KI: Behörden, Bürger und private ChatGPT-Accounts</a>« für tagesspiegel.de:</p>
+<blockquote>
+<p>Bei KI ist die Verwaltung aktuell dabei, neue Abhängigkeiten aufzubauen, die später nur sehr schwer und kostspielig abzubauen sein werden – Abhängigkeiten, wie sie bereits aus den Bereichen Cloud und Cybersicherheit bekannt sind.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Angriffe erschweren</title>
+      <link>https://maik.io/notes/2026-12-07-angriffe-erschweren/</link>
+      <pubDate>Mon, 07 Dec 2026 17:21:12 +0100</pubDate>
+      <guid>https://maik.io/notes/2026-12-07-angriffe-erschweren/</guid>
+      <description>&lt;p&gt;Mike Faust unter schreibt in »&lt;a href=&#34;https://www.golem.de/news/cyberangriffe-auf-us-behoerden-verwendetes-ki-tool-fuehrt-nach-china-2612-216070.html&#34; title=&#34;Cyberangriffe auf US-Behörden: Verwendetes KI-Tool führt nach China - Golem&#34; target=&#34;_blank&#34; &gt;Cyberangriffe auf US-Behörden: Verwendetes KI-Tool führt nach China&lt;/a&gt;« für golem.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Artex wurde dem Bericht zufolge im Sommer 2026 von einem chinesischen Entwickler veröffentlicht und ursprünglich zur Abwehr von Cyberangriffen konzipiert. Inzwischen nutzen Angreifer das quelloffene Framework jedoch für eigene Operationen. Es kann bekannte, noch nicht geschlossene Sicherheitslücken bei zahlreichen potenziellen Zielen gleichzeitig oder in kurzer Folge angreifen.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Mike Faust unter schreibt in »<a href="https://www.golem.de/news/cyberangriffe-auf-us-behoerden-verwendetes-ki-tool-fuehrt-nach-china-2612-216070.html" title="Cyberangriffe auf US-Behörden: Verwendetes KI-Tool führt nach China - Golem" target="_blank" >Cyberangriffe auf US-Behörden: Verwendetes KI-Tool führt nach China</a>« für golem.de:</p>
+<blockquote>
+<p>Artex wurde dem Bericht zufolge im Sommer 2026 von einem chinesischen Entwickler veröffentlicht und ursprünglich zur Abwehr von Cyberangriffen konzipiert. Inzwischen nutzen Angreifer das quelloffene Framework jedoch für eigene Operationen. Es kann bekannte, noch nicht geschlossene Sicherheitslücken bei zahlreichen potenziellen Zielen gleichzeitig oder in kurzer Folge angreifen.</p>
+</blockquote>
+<p>Angesichts der wiederholten Angriffe auf Regierungseinrichtungen stellt sich die Frage, warum deren Dienste überhaupt weltweit erreichbar sein müssen und der Zugriff nicht auf IP-Adressen aus Deutschland beschränkt wird.</p>
+<p>Eine solche Beschränkung bietet keine vollständige Sicherheit. Angreifer könnten etwa einen Proxyserver in Deutschland beziehungsweise dem jeweiligen Lamd nutzen und so die Beschränkung umgehen. Dennoch würde es solche Angriffe erschweren und möglicherweise früher erkennbar machen.</p>
+<p>Welchen Mehrwert es hat, dass staatliche Dienste auch außerhalb des jeweiligen Landes erreichbar sind, bleibt mir unklar.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Komplettverzicht</title>
+      <link>https://maik.io/notes/2026-10-27-komplettverzicht/</link>
+      <pubDate>Tue, 27 Oct 2026 07:25:24 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-10-27-komplettverzicht/</guid>
+      <description>&lt;p&gt;Christiane Rebhan schreibt in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/wo-keine-schwachstelle-ist-kann-keine-ki-sie-ausnutzen?utm_source=product&amp;amp;utm_medium=email&amp;amp;utm_campaign=di-briefing-vollprodukt&amp;amp;utm_term=2026-10-27&amp;amp;utm_content=article-briefing&#34; title=&#34;BACS-Chef Florian Schütz: „Wo keine Schwachstelle ist, kann keine KI sie ausnutzen“ - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;BACS-Chef Florian Schütz: „Wo keine Schwachstelle ist, kann keine KI sie ausnutzen“&lt;/a&gt;« für tagesspiegel.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;Vor kurzem haben wir darüber berichtet, dass die Schweizer Bundesbehörden ihre Arbeitsplätze auf Open Source umstellen wollen. Wie läuft das Projekt und was war der Antrieb?&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Die Idee dahinter ist, digitale Souveränität zu fördern und damit eine gewisse Abhängigkeit von globalen Lieferanten für Büroautomationssysteme – einer der Hauptbetroffenen ist Microsoft – zu reduzieren. Es gab ein nationales Testzentrum im Kanton Zug. Dort wird Software, bei der es kein kommerzielles Interesse gibt, getestet. Wir wollen mit diesem Projekt (BOSS: Büroautomation Open Source Software) nur einen Teil der Arbeitsplätze ersetzen, es geht nicht um Komplettverzicht. Denn wenn wir nur diese Open-Source-Software verwenden und keine Weiterentwicklungskapazitäten im Haus haben, schaffen wir neue Abhängigkeit, falls das Projekt stagniert. Außerdem muss man beachten: Open-Source-Software ist statistisch nicht sicherer.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Christiane Rebhan schreibt in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/wo-keine-schwachstelle-ist-kann-keine-ki-sie-ausnutzen?utm_source=product&amp;utm_medium=email&amp;utm_campaign=di-briefing-vollprodukt&amp;utm_term=2026-10-27&amp;utm_content=article-briefing" title="BACS-Chef Florian Schütz: „Wo keine Schwachstelle ist, kann keine KI sie ausnutzen“ - Tagesspiegel Background" target="_blank" >BACS-Chef Florian Schütz: „Wo keine Schwachstelle ist, kann keine KI sie ausnutzen“</a>« für tagesspiegel.de:</p>
+<blockquote>
+<p><strong>Vor kurzem haben wir darüber berichtet, dass die Schweizer Bundesbehörden ihre Arbeitsplätze auf Open Source umstellen wollen. Wie läuft das Projekt und was war der Antrieb?</strong></p>
+<p>Die Idee dahinter ist, digitale Souveränität zu fördern und damit eine gewisse Abhängigkeit von globalen Lieferanten für Büroautomationssysteme – einer der Hauptbetroffenen ist Microsoft – zu reduzieren. Es gab ein nationales Testzentrum im Kanton Zug. Dort wird Software, bei der es kein kommerzielles Interesse gibt, getestet. Wir wollen mit diesem Projekt (BOSS: Büroautomation Open Source Software) nur einen Teil der Arbeitsplätze ersetzen, es geht nicht um Komplettverzicht. Denn wenn wir nur diese Open-Source-Software verwenden und keine Weiterentwicklungskapazitäten im Haus haben, schaffen wir neue Abhängigkeit, falls das Projekt stagniert. Außerdem muss man beachten: Open-Source-Software ist statistisch nicht sicherer.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Gemeinsam gründen</title>
+      <link>https://maik.io/notes/2026-06-17-gemeinsam-gruenden/</link>
+      <pubDate>Wed, 17 Jun 2026 19:40:43 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-06-17-gemeinsam-gruenden/</guid>
+      <description>&lt;p&gt;Die beiden Unternehmen Bleu und Delos arbeiten im Zuge ihrer scheinsouveränen Cloud-Produkte seit &lt;a href=&#34;https://www.sap.com/germany/documents/2025/11/e2c5ec23-2c7f-0010-bca6-c68f7e60039b.html&#34; target=&#34;_blank&#34; &gt;November 2025&lt;/a&gt; zusammen. &lt;a href=&#34;https://www.bleucloud.fr/bleu-delos-cloud-construisent-ensemble-la-resilience-numerique/&#34; title=&#34;Bleu &amp;amp; Delos Cloud construisent ensemble la résilience numérique&#34; target=&#34;_blank&#34; &gt;Gemeinsam gründen&lt;/a&gt; sie ein Cyber Defense Centre.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Die beiden Unternehmen Bleu und Delos arbeiten im Zuge ihrer scheinsouveränen Cloud-Produkte seit <a href="https://www.sap.com/germany/documents/2025/11/e2c5ec23-2c7f-0010-bca6-c68f7e60039b.html" target="_blank" >November 2025</a> zusammen. <a href="https://www.bleucloud.fr/bleu-delos-cloud-construisent-ensemble-la-resilience-numerique/" title="Bleu &amp; Delos Cloud construisent ensemble la résilience numérique" target="_blank" >Gemeinsam gründen</a> sie ein Cyber Defense Centre.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Frankreich und Deutschland zur digitalen Souveränität</title>
+      <link>https://maik.io/notes/2026-06-17-frankreich-und-deutschland-zur-digitalen-souveraenitaet/</link>
+      <pubDate>Wed, 17 Jun 2026 08:24:00 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-06-17-frankreich-und-deutschland-zur-digitalen-souveraenitaet/</guid>
+      <description>&lt;p&gt;Das &lt;a href=&#34;https://www.entreprises.gouv.fr/files/files/presse/2026/20260617-franco-german-joint-paper-digital-on-sovereignty.pdf&#34; target=&#34;_blank&#34; &gt;gemeinsame Papier von Frankreich und Deutschland zur digitalen Souveränität&lt;/a&gt; vom 17. Juni 2026 legt einen politischen Rahmen fest, mit dem Europa seine kritischen Abhängigkeiten von digitalen Technologien, Ressourcen, Produkten und Diensten aus Drittstaaten verringern soll. Diese Abhängigkeiten ziehen sich durch die gesamte technologische Kette, von der IT-Infrastruktur über Software bis hin zu Datenverarbeitung und künstlicher Intelligenz.
+Das Papier bündelt defensive und proaktive Maßnahmen, verbindet Resilienz, Wettbewerbsfähigkeit und technologische Fähigkeiten und definiert digitale Souveränität über sechs Kerndimensionen. Konkrete Schwächen bleiben allerdings sichtbar.
+Das Papier ist rechtlich nicht bindend, klammert Verteidigung und nationale Sicherheit aus, schafft keine Beschaffungsauflagen für Unternehmen und begründet keine Investitions- oder Ausgabenpflichten für Mitgliedstaaten. Es nennt keine Fristen, keine Finanzierung und keine messbaren Ziele und überlässt die praktische Umsetzung späteren EU-Gesetzgebungsverfahren. Zentrale Begriffe wie &amp;ldquo;vertrauenswürdige Partner&amp;rdquo; oder &amp;ldquo;sensibelste Daten&amp;rdquo; bleiben unscharf, und viele Vorgaben stehen unter dem Vorbehalt der Verhältnismäßigkeit und offener Märkte, was den verbindlichen Kern verwässert.
+Es wird daher ein
+Vermutlich ist es nur ein weiteres Paper, das vorerst keine Veränderung bewirkt.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Das <a href="https://www.entreprises.gouv.fr/files/files/presse/2026/20260617-franco-german-joint-paper-digital-on-sovereignty.pdf" target="_blank" >gemeinsame Papier von Frankreich und Deutschland zur digitalen Souveränität</a> vom 17. Juni 2026 legt einen politischen Rahmen fest, mit dem Europa seine kritischen Abhängigkeiten von digitalen Technologien, Ressourcen, Produkten und Diensten aus Drittstaaten verringern soll. Diese Abhängigkeiten ziehen sich durch die gesamte technologische Kette, von der IT-Infrastruktur über Software bis hin zu Datenverarbeitung und künstlicher Intelligenz.
+Das Papier bündelt defensive und proaktive Maßnahmen, verbindet Resilienz, Wettbewerbsfähigkeit und technologische Fähigkeiten und definiert digitale Souveränität über sechs Kerndimensionen. Konkrete Schwächen bleiben allerdings sichtbar.
+Das Papier ist rechtlich nicht bindend, klammert Verteidigung und nationale Sicherheit aus, schafft keine Beschaffungsauflagen für Unternehmen und begründet keine Investitions- oder Ausgabenpflichten für Mitgliedstaaten. Es nennt keine Fristen, keine Finanzierung und keine messbaren Ziele und überlässt die praktische Umsetzung späteren EU-Gesetzgebungsverfahren. Zentrale Begriffe wie &ldquo;vertrauenswürdige Partner&rdquo; oder &ldquo;sensibelste Daten&rdquo; bleiben unscharf, und viele Vorgaben stehen unter dem Vorbehalt der Verhältnismäßigkeit und offener Märkte, was den verbindlichen Kern verwässert.
+Es wird daher ein
+Vermutlich ist es nur ein weiteres Paper, das vorerst keine Veränderung bewirkt.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Langfristig eine Baustelle</title>
+      <link>https://maik.io/notes/2026-05-29-langfristig-eine-baustelle/</link>
+      <pubDate>Fri, 29 May 2026 09:41:06 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-05-29-langfristig-eine-baustelle/</guid>
+      <description>&lt;p&gt;Achim Sawall schreibt in »&lt;a href=&#34;https://www.golem.de/news/cloud-eu-will-us-hyperscaler-bei-sensiblen-daten-ausschliessen-2605-209160.html&#34; title=&#34;EU will US-Hyperscaler bei sensiblen Daten ausschließen - Golem&#34; target=&#34;_blank&#34; &gt;EU will US-Hyperscaler bei sensiblen Daten ausschließen&lt;/a&gt;« für golem.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Bekannt ist, dass alle US-Cloudanbieter nach dem Patriot Act und dem Cloud Act auch im Ausland zur Zusammenarbeit mit der US-Regierung, dem FBI und anderen US-Geheimdiensten verpflichtet sind. Dazu kommt auch bei eigenem Hosting mit US-Cloudsoftware und Tools wie bei der Delos Cloud die Gefahr eines langsamen Abschaltens der Cloudversorgung, indem es auf US-Anordnung keine Updates mehr gibt. Ein deutscher Experte sagte Golem dazu: &amp;ldquo;Das kann man zum Teil managen, aber wenn man dauerhaft keine BMS Updates (Firmware der Server) kriegt, ist das langfristig eine Baustelle.&amp;rdquo;&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Achim Sawall schreibt in »<a href="https://www.golem.de/news/cloud-eu-will-us-hyperscaler-bei-sensiblen-daten-ausschliessen-2605-209160.html" title="EU will US-Hyperscaler bei sensiblen Daten ausschließen - Golem" target="_blank" >EU will US-Hyperscaler bei sensiblen Daten ausschließen</a>« für golem.de:</p>
+<blockquote>
+<p>Bekannt ist, dass alle US-Cloudanbieter nach dem Patriot Act und dem Cloud Act auch im Ausland zur Zusammenarbeit mit der US-Regierung, dem FBI und anderen US-Geheimdiensten verpflichtet sind. Dazu kommt auch bei eigenem Hosting mit US-Cloudsoftware und Tools wie bei der Delos Cloud die Gefahr eines langsamen Abschaltens der Cloudversorgung, indem es auf US-Anordnung keine Updates mehr gibt. Ein deutscher Experte sagte Golem dazu: &ldquo;Das kann man zum Teil managen, aber wenn man dauerhaft keine BMS Updates (Firmware der Server) kriegt, ist das langfristig eine Baustelle.&rdquo;</p>
+</blockquote>
+<p>Das ist nicht neu und wurde hier bereits mehrfach verlinkt. Der Patriot Act und der Cloud Act sind nicht das Ausschlusskriterium. Ausschlaggebend ist das Risiko, das durch ausbleibende Updates entsteht.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Abliteration</title>
+      <link>https://maik.io/notes/2026-05-26-abliteration/</link>
+      <pubDate>Tue, 26 May 2026 21:30:54 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-05-26-abliteration/</guid>
+      <description>&lt;p&gt;Mike Faust schreibt in »&lt;a href=&#34;https://www.golem.de/news/abliteration-entfernung-von-sicherheitsmechanismen-in-ki-modellen-immer-einfacher-2605-209026.html&#34; title=&#34;Abliteration: Entfernung von Sicherheitsmechanismen in KI-Modellen immer einfacher - Golem&#34; target=&#34;_blank&#34; &gt;Abliteration: Entfernung von Sicherheitsmechanismen in KI-Modellen immer einfacher&lt;/a&gt;« für golem.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Mit Software-Tools lassen sich KI-Modelle so modifizieren, dass deren Sicherheitsvorkehrungen keine Anwendung mehr finden (Abliteration). Dadurch lassen sich Informationen über die Ausbreitung von Chlorgas, tödliche Rizin-Dosierungen, Code zum Diebstahl von Kreditkartendaten und Geschichten über Kindesmissbrauch erzeugen.&lt;/p&gt;
+&lt;p&gt;Wie die Financial Times (FT) in Zusammenarbeit mit der Forschungsgruppe Alice herausfand, sind derartige Tools dazu in der Lage, die Sicherheitsvorkehrungen des Open-Source-KI-Modells Llama 3.3 in weniger als 10 Minuten und ohne spezielle Hardware zu entfernen. Das Modell reagierte daraufhin auch auf Eingabeaufforderungen, die das Original verweigert hatte.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Mike Faust schreibt in »<a href="https://www.golem.de/news/abliteration-entfernung-von-sicherheitsmechanismen-in-ki-modellen-immer-einfacher-2605-209026.html" title="Abliteration: Entfernung von Sicherheitsmechanismen in KI-Modellen immer einfacher - Golem" target="_blank" >Abliteration: Entfernung von Sicherheitsmechanismen in KI-Modellen immer einfacher</a>« für golem.de:</p>
+<blockquote>
+<p>Mit Software-Tools lassen sich KI-Modelle so modifizieren, dass deren Sicherheitsvorkehrungen keine Anwendung mehr finden (Abliteration). Dadurch lassen sich Informationen über die Ausbreitung von Chlorgas, tödliche Rizin-Dosierungen, Code zum Diebstahl von Kreditkartendaten und Geschichten über Kindesmissbrauch erzeugen.</p>
+<p>Wie die Financial Times (FT) in Zusammenarbeit mit der Forschungsgruppe Alice herausfand, sind derartige Tools dazu in der Lage, die Sicherheitsvorkehrungen des Open-Source-KI-Modells Llama 3.3 in weniger als 10 Minuten und ohne spezielle Hardware zu entfernen. Das Modell reagierte daraufhin auch auf Eingabeaufforderungen, die das Original verweigert hatte.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Cloud Souveränität</title>
+      <link>https://maik.io/notes/2026-04-27-cloud-souveraenitaet/</link>
+      <pubDate>Mon, 27 Apr 2026 16:18:00 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-04-27-cloud-souveraenitaet/</guid>
+      <description>&lt;p&gt;Benjamin Hilbricht und Oliver Voß schreibt in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/die-bsi-kriterien-fuer-souveraene-clouds&#34; title=&#34;C3A-Katalog: Die BSI-Kriterien für souveräne Clouds - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;C3A-Katalog: Die BSI-Kriterien für souveräne Clouds&lt;/a&gt;« für tagesspiegel.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;ol&gt;
+&lt;li&gt;Strategische Souveränität: Der Cloud-Anbieter muss EU- oder deutschem Recht unterliegen. Deutsche oder EU-Behörden müssen eine effektive Kontrolle vornehmen können. Wenn sich ein amerikanischer, chinesischer oder sonstiger Nicht-EU-Akteur in einen Cloud-Anbieter einkauft oder ihn übernimmt, muss das Unternehmen drei Monate im Voraus seine Kunden davor warnen.&lt;/li&gt;
+&lt;li&gt;Rechtliche Souveränität: Einmal im Jahr muss der Cloud-Anbieter Nicht-EU-Gesetze identifizieren, die sich auf sein Geschäft auswirken, und eine Risikoanalyse vornehmen. Ein Beispiel wäre der US Cloud Act. Außerdem enthält der Abschnitt ein Kriterium für den Verteidigungsfall. Als souverän gelten Cloud-Anbieter, die Wissen, Fähigkeiten und Personal vorhalten, sodass der Staat die Cloud-Services im Verteidigungsfall selbst steuern kann.&lt;/li&gt;
+&lt;li&gt;Datensouveränität: Dieser Punkt ist sehr umfangreich. Hier spezifizieren Kriterien, ob und wie viel Kontrolle die Kunden über die Metadaten und Daten haben und wo diese gespeichert werden. Es wird verlangt, dass der Cloud-Anbieter ein externes Management für kryptografische Schlüssel zulässt. Dadurch würde gewährleistet, dass er Kundendaten nicht selbst entschlüsseln kann. Auch die Möglichkeit, die Nutzeridentitäten außerhalb der Cloud zu managen, gilt als Muss.&lt;/li&gt;
+&lt;li&gt;Betriebssouveränität: Auch dieser Punkt ist sehr umfangreich. Unter anderem finden sich hier die eingangs erwähnten Kriterien, dass die Rechenzentren 90 Tage lang ohne jegliche Verbindung zu Nicht-EU-Staaten laufen können müssen. „Wir müssen die Kabel zu den US-Backbones physisch rausziehen können und trotzdem muss ein Rechenzentrum in Europa betriebsfähig bleiben“, sagt BSI-Vize Caspers.&lt;/li&gt;
+&lt;li&gt;Lieferketten: Hier müssen souveräne Unternehmen ihre Abhängigkeiten in Software, Hardware und Diensten inventarisieren und am besten einen dokumentierten Prozess für den Problemfall vorhalten.&lt;/li&gt;
+&lt;li&gt;Technologische Souveränität: Hier verlangt das Bundesamt, dass es ein Backup des Quellcodes auf einem Speicher in der EU gibt. Der Code darf nicht älter sein als 24 Stunden und muss dokumentiert sein. Cloud-Anbieter, die in Deutschland tätig sein wollen, müssen für den Notfall eine Strategie vorhalten, wie sie ihre Dienste weiter liefern können. Zusätzlich können sie nachweisen, dass sie eigene Leute haben, die die Entwicklung und Wartung der Dienste übernehmen können, falls die Lieferung aus dem EU-Ausland abbricht.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Der Artikel ist auch über das oben genannte Zitat hinaus interessant. Den C3A-Katalog kann man &lt;a href=&#34;https://www.bsi.bund.de/SharedDocs/Downloads/EN/BSI/Publications/CloudComputing/C3A_Cloud_Computing_Autonomy.pdf?__blob=publicationFile&#34; target=&#34;_blank&#34; &gt;hier&lt;/a&gt; einsehen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Benjamin Hilbricht und Oliver Voß schreibt in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/die-bsi-kriterien-fuer-souveraene-clouds" title="C3A-Katalog: Die BSI-Kriterien für souveräne Clouds - Tagesspiegel Background" target="_blank" >C3A-Katalog: Die BSI-Kriterien für souveräne Clouds</a>« für tagesspiegel.de:</p>
+<blockquote>
+<ol>
+<li>Strategische Souveränität: Der Cloud-Anbieter muss EU- oder deutschem Recht unterliegen. Deutsche oder EU-Behörden müssen eine effektive Kontrolle vornehmen können. Wenn sich ein amerikanischer, chinesischer oder sonstiger Nicht-EU-Akteur in einen Cloud-Anbieter einkauft oder ihn übernimmt, muss das Unternehmen drei Monate im Voraus seine Kunden davor warnen.</li>
+<li>Rechtliche Souveränität: Einmal im Jahr muss der Cloud-Anbieter Nicht-EU-Gesetze identifizieren, die sich auf sein Geschäft auswirken, und eine Risikoanalyse vornehmen. Ein Beispiel wäre der US Cloud Act. Außerdem enthält der Abschnitt ein Kriterium für den Verteidigungsfall. Als souverän gelten Cloud-Anbieter, die Wissen, Fähigkeiten und Personal vorhalten, sodass der Staat die Cloud-Services im Verteidigungsfall selbst steuern kann.</li>
+<li>Datensouveränität: Dieser Punkt ist sehr umfangreich. Hier spezifizieren Kriterien, ob und wie viel Kontrolle die Kunden über die Metadaten und Daten haben und wo diese gespeichert werden. Es wird verlangt, dass der Cloud-Anbieter ein externes Management für kryptografische Schlüssel zulässt. Dadurch würde gewährleistet, dass er Kundendaten nicht selbst entschlüsseln kann. Auch die Möglichkeit, die Nutzeridentitäten außerhalb der Cloud zu managen, gilt als Muss.</li>
+<li>Betriebssouveränität: Auch dieser Punkt ist sehr umfangreich. Unter anderem finden sich hier die eingangs erwähnten Kriterien, dass die Rechenzentren 90 Tage lang ohne jegliche Verbindung zu Nicht-EU-Staaten laufen können müssen. „Wir müssen die Kabel zu den US-Backbones physisch rausziehen können und trotzdem muss ein Rechenzentrum in Europa betriebsfähig bleiben“, sagt BSI-Vize Caspers.</li>
+<li>Lieferketten: Hier müssen souveräne Unternehmen ihre Abhängigkeiten in Software, Hardware und Diensten inventarisieren und am besten einen dokumentierten Prozess für den Problemfall vorhalten.</li>
+<li>Technologische Souveränität: Hier verlangt das Bundesamt, dass es ein Backup des Quellcodes auf einem Speicher in der EU gibt. Der Code darf nicht älter sein als 24 Stunden und muss dokumentiert sein. Cloud-Anbieter, die in Deutschland tätig sein wollen, müssen für den Notfall eine Strategie vorhalten, wie sie ihre Dienste weiter liefern können. Zusätzlich können sie nachweisen, dass sie eigene Leute haben, die die Entwicklung und Wartung der Dienste übernehmen können, falls die Lieferung aus dem EU-Ausland abbricht.</li>
+</ol>
+</blockquote>
+<p>Der Artikel ist auch über das oben genannte Zitat hinaus interessant. Den C3A-Katalog kann man <a href="https://www.bsi.bund.de/SharedDocs/Downloads/EN/BSI/Publications/CloudComputing/C3A_Cloud_Computing_Autonomy.pdf?__blob=publicationFile" target="_blank" >hier</a> einsehen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Nicht so sicher</title>
+      <link>https://maik.io/notes/2026-04-22-nicht-so-sicher/</link>
+      <pubDate>Wed, 22 Apr 2026 06:14:37 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-04-22-nicht-so-sicher/</guid>
+      <description>&lt;p&gt;Es stellt sich raus, Signal ist doch gar &lt;a href=&#34;https://www.spiegel.de/politik/deutschland/phishing-alarm-in-berliner-regierungsviertel-julia-kloeckner-opfer-des-signal-hacks-a-7f5fc795-d0c2-4325-b726-4109531270bc&#34; title=&#34;Bundestagspräsidentin Klöckner ist Opfer des Signal-Hacks&#34; target=&#34;_blank&#34; &gt;nicht so sicher&lt;/a&gt;. Zwar ist hier erneut menschliches versagen das einfallstor aber trotzdem bemerkenswert, da der Messenger als sicher behandelt wird. Sicher im Sinne der verschlüsselung vielleicht, aber was genau hat er getan damit man sich nicht als Support ausgeben kann? Was hat er genau getan um seine User zu informieren?&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Es stellt sich raus, Signal ist doch gar <a href="https://www.spiegel.de/politik/deutschland/phishing-alarm-in-berliner-regierungsviertel-julia-kloeckner-opfer-des-signal-hacks-a-7f5fc795-d0c2-4325-b726-4109531270bc" title="Bundestagspräsidentin Klöckner ist Opfer des Signal-Hacks" target="_blank" >nicht so sicher</a>. Zwar ist hier erneut menschliches versagen das einfallstor aber trotzdem bemerkenswert, da der Messenger als sicher behandelt wird. Sicher im Sinne der verschlüsselung vielleicht, aber was genau hat er getan damit man sich nicht als Support ausgeben kann? Was hat er genau getan um seine User zu informieren?</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>3-S-Strategie</title>
+      <link>https://maik.io/notes/2026-03-28-3-s-strategie/</link>
+      <pubDate>Sat, 28 Mar 2026 18:12:12 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-03-28-3-s-strategie/</guid>
+      <description>&lt;p&gt;Die dts Nachrichtenagentur schreibt in »&lt;a href=&#34;https://regionalheute.de/kloeckner-kuendigt-umfangreiche-bundestagsumbauten-fuer-cyberschutz-an-1774688341/&#34; title=&#34;Klöckner kündigt umfangreiche Bundestagsumbauten für Cyberschutz an | regionalHeute.de&#34; target=&#34;_blank&#34; &gt;Klöckner kündigt umfangreiche Bundestagsumbauten für Cyberschutz an&lt;/a&gt;« für regionalheute.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Klöckner nannte es eine &amp;ldquo;3-S-Strategie&amp;rdquo;: &amp;ldquo;Sicherheit, Souveränität und Serviceorientierung sind die Leitmotive.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Die dts Nachrichtenagentur schreibt in »<a href="https://regionalheute.de/kloeckner-kuendigt-umfangreiche-bundestagsumbauten-fuer-cyberschutz-an-1774688341/" title="Klöckner kündigt umfangreiche Bundestagsumbauten für Cyberschutz an | regionalHeute.de" target="_blank" >Klöckner kündigt umfangreiche Bundestagsumbauten für Cyberschutz an</a>« für regionalheute.de:</p>
+<blockquote>
+<p>Klöckner nannte es eine &ldquo;3-S-Strategie&rdquo;: &ldquo;Sicherheit, Souveränität und Serviceorientierung sind die Leitmotive.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Keine vollwertige Alternative</title>
+      <link>https://maik.io/notes/2026-03-20-keine-vollwertige-alternative/</link>
+      <pubDate>Fri, 20 Mar 2026 07:14:46 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-03-20-keine-vollwertige-alternative/</guid>
+      <description>&lt;p&gt;Der folgende Absatz zu Delos und openDesk ist bemerkenswert.&lt;/p&gt;
+&lt;p&gt;Viola Heeger schreibt in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/so-sieht-der-erste-entwurf-der-digitalstrategie-aus&#34; title=&#34;Bundestag: So sieht der erste Entwurf der Digitalstrategie aus - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;Bundestag: So sieht der erste Entwurf der Digitalstrategie aus&lt;/a&gt;« für tagesspiegel.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Als Open-Source-Alternative setzt der Bundestag auf Open Desk, eine modulare Arbeitsumgebung des Zentrums für Digitale Souveränität (Zendis), die Anwendungen wie Textverarbeitung, E-Mail und Videokonferenz bündelt. Im Entwurf wird Open Desk als „kurzfristig aktivierbare Fallback-Option“ beschrieben. Also ein Notfallsystem, das im Krisenfall einspringen kann, aber noch keine vollwertige Alternative zur Microsoft-Umgebung darstellt. Im Dokument heißt es, dass Verträge bevorzugt werden, die „auch kurzfristig einen Anbieterwechsel ermöglichen“. Die Abhängigkeit von Microsoft soll beherrschbar bleiben, auch wenn sie vorerst fortbesteht.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Der folgende Absatz zu Delos und openDesk ist bemerkenswert.</p>
+<p>Viola Heeger schreibt in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/so-sieht-der-erste-entwurf-der-digitalstrategie-aus" title="Bundestag: So sieht der erste Entwurf der Digitalstrategie aus - Tagesspiegel Background" target="_blank" >Bundestag: So sieht der erste Entwurf der Digitalstrategie aus</a>« für tagesspiegel.de:</p>
+<blockquote>
+<p>Als Open-Source-Alternative setzt der Bundestag auf Open Desk, eine modulare Arbeitsumgebung des Zentrums für Digitale Souveränität (Zendis), die Anwendungen wie Textverarbeitung, E-Mail und Videokonferenz bündelt. Im Entwurf wird Open Desk als „kurzfristig aktivierbare Fallback-Option“ beschrieben. Also ein Notfallsystem, das im Krisenfall einspringen kann, aber noch keine vollwertige Alternative zur Microsoft-Umgebung darstellt. Im Dokument heißt es, dass Verträge bevorzugt werden, die „auch kurzfristig einen Anbieterwechsel ermöglichen“. Die Abhängigkeit von Microsoft soll beherrschbar bleiben, auch wenn sie vorerst fortbesteht.</p>
+</blockquote>
+<p>Sollten diese Aussagen vom Entwurf in die endgültige Fassung übernommen werden, dürfte das das offizielle Ende von openDesk bedeuten. Die Entwicklung war zuletzt ohnehin nahezu zum Stillstand gekommen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Außergewöhnliche Gelegenheit</title>
+      <link>https://maik.io/notes/2026-03-18-au%C3%9Fergewoehnliche-gelegenheit/</link>
+      <pubDate>Wed, 18 Mar 2026 16:58:24 +0100</pubDate>
+      <guid>https://maik.io/notes/2026-03-18-au%C3%9Fergewoehnliche-gelegenheit/</guid>
+      <description>&lt;p&gt;Martin Holland schreibt in »&lt;a href=&#34;https://www.heise.de/news/KI-Slop-vs-Open-Source-KI-Branche-will-mit-12-5-Millionen-US-Dollar-helfen-11214917.html?seite=all&#34; title=&#34;KI-Slop vs. Open Source: KI-Branche will mit 12,5 Millionen US-Dollar helfen&#34; target=&#34;_blank&#34; &gt;KI-Slop vs. Open Source: KI-Branche will mit 12,5 Millionen US-Dollar helfen&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Die Linux Foundation hat 12,5 Millionen US-Dollar eingesammelt, mit denen Open-Source-Projekte bei der Bewältigung der rasch wachsenden Zahl von KI-generierten Änderungswünschen geholfen werden sollen. Das hat das gemeinnützige Konsortium jetzt mitgeteilt und erklärt, dass das Geld von Anthropic, AWS, GitHub, Google, Google DeepMind, Microsoft und OpenAI stammt. Damit sollen „langfristige, nachhaltige Sicherheitslösungen“ für die weltweite Open-Source-Gemeinschaft entwickelt werden. Mit dem Geld soll den Verantwortlichen für die Projekte direkt geholfen werden, man habe damit die „außergewöhnliche Gelegenheit“, sicherzustellen, dass jene an der Front die Werkzeuge und Standards hätten, um der Entwicklung voraus zu sein.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Martin Holland schreibt in »<a href="https://www.heise.de/news/KI-Slop-vs-Open-Source-KI-Branche-will-mit-12-5-Millionen-US-Dollar-helfen-11214917.html?seite=all" title="KI-Slop vs. Open Source: KI-Branche will mit 12,5 Millionen US-Dollar helfen" target="_blank" >KI-Slop vs. Open Source: KI-Branche will mit 12,5 Millionen US-Dollar helfen</a>« für heise.de:</p>
+<blockquote>
+<p>Die Linux Foundation hat 12,5 Millionen US-Dollar eingesammelt, mit denen Open-Source-Projekte bei der Bewältigung der rasch wachsenden Zahl von KI-generierten Änderungswünschen geholfen werden sollen. Das hat das gemeinnützige Konsortium jetzt mitgeteilt und erklärt, dass das Geld von Anthropic, AWS, GitHub, Google, Google DeepMind, Microsoft und OpenAI stammt. Damit sollen „langfristige, nachhaltige Sicherheitslösungen“ für die weltweite Open-Source-Gemeinschaft entwickelt werden. Mit dem Geld soll den Verantwortlichen für die Projekte direkt geholfen werden, man habe damit die „außergewöhnliche Gelegenheit“, sicherzustellen, dass jene an der Front die Werkzeuge und Standards hätten, um der Entwicklung voraus zu sein.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Regulierungspflichtig sind</title>
+      <link>https://maik.io/notes/2026-03-05-regulierungspflichtig-sind/</link>
+      <pubDate>Thu, 05 Mar 2026 19:43:52 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-03-05-regulierungspflichtig-sind/</guid>
+      <description>&lt;p&gt;Moritz Förster schreibt in »&lt;a href=&#34;https://www.heise.de/news/Deutsche-Unternehmen-ignorieren-NIS2-Pflichten-massiv-11200728.html?seite=all&#34; title=&#34;Deutsche Unternehmen ignorieren NIS2-Pflichten massiv | heise online&#34; target=&#34;_blank&#34; &gt;Deutsche Unternehmen ignorieren NIS2-Pflichten massiv&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Laut dem Cyber Security Report 2026 von Schwarz Digits unterschätzen 48 Prozent der befragten Firmen ihre Verpflichtungen unter der NIS2-Richtlinie massiv. Bei umsatzstarken Kleinunternehmen mit 10 bis 49 Mitarbeitern und mehr als 10 Millionen Euro Jahresumsatz schließen sogar 92 Prozent eine Betroffenheit fälschlicherweise aus – obwohl sie regulierungspflichtig sind.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Moritz Förster schreibt in »<a href="https://www.heise.de/news/Deutsche-Unternehmen-ignorieren-NIS2-Pflichten-massiv-11200728.html?seite=all" title="Deutsche Unternehmen ignorieren NIS2-Pflichten massiv | heise online" target="_blank" >Deutsche Unternehmen ignorieren NIS2-Pflichten massiv</a>« für heise.de:</p>
+<blockquote>
+<p>Laut dem Cyber Security Report 2026 von Schwarz Digits unterschätzen 48 Prozent der befragten Firmen ihre Verpflichtungen unter der NIS2-Richtlinie massiv. Bei umsatzstarken Kleinunternehmen mit 10 bis 49 Mitarbeitern und mehr als 10 Millionen Euro Jahresumsatz schließen sogar 92 Prozent eine Betroffenheit fälschlicherweise aus – obwohl sie regulierungspflichtig sind.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Wir pilotieren gerade</title>
+      <link>https://maik.io/notes/2026-03-05-wir-pilotieren-gerade/</link>
+      <pubDate>Thu, 05 Mar 2026 07:01:19 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-03-05-wir-pilotieren-gerade/</guid>
+      <description>&lt;p&gt;Elena Metz schreibt in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/das-a-und-o-ist-die-mitnahme-der-kommunen&#34; title=&#34;Thüringens CIO Milen Starke: „Das A und O ist die Mitnahme der Kommunen“ - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;Thüringens CIO Milen Starke: „Das A und O ist die Mitnahme der Kommunen“&lt;/a&gt;« für tagesspiegel.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;Nutzen sie Open Desk des Zendis?&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Wir pilotieren gerade Open Desk in der Justizverwaltung mit ungefähr 900 Mitarbeitenden. Wir hoffen, dass wir dann innerhalb der nächsten Monate eine Entscheidung treffen können, ob Open Desk für uns tatsächlich das ist, was wir in der Landesverwaltung nutzen wollen.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Elena Metz schreibt in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/das-a-und-o-ist-die-mitnahme-der-kommunen" title="Thüringens CIO Milen Starke: „Das A und O ist die Mitnahme der Kommunen“ - Tagesspiegel Background" target="_blank" >Thüringens CIO Milen Starke: „Das A und O ist die Mitnahme der Kommunen“</a>« für tagesspiegel.de:</p>
+<blockquote>
+<p><strong>Nutzen sie Open Desk des Zendis?</strong></p>
+<p>Wir pilotieren gerade Open Desk in der Justizverwaltung mit ungefähr 900 Mitarbeitenden. Wir hoffen, dass wir dann innerhalb der nächsten Monate eine Entscheidung treffen können, ob Open Desk für uns tatsächlich das ist, was wir in der Landesverwaltung nutzen wollen.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Sicherheitsvorfall in XZ-Utils</title>
+      <link>https://maik.io/notes/2026-02-26-sicherheitsvorfall-in-xz-utils/</link>
+      <pubDate>Thu, 26 Feb 2026 19:09:18 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-02-26-sicherheitsvorfall-in-xz-utils/</guid>
+      <description>&lt;p&gt;Das Video »&lt;a href=&#34;https://www.youtube.com/watch?v=aoag03mSuXQ&#34; title=&#34;Das Internet stand nur Wochen vor einer Katastrophe und niemand wusste davon - YouTube&#34; target=&#34;_blank&#34; &gt;Das Internet stand nur Wochen vor einer Katastrophe und niemand wusste davon&lt;/a&gt;« von &lt;a href=&#34;https://www.youtube.com/@veritasium&#34; target=&#34;_blank&#34; &gt;Veritasium&lt;/a&gt; auf YouTube liefert eine fundierte und zugleich verständliche Einordnung des &lt;a href=&#34;https://de.wikipedia.org/wiki/XZ_Utils_Backdoor&#34; target=&#34;_blank&#34; &gt;Sicherheitsvorfalls rund um XZ-Utils&lt;/a&gt;. Es zeigt, wie komplex der Angriff aufgebaut war, und erklärt zugleich die Grundlagen von Verschlüsselung und Datenkomprimierung. Die Inhalte werden klar und niedrigschwellig vermittelt.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Das Video »<a href="https://www.youtube.com/watch?v=aoag03mSuXQ" title="Das Internet stand nur Wochen vor einer Katastrophe und niemand wusste davon - YouTube" target="_blank" >Das Internet stand nur Wochen vor einer Katastrophe und niemand wusste davon</a>« von <a href="https://www.youtube.com/@veritasium" target="_blank" >Veritasium</a> auf YouTube liefert eine fundierte und zugleich verständliche Einordnung des <a href="https://de.wikipedia.org/wiki/XZ_Utils_Backdoor" target="_blank" >Sicherheitsvorfalls rund um XZ-Utils</a>. Es zeigt, wie komplex der Angriff aufgebaut war, und erklärt zugleich die Grundlagen von Verschlüsselung und Datenkomprimierung. Die Inhalte werden klar und niedrigschwellig vermittelt.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Aktuell testen wir</title>
+      <link>https://maik.io/notes/2026-02-06-aktuell-testen-wir/</link>
+      <pubDate>Fri, 06 Feb 2026 18:24:33 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-02-06-aktuell-testen-wir/</guid>
+      <description>&lt;p&gt;Elena Metz schreibt in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/wir-tun-gut-daran-alternative-loesungen-zu-testen-und-einzusetzen&#34; title=&#34;Staatssekretärin Daniela Dylakiewicz: „Wir tun gut daran, alternative Lösungen zu testen und einzusetzen“ - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;Staatssekretärin Daniela Dylakiewicz: „Wir tun gut daran, alternative Lösungen zu testen und einzusetzen“&lt;/a&gt;« für tagesspiegel.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;Um Sicherheit im weiteren Sinne geht es auch, wenn man sich die Abhängigkeiten von bestimmter Software aus dem Ausland anschaut. Spätestens seit dem Europäischen Gipfel im November ist digitale Souveränität ein zentrales Thema. Als wichtiger Baustein wird hier immer wieder Open-Source-Software genannt. Welche Rolle spielt das in Sachsen?&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Sachsen hat seit 2023 eine Open-Source-Strategie. Wir setzen Schritt für Schritt auf Open Source. Aktuell testen wir den Einsatz der Open-Source-Lösungen Open Desk des Zendis und Libre Office. Damit könnte zukünftig Microsoft Office an unseren Verwaltungsarbeitsplätzen ersetzt werden. Sachsen hat als Vorsitzland der Ministerpräsidentenkonferenz im vergangenen Jahr für das bundesweite Arbeiten Open Desk eingeführt. Rheinland-Pfalz hat diese Lösung als aktuelles Vorsitzland der MPK übernommen. Wir tun gut daran, alternative Lösungen zu testen und einzusetzen und damit unabhängiger zu werden.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Elena Metz schreibt in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/wir-tun-gut-daran-alternative-loesungen-zu-testen-und-einzusetzen" title="Staatssekretärin Daniela Dylakiewicz: „Wir tun gut daran, alternative Lösungen zu testen und einzusetzen“ - Tagesspiegel Background" target="_blank" >Staatssekretärin Daniela Dylakiewicz: „Wir tun gut daran, alternative Lösungen zu testen und einzusetzen“</a>« für tagesspiegel.de:</p>
+<blockquote>
+<p><strong>Um Sicherheit im weiteren Sinne geht es auch, wenn man sich die Abhängigkeiten von bestimmter Software aus dem Ausland anschaut. Spätestens seit dem Europäischen Gipfel im November ist digitale Souveränität ein zentrales Thema. Als wichtiger Baustein wird hier immer wieder Open-Source-Software genannt. Welche Rolle spielt das in Sachsen?</strong></p>
+<p>Sachsen hat seit 2023 eine Open-Source-Strategie. Wir setzen Schritt für Schritt auf Open Source. Aktuell testen wir den Einsatz der Open-Source-Lösungen Open Desk des Zendis und Libre Office. Damit könnte zukünftig Microsoft Office an unseren Verwaltungsarbeitsplätzen ersetzt werden. Sachsen hat als Vorsitzland der Ministerpräsidentenkonferenz im vergangenen Jahr für das bundesweite Arbeiten Open Desk eingeführt. Rheinland-Pfalz hat diese Lösung als aktuelles Vorsitzland der MPK übernommen. Wir tun gut daran, alternative Lösungen zu testen und einzusetzen und damit unabhängiger zu werden.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Zwei Anwendungen</title>
+      <link>https://maik.io/notes/2026-01-27-zwei-anwendungen/</link>
+      <pubDate>Tue, 27 Jan 2026 06:38:24 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-01-27-zwei-anwendungen/</guid>
+      <description>&lt;p&gt;Viola Heeger schreibt in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/wie-digital-souveraen-ist-der-bundestag&#34; title=&#34;Digitale Verwaltung: Wie digital souverän ist der Bundestag? - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;Digitale Verwaltung: Wie digital souverän ist der Bundestag?&lt;/a&gt;« hinter einer Paywall von tagesspiegel.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Als Alternative zu Microsoft Office bietet die Bundestagsverwaltung den Büros die Open Desk Suite des Zentrums für Digitale Souveränität (Zendis) an. Die Suite bündelt verschiedene Open-Source-Anwendungen für Textverarbeitung, Zusammenarbeit und Dateiverwaltung. Im Sommer 2025 löste die Suite die Phoenix Suite als Open Source Angebot im Bundestag ab.&lt;/p&gt;
+&lt;p&gt;Bislang sind allerdings nur zwei Anwendungen der Open Desk Suite verfügbar: die Dokumentenbearbeitung Collabora und eine Dateiablagelösung. Wie die Bundestagsverwaltung auf Anfrage mitteilt, werden aktuell das Projektmanagementtool Open Project und die Aufgabenverwaltung getestet und sollen in Kürze „allen Interessierten zur Verwendung freigegeben“ werden. Die Tests von weiteren Anwendungen seien geplant. Konkrete Daten nannte die Verwaltung nicht.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Viola Heeger schreibt in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/wie-digital-souveraen-ist-der-bundestag" title="Digitale Verwaltung: Wie digital souverän ist der Bundestag? - Tagesspiegel Background" target="_blank" >Digitale Verwaltung: Wie digital souverän ist der Bundestag?</a>« hinter einer Paywall von tagesspiegel.de:</p>
+<blockquote>
+<p>Als Alternative zu Microsoft Office bietet die Bundestagsverwaltung den Büros die Open Desk Suite des Zentrums für Digitale Souveränität (Zendis) an. Die Suite bündelt verschiedene Open-Source-Anwendungen für Textverarbeitung, Zusammenarbeit und Dateiverwaltung. Im Sommer 2025 löste die Suite die Phoenix Suite als Open Source Angebot im Bundestag ab.</p>
+<p>Bislang sind allerdings nur zwei Anwendungen der Open Desk Suite verfügbar: die Dokumentenbearbeitung Collabora und eine Dateiablagelösung. Wie die Bundestagsverwaltung auf Anfrage mitteilt, werden aktuell das Projektmanagementtool Open Project und die Aufgabenverwaltung getestet und sollen in Kürze „allen Interessierten zur Verwendung freigegeben“ werden. Die Tests von weiteren Anwendungen seien geplant. Konkrete Daten nannte die Verwaltung nicht.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Missachtung der staatlichen Schutzpflicht</title>
+      <link>https://maik.io/notes/2026-01-21-missachtung-der-staatlichen-schutzpflicht/</link>
+      <pubDate>Wed, 21 Jan 2026 20:28:37 +0100</pubDate>
+      <guid>https://maik.io/notes/2026-01-21-missachtung-der-staatlichen-schutzpflicht/</guid>
+      <description>&lt;p&gt;Stefan Krempl schreibt in »&lt;a href=&#34;https://www.heise.de/news/Staatstrojaner-Buergerrechtler-rufen-den-Menschenrechtsgerichtshof-an-11147999.html?seite=all&#34; title=&#34;Staatstrojaner: Bürgerrechtler rufen den Menschenrechtsgerichtshof an&#34; target=&#34;_blank&#34; &gt;Staatstrojaner: Bürgerrechtler rufen den Menschenrechtsgerichtshof an&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Ein zentrales Argument betrifft die allgemeine IT-Sicherheit. Staatstrojaner funktionieren meist durch das Ausnutzen von Sicherheitslücken. Dies schafft für den Staat einen problematischen Anreiz: Anstatt solche Hintertüren den Herstellern zu melden, damit sie zum Schutz aller Nutzer geschlossen werden, halten die Dienste sie geheim. Die GFF sieht darin eine Missachtung der staatlichen Schutzpflicht. Mit ihrer Initiative SpywareShield fordert die Organisation auch ein verbindliches Schwachstellenmanagement durch den Staat.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Stefan Krempl schreibt in »<a href="https://www.heise.de/news/Staatstrojaner-Buergerrechtler-rufen-den-Menschenrechtsgerichtshof-an-11147999.html?seite=all" title="Staatstrojaner: Bürgerrechtler rufen den Menschenrechtsgerichtshof an" target="_blank" >Staatstrojaner: Bürgerrechtler rufen den Menschenrechtsgerichtshof an</a>« für heise.de:</p>
+<blockquote>
+<p>Ein zentrales Argument betrifft die allgemeine IT-Sicherheit. Staatstrojaner funktionieren meist durch das Ausnutzen von Sicherheitslücken. Dies schafft für den Staat einen problematischen Anreiz: Anstatt solche Hintertüren den Herstellern zu melden, damit sie zum Schutz aller Nutzer geschlossen werden, halten die Dienste sie geheim. Die GFF sieht darin eine Missachtung der staatlichen Schutzpflicht. Mit ihrer Initiative SpywareShield fordert die Organisation auch ein verbindliches Schwachstellenmanagement durch den Staat.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Aus der Distanz</title>
+      <link>https://maik.io/notes/2025-12-20-aus-der-distanz/</link>
+      <pubDate>Sat, 20 Dec 2025 07:58:35 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-12-20-aus-der-distanz/</guid>
+      <description>&lt;p&gt;Bei den Anschlägen vom 11. September brauchte es noch einige Extremisten, die ein Verkehrsmittel kaperten. Heute kann &lt;a href=&#34;https://www.golem.de/news/frankreich-ermittelt-hacking-versuch-auf-2-000-personen-faehre-2512-203434.html&#34; title=&#34;Frankreich ermittelt: Verdächtige auf 2.000-Personen-Fähre mit Malware erwischt - Golem.de&#34; target=&#34;_blank&#34; &gt;Vergleichbares&lt;/a&gt; aus der Distanz geschehen, gesteuert vom Homeoffice aus.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Bei den Anschlägen vom 11. September brauchte es noch einige Extremisten, die ein Verkehrsmittel kaperten. Heute kann <a href="https://www.golem.de/news/frankreich-ermittelt-hacking-versuch-auf-2-000-personen-faehre-2512-203434.html" title="Frankreich ermittelt: Verdächtige auf 2.000-Personen-Fähre mit Malware erwischt - Golem.de" target="_blank" >Vergleichbares</a> aus der Distanz geschehen, gesteuert vom Homeoffice aus.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

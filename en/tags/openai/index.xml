@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>openai on maik.io</title>
+    <link>https://maik.io/en/tags/openai/</link>
+    <description>Recent content in openai on maik.io</description>
+    <generator>maik.io</generator>
+    <language>en</language>
+    <lastBuildDate>Mon, 13 Oct 2025 18:23:59 +0000</lastBuildDate>
+    <atom:link href="https://maik.io/en/tags/openai/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Only about five percent</title>
+      <link>https://maik.io/en/notes/2025-10-13-nur-rund-fuenf-prozent/</link>
+      <pubDate>Mon, 13 Oct 2025 18:23:59 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2025-10-13-nur-rund-fuenf-prozent/</guid>
+      <description>&lt;p&gt;The study &amp;ldquo;&lt;a href=&#34;https://www.artificialintelligence-news.com/wp-content/uploads/2025/08/ai_report_2025.pdf&#34; target=&#34;_blank&#34; &gt;The GenAI Divide: STATE OF AI IN BUSINESS 2025&lt;/a&gt;&amp;rdquo; shows that most companies derive little benefit from their AI initiatives. Despite billions in investment, only about five percent manage to extract real economic value from generative AI.&lt;/p&gt;
+&lt;p&gt;The main problem isn&amp;rsquo;t the technology. It&amp;rsquo;s that most systems don&amp;rsquo;t learn, don&amp;rsquo;t retain context, and don&amp;rsquo;t integrate into everyday work. ChatGPT and similar tools are widespread, but usually only help with isolated tasks. Real transformation only occurs when AI is embedded in processes and improves over time.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>The study &ldquo;<a href="https://www.artificialintelligence-news.com/wp-content/uploads/2025/08/ai_report_2025.pdf" target="_blank" >The GenAI Divide: STATE OF AI IN BUSINESS 2025</a>&rdquo; shows that most companies derive little benefit from their AI initiatives. Despite billions in investment, only about five percent manage to extract real economic value from generative AI.</p>
+<p>The main problem isn&rsquo;t the technology. It&rsquo;s that most systems don&rsquo;t learn, don&rsquo;t retain context, and don&rsquo;t integrate into everyday work. ChatGPT and similar tools are widespread, but usually only help with isolated tasks. Real transformation only occurs when AI is embedded in processes and improves over time.</p>
+<p>In-house developments fail twice as often as collaborations with specialized vendors. Moreover, companies get the biggest gains not in marketing but in everyday, often overlooked areas like support, procurement, or administration.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>More data to train</title>
+      <link>https://maik.io/en/notes/2024-05-12-more-data-to-train/</link>
+      <pubDate>Sun, 12 May 2024 18:32:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2024-05-12-more-data-to-train/</guid>
+      <description>&lt;p&gt;Interesting fact: OpenAI&amp;rsquo;s Whisper was developed only because the company had already copied, analyzed, and used every usable text on the internet to train its LLM. With Whisper they were able to transcribe the audio tracks of YouTube videos and use those for training as well.&lt;/p&gt;
+&lt;p&gt;indiatimes.com writes in &amp;ldquo;&lt;a href=&#34;https://economictimes.indiatimes.com/tech/technology/how-tech-giants-cut-corners-to-harvest-data-for-ai/articleshow/109093168.cms&#34; title=&#34;How tech giants cut corners to harvest data for AI&#34; target=&#34;_blank&#34; &gt;How tech giants cut corners to harvest data for AI&lt;/a&gt;&amp;rdquo;:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;The artificial intelligence lab had exhausted every reservoir of reputable English-language text on the internet as it developed its latest AI system. It needed more data to train the next version of its technology &amp;ndash; lots more.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Interesting fact: OpenAI&rsquo;s Whisper was developed only because the company had already copied, analyzed, and used every usable text on the internet to train its LLM. With Whisper they were able to transcribe the audio tracks of YouTube videos and use those for training as well.</p>
+<p>indiatimes.com writes in &ldquo;<a href="https://economictimes.indiatimes.com/tech/technology/how-tech-giants-cut-corners-to-harvest-data-for-ai/articleshow/109093168.cms" title="How tech giants cut corners to harvest data for AI" target="_blank" >How tech giants cut corners to harvest data for AI</a>&rdquo;:</p>
+<blockquote>
+<p>The artificial intelligence lab had exhausted every reservoir of reputable English-language text on the internet as it developed its latest AI system. It needed more data to train the next version of its technology &ndash; lots more.</p>
+</blockquote>
+<p>I predict: podcasts have probably already been analyzed too. Chats and data from assistants like Alexa or Siri could be next.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Keine KI</title>
+      <link>https://maik.io/en/notes/2023-12-10-keine-ki/</link>
+      <pubDate>Sun, 10 Dec 2023 15:52:50 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2023-12-10-keine-ki/</guid>
+      <description>&lt;p&gt;Robbie Antenesse explains very well in his article &amp;ldquo;&lt;a href=&#34;https://robbie.antenesse.net/2023/12/09/what-chatgpt-is-and-why-it-cant-replace-you.html&#34; title=&#34;How ChatGPT Works (In Simple Terms) and Why You Still Matter&#34; target=&#34;_blank&#34; &gt;How ChatGPT Works (In Simple Terms) and Why You Still Matter&lt;/a&gt;&amp;rdquo; what Large Language Models (LLMs) and Generative Pretrained Transformers (GPTs) are and why they are not artificial intelligence (AI).&lt;/p&gt;
+&lt;p&gt;The text was automatically translated from German into English. The German quotations were also translated in sense.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Robbie Antenesse explains very well in his article &ldquo;<a href="https://robbie.antenesse.net/2023/12/09/what-chatgpt-is-and-why-it-cant-replace-you.html" title="How ChatGPT Works (In Simple Terms) and Why You Still Matter" target="_blank" >How ChatGPT Works (In Simple Terms) and Why You Still Matter</a>&rdquo; what Large Language Models (LLMs) and Generative Pretrained Transformers (GPTs) are and why they are not artificial intelligence (AI).</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Who would pay</title>
+      <link>https://maik.io/en/notes/2023-05-08-who-would-pay/</link>
+      <pubDate>Mon, 08 May 2023 20:56:51 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2023-05-08-who-would-pay/</guid>
+      <description>&lt;p&gt;Dylan Patel writes for &lt;a href=&#34;https://www.semianalysis.com/p/google-we-have-no-moat-and-neither&#34; target=&#34;_blank&#34; &gt;Google &amp;ldquo;We Have No Moat, And Neither Does OpenAI&amp;rdquo;&lt;/a&gt;&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;This recent progress has direct, immediate implications for our business strategy. Who would pay for a Google product with usage restrictions if there is a free, high-quality alternative without them?&lt;/p&gt;
+&lt;p&gt;And we should not expect to be able to catch up. The modern internet runs on open source for a reason. Open source has some significant advantages that we cannot replicate.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Dylan Patel writes for <a href="https://www.semianalysis.com/p/google-we-have-no-moat-and-neither" target="_blank" >Google &ldquo;We Have No Moat, And Neither Does OpenAI&rdquo;</a></p>
+<blockquote>
+<p>This recent progress has direct, immediate implications for our business strategy. Who would pay for a Google product with usage restrictions if there is a free, high-quality alternative without them?</p>
+<p>And we should not expect to be able to catch up. The modern internet runs on open source for a reason. Open source has some significant advantages that we cannot replicate.</p>
+</blockquote>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

@@ -1,0 +1,518 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>web publishing on maik.io</title>
+    <link>https://maik.io/tags/web-publishing/</link>
+    <description>Recent content in web publishing on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Sat, 09 Nov 2024 11:26:09 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/web-publishing/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>ifconfig.me</title>
+      <link>https://maik.io/notes/2024-11-09-ifconfig-me/</link>
+      <pubDate>Sat, 09 Nov 2024 11:26:09 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-11-09-ifconfig-me/</guid>
+      <description>&lt;p&gt;Wenn man häufig auf der Kommandozeile arbeitet, kann es nützlich sein, die aktuelle externe IP-Adresse seines Rechners zu kennen. Eine unkomplizierte und zuverlässige Lösung hierfür bietet der Webdienst »&lt;a href=&#34;http://ifconfig.me/&#34; title=&#34;What Is My IP Address? - ifconfig.me&#34; target=&#34;_blank&#34; &gt;ifconfig.me&lt;/a&gt;«. Mit dem einfachen Befehl &lt;code&gt;curl&lt;/code&gt; kann man schnell seine IP-Adresse ermitteln:&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;curl ifconfig.me
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Dieser Dienst erinnert ein wenig an &lt;a href=&#34;https://github.com/chubin/wttr.in&#34; target=&#34;_blank&#34; &gt;wttr.in&lt;/a&gt;, einen bekannten Dienst zur Wetterabfrage direkt auf der Kommandozeile. Auf der Website von ifconfig.me findet man zwar weitere Befehle, die ich persönlich jedoch als nebensächlich empfinde.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Wenn man häufig auf der Kommandozeile arbeitet, kann es nützlich sein, die aktuelle externe IP-Adresse seines Rechners zu kennen. Eine unkomplizierte und zuverlässige Lösung hierfür bietet der Webdienst »<a href="http://ifconfig.me/" title="What Is My IP Address? - ifconfig.me" target="_blank" >ifconfig.me</a>«. Mit dem einfachen Befehl <code>curl</code> kann man schnell seine IP-Adresse ermitteln:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">curl ifconfig.me
+</span></span></code></pre></div><p>Dieser Dienst erinnert ein wenig an <a href="https://github.com/chubin/wttr.in" target="_blank" >wttr.in</a>, einen bekannten Dienst zur Wetterabfrage direkt auf der Kommandozeile. Auf der Website von ifconfig.me findet man zwar weitere Befehle, die ich persönlich jedoch als nebensächlich empfinde.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>inlovewithpda.com</title>
+      <link>https://maik.io/notes/2024-10-17-inlovewithpda-com/</link>
+      <pubDate>Thu, 17 Oct 2024 17:20:00 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-10-17-inlovewithpda-com/</guid>
+      <description>&lt;p&gt;Heute habe ich meine RSS-Feeds durchgesehen und dabei einige Blogs entdeckt, die seit längerem keine neuen Beiträge veröffentlicht haben. Dabei ist mir aufgefallen, dass &lt;a href=&#34;https://nasendackel.de&#34; target=&#34;_blank&#34; &gt;nasendackel.de&lt;/a&gt; inzwischen offline ist. Besonders geschätzt habe ich an Christophs Blog seine kreativen Beiträge und das innovative Design. Christoph konzentriert seine Energie nun auf &lt;a href=&#34;https://inlovewithpda.com&#34; target=&#34;_blank&#34; &gt;inlovewithpda.com&lt;/a&gt;, ein weiteres wunderschön gestaltetes Blog.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Heute habe ich meine RSS-Feeds durchgesehen und dabei einige Blogs entdeckt, die seit längerem keine neuen Beiträge veröffentlicht haben. Dabei ist mir aufgefallen, dass <a href="https://nasendackel.de" target="_blank" >nasendackel.de</a> inzwischen offline ist. Besonders geschätzt habe ich an Christophs Blog seine kreativen Beiträge und das innovative Design. Christoph konzentriert seine Energie nun auf <a href="https://inlovewithpda.com" target="_blank" >inlovewithpda.com</a>, ein weiteres wunderschön gestaltetes Blog.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>404 Designs</title>
+      <link>https://maik.io/notes/2024-05-22-404-designs/</link>
+      <pubDate>Wed, 22 May 2024 11:48:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-05-22-404-designs/</guid>
+      <description>&lt;p&gt;Dorothee Wiegand &lt;a href=&#34;https://www.heise.de/news/Web-Tipps-Fehler-bewundern-9717417.html?seite=all&#34; title=&#34;Web-Tipps: Galerie der Fehlermeldungen&#34; target=&#34;_blank&#34; &gt;empfiehlt&lt;/a&gt; heute auf heise.de die Webseite &lt;a href=&#34;https://404s.design&#34; target=&#34;_blank&#34; &gt;404s.design&lt;/a&gt;. Ergänzend dazu möchte ich noch &lt;a href=&#34;https://www.bonjour404.fr&#34; target=&#34;_blank&#34; &gt;bonjour404.fr&lt;/a&gt; ins Spiel bringen. Obwohl meine eigene 404-Fehlermeldung derzeit noch eher unspektakulär daherkommt, finde ich es inspirierend, mir 404-Seiten anderer Websites anzusehen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Dorothee Wiegand <a href="https://www.heise.de/news/Web-Tipps-Fehler-bewundern-9717417.html?seite=all" title="Web-Tipps: Galerie der Fehlermeldungen" target="_blank" >empfiehlt</a> heute auf heise.de die Webseite <a href="https://404s.design" target="_blank" >404s.design</a>. Ergänzend dazu möchte ich noch <a href="https://www.bonjour404.fr" target="_blank" >bonjour404.fr</a> ins Spiel bringen. Obwohl meine eigene 404-Fehlermeldung derzeit noch eher unspektakulär daherkommt, finde ich es inspirierend, mir 404-Seiten anderer Websites anzusehen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Bookmarklet for Linkblogging</title>
+      <link>https://maik.io/notes/2024-04-24-bookmarklet-for-linkblogging/</link>
+      <pubDate>Wed, 24 Apr 2024 19:28:40 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-04-24-bookmarklet-for-linkblogging/</guid>
+      <description>&lt;p&gt;Stammleser meiner Webseite werden zweifellos festgestellt haben, dass meine Artikel einem klaren Strukturierungsmuster folgen.
+Jedes Mal, wenn ich ein aussagekräftiges Zitat aus einem tollen Artikel aufzeigen will, beginnt der Text-Block mit:&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-text&#34; data-lang=&#34;text&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;$AUTOR verfasst in »$TITEL_DES_ARTIKELS« für $DOMAIN
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&amp;gt; $ZITIERTER_ABSATZ
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Für die Erstellung unter iOS nutze ich die App Kurzbefehle. Auf meinem ThinkPad musste ich jedoch eine alternative Lösung finden. Daher habe ich kurzerhand ein Bookmarklet entwickelt, das ich mithilfe von ChatGPT ergänzt habe.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Stammleser meiner Webseite werden zweifellos festgestellt haben, dass meine Artikel einem klaren Strukturierungsmuster folgen.
+Jedes Mal, wenn ich ein aussagekräftiges Zitat aus einem tollen Artikel aufzeigen will, beginnt der Text-Block mit:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-text" data-lang="text"><span class="line"><span class="cl">$AUTOR verfasst in »$TITEL_DES_ARTIKELS« für $DOMAIN
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">&gt; $ZITIERTER_ABSATZ
+</span></span></code></pre></div><p>Für die Erstellung unter iOS nutze ich die App Kurzbefehle. Auf meinem ThinkPad musste ich jedoch eine alternative Lösung finden. Daher habe ich kurzerhand ein Bookmarklet entwickelt, das ich mithilfe von ChatGPT ergänzt habe.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-java" data-lang="java"><span class="line"><span class="cl"><span class="nl">javascript</span><span class="p">:</span><span class="w"> </span><span class="p">(</span><span class="n">function</span><span class="w"> </span><span class="p">()</span><span class="w"> </span><span class="p">{</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">    </span><span class="kd">var</span><span class="w"> </span><span class="n">currentPageUrl</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">window</span><span class="p">.</span><span class="na">location</span><span class="p">.</span><span class="na">href</span><span class="p">;</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">    </span><span class="kd">var</span><span class="w"> </span><span class="n">currentPageHostname</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">URL</span><span class="p">(</span><span class="n">currentPageUrl</span><span class="p">).</span><span class="na">hostname</span><span class="p">;</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">    </span><span class="kd">var</span><span class="w"> </span><span class="n">selectedText</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">window</span><span class="p">.</span><span class="na">getSelection</span><span class="p">().</span><span class="na">toString</span><span class="p">().</span><span class="na">trim</span><span class="p">();</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">    </span><span class="kd">var</span><span class="w"> </span><span class="n">pageTitle</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">document</span><span class="p">.</span><span class="na">title</span><span class="p">;</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">    </span><span class="kd">var</span><span class="w"> </span><span class="n">pageAuthor</span><span class="w"> </span><span class="o">=</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">        </span><span class="n">document</span><span class="p">.</span><span class="na">querySelector</span><span class="p">(</span><span class="err">&#39;</span><span class="n">meta</span><span class="o">[</span><span class="n">name</span><span class="o">=</span><span class="s">&#34;author&#34;</span><span class="o">]</span><span class="err">&#39;</span><span class="p">).</span><span class="na">content</span><span class="w"> </span><span class="o">||</span><span class="w"> </span><span class="s">&#34;&#34;</span><span class="p">;</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">    </span><span class="kd">var</span><span class="w"> </span><span class="n">currentDate</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">Date</span><span class="p">().</span><span class="na">toISOString</span><span class="p">();</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">selectedText</span><span class="w"> </span><span class="o">===</span><span class="w"> </span><span class="s">&#34;&#34;</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">        </span><span class="n">alert</span><span class="p">(</span><span class="s">&#34;Bitte markieren Sie einen Text auf der Seite.&#34;</span><span class="p">);</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">        </span><span class="k">return</span><span class="p">;</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">    </span><span class="p">}</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">    </span><span class="kd">var</span><span class="w"> </span><span class="n">markdownContent</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="err">`</span><span class="o">---</span><span class="err">\</span><span class="n">nlayout</span><span class="p">:</span><span class="w"> </span><span class="n">post</span><span class="err">\</span><span class="n">ntitle</span><span class="p">:</span><span class="w"> </span><span class="s">&#34;&#34;</span><span class="err">\</span><span class="n">ndate</span><span class="p">:</span><span class="w"> </span><span class="n">$</span><span class="p">{</span><span class="n">currentDate</span><span class="p">}</span><span class="err">\</span><span class="n">nauthor</span><span class="p">:</span><span class="w"> </span><span class="s">&#34;maik&#34;</span><span class="err">\</span><span class="n">ntags</span><span class="p">:</span><span class="w"> </span><span class="o">[]</span><span class="err">\</span><span class="n">n</span><span class="o">---</span><span class="err">\</span><span class="n">n</span><span class="err">\</span><span class="n">n</span><span class="err">\</span><span class="n">n$</span><span class="p">{</span><span class="n">pageAuthor</span><span class="p">}</span><span class="w"> </span><span class="n">schreibt</span><span class="w"> </span><span class="n">in</span><span class="w"> </span><span class="o">%</span><span class="n">C2</span><span class="o">%</span><span class="n">BB</span><span class="o">[</span><span class="n">$</span><span class="p">{</span><span class="n">pageTitle</span><span class="p">}</span><span class="o">]</span><span class="p">(</span><span class="n">$</span><span class="p">{</span><span class="n">currentPageUrl</span><span class="p">})</span><span class="o">%</span><span class="n">C2</span><span class="o">%</span><span class="n">AB</span><span class="w"> </span><span class="n">f</span><span class="o">%</span><span class="n">C3</span><span class="o">%</span><span class="n">BCr</span><span class="w"> </span><span class="n">$</span><span class="p">{</span><span class="n">currentPageHostname</span><span class="p">}</span><span class="err">\</span><span class="n">n</span><span class="err">\</span><span class="n">n</span><span class="o">&gt;</span><span class="w"> </span><span class="n">$</span><span class="p">{</span><span class="n">selectedText</span><span class="p">}</span><span class="err">\</span><span class="n">n</span><span class="err">`</span><span class="p">;</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">    </span><span class="kd">var</span><span class="w"> </span><span class="n">blob</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">Blob</span><span class="p">(</span><span class="o">[</span><span class="n">markdownContent</span><span class="o">]</span><span class="p">,</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="n">type</span><span class="p">:</span><span class="w"> </span><span class="s">&#34;text/markdown&#34;</span><span class="w"> </span><span class="p">});</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">    </span><span class="kd">var</span><span class="w"> </span><span class="n">anchor</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">document</span><span class="p">.</span><span class="na">createElement</span><span class="p">(</span><span class="s">&#34;a&#34;</span><span class="p">);</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">    </span><span class="n">anchor</span><span class="p">.</span><span class="na">download</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">&#34;markierter_text.md&#34;</span><span class="p">;</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">    </span><span class="n">anchor</span><span class="p">.</span><span class="na">href</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">window</span><span class="p">.</span><span class="na">URL</span><span class="p">.</span><span class="na">createObjectURL</span><span class="p">(</span><span class="n">blob</span><span class="p">);</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">    </span><span class="n">anchor</span><span class="p">.</span><span class="na">click</span><span class="p">();</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="p">})();</span><span class="w">
+</span></span></span></code></pre></div><p>Interessierte können den Quellcode einfach als Link abspeichern.</p>
+<p>Ich konnte das Script unter folgenden Broswern bzw. Betriebssystemen positiv testen.</p>
+<table>
+	<thead>
+			<tr>
+					<th>OS</th>
+					<th>Chrome</th>
+					<th>Safari</th>
+					<th>Firefox</th>
+					<th>Edge</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>Windows 10</td>
+					<td>✅</td>
+					<td></td>
+					<td>✅</td>
+					<td>✅</td>
+			</tr>
+			<tr>
+					<td>Fedora 39</td>
+					<td></td>
+					<td></td>
+					<td>✅</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td>iPad OS</td>
+					<td></td>
+					<td>✅</td>
+					<td></td>
+					<td></td>
+			</tr>
+			<tr>
+					<td>iOS</td>
+					<td></td>
+					<td>✅</td>
+					<td></td>
+					<td></td>
+			</tr>
+	</tbody>
+</table>
+<div class="supporttip">
+	<h3>Support me with a tip</h3>
+		<a href="https://paypal.me/maik/0.99">
+			<div class="supporttipbox s">
+				<svg xmlns="http://www.w3.org/2000/svg" fill="#000000" height="32" width="32" viewBox="0 0 59.092 59.092" xmlns:v="https://vecta.io/nano"><path d="M57.955 14.36c-.446-.355-.972-.5-1.502-.423-.13-.012-.377-.259-.39-.37l.103-.719c.095-.658-.173-1.376-.716-1.918s-1.26-.814-1.918-.717l-.701.102c-.13-.012-.377-.258-.39-.37l.103-.719c.095-.658-.173-1.376-.716-1.918s-1.259-.817-1.918-.717l-.701.102c-.13-.012-.377-.258-.39-.37l.103-.719c.095-.658-.173-1.376-.716-1.918s-1.262-.813-1.918-.717l-.701.102c-.13-.012-.377-.258-.39-.37l.018-.126c.077-.534-.064-1.047-.409-1.481C44.25.393 43.298.076 42.593.014a3.14 3.14 0 0 0-2.436.823c-.776.699-1.219 1.732-1.381 2.318-.478.84-3.098 5.738-4.17 13.546l-1.595-1.595c-1.749-1.748-4.475-1.914-6.427-.526l-.051-.068-.593.594h0L15.107 25.941c-1.949 1.949-1.949 5.121 0 7.07l1.134 1.134c-3.04.326-8.592 1.355-13.205 4.62-2.022.733-3.146 2.102-3.011 3.678.063.729.388 1.713 1.112 2.289.445.354.97.501 1.502.423.13.012.377.258.39.37l-.103.719c-.094.659.174 1.376.717 1.919s1.26.803 1.919.716l.698-.103c.13.012.378.259.391.371l-.103.718c-.094.658.173 1.375.716 1.918s1.262.806 1.92.718l.698-.103c.13.012.378.259.391.371l-.103.718c-.095.658.173 1.375.715 1.918s1.26.81 1.92.718l.7-.103c.13.012.377.258.39.37l-.018.126a1.9 1.9 0 0 0 .409 1.482c.556.7 1.507 1.017 2.212 1.079a3.36 3.36 0 0 0 .299.014c.783 0 1.509-.279 2.115-.816.816-.724 1.246-1.767 1.403-2.338.477-.839 3.097-5.738 4.169-13.548l1.456 1.456c.975.975 2.255 1.462 3.535 1.462s2.561-.487 3.536-1.462l.017-.017h0l8.759-8.759h0l2.058-2.058c1.949-1.949 1.949-5.121 0-7.07l-.995-.995c3.039-.326 8.592-1.355 13.206-4.62 2.023-.73 3.146-2.099 3.011-3.677-.062-.729-.387-1.713-1.112-2.289zM33.253 40.776L20.41 23.466l4.65-4.651 1.249-1.25 12.843 17.311-5.899 5.9zM18.528 55.034l-.132.223-.005.146c-.099.339-.589 1.755-1.716 1.684-.416-.037-.772-.241-.818-.286l.018-.126c.095-.658-.173-1.376-.716-1.918-.471-.472-1.073-.735-1.655-.735-.089 0-.177.007-.265.019l-.699.103c-.13-.012-.377-.259-.391-.371l.103-.718c.094-.658-.173-1.375-.716-1.918s-1.261-.809-1.92-.718l-.698.103c-.13-.012-.378-.259-.391-.371l.103-.718c.094-.658-.173-1.375-.716-1.918s-1.259-.807-1.92-.718l-.699.103c-.13-.012-.377-.259-.39-.37l.103-.719c.095-.658-.173-1.375-.716-1.918s-1.259-.811-1.892-.713c-.112-.054-.343-.439-.383-.907-.083-.961 1.468-1.547 1.78-1.655l.172-.06.117-.085c5.298-3.806 12.271-4.381 14.015-4.466l1.107 1.107c-.113.059-.218.138-.305.242-1.274 1.507-2.134 1.537-3.845 1.596-.611.021-1.304.046-2.104.146a1 1 0 0 0 .123 1.992 1.05 1.05 0 0 0 .125-.008c.711-.089 1.328-.11 1.925-.131.773-.027 1.502-.062 2.223-.24-1.744 2.323-2.644 5.466-2.264 8.503a1 1 0 0 0 .991.876 1.05 1.05 0 0 0 .125-.008 1 1 0 0 0 .868-1.116c-.452-3.612 1.348-7.534 4.185-9.121.149-.084.257-.206.343-.341l1.094 1.094c-.925 8.899-4.131 14.38-4.164 14.436zm13.069-12.603c-1.17 1.169-3.073 1.17-4.243 0l-2.582-2.582-5.86-5.86-2.392-2.392c-1.169-1.17-1.169-3.072 0-4.242l2.459-2.46 12.844 17.31-.226.226zm10.834-10.834l-1.849 1.849-12.81-17.266c.511-.354 1.106-.537 1.705-.537a2.99 2.99 0 0 1 2.121.877l2.721 2.721h0l1.401 1.401 6.712 6.712c.563.563.874 1.316.874 2.121s-.311 1.559-.875 2.122zm12.862-13.123l-.287.144C49.708 22.426 42.733 23 40.99 23.085l-1.086-1.086c.13-.059.25-.147.349-.264 1.274-1.508 2.133-1.537 3.844-1.596.612-.021 1.305-.045 2.105-.146a1 1 0 0 0 .868-1.116 1.01 1.01 0 0 0-1.116-.868c-.711.089-1.329.11-1.926.131-.773.026-1.501.061-2.222.24a11.96 11.96 0 0 0 2.264-8.502c-.068-.549-.577-.932-1.116-.868a1 1 0 0 0-.868 1.116c.451 3.612-1.348 7.533-4.185 9.121-.165.093-.278.232-.365.385L36.4 18.494c.925-8.899 4.131-14.38 4.164-14.436l.136-.229.002-.144c.104-.345.613-1.769 1.714-1.68.415.037.772.241.818.286l-.018.126c-.095.658.173 1.376.716 1.918s1.258.809 1.918.717l.701-.102c.13.012.377.258.39.37l-.102.72c-.095.658.173 1.376.716 1.918s1.26.812 1.918.717l.701-.102c.13.012.377.258.39.37l-.103.719c-.095.658.173 1.376.716 1.918s1.259.814 1.918.717l.701-.102c.13.012.377.258.39.37l-.103.719c-.094.659.174 1.376.717 1.919s1.263.808 1.892.71c.112.054.343.438.382.907.083.963-1.469 1.547-1.781 1.654z"/></svg>
+				<br>
+				<bold>Snack-Sized Tip</bold>
+			</div>
+		</a>
+
+		<a href="https://paypal.me/maik/4.99">
+			<div class="supporttipbox m">
+				<svg xmlns="http://www.w3.org/2000/svg" fill="#000000" height="32" width="32" viewBox="0 0 41.992 41.992" xmlns:v="https://vecta.io/nano"><path d="M40.841 10.999c-1.424-2.198-3.962-2.921-6.342-3.362-.294-2.93-.803-5.095-1.214-6.008-.129-.287-.521-1.159-1.368-1.159H2.824c-.847 0-1.239.873-1.369 1.159-1.528 3.396-4.437 24.006 7.546 37.53 1.332 1.503 3.226 2.364 5.197 2.364h6.344c1.971 0 3.865-.861 5.196-2.364 1.29-1.456 2.398-2.998 3.364-4.588.31.035.618.06.921.06 4.897 0 8.945-4.566 10.992-12.544 1.357-5.286 1.302-8.809-.174-11.088zm-16.6 26.834c-.952 1.074-2.3 1.69-3.699 1.69h-4.839-1.505c-1.399 0-2.748-.616-3.7-1.69C-.904 24.963 2.075 5.159 3.264 2.469h28.212c1.189 2.69 4.167 22.495-7.235 35.364zm14.837-16.245c-1.381 5.385-4.397 10.828-8.866 11.017 4.076-7.854 4.798-16.618 4.446-22.9 2.136.443 3.651 1.064 4.503 2.381 1.136 1.752 1.109 4.862-.083 9.502zm-31.953-4.56c-.059-.549-.56-.947-1.1-.888a1 1 0 0 0-.888 1.101c.698 6.537 3.254 13.052 7.392 18.837a1 1 0 1 0 1.627-1.165c-3.938-5.504-6.369-11.689-7.031-17.885zM6.052 11.09c.046.006.091.009.136.009a1 1 0 0 0 .99-.866c.19-1.406.462-3.001 1.29-4.113a1 1 0 0 0-.207-1.4c-.443-.328-1.07-.235-1.399.206C5.804 6.35 5.436 8.189 5.195 9.965a1 1 0 0 0 .857 1.125z"/></svg>
+				<br>
+				<bold>Coffee-Sized Tip</bold>
+			</div>
+		</a>
+
+		<a href="https://paypal.me/maik/9.99">
+			<div class="supporttipbox l">
+				<svg xmlns="http://www.w3.org/2000/svg" fill="#000000" height="32" width="32" viewBox="0 0 58.393 58.393" xmlns:v="https://vecta.io/nano"><circle cx="36.504" cy="21.827" r="1"/><circle cx="41.722" cy="19.179" r="1"/><circle cx="40.41" cy="21.695" r="1"/><circle cx="14.256" cy="17.06" r="1"/><circle cx="20.088" cy="15.736" r="1"/><circle cx="16.865" cy="14.736" r="1"/><circle cx="12.006" cy="33.124" r="1"/><circle cx="15.256" cy="30.8" r="1"/><circle cx="16.865" cy="32.8" r="1"/><path d="M26.184 11.787a.7.7 0 0 1 .53.087c.079.049.218.161.259.358.289 1.4 1.701 2.294 3.153 2.001.189-.042.377-.009.53.087.079.049.218.161.259.358.142.689.555 1.276 1.163 1.653a2.69 2.69 0 0 0 1.423.404 2.79 2.79 0 0 0 .566-.058 1 1 0 0 0 .776-1.183c-.112-.54-.64-.885-1.182-.776-.19.04-.376.008-.53-.087-.079-.049-.218-.161-.258-.358-.143-.689-.556-1.277-1.164-1.653-.591-.368-1.298-.491-1.989-.347-.37.079-.724-.124-.79-.446-.143-.689-.556-1.277-1.164-1.653a2.71 2.71 0 0 0-1.99-.347A1 1 0 0 0 25 11.01c.113.54.638.887 1.184.777zm3.956 14.155a1 1 0 0 0-.979 1.021c.003.116-.064.192-.112.193-1.166.026-2.093 1.028-2.067 2.235.003.116-.064.192-.112.193a2.07 2.07 0 0 0-1.504.697 2.22 2.22 0 0 0-.563 1.539 1 1 0 0 0 .999.978h.023a1 1 0 0 0 .977-1.022c-.001-.074.038-.19.112-.191 1.166-.026 2.094-1.029 2.068-2.236-.003-.116.064-.191.111-.192 1.166-.026 2.094-1.029 2.068-2.236-.012-.552-.442-.949-1.021-.979zm-7.164-3.65c-.152.345-.521.517-.821.385-.644-.283-1.362-.288-2.021-.011-.641.269-1.151.773-1.436 1.421a1 1 0 0 0 .513 1.317.99.99 0 0 0 .402.085 1 1 0 0 0 .916-.598c.078-.176.212-.312.378-.382.086-.036.258-.083.442-.003 1.31.579 2.861-.055 3.458-1.409.078-.176.212-.312.378-.382.086-.036.258-.083.442-.003.644.283 1.362.288 2.021.011.641-.269 1.151-.773 1.436-1.421a1 1 0 0 0-.513-1.317c-.506-.224-1.095.006-1.318.513-.078.176-.212.312-.378.382a.57.57 0 0 1-.442.003 2.54 2.54 0 0 0-2.022-.011c-.642.269-1.151.773-1.435 1.42zm34.534-3.444c-.007-.019-.022-.031-.03-.05a18.92 18.92 0 0 0-1.059-3.111c-.014-.047-.042-.089-.063-.135-2.29-5.026-6.57-8.22-11.735-10.163-.032-.016-.055-.042-.09-.055-.024-.008-.048-.004-.072-.01-2.205-.815-4.566-1.407-6.995-1.823-.145-.055-.279-.072-.409-.063-4.991-.812-10.241-.896-15.019-.647-.013 0-.023-.007-.036-.007-.021 0-.039.011-.061.012-4.286.227-8.185.715-11.145 1.18-2.562.404-4.486 2.468-4.743 5.036-.005.055-.02.102-.024.153L4.527 28.361c-1.821 1.161-5.663 4.307-4.204 9.463.515 1.818 1.356 2.887 2.501 3.174.209.053.55.227.5.545-.386 2.448-1.042 6.965-1.091 9.713-.024 1.323.411 2.433 1.258 3.207 1.2 1.098 2.888 1.262 3.782 1.262.314 0 .531-.021.594-.027.353-.023 3.474-.291 4.504-2.447.627-1.312.297-2.912-.972-4.751l16.396-6.647c.205.107.414.188.63.254.034.011.065.028.1.038a3.98 3.98 0 0 0 .787.134 6.29 6.29 0 0 0 .672.004c.049-.002.098-.009.148-.012.187-.013.37-.034.549-.065l.135-.025c.211-.041.416-.094.613-.159l.04-.012c.731-.248 1.364-.653 1.838-1.207.18-.21.329-.445.465-.691.004-.006.007-.013.01-.02.132-.242.242-.503.331-.78.003-.009.007-.015.01-.024l18.779-7.615c.125-.042 3.097-1.074 4.619-4.198 1.166-2.391 1.162-5.292-.011-8.627zm-2.506 2.045c-.348-.762-.727-1.512-1.135-2.25l1.184-1.013c.284.787.522 1.615.698 2.495s.024 1.76-.376 2.504c.013-.547-.092-1.127-.371-1.736zm-.785-5.18l-1.398 1.196c-.747-1.131-1.602-2.214-2.599-3.226l1.218-1.768c1.096 1.104 2.035 2.363 2.779 3.798zM44.111 9.435l.669-1.846c1.893.791 3.633 1.774 5.156 2.982l-1.201 1.744c-1.308-1.08-2.837-2.048-4.624-2.88zM37.2 7.252l.586-1.681c1.769.329 3.49.758 5.123 1.311l-.643 1.775c-1.509-.564-3.195-1.034-5.066-1.405zm-7.197-.838V4.721c1.935.084 3.876.25 5.78.521l-.581 1.668c-1.602-.237-3.328-.406-5.199-.496zM26.78 4.651l1.223.01v1.687a80.84 80.84 0 0 0-5 .077V4.742a84.94 84.94 0 0 1 3.777-.091zM15.003 7.087V5.412a107.02 107.02 0 0 1 6-.562v1.681a118.48 118.48 0 0 0-6 .556zm-3.895-1.134l1.895-.28v1.656a162.28 162.28 0 0 0-4.635.686 3.64 3.64 0 0 1 2.74-2.062zm-.54 46.432c-.447.941-2.243 1.274-2.875 1.32-.479.055-2.034.031-2.853-.718-.422-.387-.622-.941-.607-1.695.047-2.627.688-7.04 1.067-9.437.202-1.281-.634-2.457-1.988-2.797-.378-.095-.775-.76-1.063-1.779-1.171-4.138 2.22-6.596 3.732-7.461l.459-.263 1.522-19.45c5.287-.874 9.931-1.409 14.01-1.651.011 0 .02.006.031.006.018 0 .033-.009.051-.01 5.398-.316 9.812-.124 13.451.452.019.008.031.023.051.03a1 1 0 0 0 .329.056c.032 0 .062-.011.094-.015 2.441.416 4.515 1.012 6.305 1.741.076.056.151.115.245.149.067.024.135.026.203.035 2.203.951 3.947 2.115 5.365 3.414.07.11.162.208.276.287.023.016.048.021.072.035 2.218 2.143 3.61 4.619 4.74 7.09.883 1.929-1.665 3.369-1.956 3.525L32.275 33.13l-.123.487c-.133.53-.137 1.102-.013 1.654.267 1.182.326 2.176.189 2.957l-.023.113c-.177.847-.6 1.343-1.114 1.624-.505.264-1.073.32-1.465.321-.094-.001-.188 0-.279-.007a1.84 1.84 0 0 1-.482-.097l-.042-.015c-.145-.055-.278-.127-.397-.222l-.07-.056c-.057-.052-.114-.103-.165-.166-.581-.715-.7-2.093-.564-3.069l.24-1.732L11.7 41.686c-1.863.724-2.96 1.707-3.353 3.006-.417 1.381.027 2.976 1.36 4.873.6.853 1.234 2.033.861 2.82zm-.305-7.113c.2-.662.928-1.241 2.185-1.729l13.254-5.511c.052.706.21 1.527.595 2.269L10.42 46.738c-.216-.574-.278-1.068-.157-1.466zm45.474-18.703c-1.142 2.372-3.455 3.199-3.529 3.227L34.389 37.02c-.026-.674-.118-1.398-.297-2.187-.021-.092-.034-.184-.039-.274l20.274-8.429c.77-.32 1.422-.811 1.961-1.396-.101.653-.278 1.269-.551 1.835zM14.046 36.921c4.228 0 7.667-2.738 7.667-6.104 0-2.046-1.002-2.958-1.844-3.363-.936-.45-1.988-.45-2.823-.45-1.573 0-9.667 2.023-9.667 5.813 0 4.104 3.09 4.104 6.667 4.104zm3.008-7.917c.644 0 1.426.002 1.948.253.213.103.711.342.711 1.561 0 2.225-2.595 4.104-5.667 4.104-4.667 0-4.667-.445-4.667-2.104 0-1.78 6.132-3.814 7.675-3.814zm-.689-8.309c4.228 0 7.667-2.738 7.667-6.104 0-2.046-1.002-2.958-1.844-3.363-.932-.448-2.012-.45-2.812-.45-1.584 0-9.678 2.023-9.678 5.813 0 4.104 3.09 4.104 6.667 4.104zm3.008-7.917c.644 0 1.426.002 1.948.253.213.103.711.342.711 1.561 0 2.225-2.595 4.104-5.667 4.104-4.667 0-4.667-.445-4.667-2.104 0-1.78 6.132-3.814 7.675-3.814zm12.63 8.773c0 4.103 3.089 4.103 6.667 4.103 4.228 0 7.667-2.737 7.667-6.103 0-2.047-1.003-2.959-1.844-3.363-.933-.449-2.013-.451-2.812-.451-1.585-.001-9.678 2.023-9.678 5.814zm9.673-3.815c.644 0 1.427.002 1.95.253.213.103.711.343.711 1.562 0 2.224-2.595 4.103-5.667 4.103-4.667 0-4.667-.445-4.667-2.103 0-1.781 6.132-3.815 7.673-3.815z"/></svg>
+				<br>
+				<bold>Lunch-Sized Tip</bold>
+			</div>
+		</a>
+</div>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>HugoMods</title>
+      <link>https://maik.io/notes/2024-04-22-hugomods/</link>
+      <pubDate>Mon, 22 Apr 2024 17:43:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-04-22-hugomods/</guid>
+      <description>&lt;p&gt;Wer das CMS &lt;a href=&#34;https://gohugo.io&#34; target=&#34;_blank&#34; &gt;Hugo&lt;/a&gt; einsetzt, dem sei &lt;a href=&#34;https://hugomods.com/&#34; title=&#34;HugoMods | Hugo Modules and Tools&#34; target=&#34;_blank&#34; &gt;HugoMods&lt;/a&gt; empfohlen. Hier werden Tools und Plugins für das Content-Management-System gebündelt.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Wer das CMS <a href="https://gohugo.io" target="_blank" >Hugo</a> einsetzt, dem sei <a href="https://hugomods.com/" title="HugoMods | Hugo Modules and Tools" target="_blank" >HugoMods</a> empfohlen. Hier werden Tools und Plugins für das Content-Management-System gebündelt.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Pika</title>
+      <link>https://maik.io/notes/2023-11-17-pika/</link>
+      <pubDate>Fri, 17 Nov 2023 19:34:38 +0100</pubDate>
+      <guid>https://maik.io/notes/2023-11-17-pika/</guid>
+      <description>&lt;p&gt;Wer schnell ein schönen Screenshot einer URL teilen will, sollte sich mal »&lt;a href=&#34;https://pika.style/&#34; title=&#34;Pika – Create UI mockups and website screenshots&#34; target=&#34;_blank&#34; &gt;Pika&lt;/a&gt;« ansehen.
+Es setzt hübsche Fensterrahmen und Hintergründe um die Seite der URL.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Wer schnell ein schönen Screenshot einer URL teilen will, sollte sich mal »<a href="https://pika.style/" title="Pika – Create UI mockups and website screenshots" target="_blank" >Pika</a>« ansehen.
+Es setzt hübsche Fensterrahmen und Hintergründe um die Seite der URL.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Datenschutz ist Menschenschutz</title>
+      <link>https://maik.io/notes/2023-05-23-datenschutz-ist-menschenschutz/</link>
+      <pubDate>Tue, 23 May 2023 07:12:45 +0200</pubDate>
+      <guid>https://maik.io/notes/2023-05-23-datenschutz-ist-menschenschutz/</guid>
+      <description>&lt;p&gt;Richard Gutjahr schreibt in »&lt;a href=&#34;https://www.gutjahr.biz/2023/05/datenschutz-ist-menschenschutz/&#34; title=&#34;Datenschutz ist Menschenschutz | G! gutjahrs blog&#34; target=&#34;_blank&#34; &gt;Datenschutz ist Menschenschutz | G! gutjahrs blog&lt;/a&gt;«:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Datenschutz ist Menschenschutz. Das zu begreifen, ist der erste Schritt. Machen Sie den Test: Ersetzen Sie für ein paar Tage den Begriff „Daten“ durch „Menschen“, wo immer er ihnen begegnet.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Richard Gutjahr schreibt in »<a href="https://www.gutjahr.biz/2023/05/datenschutz-ist-menschenschutz/" title="Datenschutz ist Menschenschutz | G! gutjahrs blog" target="_blank" >Datenschutz ist Menschenschutz | G! gutjahrs blog</a>«:</p>
+<blockquote>
+<p>Datenschutz ist Menschenschutz. Das zu begreifen, ist der erste Schritt. Machen Sie den Test: Ersetzen Sie für ein paar Tage den Begriff „Daten“ durch „Menschen“, wo immer er ihnen begegnet.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>tagesschau@ard.social</title>
+      <link>https://maik.io/notes/2023-05-09-tagesschau-at-ard.social/</link>
+      <pubDate>Tue, 09 May 2023 13:17:54 +0200</pubDate>
+      <guid>https://maik.io/notes/2023-05-09-tagesschau-at-ard.social/</guid>
+      <description>&lt;p&gt;Frida Kammerer schreibt »&lt;a href=&#34;https://www.tagesschau.de/multimedia/mastodon-tagesschau-100.html&#34; title=&#34;Experiment mit dezentraler Plattform: tagesschau startet auf Mastodon&#34; target=&#34;_blank&#34; &gt;Experiment mit dezentraler Plattform: tagesschau startet auf Mastodon&lt;/a&gt;« für &lt;a href=&#34;https://www.tagesschau.de/&#34; target=&#34;_blank&#34; &gt;tagesschau.de&lt;/a&gt;&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Die Social-Media-Redaktion der tagesschau geht mit dem Launch auf den Mikroblogging-Dienst Mastodon (&lt;a href=&#34;mailto:tagesschau@ard.social&#34; &gt;tagesschau@ard.social&lt;/a&gt;) erste Schritte in eine Digitalwelt jenseits kommerzieller Plattformen.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Für mich gehört die Tagesschau zu den seriöseren Medienhäusern und daher halte ich es für richtig und wichtig, unabhängig in Recherche und Plattform agieren zu können.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Frida Kammerer schreibt »<a href="https://www.tagesschau.de/multimedia/mastodon-tagesschau-100.html" title="Experiment mit dezentraler Plattform: tagesschau startet auf Mastodon" target="_blank" >Experiment mit dezentraler Plattform: tagesschau startet auf Mastodon</a>« für <a href="https://www.tagesschau.de/" target="_blank" >tagesschau.de</a></p>
+<blockquote>
+<p>Die Social-Media-Redaktion der tagesschau geht mit dem Launch auf den Mikroblogging-Dienst Mastodon (<a href="mailto:tagesschau@ard.social" >tagesschau@ard.social</a>) erste Schritte in eine Digitalwelt jenseits kommerzieller Plattformen.</p>
+</blockquote>
+<p>Für mich gehört die Tagesschau zu den seriöseren Medienhäusern und daher halte ich es für richtig und wichtig, unabhängig in Recherche und Plattform agieren zu können.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>siftrss.com</title>
+      <link>https://maik.io/notes/2021-06-01-siftrss-com/</link>
+      <pubDate>Tue, 01 Jun 2021 11:55:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2021-06-01-siftrss-com/</guid>
+      <description>&lt;p&gt;Wer RSS-Feeds nutzt, für den habe ich einen kleinen Tipp. Mit dem Tool &lt;a href=&#34;https://siftrss.com/&#34; target=&#34;_blank&#34; &gt;siftrss&lt;/a&gt; könnt ihr einen RSS-Feed generieren, der Inhalte eines anderen RSS-Feeds ausblendet.&lt;/p&gt;
+&lt;h3 id=&#34;siftrsscom&#34;&gt;&lt;a href=&#34;https://siftrss.com/&#34; title=&#34;siftrss | Filter your RSS feeds and throw away the junk&#34; target=&#34;_blank&#34; &gt;siftrss.com&lt;/a&gt;&lt;/h3&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Add powerful filters to any Atom or RSS feed for free! No registration, no limitations, no ads—just a handy tool to declutter your feeds.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Wollt ihr also den Blog &lt;em&gt;512pixels&lt;/em&gt; lesen, aber die Artikel aus der Reihe &lt;em&gt;Kbase Article of the Week&lt;/em&gt; ausblenden, so ist das mit &lt;code&gt;siftrss&lt;/code&gt; möglich.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Wer RSS-Feeds nutzt, für den habe ich einen kleinen Tipp. Mit dem Tool <a href="https://siftrss.com/" target="_blank" >siftrss</a> könnt ihr einen RSS-Feed generieren, der Inhalte eines anderen RSS-Feeds ausblendet.</p>
+<h3 id="siftrsscom"><a href="https://siftrss.com/" title="siftrss | Filter your RSS feeds and throw away the junk" target="_blank" >siftrss.com</a></h3>
+<blockquote>
+<p>Add powerful filters to any Atom or RSS feed for free! No registration, no limitations, no ads—just a handy tool to declutter your feeds.</p>
+</blockquote>
+<p>Wollt ihr also den Blog <em>512pixels</em> lesen, aber die Artikel aus der Reihe <em>Kbase Article of the Week</em> ausblenden, so ist das mit <code>siftrss</code> möglich.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Power-LED</title>
+      <link>https://maik.io/notes/2021-03-06-power-led/</link>
+      <pubDate>Sat, 06 Mar 2021 16:04:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2021-03-06-power-led/</guid>
+      <description>&lt;p&gt;Nachdem ich das UnicornHat montiert und samt Raspberry in ein Gehäuse gepackt habe, störte mich die rote Power-LED. Ich habe mich gefragt, ob man sie auch ausschalten kann oder ob ich sie abkleben muss.&lt;/p&gt;
+&lt;p&gt;Auf dem Blog von Michael Kofler habe ich die &lt;a href=&#34;https://kofler.info/on-board-leds-des-raspberry-pi-steuern/&#34; title=&#34;On-Board-LEDs des Raspberry Pi steuern&#34; target=&#34;_blank&#34; &gt;Antwort gefunden&lt;/a&gt;. Mit folgendem kurzen Befehl kann man die rote Power-LED im laufenden Betrieb deaktivieren.&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;sudo sh -c &lt;span class=&#34;s1&#34;&gt;&amp;#39;echo 0 &amp;gt; /sys/class/leds/led1/brightness&amp;#39;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Die grüne LED könnte man mit folgendem Befehl deaktivieren.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Nachdem ich das UnicornHat montiert und samt Raspberry in ein Gehäuse gepackt habe, störte mich die rote Power-LED. Ich habe mich gefragt, ob man sie auch ausschalten kann oder ob ich sie abkleben muss.</p>
+<p>Auf dem Blog von Michael Kofler habe ich die <a href="https://kofler.info/on-board-leds-des-raspberry-pi-steuern/" title="On-Board-LEDs des Raspberry Pi steuern" target="_blank" >Antwort gefunden</a>. Mit folgendem kurzen Befehl kann man die rote Power-LED im laufenden Betrieb deaktivieren.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">sudo sh -c <span class="s1">&#39;echo 0 &gt; /sys/class/leds/led1/brightness&#39;</span>
+</span></span></code></pre></div><p>Die grüne LED könnte man mit folgendem Befehl deaktivieren.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">sudo sh -c <span class="s1">&#39;echo 0 &gt; /sys/class/leds/led0/brightness&#39;</span>
+</span></span></code></pre></div><p>Ich finde die grüne LED aber nicht so störend.</p>
+<p>Damit die LED dauerhaft deaktiviert ist, lasse ich den Befehl einfach bei jedem Systemstart per Cron ausführen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Kernkompetenzen</title>
+      <link>https://maik.io/notes/2021-02-15-kernkompetenzen/</link>
+      <pubDate>Mon, 15 Feb 2021 11:04:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2021-02-15-kernkompetenzen/</guid>
+      <description>&lt;p&gt;Dominik Schöneberg ist Lehrer und schreibt in seinem Blog &lt;a href=&#34;https://bildungsl%c3%bccken.net&#34; target=&#34;_blank&#34; &gt;Bildungslücken.net&lt;/a&gt; über die Herausforderungen im Bildungssystem.&lt;/p&gt;
+&lt;p&gt;In seinem Blogbeitrag &lt;a href=&#34;https://bildungsluecken.net/1285-nicht-nur-lehrkraefte-welche-jobs-es-in-schulen-geben-sollte&#34; target=&#34;_blank&#34; &gt;Nicht nur Lehrkräfte: Welche Jobs es in Schulen geben sollte&lt;/a&gt; umschreibt er, warum es an Schulen nicht nur Lehrberufe geben sollte.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;In Schulen werden alle diese Jobs von Lehrer*innen gemacht: Ein Großteil ihrer Zeit verbringen die Lehrkräfte also mit Tätigkeiten, die nichts mit ihren Kernkompetenzen zu tun haben.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Ich selbst arbeite täglich mit öffentlichen und privaten Bildungseinrichtungen zusammen und kann jedes Wort von Dominik unterstreichen. Bevor wir über die Digitalisierung der Schulen sprechen, sollten wir erst mal über die Modernisierung von bestehenden Prozessen und Strukturen diskutieren.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Dominik Schöneberg ist Lehrer und schreibt in seinem Blog <a href="https://bildungsl%c3%bccken.net" target="_blank" >Bildungslücken.net</a> über die Herausforderungen im Bildungssystem.</p>
+<p>In seinem Blogbeitrag <a href="https://bildungsluecken.net/1285-nicht-nur-lehrkraefte-welche-jobs-es-in-schulen-geben-sollte" target="_blank" >Nicht nur Lehrkräfte: Welche Jobs es in Schulen geben sollte</a> umschreibt er, warum es an Schulen nicht nur Lehrberufe geben sollte.</p>
+<blockquote>
+<p>In Schulen werden alle diese Jobs von Lehrer*innen gemacht: Ein Großteil ihrer Zeit verbringen die Lehrkräfte also mit Tätigkeiten, die nichts mit ihren Kernkompetenzen zu tun haben.</p>
+</blockquote>
+<p>Ich selbst arbeite täglich mit öffentlichen und privaten Bildungseinrichtungen zusammen und kann jedes Wort von Dominik unterstreichen. Bevor wir über die Digitalisierung der Schulen sprechen, sollten wir erst mal über die Modernisierung von bestehenden Prozessen und Strukturen diskutieren.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Hello Darkness</title>
+      <link>https://maik.io/notes/2020-03-31-hello-darkness/</link>
+      <pubDate>Tue, 31 Mar 2020 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2020-03-31-hello-darkness/</guid>
+      <description>&lt;p&gt;Solltet ihr ein Gerät nutzen, das einen Darkmode hat, so färbt sich dieses kleine Blog nun auch entsprechend eurer Systemeinstellung.&lt;/p&gt;
+&lt;p&gt;Mit Hilfe der &lt;a href=&#34;https://adactio.com/journal/15941&#34; target=&#34;_blank&#34; &gt;Beschreibung von Jeremy Keith&lt;/a&gt; konnte ich das ganz schnell umsetzen.&lt;/p&gt;
+&lt;p&gt;Eigentlich ist es sehr, sehr einfach. Einfach den folgenden Code in seine &lt;code&gt;style.css&lt;/code&gt; packen und die gewünschten CSS-Eigenschaften für den Darkmode hinterlegen.&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-css&#34; data-lang=&#34;css&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;p&#34;&gt;@&lt;/span&gt;&lt;span class=&#34;k&#34;&gt;media&lt;/span&gt; &lt;span class=&#34;o&#34;&gt;(&lt;/span&gt;&lt;span class=&#34;nt&#34;&gt;prefers-color-scheme&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;:&lt;/span&gt; &lt;span class=&#34;nt&#34;&gt;dark&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;)&lt;/span&gt; &lt;span class=&#34;p&#34;&gt;{&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;  &lt;span class=&#34;c&#34;&gt;/* Darkmode CSS-Eigenschaften hier */&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;p&#34;&gt;}&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Man könnte jetzt noch überlegen, ob man einen Schalter im Blog möchte, mit dem man die Einstellung überschreiben kann. Thomas Steiner beschreibt das &lt;a href=&#34;https://web.dev/prefers-color-scheme/&#34; target=&#34;_blank&#34; &gt;hier&lt;/a&gt; auch ganz gut.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Solltet ihr ein Gerät nutzen, das einen Darkmode hat, so färbt sich dieses kleine Blog nun auch entsprechend eurer Systemeinstellung.</p>
+<p>Mit Hilfe der <a href="https://adactio.com/journal/15941" target="_blank" >Beschreibung von Jeremy Keith</a> konnte ich das ganz schnell umsetzen.</p>
+<p>Eigentlich ist es sehr, sehr einfach. Einfach den folgenden Code in seine <code>style.css</code> packen und die gewünschten CSS-Eigenschaften für den Darkmode hinterlegen.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-css" data-lang="css"><span class="line"><span class="cl"><span class="p">@</span><span class="k">media</span> <span class="o">(</span><span class="nt">prefers-color-scheme</span><span class="o">:</span> <span class="nt">dark</span><span class="o">)</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">  <span class="c">/* Darkmode CSS-Eigenschaften hier */</span>
+</span></span><span class="line"><span class="cl"><span class="p">}</span>
+</span></span></code></pre></div><p>Man könnte jetzt noch überlegen, ob man einen Schalter im Blog möchte, mit dem man die Einstellung überschreiben kann. Thomas Steiner beschreibt das <a href="https://web.dev/prefers-color-scheme/" target="_blank" >hier</a> auch ganz gut.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>noindex &amp; nofollow in Grav</title>
+      <link>https://maik.io/notes/2020-03-16-noindex-nofollow-in-grav/</link>
+      <pubDate>Mon, 16 Mar 2020 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2020-03-16-noindex-nofollow-in-grav/</guid>
+      <description>&lt;p&gt;Da die Anweisungen in meiner &lt;code&gt;robots.txt&lt;/code&gt; oft ignoriert werden, wollte ich das &lt;code&gt;noindex&lt;/code&gt;-Attribut in mein kleines Blog einbauen. Ich experimentierte also mit &lt;code&gt;page.find()&lt;/code&gt;, fand nach kurzem Googeln aber eine &lt;a href=&#34;https://discourse.getgrav.org/t/no-follow-no-index/1029&#34; target=&#34;_blank&#34; &gt;schönere und viel einfachere Lösung&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Einfach folgenden Code in den Kopfteil der Seite packen.&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-twig&#34; data-lang=&#34;twig&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;cp&#34;&gt;{%&lt;/span&gt; &lt;span class=&#34;k&#34;&gt;if&lt;/span&gt; &lt;span class=&#34;nv&#34;&gt;header.robots&lt;/span&gt; &lt;span class=&#34;cp&#34;&gt;%}&lt;/span&gt;&lt;span class=&#34;x&#34;&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;x&#34;&gt;    
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;cp&#34;&gt;{%&lt;/span&gt; &lt;span class=&#34;k&#34;&gt;endif&lt;/span&gt; &lt;span class=&#34;cp&#34;&gt;%}&lt;/span&gt;&lt;span class=&#34;x&#34;&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Und für jede Seite, die vom Crawler durch Google ausgeschlossen werden soll, &lt;code&gt;robots: noindex,nofollow&lt;/code&gt; in die Markdowndatei des Blogposts schreiben.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Da die Anweisungen in meiner <code>robots.txt</code> oft ignoriert werden, wollte ich das <code>noindex</code>-Attribut in mein kleines Blog einbauen. Ich experimentierte also mit <code>page.find()</code>, fand nach kurzem Googeln aber eine <a href="https://discourse.getgrav.org/t/no-follow-no-index/1029" target="_blank" >schönere und viel einfachere Lösung</a>.</p>
+<p>Einfach folgenden Code in den Kopfteil der Seite packen.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-twig" data-lang="twig"><span class="line"><span class="cl"><span class="cp">{%</span> <span class="k">if</span> <span class="nv">header.robots</span> <span class="cp">%}</span><span class="x">
+</span></span></span><span class="line"><span class="cl"><span class="x">    
+</span></span></span><span class="line"><span class="cl"><span class="cp">{%</span> <span class="k">endif</span> <span class="cp">%}</span><span class="x">
+</span></span></span></code></pre></div><p>Und für jede Seite, die vom Crawler durch Google ausgeschlossen werden soll, <code>robots: noindex,nofollow</code> in die Markdowndatei des Blogposts schreiben.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Blogging over SSH</title>
+      <link>https://maik.io/notes/2020-01-11-blogging-over-ssh/</link>
+      <pubDate>Sat, 11 Jan 2020 23:00:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2020-01-11-blogging-over-ssh/</guid>
+      <description>&lt;p&gt;Wieder mal liegt dieses Blog etwas brach. Bisher hatte ich mit einem iOS Shortcut Workflow gebloggt, der aber irgendwie nicht mehr funktionierte. Ich hatte den Ablauf noch mal angepasst, technisch funktionierte es wieder, aber praktikabel war es eher nicht.&lt;/p&gt;
+&lt;p&gt;Mal wieder kurz googeln, wie andere das Problem gelöst haben, bin ich auf den &lt;a href=&#34;https://rosemaryorchard.com/blog/workflow-upload-blog-post-via-ssh/&#34; target=&#34;_blank&#34; &gt;Beitrag&lt;/a&gt; von &lt;a href=&#34;https://rosemaryorchard.com&#34; target=&#34;_blank&#34; &gt;Rosemary Orchard&lt;/a&gt; gestolpert.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;This Workflow takes advantage of the stdin input option for the Run Script Over SSH action, in simple terms it means that you can give this action input as well as using variables as input in the script section. – &lt;a href=&#34;https://rosemaryorchard.com/blog/workflow-upload-blog-post-via-ssh/&#34; target=&#34;_blank&#34; &gt;Rosemary Orchard von 27. August 2018&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Wieder mal liegt dieses Blog etwas brach. Bisher hatte ich mit einem iOS Shortcut Workflow gebloggt, der aber irgendwie nicht mehr funktionierte. Ich hatte den Ablauf noch mal angepasst, technisch funktionierte es wieder, aber praktikabel war es eher nicht.</p>
+<p>Mal wieder kurz googeln, wie andere das Problem gelöst haben, bin ich auf den <a href="https://rosemaryorchard.com/blog/workflow-upload-blog-post-via-ssh/" target="_blank" >Beitrag</a> von <a href="https://rosemaryorchard.com" target="_blank" >Rosemary Orchard</a> gestolpert.</p>
+<blockquote>
+<p>This Workflow takes advantage of the stdin input option for the Run Script Over SSH action, in simple terms it means that you can give this action input as well as using variables as input in the script section. – <a href="https://rosemaryorchard.com/blog/workflow-upload-blog-post-via-ssh/" target="_blank" >Rosemary Orchard von 27. August 2018</a></p>
+</blockquote>
+<p>Ich schreibe meine Beiträge in einer App meiner Wahl (aktuell iA Writer) und veröffentliche dann mit dem Workflow.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Kontinuierlicher Pflege</title>
+      <link>https://maik.io/notes/2019-12-14-kontinuierlicher-pflege/</link>
+      <pubDate>Sat, 14 Dec 2019 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2019-12-14-kontinuierlicher-pflege/</guid>
+      <description>&lt;p&gt;Mein Blog läuft schon lange nicht mehr mit WordPress und trotzdem werde ich immer noch sehr regelmäßig um Hilfe bei einer eingestaubten WordPress-Installation gebeten. Da kommt mir der &lt;a href=&#34;https://www.perun.net/2019/12/09/pflege-wartung-wordpress-website/&#34; target=&#34;_blank&#34; &gt;Artikel&lt;/a&gt; von &lt;a href=&#34;https://stricknaht.de/&#34; target=&#34;_blank&#34; &gt;Thordis Bonfranchi-Simović&lt;/a&gt; sehr recht. Sie umschreibt, was nötig ist, um eine WordPress-Seite gut zu warten.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Eine WordPress-Website benötigt, auch wenn sich inhaltlich nichts ändert, kontinuierliche Pflege. Es ist ein bisschen so wie mit einem Garten, ab und zu muss halt doch der Rasen gemäht und die Hecke geschnitten werden.&lt;br&gt;
+– Thordis Bonfranchi-Simović am &lt;a href=&#34;https://www.perun.net/2019/12/09/pflege-wartung-wordpress-website/&#34; target=&#34;_blank&#34; &gt;9. Dezember 2019&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Mein Blog läuft schon lange nicht mehr mit WordPress und trotzdem werde ich immer noch sehr regelmäßig um Hilfe bei einer eingestaubten WordPress-Installation gebeten. Da kommt mir der <a href="https://www.perun.net/2019/12/09/pflege-wartung-wordpress-website/" target="_blank" >Artikel</a> von <a href="https://stricknaht.de/" target="_blank" >Thordis Bonfranchi-Simović</a> sehr recht. Sie umschreibt, was nötig ist, um eine WordPress-Seite gut zu warten.</p>
+<blockquote>
+<p>Eine WordPress-Website benötigt, auch wenn sich inhaltlich nichts ändert, kontinuierliche Pflege. Es ist ein bisschen so wie mit einem Garten, ab und zu muss halt doch der Rasen gemäht und die Hecke geschnitten werden.<br>
+– Thordis Bonfranchi-Simović am <a href="https://www.perun.net/2019/12/09/pflege-wartung-wordpress-website/" target="_blank" >9. Dezember 2019</a></p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Ciao Kirby CMS</title>
+      <link>https://maik.io/notes/2019-02-22-ciao-kirby-cms/</link>
+      <pubDate>Fri, 22 Feb 2019 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2019-02-22-ciao-kirby-cms/</guid>
+      <description>&lt;p&gt;Nachdem sich &lt;a href=&#34;https://twitter.com/bastianallgeier?lang=de&#34; target=&#34;_blank&#34; &gt;Bastian Allgeier&lt;/a&gt; entschieden hat, dass &lt;a href=&#34;https://getkirby.com&#34; target=&#34;_blank&#34; &gt;Kirby CMS&lt;/a&gt; nicht mehr für private kleine Blogs &lt;a href=&#34;https://twitter.com/getkirby/status/1085626654511239173&#34; target=&#34;_blank&#34; &gt;gedacht ist&lt;/a&gt;, habe ich nach Alternativen gesucht.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Yes. We know that Kirby might no longer work for personal small sites, but the license model didn’t work for us at all as a small team that tries to be sustainable. I’m sorry. – @getkirby &lt;a href=&#34;https://twitter.com/getkirby/status/1085626654511239173&#34; target=&#34;_blank&#34; &gt;16. Jan. 2019&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Denn langfristig wird es für Kirby 2 keinen Support mehr geben, und das bedeutet potenzielle Sicherheitslücken.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Nachdem sich <a href="https://twitter.com/bastianallgeier?lang=de" target="_blank" >Bastian Allgeier</a> entschieden hat, dass <a href="https://getkirby.com" target="_blank" >Kirby CMS</a> nicht mehr für private kleine Blogs <a href="https://twitter.com/getkirby/status/1085626654511239173" target="_blank" >gedacht ist</a>, habe ich nach Alternativen gesucht.</p>
+<blockquote>
+<p>Yes. We know that Kirby might no longer work for personal small sites, but the license model didn’t work for us at all as a small team that tries to be sustainable. I’m sorry. – @getkirby <a href="https://twitter.com/getkirby/status/1085626654511239173" target="_blank" >16. Jan. 2019</a></p>
+</blockquote>
+<p>Denn langfristig wird es für Kirby 2 keinen Support mehr geben, und das bedeutet potenzielle Sicherheitslücken.</p>
+<blockquote>
+<p>We will provide security releases for v2 at least until 31. December 2019. If you need extended support for your projects afterward please get in contact. <a href="mailto:support@getkirby.com" >support@getkirby.com</a> – <a href="https://forum.getkirby.com/t/kirby-3-is-here-faqs-and-more/12309" target="_blank" >Bastian Allgeier</a></p>
+</blockquote>
+<p>Es gibt inzwischen viele <a href="https://de.wikipedia.org/wiki/Flat-File-Content-Management-System" target="_blank" >Flat-File CMS</a>, die wie Kirby auf Markdown setzen. Ich habe mich schlussendlich für <a href="https://getgrav.org" target="_blank" >Grav</a> entschieden. Ich habe zwar auch kurz damit geliebäugelt, wieder zurück zu WordPress zu gehen, aber das erschien mir unklug und wie <a href="https://www.cyon.ch/blog/5-Gruende-warum-ein-Flat-File-CMS-die-bessere-Wahl-ist" target="_blank" >ein Schritt zurück</a>.</p>
+<p>Um die alten Beiträge kompatibel zu Grav zu machen, musste ich nur alle <code>.txt</code>-Files in <code>.md</code> umbenennen und die Formatierung im <em>Header</em> etwas umschreiben.</p>
+<p>Kirby verwendet eine Formatierung, die etwa so aussieht:</p>
+<pre tabindex="0"><code>----
+Title: Ich bin eine Überschrift
+----
+Date: 2019-01-01
+----
+Meta: Hier können Metainformationen stehen
+----
+Text: Text des Blogposts
+</code></pre><p>Grav setzt auf die gleiche Formatierung wie zum Beispiel <a href="https://jekyllrb.com" target="_blank" >Jekyll</a>, also wie folgt:</p>
+<pre tabindex="0"><code>---
+Title: Ich bin eine Überschrift
+Date: 01-01-2019
+Meta: Hier können Metainformationen stehen
+---
+</code></pre><p>Meine erste Überlegung ging hin zu einem Bash- oder Pythonscript. Kurz damit beschäftigt fiel mir auf, dass man das mit Suchen und Ersetzen auch über GUI-Tools lösen kann. Skripte sind nicht immer der beste Workflow, denn wenn ein Skript einmal läuft, verliert man auch schnell den Überblick, was es gerade tut beziehungsweise getan hat.</p>
+<p>Ich habe die Änderung unter macOS mit der App <em>MassReplaceIt</em> von <a href="http://www.hexmonkeysoftware.com" target="_blank" >HexMonkey Software</a> gemacht. Es handelt sich um Freeware, die es gefühlt schon 100 Jahre für den Mac gibt. Sie wird noch gepflegt und funktioniert unter <em>Mojave</em> ausgezeichnet.</p>
+<p>Als Erstes habe ich mir ein Backup angelegt und eine zweite Kopie zum Testen offline auf meinen Mac gezogen. Dann das Verzeichnis der Testumgebung in MassReplaceIt auswählen und schon geht&rsquo;s ans Eingemachte.</p>
+<p>Die unnötigen Bindestriche bekommt man ziemlich einfach weg, aber wie sieht es mit dem Datum aus? Das ist mit <a href="https://de.wikipedia.org/wiki/Regul%C3%A4rer_Ausdruck" target="_blank" >Regulären Ausdrücken</a> auch nicht schwer. Damit habe ich schon mal gearbeitet. Wer damit noch nie in Kontakt kam, lernt das auch innerhalb eines Nachmittags. Über Onlinetools kann man das auch erst mal üben bzw. testen. Ich habe auf <a href="https://regexr.com" target="_blank" >regexr.com</a> getestet und als ich auch das Datum umschreiben konnte, auch das in der Testumgebung geändert.</p>
+<p><img loading="lazy" decoding="async" src="https://file.maik.io/2021/2021-12-bild-von-massreplaceit-und-regulaereren-ausdruecken.png#center" alt="Ein Programm die eine Suche mit regulären Ausdrücken zeigt">
+</p>
+<p>Neben unschönen Dummheiten habe ich noch ein paar Änderungen im Sinne des Datenschutzes mitgeändert. Zum Beispiel binde ich nun keine YouTube-Videos direkt ein, sondern verlinke diese nur noch.</p>
+<p>Nachdem der Content umgewandelt war, musste ich mir ein neues Aussehen für das Blog holen. Ich habe mich für <a href="https://github.com/getgrav/grav-theme-cacti" target="_blank" >Cacti</a> entschieden und schon mal kleinere Änderungen vorgenommen. Nachdem ich das CMS, das Template und den Content hatte, stand der Wechsel von Uberspace 6 auf <a href="https://uberspace.de/whatisu7" target="_blank" >Uberspace 7</a> an. Das hat sich leider sehr gezogen, aber ist nun auch geschafft und das Blog wieder modern unterwegs.</p>
+<p>Welches CMS nutzt du? Schreib mir gerne auf Twitter.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Mobiles Blogging mit Kirby, Coda und Kurzbefehle für iOS</title>
+      <link>https://maik.io/notes/2018-10-24-mobiles-blogging-mit-kirby-coda-und-kurzbefehle-fur-ios/</link>
+      <pubDate>Wed, 24 Oct 2018 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-10-24-mobiles-blogging-mit-kirby-coda-und-kurzbefehle-fur-ios/</guid>
+      <description>&lt;p&gt;Dropbox hat schon vor einigen Wochen angekündigt, sein &lt;a href=&#34;https://www.golem.de/news/cloud-dropbox-faehrt-linux-support-zurueck-1808-136009.html&#34; target=&#34;_blank&#34; &gt;Support für Linuxsysteme einzustellen&lt;/a&gt;. Dieses Blog wird mit &lt;a href=&#34;https://getkirby.com/&#34; target=&#34;_blank&#34; &gt;Kirby CMS&lt;/a&gt; angetrieben und lag bisher &lt;a href=&#34;https://getkirby.com/docs/cookbook/dropbox&#34; target=&#34;_blank&#34; &gt;in meiner Dropbox, synchronisiert mit meinem Uberspace&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Viel zu lange habe ich gewartet, um mir eine Alternative zu überlegen bzw. zu bauen.&lt;/p&gt;
+&lt;p&gt;Wichtig war mir, das mobile Bloggen vom iPhone, da dort 90 Prozent meiner Beiträge entstehen.&lt;/p&gt;
+&lt;p&gt;Also habe ich mir erst mal angesehen, wie andere ihren Workflow aufgebaut haben. Im Grunde sind die Vorgehensweisen bei allen ähnlich.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Dropbox hat schon vor einigen Wochen angekündigt, sein <a href="https://www.golem.de/news/cloud-dropbox-faehrt-linux-support-zurueck-1808-136009.html" target="_blank" >Support für Linuxsysteme einzustellen</a>. Dieses Blog wird mit <a href="https://getkirby.com/" target="_blank" >Kirby CMS</a> angetrieben und lag bisher <a href="https://getkirby.com/docs/cookbook/dropbox" target="_blank" >in meiner Dropbox, synchronisiert mit meinem Uberspace</a>.</p>
+<p>Viel zu lange habe ich gewartet, um mir eine Alternative zu überlegen bzw. zu bauen.</p>
+<p>Wichtig war mir, das mobile Bloggen vom iPhone, da dort 90 Prozent meiner Beiträge entstehen.</p>
+<p>Also habe ich mir erst mal angesehen, wie andere ihren Workflow aufgebaut haben. Im Grunde sind die Vorgehensweisen bei allen ähnlich.</p>
+<ul>
+<li><a href="https://www.macstories.net/ios/publishing-articles-to-wordpress-with-workflow-on-ios/" target="_blank" >FEDERICO VITICCI</a></li>
+<li><a href="https://danieldavidwallace.com/2016/01/17/blogging-on-an-ipad-with-workflow-ulysses-and-drafts/" target="_blank" >Daniel David Wallace</a></li>
+<li><a href="https://medium.com/@meeq/microblogging-on-ios-with-jekyll-using-working-copy-app-and-workflow-app-77684dabe77e" target="_blank" >Christopher Bonhage</a></li>
+<li><a href="https://www.jordanmerrick.com/posts/some-workflows-for-working-copy" target="_blank" >Jordan Merrick</a></li>
+</ul>
+<p>Die ersten zwei Links kommen nicht infrage, weil sie <a href="https://de.wordpress.org" target="_blank" >WordPress</a> als Bloggingplattform voraussetzen. Ich nutze Kirby und möchte aktuell nicht zurück zu WordPress.</p>
+<p>Die folgenden zwei setzen <a href="https://jekyllrb.com" target="_blank" >Jekyll</a> als Bloggingplattform ein, ein dateibasiertes System, genauso wie bei Kirby. Jekyll läuft auch auf <a href="http://github.com/" target="_blank" >GitHub</a>, daher wird <a href="https://de.wikipedia.org/wiki/Git" target="_blank" >Git</a> als Versionskontrolle und Übertragungstechnik genutzt.</p>
+<p>Bevor ich Git einsetze, möchte ich das erst mal komplett verstanden haben. Also habe ich mir den <a href="https://www.youtube.com/watch?v=Nkz7TnhFvWU&amp;list=PL58qjcU5nk8s-UQHfzeVajBDwkbWqwSc6" target="_blank" >Crashkurs von Brotcrunsher auf YouTube</a> angesehen. Fazit? Git ist super für die Entwicklung von Software oder zur Verwaltung von großen Projekten. Für ein kleines Kirby-Blog aber total überdimensioniert. Ich benötige im Grunde ja nur eine Übertragung von iOS zum Server.</p>
+<p>Also habe ich mir folgenden sehr einfachen Workflow zusammengeschrieben. Er fasst ein Zitat zusammen, erstellt mir schon den benötigten Ordner samt <code>article.txt</code> und öffnet <a href="https://panic.com/coda-ios/" target="_blank" >Coda für iOS</a>. Zusätzlich werden Metadaten des zitierten Artikels gesammelt und als Backup in der iCloud abgelegt.</p>
+<p><a href="https://www.icloud.com/shortcuts/1ca235b2c8b940bba26d988bc77058b0" target="_blank" >Download des Kurzbefehls</a></p>
+<p>Der Shortcut ist auf meine Bedürfnisse angepasst, aber vielleicht kann ja trotzdem jemand was damit anfangen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Runs and jumps over a log</title>
+      <link>https://maik.io/notes/2018-10-14-runs-and-jumps-over-a-log/</link>
+      <pubDate>Sun, 14 Oct 2018 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-10-14-runs-and-jumps-over-a-log/</guid>
+      <description>&lt;p&gt;Neues aus dem Hause Boston Dynamics, diesmal haben die Jungs &lt;a href=&#34;__GHOST_URL__/blog/28-gelenke&#34; &gt;Atlas&lt;/a&gt; Parkour beigebracht.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;In a video published by Boston Dynamics on Thursday, Atlas runs and jumps over a log — no big deal, as we’ve seen it do this before — then nimbly hops up a series of platforms.  – Isobel Asher Hamilton am &lt;a href=&#34;https://www.businessinsider.de/boston-dynamics-atlas-robot-do-parkour-2018-10&#34; target=&#34;_blank&#34; &gt;12. Oktober 2018&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Das genannte Video findet ihr wie immer &lt;a href=&#34;https://www.youtube.com/watch?v=LikxFZZO2sk&#34; target=&#34;_blank&#34; &gt;auf YouTube&lt;/a&gt;.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Neues aus dem Hause Boston Dynamics, diesmal haben die Jungs <a href="__GHOST_URL__/blog/28-gelenke" >Atlas</a> Parkour beigebracht.</p>
+<blockquote>
+<p>In a video published by Boston Dynamics on Thursday, Atlas runs and jumps over a log — no big deal, as we’ve seen it do this before — then nimbly hops up a series of platforms.  – Isobel Asher Hamilton am <a href="https://www.businessinsider.de/boston-dynamics-atlas-robot-do-parkour-2018-10" target="_blank" >12. Oktober 2018</a></p>
+</blockquote>
+<p>Das genannte Video findet ihr wie immer <a href="https://www.youtube.com/watch?v=LikxFZZO2sk" target="_blank" >auf YouTube</a>.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Lojax getaufte UEFI-Rootkit</title>
+      <link>https://maik.io/notes/2018-09-26-lojax-getaufte-uefi-rootkit/</link>
+      <pubDate>Wed, 26 Sep 2018 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-09-26-lojax-getaufte-uefi-rootkit/</guid>
+      <description>&lt;p&gt;Forscher von &lt;a href=&#34;https://www.eset.com/de/&#34; target=&#34;_blank&#34; &gt;Eset&lt;/a&gt; fanden ein Rootkit, das direkt vom BIOS aus Windows-Systeme angreift bzw. manipuliert.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Das von Eset Lojax getaufte UEFI-Rootkit beruht auf einer Technik und Software, die Lojack, früher bekannt als Computrace, als Diebstahlsicherung einsetzt. Dabei injiziert ein UEFI-BIOS-Modul beim Booten des Systems Überwachungssoftware in Windows, bevor dieses überhaupt gestartet ist. So kann Malware selbst eine Windows-Neuinstallation oder einen Austausch der Festplatte überleben. – Jürgen Schmidt am &lt;a href=&#34;https://www.heise.de/security/meldung/Lojax-Der-Spion-der-aus-dem-BIOS-kam-4175535.html&#34; target=&#34;_blank&#34; &gt;27. September 2018&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Forscher von <a href="https://www.eset.com/de/" target="_blank" >Eset</a> fanden ein Rootkit, das direkt vom BIOS aus Windows-Systeme angreift bzw. manipuliert.</p>
+<blockquote>
+<p>Das von Eset Lojax getaufte UEFI-Rootkit beruht auf einer Technik und Software, die Lojack, früher bekannt als Computrace, als Diebstahlsicherung einsetzt. Dabei injiziert ein UEFI-BIOS-Modul beim Booten des Systems Überwachungssoftware in Windows, bevor dieses überhaupt gestartet ist. So kann Malware selbst eine Windows-Neuinstallation oder einen Austausch der Festplatte überleben. – Jürgen Schmidt am <a href="https://www.heise.de/security/meldung/Lojax-Der-Spion-der-aus-dem-BIOS-kam-4175535.html" target="_blank" >27. September 2018</a></p>
+</blockquote>
+<p>Ich wiederhole mich, <em>alles ist unsicher</em>. <a href="__GHOST_URL__/blog/automatisierte-eingabe-von-befehlen" >USB-Kabel</a>, WLAN, <a href="__GHOST_URL__/blog/mitschneiden-von-bluetooth-low-energy-verbindungen" >Bluetooth</a>, BIOS!</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Schwer zu verifizieren</title>
+      <link>https://maik.io/notes/2018-07-04-schwer-zu-verifizieren/</link>
+      <pubDate>Wed, 04 Jul 2018 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-07-04-schwer-zu-verifizieren/</guid>
+      <description>&lt;p&gt;Stefan Voss hat für die DPA ein paar Regeln zum Umgang mit Meldungen und Recherche in sozialen Netzwerken veröffentlicht.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Es ist leicht zu falsifizieren, aber schwer zu verifizieren – DPA am &lt;a href=&#34;https://innovation.dpa.com/2018/07/03/grundregeln-verifikation/&#34; target=&#34;_blank&#34; &gt;3. Juli 2018&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Wer sich in solchen Netzwerken tummelt und bloggt oder einfach nicht alles blind glauben will, sollte den Artikel gelesen haben.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Stefan Voss hat für die DPA ein paar Regeln zum Umgang mit Meldungen und Recherche in sozialen Netzwerken veröffentlicht.</p>
+<blockquote>
+<p>Es ist leicht zu falsifizieren, aber schwer zu verifizieren – DPA am <a href="https://innovation.dpa.com/2018/07/03/grundregeln-verifikation/" target="_blank" >3. Juli 2018</a></p>
+</blockquote>
+<p>Wer sich in solchen Netzwerken tummelt und bloggt oder einfach nicht alles blind glauben will, sollte den Artikel gelesen haben.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

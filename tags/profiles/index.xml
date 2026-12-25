@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>profiles on maik.io</title>
+    <link>https://maik.io/tags/profiles/</link>
+    <description>Recent content in profiles on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Mon, 02 Dec 2024 16:47:20 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/profiles/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Plex: Authentifizierung im lokalen Netzwerk deaktivieren</title>
+      <link>https://maik.io/notes/2024-12-02-plex-authentifizierung-im-lokalen-netzwerk-deaktivieren/</link>
+      <pubDate>Mon, 02 Dec 2024 16:47:20 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-12-02-plex-authentifizierung-im-lokalen-netzwerk-deaktivieren/</guid>
+      <description>&lt;p&gt;Ein interessanter Hinweis, den ich im Artikel »&lt;a href=&#34;https://stadt-bremerhaven.de/plex-authentifizierung-im-lokalen-netzwerk-deaktivieren/&#34; title=&#34;Plex-Authentifizierung im lokalen Netzwerk deaktivieren&#34; target=&#34;_blank&#34; &gt;Plex-Authentifizierung im lokalen Netzwerk deaktivieren&lt;/a&gt;« auf stadt-bremerhaven.de entdeckt habe: In den Plex-Einstellungen gibt es die Möglichkeit, die Authentifizierung im lokalen Netzwerk zu deaktivieren. Navigiere dazu zu &lt;code&gt;Einstellungen&lt;/code&gt; &amp;gt; &lt;code&gt;Netzwerk&lt;/code&gt; und gib unter &lt;code&gt;Liste der IP-Adressen und Netzwerke, die keine Authentifizierung benötigen&lt;/code&gt; die IP &lt;code&gt;192.168.178.1/255.255.255.0&lt;/code&gt; ein, wenn du eine FRITZ!Box als Router verwendest.&lt;/p&gt;
+&lt;p&gt;Zugegeben, dies kann die Sicherheit etwas verringern. Doch mit einer robusten Firewall und einem zuverlässigen Netzwerkscanner behalte ich mein Netzwerk stets im Auge.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Ein interessanter Hinweis, den ich im Artikel »<a href="https://stadt-bremerhaven.de/plex-authentifizierung-im-lokalen-netzwerk-deaktivieren/" title="Plex-Authentifizierung im lokalen Netzwerk deaktivieren" target="_blank" >Plex-Authentifizierung im lokalen Netzwerk deaktivieren</a>« auf stadt-bremerhaven.de entdeckt habe: In den Plex-Einstellungen gibt es die Möglichkeit, die Authentifizierung im lokalen Netzwerk zu deaktivieren. Navigiere dazu zu <code>Einstellungen</code> &gt; <code>Netzwerk</code> und gib unter <code>Liste der IP-Adressen und Netzwerke, die keine Authentifizierung benötigen</code> die IP <code>192.168.178.1/255.255.255.0</code> ein, wenn du eine FRITZ!Box als Router verwendest.</p>
+<p>Zugegeben, dies kann die Sicherheit etwas verringern. Doch mit einer robusten Firewall und einem zuverlässigen Netzwerkscanner behalte ich mein Netzwerk stets im Auge.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>european technology on maik.io</title>
+    <link>https://maik.io/tags/european-technology/</link>
+    <description>Recent content in european technology on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Wed, 26 Feb 2025 06:22:28 +0000</lastBuildDate>
+    <atom:link href="https://maik.io/tags/european-technology/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Völlig autark weiterlaufen</title>
+      <link>https://maik.io/notes/2025-02-26-voellig-autark-weiterlaufen/</link>
+      <pubDate>Wed, 26 Feb 2025 06:22:28 +0000</pubDate>
+      <guid>https://maik.io/notes/2025-02-26-voellig-autark-weiterlaufen/</guid>
+      <description>&lt;p&gt;Der Artikel »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/wie-delos-und-sap-an-der-digitalen-festung-bauen&#34; title=&#34;Wie Delos und SAP an der „digitalen Festung“ bauen - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;Wie Delos und SAP an der „digitalen Festung“ bauen&lt;/a&gt;« von Benjamin Hilbricht für tagesspiegel.de wirft einige fragwürdige Behauptungen zur Delos-Cloud auf – hinter einer Paywall versteckt, werden Versprechen gemacht, die einer genaueren Betrachtung kaum standhalten.&lt;/p&gt;
+&lt;p&gt;Ein besonders bemerkenswerter Abschnitt:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Doch auch solche Zweifel will Delos ausräumen. „Jedes einzelne Update läuft durch ein vom BSI freigegebenes Gateway und wird durch uns und das BSI geprüft“, sagt Hagl. „Falls es einmal eine technische Situation gibt, für die es Spezialisten aus den USA braucht, dann guckt dabei immer jemand über die Schulter.“&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Der Artikel »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/wie-delos-und-sap-an-der-digitalen-festung-bauen" title="Wie Delos und SAP an der „digitalen Festung“ bauen - Tagesspiegel Background" target="_blank" >Wie Delos und SAP an der „digitalen Festung“ bauen</a>« von Benjamin Hilbricht für tagesspiegel.de wirft einige fragwürdige Behauptungen zur Delos-Cloud auf – hinter einer Paywall versteckt, werden Versprechen gemacht, die einer genaueren Betrachtung kaum standhalten.</p>
+<p>Ein besonders bemerkenswerter Abschnitt:</p>
+<blockquote>
+<p>Doch auch solche Zweifel will Delos ausräumen. „Jedes einzelne Update läuft durch ein vom BSI freigegebenes Gateway und wird durch uns und das BSI geprüft“, sagt Hagl. „Falls es einmal eine technische Situation gibt, für die es Spezialisten aus den USA braucht, dann guckt dabei immer jemand über die Schulter.“</p>
+</blockquote>
+<p>Die Vorstellung, dass für jede technische Herausforderung tatsächlich Spezialisten aus den USA eingeflogen werden, erscheint wenig plausibel. In der Praxis wird ein solcher Support wohl remote erfolgen – ganz ohne physische Aufsicht vor Ort.</p>
+<p>Ein weiteres fragwürdiges Versprechen folgt hier:</p>
+<blockquote>
+<p>All das soll dazu dienen, die strengen Sicherheitsanforderungen der deutschen Verwaltung zu erfüllen. Und was ist, wenn Donald Trump anordnet, dass Microsoft künftig keine Services mehr an Deutschland liefern darf? „Im extremen Krisenfall kann Delos Cloud völlig autark weiterlaufen, selbst wenn Microsoft in den USA gezwungen würde, Dienste abzuschalten“, verspricht Hagl. „Das kann niemand sonst.“</p>
+</blockquote>
+<p>Die Aussage suggeriert, dass eine Microsoft-basierte Cloud einfach ohne jegliche Updates weiterlaufen könnte – und das, obwohl regelmäßig neue Sicherheitslücken bekannt werden. Es liegt nahe, sich zu fragen, ob diese Lücken bewusst als potenzielle Hintertüren bestehen bleiben.</p>
+<p>Natürlich sind weder tiefgehende Sicherheitskenntnisse noch Expertenwissen in der Microsoft-Welt erforderlich, um skeptisch zu sein. Wer regelmäßig IT-Nachrichten verfolgt, dürfte Zweifel daran haben, dass diese Cloud tatsächlich dem US-amerikanischen Cloud Act entgehen kann.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

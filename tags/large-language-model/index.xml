@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>large-language model on maik.io</title>
+    <link>https://maik.io/tags/large-language-model/</link>
+    <description>Recent content in large-language model on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Thu, 17 Oct 2024 06:29:00 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/large-language-model/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Nicht zu echtem logischen Denken fähig</title>
+      <link>https://maik.io/notes/2024-10-17-nicht-zu-echtem-logischen-denken-faehig/</link>
+      <pubDate>Thu, 17 Oct 2024 06:29:00 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-10-17-nicht-zu-echtem-logischen-denken-faehig/</guid>
+      <description>&lt;p&gt;Ben Schwan schreibt in »&lt;a href=&#34;https://www.heise.de/news/Apple-Studie-Logisches-Denken-von-KI-kaum-nachweissbar-und-sehr-fragil-9980855.html&#34; title=&#34;KI und logisches Denken: Apple-Forscher zweifeln – und warnen vom 16.10.24, 10:33&#34; target=&#34;_blank&#34; &gt;KI und logisches Denken: Apple-Forscher zweifeln – und warnen&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Insgesamt, so die Hypothese der Apple-Forscher, findet in den Modellen kein logisches Denken statt, was sich bei einer &amp;ldquo;Verwirrung&amp;rdquo; der Modelle durch zusätzliche Informationen zeigt, was wiederum das Ergebnis verschlechtert. &amp;ldquo;Wir vermuten, dass dieser Rückgang auf die Tatsache zurückzuführen ist, dass die derzeitigen LLMs nicht zu echtem logischen Denken fähig sind; stattdessen versuchen sie, die Reasoning-Schritte, die in ihren Trainingsdaten beobachtet wurden, nachzuahmen.&amp;rdquo; Das heißt: Auch eine &amp;ldquo;denkende KI&amp;rdquo; orientiert sich stets an dem, was sie aus den Trainingsdaten kennt.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Ben Schwan schreibt in »<a href="https://www.heise.de/news/Apple-Studie-Logisches-Denken-von-KI-kaum-nachweissbar-und-sehr-fragil-9980855.html" title="KI und logisches Denken: Apple-Forscher zweifeln – und warnen vom 16.10.24, 10:33" target="_blank" >KI und logisches Denken: Apple-Forscher zweifeln – und warnen</a>« für heise.de:</p>
+<blockquote>
+<p>Insgesamt, so die Hypothese der Apple-Forscher, findet in den Modellen kein logisches Denken statt, was sich bei einer &ldquo;Verwirrung&rdquo; der Modelle durch zusätzliche Informationen zeigt, was wiederum das Ergebnis verschlechtert. &ldquo;Wir vermuten, dass dieser Rückgang auf die Tatsache zurückzuführen ist, dass die derzeitigen LLMs nicht zu echtem logischen Denken fähig sind; stattdessen versuchen sie, die Reasoning-Schritte, die in ihren Trainingsdaten beobachtet wurden, nachzuahmen.&rdquo; Das heißt: Auch eine &ldquo;denkende KI&rdquo; orientiert sich stets an dem, was sie aus den Trainingsdaten kennt.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Greifen stets auf kontextuelles Lernen zurück</title>
+      <link>https://maik.io/notes/2024-08-14-greifen-stets-auf-kontextuelles-lernen-zurueck/</link>
+      <pubDate>Wed, 14 Aug 2024 22:01:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-08-14-greifen-stets-auf-kontextuelles-lernen-zurueck/</guid>
+      <description>&lt;p&gt;Anika Reckeweg schreibt in »&lt;a href=&#34;https://www.heise.de/news/Studie-Grosse-Sprachmodelle-sind-von-menschlichem-Denken-noch-weit-entfernt-9832168.html&#34; title=&#34;Studie: Sprachmodelle wachsen nicht über sich hinaus&#34; target=&#34;_blank&#34; &gt;Sprachmodelle wachsen nicht über sich hinaus&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Laut einem Forschungsteam der Technischen Universität (TU) Darmstadt und der University of Bath führt Skalierung von Großen Sprachmodellen (Large Language Models, LLM) nicht dazu, dass diese eigenständig Fähigkeiten entwickeln, die ihnen nicht antrainiert wurden. Die LLMs greifen stets auf kontextuelles Lernen zurück.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Selbes Thema, andere Quelle:&lt;/p&gt;
+&lt;p&gt;Silke Paradowski schreibt in &lt;a href=&#34;https://idw-online.de/de/news838047&#34; title=&#34;Doch (noch) kein selbstständiges, komplexes Denken: Studie unter Leitung der TU zeigt Begrenztheit von ChatGPT ＆ Co.&#34; target=&#34;_blank&#34; &gt;Doch (noch) kein selbstständiges, komplexes Denken: Studie unter Leitung der TU zeigt Begrenztheit von ChatGPT ＆ Co.&lt;/a&gt; für idw-online.de:&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Anika Reckeweg schreibt in »<a href="https://www.heise.de/news/Studie-Grosse-Sprachmodelle-sind-von-menschlichem-Denken-noch-weit-entfernt-9832168.html" title="Studie: Sprachmodelle wachsen nicht über sich hinaus" target="_blank" >Sprachmodelle wachsen nicht über sich hinaus</a>« für heise.de:</p>
+<blockquote>
+<p>Laut einem Forschungsteam der Technischen Universität (TU) Darmstadt und der University of Bath führt Skalierung von Großen Sprachmodellen (Large Language Models, LLM) nicht dazu, dass diese eigenständig Fähigkeiten entwickeln, die ihnen nicht antrainiert wurden. Die LLMs greifen stets auf kontextuelles Lernen zurück.</p>
+</blockquote>
+<p>Selbes Thema, andere Quelle:</p>
+<p>Silke Paradowski schreibt in <a href="https://idw-online.de/de/news838047" title="Doch (noch) kein selbstständiges, komplexes Denken: Studie unter Leitung der TU zeigt Begrenztheit von ChatGPT ＆ Co." target="_blank" >Doch (noch) kein selbstständiges, komplexes Denken: Studie unter Leitung der TU zeigt Begrenztheit von ChatGPT ＆ Co.</a> für idw-online.de:</p>
+<blockquote>
+<p>Die Autor:innen der aktuellen Studie kommen nun allerdings zu dem Schluss, dass es für die mutmaßliche Entwicklung eines differenzierten Denkvermögens der Modelle keine Beweise gebe. Stattdessen erlangten die LLMs die oberflächliche Fertigkeit, relativ einfachen Anweisungen zu folgen, wie die Forschenden zeigten. Von dem, was Menschen können, seien die Systeme noch weit entfernt. Die Studie wurde von TU-Informatikprofessorin Iryna Gurevych und ihrem Kollegen Dr. Harish Tayyar Madabushi von der University of Bath in Großbritannien geleitet.</p>
+</blockquote>
+<p>Im <a href="https://maik.io/notes/2023-07-04-keine-echte-disruption/" target="_blank" >Juli 2023</a> habe ich bereits einen Artikel verlinkt, der zu ähnlichen Erkenntnissen kam – allerdings ohne die Unterstützung einer Studie. Auch im <a href="https://maik.io/notes/2023-12-10-keine-ki/" target="_blank" >Dezember 2023</a> habe ich einen Artikel geteilt, der die Thematik der KI gut erklärt, obwohl er ebenfalls ohne Studien auskam. Es ist erfreulich zu sehen, dass diese Ansichten nun durch fundierte Studien gestützt werden können.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>More data to train</title>
+      <link>https://maik.io/notes/2024-05-12-more-data-to-train/</link>
+      <pubDate>Sun, 12 May 2024 19:32:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-05-12-more-data-to-train/</guid>
+      <description>&lt;p&gt;Interessanter Fakt: Whisper von OpenAI wurde nur entwickelt, weil das Unternehmen bereits alle brauchbaren Texte im Internet kopiert, analysiert und zur Schulung ihres LLM genutzt hat. Mit Whisper konnten sie die Audiospuren von YouTube-Videos transkribieren und ebenfalls für ihre Schulung nutzen.&lt;/p&gt;
+&lt;p&gt;indiatimes.com schreibt in »&lt;a href=&#34;https://economictimes.indiatimes.com/tech/technology/how-tech-giants-cut-corners-to-harvest-data-for-ai/articleshow/109093168.cms&#34; title=&#34;How tech giants cut corners to harvest data for AI&#34; target=&#34;_blank&#34; &gt;How tech giants cut corners to harvest data for AI&lt;/a&gt;«:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;The artificial intelligence lab had exhausted every reservoir of reputable English-language text on the internet as it developed its latest AI system. It needed more data to train the next version of its technology &amp;ndash; lots more.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Interessanter Fakt: Whisper von OpenAI wurde nur entwickelt, weil das Unternehmen bereits alle brauchbaren Texte im Internet kopiert, analysiert und zur Schulung ihres LLM genutzt hat. Mit Whisper konnten sie die Audiospuren von YouTube-Videos transkribieren und ebenfalls für ihre Schulung nutzen.</p>
+<p>indiatimes.com schreibt in »<a href="https://economictimes.indiatimes.com/tech/technology/how-tech-giants-cut-corners-to-harvest-data-for-ai/articleshow/109093168.cms" title="How tech giants cut corners to harvest data for AI" target="_blank" >How tech giants cut corners to harvest data for AI</a>«:</p>
+<blockquote>
+<p>The artificial intelligence lab had exhausted every reservoir of reputable English-language text on the internet as it developed its latest AI system. It needed more data to train the next version of its technology &ndash; lots more.</p>
+</blockquote>
+<p>Ich sehe voraus: Podcasts wurden vermutlich auch schon analysiert. Chats und Daten von Assistenten wie Alexa oder Siri könnten folgen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Weiterhin gefragt</title>
+      <link>https://maik.io/notes/2024-04-26-weiterhin-gefragt/</link>
+      <pubDate>Fri, 26 Apr 2024 15:21:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-04-26-weiterhin-gefragt/</guid>
+      <description>&lt;p&gt;David Gutensohn schreibt in »&lt;a href=&#34;https://www.zeit.de/arbeit/2024-04/chatgpt-remote-work-portale-stellenausschreibungen-einfluss&#34; title=&#34;ChatGPT: Welche Jobs ChatGPT bereits ersetzt&#34; target=&#34;_blank&#34; &gt;ChatGPT: Welche Jobs ChatGPT bereits ersetzt&lt;/a&gt;« für zeit.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Überraschend ist, dass sogar in manchen Branchen die Zahl der Anfragen zunehmen, in denen man einen negativen Effekt durch ChatGPT erwartet hätte. Beispielsweise im Kundenservice, der automatisiert werden könnte. Dort steigt die Zahl die Stellenausschreibungen an. Ähnlich wie in Jobs in der Videoproduktion, im Grafikdesign und sogar der Fotografie. Diese Tätigkeiten bleiben trotz ChatGPT weiterhin gefragt.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>David Gutensohn schreibt in »<a href="https://www.zeit.de/arbeit/2024-04/chatgpt-remote-work-portale-stellenausschreibungen-einfluss" title="ChatGPT: Welche Jobs ChatGPT bereits ersetzt" target="_blank" >ChatGPT: Welche Jobs ChatGPT bereits ersetzt</a>« für zeit.de:</p>
+<blockquote>
+<p>Überraschend ist, dass sogar in manchen Branchen die Zahl der Anfragen zunehmen, in denen man einen negativen Effekt durch ChatGPT erwartet hätte. Beispielsweise im Kundenservice, der automatisiert werden könnte. Dort steigt die Zahl die Stellenausschreibungen an. Ähnlich wie in Jobs in der Videoproduktion, im Grafikdesign und sogar der Fotografie. Diese Tätigkeiten bleiben trotz ChatGPT weiterhin gefragt.</p>
+</blockquote>
+<p>Auch der Einbruch in der Produktion von Textinhalten wird sich wieder normalisieren. LLMs sind nicht das Allheilmittel, sie sind immer noch eine Blackbox was Urheberschaft angeht.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Herausforderungen und Belohnungen</title>
+      <link>https://maik.io/notes/2024-04-16-herausforderungen-und-belohnungen/</link>
+      <pubDate>Tue, 16 Apr 2024 20:20:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-04-16-herausforderungen-und-belohnungen/</guid>
+      <description>&lt;p&gt;»&lt;a href=&#34;https://blog.mozilla.org/en/mozilla/ai/open-source-llms-large-language-models-mozilla-ai/&#34; title=&#34;Open Source In The Age Of LLMs | The Mozilla Blog&#34; target=&#34;_blank&#34; &gt;Open Source In The Age Of LLMs&lt;/a&gt;« ist ein anregender Artikel, der die Reise und Erkenntnisse des Mozilla.ai-Teams im Bereich der offenen Zusammenarbeit rund um große Sprachmodelle (LLMs) darstellt. Der Autor Vicki Boykis diskutiert die Herausforderungen und Belohnungen der Beteiligung an Open-Source-Projekten und teilt wichtige Lehren, die er in diesem Prozess gelernt hat. Darüber hinaus illustriert er, wie die Kultur im Open-Source-Bereich ein inspirierendes Umfeld für kontinuierliches Lernen und Entwicklung schafft.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>»<a href="https://blog.mozilla.org/en/mozilla/ai/open-source-llms-large-language-models-mozilla-ai/" title="Open Source In The Age Of LLMs | The Mozilla Blog" target="_blank" >Open Source In The Age Of LLMs</a>« ist ein anregender Artikel, der die Reise und Erkenntnisse des Mozilla.ai-Teams im Bereich der offenen Zusammenarbeit rund um große Sprachmodelle (LLMs) darstellt. Der Autor Vicki Boykis diskutiert die Herausforderungen und Belohnungen der Beteiligung an Open-Source-Projekten und teilt wichtige Lehren, die er in diesem Prozess gelernt hat. Darüber hinaus illustriert er, wie die Kultur im Open-Source-Bereich ein inspirierendes Umfeld für kontinuierliches Lernen und Entwicklung schafft.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Grok</title>
+      <link>https://maik.io/notes/2024-03-18-grok/</link>
+      <pubDate>Mon, 18 Mar 2024 22:22:22 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-03-18-grok/</guid>
+      <description>&lt;p&gt;Grok ist ein LLM oder Chatbot, das von xAI entwickelt wurde. xAI hat angekündigt, den Quellcode von Grok zu veröffentlichen. Interessierte können das Projekt auf &lt;a href=&#34;https://github.com/xai-org/grok-1&#34; title=&#34;GitHub - xai-org/grok-1: Grok open release&#34; target=&#34;_blank&#34; &gt;GitHub&lt;/a&gt; finden und damit interagieren. Forscher und Entwickler können an dem Projekt teilnehmen und Einfluss darauf nehmen, in welche Richtung sich Grok entwickelt.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Grok ist ein LLM oder Chatbot, das von xAI entwickelt wurde. xAI hat angekündigt, den Quellcode von Grok zu veröffentlichen. Interessierte können das Projekt auf <a href="https://github.com/xai-org/grok-1" title="GitHub - xai-org/grok-1: Grok open release" target="_blank" >GitHub</a> finden und damit interagieren. Forscher und Entwickler können an dem Projekt teilnehmen und Einfluss darauf nehmen, in welche Richtung sich Grok entwickelt.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

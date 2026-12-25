@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>vimeo on maik.io</title>
+    <link>https://maik.io/tags/vimeo/</link>
+    <description>Recent content in vimeo on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Sun, 26 May 2019 20:15:00 +0000</lastBuildDate>
+    <atom:link href="https://maik.io/tags/vimeo/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Vimeo doppelte Geschwindigkeit</title>
+      <link>https://maik.io/notes/2019-05-26-vimeo-doppelte-geschwindigkeit/</link>
+      <pubDate>Sun, 26 May 2019 20:15:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2019-05-26-vimeo-doppelte-geschwindigkeit/</guid>
+      <description>&lt;p&gt;Heute habe ich gelernt, wie man mit der Konsole im Browser im Grunde jedes HTML-Video in zweifacher oder 1,25-facher Geschwindigkeit abspielen kann.&lt;/p&gt;
+&lt;p&gt;Dazu öffnet man die Konsole des Browsers. Auf dem Mac unter Safari findet ihr diese unter &lt;code&gt;Entwickler &amp;gt; Javascript Konsole einblenden&lt;/code&gt;.&lt;/p&gt;
+&lt;p&gt;Hier gebt ihr dann folgenden Befehl ein.&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-javascript&#34; data-lang=&#34;javascript&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;kd&#34;&gt;var&lt;/span&gt; &lt;span class=&#34;nx&#34;&gt;video&lt;/span&gt; &lt;span class=&#34;o&#34;&gt;=&lt;/span&gt; &lt;span class=&#34;nb&#34;&gt;document&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;.&lt;/span&gt;&lt;span class=&#34;nx&#34;&gt;getElementsByTagName&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;(&lt;/span&gt;&lt;span class=&#34;s1&#34;&gt;&amp;#39;video&amp;#39;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;)[&lt;/span&gt;&lt;span class=&#34;mi&#34;&gt;0&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;];&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;nx&#34;&gt;video&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;.&lt;/span&gt;&lt;span class=&#34;nx&#34;&gt;playbackRate&lt;/span&gt; &lt;span class=&#34;o&#34;&gt;=&lt;/span&gt; &lt;span class=&#34;mf&#34;&gt;1.25&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Die 1,25 ist der gewünschte Wert für die Geschwindigkeit.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;1.0 = normale Geschwindigkeit&lt;/li&gt;
+&lt;li&gt;1.25 = 1/4 mal schneller &lt;em&gt;(meine Empfehlung)&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;2.0 = doppelt so schnell&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Danke &lt;a href=&#34;https://twitter.com/devdevcharlie/status/1132142623974600705&#34; target=&#34;_blank&#34; &gt;Charlie&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Heute habe ich gelernt, wie man mit der Konsole im Browser im Grunde jedes HTML-Video in zweifacher oder 1,25-facher Geschwindigkeit abspielen kann.</p>
+<p>Dazu öffnet man die Konsole des Browsers. Auf dem Mac unter Safari findet ihr diese unter <code>Entwickler &gt; Javascript Konsole einblenden</code>.</p>
+<p>Hier gebt ihr dann folgenden Befehl ein.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-javascript" data-lang="javascript"><span class="line"><span class="cl"><span class="kd">var</span> <span class="nx">video</span> <span class="o">=</span> <span class="nb">document</span><span class="p">.</span><span class="nx">getElementsByTagName</span><span class="p">(</span><span class="s1">&#39;video&#39;</span><span class="p">)[</span><span class="mi">0</span><span class="p">];</span>
+</span></span><span class="line"><span class="cl"><span class="nx">video</span><span class="p">.</span><span class="nx">playbackRate</span> <span class="o">=</span> <span class="mf">1.25</span><span class="p">;</span>
+</span></span></code></pre></div><p>Die 1,25 ist der gewünschte Wert für die Geschwindigkeit.</p>
+<ul>
+<li>1.0 = normale Geschwindigkeit</li>
+<li>1.25 = 1/4 mal schneller <em>(meine Empfehlung)</em></li>
+<li>2.0 = doppelt so schnell</li>
+</ul>
+<p>Danke <a href="https://twitter.com/devdevcharlie/status/1132142623974600705" target="_blank" >Charlie</a></p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Video: All Consuming Love (Man In A Cat) by Dice Productions</title>
+      <link>https://maik.io/notes/2012-08-26-video-all-consuming-love-man-in-a-cat-by-dice-productions/</link>
+      <pubDate>Sun, 26 Aug 2012 01:34:08 +0000</pubDate>
+      <guid>https://maik.io/notes/2012-08-26-video-all-consuming-love-man-in-a-cat-by-dice-productions/</guid>
+      <description>&lt;h3 id=&#34;vimeocom225107&#34;&gt;&lt;a href=&#34;https://vimeo.com/22510719&#34; target=&#34;_blank&#34; &gt;vimeo.com/225107…&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Etwas schräge Geschichte, dennoch ist das Video super.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<h3 id="vimeocom225107"><a href="https://vimeo.com/22510719" target="_blank" >vimeo.com/225107…</a></h3>
+<p>Etwas schräge Geschichte, dennoch ist das Video super.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Video: Online Now – Die negative Seite der Digital Natives.</title>
+      <link>https://maik.io/notes/2012-08-14-video-online-now-die-negative-seite-der-digital-natives/</link>
+      <pubDate>Tue, 14 Aug 2012 22:24:21 +0000</pubDate>
+      <guid>https://maik.io/notes/2012-08-14-video-online-now-die-negative-seite-der-digital-natives/</guid>
+      <description>&lt;h3 id=&#34;vimeocom428579&#34;&gt;&lt;a href=&#34;https://vimeo.com/42857970&#34; target=&#34;_blank&#34; &gt;vimeo.com/428579…&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Ich denke schon das man mich in den Kreis der &lt;a href=&#34;http://de.wikipedia.org/wiki/Digital_Native&#34; title=&#34;Was sind Digital Native?&#34; target=&#34;_blank&#34; &gt;Digital Natives&lt;/a&gt; zehlen kann. Immer online, permanent erreichtbar, alles muss vertwittert werden. Aber die bunte fröhliche Welt des Internets hat auch seine Schattenseiten, die folgendes Video aufzeigt.&lt;/p&gt;
+&lt;p&gt;{Thank you &lt;a href=&#34;http://www.swblog.me/2012/08/video-online-now/&#34; title=&#34;Video: Online Now.&#34; target=&#34;_blank&#34; &gt;Sebastian&lt;/a&gt;}&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;PS: Ja ich habe mich an einigen Stellen wiedererkannt.&lt;/em&gt;&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<h3 id="vimeocom428579"><a href="https://vimeo.com/42857970" target="_blank" >vimeo.com/428579…</a></h3>
+<p>Ich denke schon das man mich in den Kreis der <a href="http://de.wikipedia.org/wiki/Digital_Native" title="Was sind Digital Native?" target="_blank" >Digital Natives</a> zehlen kann. Immer online, permanent erreichtbar, alles muss vertwittert werden. Aber die bunte fröhliche Welt des Internets hat auch seine Schattenseiten, die folgendes Video aufzeigt.</p>
+<p>{Thank you <a href="http://www.swblog.me/2012/08/video-online-now/" title="Video: Online Now." target="_blank" >Sebastian</a>}</p>
+<p><em>PS: Ja ich habe mich an einigen Stellen wiedererkannt.</em></p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Video: the end by Cam McHarg</title>
+      <link>https://maik.io/notes/2012-07-26-video-the-end-by-cam-mcharg/</link>
+      <pubDate>Thu, 26 Jul 2012 10:01:12 +0000</pubDate>
+      <guid>https://maik.io/notes/2012-07-26-video-the-end-by-cam-mcharg/</guid>
+      <description>&lt;h3 id=&#34;vimeocom44880&#34;&gt;&lt;a href=&#34;https://vimeo.com/44880385&#34; target=&#34;_blank&#34; &gt;vimeo.com/44880…&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Das Video fängt etwas langweilig an, ist dann aber doch total super n_n&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<h3 id="vimeocom44880"><a href="https://vimeo.com/44880385" target="_blank" >vimeo.com/44880…</a></h3>
+<p>Das Video fängt etwas langweilig an, ist dann aber doch total super n_n</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Video: GHOST OF OLD HIGHWAYS by Lovett</title>
+      <link>https://maik.io/notes/2012-07-17-video-ghost-of-old-highways-by-lovett/</link>
+      <pubDate>Tue, 17 Jul 2012 21:57:10 +0000</pubDate>
+      <guid>https://maik.io/notes/2012-07-17-video-ghost-of-old-highways-by-lovett/</guid>
+      <description>&lt;h3 id=&#34;vimeocom43112&#34;&gt;&lt;a href=&#34;https://vimeo.com/43112674&#34; target=&#34;_blank&#34; &gt;vimeo.com/43112…&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;&lt;a href=&#34;https://maik.io/notes/2012-07-05-the-gloaming-by-sabotage-studio/&#34; title=&#34;THE GLOAMING by Sabotage Studio&#34; &gt;Wieder&lt;/a&gt; so ein tolles Video, das ihr am besten im Fullscreen und bei Dunkelheit ansehen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<h3 id="vimeocom43112"><a href="https://vimeo.com/43112674" target="_blank" >vimeo.com/43112…</a></h3>
+<p><a href="/notes/2012-07-05-the-gloaming-by-sabotage-studio/" title="THE GLOAMING by Sabotage Studio" >Wieder</a> so ein tolles Video, das ihr am besten im Fullscreen und bei Dunkelheit ansehen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Video: Powerhouse 2 the people! by CHEESECAKE POWERHOUSE</title>
+      <link>https://maik.io/notes/2012-07-10-video-powerhouse-2-the-people-by-cheesecake-powerhouse/</link>
+      <pubDate>Tue, 10 Jul 2012 09:33:38 +0000</pubDate>
+      <guid>https://maik.io/notes/2012-07-10-video-powerhouse-2-the-people-by-cheesecake-powerhouse/</guid>
+      <description>&lt;h3 id=&#34;vimeocom43171&#34;&gt;&lt;a href=&#34;https://vimeo.com/43171295&#34; target=&#34;_blank&#34; &gt;vimeo.com/43171…&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Einfach aber witzige Idee von ein paar &lt;a href=&#34;http://cheesecakepowerhouse.com/projects/powerhouse-2-the-people/&#34; title=&#34;Cheesecake Powerhouse  —  Powerhouse 2 the People&#34; target=&#34;_blank&#34; &gt;Jungs aus Berlin&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;{Thank you &lt;a href=&#34;http://rebelart.net/cheesecakepowerhouse-powerhouse-2-the-people/0013524/&#34; title=&#34;Cheesecakepowerhouse: “Powerhouse 2 the people”&#34; target=&#34;_blank&#34; &gt;Alain&lt;/a&gt;}&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<h3 id="vimeocom43171"><a href="https://vimeo.com/43171295" target="_blank" >vimeo.com/43171…</a></h3>
+<p>Einfach aber witzige Idee von ein paar <a href="http://cheesecakepowerhouse.com/projects/powerhouse-2-the-people/" title="Cheesecake Powerhouse  —  Powerhouse 2 the People" target="_blank" >Jungs aus Berlin</a>.</p>
+<p>{Thank you <a href="http://rebelart.net/cheesecakepowerhouse-powerhouse-2-the-people/0013524/" title="Cheesecakepowerhouse: “Powerhouse 2 the people”" target="_blank" >Alain</a>}</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Crater Face</title>
+      <link>https://maik.io/notes/2010-05-26-crater-face/</link>
+      <pubDate>Wed, 26 May 2010 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2010-05-26-crater-face/</guid>
+      <description>&lt;h3 id=&#34;vimeocomvideo114&#34;&gt;&lt;a href=&#34;https://player.vimeo.com/video/11414910?color=ffffff&amp;amp;title=0&amp;amp;byline=0&amp;amp;portrait=0&#34; target=&#34;_blank&#34; &gt;vimeo.com/video/114…&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;&lt;a href=&#34;http://vimeo.com/11414910&#34; target=&#34;_blank&#34; &gt;Crater Face&lt;/a&gt; von &lt;a href=&#34;http://vimeo.com/user3728130&#34; target=&#34;_blank&#34; &gt;Skyler Page&lt;/a&gt; auf &lt;a href=&#34;http://vimeo.com&#34; target=&#34;_blank&#34; &gt;Vimeo&lt;/a&gt;.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;My second year film made at CalArts&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<h3 id="vimeocomvideo114"><a href="https://player.vimeo.com/video/11414910?color=ffffff&amp;title=0&amp;byline=0&amp;portrait=0" target="_blank" >vimeo.com/video/114…</a></h3>
+<p><a href="http://vimeo.com/11414910" target="_blank" >Crater Face</a> von <a href="http://vimeo.com/user3728130" target="_blank" >Skyler Page</a> auf <a href="http://vimeo.com" target="_blank" >Vimeo</a>.</p>
+<blockquote>
+<p>My second year film made at CalArts</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>La Boite Concept</title>
+      <link>https://maik.io/notes/2009-10-02-la-boite-concept/</link>
+      <pubDate>Fri, 02 Oct 2009 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2009-10-02-la-boite-concept/</guid>
+      <description>&lt;h3 id=&#34;vimeocomvideo629&#34;&gt;&lt;a href=&#34;https://player.vimeo.com/video/6298473?title=0&amp;amp;byline=0&amp;amp;portrait=0&#34; target=&#34;_blank&#34; &gt;vimeo.com/video/629…&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;[via &lt;a href=&#34;http://www.kraftfuttermischwerk.de/blogg/?p=7940&#34; target=&#34;_blank&#34; &gt;kraftfuttermischwerk&lt;/a&gt;]&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<h3 id="vimeocomvideo629"><a href="https://player.vimeo.com/video/6298473?title=0&amp;byline=0&amp;portrait=0" target="_blank" >vimeo.com/video/629…</a></h3>
+<p>[via <a href="http://www.kraftfuttermischwerk.de/blogg/?p=7940" target="_blank" >kraftfuttermischwerk</a>]</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

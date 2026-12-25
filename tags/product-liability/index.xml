@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>product liability on maik.io</title>
+    <link>https://maik.io/tags/product-liability/</link>
+    <description>Recent content in product liability on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Fri, 15 Nov 2024 06:20:00 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/product-liability/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Haftbar gemacht</title>
+      <link>https://maik.io/notes/2024-11-15-haftbar-gemacht/</link>
+      <pubDate>Fri, 15 Nov 2024 06:20:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-11-15-haftbar-gemacht/</guid>
+      <description>&lt;p&gt;Mike Faust schreibt in »&lt;a href=&#34;https://www.golem.de/news/eu-produkthaftungsrichtlinie-anbieter-haften-fuer-softwarefehler-2411-190783.html&#34; title=&#34;EU-Produkthaftungsrichtlinie: Anbieter haften für Softwarefehler&#34; target=&#34;_blank&#34; &gt;EU-Produkthaftungsrichtlinie: Anbieter haften für Softwarefehler&lt;/a&gt;« für golem.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Verwendet aber beispielsweise ein Drittanbieter Open-Source-Komponenten im Rahmen seiner Geschäftstätigkeit, kann er für dadurch entstandene Schäden haftbar gemacht werden.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Möglicherweise könnte dieses Phänomen dazu führen, dass Open Source Software seltener in proprietäre Software integriert wird. Allerdings halte ich das für unwahrscheinlich, da in vielen Bereichen schlichtweg kaum Alternativen vorhanden sind. Ich nenne hier gerne die Faustformel: je unspektakulärer die Aufgabe der Software, desto weniger Alternativen existieren.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Mike Faust schreibt in »<a href="https://www.golem.de/news/eu-produkthaftungsrichtlinie-anbieter-haften-fuer-softwarefehler-2411-190783.html" title="EU-Produkthaftungsrichtlinie: Anbieter haften für Softwarefehler" target="_blank" >EU-Produkthaftungsrichtlinie: Anbieter haften für Softwarefehler</a>« für golem.de:</p>
+<blockquote>
+<p>Verwendet aber beispielsweise ein Drittanbieter Open-Source-Komponenten im Rahmen seiner Geschäftstätigkeit, kann er für dadurch entstandene Schäden haftbar gemacht werden.</p>
+</blockquote>
+<p>Möglicherweise könnte dieses Phänomen dazu führen, dass Open Source Software seltener in proprietäre Software integriert wird. Allerdings halte ich das für unwahrscheinlich, da in vielen Bereichen schlichtweg kaum Alternativen vorhanden sind. Ich nenne hier gerne die Faustformel: je unspektakulärer die Aufgabe der Software, desto weniger Alternativen existieren.</p>
+<p>Eine plausiblere Entwicklung wäre, dass Unternehmen die Open Source Projekte durch Mitarbeit unterstützen oder die Entwickler unter Vertrag nehmen. Dies könnte dazu beitragen, die Stabilität und Leistungsfähigkeit der Open Source Software zu verbessern.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

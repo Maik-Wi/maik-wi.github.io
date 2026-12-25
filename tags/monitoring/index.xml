@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>monitoring on maik.io</title>
+    <link>https://maik.io/tags/monitoring/</link>
+    <description>Recent content in monitoring on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Wed, 23 Dec 2026 12:11:08 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/monitoring/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Fehlverhalten vollständig kontrollieren</title>
+      <link>https://maik.io/notes/2026-12-23-fehlverhalten-vollstaendig-kontrollieren/</link>
+      <pubDate>Wed, 23 Dec 2026 12:11:08 +0100</pubDate>
+      <guid>https://maik.io/notes/2026-12-23-fehlverhalten-vollstaendig-kontrollieren/</guid>
+      <description>&lt;p&gt;Tobias Költzsch schreibt in »&lt;a href=&#34;https://www.golem.de/news/externe-pruefung-menschen-koennen-anthropics-ki-agenten-nicht-vollstaendig-ueberwachen-2612-216684.html&#34; title=&#34;Externe Prüfung: Menschen können Anthropics KI-Agenten nicht vollständig überwachen - Golem&#34; target=&#34;_blank&#34; &gt;Externe Prüfung: Menschen können Anthropics KI-Agenten nicht vollständig überwachen&lt;/a&gt;« für golem.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Die Forschungseinrichtung Model Evaluation &amp;amp; Threat Research (METR) hat bei Anthropic erhebliche Lücken in der Überwachung interner KI-Agenten festgestellt. Wie Bloomberg berichtet, könnten weder Beschäftigte noch externe Sicherheitsprüfer die Vielzahl möglicher Fehlverhalten vollständig kontrollieren. METR hatte dafür monatelang Zugriff auf interne Systeme, Dokumente und Gespräche.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Tobias Költzsch schreibt in »<a href="https://www.golem.de/news/externe-pruefung-menschen-koennen-anthropics-ki-agenten-nicht-vollstaendig-ueberwachen-2612-216684.html" title="Externe Prüfung: Menschen können Anthropics KI-Agenten nicht vollständig überwachen - Golem" target="_blank" >Externe Prüfung: Menschen können Anthropics KI-Agenten nicht vollständig überwachen</a>« für golem.de:</p>
+<blockquote>
+<p>Die Forschungseinrichtung Model Evaluation &amp; Threat Research (METR) hat bei Anthropic erhebliche Lücken in der Überwachung interner KI-Agenten festgestellt. Wie Bloomberg berichtet, könnten weder Beschäftigte noch externe Sicherheitsprüfer die Vielzahl möglicher Fehlverhalten vollständig kontrollieren. METR hatte dafür monatelang Zugriff auf interne Systeme, Dokumente und Gespräche.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Mole</title>
+      <link>https://maik.io/notes/2026-11-22-mole/</link>
+      <pubDate>Sun, 22 Nov 2026 20:46:04 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-11-22-mole/</guid>
+      <description>&lt;p&gt;»&lt;a href=&#34;https://github.com/tw93/Mole&#34; title=&#34;Mole&#34; target=&#34;_blank&#34; &gt;Mole&lt;/a&gt;« ist ein Open-Source-Kommandozeilenwerkzeug für macOS 12 oder neuer. Es entfernt unter anderem Caches, Protokolle und App-Reste, deinstalliert Anwendungen samt zugehöriger Dateien und zeigt Speicherbelegung in einer interaktiven Übersicht. Halte ich für die bessere Alternative zu Clean My Mac.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>»<a href="https://github.com/tw93/Mole" title="Mole" target="_blank" >Mole</a>« ist ein Open-Source-Kommandozeilenwerkzeug für macOS 12 oder neuer. Es entfernt unter anderem Caches, Protokolle und App-Reste, deinstalliert Anwendungen samt zugehöriger Dateien und zeigt Speicherbelegung in einer interaktiven Übersicht. Halte ich für die bessere Alternative zu Clean My Mac.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>DietPi</title>
+      <link>https://maik.io/notes/2026-03-21-dietpi/</link>
+      <pubDate>Sat, 21 Mar 2026 11:09:55 +0100</pubDate>
+      <guid>https://maik.io/notes/2026-03-21-dietpi/</guid>
+      <description>&lt;p&gt;»&lt;a href=&#34;https://dietpi.com/&#34; title=&#34;DietPi - Lightweight justice for your SBC!&#34; target=&#34;_blank&#34; &gt;DietPi&lt;/a&gt;« kannte ich schon aus den frühen Tagen des Raspberry Pi und war mir zwischenzeitlich nicht mehr präsent. Daher  soll hier noch einmal erwähnt werden. Es handelt sich um eine schlanke Linux-Distribution, die ursprünglich für den Raspberry Pi entwickelt wurde. Inzwischen läuft sie auch auf anderer Hardware.&lt;/p&gt;
+&lt;p&gt;DietPi ermöglicht es, verbreitete Dienste schnell zu installieren. Das ist besonders dort sinnvoll, wo webbasierte Open-Source-Software in kleinen Organisationen oder im privaten Umfeld eingesetzt wird.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>»<a href="https://dietpi.com/" title="DietPi - Lightweight justice for your SBC!" target="_blank" >DietPi</a>« kannte ich schon aus den frühen Tagen des Raspberry Pi und war mir zwischenzeitlich nicht mehr präsent. Daher  soll hier noch einmal erwähnt werden. Es handelt sich um eine schlanke Linux-Distribution, die ursprünglich für den Raspberry Pi entwickelt wurde. Inzwischen läuft sie auch auf anderer Hardware.</p>
+<p>DietPi ermöglicht es, verbreitete Dienste schnell zu installieren. Das ist besonders dort sinnvoll, wo webbasierte Open-Source-Software in kleinen Organisationen oder im privaten Umfeld eingesetzt wird.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Unverzichtbares Fundament</title>
+      <link>https://maik.io/notes/2025-06-16-unverzichtbares-fundament/</link>
+      <pubDate>Mon, 16 Jun 2025 19:55:00 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-06-16-unverzichtbares-fundament/</guid>
+      <description>&lt;p&gt;erdgeist schreibt in »&lt;a href=&#34;https://www.ccc.de/de/updates/2025/ccc-fordert-von-dobrindt-klare-kante-gegen-chatkontrolle&#34; title=&#34;CCC fordert von Dobrindt klare Kante gegen Chatkontrolle&#34; target=&#34;_blank&#34; &gt;CCC fordert von Dobrindt klare Kante gegen Chatkontrolle&lt;/a&gt;«:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Die Ende-zu-Ende-Verschlüsselung ist ein unverzichtbares Fundament für die digitale Sicherheit. Sie schützt die vertrauliche Kommunikation aller Menschen, Unternehmen und Behörden und sichert die Integrität demokratischer Institutionen. Wer die Verschlüsselung absichtlich schwächt, untergräbt das Vertrauen in digitale Infrastrukturen – und öffnet Angriffsvektoren für staatliche und kriminelle Akteure.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>erdgeist schreibt in »<a href="https://www.ccc.de/de/updates/2025/ccc-fordert-von-dobrindt-klare-kante-gegen-chatkontrolle" title="CCC fordert von Dobrindt klare Kante gegen Chatkontrolle" target="_blank" >CCC fordert von Dobrindt klare Kante gegen Chatkontrolle</a>«:</p>
+<blockquote>
+<p>Die Ende-zu-Ende-Verschlüsselung ist ein unverzichtbares Fundament für die digitale Sicherheit. Sie schützt die vertrauliche Kommunikation aller Menschen, Unternehmen und Behörden und sichert die Integrität demokratischer Institutionen. Wer die Verschlüsselung absichtlich schwächt, untergräbt das Vertrauen in digitale Infrastrukturen – und öffnet Angriffsvektoren für staatliche und kriminelle Akteure.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>changedetection.io</title>
+      <link>https://maik.io/notes/2025-03-08-changedetection-io/</link>
+      <pubDate>Sat, 08 Mar 2025 11:20:49 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-03-08-changedetection-io/</guid>
+      <description>&lt;p&gt;Samstagvormittage nutze ich oft, um neue Dinge auszuprobieren und bei Bedarf hier festzuhalten. Heute habe ich einen Blick auf »&lt;a href=&#34;https://changedetection.io/&#34; title=&#34;Website change detection, monitoring, alerts, notifications, restock alerts | changedetection.io&#34; target=&#34;_blank&#34; &gt;changedetection.io&lt;/a&gt;« geworfen – eine &lt;a href=&#34;https://github.com/dgtlmoon/changedetection.io&#34; target=&#34;_blank&#34; &gt;Open-Source-Anwendung&lt;/a&gt;, mit der man Veränderungen auf Websites überwachen kann. Das wird gerne genutzt, um sich über Preisänderungen oder die Verfügbarkeit von ausverkauften Produkten benachrichtigen zu lassen.&lt;/p&gt;
+&lt;p&gt;Die Installation mit Docker ist unkompliziert und es gibt zahlreiche Beispiele sowie Tutorials, die bei der Einrichtung eines Monitors unterstützen.
+Eine nette Lösung, die sowohl funktional als auch leicht zugänglich ist.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Samstagvormittage nutze ich oft, um neue Dinge auszuprobieren und bei Bedarf hier festzuhalten. Heute habe ich einen Blick auf »<a href="https://changedetection.io/" title="Website change detection, monitoring, alerts, notifications, restock alerts | changedetection.io" target="_blank" >changedetection.io</a>« geworfen – eine <a href="https://github.com/dgtlmoon/changedetection.io" target="_blank" >Open-Source-Anwendung</a>, mit der man Veränderungen auf Websites überwachen kann. Das wird gerne genutzt, um sich über Preisänderungen oder die Verfügbarkeit von ausverkauften Produkten benachrichtigen zu lassen.</p>
+<p>Die Installation mit Docker ist unkompliziert und es gibt zahlreiche Beispiele sowie Tutorials, die bei der Einrichtung eines Monitors unterstützen.
+Eine nette Lösung, die sowohl funktional als auch leicht zugänglich ist.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Evaluation zur Weiterexistenz</title>
+      <link>https://maik.io/notes/2024-11-02-evaluation-zur-weiterexistenz/</link>
+      <pubDate>Sat, 02 Nov 2024 16:25:23 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-11-02-evaluation-zur-weiterexistenz/</guid>
+      <description>&lt;p&gt;Parlamentarierin Anke Domscheit-Berg hat durch eine kritische Anfrage enthüllt, dass offensichtlich nutzlose Blockchain-Technologien gefördert werden. Dies ist insofern nicht ungewöhnlich, als dass während jeder Gesetzgebungsperiode beachtliche Summen an Steuergeldern für vermeintlich unnütze Projekte fließen, um die Wirtschaft anzukurbeln. Was mich allerdings indigniert, ist die Tatsache, dass nach dem Erhalt der finanziellen Mittel keine Nachverfolgung darüber erfolgt, was mit diesen Fördergeldern passiert ist.&lt;/p&gt;
+&lt;p&gt;Anke Domscheit-Berg schreibt in »&lt;a href=&#34;https://mdb.anke.domscheit-berg.de/2024/11/millionen-fuer-blockchain/&#34; title=&#34;Millionen für Blockchain in 2024 – Wirkung egal&#34; target=&#34;_blank&#34; &gt;Millionen für Blockchain in 2024 – Wirkung egal&lt;/a&gt;«:&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Parlamentarierin Anke Domscheit-Berg hat durch eine kritische Anfrage enthüllt, dass offensichtlich nutzlose Blockchain-Technologien gefördert werden. Dies ist insofern nicht ungewöhnlich, als dass während jeder Gesetzgebungsperiode beachtliche Summen an Steuergeldern für vermeintlich unnütze Projekte fließen, um die Wirtschaft anzukurbeln. Was mich allerdings indigniert, ist die Tatsache, dass nach dem Erhalt der finanziellen Mittel keine Nachverfolgung darüber erfolgt, was mit diesen Fördergeldern passiert ist.</p>
+<p>Anke Domscheit-Berg schreibt in »<a href="https://mdb.anke.domscheit-berg.de/2024/11/millionen-fuer-blockchain/" title="Millionen für Blockchain in 2024 – Wirkung egal" target="_blank" >Millionen für Blockchain in 2024 – Wirkung egal</a>«:</p>
+<blockquote>
+<ul>
+<li>29 Mio Euro Fördergelder in 2024 für Blockchain Projekte, laut Bundesregierung, evtl. sogar mehr</li>
+<li>230 Vorhaben von 5 Ministerien, mehr als die Hälfte vom BMWK
+Förderschwerpunkte: Mobilität, Energie, Lebensmittelindustrie, Wirtschaftsförderung (Industrie 4.0) und Bildung</li>
+<li>Förderergebnis? Unbekannt! Keine Evaluation zur Weiterexistenz geförderter Blockchain-Projekte der letzten Jahre</li>
+<li>Es geht um 215 Mio Euro Förderungen für Blockchain-Projekte der letzten Jahre</li>
+<li>Evidenzbasierte Förderung findet nicht statt – ob Steuergeld sinnlos verbrannt wurde, interessiert den Bund nicht</li>
+<li>Das Geld fehlt woanders, z.B. bei der Förderung des Open Source Ökosystems</li>
+</ul>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

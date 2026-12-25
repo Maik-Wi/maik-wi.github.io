@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>raspberry pi on maik.io</title>
+    <link>https://maik.io/en/tags/raspberry-pi/</link>
+    <description>Recent content in raspberry pi on maik.io</description>
+    <generator>maik.io</generator>
+    <language>en</language>
+    <lastBuildDate>Thu, 22 Aug 2024 15:05:53 +0000</lastBuildDate>
+    <atom:link href="https://maik.io/en/tags/raspberry-pi/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Hackberry</title>
+      <link>https://maik.io/en/notes/2024-08-22-hackberry/</link>
+      <pubDate>Thu, 22 Aug 2024 15:05:53 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2024-08-22-hackberry/</guid>
+      <description>&lt;p&gt;While going through my notes I realized I hadn&amp;rsquo;t linked to the project &amp;ldquo;&lt;a href=&#34;https://github.com/ZitaoTech/Hackberry-Pi_Zero&#34; target=&#34;_blank&#34; &gt;Hackberry-Pi_Zero&lt;/a&gt;&amp;rdquo; by &lt;a href=&#34;https://github.com/ZitaoTech/&#34; target=&#34;_blank&#34; &gt;ZitaoTech&lt;/a&gt; here yet.&lt;/p&gt;
+&lt;p&gt;As the name suggests, it&amp;rsquo;s a project that integrates a Raspberry Pi Zero with a 720×720-pixel display into a case reminiscent of a BlackBerry and includes a keyboard. The device is an extremely portable, full-fledged Linux system that can be taken anywhere like a smartphone.&lt;/p&gt;
+&lt;p&gt;The text was automatically translated from German into English. The German quotations were also translated in sense.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>While going through my notes I realized I hadn&rsquo;t linked to the project &ldquo;<a href="https://github.com/ZitaoTech/Hackberry-Pi_Zero" target="_blank" >Hackberry-Pi_Zero</a>&rdquo; by <a href="https://github.com/ZitaoTech/" target="_blank" >ZitaoTech</a> here yet.</p>
+<p>As the name suggests, it&rsquo;s a project that integrates a Raspberry Pi Zero with a 720×720-pixel display into a case reminiscent of a BlackBerry and includes a keyboard. The device is an extremely portable, full-fledged Linux system that can be taken anywhere like a smartphone.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Raspberry Pi AI Kit</title>
+      <link>https://maik.io/en/notes/2024-06-04-raspberry-pi-ai-kit/</link>
+      <pubDate>Tue, 04 Jun 2024 21:44:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2024-06-04-raspberry-pi-ai-kit/</guid>
+      <description>&lt;p&gt;Raspberry Pi Ltd. recently announced the launch of its &amp;ldquo;&lt;a href=&#34;https://www.raspberrypi.com/products/ai-kit/&#34; title=&#34;Buy a Raspberry Pi AI Kit – Raspberry Pi&#34; target=&#34;_blank&#34; &gt;Raspberry Pi AI Kit&lt;/a&gt;&amp;rdquo;. It includes an M.2 HAT+ with a Hailo-8L AI accelerator module. It pairs perfectly with the Raspberry Pi 5 and aims to enable both hobbyists and researchers to develop AI applications.&lt;/p&gt;
+&lt;p&gt;Despite accelerators having existed for several years, I consider this announcement noteworthy. The use of AI chips is still relatively limited, with most tasks being handled by the GPU. I&amp;rsquo;m confident the Raspberry Pi&amp;rsquo;s creatively progressive community will identify use cases where such a chip is significantly more efficient than a dedicated graphics card.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Raspberry Pi Ltd. recently announced the launch of its &ldquo;<a href="https://www.raspberrypi.com/products/ai-kit/" title="Buy a Raspberry Pi AI Kit – Raspberry Pi" target="_blank" >Raspberry Pi AI Kit</a>&rdquo;. It includes an M.2 HAT+ with a Hailo-8L AI accelerator module. It pairs perfectly with the Raspberry Pi 5 and aims to enable both hobbyists and researchers to develop AI applications.</p>
+<p>Despite accelerators having existed for several years, I consider this announcement noteworthy. The use of AI chips is still relatively limited, with most tasks being handled by the GPU. I&rsquo;m confident the Raspberry Pi&rsquo;s creatively progressive community will identify use cases where such a chip is significantly more efficient than a dedicated graphics card.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Raspberry Pi Connect</title>
+      <link>https://maik.io/en/notes/2024-05-07-raspberry-pi-connect/</link>
+      <pubDate>Tue, 07 May 2024 20:34:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2024-05-07-raspberry-pi-connect/</guid>
+      <description>&lt;p&gt;The Raspberry Pi developers will soon offer a free web-based remote desktop feature.&lt;/p&gt;
+&lt;p&gt;Gordon Hollingworth writes in »&lt;a href=&#34;https://www.raspberrypi.com/news/raspberry-pi-connect/&#34; title=&#34;Raspberry Pi Connect - Raspberry Pi&#34; target=&#34;_blank&#34; &gt;Raspberry Pi Connect&lt;/a&gt;« for raspberrypi.com:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Our intention is that Raspberry Pi Connect will remain free (as in beer) for individual users with non-relayed connections, with no limit on the number of devices. We don’t yet know how many people will need to relay their traffic through our TURN servers; we’ll keep an eye on the use of bandwidth and decide how to treat these connections in future.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>The Raspberry Pi developers will soon offer a free web-based remote desktop feature.</p>
+<p>Gordon Hollingworth writes in »<a href="https://www.raspberrypi.com/news/raspberry-pi-connect/" title="Raspberry Pi Connect - Raspberry Pi" target="_blank" >Raspberry Pi Connect</a>« for raspberrypi.com:</p>
+<blockquote>
+<p>Our intention is that Raspberry Pi Connect will remain free (as in beer) for individual users with non-relayed connections, with no limit on the number of devices. We don’t yet know how many people will need to relay their traffic through our TURN servers; we’ll keep an eye on the use of bandwidth and decide how to treat these connections in future.</p>
+</blockquote>
+<p>Truly charming and innovative.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Auto Updates Homebridge &amp; Pi-Hole</title>
+      <link>https://maik.io/en/notes/2019-02-25-auto-updates-homebridge-pi-hole/</link>
+      <pubDate>Mon, 25 Feb 2019 06:02:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2019-02-25-auto-updates-homebridge-pi-hole/</guid>
+      <description>&lt;p&gt;After doing some research, I couldn&amp;rsquo;t find any reason not to automatically update your Raspberry Pi and the services &lt;a href=&#34;https://pi-hole.net&#34; target=&#34;_blank&#34; &gt;Pi-Hole&lt;/a&gt; and &lt;a href=&#34;https://homebridge.io&#34; target=&#34;_blank&#34; &gt;Homebridge&lt;/a&gt;. That increases security, and you also don&amp;rsquo;t have to log into the system repeatedly and can effectively disable &lt;code&gt;SSH&lt;/code&gt;.&lt;/p&gt;
+&lt;p&gt;I wrote the following script and have it run once a day via &lt;code&gt;Cron&lt;/code&gt;.&lt;/p&gt;
+&lt;p&gt;Maybe someone else can use this.&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;nb&#34;&gt;echo&lt;/span&gt; &lt;span class=&#34;s2&#34;&gt;&amp;#34;####### UPDATE DES SYSTEMS #######&amp;#34;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;sudo apt-get update
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;sudo apt-get upgrade -y
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;sudo apt-get autoremove -y
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;sudo apt-get dist-upgrade -y
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;sudo apt-get autoclean
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;nb&#34;&gt;echo&lt;/span&gt; &lt;span class=&#34;s2&#34;&gt;&amp;#34;####### UPDATE VON PI-HOLE #######&amp;#34;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;pihole -up
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;pihole updateGravity
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;You&amp;rsquo;ll need to adapt the Homebridge part to your plugins.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>After doing some research, I couldn&rsquo;t find any reason not to automatically update your Raspberry Pi and the services <a href="https://pi-hole.net" target="_blank" >Pi-Hole</a> and <a href="https://homebridge.io" target="_blank" >Homebridge</a>. That increases security, and you also don&rsquo;t have to log into the system repeatedly and can effectively disable <code>SSH</code>.</p>
+<p>I wrote the following script and have it run once a day via <code>Cron</code>.</p>
+<p>Maybe someone else can use this.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl"><span class="nb">echo</span> <span class="s2">&#34;####### UPDATE DES SYSTEMS #######&#34;</span>
+</span></span><span class="line"><span class="cl">sudo apt-get update
+</span></span><span class="line"><span class="cl">sudo apt-get upgrade -y
+</span></span><span class="line"><span class="cl">sudo apt-get autoremove -y
+</span></span><span class="line"><span class="cl">sudo apt-get dist-upgrade -y
+</span></span><span class="line"><span class="cl">sudo apt-get autoclean
+</span></span><span class="line"><span class="cl"><span class="nb">echo</span> <span class="s2">&#34;####### UPDATE VON PI-HOLE #######&#34;</span>
+</span></span><span class="line"><span class="cl">pihole -up
+</span></span><span class="line"><span class="cl">pihole updateGravity
+</span></span></code></pre></div><p>You&rsquo;ll need to adapt the Homebridge part to your plugins.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

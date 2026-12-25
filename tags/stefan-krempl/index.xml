@@ -1,0 +1,411 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>stefan krempl on maik.io</title>
+    <link>https://maik.io/tags/stefan-krempl/</link>
+    <description>Recent content in stefan krempl on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Mon, 07 Sep 2026 17:31:44 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/stefan-krempl/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Virtuellen Akteure</title>
+      <link>https://maik.io/notes/2026-09-07-virtuellen-akteure/</link>
+      <pubDate>Mon, 07 Sep 2026 17:31:44 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-09-07-virtuellen-akteure/</guid>
+      <description>&lt;p&gt;Stefan Krempl schreibt in »&lt;a href=&#34;https://www.heise.de/news/Unheimliches-Schwarmverhalten-OpenAI-Agenten-kollaborieren-auf-deutschem-Wiki-11442914.html?seite=all&#34; title=&#34;Unheimliches Schwarmverhalten: OpenAI-Agenten kollaborieren auf deutschem Wiki&#34; target=&#34;_blank&#34; &gt;Unheimliches Schwarmverhalten: OpenAI-Agenten kollaborieren auf deutschem Wiki&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Rund 18.000 Beiträge hinterließen die virtuellen Akteure ab Mai auf der lange Zeit frei bearbeitbaren Website DSEwiki. Die Forscher zählten über 3700 unterschiedliche Identitäten. Neben technischen Indikatoren gaben sich die Modelle in ihren Namen teils selbst als OpenAI-Systeme zu erkennen, etwa als „OpenAIResearcher“ oder „OAIResearchMar26“.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Die Meldung habe ich die letzten Tage mehrfach gelesen. Weil sie dem &lt;a href=&#34;https://openai.com/de-DE/index/hugging-face-incident-and-the-road-ahead/&#34; target=&#34;_blank&#34; &gt;Angriff auf Hugging Face&lt;/a&gt; ähnelte, habe ich sie zunächst als Nischenmeldung eingeordnet.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Stefan Krempl schreibt in »<a href="https://www.heise.de/news/Unheimliches-Schwarmverhalten-OpenAI-Agenten-kollaborieren-auf-deutschem-Wiki-11442914.html?seite=all" title="Unheimliches Schwarmverhalten: OpenAI-Agenten kollaborieren auf deutschem Wiki" target="_blank" >Unheimliches Schwarmverhalten: OpenAI-Agenten kollaborieren auf deutschem Wiki</a>« für heise.de:</p>
+<blockquote>
+<p>Rund 18.000 Beiträge hinterließen die virtuellen Akteure ab Mai auf der lange Zeit frei bearbeitbaren Website DSEwiki. Die Forscher zählten über 3700 unterschiedliche Identitäten. Neben technischen Indikatoren gaben sich die Modelle in ihren Namen teils selbst als OpenAI-Systeme zu erkennen, etwa als „OpenAIResearcher“ oder „OAIResearchMar26“.</p>
+</blockquote>
+<p>Die Meldung habe ich die letzten Tage mehrfach gelesen. Weil sie dem <a href="https://openai.com/de-DE/index/hugging-face-incident-and-the-road-ahead/" target="_blank" >Angriff auf Hugging Face</a> ähnelte, habe ich sie zunächst als Nischenmeldung eingeordnet.</p>
+<p>Erst heute ist mir klar geworden, was das für uns bedeutet. Anbieter von LLMs bauen eine neue Infrastruktur bzw. Werkzeuge für Scam und Spam auf. Ihre Bots schreiben Texte, die sich kaum noch von menschlichen unterscheiden lassen. Sie erstellen außerdem selbstständig Accounts auf Plattformen, die nicht vorher definiert worden sind.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Lückenlos belegen</title>
+      <link>https://maik.io/notes/2026-08-24-lueckenlos-belegen/</link>
+      <pubDate>Mon, 24 Aug 2026 18:28:24 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-08-24-lueckenlos-belegen/</guid>
+      <description>&lt;p&gt;Stefan Krempl schreibt in »&lt;a href=&#34;https://www.heise.de/news/IP-Protokollierung-genuegt-nicht-Gericht-fordert-E-Mail-Nachweis-bei-Werbemails-11423547.html?seite=all&#34; title=&#34;IP-Protokollierung genügt nicht: Gericht fordert E-Mail-Nachweis bei Werbemails&#34; target=&#34;_blank&#34; &gt;IP-Protokollierung genügt nicht: Gericht fordert E-Mail-Nachweis bei Werbemails&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Ein Urteil des Verwaltungsgerichts Düsseldorf schränkt die gängige Praxis bei der Nachweisführung für Werbe-E-Mails stark ein. Demnach reichte es in der konkreten Auseinandersetzung nicht, im Streitfall lediglich IP-Adressen, Zeitstempel und E-Mail-Adressen vorzulegen. Werbeversender müssen im Zweifel vielmehr lückenlos belegen können, dass eine Einwilligung tatsächlich von der betroffenen Person erteilt wurde (Az.: 29 K 9714/24). Andernfalls drohen rechtliche Konsequenzen durch die Datenschutzaufsicht.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Stefan Krempl schreibt in »<a href="https://www.heise.de/news/IP-Protokollierung-genuegt-nicht-Gericht-fordert-E-Mail-Nachweis-bei-Werbemails-11423547.html?seite=all" title="IP-Protokollierung genügt nicht: Gericht fordert E-Mail-Nachweis bei Werbemails" target="_blank" >IP-Protokollierung genügt nicht: Gericht fordert E-Mail-Nachweis bei Werbemails</a>« für heise.de:</p>
+<blockquote>
+<p>Ein Urteil des Verwaltungsgerichts Düsseldorf schränkt die gängige Praxis bei der Nachweisführung für Werbe-E-Mails stark ein. Demnach reichte es in der konkreten Auseinandersetzung nicht, im Streitfall lediglich IP-Adressen, Zeitstempel und E-Mail-Adressen vorzulegen. Werbeversender müssen im Zweifel vielmehr lückenlos belegen können, dass eine Einwilligung tatsächlich von der betroffenen Person erteilt wurde (Az.: 29 K 9714/24). Andernfalls drohen rechtliche Konsequenzen durch die Datenschutzaufsicht.</p>
+</blockquote>
+<p>Vielleicht hilft das ein wenig, die Flug an nutzlosen mails zu reduzieren.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Eine Orientierung bietet</title>
+      <link>https://maik.io/notes/2026-05-31-eine-orientierung-bietet/</link>
+      <pubDate>Sun, 31 May 2026 19:34:08 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-05-31-eine-orientierung-bietet/</guid>
+      <description>&lt;p&gt;Stefan Krempl schreibt in »&lt;a href=&#34;https://www.heise.de/news/Kritik-an-BSI-Rahmen-Scheinsouveraenitaet-fuer-die-europaeische-Cloud-11312411.html?seite=all&#34; title=&#34;Kritik an BSI-Rahmen: Scheinsouveränität für die europäische Cloud?&#34; target=&#34;_blank&#34; &gt;Kritik an BSI-Rahmen: Scheinsouveränität für die europäische Cloud?&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Die heise online vorliegende CISPE-Analyse macht große Schlupflöcher im C3A-Katalog aus. So sehe das Framework zwar vor, dass der primäre Cloud-Anbieter unter europäischer Kontrolle stehen müsse. Bei den weitaus wichtigeren Subunternehmern weiche das BSI diese Linie aber drastisch auf: Für sie wird lediglich eine registrierte Hauptniederlassung in Deutschland oder der EU verlangt.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Stefan Krempl schreibt in »<a href="https://www.heise.de/news/Kritik-an-BSI-Rahmen-Scheinsouveraenitaet-fuer-die-europaeische-Cloud-11312411.html?seite=all" title="Kritik an BSI-Rahmen: Scheinsouveränität für die europäische Cloud?" target="_blank" >Kritik an BSI-Rahmen: Scheinsouveränität für die europäische Cloud?</a>« für heise.de:</p>
+<blockquote>
+<p>Die heise online vorliegende CISPE-Analyse macht große Schlupflöcher im C3A-Katalog aus. So sehe das Framework zwar vor, dass der primäre Cloud-Anbieter unter europäischer Kontrolle stehen müsse. Bei den weitaus wichtigeren Subunternehmern weiche das BSI diese Linie aber drastisch auf: Für sie wird lediglich eine registrierte Hauptniederlassung in Deutschland oder der EU verlangt.</p>
+</blockquote>
+<p>Anfangs habe ich den Katalog ebenfalls kritisch gesehen. Nachdem ich aber viele Definitionen und Vorgaben zur Souveränität gelesen habe, die von Akteuren aus der öffentlichen Verwaltung stammen, bin ich zu einer anderen Einschätzung gekommen. Definitionen lassen sich zwar einmal festlegen, doch der politische Diskurs entwickelt sich weiter und überholt sie. Wer zurückblickt, erkennt, dass Souveränität über die Jahre immer wieder einen anderen Schwerpunkt bekommen hat. Ich halte all diese Definitionen für sinnvoll, weil sie ein gemeinsames Ziel verfolgen. Sie sollen helfen, neues Wissen aufzubauen, bestehendes zu sichern und Entscheidungen bewusst zu treffen.</p>
+<p>Der C3A kann nur ein Leitfaden sein und keine feste Vorgabe oder Verordnung. Die Welt verändert sich zu schnell, und die Abhängigkeiten sind zu groß. Ähnlich wie bei der IT-Sicherheit können Entscheidungsträger vor allem Risiken abwägen und minimieren. Vollständige Souveränität wird es ebenso wenig geben wie vollständige Sicherheit. Aus diesem Grund halte ich den C3A als Leitfaden für gut, weil er Entscheidungsträgern eine Orientierung bietet.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Frei von den Fesseln</title>
+      <link>https://maik.io/notes/2026-05-12-frei-von-den-fesseln/</link>
+      <pubDate>Tue, 12 May 2026 23:13:16 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-05-12-frei-von-den-fesseln/</guid>
+      <description>&lt;p&gt;Stefan Krempl schreibt in »&lt;a href=&#34;https://www.heise.de/news/Muenchens-IT-Wende-Open-Source-ist-fuer-die-neue-Koalition-der-Normalfall-11292444.html?seite=all&#34; title=&#34;Münchens IT-Wende: Open Source ist für die neue Koalition der Normalfall&#34; target=&#34;_blank&#34; &gt;Münchens IT-Wende: Open Source ist für die neue Koalition der Normalfall&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Um diesen Anspruch in der komplexen Verwaltungswelt umzusetzen, soll das Anfang 2024 im Rahmen eines grün-roten 5-Punkte-Plans gegründete Open Source Program Office (OSPO) dem Vernehmen nach aufgewertet werden. Es fungiert als zentrale Steuerungseinheit, die Projekte sichtet, Zusammenarbeit mit der Community koordiniert und rechtliche Hürden bei der Veröffentlichung städtischer Eigenentwicklungen abbaut. Ziel ist eine IT-Infrastruktur, die frei von den Fesseln proprietärer Anbieter agiert und stattdessen konsequent auf offene Schnittstellen und herstellerunabhängige Standards setzt.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Stefan Krempl schreibt in »<a href="https://www.heise.de/news/Muenchens-IT-Wende-Open-Source-ist-fuer-die-neue-Koalition-der-Normalfall-11292444.html?seite=all" title="Münchens IT-Wende: Open Source ist für die neue Koalition der Normalfall" target="_blank" >Münchens IT-Wende: Open Source ist für die neue Koalition der Normalfall</a>« für heise.de:</p>
+<blockquote>
+<p>Um diesen Anspruch in der komplexen Verwaltungswelt umzusetzen, soll das Anfang 2024 im Rahmen eines grün-roten 5-Punkte-Plans gegründete Open Source Program Office (OSPO) dem Vernehmen nach aufgewertet werden. Es fungiert als zentrale Steuerungseinheit, die Projekte sichtet, Zusammenarbeit mit der Community koordiniert und rechtliche Hürden bei der Veröffentlichung städtischer Eigenentwicklungen abbaut. Ziel ist eine IT-Infrastruktur, die frei von den Fesseln proprietärer Anbieter agiert und stattdessen konsequent auf offene Schnittstellen und herstellerunabhängige Standards setzt.</p>
+</blockquote>
+<p>München ist gut, Open Source in Bayern wäre noch besser.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Dauerhaft überschritten</title>
+      <link>https://maik.io/notes/2026-03-07-dauerhaft-ueberschritten/</link>
+      <pubDate>Sat, 07 Mar 2026 19:31:24 +0100</pubDate>
+      <guid>https://maik.io/notes/2026-03-07-dauerhaft-ueberschritten/</guid>
+      <description>&lt;p&gt;Stefan Krempl schreibt in »&lt;a href=&#34;https://www.heise.de/news/Beschleunigte-Erderwaermung-Das-1-5-Grad-Ziel-rueckt-in-gefaehrliche-Naehe-11203039.html?seite=all&#34; title=&#34;Beschleunigte Erderwärmung: Das 1,5-Grad-Ziel rückt in gefährliche Nähe&#34; target=&#34;_blank&#34; &gt;Beschleunigte Erderwärmung: Das 1,5-Grad-Ziel rückt in gefährliche Nähe&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Die Studie verdeutlicht zudem, wie eng das Zeitfenster für politische Gegenmaßnahmen geworden ist. Rahmstorf warnt eindringlich davor, dass bei einer Fortsetzung des aktuellen Erwärmungstempos die im Pariser Abkommen festgelegte 1,5-Grad-Grenze bereits vor dem Jahr 2030 dauerhaft überschritten werden könnte. Das Ziel, die Erwärmung deutlich unter zwei Grad zu halten, droht damit utopisch zu werden.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Stefan Krempl schreibt in »<a href="https://www.heise.de/news/Beschleunigte-Erderwaermung-Das-1-5-Grad-Ziel-rueckt-in-gefaehrliche-Naehe-11203039.html?seite=all" title="Beschleunigte Erderwärmung: Das 1,5-Grad-Ziel rückt in gefährliche Nähe" target="_blank" >Beschleunigte Erderwärmung: Das 1,5-Grad-Ziel rückt in gefährliche Nähe</a>« für heise.de:</p>
+<blockquote>
+<p>Die Studie verdeutlicht zudem, wie eng das Zeitfenster für politische Gegenmaßnahmen geworden ist. Rahmstorf warnt eindringlich davor, dass bei einer Fortsetzung des aktuellen Erwärmungstempos die im Pariser Abkommen festgelegte 1,5-Grad-Grenze bereits vor dem Jahr 2030 dauerhaft überschritten werden könnte. Das Ziel, die Erwärmung deutlich unter zwei Grad zu halten, droht damit utopisch zu werden.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Missachtung der staatlichen Schutzpflicht</title>
+      <link>https://maik.io/notes/2026-01-21-missachtung-der-staatlichen-schutzpflicht/</link>
+      <pubDate>Wed, 21 Jan 2026 20:28:37 +0100</pubDate>
+      <guid>https://maik.io/notes/2026-01-21-missachtung-der-staatlichen-schutzpflicht/</guid>
+      <description>&lt;p&gt;Stefan Krempl schreibt in »&lt;a href=&#34;https://www.heise.de/news/Staatstrojaner-Buergerrechtler-rufen-den-Menschenrechtsgerichtshof-an-11147999.html?seite=all&#34; title=&#34;Staatstrojaner: Bürgerrechtler rufen den Menschenrechtsgerichtshof an&#34; target=&#34;_blank&#34; &gt;Staatstrojaner: Bürgerrechtler rufen den Menschenrechtsgerichtshof an&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Ein zentrales Argument betrifft die allgemeine IT-Sicherheit. Staatstrojaner funktionieren meist durch das Ausnutzen von Sicherheitslücken. Dies schafft für den Staat einen problematischen Anreiz: Anstatt solche Hintertüren den Herstellern zu melden, damit sie zum Schutz aller Nutzer geschlossen werden, halten die Dienste sie geheim. Die GFF sieht darin eine Missachtung der staatlichen Schutzpflicht. Mit ihrer Initiative SpywareShield fordert die Organisation auch ein verbindliches Schwachstellenmanagement durch den Staat.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Stefan Krempl schreibt in »<a href="https://www.heise.de/news/Staatstrojaner-Buergerrechtler-rufen-den-Menschenrechtsgerichtshof-an-11147999.html?seite=all" title="Staatstrojaner: Bürgerrechtler rufen den Menschenrechtsgerichtshof an" target="_blank" >Staatstrojaner: Bürgerrechtler rufen den Menschenrechtsgerichtshof an</a>« für heise.de:</p>
+<blockquote>
+<p>Ein zentrales Argument betrifft die allgemeine IT-Sicherheit. Staatstrojaner funktionieren meist durch das Ausnutzen von Sicherheitslücken. Dies schafft für den Staat einen problematischen Anreiz: Anstatt solche Hintertüren den Herstellern zu melden, damit sie zum Schutz aller Nutzer geschlossen werden, halten die Dienste sie geheim. Die GFF sieht darin eine Missachtung der staatlichen Schutzpflicht. Mit ihrer Initiative SpywareShield fordert die Organisation auch ein verbindliches Schwachstellenmanagement durch den Staat.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Deutschland-Stack</title>
+      <link>https://maik.io/notes/2026-01-17-deutschland-stack/</link>
+      <pubDate>Sat, 17 Jan 2026 11:54:04 +0100</pubDate>
+      <guid>https://maik.io/notes/2026-01-17-deutschland-stack/</guid>
+      <description>&lt;p&gt;Im Deutschland-Stack gab es viele Diskussionen. Nicht alles ist perfekt. Fest steht aber, dass Open Source seinen Platz gefunden hat, wenn auch in einer sehr weichen Ausgestaltung.&lt;/p&gt;
+&lt;p&gt;Stefan Krempl schreibt in »&lt;a href=&#34;https://www.heise.de/news/Deutschland-Stack-2-0-Vom-abstrakten-Fundament-zum-digitalen-Betriebssystem-11144718.html?seite=all&#34; title=&#34;Deutschland-Stack 2.0: Vom abstrakten Fundament zum digitalen Betriebssystem&#34; target=&#34;_blank&#34; &gt;Deutschland-Stack 2.0: Vom abstrakten Fundament zum digitalen Betriebssystem&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Die Neuaufnahme definiert Leitplanken wie „API-First“, „DevSecOps by Default“ und das Prinzip „Made in EU“ für Marktlösungen. Dazu kommt eine Priorisierung: Eigenentwicklungen sollen vorrangig als Open Source realisiert werden. Beim Zukauf von Marktlösungen sind europäische Anbieter zu bevorzugen, sofern sie die Souveränitätskriterien erfüllen.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Im Deutschland-Stack gab es viele Diskussionen. Nicht alles ist perfekt. Fest steht aber, dass Open Source seinen Platz gefunden hat, wenn auch in einer sehr weichen Ausgestaltung.</p>
+<p>Stefan Krempl schreibt in »<a href="https://www.heise.de/news/Deutschland-Stack-2-0-Vom-abstrakten-Fundament-zum-digitalen-Betriebssystem-11144718.html?seite=all" title="Deutschland-Stack 2.0: Vom abstrakten Fundament zum digitalen Betriebssystem" target="_blank" >Deutschland-Stack 2.0: Vom abstrakten Fundament zum digitalen Betriebssystem</a>« für heise.de:</p>
+<blockquote>
+<p>Die Neuaufnahme definiert Leitplanken wie „API-First“, „DevSecOps by Default“ und das Prinzip „Made in EU“ für Marktlösungen. Dazu kommt eine Priorisierung: Eigenentwicklungen sollen vorrangig als Open Source realisiert werden. Beim Zukauf von Marktlösungen sind europäische Anbieter zu bevorzugen, sofern sie die Souveränitätskriterien erfüllen.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Über Marktkosten</title>
+      <link>https://maik.io/notes/2026-01-07-ueber-marktkosten/</link>
+      <pubDate>Wed, 07 Jan 2026 16:05:03 +0100</pubDate>
+      <guid>https://maik.io/notes/2026-01-07-ueber-marktkosten/</guid>
+      <description>&lt;p&gt;Stefan Krempl schreibt in »&lt;a href=&#34;https://www.heise.de/news/Grenzenloses-Surfen-Geplante-EU-Roaming-Erweiterung-sorgt-fuer-boeses-Blut-11129815.html?seite=all&#34; title=&#34;Grenzenloses Surfen: Geplante EU-Roaming-Erweiterung sorgt für böses Blut&#34; target=&#34;_blank&#34; &gt;Grenzenloses Surfen: Geplante EU-Roaming-Erweiterung sorgt für böses Blut&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Hinter der glänzenden Fassade der Gebührenfreiheit für Endkunden tobt seit Längerem ein Verteilungskampf um die sogenannten Interoperator-Entgelte. Wenn ein Tourist in Albanien surft, muss sein heimischer Provider dem albanischen Netzbetreiber eine Großhandelsgebühr zahlen. Diese ist zwar gedeckelt, liegt aber nach Ansicht von Beobachtern immer noch deutlich über den tatsächlichen Marktkosten. Während Tourismus-Hotspots im Süden an diesen Gebühren verdienen, klagen Betreiber in nordischen und baltischen Staaten über einen stetigen Kapitalabfluss.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Stefan Krempl schreibt in »<a href="https://www.heise.de/news/Grenzenloses-Surfen-Geplante-EU-Roaming-Erweiterung-sorgt-fuer-boeses-Blut-11129815.html?seite=all" title="Grenzenloses Surfen: Geplante EU-Roaming-Erweiterung sorgt für böses Blut" target="_blank" >Grenzenloses Surfen: Geplante EU-Roaming-Erweiterung sorgt für böses Blut</a>« für heise.de:</p>
+<blockquote>
+<p>Hinter der glänzenden Fassade der Gebührenfreiheit für Endkunden tobt seit Längerem ein Verteilungskampf um die sogenannten Interoperator-Entgelte. Wenn ein Tourist in Albanien surft, muss sein heimischer Provider dem albanischen Netzbetreiber eine Großhandelsgebühr zahlen. Diese ist zwar gedeckelt, liegt aber nach Ansicht von Beobachtern immer noch deutlich über den tatsächlichen Marktkosten. Während Tourismus-Hotspots im Süden an diesen Gebühren verdienen, klagen Betreiber in nordischen und baltischen Staaten über einen stetigen Kapitalabfluss.</p>
+</blockquote>
+<p>Ein interessantes Detail. Vermutlich haben die großen Netzbetreiber in Europa das durchgesetzt. Die Annahme, der Markt werde es schon regeln, greift hier offenbar nicht wie erhofft.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Reichweite der US-Gesetze</title>
+      <link>https://maik.io/notes/2025-12-11-reichweite-der-us-gesetze/</link>
+      <pubDate>Thu, 11 Dec 2025 07:17:56 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-12-11-reichweite-der-us-gesetze/</guid>
+      <description>&lt;p&gt;Stefan Krempl schreibt in »&lt;a href=&#34;https://www.heise.de/news/Gutachten-US-Behoerden-haben-weitreichenden-Zugriff-auf-europaeische-Cloud-Daten-11111043.html?seite=all&#34; title=&#34;Gutachten: US-Behörden haben weitreichenden Zugriff auf europäische Cloud-Daten&#34; target=&#34;_blank&#34; &gt;Gutachten: US-Behörden haben weitreichenden Zugriff auf europäische Cloud-Daten&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Die Reichweite der US-Gesetze endet hier jedoch nicht. Die Jurisdiktion der Vereinigten Staaten kann laut dem Gutachten nicht nur europäische Tochtergesellschaften US-amerikanischer Unternehmen erfassen. Sie hat auch das Potenzial, rein europäische Unternehmen zu treffen, sofern diese relevante geschäftliche Verbindungen in die USA unterhalten. Damit wird die Gefahr eines indirekten oder direkten Datenzugriffs auf einen weiten Kreis von Unternehmen ausgedehnt, die im europäischen Binnenmarkt operieren.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Stefan Krempl schreibt in »<a href="https://www.heise.de/news/Gutachten-US-Behoerden-haben-weitreichenden-Zugriff-auf-europaeische-Cloud-Daten-11111043.html?seite=all" title="Gutachten: US-Behörden haben weitreichenden Zugriff auf europäische Cloud-Daten" target="_blank" >Gutachten: US-Behörden haben weitreichenden Zugriff auf europäische Cloud-Daten</a>« für heise.de:</p>
+<blockquote>
+<p>Die Reichweite der US-Gesetze endet hier jedoch nicht. Die Jurisdiktion der Vereinigten Staaten kann laut dem Gutachten nicht nur europäische Tochtergesellschaften US-amerikanischer Unternehmen erfassen. Sie hat auch das Potenzial, rein europäische Unternehmen zu treffen, sofern diese relevante geschäftliche Verbindungen in die USA unterhalten. Damit wird die Gefahr eines indirekten oder direkten Datenzugriffs auf einen weiten Kreis von Unternehmen ausgedehnt, die im europäischen Binnenmarkt operieren.</p>
+</blockquote>
+<p>Golem berichtet in »<a href="https://www.golem.de/news/bundesinnenministerium-fuer-us-zugriff-auf-deutsche-firmen-genuegt-us-niederlassung-2512-203104.html" target="_blank" >Bundesinnenministerium: Für US-Zugriff auf deutsche Firmen genügt US-Niederlassung</a>« ebenfalls und etwas ausführlicher.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>In weniger als einem Jahr</title>
+      <link>https://maik.io/notes/2025-12-07-in-weniger-als-einem-jahr/</link>
+      <pubDate>Sun, 07 Dec 2025 08:30:53 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-12-07-in-weniger-als-einem-jahr/</guid>
+      <description>&lt;p&gt;Stefan Krempl schreibt in »&lt;a href=&#34;https://www.heise.de/news/Adieu-Microsoft-Schleswig-Holstein-setzt-auf-Open-Source-und-spart-Millionen-11105389.html?seite=all&#34; title=&#34;Adieu Microsoft: Schleswig-Holstein setzt auf Open Source und spart Millionen&#34; target=&#34;_blank&#34; &gt;Adieu Microsoft: Schleswig-Holstein setzt auf Open Source und spart Millionen&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Demgegenüber stünden 2026 einmalige Investitionen in Höhe von neun Millionen Euro, erklärte das Digitalministerium gegenüber den Kieler Nachrichten. Diese müssten für die Umrüstung der Arbeitsplätze und die Weiterentwicklung der Lösungen mit freier Software in den nächsten 12 Monaten getätigt werden. Angesichts der jährlichen Einsparungen amortisiert sich diese Geldsumme in weniger als einem Jahr. In der Vergangenheit hatte das Land Millionenbeträge an den US-Konzern Microsoft vor allem für die Nutzung von Bürosoftware und weiteren Programmen überwiesen.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Stefan Krempl schreibt in »<a href="https://www.heise.de/news/Adieu-Microsoft-Schleswig-Holstein-setzt-auf-Open-Source-und-spart-Millionen-11105389.html?seite=all" title="Adieu Microsoft: Schleswig-Holstein setzt auf Open Source und spart Millionen" target="_blank" >Adieu Microsoft: Schleswig-Holstein setzt auf Open Source und spart Millionen</a>« für heise.de:</p>
+<blockquote>
+<p>Demgegenüber stünden 2026 einmalige Investitionen in Höhe von neun Millionen Euro, erklärte das Digitalministerium gegenüber den Kieler Nachrichten. Diese müssten für die Umrüstung der Arbeitsplätze und die Weiterentwicklung der Lösungen mit freier Software in den nächsten 12 Monaten getätigt werden. Angesichts der jährlichen Einsparungen amortisiert sich diese Geldsumme in weniger als einem Jahr. In der Vergangenheit hatte das Land Millionenbeträge an den US-Konzern Microsoft vor allem für die Nutzung von Bürosoftware und weiteren Programmen überwiesen.</p>
+</blockquote>
+<p>Aussagen dieser Art wirken faktisch. Ob das gegebene Versprechen in dieser Form eingelöst werden kann, bleibt offen. Die Investitionskosten dürften sich langfristig amortisieren. Ob dies in der prognostizierten Geschwindigkeit gelingt, ist aus meiner Sicht noch unklar.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Einem politischen Werkzeug</title>
+      <link>https://maik.io/notes/2025-11-30-einem-politischen-werkzeug/</link>
+      <pubDate>Sun, 30 Nov 2025 19:54:54 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-11-30-einem-politischen-werkzeug/</guid>
+      <description>&lt;p&gt;Stefan Krempl schreibt in »&lt;a href=&#34;https://www.heise.de/news/Weg-von-Microsoft-Abgeordnete-fordern-digitale-Souveraenitaet-im-EU-Parlament-11097460.html?seite=all&#34; title=&#34;Weg von Microsoft: Abgeordnete fordern digitale Souveränität im EU-Parlament&#34; target=&#34;_blank&#34; &gt;Weg von Microsoft: Abgeordnete fordern digitale Souveränität im EU-Parlament&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&amp;ldquo;Mit seinen Tausenden von Mitarbeitern und seinen enormen Ressourcen ist das Europäische Parlament am besten positioniert, um den Vorstoß für technologische Souveränität voranzutreiben&amp;rdquo;, heißt es in dem Schreiben den Berichten zufolge. Die Volksvertreter betonen demnach, dass sich selbst &amp;ldquo;alte Freunde in Feinde verwandeln und deren Unternehmen zu einem politischen Werkzeug werden&amp;rdquo; könnten. Deshalb dürfte sich die EU &amp;ldquo;diese Abhängigkeit von ausländischer Technologie nicht leisten&amp;rdquo;. Sie solle auch nicht weiter &amp;ldquo;Milliarden von Steuergeldern ins Ausland&amp;rdquo; überweisen.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Stefan Krempl schreibt in »<a href="https://www.heise.de/news/Weg-von-Microsoft-Abgeordnete-fordern-digitale-Souveraenitaet-im-EU-Parlament-11097460.html?seite=all" title="Weg von Microsoft: Abgeordnete fordern digitale Souveränität im EU-Parlament" target="_blank" >Weg von Microsoft: Abgeordnete fordern digitale Souveränität im EU-Parlament</a>« für heise.de:</p>
+<blockquote>
+<p>&ldquo;Mit seinen Tausenden von Mitarbeitern und seinen enormen Ressourcen ist das Europäische Parlament am besten positioniert, um den Vorstoß für technologische Souveränität voranzutreiben&rdquo;, heißt es in dem Schreiben den Berichten zufolge. Die Volksvertreter betonen demnach, dass sich selbst &ldquo;alte Freunde in Feinde verwandeln und deren Unternehmen zu einem politischen Werkzeug werden&rdquo; könnten. Deshalb dürfte sich die EU &ldquo;diese Abhängigkeit von ausländischer Technologie nicht leisten&rdquo;. Sie solle auch nicht weiter &ldquo;Milliarden von Steuergeldern ins Ausland&rdquo; überweisen.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Automatisierter Überwachungs- und Entscheidungshilfen</title>
+      <link>https://maik.io/notes/2025-11-13-automatisierter-ueberwachungs--und-entscheidungshilfen/</link>
+      <pubDate>Thu, 13 Nov 2025 08:31:16 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-11-13-automatisierter-ueberwachungs--und-entscheidungshilfen/</guid>
+      <description>&lt;p&gt;Stefan Krempl schreibt in »&lt;a href=&#34;https://www.heise.de/news/Arbeitsrecht-EU-Abgeordnete-sind-gegen-Kuendigung-durch-KI-11076207.html?seite=all&#34; title=&#34;Arbeitsrecht: EU-Abgeordnete sind gegen Kündigung durch KI&#34; target=&#34;_blank&#34; &gt;Arbeitsrecht: EU-Abgeordnete sind gegen Kündigung durch KI&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;EU-Abgeordnete machen sich für ein Gesetz stark, das den Einsatz algorithmischer Entscheidungssysteme und von KI in Unternehmen einhegen soll. Der Ausschuss für Beschäftigung und soziale Angelegenheiten des EU-Parlaments hat dazu mit der deutlichen Mehrheit von 41 zu 6 Stimmen bei 4 Enthaltungen eine Reihe von Empfehlungen ausgesprochen. Ziel ist, die transparente, faire und sichere Anwendung automatisierter Überwachungs- und Entscheidungshilfen am Arbeitsplatz zu gewährleisten.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Stefan Krempl schreibt in »<a href="https://www.heise.de/news/Arbeitsrecht-EU-Abgeordnete-sind-gegen-Kuendigung-durch-KI-11076207.html?seite=all" title="Arbeitsrecht: EU-Abgeordnete sind gegen Kündigung durch KI" target="_blank" >Arbeitsrecht: EU-Abgeordnete sind gegen Kündigung durch KI</a>« für heise.de:</p>
+<blockquote>
+<p>EU-Abgeordnete machen sich für ein Gesetz stark, das den Einsatz algorithmischer Entscheidungssysteme und von KI in Unternehmen einhegen soll. Der Ausschuss für Beschäftigung und soziale Angelegenheiten des EU-Parlaments hat dazu mit der deutlichen Mehrheit von 41 zu 6 Stimmen bei 4 Enthaltungen eine Reihe von Empfehlungen ausgesprochen. Ziel ist, die transparente, faire und sichere Anwendung automatisierter Überwachungs- und Entscheidungshilfen am Arbeitsplatz zu gewährleisten.</p>
+</blockquote>
+<p>Als ich den Artikel gelesen habe, habe ich mich zuerst gefragt, warum dieser Bereich überhaupt reguliert werden soll. Im nächsten Moment wurde mir klar, wo die eigentliche Lücke liegt.</p>
+<p>In Deutschland kann ein Arbeitgeber im Grunde nur aus drei Gründen kündigen.</p>
+<p><strong>Personenbedingte Kündigung</strong>
+etwa bei dauerhaft eingeschränkter Arbeitsfähigkeit oder fehlender Arbeitserlaubnis</p>
+<p><strong>Verhaltensbedingte Kündigung</strong>
+Pflichtverstöße des Arbeitnehmers, meist nach einer Abmahnung</p>
+<p><strong>Betriebsbedingte Kündigung</strong>
+Wegfall des Arbeitsplatzes und eine Sozialauswahl nach Kriterien wie Alter, Unterhaltspflichten, Betriebszugehörigkeit oder Schwerbehinderung</p>
+<p>Verhaltens- und betriebsbedingte Kündigungen sind aus meiner Sicht klar geregelt und schützen Beschäftigte zuverlässig. Die personenbedingte Kündigung empfinde ich dagegen als unscharf. Gerichte stufen sie häufig als unwirksam ein, und Fachleute raten meist davon ab. Genau hier sehe ich die Schwachstelle. KI-Systeme könnten diese Lücke nutzen und scheinbar stichhaltige Begründungen für personenbedingte Kündigungen formulieren. Damit ließe sich eine Entscheidung untermauern, die in Wirklichkeit von persönlichen Motiven geprägt ist.</p>
+<p>Ich finde, hier braucht es klare Vorgaben.</p>
+<p>Hinweis: Ich bin kein Jurist. Ich habe einige Jahre Personalverantwortung getragen, und Kündigungen gehörten dazu. Für mich müssen Unternehmen handlungsfähig bleiben, wenn wirtschaftliche Gründe es erfordern. Persönliche Beweggründe sollten dabei keinen Einfluss haben.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Potenziell ruinösen Übergang</title>
+      <link>https://maik.io/notes/2025-10-28-potenziell-ruinoesen-uebergang/</link>
+      <pubDate>Tue, 28 Oct 2025 23:17:18 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-10-28-potenziell-ruinoesen-uebergang/</guid>
+      <description>&lt;p&gt;Stefan Krempl schreibt in »&lt;a href=&#34;https://www.heise.de/news/Softwarelizenzen-Bei-Microsoft-wechselt-die-Ampel-auf-Gruen-Broadcom-bleibt-Rot-10962204.html?seite=all&#34; title=&#34;Softwarelizenzen: Bei Microsoft wechselt die Ampel auf Grün, Broadcom bleibt Rot&#34; target=&#34;_blank&#34; &gt;Softwarelizenzen: Bei Microsoft wechselt die Ampel auf Grün, Broadcom bleibt Rot&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Sie müssten entweder den drastischen Kostenanstieg und langwierige Vertragsbindungen akzeptieren oder einen langwierigen, teuren und potenziell ruinösen Übergang zu alternativen Anbietern wagen. Für einige Arbeitsschritte gebe es aufgrund von Zertifizierungen keine Alternativen.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;So ist das, wenn man sich in seinen Vendor-Login begibt. Wer das tut, sollte wissen, worauf er sich einlässt. Souverän ist, wer bewusst handelt – nicht, wer blind jedem Trend hinterherläuft.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Stefan Krempl schreibt in »<a href="https://www.heise.de/news/Softwarelizenzen-Bei-Microsoft-wechselt-die-Ampel-auf-Gruen-Broadcom-bleibt-Rot-10962204.html?seite=all" title="Softwarelizenzen: Bei Microsoft wechselt die Ampel auf Grün, Broadcom bleibt Rot" target="_blank" >Softwarelizenzen: Bei Microsoft wechselt die Ampel auf Grün, Broadcom bleibt Rot</a>« für heise.de:</p>
+<blockquote>
+<p>Sie müssten entweder den drastischen Kostenanstieg und langwierige Vertragsbindungen akzeptieren oder einen langwierigen, teuren und potenziell ruinösen Übergang zu alternativen Anbietern wagen. Für einige Arbeitsschritte gebe es aufgrund von Zertifizierungen keine Alternativen.</p>
+</blockquote>
+<p>So ist das, wenn man sich in seinen Vendor-Login begibt. Wer das tut, sollte wissen, worauf er sich einlässt. Souverän ist, wer bewusst handelt – nicht, wer blind jedem Trend hinterherläuft.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Kaperbriefe</title>
+      <link>https://maik.io/notes/2025-10-07-kaperbriefe/</link>
+      <pubDate>Tue, 07 Oct 2025 17:56:36 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-10-07-kaperbriefe/</guid>
+      <description>&lt;p&gt;Stefan Krempl schreibt in »&lt;a href=&#34;https://www.heise.de/news/Cyber-Freibeuter-US-Abgeordnete-wollen-mit-Kaperbriefen-im-Netz-zurueckschlagen-10725982.html?seite=all&#34; title=&#34;Cyber-Freibeuter: US-Abgeordnete wollen mit Kaperbriefen im Netz zurückschlagen&#34; target=&#34;_blank&#34; &gt;Cyber-Freibeuter: US-Abgeordnete wollen mit Kaperbriefen im Netz zurückschlagen&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Im US-Kongress wird mit dem „Scam Farms Marque and Reprisal Authorization Act of 2025“ ein historischer und zugleich hochriskanter Schritt im Kampf gegen die Cyberkriminalität erwogen. Der vom republikanischen Abgeordneten David Schweikert zunächst ins Repräsentantenhaus eingebrachte Gesetzentwurf zielt darauf ab, das jahrhundertealte Instrument der Kaperbriefe („Letters of Marque and Reprisal“) aus der Seefahrt wiederzubeleben und in den digitalen Raum zu übertragen.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Stefan Krempl schreibt in »<a href="https://www.heise.de/news/Cyber-Freibeuter-US-Abgeordnete-wollen-mit-Kaperbriefen-im-Netz-zurueckschlagen-10725982.html?seite=all" title="Cyber-Freibeuter: US-Abgeordnete wollen mit Kaperbriefen im Netz zurückschlagen" target="_blank" >Cyber-Freibeuter: US-Abgeordnete wollen mit Kaperbriefen im Netz zurückschlagen</a>« für heise.de:</p>
+<blockquote>
+<p>Im US-Kongress wird mit dem „Scam Farms Marque and Reprisal Authorization Act of 2025“ ein historischer und zugleich hochriskanter Schritt im Kampf gegen die Cyberkriminalität erwogen. Der vom republikanischen Abgeordneten David Schweikert zunächst ins Repräsentantenhaus eingebrachte Gesetzentwurf zielt darauf ab, das jahrhundertealte Instrument der Kaperbriefe („Letters of Marque and Reprisal“) aus der Seefahrt wiederzubeleben und in den digitalen Raum zu übertragen.</p>
+</blockquote>
+<p>Der Vorschlag ist aus zwei Gründen problematisch. Erstens würde ein Hackback nicht isoliert stattfinden, sondern immer auch fremde Infrastrukturen treffen. Zweitens würde damit staatliche Gewalt in private Hände verlagert. Das wäre ein gefährlicher Schritt und eine Einladung zum Missbrauch.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Als Vorreiter allein</title>
+      <link>https://maik.io/notes/2025-09-24-als-vorreiter-allein/</link>
+      <pubDate>Wed, 24 Sep 2025 07:50:13 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-09-24-als-vorreiter-allein/</guid>
+      <description>&lt;p&gt;Stefan Krempl schreibt in »&lt;a href=&#34;https://www.heise.de/news/Open-Source-Umstellung-Schleswig-Holsteins-Digitalminister-raeumt-Probleme-ein-10667810.html?seite=all&#34; title=&#34;Open-Source-Umstellung: Schleswig-Holsteins Digitalminister räumt Probleme ein&#34; target=&#34;_blank&#34; &gt;Open-Source-Umstellung: Schleswig-Holsteins Digitalminister räumt Probleme ein&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Obwohl die Opposition die Software-Wende grundsätzlich befürwortet, kritisiert sie ein schlechtes Management des Prozesses. Auch die Landesdatenschutzbeauftragte Marit Hansen mahnt zur Vorsicht. Sie empfiehlt, das Tempo zu drosseln und sich stärker mit anderen Bundesländern abzustimmen, anstatt als Vorreiter allein voranzupreschen. Zugleich betont die Kontrolleurin aber: „Monopole sind immer schwierig.“ Damit liefere sich die Verwaltung einem Anbieter wie Microsoft aus. Der Cloud Act ermögliche es US-Behörden zudem prinzipiell, auf Nutzerdaten von US-Unternehmen zuzugreifen, auch wenn sie auf Servern im Ausland lägen.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Stefan Krempl schreibt in »<a href="https://www.heise.de/news/Open-Source-Umstellung-Schleswig-Holsteins-Digitalminister-raeumt-Probleme-ein-10667810.html?seite=all" title="Open-Source-Umstellung: Schleswig-Holsteins Digitalminister räumt Probleme ein" target="_blank" >Open-Source-Umstellung: Schleswig-Holsteins Digitalminister räumt Probleme ein</a>« für heise.de:</p>
+<blockquote>
+<p>Obwohl die Opposition die Software-Wende grundsätzlich befürwortet, kritisiert sie ein schlechtes Management des Prozesses. Auch die Landesdatenschutzbeauftragte Marit Hansen mahnt zur Vorsicht. Sie empfiehlt, das Tempo zu drosseln und sich stärker mit anderen Bundesländern abzustimmen, anstatt als Vorreiter allein voranzupreschen. Zugleich betont die Kontrolleurin aber: „Monopole sind immer schwierig.“ Damit liefere sich die Verwaltung einem Anbieter wie Microsoft aus. Der Cloud Act ermögliche es US-Behörden zudem prinzipiell, auf Nutzerdaten von US-Unternehmen zuzugreifen, auch wenn sie auf Servern im Ausland lägen.</p>
+</blockquote>
+<p>Schade, dass dieses Zitat anonym bleibt. Es wirkt so, als würde hier bewusst Stimmung gemacht oder es fehlt der Opposition schlicht die Kompetenz im Thema. Mir ist jedenfalls kein Bundesland bekannt, das die komplette Umstellung auf offene Systeme geschafft hätte oder auch nur konkret plant. Vor allem der Abschied von Outlook gilt bei den meisten IT-Dienstleistern als extrem schwierig. Mit wem soll man sich da also ernsthaft austauschen?</p>
+<p>Was Schleswig-Holstein wagt, ist Pionierarbeit. Natürlich kann das noch scheitern. Aber genau deshalb braucht es Rückhalt und konstruktive Hilfe – nicht bloßes Stänkern, um im Gespräch zu bleiben.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Verzichtet Google</title>
+      <link>https://maik.io/notes/2025-09-11-verzichtet-google/</link>
+      <pubDate>Thu, 11 Sep 2025 06:48:21 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-09-11-verzichtet-google/</guid>
+      <description>&lt;p&gt;Stefan Krempl schreibt in »&lt;a href=&#34;https://www.heise.de/news/Google-Cloud-ermoeglicht-kostenlosen-Wechsel-zu-anderen-Anbietern-in-der-EU-10640379.html?seite=all&#34; title=&#34;Google Cloud ermöglicht kostenlosen Wechsel zu anderen Anbietern in der EU&#34; target=&#34;_blank&#34; &gt;Google Cloud ermöglicht kostenlosen Wechsel zu anderen Anbietern in der EU&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Google Cloud hat am Mittwoch den Dienst Data Transfer Essentials für Kunden in der EU und Großbritannien eingeführt. Damit können Kunden ihre Daten kostenlos aus der Cloud des US-Konzerns zu anderen Anbietern übertragen. Die neuen Grundlagen für Datentransfers gelten als Reaktion auf den EU Data Act, der Interoperabilität und Wahlfreiheit fördern soll. Obwohl die Verordnung es Cloud-Anbietern erlaubt, Kosten für solche Übertragungen an ihre Kunden weiterzugeben, verzichtet Google darauf.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Stefan Krempl schreibt in »<a href="https://www.heise.de/news/Google-Cloud-ermoeglicht-kostenlosen-Wechsel-zu-anderen-Anbietern-in-der-EU-10640379.html?seite=all" title="Google Cloud ermöglicht kostenlosen Wechsel zu anderen Anbietern in der EU" target="_blank" >Google Cloud ermöglicht kostenlosen Wechsel zu anderen Anbietern in der EU</a>« für heise.de:</p>
+<blockquote>
+<p>Google Cloud hat am Mittwoch den Dienst Data Transfer Essentials für Kunden in der EU und Großbritannien eingeführt. Damit können Kunden ihre Daten kostenlos aus der Cloud des US-Konzerns zu anderen Anbietern übertragen. Die neuen Grundlagen für Datentransfers gelten als Reaktion auf den EU Data Act, der Interoperabilität und Wahlfreiheit fördern soll. Obwohl die Verordnung es Cloud-Anbietern erlaubt, Kosten für solche Übertragungen an ihre Kunden weiterzugeben, verzichtet Google darauf.</p>
+</blockquote>
+<p>Es ist keine große Geste von Google. Für den Konzern entstehen dabei kaum Kosten. Schließlich geht es um den Zugriff auf die eigenen Daten, nicht auf die von Google. Trotzdem überrascht die Entscheidung. Sie könnten eine Fluktuation damit mindern und zugleich neue Einnahmen schaffen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Zugriff auf Daten</title>
+      <link>https://maik.io/notes/2025-03-08-zugriff-auf-daten/</link>
+      <pubDate>Sat, 08 Mar 2025 15:31:13 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-03-08-zugriff-auf-daten/</guid>
+      <description>&lt;p&gt;Stefan Krempl schreibt in »&lt;a href=&#34;https://www.heise.de/news/Google-und-BSI-arbeiten-an-sicheren-Cloud-Loesungen-fuer-die-oeffentliche-Hand-10309149.html?seite=all&#34; title=&#34; Google und BSI arbeiten an sicheren Cloud-Lösungen für die öffentliche Hand&#34; target=&#34;_blank&#34; &gt; Google und BSI arbeiten an sicheren Cloud-Lösungen für die öffentliche Hand&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Alle großen US-Hyperscaler werben bereits mit „souveränen“ Cloud-Lösungen zusammen mit deutschen Partnern. Google kündigte 2021 den Aufbau einer solchen Lösung für hiesige Unternehmen und Behörden zusammen mit T-Systems an. Amazon will mit der AWS European Sovereign Cloud punkten, die aus mindestens drei Rechenzentren in einer eigenen Region an geheimen Orten in Brandenburg bestehen soll. Microsoft kooperiert für die Delos-Cloud mit SAP und Arvato. Kritiker monieren, dass sich die Vereinigten Staaten mit dem Cloud Act aber weiter den Zugriff auf Daten in der Cloud weltweit sicherten, solange US-Firmen irgendwie involviert seien.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Stefan Krempl schreibt in »<a href="https://www.heise.de/news/Google-und-BSI-arbeiten-an-sicheren-Cloud-Loesungen-fuer-die-oeffentliche-Hand-10309149.html?seite=all" title=" Google und BSI arbeiten an sicheren Cloud-Lösungen für die öffentliche Hand" target="_blank" > Google und BSI arbeiten an sicheren Cloud-Lösungen für die öffentliche Hand</a>« für heise.de:</p>
+<blockquote>
+<p>Alle großen US-Hyperscaler werben bereits mit „souveränen“ Cloud-Lösungen zusammen mit deutschen Partnern. Google kündigte 2021 den Aufbau einer solchen Lösung für hiesige Unternehmen und Behörden zusammen mit T-Systems an. Amazon will mit der AWS European Sovereign Cloud punkten, die aus mindestens drei Rechenzentren in einer eigenen Region an geheimen Orten in Brandenburg bestehen soll. Microsoft kooperiert für die Delos-Cloud mit SAP und Arvato. Kritiker monieren, dass sich die Vereinigten Staaten mit dem Cloud Act aber weiter den Zugriff auf Daten in der Cloud weltweit sicherten, solange US-Firmen irgendwie involviert seien.</p>
+</blockquote>
+<p>Als Kritiker möchte ich darauf hinweisen, dass es schon bemerkenswert ist, wie clever die US-Hyperscaler mit der politischen Forderung vorgehen. Sie bieten uns eine scheinbar souveräne deutsche Cloud an, während sie die Kosten geschickt auslagern.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Scheinsouverän</title>
+      <link>https://maik.io/notes/2025-02-25-scheinsouveraen/</link>
+      <pubDate>Tue, 25 Feb 2025 19:51:33 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-02-25-scheinsouveraen/</guid>
+      <description>&lt;p&gt;Stefan Krempl schreibt in »&lt;a href=&#34;https://www.heise.de/news/Big-Tech-Abhaengigkeit-Trump-als-Booster-fuer-digitale-Souveraenitaet-in-der-EU-10294963.html&#34; title=&#34;Wegen Trump: Ruf nach ernsthaften Schritten in Richtung alternativer Software&#34; target=&#34;_blank&#34; &gt;Wegen Trump: Ruf nach &amp;ldquo;ernsthaften Schritten in Richtung alternativer Software&amp;rdquo;&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Dabei sicherten sich die Vereinigten Staaten mit dem Cloud Act den Zugriff auf Daten in der Cloud weltweit, solange US-Firmen irgendwie involviert seien. Dies gelte auch für die Delos-Cloud, bei der Microsoft mit SAP und Arvato kooperiert.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Ich habe mich tatsächlich schon gefragt, ob die scheinsouveräne Delos-Cloud von SAP und Arvato ebenfalls unter den Cloud Act fällt. Dem Artikel nach, ja und damit noch ein Grund nicht auf die Delos-Cloud zu setzen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Stefan Krempl schreibt in »<a href="https://www.heise.de/news/Big-Tech-Abhaengigkeit-Trump-als-Booster-fuer-digitale-Souveraenitaet-in-der-EU-10294963.html" title="Wegen Trump: Ruf nach ernsthaften Schritten in Richtung alternativer Software" target="_blank" >Wegen Trump: Ruf nach &ldquo;ernsthaften Schritten in Richtung alternativer Software&rdquo;</a>« für heise.de:</p>
+<blockquote>
+<p>Dabei sicherten sich die Vereinigten Staaten mit dem Cloud Act den Zugriff auf Daten in der Cloud weltweit, solange US-Firmen irgendwie involviert seien. Dies gelte auch für die Delos-Cloud, bei der Microsoft mit SAP und Arvato kooperiert.</p>
+</blockquote>
+<p>Ich habe mich tatsächlich schon gefragt, ob die scheinsouveräne Delos-Cloud von SAP und Arvato ebenfalls unter den Cloud Act fällt. Dem Artikel nach, ja und damit noch ein Grund nicht auf die Delos-Cloud zu setzen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>OpenEuroLLM</title>
+      <link>https://maik.io/notes/2025-02-04-openeurollm/</link>
+      <pubDate>Tue, 04 Feb 2025 21:51:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-02-04-openeurollm/</guid>
+      <description>&lt;p&gt;Stefan Krempl Schreibt in »&lt;a href=&#34;https://www.heise.de/news/Sprachmodell-OpenEuroLLM-soll-KI-in-der-EU-unabhaengiger-und-vielfaeltiger-machen-10269667.html?seite=all&#34; title=&#34;Sprachmodell: OpenEuroLLM soll KI in der EU unabhängiger und vielfältiger machen&#34; target=&#34;_blank&#34; &gt;OpenEuroLLM soll KI in der EU unabhängiger und vielfältiger machen&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Im weltweiten Wettbewerb um leistungsfähige Systeme mit Künstlicher Intelligenz (KI) schickt Europa mit OpenEuroLLM ein weiteres Projekt ins Rennen. Dahinter steht ein Konsortium aus 20 europäischen Forschungseinrichtungen, Unternehmen und Hochleistungsrechenzentren (EuroHPC). Ziel ist es, auf Open-Source-Basis eine Familie leistungsfähiger, mehrsprachiger Large Language Models (LLMs) für kommerzielle, industrielle und öffentliche Dienste aufzubauen.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Stefan Krempl Schreibt in »<a href="https://www.heise.de/news/Sprachmodell-OpenEuroLLM-soll-KI-in-der-EU-unabhaengiger-und-vielfaeltiger-machen-10269667.html?seite=all" title="Sprachmodell: OpenEuroLLM soll KI in der EU unabhängiger und vielfältiger machen" target="_blank" >OpenEuroLLM soll KI in der EU unabhängiger und vielfältiger machen</a>« für heise.de:</p>
+<blockquote>
+<p>Im weltweiten Wettbewerb um leistungsfähige Systeme mit Künstlicher Intelligenz (KI) schickt Europa mit OpenEuroLLM ein weiteres Projekt ins Rennen. Dahinter steht ein Konsortium aus 20 europäischen Forschungseinrichtungen, Unternehmen und Hochleistungsrechenzentren (EuroHPC). Ziel ist es, auf Open-Source-Basis eine Familie leistungsfähiger, mehrsprachiger Large Language Models (LLMs) für kommerzielle, industrielle und öffentliche Dienste aufzubauen.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>165 Millionen</title>
+      <link>https://maik.io/notes/2025-01-21-165-millionen/</link>
+      <pubDate>Tue, 21 Jan 2025 22:03:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-01-21-165-millionen/</guid>
+      <description>&lt;p&gt;Bundesamt für Bauten und Logistik BBL schreibt in »&lt;a href=&#34;https://www.simap.ch/de/project-detail/def4d4c7-12f8-49f2-be90-cd69e1fe1bc4&#34; title=&#34;F24101 - Weiterführung Microsoft Enterprise Agreement&#34; target=&#34;_blank&#34; &gt;F24101 - Weiterführung Microsoft Enterprise Agreement&lt;/a&gt;« auf simap.ch:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Aufgrund von Interoperabilitäts- und Kompatibilitätsanforderungen, der tiefen Integration in die bestehende Systemlandschaft sowie den vielschichtigen Abhängigkeiten bei den Fachanwendungen gibt es derzeit keine Alternative, mit der der anforderungsgemäße und lückenlose Betrieb sichergestellt werden könnte.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Stefan Krempl schreibt in »&lt;a href=&#34;https://www.heise.de/news/Massive-Abhaengigkeit-Schweiz-mietet-Microsoft-Software-ohne-Ausschreibung-10251262.html?seite=all&#34; title=&#34;Massive Abhängigkeit: Schweiz mietet Microsoft-Software ohne Ausschreibung&#34; target=&#34;_blank&#34; &gt;Massive Abhängigkeit: Schweiz mietet Microsoft-Software ohne Ausschreibung&lt;/a&gt;« für heise.de:&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Bundesamt für Bauten und Logistik BBL schreibt in »<a href="https://www.simap.ch/de/project-detail/def4d4c7-12f8-49f2-be90-cd69e1fe1bc4" title="F24101 - Weiterführung Microsoft Enterprise Agreement" target="_blank" >F24101 - Weiterführung Microsoft Enterprise Agreement</a>« auf simap.ch:</p>
+<blockquote>
+<p>Aufgrund von Interoperabilitäts- und Kompatibilitätsanforderungen, der tiefen Integration in die bestehende Systemlandschaft sowie den vielschichtigen Abhängigkeiten bei den Fachanwendungen gibt es derzeit keine Alternative, mit der der anforderungsgemäße und lückenlose Betrieb sichergestellt werden könnte.</p>
+</blockquote>
+<p>Stefan Krempl schreibt in »<a href="https://www.heise.de/news/Massive-Abhaengigkeit-Schweiz-mietet-Microsoft-Software-ohne-Ausschreibung-10251262.html?seite=all" title="Massive Abhängigkeit: Schweiz mietet Microsoft-Software ohne Ausschreibung" target="_blank" >Massive Abhängigkeit: Schweiz mietet Microsoft-Software ohne Ausschreibung</a>« für heise.de:</p>
+<blockquote>
+<p>Bis zu 165 Millionen Euro zahlt das Schweizer Bundesamt für Bauten und Logistik (BBL) an Microsoft für zeitlich befristete Softwarelizenzen. Ausschreibung gab es keine, die Behörde hat anderen Softwareanbietern also gar keine Chance gegeben.</p>
+</blockquote>
+<p>Ich verstehe das so, dass die Schweiz digitale Souveränität möglicherweise hintanstellt und sich lieber in die Abhängigkeit von Microsoft begibt, wenn das den Aufwand reduziert.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

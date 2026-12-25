@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>ssh on maik.io</title>
+    <link>https://maik.io/en/tags/ssh/</link>
+    <description>Recent content in ssh on maik.io</description>
+    <generator>maik.io</generator>
+    <language>en</language>
+    <lastBuildDate>Sat, 11 Jan 2020 22:00:00 +0000</lastBuildDate>
+    <atom:link href="https://maik.io/en/tags/ssh/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Blogging over SSH</title>
+      <link>https://maik.io/en/notes/2020-01-11-blogging-over-ssh/</link>
+      <pubDate>Sat, 11 Jan 2020 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2020-01-11-blogging-over-ssh/</guid>
+      <description>&lt;p&gt;Once again this blog has been a bit neglected. So far I had been blogging with an iOS Shortcut workflow, but it somehow stopped working. I adjusted the process again — technically it worked, but it wasn&amp;rsquo;t very practical.&lt;/p&gt;
+&lt;p&gt;I briefly googled how others had solved the problem and came across &lt;a href=&#34;https://rosemaryorchard.com/blog/workflow-upload-blog-post-via-ssh/&#34; target=&#34;_blank&#34; &gt;Post&lt;/a&gt; from &lt;a href=&#34;https://rosemaryorchard.com&#34; target=&#34;_blank&#34; &gt;Rosemary Orchard&lt;/a&gt;.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;This workflow uses the stdin input option of the Run Script Over SSH action — in simple terms, it lets you pass input to that action as well as use variables as input in the script section. – &lt;a href=&#34;https://rosemaryorchard.com/blog/workflow-upload-blog-post-via-ssh/&#34; target=&#34;_blank&#34; &gt;Rosemary Orchard von 27. August 2018&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Once again this blog has been a bit neglected. So far I had been blogging with an iOS Shortcut workflow, but it somehow stopped working. I adjusted the process again — technically it worked, but it wasn&rsquo;t very practical.</p>
+<p>I briefly googled how others had solved the problem and came across <a href="https://rosemaryorchard.com/blog/workflow-upload-blog-post-via-ssh/" target="_blank" >Post</a> from <a href="https://rosemaryorchard.com" target="_blank" >Rosemary Orchard</a>.</p>
+<blockquote>
+<p>This workflow uses the stdin input option of the Run Script Over SSH action — in simple terms, it lets you pass input to that action as well as use variables as input in the script section. – <a href="https://rosemaryorchard.com/blog/workflow-upload-blog-post-via-ssh/" target="_blank" >Rosemary Orchard von 27. August 2018</a></p>
+</blockquote>
+<p>I write my posts in an app of my choice (currently iA Writer) and then publish them with the workflow.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

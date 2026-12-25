@@ -1,0 +1,384 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Open Source on maik.io</title>
+    <link>https://maik.io/tags/open-source/</link>
+    <description>Recent content in Open Source on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Tue, 22 Dec 2026 10:57:32 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/open-source/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Keinerlei Kontrolle</title>
+      <link>https://maik.io/notes/2026-12-22-keinerlei-kontrolle/</link>
+      <pubDate>Tue, 22 Dec 2026 10:57:32 +0100</pubDate>
+      <guid>https://maik.io/notes/2026-12-22-keinerlei-kontrolle/</guid>
+      <description>&lt;p&gt;Im verlinkten Artikel wird Estlands Digitalministerin Liisa-Ly Pakosta interviewt. Sie hat gute Ansichten zum Thema Open Source und digitale Souveränität. Leider befindet er sich hinter einer Paywall, das folgende Zitat will ich dennoch hervorheben.&lt;/p&gt;
+&lt;p&gt;Anna Ströbele Romero schreibt in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/der-bedarf-an-souveraenen-systemen-ist-extrem-hoch&#34; title=&#34;Estlands Digitalministerin: „Der Bedarf an souveränen Systemen ist extrem hoch“&#34; target=&#34;_blank&#34; &gt;Estlands Digitalministerin: „Der Bedarf an souveränen Systemen ist extrem hoch“&lt;/a&gt;« für tagesspiegel.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Das grundlegende Problem der Souveränität besteht darin, dass man keine staatlichen Dienste auf dem geschlossenen Token-System eines Unternehmens aufbauen kann, das seinen Sitz außerhalb Europas hat und bei dem man keinerlei Kontrolle darüber hat, ob das Unternehmen den Dienst erbringt oder nicht, oder wie hoch der Gesamtpreis am nächsten Tag sein wird. Vielleicht werden zwei Euro draufgeschlagen. Für einen souveränen Staat ist es nicht möglich, seine Dienste darauf aufzubauen. Das bedeutet, dass man das System selbst entwickeln muss.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Im verlinkten Artikel wird Estlands Digitalministerin Liisa-Ly Pakosta interviewt. Sie hat gute Ansichten zum Thema Open Source und digitale Souveränität. Leider befindet er sich hinter einer Paywall, das folgende Zitat will ich dennoch hervorheben.</p>
+<p>Anna Ströbele Romero schreibt in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/der-bedarf-an-souveraenen-systemen-ist-extrem-hoch" title="Estlands Digitalministerin: „Der Bedarf an souveränen Systemen ist extrem hoch“" target="_blank" >Estlands Digitalministerin: „Der Bedarf an souveränen Systemen ist extrem hoch“</a>« für tagesspiegel.de:</p>
+<blockquote>
+<p>Das grundlegende Problem der Souveränität besteht darin, dass man keine staatlichen Dienste auf dem geschlossenen Token-System eines Unternehmens aufbauen kann, das seinen Sitz außerhalb Europas hat und bei dem man keinerlei Kontrolle darüber hat, ob das Unternehmen den Dienst erbringt oder nicht, oder wie hoch der Gesamtpreis am nächsten Tag sein wird. Vielleicht werden zwei Euro draufgeschlagen. Für einen souveränen Staat ist es nicht möglich, seine Dienste darauf aufzubauen. Das bedeutet, dass man das System selbst entwickeln muss.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Camera hacks</title>
+      <link>https://maik.io/notes/2026-12-13-camera-hacks/</link>
+      <pubDate>Sun, 13 Dec 2026 11:48:22 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-12-13-camera-hacks/</guid>
+      <description>&lt;p&gt;Die Seite »&lt;a href=&#34;https://mirrorlessworld.com/camera-hacks.php&#34; title=&#34;Camera hacks&#34; target=&#34;_blank&#34; &gt;Camera hacks&lt;/a&gt;« muss man im Auge behalten. Für meine Sony Alpha 7 IV wird hier eine Open-Source-Firmeware verlinkt. So lange meine Kamera aber noch  Updates bekommt, bleibe ich beim original. Die anderen Projekte klingen aber auch spannend.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Pick your camera system, then your camera: 256 open hacking projects for 184 cameras, each with the features it adds: RAW video, film looks, no recording limit, focus stacking, remote control and more.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Die Seite »<a href="https://mirrorlessworld.com/camera-hacks.php" title="Camera hacks" target="_blank" >Camera hacks</a>« muss man im Auge behalten. Für meine Sony Alpha 7 IV wird hier eine Open-Source-Firmeware verlinkt. So lange meine Kamera aber noch  Updates bekommt, bleibe ich beim original. Die anderen Projekte klingen aber auch spannend.</p>
+<blockquote>
+<p>Pick your camera system, then your camera: 256 open hacking projects for 184 cameras, each with the features it adds: RAW video, film looks, no recording limit, focus stacking, remote control and more.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Zwei Jahre</title>
+      <link>https://maik.io/notes/2026-12-11-zwei-jahre/</link>
+      <pubDate>Fri, 11 Dec 2026 20:12:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2026-12-11-zwei-jahre/</guid>
+      <description>&lt;p&gt;Johannes Hiltscher schreibt in »&lt;a href=&#34;https://www.golem.de/news/github-sponsors-microsoft-ueberwies-einmalige-spenden-jahrelang-nicht-2612-216301.html&#34; title=&#34;Github Sponsors: Microsoft überwies einmalige Spenden jahrelang nicht - Golem&#34; target=&#34;_blank&#34; &gt;Github Sponsors: Microsoft überwies einmalige Spenden jahrelang nicht&lt;/a&gt;« für golem.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Github ist bei seiner Spendenplattform ein extrem kurioser Fehler unterlaufen. Das Problem war seit über zwei Jahren bekannt.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Wer Spenden für andere einsammelt, muss besonders gründlich sein und darf Hinweise nicht zwei Jahre lang ignorieren.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Johannes Hiltscher schreibt in »<a href="https://www.golem.de/news/github-sponsors-microsoft-ueberwies-einmalige-spenden-jahrelang-nicht-2612-216301.html" title="Github Sponsors: Microsoft überwies einmalige Spenden jahrelang nicht - Golem" target="_blank" >Github Sponsors: Microsoft überwies einmalige Spenden jahrelang nicht</a>« für golem.de:</p>
+<blockquote>
+<p>Github ist bei seiner Spendenplattform ein extrem kurioser Fehler unterlaufen. Das Problem war seit über zwei Jahren bekannt.</p>
+</blockquote>
+<p>Wer Spenden für andere einsammelt, muss besonders gründlich sein und darf Hinweise nicht zwei Jahre lang ignorieren.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>unkernel</title>
+      <link>https://maik.io/notes/2026-12-06-unkernel/</link>
+      <pubDate>Sun, 06 Dec 2026 08:00:51 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-12-06-unkernel/</guid>
+      <description>&lt;p&gt;Neulich bin ich auf »&lt;a href=&#34;https://github.com/pithings/unkernel&#34; title=&#34;pithings/unkernel: A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second.&#34; target=&#34;_blank&#34; &gt;pithings/unkernel&lt;/a&gt;« gestoßen. Dabei handelt es sich um ein Linux Kernel der im Browser läuft. Ich habe kein Anwendungsfall dafür, finde es aber spannend.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Neulich bin ich auf »<a href="https://github.com/pithings/unkernel" title="pithings/unkernel: A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second." target="_blank" >pithings/unkernel</a>« gestoßen. Dabei handelt es sich um ein Linux Kernel der im Browser läuft. Ich habe kein Anwendungsfall dafür, finde es aber spannend.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Techo5 Dot</title>
+      <link>https://maik.io/notes/2026-12-01-techo5-dot/</link>
+      <pubDate>Tue, 01 Dec 2026 18:27:10 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-12-01-techo5-dot/</guid>
+      <description>&lt;p&gt;Wer noch einen älteren Amazon Echo Dot ungenutzt herumliegen hat, sollte sich das Projekt »&lt;a href=&#34;https://github.com/HuskerMinion/techo5-dot&#34; title=&#34;techo5-dot&#34; target=&#34;_blank&#34; &gt;techo5-dot&lt;/a&gt;« ansehen. Die Software entfernt das vorinstallierte Amazon-System und installiert stattdessen ein schlankes Linux. Anschließend lässt sich der Lautsprecher über AirPlay oder Spotify Connect ansteuern oder in Home Assistant einbinden.&lt;/p&gt;
+&lt;p&gt;Ich habe hier noch das Modell C78MP8 liegen. Sobald auch diese Revision unterstützt wird, zieht das Gerät bei mir als kompakter AirPlay-Lautsprecher ins Badezimmer um.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Wer noch einen älteren Amazon Echo Dot ungenutzt herumliegen hat, sollte sich das Projekt »<a href="https://github.com/HuskerMinion/techo5-dot" title="techo5-dot" target="_blank" >techo5-dot</a>« ansehen. Die Software entfernt das vorinstallierte Amazon-System und installiert stattdessen ein schlankes Linux. Anschließend lässt sich der Lautsprecher über AirPlay oder Spotify Connect ansteuern oder in Home Assistant einbinden.</p>
+<p>Ich habe hier noch das Modell C78MP8 liegen. Sobald auch diese Revision unterstützt wird, zieht das Gerät bei mir als kompakter AirPlay-Lautsprecher ins Badezimmer um.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>In Freiheit und Demokratie leben zu können</title>
+      <link>https://maik.io/notes/2026-11-12-in-freiheit-und-demokratie-leben-zu-koennen/</link>
+      <pubDate>Thu, 12 Nov 2026 06:20:21 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-11-12-in-freiheit-und-demokratie-leben-zu-koennen/</guid>
+      <description>&lt;p&gt;Daniel Zielke schreibt in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/digitale-souveraenitaet-muss-beschafft-werden&#34; title=&#34;Vergaberecht: Digitale Souveränität muss beschafft werden&#34; target=&#34;_blank&#34; &gt;Vergaberecht: Digitale Souveränität muss beschafft werden&lt;/a&gt;« für tagesspiegel.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Der Gesetzgeber und das BMDS sollten deshalb jetzt nachlegen, anstatt abzuwarten. Erstens: Öffentlich einsehbarer Quellcode, dokumentierte Schnittstellen, mehrere unabhängige Wartungsanbieter müssen als eigenständiges, prüfbares Unterkriterium etabliert und festgeschrieben werden. Zweitens: Das Bundestags-Gutachten vom März muss von allen staatlichen Ebenen in eine verbindliche Handreichung für alle Vergabestellen übersetzt werden mit Musterformulierungen für „Open Source, oder gleichwertig“. Drittens: Das BMDS sollte hier die Federführung übernehmen und ein Jahr nach Inkrafttreten öffentlich Bilanz ziehen: Wie viele Ausschreibungen haben Souveränität tatsächlich als Zuschlagskriterium berücksichtigt und wie viele davon haben Offenheit konkret eingefordert, statt nur die Herkunft des Anbieters? Ohne dieses Monitoring bleibt das Gesetz ohne wesentliche Wirkung. Und Wirkung benötigen wir in Deutschland und Europa eher heute als morgen, um dauerhaft weiterhin in Freiheit und Demokratie leben zu können.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Daniel Zielke schreibt in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/digitale-souveraenitaet-muss-beschafft-werden" title="Vergaberecht: Digitale Souveränität muss beschafft werden" target="_blank" >Vergaberecht: Digitale Souveränität muss beschafft werden</a>« für tagesspiegel.de:</p>
+<blockquote>
+<p>Der Gesetzgeber und das BMDS sollten deshalb jetzt nachlegen, anstatt abzuwarten. Erstens: Öffentlich einsehbarer Quellcode, dokumentierte Schnittstellen, mehrere unabhängige Wartungsanbieter müssen als eigenständiges, prüfbares Unterkriterium etabliert und festgeschrieben werden. Zweitens: Das Bundestags-Gutachten vom März muss von allen staatlichen Ebenen in eine verbindliche Handreichung für alle Vergabestellen übersetzt werden mit Musterformulierungen für „Open Source, oder gleichwertig“. Drittens: Das BMDS sollte hier die Federführung übernehmen und ein Jahr nach Inkrafttreten öffentlich Bilanz ziehen: Wie viele Ausschreibungen haben Souveränität tatsächlich als Zuschlagskriterium berücksichtigt und wie viele davon haben Offenheit konkret eingefordert, statt nur die Herkunft des Anbieters? Ohne dieses Monitoring bleibt das Gesetz ohne wesentliche Wirkung. Und Wirkung benötigen wir in Deutschland und Europa eher heute als morgen, um dauerhaft weiterhin in Freiheit und Demokratie leben zu können.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Komplettverzicht</title>
+      <link>https://maik.io/notes/2026-10-27-komplettverzicht/</link>
+      <pubDate>Tue, 27 Oct 2026 07:25:24 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-10-27-komplettverzicht/</guid>
+      <description>&lt;p&gt;Christiane Rebhan schreibt in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/wo-keine-schwachstelle-ist-kann-keine-ki-sie-ausnutzen?utm_source=product&amp;amp;utm_medium=email&amp;amp;utm_campaign=di-briefing-vollprodukt&amp;amp;utm_term=2026-10-27&amp;amp;utm_content=article-briefing&#34; title=&#34;BACS-Chef Florian Schütz: „Wo keine Schwachstelle ist, kann keine KI sie ausnutzen“ - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;BACS-Chef Florian Schütz: „Wo keine Schwachstelle ist, kann keine KI sie ausnutzen“&lt;/a&gt;« für tagesspiegel.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;Vor kurzem haben wir darüber berichtet, dass die Schweizer Bundesbehörden ihre Arbeitsplätze auf Open Source umstellen wollen. Wie läuft das Projekt und was war der Antrieb?&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Die Idee dahinter ist, digitale Souveränität zu fördern und damit eine gewisse Abhängigkeit von globalen Lieferanten für Büroautomationssysteme – einer der Hauptbetroffenen ist Microsoft – zu reduzieren. Es gab ein nationales Testzentrum im Kanton Zug. Dort wird Software, bei der es kein kommerzielles Interesse gibt, getestet. Wir wollen mit diesem Projekt (BOSS: Büroautomation Open Source Software) nur einen Teil der Arbeitsplätze ersetzen, es geht nicht um Komplettverzicht. Denn wenn wir nur diese Open-Source-Software verwenden und keine Weiterentwicklungskapazitäten im Haus haben, schaffen wir neue Abhängigkeit, falls das Projekt stagniert. Außerdem muss man beachten: Open-Source-Software ist statistisch nicht sicherer.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Christiane Rebhan schreibt in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/wo-keine-schwachstelle-ist-kann-keine-ki-sie-ausnutzen?utm_source=product&amp;utm_medium=email&amp;utm_campaign=di-briefing-vollprodukt&amp;utm_term=2026-10-27&amp;utm_content=article-briefing" title="BACS-Chef Florian Schütz: „Wo keine Schwachstelle ist, kann keine KI sie ausnutzen“ - Tagesspiegel Background" target="_blank" >BACS-Chef Florian Schütz: „Wo keine Schwachstelle ist, kann keine KI sie ausnutzen“</a>« für tagesspiegel.de:</p>
+<blockquote>
+<p><strong>Vor kurzem haben wir darüber berichtet, dass die Schweizer Bundesbehörden ihre Arbeitsplätze auf Open Source umstellen wollen. Wie läuft das Projekt und was war der Antrieb?</strong></p>
+<p>Die Idee dahinter ist, digitale Souveränität zu fördern und damit eine gewisse Abhängigkeit von globalen Lieferanten für Büroautomationssysteme – einer der Hauptbetroffenen ist Microsoft – zu reduzieren. Es gab ein nationales Testzentrum im Kanton Zug. Dort wird Software, bei der es kein kommerzielles Interesse gibt, getestet. Wir wollen mit diesem Projekt (BOSS: Büroautomation Open Source Software) nur einen Teil der Arbeitsplätze ersetzen, es geht nicht um Komplettverzicht. Denn wenn wir nur diese Open-Source-Software verwenden und keine Weiterentwicklungskapazitäten im Haus haben, schaffen wir neue Abhängigkeit, falls das Projekt stagniert. Außerdem muss man beachten: Open-Source-Software ist statistisch nicht sicherer.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Formatierungsprobleme</title>
+      <link>https://maik.io/notes/2026-10-25-formatierungsprobleme/</link>
+      <pubDate>Sun, 25 Oct 2026 18:07:04 +0100</pubDate>
+      <guid>https://maik.io/notes/2026-10-25-formatierungsprobleme/</guid>
+      <description>&lt;p&gt;Andreas Donath schreibt in »&lt;a href=&#34;https://www.golem.de/news/keine-abloesung-von-microsoft-office-daenemark-beendet-collabora-test-2610-214483.html&#34; title=&#34;Keine Ablösung von Microsoft Office: Dänemark beendet Collabora-Test - Golem&#34; target=&#34;_blank&#34; &gt;Keine Ablösung von Microsoft Office: Dänemark beendet Collabora-Test&lt;/a&gt;« für golem.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Möglicherweise erschwerten Formatierungsprobleme den Test. Bereits Ende vergangenen Jahres wurde berichtet, dass beim Öffnen von Microsoft-Office-Dokumenten in Collabora unter anderem leere Seiten erschienen. Ähnliche Schwierigkeiten soll es auch beim umgekehrten Austausch gegeben haben.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Die Meldung wirkt ungewöhnlich, der Wechsel der Office-Software ist noch am einfachsten, bei Mail wird es anspruchsvoller und bei den Fachanwendungen noch schwieriger.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Andreas Donath schreibt in »<a href="https://www.golem.de/news/keine-abloesung-von-microsoft-office-daenemark-beendet-collabora-test-2610-214483.html" title="Keine Ablösung von Microsoft Office: Dänemark beendet Collabora-Test - Golem" target="_blank" >Keine Ablösung von Microsoft Office: Dänemark beendet Collabora-Test</a>« für golem.de:</p>
+<blockquote>
+<p>Möglicherweise erschwerten Formatierungsprobleme den Test. Bereits Ende vergangenen Jahres wurde berichtet, dass beim Öffnen von Microsoft-Office-Dokumenten in Collabora unter anderem leere Seiten erschienen. Ähnliche Schwierigkeiten soll es auch beim umgekehrten Austausch gegeben haben.</p>
+</blockquote>
+<p>Die Meldung wirkt ungewöhnlich, der Wechsel der Office-Software ist noch am einfachsten, bei Mail wird es anspruchsvoller und bei den Fachanwendungen noch schwieriger.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Fünf Prozent</title>
+      <link>https://maik.io/notes/2026-10-12-fuenf-prozent/</link>
+      <pubDate>Mon, 12 Oct 2026 20:26:21 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-10-12-fuenf-prozent/</guid>
+      <description>&lt;p&gt;Marcel Lotz schreibt in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/warum-ki-souveraenitaet-bei-open-source-maintainern-beginnt&#34; title=&#34;Wer sichert das Fundament? : Warum KI-Souveränität bei Open-Source-Maintainern beginnt&#34; target=&#34;_blank&#34; &gt;Wer sichert das Fundament? : Warum KI-Souveränität bei Open-Source-Maintainern beginnt&lt;/a&gt;« für tagesspiegel.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Dieses Fundament hängt an erstaunlich wenigen Menschen. Laut einer Studie der Harvard Business School gehen 96 Prozent des wirtschaftlichen Werts von Open Source auf nur fünf Prozent der Entwickler:innen zurück, wenige tausend Personen weltweit. Die Nutzung dagegen explodiert: Das Python-Paketverzeichnis PyPI verzeichnete 2025 rund 805 Milliarden Downloads, die Hälfte mehr als im Vorjahr, getrieben durch KI. Python ist eine zentrale Sprache der KI-Entwicklung; über PyPI beziehen Forschung, Unternehmen und zunehmend KI-Agenten selbst die Bausteine, mit denen Modelle trainiert und betrieben werden.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Marcel Lotz schreibt in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/warum-ki-souveraenitaet-bei-open-source-maintainern-beginnt" title="Wer sichert das Fundament? : Warum KI-Souveränität bei Open-Source-Maintainern beginnt" target="_blank" >Wer sichert das Fundament? : Warum KI-Souveränität bei Open-Source-Maintainern beginnt</a>« für tagesspiegel.de:</p>
+<blockquote>
+<p>Dieses Fundament hängt an erstaunlich wenigen Menschen. Laut einer Studie der Harvard Business School gehen 96 Prozent des wirtschaftlichen Werts von Open Source auf nur fünf Prozent der Entwickler:innen zurück, wenige tausend Personen weltweit. Die Nutzung dagegen explodiert: Das Python-Paketverzeichnis PyPI verzeichnete 2025 rund 805 Milliarden Downloads, die Hälfte mehr als im Vorjahr, getrieben durch KI. Python ist eine zentrale Sprache der KI-Entwicklung; über PyPI beziehen Forschung, Unternehmen und zunehmend KI-Agenten selbst die Bausteine, mit denen Modelle trainiert und betrieben werden.</p>
+</blockquote>
+<p>Marcel Lotz ist Leiter des Sovereign Tech Fund der Sovereign Tech Agency. Sein Artikel ist daher nicht neutral, aber dennoch gut.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Öffentlich unbekannten Zustand</title>
+      <link>https://maik.io/notes/2026-10-09-oeffentlich-unbekannten-zustand/</link>
+      <pubDate>Fri, 09 Oct 2026 13:45:42 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-10-09-oeffentlich-unbekannten-zustand/</guid>
+      <description>&lt;p&gt;Udo Seidel schreibt in »&lt;a href=&#34;https://www.heise.de/news/Warum-Open-Source-Patches-in-Banken-oft-nicht-ankommen-11481898.html?seite=all&#34; title=&#34;Warum Open-Source-Patches in Banken oft nicht ankommen&#34; target=&#34;_blank&#34; &gt;Warum Open-Source-Patches in Banken oft nicht ankommen&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Es ist bekannt, dass es Wochen, Monate, manchmal sogar Jahre dauern kann, bis ein Sicherheitspatch aus dem Quellcode-Repository in der Produktivumgebung einer Bank landet. Es ist aber noch schlimmer, denn oft genug patchen die Firmen die Software selbst. Allerdings bleibt diese Änderung der Community verborgen. Die Banken verfolgen folgende Prozedur: Klonen, Patchen, Neuabgleich mit dem offiziellen Repo, Patchen, … und so weiter. Auf diese Weise – und das ist nur ein fiktives Beispiel – kann eine Bank auch im Jahr 2026 noch einen Apache-Webserver in der Version 2.2.x betreiben. Sprich: es gibt Software in einem öffentlich unbekannten Zustand in der IT von Finanzinstituten. Dieser Zustand ist nicht neu und ließ sich bis vor ein paar Monaten auch „wegdiskutieren“.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Udo Seidel schreibt in »<a href="https://www.heise.de/news/Warum-Open-Source-Patches-in-Banken-oft-nicht-ankommen-11481898.html?seite=all" title="Warum Open-Source-Patches in Banken oft nicht ankommen" target="_blank" >Warum Open-Source-Patches in Banken oft nicht ankommen</a>« für heise.de:</p>
+<blockquote>
+<p>Es ist bekannt, dass es Wochen, Monate, manchmal sogar Jahre dauern kann, bis ein Sicherheitspatch aus dem Quellcode-Repository in der Produktivumgebung einer Bank landet. Es ist aber noch schlimmer, denn oft genug patchen die Firmen die Software selbst. Allerdings bleibt diese Änderung der Community verborgen. Die Banken verfolgen folgende Prozedur: Klonen, Patchen, Neuabgleich mit dem offiziellen Repo, Patchen, … und so weiter. Auf diese Weise – und das ist nur ein fiktives Beispiel – kann eine Bank auch im Jahr 2026 noch einen Apache-Webserver in der Version 2.2.x betreiben. Sprich: es gibt Software in einem öffentlich unbekannten Zustand in der IT von Finanzinstituten. Dieser Zustand ist nicht neu und ließ sich bis vor ein paar Monaten auch „wegdiskutieren“.</p>
+</blockquote>
+<p>In dem Artikel wird der Gedanke eines Risk-Navigators skizziert. Ich zweifle, dass sich das wirklich durchsetzen wird, auch wenn ich die Idee für sinnvoll halte.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>grommunio</title>
+      <link>https://maik.io/notes/2026-09-26-grommunio/</link>
+      <pubDate>Sat, 26 Sep 2026 12:38:07 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-09-26-grommunio/</guid>
+      <description>&lt;p&gt;Neulich lerne ich »&lt;a href=&#34;https://grommunio.com/de/&#34; title=&#34;grommunio - Der native Exchange-Ersatz&#34; target=&#34;_blank&#34; &gt;grommunio&lt;/a&gt;« kennen. Eine quelloffene und native Alternative für Microsoft Exchange. Für das Homelab zu groß aber für kleine Firmen oder Vereine sicherlich eine gute Alternative, wenn man von Outlook nicht loslassen kann oder will.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Neulich lerne ich »<a href="https://grommunio.com/de/" title="grommunio - Der native Exchange-Ersatz" target="_blank" >grommunio</a>« kennen. Eine quelloffene und native Alternative für Microsoft Exchange. Für das Homelab zu groß aber für kleine Firmen oder Vereine sicherlich eine gute Alternative, wenn man von Outlook nicht loslassen kann oder will.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Ein cooles Konzept</title>
+      <link>https://maik.io/notes/2026-09-24-ein-cooles-konzept/</link>
+      <pubDate>Thu, 24 Sep 2026 19:20:23 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-09-24-ein-cooles-konzept/</guid>
+      <description>&lt;p&gt;Author schreibt in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/findet-schleswig-holsteins-modell-nachahmer&#34; title=&#34;Open Source in den Bundesländern: Findet Schleswig-Holsteins Modell Nachahmer? - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;Open Source in den Bundesländern: Findet Schleswig-Holsteins Modell Nachahmer?&lt;/a&gt;« für tagesspiegel.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Der Landesdigitalminister Steffen Schütz (BSW) will das aber nicht als reine Sparaktion verstanden wissen. Open Source sei nicht einfach billiger als die klassischen US-Hyperscaler-Produkte. „Die Kosten habe ich ja eh schon“, betonte Schütz am Dienstag gegenüber Tagesspiegel Background. „Wir wollten ein cooles Konzept, das Konzept war entscheidend.“&lt;/p&gt;
+&lt;p&gt;Denn schon seit der vergangenen Legislatur in Thüringen will das Land auf Open-Source-Produkte umsteigen. Einiges ist schon in den Landesbehörden im Einsatz und kostet entsprechend Geld. Schütz geht zwar davon aus, dass ein Umstieg auf mehr Open Source auf die lange Sicht Kosten spare, gegenüber dem Fall, dass Thüringen einfach weiter bei den US-Produkten bleibt. „Wir können absehen, was wir einsparen“, sagt der Minister. „Aber damit ist es nicht getan.“ Ganz wichtig seien auch Schulungen für das Personal. Somit entstehen durch den Umstieg zunächst auch Mehrkosten.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Author schreibt in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/findet-schleswig-holsteins-modell-nachahmer" title="Open Source in den Bundesländern: Findet Schleswig-Holsteins Modell Nachahmer? - Tagesspiegel Background" target="_blank" >Open Source in den Bundesländern: Findet Schleswig-Holsteins Modell Nachahmer?</a>« für tagesspiegel.de:</p>
+<blockquote>
+<p>Der Landesdigitalminister Steffen Schütz (BSW) will das aber nicht als reine Sparaktion verstanden wissen. Open Source sei nicht einfach billiger als die klassischen US-Hyperscaler-Produkte. „Die Kosten habe ich ja eh schon“, betonte Schütz am Dienstag gegenüber Tagesspiegel Background. „Wir wollten ein cooles Konzept, das Konzept war entscheidend.“</p>
+<p>Denn schon seit der vergangenen Legislatur in Thüringen will das Land auf Open-Source-Produkte umsteigen. Einiges ist schon in den Landesbehörden im Einsatz und kostet entsprechend Geld. Schütz geht zwar davon aus, dass ein Umstieg auf mehr Open Source auf die lange Sicht Kosten spare, gegenüber dem Fall, dass Thüringen einfach weiter bei den US-Produkten bleibt. „Wir können absehen, was wir einsparen“, sagt der Minister. „Aber damit ist es nicht getan.“ Ganz wichtig seien auch Schulungen für das Personal. Somit entstehen durch den Umstieg zunächst auch Mehrkosten.</p>
+</blockquote>
+<p>Open Source in der Verwaltung ist kein Sparprogramm. Im Vordergrund steht die digitale Souveränität: Wechselfähigkeit zwischen Anbietern bleibt erhalten, Know-how entsteht in der eigenen Organisation. Kosten können sinken, müssen sie aber nicht zwangsläufig.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Politisch motivierte Vorgabe</title>
+      <link>https://maik.io/notes/2026-07-17-politisch-motivierte-vorgabe/</link>
+      <pubDate>Fri, 17 Jul 2026 08:17:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2026-07-17-politisch-motivierte-vorgabe/</guid>
+      <description>&lt;p&gt;Die Studie »&lt;a href=&#34;https://www.bundestag.de/resource/blob/1165534/WD-7-010-26.pdf&#34; title=&#34;Vergabeverfahren zur Bereitstellung, Entwicklung und Änderung von Computersoftware&#34; target=&#34;_blank&#34; &gt;Vergabeverfahren zur Bereitstellung, Entwicklung und Änderung von Computersoftware&lt;/a&gt;« des Wissenschaftlichen Diensts prüft, ob öffentliche Auftraggeber Software grundsätzlich auf Open Source beschränken dürfen.&lt;/p&gt;
+&lt;p&gt;Das Ergebnis: So eine Einschränkung ist grundsätzlich nicht verboten – aber auch nicht immer erlaubt. Maßgeblich sind Gleichbehandlung, Nichtdiskriminierung, Transparenz sowie Wirtschaftlichkeit und Sparsamkeit. Eine pauschale Regelung auf Open Source zählt als Produkt- oder herkunftsbezogene Beschränkung. Sie ist nur okay, wenn konkrete technische Gründe wie Sicherheit, Interoperabilität oder Vendor-Lock-in dafür sprechen und dokumentiert sind.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Die Studie »<a href="https://www.bundestag.de/resource/blob/1165534/WD-7-010-26.pdf" title="Vergabeverfahren zur Bereitstellung, Entwicklung und Änderung von Computersoftware" target="_blank" >Vergabeverfahren zur Bereitstellung, Entwicklung und Änderung von Computersoftware</a>« des Wissenschaftlichen Diensts prüft, ob öffentliche Auftraggeber Software grundsätzlich auf Open Source beschränken dürfen.</p>
+<p>Das Ergebnis: So eine Einschränkung ist grundsätzlich nicht verboten – aber auch nicht immer erlaubt. Maßgeblich sind Gleichbehandlung, Nichtdiskriminierung, Transparenz sowie Wirtschaftlichkeit und Sparsamkeit. Eine pauschale Regelung auf Open Source zählt als Produkt- oder herkunftsbezogene Beschränkung. Sie ist nur okay, wenn konkrete technische Gründe wie Sicherheit, Interoperabilität oder Vendor-Lock-in dafür sprechen und dokumentiert sind.</p>
+<p>Politische Vorgaben ohne Bezug zum eigentlichen Auftragsgegenstand sind unzulässig.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Bewusste Entscheidung</title>
+      <link>https://maik.io/notes/2026-06-17-bewusste-entscheidung/</link>
+      <pubDate>Wed, 17 Jun 2026 19:19:28 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-06-17-bewusste-entscheidung/</guid>
+      <description>&lt;p&gt;Golo Roden schreibt in »&lt;a href=&#34;https://www.heise.de/blog/Die-souveraene-Cloud-die-keine-ist-ein-Etikett-fuer-die-falsche-Ebene-11320242.html?seite=all&#34; title=&#34;Die souveräne Cloud, die keine ist: ein Etikett für die falsche Ebene&#34; target=&#34;_blank&#34; &gt;Die souveräne Cloud, die keine ist: ein Etikett für die falsche Ebene&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Souveränität bedeutet seit jeher die höchste Entscheidungsgewalt, also die Frage, wer am Ende das letzte Wort hat. Übertragen auf die Cloud heißt das: Souverän ist nicht, wessen Daten in der EU liegen, sondern wer im Streitfall bestimmen kann, was mit ihnen geschieht. Alles andere ist Komfort, nicht Kontrolle.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Golo Roden schreibt in »<a href="https://www.heise.de/blog/Die-souveraene-Cloud-die-keine-ist-ein-Etikett-fuer-die-falsche-Ebene-11320242.html?seite=all" title="Die souveräne Cloud, die keine ist: ein Etikett für die falsche Ebene" target="_blank" >Die souveräne Cloud, die keine ist: ein Etikett für die falsche Ebene</a>« für heise.de:</p>
+<blockquote>
+<p>Souveränität bedeutet seit jeher die höchste Entscheidungsgewalt, also die Frage, wer am Ende das letzte Wort hat. Übertragen auf die Cloud heißt das: Souverän ist nicht, wessen Daten in der EU liegen, sondern wer im Streitfall bestimmen kann, was mit ihnen geschieht. Alles andere ist Komfort, nicht Kontrolle.</p>
+</blockquote>
+<p>Ich bin anderer Meinung. Für mich ist Souveränität die bewusste Entscheidung, sich in eine Abhängigkeit zu begeben. Entscheidend ist allein das Wissen und die bewusste Entscheidung.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Enge Verdrahtung</title>
+      <link>https://maik.io/notes/2026-06-09-enge-verdrahtung/</link>
+      <pubDate>Tue, 09 Jun 2026 11:52:55 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-06-09-enge-verdrahtung/</guid>
+      <description>&lt;p&gt;Frauke Niemeyer schreibt in »&lt;a href=&#34;https://www.n-tv.de/politik/Was-wir-gerade-machen-ist-einzigartig-id30900768.html&#34; title=&#34;Was wir gerade machen, ist einzigartig&#34; target=&#34;_blank&#34; &gt;&amp;ldquo;Was wir gerade machen, ist einzigartig&amp;rdquo;&lt;/a&gt;« für n-tv.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Beim Browser ist das sehr einfach. Aber es existiert beispielsweise eine enge Verdrahtung von SAP zu Microsoft Excel. Das ist ein Problem, wenn man auf Microsoft Office verzichten möchte. Wir müssen Fachanwendungen wie SAP so umstellen, dass sie gut mit einem Open-Document-Format kommunizieren können. Über eine offene Schnittstelle mit einem offenen Standard, der durch möglichst viele lesbar ist.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Frauke Niemeyer schreibt in »<a href="https://www.n-tv.de/politik/Was-wir-gerade-machen-ist-einzigartig-id30900768.html" title="Was wir gerade machen, ist einzigartig" target="_blank" >&ldquo;Was wir gerade machen, ist einzigartig&rdquo;</a>« für n-tv.de:</p>
+<blockquote>
+<p>Beim Browser ist das sehr einfach. Aber es existiert beispielsweise eine enge Verdrahtung von SAP zu Microsoft Excel. Das ist ein Problem, wenn man auf Microsoft Office verzichten möchte. Wir müssen Fachanwendungen wie SAP so umstellen, dass sie gut mit einem Open-Document-Format kommunizieren können. Über eine offene Schnittstelle mit einem offenen Standard, der durch möglichst viele lesbar ist.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Kategorie Hobbyentwickler</title>
+      <link>https://maik.io/notes/2026-06-07-kategorie-hobbyentwickler/</link>
+      <pubDate>Sun, 07 Jun 2026 12:42:53 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-06-07-kategorie-hobbyentwickler/</guid>
+      <description>&lt;p&gt;Falk Steiner schreibt in »&lt;a href=&#34;https://www.heise.de/hintergrund/Missing-Link-Europa-im-Souveraenitaetsdreieck-11320648.html?seite=all&#34; title=&#34;Missing Link: Europa im Souveränitätsdreieck&#34; target=&#34;_blank&#34; &gt;Missing Link: Europa im Souveränitätsdreieck&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Und immer wieder stellt sich heraus, dass auch Riesen auf den Schultern von Zwergen stehen. Wer sich die „Software Bill of Materials“, die Abhängigkeiten einiger bekannter Anbieter anschaut, wird erstaunt sein, wie oft Bestandteile integriert sind, die eher der Kategorie Hobbyentwickler zuzuordnen sind.&lt;/p&gt;
+&lt;p&gt;Oder von Entwicklern, die weit jenseits des eigenen Rechtskreises agieren.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Das Streben nach Souveränität lässt sich ähnlich betrachten wie das Streben nach Sicherheit. So wie Software immer Sicherheitslücken haben wird, wird es auch immer Abhängigkeiten geben. Entscheidend ist, wie man handelt, wenn solche Lücken oder kritische Abhängigkeiten bekannt werden. Bislang akzeptieren wir sie oder lassen uns von Versprechen beruhigen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Falk Steiner schreibt in »<a href="https://www.heise.de/hintergrund/Missing-Link-Europa-im-Souveraenitaetsdreieck-11320648.html?seite=all" title="Missing Link: Europa im Souveränitätsdreieck" target="_blank" >Missing Link: Europa im Souveränitätsdreieck</a>« für heise.de:</p>
+<blockquote>
+<p>Und immer wieder stellt sich heraus, dass auch Riesen auf den Schultern von Zwergen stehen. Wer sich die „Software Bill of Materials“, die Abhängigkeiten einiger bekannter Anbieter anschaut, wird erstaunt sein, wie oft Bestandteile integriert sind, die eher der Kategorie Hobbyentwickler zuzuordnen sind.</p>
+<p>Oder von Entwicklern, die weit jenseits des eigenen Rechtskreises agieren.</p>
+</blockquote>
+<p>Das Streben nach Souveränität lässt sich ähnlich betrachten wie das Streben nach Sicherheit. So wie Software immer Sicherheitslücken haben wird, wird es auch immer Abhängigkeiten geben. Entscheidend ist, wie man handelt, wenn solche Lücken oder kritische Abhängigkeiten bekannt werden. Bislang akzeptieren wir sie oder lassen uns von Versprechen beruhigen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Auf amerikanischer Infrastruktur skaliert</title>
+      <link>https://maik.io/notes/2026-06-01-auf-amerikanischer-infrastruktur-skaliert/</link>
+      <pubDate>Mon, 01 Jun 2026 23:05:28 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-06-01-auf-amerikanischer-infrastruktur-skaliert/</guid>
+      <description>&lt;p&gt;Bernd Korz schreibt in »&lt;a href=&#34;https://t3n.de/news/deepl-kooperiert-mit-aws-digitale-souveraenitaet-darf-nicht-aus-bequemlichkeit-auf-der-strecke-bleiben-1744786/&#34; title=&#34;DeepL kooperiert mit AWS: Digitale Souveränität darf nicht aus Bequemlichkeit auf der Strecke bleiben | t3n&#34; target=&#34;_blank&#34; &gt;DeepL kooperiert mit AWS: Digitale Souveränität darf nicht aus Bequemlichkeit auf der Strecke bleiben&lt;/a&gt;« für t3n.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Denn die Zukunft der KI entscheidet sich nicht nur daran, wer das größte Modell baut. Sie entscheidet darüber, wem Unternehmen, Behörden und Menschen ihre sensibelsten Informationen anvertrauen. DeepL hat lange gezeigt, dass Europa bei KI nicht nur regulieren, sondern auch liefern kann. Jetzt muss DeepL zeigen, dass europäisches Vertrauen nicht zur austauschbaren Cloud-Option wird. Sonst bleibt am Ende nur ein bitterer Satz: Wir wollten eine europäische Alternative bauen – und haben sie auf amerikanischer Infrastruktur skaliert.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Bernd Korz schreibt in »<a href="https://t3n.de/news/deepl-kooperiert-mit-aws-digitale-souveraenitaet-darf-nicht-aus-bequemlichkeit-auf-der-strecke-bleiben-1744786/" title="DeepL kooperiert mit AWS: Digitale Souveränität darf nicht aus Bequemlichkeit auf der Strecke bleiben | t3n" target="_blank" >DeepL kooperiert mit AWS: Digitale Souveränität darf nicht aus Bequemlichkeit auf der Strecke bleiben</a>« für t3n.de:</p>
+<blockquote>
+<p>Denn die Zukunft der KI entscheidet sich nicht nur daran, wer das größte Modell baut. Sie entscheidet darüber, wem Unternehmen, Behörden und Menschen ihre sensibelsten Informationen anvertrauen. DeepL hat lange gezeigt, dass Europa bei KI nicht nur regulieren, sondern auch liefern kann. Jetzt muss DeepL zeigen, dass europäisches Vertrauen nicht zur austauschbaren Cloud-Option wird. Sonst bleibt am Ende nur ein bitterer Satz: Wir wollten eine europäische Alternative bauen – und haben sie auf amerikanischer Infrastruktur skaliert.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Abliteration</title>
+      <link>https://maik.io/notes/2026-05-26-abliteration/</link>
+      <pubDate>Tue, 26 May 2026 21:30:54 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-05-26-abliteration/</guid>
+      <description>&lt;p&gt;Mike Faust schreibt in »&lt;a href=&#34;https://www.golem.de/news/abliteration-entfernung-von-sicherheitsmechanismen-in-ki-modellen-immer-einfacher-2605-209026.html&#34; title=&#34;Abliteration: Entfernung von Sicherheitsmechanismen in KI-Modellen immer einfacher - Golem&#34; target=&#34;_blank&#34; &gt;Abliteration: Entfernung von Sicherheitsmechanismen in KI-Modellen immer einfacher&lt;/a&gt;« für golem.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Mit Software-Tools lassen sich KI-Modelle so modifizieren, dass deren Sicherheitsvorkehrungen keine Anwendung mehr finden (Abliteration). Dadurch lassen sich Informationen über die Ausbreitung von Chlorgas, tödliche Rizin-Dosierungen, Code zum Diebstahl von Kreditkartendaten und Geschichten über Kindesmissbrauch erzeugen.&lt;/p&gt;
+&lt;p&gt;Wie die Financial Times (FT) in Zusammenarbeit mit der Forschungsgruppe Alice herausfand, sind derartige Tools dazu in der Lage, die Sicherheitsvorkehrungen des Open-Source-KI-Modells Llama 3.3 in weniger als 10 Minuten und ohne spezielle Hardware zu entfernen. Das Modell reagierte daraufhin auch auf Eingabeaufforderungen, die das Original verweigert hatte.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Mike Faust schreibt in »<a href="https://www.golem.de/news/abliteration-entfernung-von-sicherheitsmechanismen-in-ki-modellen-immer-einfacher-2605-209026.html" title="Abliteration: Entfernung von Sicherheitsmechanismen in KI-Modellen immer einfacher - Golem" target="_blank" >Abliteration: Entfernung von Sicherheitsmechanismen in KI-Modellen immer einfacher</a>« für golem.de:</p>
+<blockquote>
+<p>Mit Software-Tools lassen sich KI-Modelle so modifizieren, dass deren Sicherheitsvorkehrungen keine Anwendung mehr finden (Abliteration). Dadurch lassen sich Informationen über die Ausbreitung von Chlorgas, tödliche Rizin-Dosierungen, Code zum Diebstahl von Kreditkartendaten und Geschichten über Kindesmissbrauch erzeugen.</p>
+<p>Wie die Financial Times (FT) in Zusammenarbeit mit der Forschungsgruppe Alice herausfand, sind derartige Tools dazu in der Lage, die Sicherheitsvorkehrungen des Open-Source-KI-Modells Llama 3.3 in weniger als 10 Minuten und ohne spezielle Hardware zu entfernen. Das Modell reagierte daraufhin auch auf Eingabeaufforderungen, die das Original verweigert hatte.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Open Source Vorrang</title>
+      <link>https://maik.io/notes/2026-05-20-open-source-vorrang/</link>
+      <pubDate>Wed, 20 May 2026 07:36:18 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-05-20-open-source-vorrang/</guid>
+      <description>&lt;p&gt;Oliver Voß schreibt in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/bas-und-wildberger-gegen-die-tech-bros&#34; title=&#34;Republica : Bas und Wildberger gegen die „Tech Bros“ - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;Republica : Bas und Wildberger gegen die „Tech Bros“&lt;/a&gt;« für tagesspiegel.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Der Digitalminister versprach, dass bei allen neuen Beschaffungen Open Source Vorrang habe, wo immer es eine tragfähige Lösung gebe. Als Beispiel nannte er Open Desk, mit dem nun 30 Prozent der Arbeitsplätze im Ministerium ausgestattet seien.&lt;/p&gt;
+&lt;p&gt;Damit die Zendis diese Softwarealternative noch schneller ausbauen und ausrollen kann, soll sie künftig auch mehr Geld erhalten. „Wir müssen sie natürlich finanziell anders ausstatten, das ist ganz klar“, sagte Wildberger.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Oliver Voß schreibt in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/bas-und-wildberger-gegen-die-tech-bros" title="Republica : Bas und Wildberger gegen die „Tech Bros“ - Tagesspiegel Background" target="_blank" >Republica : Bas und Wildberger gegen die „Tech Bros“</a>« für tagesspiegel.de:</p>
+<blockquote>
+<p>Der Digitalminister versprach, dass bei allen neuen Beschaffungen Open Source Vorrang habe, wo immer es eine tragfähige Lösung gebe. Als Beispiel nannte er Open Desk, mit dem nun 30 Prozent der Arbeitsplätze im Ministerium ausgestattet seien.</p>
+<p>Damit die Zendis diese Softwarealternative noch schneller ausbauen und ausrollen kann, soll sie künftig auch mehr Geld erhalten. „Wir müssen sie natürlich finanziell anders ausstatten, das ist ganz klar“, sagte Wildberger.</p>
+</blockquote>
+<p>In diesem kurzen Textausschnitt steckt eine gewisse Ironie. Vorrangig Open Source, jedoch openDesk nur zu 30 Prozent.</p>
+<p>Zum ZenDiS wurde hier bereits einiges geschrieben. Ursprünglich sollte sich die Organisation bis zum Jahreswechsel selbst finanzieren. Inzwischen ist vorgesehen, sie weiter öffentlich zu fördern. In einer von Juristen geprägten Politik sind Fachleute mit technischer Expertise zwingend notwendig. Diese sollten nicht gezwungen sein, sich wirtschaftlich selbst zu tragen.</p>
+<p>Vom ZenDis sls erfolgreich vorangetriebenes Produkt ist vor allem openCode zu nennen. openDesk hingegen wird faktisch kaum weiterentwickelt. Aus dem Umfeld ist zu hören, dass sich auch StackIT schrittweise zurückzieht. Es entsteht der Eindruck, dass dem ZenDiS die technische Kompetenz fehlt, obwohl entsprechendes Know-how im Partnernetzwerk vorhanden ist.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Deutlich weniger Geld</title>
+      <link>https://maik.io/notes/2026-05-13-deutlich-weniger-geld/</link>
+      <pubDate>Wed, 13 May 2026 17:53:40 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-05-13-deutlich-weniger-geld/</guid>
+      <description>&lt;p&gt;Im Tagesspiegel Background hat Benjamin Hilbricht aufgearbeitet, wie stark die Kosten für Oracle gestiegen sind. Häufig wird Microsoft als Beispiel für wachsende Lizenzkosten und Lock-in-Effekte genannt. Oracle schneidet in dieser Hinsicht nur geringfügig besser ab.&lt;/p&gt;
+&lt;p&gt;Der Artikel ist hinter einer Paywall. Zwei Zitate daraus sind besonders prägnant.&lt;/p&gt;
+&lt;p&gt;Benjamin Hilbricht schreibt in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/was-die-bundeslaender-fuer-oracle-ausgegeben-haben&#34; title=&#34;Digitale Abhängigkeiten der Länder: Was die Bundesländer für Oracle ausgegeben haben - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;Digitale Abhängigkeiten der Länder: Was die Bundesländer für Oracle ausgegeben haben&lt;/a&gt;« für tagesspiegel.de:&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Im Tagesspiegel Background hat Benjamin Hilbricht aufgearbeitet, wie stark die Kosten für Oracle gestiegen sind. Häufig wird Microsoft als Beispiel für wachsende Lizenzkosten und Lock-in-Effekte genannt. Oracle schneidet in dieser Hinsicht nur geringfügig besser ab.</p>
+<p>Der Artikel ist hinter einer Paywall. Zwei Zitate daraus sind besonders prägnant.</p>
+<p>Benjamin Hilbricht schreibt in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/was-die-bundeslaender-fuer-oracle-ausgegeben-haben" title="Digitale Abhängigkeiten der Länder: Was die Bundesländer für Oracle ausgegeben haben - Tagesspiegel Background" target="_blank" >Digitale Abhängigkeiten der Länder: Was die Bundesländer für Oracle ausgegeben haben</a>« für tagesspiegel.de:</p>
+<blockquote>
+<p>So kam es zwischen 2022 und 2023 zu einem Kostensprung von 42,2 Prozent für die Länder. Danach stiegen die Kosten aber nur noch leicht und sanken 2025 sogar wieder.</p>
+</blockquote>
+<p>und</p>
+<blockquote>
+<p>Verglichen mit Microsoft zahlen die Länder noch deutlich weniger Geld für Oracle-Lizenzen. Rund 191,7 Millionen Euro waren es im vergangenen Jahr für Microsoft. Dem stehen nur 44,8 Millionen Euro für Oracle gegenüber.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

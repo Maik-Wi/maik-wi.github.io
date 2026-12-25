@@ -1,0 +1,744 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>newspaper on maik.io</title>
+    <link>https://maik.io/tags/newspaper/</link>
+    <description>Recent content in newspaper on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Mon, 21 Sep 2026 14:07:01 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/newspaper/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Unfassbaren Diebstahl</title>
+      <link>https://maik.io/notes/2026-09-21-unfassbaren-diebstahl/</link>
+      <pubDate>Mon, 21 Sep 2026 14:07:01 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-09-21-unfassbaren-diebstahl/</guid>
+      <description>&lt;p&gt;Tagesspiegel Background schreibt in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/microsoft-manager-nennt-ki-den-womoeglich-groessten-diebstahl-in-der-geschichte-der-menschheit&#34; title=&#34;Urheberrecht: Microsoft-Manager nennt KI den womöglich „größten Diebstahl in der Geschichte der Menschheit“&#34; target=&#34;_blank&#34; &gt;Urheberrecht: Microsoft-Manager nennt KI den womöglich „größten Diebstahl in der Geschichte der Menschheit“&lt;/a&gt;«:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Die unbefugte Nutzung von Millionen von Artikeln der „New York Times“ zur Entwicklung der KI-Modelle des US-Unternehmens Open AI kam laut einer internen Mitteilung eines führenden Microsoft-Mitarbeiters einem „unfassbaren Diebstahl von beispiellosem Ausmaß“ gleich. Wie aus einem am Donnerstag veröffentlichten Gerichtsdokument hervorgeht, bezeichnete der führende Microsoft-Mitarbeiter Brent Hecht den Vorgang zudem als möglicherweise „größten Diebstahl von Arbeitsleistung in der Geschichte der Menschheit“.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Tagesspiegel Background schreibt in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/microsoft-manager-nennt-ki-den-womoeglich-groessten-diebstahl-in-der-geschichte-der-menschheit" title="Urheberrecht: Microsoft-Manager nennt KI den womöglich „größten Diebstahl in der Geschichte der Menschheit“" target="_blank" >Urheberrecht: Microsoft-Manager nennt KI den womöglich „größten Diebstahl in der Geschichte der Menschheit“</a>«:</p>
+<blockquote>
+<p>Die unbefugte Nutzung von Millionen von Artikeln der „New York Times“ zur Entwicklung der KI-Modelle des US-Unternehmens Open AI kam laut einer internen Mitteilung eines führenden Microsoft-Mitarbeiters einem „unfassbaren Diebstahl von beispiellosem Ausmaß“ gleich. Wie aus einem am Donnerstag veröffentlichten Gerichtsdokument hervorgeht, bezeichnete der führende Microsoft-Mitarbeiter Brent Hecht den Vorgang zudem als möglicherweise „größten Diebstahl von Arbeitsleistung in der Geschichte der Menschheit“.</p>
+</blockquote>
+<p>Die paar Artikel der New York Times, um die vor Gericht gestritten wird, sind Peanuts. Vorher wurde das ganze Internet samt Büchern, Videotranskripten, Podcasts und Musik genutzt, um KI-Modelle zu trainieren, im vollen Bewusstsein, dass das eine Lizenzverletzung ist.</p>
+<p>Der nächste große Datenschatz deutet sich auch schon an. Mitschnitte dessen, was wir so von uns geben. Smarte Geräte hören mit, Kommunikationsapps lauschen einfach mit. Naturlich alles anonymisiert und pseudonymisiert. Bis irgendwann auffällt, dass es gar nicht so anonym ist.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>articles-to-feed für BibBot</title>
+      <link>https://maik.io/notes/2023-05-10-articles-to-feed-fuer-bibbot/</link>
+      <pubDate>Wed, 10 May 2023 23:06:22 +0200</pubDate>
+      <guid>https://maik.io/notes/2023-05-10-articles-to-feed-fuer-bibbot/</guid>
+      <description>„Read-Later in BibBot“</description>
+      <content:encoded>
+      <![CDATA[<p>Nachdem ich den BibBot <a href="https://maik.io/posts/2023-05-08-bibbot/" target="_blank" >installiert</a> hatte, hat mir <a href="https://stefanwehrmeyer.com/" target="_blank" >Stefan</a> den Hinweis auf sein Repository <a href="https://github.com/stefanw/articles-to-feed" title="GitHub - stefanw/articles-to-feed" target="_blank" >articles-to-feed</a> gegeben<sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup>.</p>
+<p>Das Script läuft wie <a href="https://maik.io/posts/2023-05-07-freshrss-on-fly-io/" target="_blank" >mein FreshRSS</a> auf fly.io und ermöglicht es, Artikel in eine Datenbank zu schicken und per RSS-Feed zu abonnieren.</p>
+<h2 id="workaround-für-die-installation">Workaround für die Installation</h2>
+<p>Ich konnte die Anleitung von Stefan nicht 1:1 umsetzen, da ich eine Fehlermeldung in fly.io erhalten habe.</p>
+<p>Nachdem ich meinen eigenen App-Namen gewählt hatte, musste ich noch die Region anpassen.</p>
+<pre tabindex="0"><code>datasette publish fly \
+    --app articles-to-feed-dein-app-name \
+    --create-volume 1 \
+    --create-db articles \
+    --install datasette-init \
+    --install datasette-atom \
+    --install datasette-auth-tokens \
+    --install datasette-auth-passwords \
+    --metadata metadata.yml \
+    --plugins-dir ./plugins/ \
+    --region ams
+</code></pre><p>Hier habe ich die Fehlermeldung erhalten, dass mein Volumen nicht angelegt werden konnte.</p>
+<p>Das habe ich mit folgendem Befehl manuell gemacht:</p>
+<pre tabindex="0"><code>flyctl volumes create articlestofeeddeinappname -a articles-to-feed-dein-app-name
+</code></pre><p>Achtet darauf, dass die Region identisch ist.</p>
+<p>Nun habe ich ein Update nachgeschoben, aber ohne den Befehl zum Anlegen eines Volumes:</p>
+<pre tabindex="0"><code>datasette publish fly \
+    --app articles-to-feed-dein-app-name \
+    --create-db articles \
+    --install datasette-init \
+    --install datasette-atom \
+    --install datasette-auth-tokens \
+    --install datasette-auth-passwords \
+    --metadata metadata.yml \
+    --plugins-dir ./plugins/ \
+    --region ams
+</code></pre><p>Nun konnte ich die App mit folgendem Befehl starten:</p>
+<pre tabindex="0"><code>flyctl --app articles-to-feed-dein-App-name secrets set BOT_TOKEN=DEIN-TOKEN PASSWORD_HASH=DEIN-HASH
+</code></pre><p>Funktioniert wunderbar und macht das Internet ein bisschen besser.</p>
+<div class="footnotes" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn:1">
+<p>Zugegeben, auf meine <a href="https://chaos.social/@stwe/110320851060906552" target="_blank" >Frage</a> hin.&#160;<a href="#fnref:1" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+</ol>
+</div>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>tagesschau@ard.social</title>
+      <link>https://maik.io/notes/2023-05-09-tagesschau-at-ard.social/</link>
+      <pubDate>Tue, 09 May 2023 13:17:54 +0200</pubDate>
+      <guid>https://maik.io/notes/2023-05-09-tagesschau-at-ard.social/</guid>
+      <description>&lt;p&gt;Frida Kammerer schreibt »&lt;a href=&#34;https://www.tagesschau.de/multimedia/mastodon-tagesschau-100.html&#34; title=&#34;Experiment mit dezentraler Plattform: tagesschau startet auf Mastodon&#34; target=&#34;_blank&#34; &gt;Experiment mit dezentraler Plattform: tagesschau startet auf Mastodon&lt;/a&gt;« für &lt;a href=&#34;https://www.tagesschau.de/&#34; target=&#34;_blank&#34; &gt;tagesschau.de&lt;/a&gt;&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Die Social-Media-Redaktion der tagesschau geht mit dem Launch auf den Mikroblogging-Dienst Mastodon (&lt;a href=&#34;mailto:tagesschau@ard.social&#34; &gt;tagesschau@ard.social&lt;/a&gt;) erste Schritte in eine Digitalwelt jenseits kommerzieller Plattformen.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Für mich gehört die Tagesschau zu den seriöseren Medienhäusern und daher halte ich es für richtig und wichtig, unabhängig in Recherche und Plattform agieren zu können.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Frida Kammerer schreibt »<a href="https://www.tagesschau.de/multimedia/mastodon-tagesschau-100.html" title="Experiment mit dezentraler Plattform: tagesschau startet auf Mastodon" target="_blank" >Experiment mit dezentraler Plattform: tagesschau startet auf Mastodon</a>« für <a href="https://www.tagesschau.de/" target="_blank" >tagesschau.de</a></p>
+<blockquote>
+<p>Die Social-Media-Redaktion der tagesschau geht mit dem Launch auf den Mikroblogging-Dienst Mastodon (<a href="mailto:tagesschau@ard.social" >tagesschau@ard.social</a>) erste Schritte in eine Digitalwelt jenseits kommerzieller Plattformen.</p>
+</blockquote>
+<p>Für mich gehört die Tagesschau zu den seriöseren Medienhäusern und daher halte ich es für richtig und wichtig, unabhängig in Recherche und Plattform agieren zu können.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>BibBot</title>
+      <link>https://maik.io/notes/2023-05-08-bibbot/</link>
+      <pubDate>Mon, 08 May 2023 14:29:26 +0200</pubDate>
+      <guid>https://maik.io/notes/2023-05-08-bibbot/</guid>
+      <description>Mit Bibliothekszugang durch die Paywall</description>
+      <content:encoded>
+      <![CDATA[<p>Stefan Wehrmeyer entwickelt die Browsererweiterung <a href="https://stefanw.github.io/bibbot/" target="_blank" >BibBot</a>, die es ermöglicht Artikel hinter einer Bezahlschranke lesen zu können.</p>
+<blockquote>
+<p>Browser-Erweiterung, um Premiumangebote deutscher Nachrichtenseiten über Ihren Bibliothekszugang zu nutzen.</p>
+</blockquote>
+<h2></h2>
+<p>Wie funktioniert das Plug-in?</p>
+<p>Wenn man einen Artikel hinter einer Paywall ansurft, öffnet die Erweiterung im Hintergrund den Zugang zum Pressearchiv einer unterstützten Bibliothek, sucht den betroffenen Artikel und lädt den Inhalt dynamisch auf der ursprünglichen Seite nach.</p>
+<p>Eine Mitgliedschaft in der örtlichen Bibliothek kostet hier in Hamburg <a href="https://www.buecherhallen.de/gebuehren.html" target="_blank" >40€ im Jahr</a>, die Kosten können bei der Steuererklärung aber geltend<sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup> gemacht werden.</p>
+<p>Einziges Manko, die Erweiterung funktioniert eigentlich nur im Chrome und Firefox wirklich gut. Apple signiert die Erweiterung nicht, daher keine Erweiterung<sup id="fnref:2"><a href="#fn:2" class="footnote-ref" role="doc-noteref">2</a></sup> für Safari und zurzeit keine App für iPhone oder iPad.</p>
+<div class="footnotes" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn:1">
+<p>Konkret geht es um Bildungskosten die man steuerlich absetzen kann. <a href="https://www.steuertipps-sonderausgaben.de/fachartikel-zum-thema-steuern/bildungskosten-steuerlich-absetzen/#:~:text=Ausgaben%20f%c3%bcr%20Lehrg%c3%a4nge%2C%20Kurse%2C%20Tagungen,oder%20Binden%20von%20Abschlussarbeiten%20entstehen." target="_blank" >Steuertipps Sonderausgaben</a> erklärt es ganz gut.&#160;<a href="#fnref:1" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+<li id="fn:2">
+<p>Es gibt zwar eine Erweiterung für Safari auf dem Mac, die muss man nach jedem erneuten Start von Safari manuell freigeben werden.&#160;<a href="#fnref:2" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+</ol>
+</div>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Kein Teil der Sendung</title>
+      <link>https://maik.io/notes/2020-03-29-kein-teil-der-sendung/</link>
+      <pubDate>Sun, 29 Mar 2020 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2020-03-29-kein-teil-der-sendung/</guid>
+      <description>&lt;p&gt;In seiner siebenteiligen Artikelreihe „Digitaler Minimalismus“ schreibt Marcel über &lt;a href=&#34;https://uarrr.org/2020/03/29/daily-news-podcasts/&#34; target=&#34;_blank&#34; &gt;Tageszeitungen und Podcasts&lt;/a&gt; wie folgt:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Ich habe nicht damit gerechnet, aber was sich letztendlich bewährt hat, ist die Tagesschau. Beim Frühstück skippe ich mich durch die Sendung vom Vorabend. Eine flotte Zusammenfassung aller relevanten Ereignisse. Wenn um 11:00 Uhr etwas passierte, das kurz relevant wirkte, aber um 15:00 Uhr schon wieder überholt ist, ist es um 20:00 Uhr kein Teil der Sendung.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>In seiner siebenteiligen Artikelreihe „Digitaler Minimalismus“ schreibt Marcel über <a href="https://uarrr.org/2020/03/29/daily-news-podcasts/" target="_blank" >Tageszeitungen und Podcasts</a> wie folgt:</p>
+<blockquote>
+<p>Ich habe nicht damit gerechnet, aber was sich letztendlich bewährt hat, ist die Tagesschau. Beim Frühstück skippe ich mich durch die Sendung vom Vorabend. Eine flotte Zusammenfassung aller relevanten Ereignisse. Wenn um 11:00 Uhr etwas passierte, das kurz relevant wirkte, aber um 15:00 Uhr schon wieder überholt ist, ist es um 20:00 Uhr kein Teil der Sendung.</p>
+</blockquote>
+<p>Seit geraumer Zeit verfahre ich ebenfalls so, die Tagesschau erschien mir schon immer unaufgeregter und neutraler als andere Nachrichtenformate. Also schaut mehr Tagesschau!</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Les-O-Mat</title>
+      <link>https://maik.io/notes/2019-10-03-les-o-mat/</link>
+      <pubDate>Thu, 03 Oct 2019 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2019-10-03-les-o-mat/</guid>
+      <description>&lt;p&gt;Was der Wahl-O-Mat für Wahlen ist, möchte der &lt;a href=&#34;https://lesom.at/&#34; target=&#34;_blank&#34; &gt;Les-O-Mat&lt;/a&gt; für Magazine sein.&lt;/p&gt;
+&lt;p&gt;So heißt es auf der Seite:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Trotz Printkrise ist die Auswahl in den Kioskregalen so unüberschaubar wie eh und je.&lt;br&gt;
+Wir haben 50 Magazine und Zeitungen zu einem Les-O-Maten zusammengestellt.&lt;br&gt;
+Jetzt sind Sie an der Reihe: Finden Sie heraus, welches journalistische Produkt zu Ihnen passt.&lt;br&gt;
+– &lt;a href=&#34;https://lesom.at/&#34; target=&#34;_blank&#34; &gt;lesom.at&lt;/a&gt; am 04. Oktober 2019&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Mein Ranking sah wie folgt aus:&lt;/p&gt;
+&lt;table&gt;
+	&lt;thead&gt;
+			&lt;tr&gt;
+					&lt;th&gt;Rang&lt;/th&gt;
+					&lt;th&gt;Zeitung&lt;/th&gt;
+					&lt;th&gt;Übereinstimmung in Prozent&lt;/th&gt;
+			&lt;/tr&gt;
+	&lt;/thead&gt;
+	&lt;tbody&gt;
+			&lt;tr&gt;
+					&lt;td&gt;01.&lt;/td&gt;
+					&lt;td&gt;DER SPIEGEL&lt;/td&gt;
+					&lt;td&gt;69.0 %&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;02.&lt;/td&gt;
+					&lt;td&gt;stern&lt;/td&gt;
+					&lt;td&gt;66.7 %&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;03.&lt;/td&gt;
+					&lt;td&gt;National Geographic (US)&lt;/td&gt;
+					&lt;td&gt;66.7 %&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;04.&lt;/td&gt;
+					&lt;td&gt;The Economist&lt;/td&gt;
+					&lt;td&gt;65.5 %&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;05.&lt;/td&gt;
+					&lt;td&gt;Profil&lt;/td&gt;
+					&lt;td&gt;65.5 %&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;06.&lt;/td&gt;
+					&lt;td&gt;The Atlantic&lt;/td&gt;
+					&lt;td&gt;64.4 %&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;07.&lt;/td&gt;
+					&lt;td&gt;The Guardian&lt;/td&gt;
+					&lt;td&gt;64.4 %&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;08.&lt;/td&gt;
+					&lt;td&gt;The NewYorker&lt;/td&gt;
+					&lt;td&gt;63.2 %&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;09.&lt;/td&gt;
+					&lt;td&gt;Handelsblatt&lt;/td&gt;
+					&lt;td&gt;60.9 %&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;10.&lt;/td&gt;
+					&lt;td&gt;Spektrum&lt;/td&gt;
+					&lt;td&gt;60.9 %&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;11.&lt;/td&gt;
+					&lt;td&gt;Falter&lt;/td&gt;
+					&lt;td&gt;60.9 %&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;12.&lt;/td&gt;
+					&lt;td&gt;Fluter&lt;/td&gt;
+					&lt;td&gt;60.9 %&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;13.&lt;/td&gt;
+					&lt;td&gt;Katapult&lt;/td&gt;
+					&lt;td&gt;59.8 %&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;14.&lt;/td&gt;
+					&lt;td&gt;NYT&lt;/td&gt;
+					&lt;td&gt;59.8 %&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;15.&lt;/td&gt;
+					&lt;td&gt;11 Freunde&lt;/td&gt;
+					&lt;td&gt;58.6 %&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;16.&lt;/td&gt;
+					&lt;td&gt;brandeins&lt;/td&gt;
+					&lt;td&gt;58.6 %&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;17.&lt;/td&gt;
+					&lt;td&gt;NZZ&lt;/td&gt;
+					&lt;td&gt;58.6 %&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;18.&lt;/td&gt;
+					&lt;td&gt;Philosophie Magazin&lt;/td&gt;
+					&lt;td&gt;58.6 %&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;19.&lt;/td&gt;
+					&lt;td&gt;FAZ&lt;/td&gt;
+					&lt;td&gt;57.5 %&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;20.&lt;/td&gt;
+					&lt;td&gt;DER STANDARD&lt;/td&gt;
+					&lt;td&gt;57.5 %&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;21.&lt;/td&gt;
+					&lt;td&gt;Hohe Luft&lt;/td&gt;
+					&lt;td&gt;57.5 %&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;22.&lt;/td&gt;
+					&lt;td&gt;wiwo&lt;/td&gt;
+					&lt;td&gt;56.3 %&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;23.&lt;/td&gt;
+					&lt;td&gt;Le Monde diplomatique&lt;/td&gt;
+					&lt;td&gt;56.3 %&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;24.&lt;/td&gt;
+					&lt;td&gt;Süddeutsche Zeitung&lt;/td&gt;
+					&lt;td&gt;55.2 %&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;25.&lt;/td&gt;
+					&lt;td&gt;nd&lt;/td&gt;
+					&lt;td&gt;55.2 %&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;26.&lt;/td&gt;
+					&lt;td&gt;Junge Welt&lt;/td&gt;
+					&lt;td&gt;55.2 %&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;27.&lt;/td&gt;
+					&lt;td&gt;politico (EU)&lt;/td&gt;
+					&lt;td&gt;54.0 %&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;28.&lt;/td&gt;
+					&lt;td&gt;MISSY MAGAZIN&lt;/td&gt;
+					&lt;td&gt;54.0 %&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;29.&lt;/td&gt;
+					&lt;td&gt;Jungle World&lt;/td&gt;
+					&lt;td&gt;54.0 %&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;30.&lt;/td&gt;
+					&lt;td&gt;Blätter für deutsche und internationale Politik&lt;/td&gt;
+					&lt;td&gt;54.0 %&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;31.&lt;/td&gt;
+					&lt;td&gt;Playboy&lt;/td&gt;
+					&lt;td&gt;52.9 %&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;32.&lt;/td&gt;
+					&lt;td&gt;t3n&lt;/td&gt;
+					&lt;td&gt;52.9 %&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;33.&lt;/td&gt;
+					&lt;td&gt;Cicero&lt;/td&gt;
+					&lt;td&gt;52.9 %&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;34.&lt;/td&gt;
+					&lt;td&gt;Focus&lt;/td&gt;
+					&lt;td&gt;51.7 %&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;35.&lt;/td&gt;
+					&lt;td&gt;Manager magazin&lt;/td&gt;
+					&lt;td&gt;51.7 %&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;36.&lt;/td&gt;
+					&lt;td&gt;Super Illu&lt;/td&gt;
+					&lt;td&gt;50.6 %&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;37.&lt;/td&gt;
+					&lt;td&gt;Frankfurter Rundschau&lt;/td&gt;
+					&lt;td&gt;50.6 %&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;38.&lt;/td&gt;
+					&lt;td&gt;der freitag&lt;/td&gt;
+					&lt;td&gt;49.4 %&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;39.&lt;/td&gt;
+					&lt;td&gt;DIE ZEIT&lt;/td&gt;
+					&lt;td&gt;49.4 %&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;40.&lt;/td&gt;
+					&lt;td&gt;DIE WElt&lt;/td&gt;
+					&lt;td&gt;49.4 %&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;41.&lt;/td&gt;
+					&lt;td&gt;View&lt;/td&gt;
+					&lt;td&gt;48.3 %&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;42.&lt;/td&gt;
+					&lt;td&gt;taz&lt;/td&gt;
+					&lt;td&gt;48.3 %&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;43.&lt;/td&gt;
+					&lt;td&gt;Tichys Einblick&lt;/td&gt;
+					&lt;td&gt;47.1 %&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;44.&lt;/td&gt;
+					&lt;td&gt;Krone&lt;/td&gt;
+					&lt;td&gt;47.1 %&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;45.&lt;/td&gt;
+					&lt;td&gt;Titanic&lt;/td&gt;
+					&lt;td&gt;46.0 %&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;46.&lt;/td&gt;
+					&lt;td&gt;Junge Freiheit&lt;/td&gt;
+					&lt;td&gt;46.0 %&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;47.&lt;/td&gt;
+					&lt;td&gt;Cato&lt;/td&gt;
+					&lt;td&gt;44.8 %&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;48.&lt;/td&gt;
+					&lt;td&gt;Eulenspiegel&lt;/td&gt;
+					&lt;td&gt;44.8 %&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;49.&lt;/td&gt;
+					&lt;td&gt;Compact&lt;/td&gt;
+					&lt;td&gt;41,4 %&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;50.&lt;/td&gt;
+					&lt;td&gt;Bild&lt;/td&gt;
+					&lt;td&gt;35,6 %&lt;/td&gt;
+			&lt;/tr&gt;
+	&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;Die Auswertung liegt insoweit richtig, dass ich den Spiegel und den Stern mag, aber die Zeit, Spektrum und das Handelsblatt finde ich auch sehr spannend.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Was der Wahl-O-Mat für Wahlen ist, möchte der <a href="https://lesom.at/" target="_blank" >Les-O-Mat</a> für Magazine sein.</p>
+<p>So heißt es auf der Seite:</p>
+<blockquote>
+<p>Trotz Printkrise ist die Auswahl in den Kioskregalen so unüberschaubar wie eh und je.<br>
+Wir haben 50 Magazine und Zeitungen zu einem Les-O-Maten zusammengestellt.<br>
+Jetzt sind Sie an der Reihe: Finden Sie heraus, welches journalistische Produkt zu Ihnen passt.<br>
+– <a href="https://lesom.at/" target="_blank" >lesom.at</a> am 04. Oktober 2019</p>
+</blockquote>
+<p>Mein Ranking sah wie folgt aus:</p>
+<table>
+	<thead>
+			<tr>
+					<th>Rang</th>
+					<th>Zeitung</th>
+					<th>Übereinstimmung in Prozent</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>01.</td>
+					<td>DER SPIEGEL</td>
+					<td>69.0 %</td>
+			</tr>
+			<tr>
+					<td>02.</td>
+					<td>stern</td>
+					<td>66.7 %</td>
+			</tr>
+			<tr>
+					<td>03.</td>
+					<td>National Geographic (US)</td>
+					<td>66.7 %</td>
+			</tr>
+			<tr>
+					<td>04.</td>
+					<td>The Economist</td>
+					<td>65.5 %</td>
+			</tr>
+			<tr>
+					<td>05.</td>
+					<td>Profil</td>
+					<td>65.5 %</td>
+			</tr>
+			<tr>
+					<td>06.</td>
+					<td>The Atlantic</td>
+					<td>64.4 %</td>
+			</tr>
+			<tr>
+					<td>07.</td>
+					<td>The Guardian</td>
+					<td>64.4 %</td>
+			</tr>
+			<tr>
+					<td>08.</td>
+					<td>The NewYorker</td>
+					<td>63.2 %</td>
+			</tr>
+			<tr>
+					<td>09.</td>
+					<td>Handelsblatt</td>
+					<td>60.9 %</td>
+			</tr>
+			<tr>
+					<td>10.</td>
+					<td>Spektrum</td>
+					<td>60.9 %</td>
+			</tr>
+			<tr>
+					<td>11.</td>
+					<td>Falter</td>
+					<td>60.9 %</td>
+			</tr>
+			<tr>
+					<td>12.</td>
+					<td>Fluter</td>
+					<td>60.9 %</td>
+			</tr>
+			<tr>
+					<td>13.</td>
+					<td>Katapult</td>
+					<td>59.8 %</td>
+			</tr>
+			<tr>
+					<td>14.</td>
+					<td>NYT</td>
+					<td>59.8 %</td>
+			</tr>
+			<tr>
+					<td>15.</td>
+					<td>11 Freunde</td>
+					<td>58.6 %</td>
+			</tr>
+			<tr>
+					<td>16.</td>
+					<td>brandeins</td>
+					<td>58.6 %</td>
+			</tr>
+			<tr>
+					<td>17.</td>
+					<td>NZZ</td>
+					<td>58.6 %</td>
+			</tr>
+			<tr>
+					<td>18.</td>
+					<td>Philosophie Magazin</td>
+					<td>58.6 %</td>
+			</tr>
+			<tr>
+					<td>19.</td>
+					<td>FAZ</td>
+					<td>57.5 %</td>
+			</tr>
+			<tr>
+					<td>20.</td>
+					<td>DER STANDARD</td>
+					<td>57.5 %</td>
+			</tr>
+			<tr>
+					<td>21.</td>
+					<td>Hohe Luft</td>
+					<td>57.5 %</td>
+			</tr>
+			<tr>
+					<td>22.</td>
+					<td>wiwo</td>
+					<td>56.3 %</td>
+			</tr>
+			<tr>
+					<td>23.</td>
+					<td>Le Monde diplomatique</td>
+					<td>56.3 %</td>
+			</tr>
+			<tr>
+					<td>24.</td>
+					<td>Süddeutsche Zeitung</td>
+					<td>55.2 %</td>
+			</tr>
+			<tr>
+					<td>25.</td>
+					<td>nd</td>
+					<td>55.2 %</td>
+			</tr>
+			<tr>
+					<td>26.</td>
+					<td>Junge Welt</td>
+					<td>55.2 %</td>
+			</tr>
+			<tr>
+					<td>27.</td>
+					<td>politico (EU)</td>
+					<td>54.0 %</td>
+			</tr>
+			<tr>
+					<td>28.</td>
+					<td>MISSY MAGAZIN</td>
+					<td>54.0 %</td>
+			</tr>
+			<tr>
+					<td>29.</td>
+					<td>Jungle World</td>
+					<td>54.0 %</td>
+			</tr>
+			<tr>
+					<td>30.</td>
+					<td>Blätter für deutsche und internationale Politik</td>
+					<td>54.0 %</td>
+			</tr>
+			<tr>
+					<td>31.</td>
+					<td>Playboy</td>
+					<td>52.9 %</td>
+			</tr>
+			<tr>
+					<td>32.</td>
+					<td>t3n</td>
+					<td>52.9 %</td>
+			</tr>
+			<tr>
+					<td>33.</td>
+					<td>Cicero</td>
+					<td>52.9 %</td>
+			</tr>
+			<tr>
+					<td>34.</td>
+					<td>Focus</td>
+					<td>51.7 %</td>
+			</tr>
+			<tr>
+					<td>35.</td>
+					<td>Manager magazin</td>
+					<td>51.7 %</td>
+			</tr>
+			<tr>
+					<td>36.</td>
+					<td>Super Illu</td>
+					<td>50.6 %</td>
+			</tr>
+			<tr>
+					<td>37.</td>
+					<td>Frankfurter Rundschau</td>
+					<td>50.6 %</td>
+			</tr>
+			<tr>
+					<td>38.</td>
+					<td>der freitag</td>
+					<td>49.4 %</td>
+			</tr>
+			<tr>
+					<td>39.</td>
+					<td>DIE ZEIT</td>
+					<td>49.4 %</td>
+			</tr>
+			<tr>
+					<td>40.</td>
+					<td>DIE WElt</td>
+					<td>49.4 %</td>
+			</tr>
+			<tr>
+					<td>41.</td>
+					<td>View</td>
+					<td>48.3 %</td>
+			</tr>
+			<tr>
+					<td>42.</td>
+					<td>taz</td>
+					<td>48.3 %</td>
+			</tr>
+			<tr>
+					<td>43.</td>
+					<td>Tichys Einblick</td>
+					<td>47.1 %</td>
+			</tr>
+			<tr>
+					<td>44.</td>
+					<td>Krone</td>
+					<td>47.1 %</td>
+			</tr>
+			<tr>
+					<td>45.</td>
+					<td>Titanic</td>
+					<td>46.0 %</td>
+			</tr>
+			<tr>
+					<td>46.</td>
+					<td>Junge Freiheit</td>
+					<td>46.0 %</td>
+			</tr>
+			<tr>
+					<td>47.</td>
+					<td>Cato</td>
+					<td>44.8 %</td>
+			</tr>
+			<tr>
+					<td>48.</td>
+					<td>Eulenspiegel</td>
+					<td>44.8 %</td>
+			</tr>
+			<tr>
+					<td>49.</td>
+					<td>Compact</td>
+					<td>41,4 %</td>
+			</tr>
+			<tr>
+					<td>50.</td>
+					<td>Bild</td>
+					<td>35,6 %</td>
+			</tr>
+	</tbody>
+</table>
+<p>Die Auswertung liegt insoweit richtig, dass ich den Spiegel und den Stern mag, aber die Zeit, Spektrum und das Handelsblatt finde ich auch sehr spannend.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>An den Pranger</title>
+      <link>https://maik.io/notes/2017-07-11-an-den-pranger/</link>
+      <pubDate>Tue, 11 Jul 2017 22:00:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2017-07-11-an-den-pranger/</guid>
+      <description>&lt;p&gt;vice.com schreibt in »&lt;a href=&#34;https://www.vice.com/de/article/mba3ky/die-bild-macht-jagd-auf-steinewerfer-mit-erfolg&#34; target=&#34;_blank&#34; &gt;Die ‘Bild’ macht Jagd auf Steinewerfer – mit Erfolg&lt;/a&gt;«:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Zweitens ist es ein Riesen-Problem, wenn die Bild öffentlich Dutzende Menschen an den Pranger stellt und als “Verbrecher” betitelt, obwohl noch keiner von ihnen wegen irgendwas verurteilt wurde. In unserem Rechtsstaat gilt aber erst der als Verbrecher, der von einem unabhängigen Gericht (und nicht von der Bild-Redaktion) verurteilt wurde – bis dahin gilt die Unschuldsvermutung. Die Frau, die mit zwei Flaschen Kindersekt abgehauen ist, hätte zum Beispiel gute Chancen auf eine Einstellung des Verfahrens gehabt, wenn das ihr erster Ladendiebstahl gewesen sein sollte – für die Bild ist sie trotzdem jetzt schon eine “Verbrecherin”.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>vice.com schreibt in »<a href="https://www.vice.com/de/article/mba3ky/die-bild-macht-jagd-auf-steinewerfer-mit-erfolg" target="_blank" >Die ‘Bild’ macht Jagd auf Steinewerfer – mit Erfolg</a>«:</p>
+<blockquote>
+<p>Zweitens ist es ein Riesen-Problem, wenn die Bild öffentlich Dutzende Menschen an den Pranger stellt und als “Verbrecher” betitelt, obwohl noch keiner von ihnen wegen irgendwas verurteilt wurde. In unserem Rechtsstaat gilt aber erst der als Verbrecher, der von einem unabhängigen Gericht (und nicht von der Bild-Redaktion) verurteilt wurde – bis dahin gilt die Unschuldsvermutung. Die Frau, die mit zwei Flaschen Kindersekt abgehauen ist, hätte zum Beispiel gute Chancen auf eine Einstellung des Verfahrens gehabt, wenn das ihr erster Ladendiebstahl gewesen sein sollte – für die Bild ist sie trotzdem jetzt schon eine “Verbrecherin”.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Democracy dies in the dark</title>
+      <link>https://maik.io/notes/2017-02-25-democracy-dies-in-the-dark/</link>
+      <pubDate>Sat, 25 Feb 2017 10:45:20 +0100</pubDate>
+      <guid>https://maik.io/notes/2017-02-25-democracy-dies-in-the-dark/</guid>
+      <description>&lt;p&gt;Paul Farhi schreibt in »&lt;a href=&#34;https://www.washingtonpost.com/lifestyle/style/the-washington-posts-new-slogan-turns-out-to-be-an-old-saying/2017/02/23/cb199cda-fa02-11e6-be05-1a3817ac21a5_story.html&#34; title=&#34;The Washington Post’s new slogan turns out to be an old saying&#34; target=&#34;_blank&#34; &gt;The Washington Post’s new slogan turns out to be an old saying&lt;/a&gt;« für washingtonpost.com:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Woodward’s source appears to be Judge Damon J. Keith, of the U.S. Court of Appeals for the 6th Circuit, who ruled in a pre-Watergate era case that the government couldn’t wiretap individuals without a warrant. In his decision, Keith apparently coined a variation on The Post’s motto, writing that „Democracy dies in the dark.“&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Paul Farhi schreibt in »<a href="https://www.washingtonpost.com/lifestyle/style/the-washington-posts-new-slogan-turns-out-to-be-an-old-saying/2017/02/23/cb199cda-fa02-11e6-be05-1a3817ac21a5_story.html" title="The Washington Post’s new slogan turns out to be an old saying" target="_blank" >The Washington Post’s new slogan turns out to be an old saying</a>« für washingtonpost.com:</p>
+<blockquote>
+<p>Woodward’s source appears to be Judge Damon J. Keith, of the U.S. Court of Appeals for the 6th Circuit, who ruled in a pre-Watergate era case that the government couldn’t wiretap individuals without a warrant. In his decision, Keith apparently coined a variation on The Post’s motto, writing that „Democracy dies in the dark.“</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

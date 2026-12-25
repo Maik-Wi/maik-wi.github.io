@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>misinformation on maik.io</title>
+    <link>https://maik.io/tags/misinformation/</link>
+    <description>Recent content in misinformation on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Mon, 10 Mar 2025 06:29:43 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/misinformation/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Unkenntnis oder Inkompetenz</title>
+      <link>https://maik.io/notes/2025-03-06-unkenntnis-oder-inkompetenz/</link>
+      <pubDate>Mon, 10 Mar 2025 06:29:43 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-03-06-unkenntnis-oder-inkompetenz/</guid>
+      <description>&lt;p&gt;Christian Stöcker in »&lt;a href=&#34;https://www.spiegel.de/wissenschaft/mensch/fake-news-wie-live-faktenchecks-gegen-falschinformationen-wirken-a-b096c8d7-3f5a-44a5-a494-4330d4746c5c&#34; title=&#34;Meinung: Live Faktenchecks im TV: Strategien gegen die Blullshitflut (Kolumne)&#34; target=&#34;_blank&#34; &gt;Meinung: Live Faktenchecks im TV: Strategien gegen die Blullshitflut (Kolumne)&lt;/a&gt;« für spiegel.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;In einer liberalen Demokratie kann man Lügen ebenso wenig verbieten wie Unkenntnis oder Inkompetenz. Wahlversprechen werden so häufig gebrochen, dass das Wahlvolk damit ohnehin rechnet.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Ich stimme Christian voll und ganz zu. In Deutschland und vielleicht auch europaweit sollte es Konsequenzen für Politiker geben, die das Volk bewusst oder unbewusst täuschen. Dazu könnten Kürzungen der staatlichen Parteienfinanzierung gehören. Bei wiederholten oder gravierenden Verstößen wären auch Maßnahmen wie die Reduzierung von Sitzen im Bundestag oder sogar der Ausschluss von politischen Ämtern denkbar. Das mag drastisch klingen, aber es würde die Parteien dazu anhalten, ehrlich zu kommunizieren und Unwissenheit einzugestehen. Ich bezweifle, dass die Medien allein in der Lage sind, Täuschungen vollständig aufzudecken, da Politiker sonst einfach zu wohlwollenden Medien wechseln könnten, die weniger genau prüfen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Christian Stöcker in »<a href="https://www.spiegel.de/wissenschaft/mensch/fake-news-wie-live-faktenchecks-gegen-falschinformationen-wirken-a-b096c8d7-3f5a-44a5-a494-4330d4746c5c" title="Meinung: Live Faktenchecks im TV: Strategien gegen die Blullshitflut (Kolumne)" target="_blank" >Meinung: Live Faktenchecks im TV: Strategien gegen die Blullshitflut (Kolumne)</a>« für spiegel.de</p>
+<blockquote>
+<p>In einer liberalen Demokratie kann man Lügen ebenso wenig verbieten wie Unkenntnis oder Inkompetenz. Wahlversprechen werden so häufig gebrochen, dass das Wahlvolk damit ohnehin rechnet.</p>
+</blockquote>
+<p>Ich stimme Christian voll und ganz zu. In Deutschland und vielleicht auch europaweit sollte es Konsequenzen für Politiker geben, die das Volk bewusst oder unbewusst täuschen. Dazu könnten Kürzungen der staatlichen Parteienfinanzierung gehören. Bei wiederholten oder gravierenden Verstößen wären auch Maßnahmen wie die Reduzierung von Sitzen im Bundestag oder sogar der Ausschluss von politischen Ämtern denkbar. Das mag drastisch klingen, aber es würde die Parteien dazu anhalten, ehrlich zu kommunizieren und Unwissenheit einzugestehen. Ich bezweifle, dass die Medien allein in der Lage sind, Täuschungen vollständig aufzudecken, da Politiker sonst einfach zu wohlwollenden Medien wechseln könnten, die weniger genau prüfen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Botshit</title>
+      <link>https://maik.io/notes/2024-07-17-botshit/</link>
+      <pubDate>Wed, 17 Jul 2024 21:52:32 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-07-17-botshit/</guid>
+      <description>&lt;p&gt;Der Artikel »&lt;a href=&#34;https://hbr.org/2024/07/the-risks-of-botshit&#34; title=&#34;The Risks of Botshit&#34; target=&#34;_blank&#34; &gt;The Risks of Botshit&lt;/a&gt;« von Ian P. McCarthy, Timothy R. Hannigan und André Spicer beleuchtet die Risiken und möglichen Einsatzgebiete von Chatbots in Unternehmen. Zusammengefasst lässt sich daraus folgende Empfehlung ableiten:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;In these contexts, this risk can be managed through training and limiting the range of responses and vocabulary of the chatbot’s LLM model. To ensure reliability and avoid botshit risks, the scope of chatbot use should be more confined and the guardrails (i.e., rules, guidelines, or limitations for chatbot use) more restrictive.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Der Artikel »<a href="https://hbr.org/2024/07/the-risks-of-botshit" title="The Risks of Botshit" target="_blank" >The Risks of Botshit</a>« von Ian P. McCarthy, Timothy R. Hannigan und André Spicer beleuchtet die Risiken und möglichen Einsatzgebiete von Chatbots in Unternehmen. Zusammengefasst lässt sich daraus folgende Empfehlung ableiten:</p>
+<blockquote>
+<p>In these contexts, this risk can be managed through training and limiting the range of responses and vocabulary of the chatbot’s LLM model. To ensure reliability and avoid botshit risks, the scope of chatbot use should be more confined and the guardrails (i.e., rules, guidelines, or limitations for chatbot use) more restrictive.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Wichtigste Nachrichtenquelle</title>
+      <link>https://maik.io/notes/2024-06-18-wichtigste-nachrichtenquelle/</link>
+      <pubDate>Tue, 18 Jun 2024 07:33:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-06-18-wichtigste-nachrichtenquelle/</guid>
+      <description>&lt;p&gt;Stefan Krempl schreibt in »&lt;a href=&#34;https://www.heise.de/news/Internet-ueberholt-Fernsehen-als-wichtigste-Nachrichtenquelle-9765325.html?seite=all&#34; title=&#34;Internet überholt Fernsehen als wichtigste Nachrichtenquelle&#34; target=&#34;_blank&#34; &gt;Internet überholt Fernsehen als wichtigste Nachrichtenquelle&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Das Internet stellt erstmals mehrheitlich die wichtigste Nachrichtenquelle der erwachsenen Online-Bevölkerung in Deutschland dar. 42 Prozent der Bundesbürger über 18 Jahren informieren sich vor allem im Netz über das Tagesgeschehen, dicht gefolgt von linear ausgestrahlten Fernsehsendungen mit 41 Prozent.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Bald könnte das lineare Fernsehen wieder als cool gelten, weil es als Nutzung einer Retro-Technologie interpretiert wird. So wie die Schallplatte oder die Kassette.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Stefan Krempl schreibt in »<a href="https://www.heise.de/news/Internet-ueberholt-Fernsehen-als-wichtigste-Nachrichtenquelle-9765325.html?seite=all" title="Internet überholt Fernsehen als wichtigste Nachrichtenquelle" target="_blank" >Internet überholt Fernsehen als wichtigste Nachrichtenquelle</a>« für heise.de:</p>
+<blockquote>
+<p>Das Internet stellt erstmals mehrheitlich die wichtigste Nachrichtenquelle der erwachsenen Online-Bevölkerung in Deutschland dar. 42 Prozent der Bundesbürger über 18 Jahren informieren sich vor allem im Netz über das Tagesgeschehen, dicht gefolgt von linear ausgestrahlten Fernsehsendungen mit 41 Prozent.</p>
+</blockquote>
+<p>Bald könnte das lineare Fernsehen wieder als cool gelten, weil es als Nutzung einer Retro-Technologie interpretiert wird. So wie die Schallplatte oder die Kassette.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Dies behind paywalls</title>
+      <link>https://maik.io/notes/2024-04-15-dies-behind-paywalls/</link>
+      <pubDate>Mon, 15 Apr 2024 07:30:44 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-04-15-dies-behind-paywalls/</guid>
+      <description>&lt;p&gt;Richard Stengel schreibt in »&lt;a href=&#34;https://www.theatlantic.com/ideas/archive/2024/04/paywall-problems-media-trust-democracy/678032/&#34; title=&#34;Democracy Dies Behind Paywalls&#34; target=&#34;_blank&#34; &gt;Democracy Dies Behind Paywalls&lt;/a&gt;« für theatlantic.com:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;According to the Reuters Institute for the Study of Journalism, more than 75 percent of America’s leading newspapers, magazines, and journals are behind online paywalls. And how do American news consumers react to that? Almost 80 percent of Americans steer around those paywalls and seek out a free option.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Folgendes Zitat ist auch richtig stark.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Democracy does not die in darkness—it dies behind paywalls.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Richard Stengel schreibt in »<a href="https://www.theatlantic.com/ideas/archive/2024/04/paywall-problems-media-trust-democracy/678032/" title="Democracy Dies Behind Paywalls" target="_blank" >Democracy Dies Behind Paywalls</a>« für theatlantic.com:</p>
+<blockquote>
+<p>According to the Reuters Institute for the Study of Journalism, more than 75 percent of America’s leading newspapers, magazines, and journals are behind online paywalls. And how do American news consumers react to that? Almost 80 percent of Americans steer around those paywalls and seek out a free option.</p>
+</blockquote>
+<p>Folgendes Zitat ist auch richtig stark.</p>
+<blockquote>
+<p>Democracy does not die in darkness—it dies behind paywalls.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Am wenigsten schädlich</title>
+      <link>https://maik.io/notes/2023-07-28-am-wenigsten-schaedlich/</link>
+      <pubDate>Fri, 28 Jul 2023 20:13:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2023-07-28-am-wenigsten-schaedlich/</guid>
+      <description>&lt;p&gt;Pascal Siggelkow schreibt in »&lt;a href=&#34;https://www.tagesschau.de/faktenfinder/e-autos-mythen-100.html%20%22E-Mobilit%C3%A4t:%20Falschmeldungen%20%C3%BCber%20Br%C3%A4nde%20und%20Wasserverbrauch%22&#34; title=&#34;E-Mobilität: Falschmeldungen über Brände und Wasserverbrauch&#34; target=&#34;_blank&#34; &gt;Falschmeldungen über Brände und Wasserverbrauch&lt;/a&gt;« für tagesschau.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Kein Fahrzeug sei gut für die Umwelt. Aber wenn man sie untereinander vergleiche, sei das Elektrofahrzeug am wenigsten schädlich.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Pascal Siggelkow schreibt in »<a href="https://www.tagesschau.de/faktenfinder/e-autos-mythen-100.html%20%22E-Mobilit%C3%A4t:%20Falschmeldungen%20%C3%BCber%20Br%C3%A4nde%20und%20Wasserverbrauch%22" title="E-Mobilität: Falschmeldungen über Brände und Wasserverbrauch" target="_blank" >Falschmeldungen über Brände und Wasserverbrauch</a>« für tagesschau.de:</p>
+<blockquote>
+<p>Kein Fahrzeug sei gut für die Umwelt. Aber wenn man sie untereinander vergleiche, sei das Elektrofahrzeug am wenigsten schädlich.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Schluckt nicht alles</title>
+      <link>https://maik.io/notes/2014-02-03-schluckt-nicht-alles/</link>
+      <pubDate>Mon, 03 Feb 2014 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2014-02-03-schluckt-nicht-alles/</guid>
+      <description>&lt;p&gt;&lt;a href=&#34;http://stadt-bremerhaven.de/nsa-affaere-ccc-und-internationale-liga-fuer-menschenrechte-erstatten-strafanzeige-gegen-bundesregierung/&#34; target=&#34;_blank&#34; &gt;Sascha Ostermaier für Caschys Blog:&lt;/a&gt;&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Je häufiger ein Thema in den Medien ist, desto uninteressanter wird es. Klar, man kann niemanden zwingen, aktiv zu werden, das muss jeder selbst wissen. Aber man darf ebenso nicht müde werden, die Leute auf Missstände aufmerksam zu machen. Schluckt nicht alles, was Ihr vom Staat vorgesetzt bekommt. Schließlich haben wir die Regierung als unseren Interessenvertreter demokratisch gewählt.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><a href="http://stadt-bremerhaven.de/nsa-affaere-ccc-und-internationale-liga-fuer-menschenrechte-erstatten-strafanzeige-gegen-bundesregierung/" target="_blank" >Sascha Ostermaier für Caschys Blog:</a></p>
+<blockquote>
+<p>Je häufiger ein Thema in den Medien ist, desto uninteressanter wird es. Klar, man kann niemanden zwingen, aktiv zu werden, das muss jeder selbst wissen. Aber man darf ebenso nicht müde werden, die Leute auf Missstände aufmerksam zu machen. Schluckt nicht alles, was Ihr vom Staat vorgesetzt bekommt. Schließlich haben wir die Regierung als unseren Interessenvertreter demokratisch gewählt.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

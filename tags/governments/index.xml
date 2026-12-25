@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>governments on maik.io</title>
+    <link>https://maik.io/tags/governments/</link>
+    <description>Recent content in governments on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Mon, 12 Jan 2026 07:34:44 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/governments/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>KI-Blase</title>
+      <link>https://maik.io/notes/2026-01-14-ki-blase/</link>
+      <pubDate>Mon, 12 Jan 2026 07:34:44 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-01-14-ki-blase/</guid>
+      <description>&lt;p&gt;Mark Surman schreibt in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/bringt-open-source-die-ki-blase-bald-zum-platzen&#34; title=&#34;Künstliche Intelligenz: Bringt Open Source die KI-Blase bald zum Platzen? - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;Künstliche Intelligenz: Bringt Open Source die KI-Blase bald zum Platzen?&lt;/a&gt;« für tagesspiegel.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Nach dem Dotcom-Crash erwies sich das freie Betriebssystem Linux als überraschend robust und bildet heute die Grundlage eines Großteils der Public-Cloud-Infrastruktur.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Ich sehe das ähnlich. Sollte die KI-Blase platzen, würden Hardware und insbesondere spezialisierte Hardware für kleine Vereinigungen und Privatpersonen deutlich erschwinglicher. Dadurch könnten Ansätze erprobt werden, die heutige Hyperscaler nicht verfolgen, weil sie kurzfristig keine Gewinne versprechen. Vor allem Open-Source-Modelle würden davon profitieren. Das könnte eine spannende Phase werden.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Mark Surman schreibt in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/bringt-open-source-die-ki-blase-bald-zum-platzen" title="Künstliche Intelligenz: Bringt Open Source die KI-Blase bald zum Platzen? - Tagesspiegel Background" target="_blank" >Künstliche Intelligenz: Bringt Open Source die KI-Blase bald zum Platzen?</a>« für tagesspiegel.de:</p>
+<blockquote>
+<p>Nach dem Dotcom-Crash erwies sich das freie Betriebssystem Linux als überraschend robust und bildet heute die Grundlage eines Großteils der Public-Cloud-Infrastruktur.</p>
+</blockquote>
+<p>Ich sehe das ähnlich. Sollte die KI-Blase platzen, würden Hardware und insbesondere spezialisierte Hardware für kleine Vereinigungen und Privatpersonen deutlich erschwinglicher. Dadurch könnten Ansätze erprobt werden, die heutige Hyperscaler nicht verfolgen, weil sie kurzfristig keine Gewinne versprechen. Vor allem Open-Source-Modelle würden davon profitieren. Das könnte eine spannende Phase werden.</p>
+<p>Ob es tatsächlich eine Blase ist, wird sich zeigen. Ich bin jedoch überzeugt davon. Täglich liest man Meldungen, in denen Unternehmen sich höhere Produktivität durch Automatisierung und Kostensenkungen durch Personalabbau erhoffen. LLMs sind jedoch nicht berechenbar und <a href="https://www.anthropic.com/research/small-samples-poison" title="A small number of samples can poison LLMs of any size" target="_blank" >leicht manipulierbar</a>. Das lässt sich einfach testen: Gibt man denselben Text zweimal in ChatGPT ein und bittet um eine Zusammenfassung der Kernaussagen, erhält man wahrscheinlich zwei ähnliche aber dennoch unterschiedliche Antworten. Automatisierung setzt jedoch reproduzierbare Ergebnisse voraus. Genau daran scheitern diese Erwartungen. Deshalb werden die Hoffnungen auf nachhaltige Produktivitätssteigerungen und Kostensenkungen irgendwann platzen. Salesforce musste sich das bereits <a href="https://timesofindia.indiatimes.com/technology/tech-news/after-laying-off-4000-employees-and-automating-with-ai-agents-salesforce-executives-admit-we-were-more-confident-about-/articleshow/126121875.cms" title="After claiming to redeploy 4,000 employees and automating their work with AI agents, Salesforce executives admit: We were more confident about…." target="_blank" >eingestehen</a>.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

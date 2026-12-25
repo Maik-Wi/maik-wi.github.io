@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>dropbox on maik.io</title>
+    <link>https://maik.io/tags/dropbox/</link>
+    <description>Recent content in dropbox on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Thu, 30 Sep 2021 19:08:00 +0000</lastBuildDate>
+    <atom:link href="https://maik.io/tags/dropbox/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Dropbox auf Uberspace</title>
+      <link>https://maik.io/notes/2021-09-30-dropbox-auf-uberspace/</link>
+      <pubDate>Thu, 30 Sep 2021 19:08:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2021-09-30-dropbox-auf-uberspace/</guid>
+      <description>&lt;p&gt;Dieses Blog und weitere Dienste hoste ich bei &lt;a href=&#34;https://uberspace.de/&#34; target=&#34;_blank&#34; &gt;Uberspace.de&lt;/a&gt;. Vor einigen Jahren konnte man den Dropbox-Client im eigenen Benutzerkonto installieren. Seitdem Uberspace auf &lt;a href=&#34;https://blog.uberspace.de/uberspace-7-episode-1/&#34; target=&#34;_blank&#34; &gt;CentOS 7 gewechselt&lt;/a&gt; ist, geht das leider nicht mehr.&lt;/p&gt;
+&lt;p&gt;Vor einigen Wochen erfuhr ich von &lt;a href=&#34;https://maestral.app&#34; target=&#34;_blank&#34; &gt;Maestral&lt;/a&gt;, einem Dropbox-Client eines Drittanbieters.&lt;/p&gt;
+&lt;p&gt;Zuerst müssen wir die Software &lt;code&gt;pip&lt;/code&gt; aktualisieren. Das geht ganz einfach mit folgendem Befehl:&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;python3 -m pip install --upgrade pip --user
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Jetzt können wir Maestral installieren, das geht ähnlich einfach:&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Dieses Blog und weitere Dienste hoste ich bei <a href="https://uberspace.de/" target="_blank" >Uberspace.de</a>. Vor einigen Jahren konnte man den Dropbox-Client im eigenen Benutzerkonto installieren. Seitdem Uberspace auf <a href="https://blog.uberspace.de/uberspace-7-episode-1/" target="_blank" >CentOS 7 gewechselt</a> ist, geht das leider nicht mehr.</p>
+<p>Vor einigen Wochen erfuhr ich von <a href="https://maestral.app" target="_blank" >Maestral</a>, einem Dropbox-Client eines Drittanbieters.</p>
+<p>Zuerst müssen wir die Software <code>pip</code> aktualisieren. Das geht ganz einfach mit folgendem Befehl:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">python3 -m pip install --upgrade pip --user
+</span></span></code></pre></div><p>Jetzt können wir Maestral installieren, das geht ähnlich einfach:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">python3 -m pip install --upgrade maestral --user
+</span></span></code></pre></div><p>Nun kommen wir schon zu dem Punkt, bei dem ihr Maestral Zugriff auf euer Dropbox-Konto gebt. Das machen wir über folgenden Befehl:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">maestral auth link
+</span></span></code></pre></div><p>Nun wird unter <code>$home/.config/maestral/</code> die Konfigurationsdatei <code>maestral.ini</code> angelegt.</p>
+<p>Außerdem erklärt die Anwendung, was zu tun ist. Ihr bestätigt das und bekommt eine URL angezeigt, die ihr in eurem Browser öffnet. Ihr werdet dazu aufgefordert, euch in eure Dropbox einzuloggen und Maestral die Freigabe zu geben. Nachdem ihr das bestätigt habt, bekommt ihr ein Token angezeigt. Den kopiert ihr und fügt ihn im Terminal ein.</p>
+<p>Nun sollte die Authentifizierung abgeschlossen sein und wir können die letzten Schritte starten.</p>
+<p>Wir wechseln mit folgendem Befehl das Verzeichnis:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl"><span class="nb">cd</span> .config/maestral
+</span></span></code></pre></div><p>Die angelegte Konfigurationsdatei öffnen wir mit dem nachfolgenden Einzeiler:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">nano maestral.ini
+</span></span></code></pre></div><p>Unter <code>path</code> hinterlegt ihr den Ordner, der euer Dropbox-Ordner sein soll. Achtung, der Ordner muss bereits existieren. Es bietet sich an, wenn ihr in eurem Homeverzeichnis einen Ordner namens Dropbox angelegt habt und diesen nutzt.</p>
+<p>Nun sollten wir das <code>notification_level</code> auf <code>100</code> setzen, damit keine Notification erstellt werden.</p>
+<p>Die CPU-Auslastung habe ich von 20 % auf maximal 10 % reduziert. Dann dauert die erste Synchronisierung zwar etwas länger, aber wir dürfen nicht vergessen, wir <a href="https://manual.uberspace.de/basics-resources/" target="_blank" >teilen</a> uns den Host mit anderen Usern.</p>
+<p>Mein <code>maestral.ini</code> sieht wie folgt aus:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-ini" data-lang="ini"><span class="line"><span class="cl"><span class="k">[auth]</span>
+</span></span><span class="line"><span class="cl"><span class="na">account_id</span> <span class="o">=</span> <span class="s">secret_account_id</span>
+</span></span><span class="line"><span class="cl"><span class="na">keyring</span> <span class="o">=</span> <span class="s">keyrings.alt.file.PlaintextKeyring</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="k">[app]</span>
+</span></span><span class="line"><span class="cl"><span class="na">notification_level</span> <span class="o">=</span> <span class="s">100</span>
+</span></span><span class="line"><span class="cl"><span class="na">log_level</span> <span class="o">=</span> <span class="s">20</span>
+</span></span><span class="line"><span class="cl"><span class="na">update_notification_interval</span> <span class="o">=</span> <span class="s">604800</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="k">[sync]</span>
+</span></span><span class="line"><span class="cl"><span class="na">path</span> <span class="o">=</span> <span class="s">/home/maik/Dropbox</span>
+</span></span><span class="line"><span class="cl"><span class="na">excluded_items</span> <span class="o">=</span> <span class="s">[]</span>
+</span></span><span class="line"><span class="cl"><span class="na">reindex_interval</span> <span class="o">=</span> <span class="s">1209600</span>
+</span></span><span class="line"><span class="cl"><span class="na">max_cpu_percent</span> <span class="o">=</span> <span class="s">10.0</span>
+</span></span><span class="line"><span class="cl"><span class="na">keep_history</span> <span class="o">=</span> <span class="s">604800</span>
+</span></span><span class="line"><span class="cl"><span class="na">upload</span> <span class="o">=</span> <span class="s">True</span>
+</span></span><span class="line"><span class="cl"><span class="na">download</span> <span class="o">=</span> <span class="s">True</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="k">[main]</span>
+</span></span><span class="line"><span class="cl"><span class="na">version</span> <span class="o">=</span> <span class="s">16.0.0</span>
+</span></span></code></pre></div><p>Mit Strg + x könnt ihr die Änderungen speichern und Maestral das erste Mal starten:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">maestral start
+</span></span></code></pre></div><p>Ob der Client nun synchronisiert, könnt ihr mit folgendem Befehl checken:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">maestral status
+</span></span></code></pre></div>]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Dropbox auf Uberspace deinstallieren</title>
+      <link>https://maik.io/notes/2018-10-25-dropbox-auf-uberspace-deinstallieren/</link>
+      <pubDate>Thu, 25 Oct 2018 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-10-25-dropbox-auf-uberspace-deinstallieren/</guid>
+      <description>&lt;p&gt;Nachdem Dropbox auf dem Uberspace &lt;a href=&#34;https://www.golem.de/news/cloud-dropbox-faehrt-linux-support-zurueck-1808-136009.html&#34; target=&#34;_blank&#34; &gt;nicht mehr läuft&lt;/a&gt; und ich meinen &lt;a href=&#34;__GHOST_URL__/blog/mobiles-blogging-mit-kirby-coda-und-kurzbefehle-fuer-ios&#34; &gt;Blogging-Workflow geändert&lt;/a&gt; habe, will ich Dropbox löschen und alle &lt;code&gt;.dropbox.attr&lt;/code&gt;-Dateien löschen. Das sind Metadateien, die Dropbox in jedem Ordner anlegt.&lt;/p&gt;
+&lt;p&gt;Als Erstes löschen wir Dropbox. Dazu loggen wir uns per &lt;code&gt;SSH&lt;/code&gt; auf dem Uberspace ein.&lt;/p&gt;
+&lt;p&gt;Dann wechseln wir ins &lt;code&gt;Home&lt;/code&gt;-Verzeichnis.&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-shell&#34; data-lang=&#34;shell&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;nb&#34;&gt;cd&lt;/span&gt; ~
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Mit folgendem Befehl löschen wir die Dateien, die nach der Installation angelegt wurden.&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-shell&#34; data-lang=&#34;shell&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;rm -rv Dropbox .dropbox .dropbox-dist
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;rm ~/service/dropboxd
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;svc -dx . log
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;rm -rf ~/etc/run-dropboxd
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Mein Blog lag in der Dropbox, das heißt, ich muss in den öffentlichen Bereich wechseln und auch hier unnötige Dateien löschen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Nachdem Dropbox auf dem Uberspace <a href="https://www.golem.de/news/cloud-dropbox-faehrt-linux-support-zurueck-1808-136009.html" target="_blank" >nicht mehr läuft</a> und ich meinen <a href="__GHOST_URL__/blog/mobiles-blogging-mit-kirby-coda-und-kurzbefehle-fuer-ios" >Blogging-Workflow geändert</a> habe, will ich Dropbox löschen und alle <code>.dropbox.attr</code>-Dateien löschen. Das sind Metadateien, die Dropbox in jedem Ordner anlegt.</p>
+<p>Als Erstes löschen wir Dropbox. Dazu loggen wir uns per <code>SSH</code> auf dem Uberspace ein.</p>
+<p>Dann wechseln wir ins <code>Home</code>-Verzeichnis.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-shell" data-lang="shell"><span class="line"><span class="cl"><span class="nb">cd</span> ~
+</span></span></code></pre></div><p>Mit folgendem Befehl löschen wir die Dateien, die nach der Installation angelegt wurden.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-shell" data-lang="shell"><span class="line"><span class="cl">rm -rv Dropbox .dropbox .dropbox-dist
+</span></span><span class="line"><span class="cl">rm ~/service/dropboxd
+</span></span><span class="line"><span class="cl">svc -dx . log
+</span></span><span class="line"><span class="cl">rm -rf ~/etc/run-dropboxd
+</span></span></code></pre></div><p>Mein Blog lag in der Dropbox, das heißt, ich muss in den öffentlichen Bereich wechseln und auch hier unnötige Dateien löschen.</p>
+<p>In den meisten Fällen ist das mit folgendem Befehl geschehen.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-shell" data-lang="shell"><span class="line"><span class="cl"><span class="nb">cd</span> ~/html
+</span></span></code></pre></div><p>Nun suchen wir nach den <code>.dropbox.attr</code>-Dateien und löschen sie im selben Zug.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-shell" data-lang="shell"><span class="line"><span class="cl">find . -name <span class="s2">&#34;.dropbox.attr&#34;</span> -exec rm -rf <span class="o">{}</span> <span class="se">\;</span>
+</span></span></code></pre></div><p>Das war es auch schon.</p>
+<p>Quelle:</p>
+<ul>
+<li><a href="https://wiki.uberspace.de/system:daemontools" target="_blank" >Uberspace Wiki</a></li>
+<li><a href="https://www.cyberciti.biz/faq/linux-unix-how-to-find-and-remove-files/" target="_blank" >nixCraft</a></li>
+</ul>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Day One automatisch befüllen ohne Mac, dank Uberspace</title>
+      <link>https://maik.io/notes/2013-05-26-day-one-automatisch-befullen-ohne-mac-dank-uberspace/</link>
+      <pubDate>Sun, 26 May 2013 20:53:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2013-05-26-day-one-automatisch-befullen-ohne-mac-dank-uberspace/</guid>
+      <description>&lt;p&gt;&lt;img loading=&#34;lazy&#34; decoding=&#34;async&#34; src=&#34;http://file.maik.io/2013/2013-bild.jpg&#34; alt=&#34;&#34;&gt;
+&lt;/p&gt;
+&lt;p&gt;Tagebuch schreiben klingt für euch altmodisch? Dann schaut euch mal die App Day One an, mit der kann man unterwegs auf dem iPhone, iPad oder auf einem heimischen Mac jeden Tag ein paar kurze Tageshighlights notieren.&lt;/p&gt;
+&lt;p&gt;Für Schreibfaule gibt es auch die Script-Erweiterung &lt;a href=&#34;http://brettterpstra.com/projects/slogger/&#34; target=&#34;_blank&#34; &gt;Slogger&lt;/a&gt;, welches eure Aktivitäten auf Twitter, App.net, Foursquare &amp;amp; Co. sammelt und in Day One notiert.&lt;/p&gt;
+&lt;p&gt;Dank dieser Weise erhält man ein Archiv seiner Netzaktivitäten, das man zu einem späteren Zeitpunkt durchsuchen kann oder einfach nur stöbern, was man vor geraumer Zeit so getrieben hat.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><img loading="lazy" decoding="async" src="http://file.maik.io/2013/2013-bild.jpg" alt="">
+</p>
+<p>Tagebuch schreiben klingt für euch altmodisch? Dann schaut euch mal die App Day One an, mit der kann man unterwegs auf dem iPhone, iPad oder auf einem heimischen Mac jeden Tag ein paar kurze Tageshighlights notieren.</p>
+<p>Für Schreibfaule gibt es auch die Script-Erweiterung <a href="http://brettterpstra.com/projects/slogger/" target="_blank" >Slogger</a>, welches eure Aktivitäten auf Twitter, App.net, Foursquare &amp; Co. sammelt und in Day One notiert.</p>
+<p>Dank dieser Weise erhält man ein Archiv seiner Netzaktivitäten, das man zu einem späteren Zeitpunkt durchsuchen kann oder einfach nur stöbern, was man vor geraumer Zeit so getrieben hat.</p>
+<p>Um das Ganze zu automatisieren, haben die meisten das Script im Hintergrund auf ihrem Mac laufen.
+Für mich ist dies unpraktikabel, weil ich mehrere Macs habe und nicht jeden Tag einer läuft.
+Da Slogger in <a href="http://www.ruby-lang.org/de/" target="_blank" >Ruby</a> geschrieben ist und eigentlich nichts anderes macht, als den Feed sozialer Netzwerke abzuschnorcheln, kann es auch prima auf anderen Unix-Systemen laufen.</p>
+<p>Ich habe mir also mal die Mühe gemacht und habe Slogger auf meinem Uberspace-Webserver zum Laufen gebracht und lasse es nun einmal täglich automatisch durchlaufen.</p>
+<p>Wie ich das gemacht habe, möchte ich euch nun beschreiben, damit Interessierte dies nachbauen können.</p>
+<h2 id="voraussetzung">Voraussetzung</h2>
+<ul>
+<li>Day One App (auf <a href="https://itunes.apple.com/de/app/day-one-journal-diary/id421706526?mt=8" target="_blank" >iPad</a>, <a href="https://itunes.apple.com/de/app/day-one-journal-diary/id421706526?mt=8" target="_blank" >iPhone</a> oder <a href="https://itunes.apple.com/de/app/day-one/id422304217?mt=12" target="_blank" >Mac</a>*)</li>
+<li>Dropbox-Account (kostenfreien <a href="http://db.tt/8vjSrmu" target="_blank" >Account anlegen</a>)</li>
+<li><a href="https://github.com/ttscoff/Slogger" target="_blank" >Slogger</a> Script</li>
+<li>Uberspace-Account</li>
+<li>etwas Geduld</li>
+</ul>
+<h2 id="vorgehensweise">Vorgehensweise</h2>
+<ol>
+<li>Dropbox installieren</li>
+<li>Selektive Synchronisation einrichten</li>
+<li>Ruby 1.9 aktivieren und Gems installieren</li>
+<li>Slogger einrichten</li>
+</ol>
+<p>Bevor ihr loslegen könnt, müsst ihr Day One schon einmal gestartet haben und unter Einstellungen eure Dropbox als Sync-Methode hinterlegen.</p>
+<p><img loading="lazy" decoding="async" src="http://file.maik.io/2013/2013-day-one-automatisch-befuellen-ohne-mac-dank-uberspace-slogger-ruby-server-253x150.png" alt="">
+</p>
+<h3 id="dropbox-installieren">Dropbox installieren</h3>
+<p>Als Erstes loggt ihr euch über das Terminal auf eurem Uberspace-Konto ein und wechselt ins Hauptverzeichnis, das könnt ihr mit folgendem Befehl tun.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-sh" data-lang="sh"><span class="line"><span class="cl"><span class="nb">cd</span> ~
+</span></span></code></pre></div><p>Nun landet ihr die Dropbox-Anwendung runter und entpackt sie.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-sh" data-lang="sh"><span class="line"><span class="cl">wget -O - http://www.dropbox.com/download?plat<span class="o">=</span>lnx.x86_64 <span class="p">|</span> tar xzf -
+</span></span></code></pre></div><p>Als nächstes müsst ihr Dropbox einmal manuell starten, damit ihr es mit eurem Account verknüpfen könnt.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-sh" data-lang="sh"><span class="line"><span class="cl">~/.dropbox-dist/dropboxd
+</span></span></code></pre></div><p>Jetzt wird euch eine URL angezeigt, die ihr im Browser aufrufen müsst. Damit die Dropbox nun automatisch läuft, benötigt ihr einen Daemon auf eurem Uberspace. Dazu müsst ihr <a href="http://uberspace.de/dokuwiki/system:daemontools?s%5B%5D=daemon" title="system:daemontools – Uberspace.de Wiki" target="_blank" >Daemontools</a> installieren, falls ihr das noch nicht gemacht habt, das geht mit folgendem Befehl.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-sh" data-lang="sh"><span class="line"><span class="cl">uberspace-setup-svscan
+</span></span></code></pre></div><p>Jetzt legt ihr ein Dropbox-Daemon an, das geht mit folgendem Befehl.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-sh" data-lang="sh"><span class="line"><span class="cl">uberspace-setup-service dropboxd ~/.dropbox-dist/dropboxd
+</span></span></code></pre></div><p>Jetzt habt ihr in eurem Home-Verzeichnis den Dropbox-Ordner.</p>
+<h3 id="selektive-synchronisation-einrichten">Selektive Synchronisation einrichten</h3>
+<p>Unter Umständen wollt ihr gar nicht die ganze Dropbox in eurem Uberspace, also schmeißen wir alle Ordner raus, die Ihr nicht benötigt. Dafür benötigen wir wieder ein kleines Script. Als Erstes legen wir aber noch einen neuen Ordner mit dem Namen bin im Home-Verzeichnis an (sofern das nicht schon existiert).</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-sh" data-lang="sh"><span class="line"><span class="cl">mkdir ~/bin/
+</span></span></code></pre></div><p>Nachdem ihr den neuen Ordner angelegt haben, solltet ihr auch in diesen wechseln.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-sh" data-lang="sh"><span class="line"><span class="cl"><span class="nb">cd</span> ~/bin/
+</span></span></code></pre></div><p>Jetzt ladet ihr das Script von der Dropbox-Seite in den eben angelegten Ordner.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-sh" data-lang="sh"><span class="line"><span class="cl">wget https://www.dropbox.com/download?dl<span class="o">=</span>packages/dropbox.py
+</span></span></code></pre></div><p>Nun ändert ihr die Schreibrechte der Datei, um sie vor Zugriff von Dritten zu schützen.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-sh" data-lang="sh"><span class="line"><span class="cl">chmod <span class="m">700</span> dropbox.py
+</span></span></code></pre></div><p>So jetzt geht es ans Eigentliche rauswerfen. Das Script erfordert mindestens Python 2.6, die Default-Einstellung auf den Uberspace-Server ist aber <a href="http://uberspace.de/dokuwiki/development:python" title="development:python – Uberspace.de Wiki" target="_blank" >Python 2.4</a>. Neben der 2.4er ist aber auch Python 2.7 installiert, was ihr mit <code>python2.7</code> aufrufen können.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-sh" data-lang="sh"><span class="line"><span class="cl">python2.7 dropbox.py exclude add ~/Dropbox/OrdnerDerNicht SynchronisiertWerdenSoll
+</span></span></code></pre></div><p>Das macht ihr jetzt mit jedem Ordner, der nicht synchronisiert werden soll. Achtung, den Ordner <code>/apps/Day One/</code> benötigen wir noch, der sollte also nicht rausgeworfen werden.</p>
+<h3 id="ruby-19-aktivieren-und-gems-installieren">Ruby 1.9 aktivieren und Gems installieren</h3>
+<p>Zurzeit läuft <a href="https://uberspace.de/dokuwiki/development:ruby" title="GLOBAL BEREITGESTELLTE VERSIONEN" target="_blank" >Ruby 1.8</a> Default auf den Uberspace-Server, wir benötigen aber Ruby 1.9, dies könnt ihr in der <code>.bash_profile</code>-Datei entsprechend ändern. Dazu öffnet ihr die im Homeverzeichnis liegende <code>.bash_profile</code> und ändert die zweite Zeile also <code>export PATH=/package/host/localhost/ruby-1.8.5/bin:$PATH</code> in <code>export PATH=/package/host/localhost/ruby-1.9.3/bin:$PATH</code> um. Nach dem ihr das gemacht habt, ladet ihr die Einstellung neu in dem ihr im Terminal folgenden Befehl eingebt.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-sh" data-lang="sh"><span class="line"><span class="cl">. ~/.bash_profile
+</span></span></code></pre></div><p>Nun müssen wir noch ein paar Gems-Plugins nachinstallieren, dazu erleichtern wir uns die Arbeit etwas und legen eine Datei im Home-Verzeichnis mit dem Namen <code>.gemrc</code> an und tragen folgenden Code in die Datei ein.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-sh" data-lang="sh"><span class="line"><span class="cl"><span class="nb">echo</span> <span class="s2">&#34;gem: --user-install --no-rdoc --no-ri&#34;</span> &gt; ~/.gemrc
+</span></span></code></pre></div><p>Nun kann man per <code>gem install</code> auch Plugins installieren. Folgende Plugins sind erforderlich, die wir mit folgenden Befehlen installieren können.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-sh" data-lang="sh"><span class="line"><span class="cl">gem install bundler
+</span></span><span class="line"><span class="cl">gem install faraday
+</span></span><span class="line"><span class="cl">gem install feed-normalizer
+</span></span><span class="line"><span class="cl">gem install json
+</span></span><span class="line"><span class="cl">gem install mime-types
+</span></span><span class="line"><span class="cl">gem install multi_json
+</span></span><span class="line"><span class="cl">gem install multipart-post
+</span></span><span class="line"><span class="cl">gem install oauth
+</span></span><span class="line"><span class="cl">gem install simple-rss
+</span></span><span class="line"><span class="cl">gem install hpricot
+</span></span><span class="line"><span class="cl">gem install simple_oauth
+</span></span><span class="line"><span class="cl">gem install twitter
+</span></span><span class="line"><span class="cl">gem install twitter_oauth
+</span></span></code></pre></div><h3 id="slogger-einrichten">Slogger einrichten</h3>
+<p>Jetzt kommen wir zum eigentlichen Script. Wer Slogger schon im Einsatz hat, muss die Ordner Slogger nur ins Home-Verzeichnis hochladen und ändert dann Pfad in der <code>slogger_config</code>.<br>
+Falls ihr Slogger-Neulinge seid, geht wie folgt vor.</p>
+<p>Als Erstes wechseln wir wieder ins Home-Verzeichnis.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-sh" data-lang="sh"><span class="line"><span class="cl"><span class="nb">cd</span> ~
+</span></span></code></pre></div><p>Zu erst laden wir die aktuelle Version vom Github-Server mit folgendem Befehl.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-sh" data-lang="sh"><span class="line"><span class="cl">git clone git://github.com/ttscoff/Slogger.git Slogger
+</span></span></code></pre></div><p>Nun wechseln wir in den gerade angelegten Ordner Slogger und lassen Slogger das erste Mal durchlaufen.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-sh" data-lang="sh"><span class="line"><span class="cl"><span class="nb">cd</span> ~/Slogger
+</span></span><span class="line"><span class="cl">./slogger --update-config
+</span></span></code></pre></div><p>Jetzt gibt es hier die Datei <code>slogger_config</code> und die wollen wir nun bearbeiten.</p>
+<p>Das machen wir am besten mit folgendem Befehl.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-sh" data-lang="sh"><span class="line"><span class="cl">nano slogger_config
+</span></span></code></pre></div><p>Nun solltet ihr folgenden Text präsentiert bekommen.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-yaml" data-lang="yaml"><span class="line"><span class="cl"><span class="nt">storage</span><span class="p">:</span><span class="w"> </span><span class="l">icloud</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="nt">image_filename_is_title</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="nt">date_format</span><span class="p">:</span><span class="w"> </span><span class="s2">&#34;%F&#34;</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="nt">time_format</span><span class="p">:</span><span class="w"> </span><span class="s2">&#34;%R&#34;</span><span class="w">
+</span></span></span></code></pre></div><p>Bei <code>storage:</code> löscht ihr das iCloud weg und tragt dort folgenden Pfad ein.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-text" data-lang="text"><span class="line"><span class="cl">./Dropbox/Apps/Day One/Journal.Day One
+</span></span></code></pre></div><p>Als nächstes schließt ihr die Datei mit <strong>ctrl + x</strong> und drückt <strong>y</strong> zum Speichern und noch mal <strong>Return</strong>, weil ihr den Dateinamen nicht ändern wollt.</p>
+<p>Jetzt wieder folgenden Befehl aufrufen.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-sh" data-lang="sh"><span class="line"><span class="cl">./slogger --update-config
+</span></span></code></pre></div><p>Damit wurde Slogger vollständig installiert und wir können und erneut die <code>slogger_config</code> ansehen, also erneut folgenden Befehl eingeben.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-sh" data-lang="sh"><span class="line"><span class="cl">nano slogger_config
+</span></span></code></pre></div><p>Hier tragt ihr nun Usernames und Feeds ein, speichern geht wieder über <strong>ctrl + x</strong> dann wieder <strong>y</strong> und wieder <strong>Return</strong>.</p>
+<p>Zu guter letzt legt ihr noch ein Crontab an, damit ihr Slogger automatisch einmal am Tag anläuft.<br>
+Gebt dazu folgenden Befehl ein.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-sh" data-lang="sh"><span class="line"><span class="cl">crontab -e
+</span></span></code></pre></div><p>Nun gibt ihr nur noch Folgendes ein und nicht vergessen, mit <strong>ctrl + x</strong> beenden, <strong>y</strong> zum Speichern und den Namen nicht ändern.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-text" data-lang="text"><span class="line"><span class="cl">57 23 * * * /package/host/localhost/ruby-1.9.3/bin/ruby /home/BENUTZERNAME/Slogger/slogger -s
+</span></span></code></pre></div><p><em>BENUTZERNAME = dein Name bei Uberspace</em></p>
+<p>Ich hoffe, diese Anleitung ist ausführlich genug und ich habe keinen Punkt übersehen.<br>
+Wenn der Artikel euch gefallen bzw. euch geholfen hat, dann teilt ihn doch mit anderen.</p>
+<p>Fragen können gerne per Twitter gestellt werden, ich versuche dann Hilfe zu geben.</p>
+<p>Quellen: <a href="http://www.surfgarden.de/blog/2013-04/day-one-und-slogger-mehr-als-nur-ein-tagebuch-fuer-mac-os-x-und-ios/" target="_blank" >Infos zu Slogger</a>, <a href="http://blog.elmarburke.de/2012/07/25/DropUberJekyll-Jekyll-auf-Uberspace-mit-Dropboxanbindung.html" target="_blank" >Dropbox auf Überspanne</a>, <a href="http://maxhaesslein.de/blog/webentwicklung/1329055694" target="_blank" >selektiver Sync</a>, <a href="https://twitter.com/eller82/status/364295556920647680" title="@Maik_Wi Crontab wie folgt angepasst:
+59 23 * * * /package/host/localhost/ruby-1.9.3/bin/ruby /home/UberspaceName/Slogger/slogger -s" target="_blank" >Korrektur des Cronjobs</a></p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

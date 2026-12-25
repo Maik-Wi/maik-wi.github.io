@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>remove on maik.io</title>
+    <link>https://maik.io/tags/remove/</link>
+    <description>Recent content in remove on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Wed, 29 May 2024 21:33:00 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/remove/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>OFGB</title>
+      <link>https://maik.io/notes/2024-05-29-ofgb/</link>
+      <pubDate>Wed, 29 May 2024 21:33:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-05-29-ofgb/</guid>
+      <description>&lt;p&gt;Für alle, die Windows 11 nutzen, möchte ich ein nützliches Tool empfehlen.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://github.com/xM4ddy/OFGB&#34; title=&#34;GitHub - xM4ddy/OFGB: GUI Tool To Removes Ads From Various Places Around Windows 11&#34; target=&#34;_blank&#34; &gt;OFGB&lt;/a&gt;, ein Open-Source-Tool, beseitigt effektiv Werbeanzeigen aus diversen Bereichen von Windows 11.&lt;/p&gt;
+&lt;p&gt;Maddy Wilcox schreibt auf &lt;a href=&#34;https://github.com/xM4ddy/OFGB&#34; title=&#34;GitHub - xM4ddy/OFGB: GUI Tool To Removes Ads From Various Places Around Windows 11&#34; target=&#34;_blank&#34; &gt;GitHub - xM4ddy/OFGB&lt;/a&gt;:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;On April 23, 2024, Microsoft released an update for Windows 11 that added ads all across the OS, including the File Explorer, Start Menu, and more. This tool changes certain keys in the Windows Registry to disable those ads. It&amp;rsquo;s written in C# and uses WPF.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Für alle, die Windows 11 nutzen, möchte ich ein nützliches Tool empfehlen.</p>
+<p><a href="https://github.com/xM4ddy/OFGB" title="GitHub - xM4ddy/OFGB: GUI Tool To Removes Ads From Various Places Around Windows 11" target="_blank" >OFGB</a>, ein Open-Source-Tool, beseitigt effektiv Werbeanzeigen aus diversen Bereichen von Windows 11.</p>
+<p>Maddy Wilcox schreibt auf <a href="https://github.com/xM4ddy/OFGB" title="GitHub - xM4ddy/OFGB: GUI Tool To Removes Ads From Various Places Around Windows 11" target="_blank" >GitHub - xM4ddy/OFGB</a>:</p>
+<blockquote>
+<p>On April 23, 2024, Microsoft released an update for Windows 11 that added ads all across the OS, including the File Explorer, Start Menu, and more. This tool changes certain keys in the Windows Registry to disable those ads. It&rsquo;s written in C# and uses WPF.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Dropbox auf Uberspace deinstallieren</title>
+      <link>https://maik.io/notes/2018-10-25-dropbox-auf-uberspace-deinstallieren/</link>
+      <pubDate>Thu, 25 Oct 2018 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-10-25-dropbox-auf-uberspace-deinstallieren/</guid>
+      <description>&lt;p&gt;Nachdem Dropbox auf dem Uberspace &lt;a href=&#34;https://www.golem.de/news/cloud-dropbox-faehrt-linux-support-zurueck-1808-136009.html&#34; target=&#34;_blank&#34; &gt;nicht mehr läuft&lt;/a&gt; und ich meinen &lt;a href=&#34;__GHOST_URL__/blog/mobiles-blogging-mit-kirby-coda-und-kurzbefehle-fuer-ios&#34; &gt;Blogging-Workflow geändert&lt;/a&gt; habe, will ich Dropbox löschen und alle &lt;code&gt;.dropbox.attr&lt;/code&gt;-Dateien löschen. Das sind Metadateien, die Dropbox in jedem Ordner anlegt.&lt;/p&gt;
+&lt;p&gt;Als Erstes löschen wir Dropbox. Dazu loggen wir uns per &lt;code&gt;SSH&lt;/code&gt; auf dem Uberspace ein.&lt;/p&gt;
+&lt;p&gt;Dann wechseln wir ins &lt;code&gt;Home&lt;/code&gt;-Verzeichnis.&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-shell&#34; data-lang=&#34;shell&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;nb&#34;&gt;cd&lt;/span&gt; ~
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Mit folgendem Befehl löschen wir die Dateien, die nach der Installation angelegt wurden.&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-shell&#34; data-lang=&#34;shell&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;rm -rv Dropbox .dropbox .dropbox-dist
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;rm ~/service/dropboxd
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;svc -dx . log
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;rm -rf ~/etc/run-dropboxd
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Mein Blog lag in der Dropbox, das heißt, ich muss in den öffentlichen Bereich wechseln und auch hier unnötige Dateien löschen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Nachdem Dropbox auf dem Uberspace <a href="https://www.golem.de/news/cloud-dropbox-faehrt-linux-support-zurueck-1808-136009.html" target="_blank" >nicht mehr läuft</a> und ich meinen <a href="__GHOST_URL__/blog/mobiles-blogging-mit-kirby-coda-und-kurzbefehle-fuer-ios" >Blogging-Workflow geändert</a> habe, will ich Dropbox löschen und alle <code>.dropbox.attr</code>-Dateien löschen. Das sind Metadateien, die Dropbox in jedem Ordner anlegt.</p>
+<p>Als Erstes löschen wir Dropbox. Dazu loggen wir uns per <code>SSH</code> auf dem Uberspace ein.</p>
+<p>Dann wechseln wir ins <code>Home</code>-Verzeichnis.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-shell" data-lang="shell"><span class="line"><span class="cl"><span class="nb">cd</span> ~
+</span></span></code></pre></div><p>Mit folgendem Befehl löschen wir die Dateien, die nach der Installation angelegt wurden.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-shell" data-lang="shell"><span class="line"><span class="cl">rm -rv Dropbox .dropbox .dropbox-dist
+</span></span><span class="line"><span class="cl">rm ~/service/dropboxd
+</span></span><span class="line"><span class="cl">svc -dx . log
+</span></span><span class="line"><span class="cl">rm -rf ~/etc/run-dropboxd
+</span></span></code></pre></div><p>Mein Blog lag in der Dropbox, das heißt, ich muss in den öffentlichen Bereich wechseln und auch hier unnötige Dateien löschen.</p>
+<p>In den meisten Fällen ist das mit folgendem Befehl geschehen.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-shell" data-lang="shell"><span class="line"><span class="cl"><span class="nb">cd</span> ~/html
+</span></span></code></pre></div><p>Nun suchen wir nach den <code>.dropbox.attr</code>-Dateien und löschen sie im selben Zug.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-shell" data-lang="shell"><span class="line"><span class="cl">find . -name <span class="s2">&#34;.dropbox.attr&#34;</span> -exec rm -rf <span class="o">{}</span> <span class="se">\;</span>
+</span></span></code></pre></div><p>Das war es auch schon.</p>
+<p>Quelle:</p>
+<ul>
+<li><a href="https://wiki.uberspace.de/system:daemontools" target="_blank" >Uberspace Wiki</a></li>
+<li><a href="https://www.cyberciti.biz/faq/linux-unix-how-to-find-and-remove-files/" target="_blank" >nixCraft</a></li>
+</ul>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>pixelfont on maik.io</title>
+    <link>https://maik.io/tags/pixelfont/</link>
+    <description>Recent content in pixelfont on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Sun, 15 Nov 2026 10:38:50 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/pixelfont/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>PixelFonts</title>
+      <link>https://maik.io/notes/2026-11-15-pixelfonts/</link>
+      <pubDate>Sun, 15 Nov 2026 10:38:50 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-11-15-pixelfonts/</guid>
+      <description>&lt;p&gt;Bei kleinen Displays ist der Platz für Text begrenzt. »&lt;a href=&#34;https://github.com/mcer12/PixelFonts&#34; title=&#34;PixelFonts&#34; target=&#34;_blank&#34; &gt;PixelFonts&lt;/a&gt;« bietet dafür schmale, kompakte Schriftarten, die mit AdafruitGFX und u8g2 kompatibel sind und mehr Zeichen pro Zeile ermöglichen. Durch Skalierung und größere Abstände zwischen den Pixeln lässt sich das Erscheinungsbild anpassen, etwa für eine Retro-Arcade-Optik. Die Schriften unterstützen mehrere Sprachen und steht unter MIT License.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Bei kleinen Displays ist der Platz für Text begrenzt. »<a href="https://github.com/mcer12/PixelFonts" title="PixelFonts" target="_blank" >PixelFonts</a>« bietet dafür schmale, kompakte Schriftarten, die mit AdafruitGFX und u8g2 kompatibel sind und mehr Zeichen pro Zeile ermöglichen. Durch Skalierung und größere Abstände zwischen den Pixeln lässt sich das Erscheinungsbild anpassen, etwa für eine Retro-Arcade-Optik. Die Schriften unterstützen mehrere Sprachen und steht unter MIT License.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

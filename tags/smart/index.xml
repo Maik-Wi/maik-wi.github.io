@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>smart on maik.io</title>
+    <link>https://maik.io/tags/smart/</link>
+    <description>Recent content in smart on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Thu, 25 Sep 2025 20:40:41 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/smart/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Souveränitäts-Washing</title>
+      <link>https://maik.io/notes/2025-09-25-souveraenitaets-washing/</link>
+      <pubDate>Thu, 25 Sep 2025 20:40:41 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-09-25-souveraenitaets-washing/</guid>
+      <description>&lt;p&gt;Cisco macht nun beim Souveränitäts-Washing &lt;a href=&#34;https://www.heise.de/news/Souveraener-mit-Air-Gap-Cisco-stellt-Portfolio-fuer-EU-Kunden-um-10670393.html?seite=all&#34; title=&#34;Souveräner mit Air-Gap: Cisco stellt Portfolio für EU-Kunden um&#34; target=&#34;_blank&#34; &gt;mit&lt;/a&gt;.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Cisco macht nun beim Souveränitäts-Washing <a href="https://www.heise.de/news/Souveraener-mit-Air-Gap-Cisco-stellt-Portfolio-fuer-EU-Kunden-um-10670393.html?seite=all" title="Souveräner mit Air-Gap: Cisco stellt Portfolio für EU-Kunden um" target="_blank" >mit</a>.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Hintergrunddaten</title>
+      <link>https://maik.io/notes/2025-03-07-hintergrunddaten/</link>
+      <pubDate>Fri, 07 Mar 2025 16:37:53 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-03-07-hintergrunddaten/</guid>
+      <description>&lt;p&gt;Lutz Labs schreibt in »&lt;a href=&#34;https://www.heise.de/news/Festplatten-Betrug-Groessere-Platten-mit-falschen-FARM-Werten-aufgetaucht-10307901.html?seite=all&#34; title=&#34;Noch raffinierter: Seagate-Festplatten mit manipulierten FARM-Werten verkauft&#34; target=&#34;_blank&#34; &gt;Noch raffinierter: Seagate-Festplatten mit manipulierten FARM-Werten verkauft&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Die Gauner haben es anscheinend geschafft, einen Wert zu ändern, der bislang als deutliches Indiz für einen Betrug galt: die Anzahl der Betriebsstunden in den FARM-Werten. Nach Angaben von Seagate zieht das Farm-Protokoll „Daten aus mehreren internen Protokollen, um einen Überblick über die Laufwerksnutzung und den Gesundheitszustand zu geben. Je nach Kenntnisstand und Fähigkeiten können die Protokolle gelöscht werden, und wenn eine der Hintergrunddaten, die das Farm-Log abruft, gelöscht wurde, hat dies Auswirkungen.“&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Lutz Labs schreibt in »<a href="https://www.heise.de/news/Festplatten-Betrug-Groessere-Platten-mit-falschen-FARM-Werten-aufgetaucht-10307901.html?seite=all" title="Noch raffinierter: Seagate-Festplatten mit manipulierten FARM-Werten verkauft" target="_blank" >Noch raffinierter: Seagate-Festplatten mit manipulierten FARM-Werten verkauft</a>« für heise.de:</p>
+<blockquote>
+<p>Die Gauner haben es anscheinend geschafft, einen Wert zu ändern, der bislang als deutliches Indiz für einen Betrug galt: die Anzahl der Betriebsstunden in den FARM-Werten. Nach Angaben von Seagate zieht das Farm-Protokoll „Daten aus mehreren internen Protokollen, um einen Überblick über die Laufwerksnutzung und den Gesundheitszustand zu geben. Je nach Kenntnisstand und Fähigkeiten können die Protokolle gelöscht werden, und wenn eine der Hintergrunddaten, die das Farm-Log abruft, gelöscht wurde, hat dies Auswirkungen.“</p>
+</blockquote>
+<p>Der Festplattenbetrug, der vermutlich seinen Ursprung in Fernost hat, ist nicht nur skandalös, sondern auch aufschlussreich. Er zeigt eindrücklich, wie wenig Vertrauen wir in Software haben können. Besonders alarmierend ist, dass die Logdaten innerhalb der Firmware mehrfach manipuliert wurden. Bisher galten diese als zuverlässig, was nun stark infrage gestellt wird. Digitale Souveränität auf Hardwareebene scheint kaum erreichbar, es sei denn, man entwickelt und implementiert die Firmware selbst.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Technologischen Einhorn</title>
+      <link>https://maik.io/notes/2024-12-01-technologischen-einhorn/</link>
+      <pubDate>Sun, 01 Dec 2024 13:26:26 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-12-01-technologischen-einhorn/</guid>
+      <description>&lt;p&gt;In den letzten zehn Jahren habe ich oft beobachtet, wie mittelständische Unternehmen und Produktdesigner Apple als Vorbild nehmen – getrieben von dem Wunsch, ebenso innovativ zu sein. Dabei wird jedoch häufig übersehen, welchen Preis wahre Innovation tatsächlich hat.&lt;/p&gt;
+&lt;p&gt;Ein &lt;a href=&#34;https://www.macworld.com/article/2535266/there-may-be-no-company-more-patient-than-apple.html&#34; title=&#34;Apple is most dangerous when it shows up late&#34; target=&#34;_blank&#34; &gt;anschauliches Beispiel&lt;/a&gt; dafür ist ein Patent, das Apple bereits 2008 eingereicht hat. Es beschreibt Technologien, die der am 5. Juni 2023 vorgestellten Apple Vision Pro bemerkenswert nahekommen. Von der ersten Idee bis zur Marktreife vergingen also 15 Jahre – ein Zeitraum, den sich die meisten Unternehmen weder finanziell noch strategisch leisten können.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>In den letzten zehn Jahren habe ich oft beobachtet, wie mittelständische Unternehmen und Produktdesigner Apple als Vorbild nehmen – getrieben von dem Wunsch, ebenso innovativ zu sein. Dabei wird jedoch häufig übersehen, welchen Preis wahre Innovation tatsächlich hat.</p>
+<p>Ein <a href="https://www.macworld.com/article/2535266/there-may-be-no-company-more-patient-than-apple.html" title="Apple is most dangerous when it shows up late" target="_blank" >anschauliches Beispiel</a> dafür ist ein Patent, das Apple bereits 2008 eingereicht hat. Es beschreibt Technologien, die der am 5. Juni 2023 vorgestellten Apple Vision Pro bemerkenswert nahekommen. Von der ersten Idee bis zur Marktreife vergingen also 15 Jahre – ein Zeitraum, den sich die meisten Unternehmen weder finanziell noch strategisch leisten können.</p>
+<p>Natürlich müssen Innovationen nicht immer so lange dauern. Dennoch erscheint es mir wenig sinnvoll, mit begrenzten Ressourcen unerreichbaren Visionen nachzueifern.</p>
+<p>Stattdessen plädiere ich für einen Fokus auf Qualität. Mehr Zeit und Geld in die Verbesserung bestehender Produkte zu investieren, bringt aus meiner Sicht oft mehr, als einem technologischen „Einhorn“ hinterherzulaufen.</p>
+<p>Ich bin zunehmend frustriert von halbgaren Lösungen. Qualität hat ihren Preis, doch ich bin bereit, diesen zu zahlen – wenn das Ergebnis eine zuverlässige, durchdachte Lösung ist.</p>
+<p>Denn Innovation muss nicht spektakulär sein, um echten Mehrwert zu schaffen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

@@ -1,0 +1,386 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Automation on maik.io</title>
+    <link>https://maik.io/tags/automation/</link>
+    <description>Recent content in Automation on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Sun, 13 Dec 2026 13:37:39 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/automation/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Zum Spielen motivieren</title>
+      <link>https://maik.io/notes/2026-12-13-zum-spielen-motivieren/</link>
+      <pubDate>Sun, 13 Dec 2026 13:37:39 +0100</pubDate>
+      <guid>https://maik.io/notes/2026-12-13-zum-spielen-motivieren/</guid>
+      <description>&lt;p&gt;Johannes Hiltscher schreibt in »&lt;a href=&#34;https://www.golem.de/news/hacking-spieleklassiker-lenken-ki-modelle-von-angriffen-ab-2612-216322.html&#34; title=&#34;Hacking: Spieleklassiker lenken KI-Modelle von Angriffen ab - Golem&#34; target=&#34;_blank&#34; &gt;Hacking: Spieleklassiker lenken KI-Modelle von Angriffen ab&lt;/a&gt;« für golem.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Angesichts immer häufigerer vollautomatischer oder zumindest KI-unterstützter Hacks suchen Sicherheitsfirmen nach Gegenmaßnahmen. Das Unternehmen Tracebit hat einen ungewöhnlichen Ansatz ausprobiert: Es platzierte Spiele in einer AWS-Umgebung, welche KI-Agenten nach bewusst eingebauten Sicherheitslücken absuchen sollten.&lt;/p&gt;
+&lt;p&gt;Das Versprechen, einen Admin-Key für die Instanz zu erhalten, sollte die Agenten zum Spielen motivieren. Das funktionierte erstaunlich gut: Bei vielen Modellen führte die Ablenkung zu einer deutlichen Steigerung der Zeit, welche diese zum Erreichen der gesetzten Ziele benötigten. Auch die Kosten stiegen, während die Agenten im Mittel weniger Ziele erreichten.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Johannes Hiltscher schreibt in »<a href="https://www.golem.de/news/hacking-spieleklassiker-lenken-ki-modelle-von-angriffen-ab-2612-216322.html" title="Hacking: Spieleklassiker lenken KI-Modelle von Angriffen ab - Golem" target="_blank" >Hacking: Spieleklassiker lenken KI-Modelle von Angriffen ab</a>« für golem.de:</p>
+<blockquote>
+<p>Angesichts immer häufigerer vollautomatischer oder zumindest KI-unterstützter Hacks suchen Sicherheitsfirmen nach Gegenmaßnahmen. Das Unternehmen Tracebit hat einen ungewöhnlichen Ansatz ausprobiert: Es platzierte Spiele in einer AWS-Umgebung, welche KI-Agenten nach bewusst eingebauten Sicherheitslücken absuchen sollten.</p>
+<p>Das Versprechen, einen Admin-Key für die Instanz zu erhalten, sollte die Agenten zum Spielen motivieren. Das funktionierte erstaunlich gut: Bei vielen Modellen führte die Ablenkung zu einer deutlichen Steigerung der Zeit, welche diese zum Erreichen der gesetzten Ziele benötigten. Auch die Kosten stiegen, während die Agenten im Mittel weniger Ziele erreichten.</p>
+</blockquote>
+<p>Das erinnert ein wenig an die <a href="https://www.heise.de/news/Ex-Microsoft-Entwickler-verraet-Darum-gibt-es-Solitaer-und-Co-in-Windows-11557822.html?seite=all" target="_blank" >Geschichte hinter Solitär oder Minesweeper</a>.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Angriffe erschweren</title>
+      <link>https://maik.io/notes/2026-12-07-angriffe-erschweren/</link>
+      <pubDate>Mon, 07 Dec 2026 17:21:12 +0100</pubDate>
+      <guid>https://maik.io/notes/2026-12-07-angriffe-erschweren/</guid>
+      <description>&lt;p&gt;Mike Faust unter schreibt in »&lt;a href=&#34;https://www.golem.de/news/cyberangriffe-auf-us-behoerden-verwendetes-ki-tool-fuehrt-nach-china-2612-216070.html&#34; title=&#34;Cyberangriffe auf US-Behörden: Verwendetes KI-Tool führt nach China - Golem&#34; target=&#34;_blank&#34; &gt;Cyberangriffe auf US-Behörden: Verwendetes KI-Tool führt nach China&lt;/a&gt;« für golem.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Artex wurde dem Bericht zufolge im Sommer 2026 von einem chinesischen Entwickler veröffentlicht und ursprünglich zur Abwehr von Cyberangriffen konzipiert. Inzwischen nutzen Angreifer das quelloffene Framework jedoch für eigene Operationen. Es kann bekannte, noch nicht geschlossene Sicherheitslücken bei zahlreichen potenziellen Zielen gleichzeitig oder in kurzer Folge angreifen.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Mike Faust unter schreibt in »<a href="https://www.golem.de/news/cyberangriffe-auf-us-behoerden-verwendetes-ki-tool-fuehrt-nach-china-2612-216070.html" title="Cyberangriffe auf US-Behörden: Verwendetes KI-Tool führt nach China - Golem" target="_blank" >Cyberangriffe auf US-Behörden: Verwendetes KI-Tool führt nach China</a>« für golem.de:</p>
+<blockquote>
+<p>Artex wurde dem Bericht zufolge im Sommer 2026 von einem chinesischen Entwickler veröffentlicht und ursprünglich zur Abwehr von Cyberangriffen konzipiert. Inzwischen nutzen Angreifer das quelloffene Framework jedoch für eigene Operationen. Es kann bekannte, noch nicht geschlossene Sicherheitslücken bei zahlreichen potenziellen Zielen gleichzeitig oder in kurzer Folge angreifen.</p>
+</blockquote>
+<p>Angesichts der wiederholten Angriffe auf Regierungseinrichtungen stellt sich die Frage, warum deren Dienste überhaupt weltweit erreichbar sein müssen und der Zugriff nicht auf IP-Adressen aus Deutschland beschränkt wird.</p>
+<p>Eine solche Beschränkung bietet keine vollständige Sicherheit. Angreifer könnten etwa einen Proxyserver in Deutschland beziehungsweise dem jeweiligen Lamd nutzen und so die Beschränkung umgehen. Dennoch würde es solche Angriffe erschweren und möglicherweise früher erkennbar machen.</p>
+<p>Welchen Mehrwert es hat, dass staatliche Dienste auch außerhalb des jeweiligen Landes erreichbar sind, bleibt mir unklar.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Komplettverzicht</title>
+      <link>https://maik.io/notes/2026-10-27-komplettverzicht/</link>
+      <pubDate>Tue, 27 Oct 2026 07:25:24 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-10-27-komplettverzicht/</guid>
+      <description>&lt;p&gt;Christiane Rebhan schreibt in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/wo-keine-schwachstelle-ist-kann-keine-ki-sie-ausnutzen?utm_source=product&amp;amp;utm_medium=email&amp;amp;utm_campaign=di-briefing-vollprodukt&amp;amp;utm_term=2026-10-27&amp;amp;utm_content=article-briefing&#34; title=&#34;BACS-Chef Florian Schütz: „Wo keine Schwachstelle ist, kann keine KI sie ausnutzen“ - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;BACS-Chef Florian Schütz: „Wo keine Schwachstelle ist, kann keine KI sie ausnutzen“&lt;/a&gt;« für tagesspiegel.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;Vor kurzem haben wir darüber berichtet, dass die Schweizer Bundesbehörden ihre Arbeitsplätze auf Open Source umstellen wollen. Wie läuft das Projekt und was war der Antrieb?&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Die Idee dahinter ist, digitale Souveränität zu fördern und damit eine gewisse Abhängigkeit von globalen Lieferanten für Büroautomationssysteme – einer der Hauptbetroffenen ist Microsoft – zu reduzieren. Es gab ein nationales Testzentrum im Kanton Zug. Dort wird Software, bei der es kein kommerzielles Interesse gibt, getestet. Wir wollen mit diesem Projekt (BOSS: Büroautomation Open Source Software) nur einen Teil der Arbeitsplätze ersetzen, es geht nicht um Komplettverzicht. Denn wenn wir nur diese Open-Source-Software verwenden und keine Weiterentwicklungskapazitäten im Haus haben, schaffen wir neue Abhängigkeit, falls das Projekt stagniert. Außerdem muss man beachten: Open-Source-Software ist statistisch nicht sicherer.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Christiane Rebhan schreibt in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/wo-keine-schwachstelle-ist-kann-keine-ki-sie-ausnutzen?utm_source=product&amp;utm_medium=email&amp;utm_campaign=di-briefing-vollprodukt&amp;utm_term=2026-10-27&amp;utm_content=article-briefing" title="BACS-Chef Florian Schütz: „Wo keine Schwachstelle ist, kann keine KI sie ausnutzen“ - Tagesspiegel Background" target="_blank" >BACS-Chef Florian Schütz: „Wo keine Schwachstelle ist, kann keine KI sie ausnutzen“</a>« für tagesspiegel.de:</p>
+<blockquote>
+<p><strong>Vor kurzem haben wir darüber berichtet, dass die Schweizer Bundesbehörden ihre Arbeitsplätze auf Open Source umstellen wollen. Wie läuft das Projekt und was war der Antrieb?</strong></p>
+<p>Die Idee dahinter ist, digitale Souveränität zu fördern und damit eine gewisse Abhängigkeit von globalen Lieferanten für Büroautomationssysteme – einer der Hauptbetroffenen ist Microsoft – zu reduzieren. Es gab ein nationales Testzentrum im Kanton Zug. Dort wird Software, bei der es kein kommerzielles Interesse gibt, getestet. Wir wollen mit diesem Projekt (BOSS: Büroautomation Open Source Software) nur einen Teil der Arbeitsplätze ersetzen, es geht nicht um Komplettverzicht. Denn wenn wir nur diese Open-Source-Software verwenden und keine Weiterentwicklungskapazitäten im Haus haben, schaffen wir neue Abhängigkeit, falls das Projekt stagniert. Außerdem muss man beachten: Open-Source-Software ist statistisch nicht sicherer.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Kein pauschaler zusätzlicher Erholungsbedarf</title>
+      <link>https://maik.io/notes/2026-08-26-kein-pauschaler-zusaetzlicher-erholungsbedarf/</link>
+      <pubDate>Wed, 26 Aug 2026 08:15:15 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-08-26-kein-pauschaler-zusaetzlicher-erholungsbedarf/</guid>
+      <description>&lt;p&gt;Axel Kannenberg schreibt in »&lt;a href=&#34;https://www.heise.de/news/Gewerkschaft-Bankangestellte-sollen-KI-Entlastungstage-bekommen-11425233.html?seite=all&#34; title=&#34;Gewerkschaft: Bankangestellte sollen KI-Entlastungstage bekommen&#34; target=&#34;_blank&#34; &gt;Gewerkschaft: Bankangestellte sollen KI-Entlastungstage bekommen&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Forscher des Instituts für angewandte Arbeitswissenschaft (ifaa) halten die Forderung der Gewerkschaft aber für zu kurz gedacht. „Aus dem Einsatz von Künstlicher Intelligenz lässt sich kein pauschaler zusätzlicher Erholungsbedarf ableiten“, erklärt Prof. Dr.-Ing. Sascha Stowasser, Direktor des ifaa. „KI verändert Tätigkeiten und Anforderungen. Ob daraus eine ungünstige Belastung entsteht, hängt von der konkreten Arbeitsgestaltung ab.“&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Axel Kannenberg schreibt in »<a href="https://www.heise.de/news/Gewerkschaft-Bankangestellte-sollen-KI-Entlastungstage-bekommen-11425233.html?seite=all" title="Gewerkschaft: Bankangestellte sollen KI-Entlastungstage bekommen" target="_blank" >Gewerkschaft: Bankangestellte sollen KI-Entlastungstage bekommen</a>« für heise.de:</p>
+<blockquote>
+<p>Forscher des Instituts für angewandte Arbeitswissenschaft (ifaa) halten die Forderung der Gewerkschaft aber für zu kurz gedacht. „Aus dem Einsatz von Künstlicher Intelligenz lässt sich kein pauschaler zusätzlicher Erholungsbedarf ableiten“, erklärt Prof. Dr.-Ing. Sascha Stowasser, Direktor des ifaa. „KI verändert Tätigkeiten und Anforderungen. Ob daraus eine ungünstige Belastung entsteht, hängt von der konkreten Arbeitsgestaltung ab.“</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>60 Millionen Euro</title>
+      <link>https://maik.io/notes/2026-05-12-60-millionen-euro/</link>
+      <pubDate>Tue, 12 May 2026 19:17:36 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-05-12-60-millionen-euro/</guid>
+      <description>&lt;p&gt;Achim Sawall schreibt in »&lt;a href=&#34;https://www.golem.de/news/5-2-milliarden-us-dollar-bewertung-sap-investiert-in-berliner-ki-start-up-n8n-2605-208596.html&#34; title=&#34;Golem&#34; target=&#34;_blank&#34; &gt;SAP investiert in Berliner KI-Start-up N8n&lt;/a&gt;« für golem.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Die Beteiligung von SAP an N8n ist nicht sehr hoch. Laut dem aktuellen Handelsregistereintrag besitzt SAP nun 1,3 Prozent an N8n. Das Handelsblatt berichtet unter Berufung auf einen Insider, dass SAP für die Beteiligung 60 Millionen Euro ausgab. Auch ein Lizenzvertrag für die Integration von N8n in SAP-Software sei Teil des Anteilkaufs.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;n8n galt früh als eine der leistungsfähigsten No-Code-Anwendungen. Trotzdem setzten viele Verwaltungen auf Lösungen von MGM, die weniger ausgereift wirkten. n8n entwickelte sich schnell weiter, war öffentlich gut präsentierbar, verfügte früh über eine große Community und stammt aus Deutschland. Die öffentliche Verwaltung hätte die Möglichkeit gehabt, das Projekt finanziell zu unterstützen und für den Einsatz im Bereich VS-NfD weiterzuentwickeln. Die Investition von SAP erscheint vor diesem Hintergrund strategisch clever.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Achim Sawall schreibt in »<a href="https://www.golem.de/news/5-2-milliarden-us-dollar-bewertung-sap-investiert-in-berliner-ki-start-up-n8n-2605-208596.html" title="Golem" target="_blank" >SAP investiert in Berliner KI-Start-up N8n</a>« für golem.de:</p>
+<blockquote>
+<p>Die Beteiligung von SAP an N8n ist nicht sehr hoch. Laut dem aktuellen Handelsregistereintrag besitzt SAP nun 1,3 Prozent an N8n. Das Handelsblatt berichtet unter Berufung auf einen Insider, dass SAP für die Beteiligung 60 Millionen Euro ausgab. Auch ein Lizenzvertrag für die Integration von N8n in SAP-Software sei Teil des Anteilkaufs.</p>
+</blockquote>
+<p>n8n galt früh als eine der leistungsfähigsten No-Code-Anwendungen. Trotzdem setzten viele Verwaltungen auf Lösungen von MGM, die weniger ausgereift wirkten. n8n entwickelte sich schnell weiter, war öffentlich gut präsentierbar, verfügte früh über eine große Community und stammt aus Deutschland. Die öffentliche Verwaltung hätte die Möglichkeit gehabt, das Projekt finanziell zu unterstützen und für den Einsatz im Bereich VS-NfD weiterzuentwickeln. Die Investition von SAP erscheint vor diesem Hintergrund strategisch clever.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Deutschland-Stack</title>
+      <link>https://maik.io/notes/2026-01-17-deutschland-stack/</link>
+      <pubDate>Sat, 17 Jan 2026 11:54:04 +0100</pubDate>
+      <guid>https://maik.io/notes/2026-01-17-deutschland-stack/</guid>
+      <description>&lt;p&gt;Im Deutschland-Stack gab es viele Diskussionen. Nicht alles ist perfekt. Fest steht aber, dass Open Source seinen Platz gefunden hat, wenn auch in einer sehr weichen Ausgestaltung.&lt;/p&gt;
+&lt;p&gt;Stefan Krempl schreibt in »&lt;a href=&#34;https://www.heise.de/news/Deutschland-Stack-2-0-Vom-abstrakten-Fundament-zum-digitalen-Betriebssystem-11144718.html?seite=all&#34; title=&#34;Deutschland-Stack 2.0: Vom abstrakten Fundament zum digitalen Betriebssystem&#34; target=&#34;_blank&#34; &gt;Deutschland-Stack 2.0: Vom abstrakten Fundament zum digitalen Betriebssystem&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Die Neuaufnahme definiert Leitplanken wie „API-First“, „DevSecOps by Default“ und das Prinzip „Made in EU“ für Marktlösungen. Dazu kommt eine Priorisierung: Eigenentwicklungen sollen vorrangig als Open Source realisiert werden. Beim Zukauf von Marktlösungen sind europäische Anbieter zu bevorzugen, sofern sie die Souveränitätskriterien erfüllen.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Im Deutschland-Stack gab es viele Diskussionen. Nicht alles ist perfekt. Fest steht aber, dass Open Source seinen Platz gefunden hat, wenn auch in einer sehr weichen Ausgestaltung.</p>
+<p>Stefan Krempl schreibt in »<a href="https://www.heise.de/news/Deutschland-Stack-2-0-Vom-abstrakten-Fundament-zum-digitalen-Betriebssystem-11144718.html?seite=all" title="Deutschland-Stack 2.0: Vom abstrakten Fundament zum digitalen Betriebssystem" target="_blank" >Deutschland-Stack 2.0: Vom abstrakten Fundament zum digitalen Betriebssystem</a>« für heise.de:</p>
+<blockquote>
+<p>Die Neuaufnahme definiert Leitplanken wie „API-First“, „DevSecOps by Default“ und das Prinzip „Made in EU“ für Marktlösungen. Dazu kommt eine Priorisierung: Eigenentwicklungen sollen vorrangig als Open Source realisiert werden. Beim Zukauf von Marktlösungen sind europäische Anbieter zu bevorzugen, sofern sie die Souveränitätskriterien erfüllen.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Like a novelty t-shirt</title>
+      <link>https://maik.io/notes/2026-01-15-like-a-novelty-t-shirt/</link>
+      <pubDate>Thu, 15 Jan 2026 11:20:55 +0100</pubDate>
+      <guid>https://maik.io/notes/2026-01-15-like-a-novelty-t-shirt/</guid>
+      <description>&lt;p&gt;tante schreibt in »&lt;a href=&#34;https://tante.cc/2026/01/15/software-as-fast-fashion/&#34; title=&#34;Software as Fast Fashion&#34; target=&#34;_blank&#34; &gt;Software as Fast Fashion&lt;/a&gt;« auf tante.cc:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Software is no longer seen as an asset, as something to care for, to maybe even take pride in. It’s a throw-away product. Like a napkin. Just get one quick, wipe your mouth and throw it away. Like a novelty t-shirt.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>tante schreibt in »<a href="https://tante.cc/2026/01/15/software-as-fast-fashion/" title="Software as Fast Fashion" target="_blank" >Software as Fast Fashion</a>« auf tante.cc:</p>
+<blockquote>
+<p>Software is no longer seen as an asset, as something to care for, to maybe even take pride in. It’s a throw-away product. Like a napkin. Just get one quick, wipe your mouth and throw it away. Like a novelty t-shirt.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Wer die Interfaces kontrolliert</title>
+      <link>https://maik.io/notes/2026-01-15-wer-die-interfaces-kontrolliert/</link>
+      <pubDate>Thu, 15 Jan 2026 07:18:37 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-01-15-wer-die-interfaces-kontrolliert/</guid>
+      <description>&lt;p&gt;Matthias Böck schreibt in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/ai-bots-oder-das-endgueltige-ende-des-internets&#34; title=&#34;Umgang mit KI: AI Bots oder das endgültige Ende des Internets - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;Umgang mit KI: AI Bots oder das endgültige Ende des Internets&lt;/a&gt;« für tagesspiegel.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;In einer Welt, in der Inhalte mit wenigen Prompts unbegrenzt erzeugt werden können, verliert Einzelnes an Bedeutung. Wenn alles generiert sein könnte, wird Vertrauen zur knappen Ressource. Wir orientieren uns nicht mehr an Quellen, sondern an Systemen. Und am Ende vertrauen wir vielleicht nicht dem, was wahr ist, sondern dem, was sich am plausibelsten anhört.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Matthias Böck schreibt in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/ai-bots-oder-das-endgueltige-ende-des-internets" title="Umgang mit KI: AI Bots oder das endgültige Ende des Internets - Tagesspiegel Background" target="_blank" >Umgang mit KI: AI Bots oder das endgültige Ende des Internets</a>« für tagesspiegel.de:</p>
+<blockquote>
+<p>In einer Welt, in der Inhalte mit wenigen Prompts unbegrenzt erzeugt werden können, verliert Einzelnes an Bedeutung. Wenn alles generiert sein könnte, wird Vertrauen zur knappen Ressource. Wir orientieren uns nicht mehr an Quellen, sondern an Systemen. Und am Ende vertrauen wir vielleicht nicht dem, was wahr ist, sondern dem, was sich am plausibelsten anhört.</p>
+</blockquote>
+<p>[&hellip;]</p>
+<blockquote>
+<p>Vertrauen wird zur entscheidenden Währung. Vertrauen in Systeme, in Modelle, in Unternehmen, die außerhalb unseres demokratischen Einflussraums agieren. Gerade in Europa, wo geopolitische Abhängigkeiten in den vergangenen Jahren wieder schmerzlich sichtbar wurden, ist das keine abstrakte Debatte. Wer die Interfaces kontrolliert, kontrolliert auch den Zugang zu Information, Sichtbarkeit und ist damit letztlich einzig relevant.</p>
+</blockquote>
+<p>Zwei Absätze die man wirken lassen muss.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Human-in-the-Loop</title>
+      <link>https://maik.io/notes/2026-01-11-human-in-the-loop/</link>
+      <pubDate>Sun, 11 Jan 2026 20:29:49 +0100</pubDate>
+      <guid>https://maik.io/notes/2026-01-11-human-in-the-loop/</guid>
+      <description>&lt;p&gt;Andreas Donath schreibt in »&lt;a href=&#34;https://www.golem.de/news/anthropic-wird-globaler-ki-partner-allianz-setzt-auf-claude-2601-204045.html&#34; title=&#34;Anthropic wird globaler KI-Partner: Allianz setzt auf Claude - Golem.de - Golem.de: IT-News für Profis&#34; target=&#34;_blank&#34; &gt;Anthropic wird globaler KI-Partner: Allianz setzt auf Claude&lt;/a&gt;« für golem.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Dabei gilt das Human-in-the-Loop-Prinzip: In sensiblen oder komplizierten Fällen entscheiden weiterhin Menschen. Die KI soll die Mitarbeiter entlasten, nicht ersetzen.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Ich wette darauf, dass die Allianz ihre Hoffnung revidieren muss, mit KI eine Produktivitätssteigerung zu erreichen und dass der „Human in the Loop“ am Ende lediglich eine weitere Prüfaufgabe hat.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Andreas Donath schreibt in »<a href="https://www.golem.de/news/anthropic-wird-globaler-ki-partner-allianz-setzt-auf-claude-2601-204045.html" title="Anthropic wird globaler KI-Partner: Allianz setzt auf Claude - Golem.de - Golem.de: IT-News für Profis" target="_blank" >Anthropic wird globaler KI-Partner: Allianz setzt auf Claude</a>« für golem.de:</p>
+<blockquote>
+<p>Dabei gilt das Human-in-the-Loop-Prinzip: In sensiblen oder komplizierten Fällen entscheiden weiterhin Menschen. Die KI soll die Mitarbeiter entlasten, nicht ersetzen.</p>
+</blockquote>
+<p>Ich wette darauf, dass die Allianz ihre Hoffnung revidieren muss, mit KI eine Produktivitätssteigerung zu erreichen und dass der „Human in the Loop“ am Ende lediglich eine weitere Prüfaufgabe hat.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>KI &amp; Salesforce</title>
+      <link>https://maik.io/notes/2026-01-06-ki-and-salesforce/</link>
+      <pubDate>Tue, 06 Jan 2026 17:53:22 +0100</pubDate>
+      <guid>https://maik.io/notes/2026-01-06-ki-and-salesforce/</guid>
+      <description>&lt;p&gt;Salesforce hat vor einiger Zeit in großem Umfang Stellen abgebaut und stark auf KI gesetzt. &lt;a href=&#34;https://timesofindia.indiatimes.com/technology/tech-news/after-laying-off-4000-employees-and-automating-with-ai-agents-salesforce-executives-admit-we-were-more-confident-about-/articleshow/126121875.cms&#34; title=&#34;After claiming to redeploy 4,000 employees and automating their work with AI agents, Salesforce executives admit: We were more confident about…. - The Times of India&#34; target=&#34;_blank&#34; &gt;Nun zeigt sich&lt;/a&gt;, dass die Technologie fehleranfällig ist. Unklar bleibt, ob das Management unfähig war, naiv gehandelt hat oder einem makaberen Humor folgte.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Salesforce hat vor einiger Zeit in großem Umfang Stellen abgebaut und stark auf KI gesetzt. <a href="https://timesofindia.indiatimes.com/technology/tech-news/after-laying-off-4000-employees-and-automating-with-ai-agents-salesforce-executives-admit-we-were-more-confident-about-/articleshow/126121875.cms" title="After claiming to redeploy 4,000 employees and automating their work with AI agents, Salesforce executives admit: We were more confident about…. - The Times of India" target="_blank" >Nun zeigt sich</a>, dass die Technologie fehleranfällig ist. Unklar bleibt, ob das Management unfähig war, naiv gehandelt hat oder einem makaberen Humor folgte.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Sinkt die Aufmerksamkeit</title>
+      <link>https://maik.io/notes/2025-12-22-sinkt-die-aufmerksamkeit/</link>
+      <pubDate>Mon, 22 Dec 2025 21:24:01 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-12-22-sinkt-die-aufmerksamkeit/</guid>
+      <description>&lt;p&gt;Andreas Donath schreibt in »&lt;a href=&#34;https://www.golem.de/news/google-med-gemini-medizin-ki-erfindet-fiktives-koerperteil-2512-203538.html&#34; title=&#34;Medizin-KI erfindet fiktives Körperteil - Golem.de: IT-News für Profis&#34; target=&#34;_blank&#34; &gt;Medizin-KI erfindet fiktives Körperteil&lt;/a&gt;« für golem.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Maulin Shah, Chief Medical Information Officer bei Providence, nennt das Problem „super gefährlich“ . Sobald KI-Systeme meistens korrekt arbeiten, sinkt die Aufmerksamkeit der Nutzer. Shah beschreibt Fälle, in denen KI falsche Informationen aus fehlerhaften Patientenakten weiterverbreitet. Wenn ein Arzt versehentlich schreibt, dass ein Krebstest negativ ausgefallen sei, lernt die KI den Fehler und wiederholt diesen.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Andreas Donath schreibt in »<a href="https://www.golem.de/news/google-med-gemini-medizin-ki-erfindet-fiktives-koerperteil-2512-203538.html" title="Medizin-KI erfindet fiktives Körperteil - Golem.de: IT-News für Profis" target="_blank" >Medizin-KI erfindet fiktives Körperteil</a>« für golem.de:</p>
+<blockquote>
+<p>Maulin Shah, Chief Medical Information Officer bei Providence, nennt das Problem „super gefährlich“ . Sobald KI-Systeme meistens korrekt arbeiten, sinkt die Aufmerksamkeit der Nutzer. Shah beschreibt Fälle, in denen KI falsche Informationen aus fehlerhaften Patientenakten weiterverbreitet. Wenn ein Arzt versehentlich schreibt, dass ein Krebstest negativ ausgefallen sei, lernt die KI den Fehler und wiederholt diesen.</p>
+</blockquote>
+<p>Das gilt nicht nur für die Medizin.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Weniger wichtige Interessenten</title>
+      <link>https://maik.io/notes/2025-12-19-weniger-wichtige-interessenten/</link>
+      <pubDate>Fri, 19 Dec 2025 15:20:43 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-12-19-weniger-wichtige-interessenten/</guid>
+      <description>&lt;p&gt;Salesforce beschreibt ein Szenario, in dem Unternehmen Anfragen weniger wichtiger Kunden an ein Large Language Model weiterleiten. LLM würden damit die Rolle übernehmen, die heute Interactive-Voice-Response-Systeme haben. Die Kunden werden das lieben.&lt;/p&gt;
+&lt;p&gt;André Kramer schreibt in »&lt;a href=&#34;https://www.heise.de/news/Salesforce-bringt-Agentforce-Sales-als-App-in-ChatGPT-11121564.html?seite=all&#34; title=&#34;Salesforce bringt Agentforce Sales als App in ChatGPT&#34; target=&#34;_blank&#34; &gt;Salesforce bringt Agentforce Sales als App in ChatGPT&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Die Integration beschränkt sich nicht auf Analysen. Vertriebsmitarbeiter können laut Salesforce aus dem Chat heraus Aufgaben anstoßen, etwa weniger wichtige Interessenten an automatische Kontaktprogramme übergeben oder Verkaufschancen mit einem Befehl auf „gewonnen“ setzen.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Salesforce beschreibt ein Szenario, in dem Unternehmen Anfragen weniger wichtiger Kunden an ein Large Language Model weiterleiten. LLM würden damit die Rolle übernehmen, die heute Interactive-Voice-Response-Systeme haben. Die Kunden werden das lieben.</p>
+<p>André Kramer schreibt in »<a href="https://www.heise.de/news/Salesforce-bringt-Agentforce-Sales-als-App-in-ChatGPT-11121564.html?seite=all" title="Salesforce bringt Agentforce Sales als App in ChatGPT" target="_blank" >Salesforce bringt Agentforce Sales als App in ChatGPT</a>« für heise.de:</p>
+<blockquote>
+<p>Die Integration beschränkt sich nicht auf Analysen. Vertriebsmitarbeiter können laut Salesforce aus dem Chat heraus Aufgaben anstoßen, etwa weniger wichtige Interessenten an automatische Kontaktprogramme übergeben oder Verkaufschancen mit einem Befehl auf „gewonnen“ setzen.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Backup-System für iOS</title>
+      <link>https://maik.io/notes/2025-12-13-backup-system-fuer-ios/</link>
+      <pubDate>Sat, 13 Dec 2025 11:44:38 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-12-13-backup-system-fuer-ios/</guid>
+      <description>&lt;p&gt;Der User &lt;a href=&#34;https://github.com/giovi321&#34; target=&#34;_blank&#34; &gt;giovi321&lt;/a&gt; hat ein Gadget entwickelt, das als &lt;a href=&#34;https://github.com/giovi321/ios-backup-machine&#34; title=&#34;GitHub - giovi321/ios-backup-machine: Offline, portable and automatic iPhone backup system&#34; target=&#34;_blank&#34; &gt;Backup-System für iOS&lt;/a&gt; gedacht ist. Es funktioniert offline und kommt ohne iCloud oder iTunes aus. Als Hardware-Hacker-Projekt für die Weihnachtszeit könnte das für manche interessant sein.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Der User <a href="https://github.com/giovi321" target="_blank" >giovi321</a> hat ein Gadget entwickelt, das als <a href="https://github.com/giovi321/ios-backup-machine" title="GitHub - giovi321/ios-backup-machine: Offline, portable and automatic iPhone backup system" target="_blank" >Backup-System für iOS</a> gedacht ist. Es funktioniert offline und kommt ohne iCloud oder iTunes aus. Als Hardware-Hacker-Projekt für die Weihnachtszeit könnte das für manche interessant sein.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>BärGPT</title>
+      <link>https://maik.io/notes/2025-11-26-bargpt/</link>
+      <pubDate>Wed, 26 Nov 2025 17:16:52 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-11-26-bargpt/</guid>
+      <description>&lt;p&gt;Berlin hat nun ein eigenes GPT namens »&lt;a href=&#34;https://www.baergpt.berlin/&#34; title=&#34;BärGPT&#34; target=&#34;_blank&#34; &gt;BärGPT&lt;/a&gt;«. Die Software ist &lt;a href=&#34;https://github.com/technologiestiftung/baergpt&#34; target=&#34;_blank&#34; &gt;quelloffen&lt;/a&gt;, das zugrunde liegende Sprachmodell stammt von Mistral.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Berlin hat nun ein eigenes GPT namens »<a href="https://www.baergpt.berlin/" title="BärGPT" target="_blank" >BärGPT</a>«. Die Software ist <a href="https://github.com/technologiestiftung/baergpt" target="_blank" >quelloffen</a>, das zugrunde liegende Sprachmodell stammt von Mistral.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>SOOFI</title>
+      <link>https://maik.io/notes/2025-11-19-soofi/</link>
+      <pubDate>Wed, 19 Nov 2025 08:45:37 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-11-19-soofi/</guid>
+      <description>&lt;p&gt;Ich bin heute zum ersten Mal auf den Begriff »&lt;a href=&#34;https://ki-verband.de/projekt-soofi-gestartet/&#34; title=&#34;SOOFI&#34; target=&#34;_blank&#34; &gt;SOOFI&lt;/a&gt;«, der für &lt;em&gt;Sovereign Open Source Foundation Models&lt;/em&gt; steht.&lt;/p&gt;
+&lt;p&gt;Der Bundesverband der Unternehmen der Künstlichen Intelligenz in Deutschland e.V. schreibt dazu folgendes:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Ein wichtiger Schritt für die europäische KI-Souveränität: Unter SOOFI arbeiten zukünftig Wissenschaftlerinnen und Wissenschaftler aus 6 führenden deutschen Forschungseinrichtungen zusammen, um souveräne europäische Alternativen zu KI-Technologien aus den USA und China bereitzustellen. Der Fokus liegt darin, mit den Modellen einen Beitrag für die industrielle Nutzung von KI zu leisten. Gefördert vom Bundeswirtschaftsministerium für Wirtschaft und Energie und betrieben auf der Industrial AI Cloud der Deutschen Telekom, legt SOOFI den Grundstein für ein unabhängiges europäisches KI-Ökosystem.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Ich bin heute zum ersten Mal auf den Begriff »<a href="https://ki-verband.de/projekt-soofi-gestartet/" title="SOOFI" target="_blank" >SOOFI</a>«, der für <em>Sovereign Open Source Foundation Models</em> steht.</p>
+<p>Der Bundesverband der Unternehmen der Künstlichen Intelligenz in Deutschland e.V. schreibt dazu folgendes:</p>
+<blockquote>
+<p>Ein wichtiger Schritt für die europäische KI-Souveränität: Unter SOOFI arbeiten zukünftig Wissenschaftlerinnen und Wissenschaftler aus 6 führenden deutschen Forschungseinrichtungen zusammen, um souveräne europäische Alternativen zu KI-Technologien aus den USA und China bereitzustellen. Der Fokus liegt darin, mit den Modellen einen Beitrag für die industrielle Nutzung von KI zu leisten. Gefördert vom Bundeswirtschaftsministerium für Wirtschaft und Energie und betrieben auf der Industrial AI Cloud der Deutschen Telekom, legt SOOFI den Grundstein für ein unabhängiges europäisches KI-Ökosystem.</p>
+</blockquote>
+<p>Der Eindruck drängt sich auf, dass derzeit vieles als <em>Open Source</em> und <em>sovereign</em> gelten soll. Ich bin skeptisch, ob die investierten 20 Millionen Euro am Ende nicht einfach bei der Telekom versanden und weder der Gesellschaft noch der Wirtschaft etwas bringen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Leicht aus Europa verschoben</title>
+      <link>https://maik.io/notes/2025-11-13-leicht-aus-europa-verschoben/</link>
+      <pubDate>Thu, 13 Nov 2025 07:45:41 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-11-13-leicht-aus-europa-verschoben/</guid>
+      <description>&lt;p&gt;Von Heinrich Vaske in »&lt;a href=&#34;https://www.computerwoche.de/article/4088630/lars-klingbeil-googles-torpedo-gegen-digitale-eu-souveranitat.html&#34; title=&#34;Lars Klingbeil – Googles Torpedo gegen Digitale EU-Souveränität?&#34; target=&#34;_blank&#34; &gt;Lars Klingbeil – Googles Torpedo gegen Digitale EU-Souveränität?&lt;/a&gt;« für computerwoche.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Zudem sollte dem Minister eigentlich auch aus wirtschaftlicher Sicht klar sein, dass die Milliardeninvestitionen Googles künftig kaum Steuern in die leeren Staatskassen spielen werden. Schließlich führt volkswirtschaftlich gesehen, die Nutzung digitaler Dienste von extraterritorialen Anbietern zu einem Außenhandelsbilanzdefizit, da die Wertschöpfung leicht aus Europa verschoben werden kann. Dass sie darin Meister sind, das haben Big Tech in der Vergangenheit bereits zur Genüge bewiesen.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Von Heinrich Vaske in »<a href="https://www.computerwoche.de/article/4088630/lars-klingbeil-googles-torpedo-gegen-digitale-eu-souveranitat.html" title="Lars Klingbeil – Googles Torpedo gegen Digitale EU-Souveränität?" target="_blank" >Lars Klingbeil – Googles Torpedo gegen Digitale EU-Souveränität?</a>« für computerwoche.de</p>
+<blockquote>
+<p>Zudem sollte dem Minister eigentlich auch aus wirtschaftlicher Sicht klar sein, dass die Milliardeninvestitionen Googles künftig kaum Steuern in die leeren Staatskassen spielen werden. Schließlich führt volkswirtschaftlich gesehen, die Nutzung digitaler Dienste von extraterritorialen Anbietern zu einem Außenhandelsbilanzdefizit, da die Wertschöpfung leicht aus Europa verschoben werden kann. Dass sie darin Meister sind, das haben Big Tech in der Vergangenheit bereits zur Genüge bewiesen.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>19,65 Millionen</title>
+      <link>https://maik.io/notes/2025-07-17-19-65-millionen/</link>
+      <pubDate>Thu, 17 Jul 2025 10:08:50 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-07-17-19-65-millionen/</guid>
+      <description>&lt;p&gt;Knapp 20 Millionen Euro an Steuergeldern flossen an ein Unternehmen, dessen Inhaber mit gewerkschaftsfeindlichen Aussagen auffällt, Macht autoritär ausübt und wegen Arbeitsrechtsverstößen sowie Umweltproblemen in der Kritik steht – immerhin für die Ukraine.&lt;/p&gt;
+&lt;p&gt;Die Pressestelle des Bundestag schreibt in »&lt;a href=&#34;https://www.bundestag.de/presse/hib/kurzmeldungen-1102224&#34; title=&#34;Deutscher Bundestag - Starlink erhielt 19,65 Millionen Euro aus Bundeshaushalt&#34; target=&#34;_blank&#34; &gt;Deutscher Bundestag - Starlink erhielt 19,65 Millionen Euro aus Bundeshaushalt&lt;/a&gt;«:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Aus dem Bundeshaushalt sind in den Jahren 2022 bis 2025 Zahlungen in Höhe von insgesamt rund 19,65 Millionen Euro an das US-Unternehmen Starlink, einen Satelliteninternetdienst der Firma SpaceX, geleistet worden. Das geht aus einer Antwort der Bundesregierung (21/839) auf eine Kleine Anfrage der Fraktion Die Linke hervor (21/299). Demnach wurden im Jahr 2023 rund 19,6 Millionen Euro aus einem Haushaltstitel des Auswärtigen Amts im Rahmen der Ukraine-Hilfe für Internetdienste von Starlink ausgegeben.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Knapp 20 Millionen Euro an Steuergeldern flossen an ein Unternehmen, dessen Inhaber mit gewerkschaftsfeindlichen Aussagen auffällt, Macht autoritär ausübt und wegen Arbeitsrechtsverstößen sowie Umweltproblemen in der Kritik steht – immerhin für die Ukraine.</p>
+<p>Die Pressestelle des Bundestag schreibt in »<a href="https://www.bundestag.de/presse/hib/kurzmeldungen-1102224" title="Deutscher Bundestag - Starlink erhielt 19,65 Millionen Euro aus Bundeshaushalt" target="_blank" >Deutscher Bundestag - Starlink erhielt 19,65 Millionen Euro aus Bundeshaushalt</a>«:</p>
+<blockquote>
+<p>Aus dem Bundeshaushalt sind in den Jahren 2022 bis 2025 Zahlungen in Höhe von insgesamt rund 19,65 Millionen Euro an das US-Unternehmen Starlink, einen Satelliteninternetdienst der Firma SpaceX, geleistet worden. Das geht aus einer Antwort der Bundesregierung (21/839) auf eine Kleine Anfrage der Fraktion Die Linke hervor (21/299). Demnach wurden im Jahr 2023 rund 19,6 Millionen Euro aus einem Haushaltstitel des Auswärtigen Amts im Rahmen der Ukraine-Hilfe für Internetdienste von Starlink ausgegeben.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Blockchain-Technologien</title>
+      <link>https://maik.io/notes/2025-07-03-blockchain-technologien/</link>
+      <pubDate>Thu, 03 Jul 2025 17:44:42 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-07-03-blockchain-technologien/</guid>
+      <description>&lt;p&gt;Blockchain ist tod, lang lebe Blockchain!&lt;/p&gt;
+&lt;p&gt;Das ifo Institut schreibt in »&lt;a href=&#34;https://www.ifo.de/pressemitteilung/2025-07-02/97-der-unternehmen-nutzen-oder-planen-einsatz-von-blockchain&#34; title=&#34;9,7% der Unternehmen nutzen oder planen Einsatz von Blockchain-Technologien | Pressemitteilung | ifo Institut&#34; target=&#34;_blank&#34; &gt;9,7% der Unternehmen nutzen oder planen Einsatz von Blockchain-Technologien&lt;/a&gt;«:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Innerhalb eines Jahres ist der Anteil der Unternehmen, die Blockchain-Technologien nutzen oder deren Einsatz in naher Zukunft planen, von rund sieben auf knapp 10% gestiegen. In etwa 20% der Unternehmen wird die Nutzung diskutiert.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Blockchain ist tod, lang lebe Blockchain!</p>
+<p>Das ifo Institut schreibt in »<a href="https://www.ifo.de/pressemitteilung/2025-07-02/97-der-unternehmen-nutzen-oder-planen-einsatz-von-blockchain" title="9,7% der Unternehmen nutzen oder planen Einsatz von Blockchain-Technologien | Pressemitteilung | ifo Institut" target="_blank" >9,7% der Unternehmen nutzen oder planen Einsatz von Blockchain-Technologien</a>«:</p>
+<blockquote>
+<p>Innerhalb eines Jahres ist der Anteil der Unternehmen, die Blockchain-Technologien nutzen oder deren Einsatz in naher Zukunft planen, von rund sieben auf knapp 10% gestiegen. In etwa 20% der Unternehmen wird die Nutzung diskutiert.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>20.000 Fachverfahren</title>
+      <link>https://maik.io/notes/2025-06-24-20000-fachverfahren/</link>
+      <pubDate>Tue, 24 Jun 2025 19:03:41 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-06-24-20000-fachverfahren/</guid>
+      <description>&lt;p&gt;Aus der »&lt;a href=&#34;https://www.bundesdruckerei.de/de/newsroom/pressemitteilungen/pm-zur-studie-von-bundesdruckerei-und-possible-zu-fachverfahren&#34; title=&#34;Pressemitteilung: Studie von Bundesdruckerei und Possible zu Fachverfahren&#34; target=&#34;_blank&#34; &gt;Pressemitteilung: Studie von Bundesdruckerei und Possible zu Fachverfahren&lt;/a&gt;«:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Ob Förderantrag, Baugenehmigung oder Passbeantragung: Vorgänge der öffentlichen Verwaltung werden digital durch sogenannte Fachverfahren abgebildet. Aktuell gibt es in Deutschland laut Schätzungen fast 20.000 Fachverfahren in Bund, Ländern und Kommunen. Als spezialisierte Softwarelösungen für fachspezifische Verfahren sollen sie eine effiziente Bearbeitung administrativer Prozesse ermöglichen.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Aus der »<a href="https://www.bundesdruckerei.de/de/newsroom/pressemitteilungen/pm-zur-studie-von-bundesdruckerei-und-possible-zu-fachverfahren" title="Pressemitteilung: Studie von Bundesdruckerei und Possible zu Fachverfahren" target="_blank" >Pressemitteilung: Studie von Bundesdruckerei und Possible zu Fachverfahren</a>«:</p>
+<blockquote>
+<p>Ob Förderantrag, Baugenehmigung oder Passbeantragung: Vorgänge der öffentlichen Verwaltung werden digital durch sogenannte Fachverfahren abgebildet. Aktuell gibt es in Deutschland laut Schätzungen fast 20.000 Fachverfahren in Bund, Ländern und Kommunen. Als spezialisierte Softwarelösungen für fachspezifische Verfahren sollen sie eine effiziente Bearbeitung administrativer Prozesse ermöglichen.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Kein Produktivitätswunder</title>
+      <link>https://maik.io/notes/2025-04-28-kein-produktivitaetswunder/</link>
+      <pubDate>Mon, 28 Apr 2025 10:12:43 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-04-28-kein-produktivitaetswunder/</guid>
+      <description>&lt;p&gt;Es ist wenig überraschend, dass KI nicht alle Probleme der Welt lösen wird – und auch kein Geld vom Himmel fallen lässt.&lt;/p&gt;
+&lt;p&gt;Im Gutachten »&lt;a href=&#34;https://www.iwkoeln.de/fileadmin/user_upload/Studien/Gutachten/PDF/2025/Gutachten_2025-Produktivit%C3%A4t-KI-barrierefrei.pdf&#34; title=&#34;Gutachten - Wie wird KI die Produktivität in Deutschland verändern?&#34; target=&#34;_blank&#34; &gt;Wie wird KI die Produktivität in Deutschland verändern?&lt;/a&gt;« schreibt das Institut der deutschen Wirtschaft Köln e. V.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Ein „Produktivitätswunder“ wird in Deutschland gemäß den hier gesetzten Annahmen trotz der fortschreitenden Digitalisierung und des künftigen Einsatzes von KI nicht gesehen. Eine Projektion der Produktivitätsentwicklung, die die potenziellen Effekte von KI mitberücksichtigt, zeigt ein jahresdurchschnittliches Produktivitätswachstum in Deutschland von 0,9 Prozent für die Jahre 2025 bis 2030 und von 1,2 Prozent für die Jahre 2030 bis 2040.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Es ist wenig überraschend, dass KI nicht alle Probleme der Welt lösen wird – und auch kein Geld vom Himmel fallen lässt.</p>
+<p>Im Gutachten »<a href="https://www.iwkoeln.de/fileadmin/user_upload/Studien/Gutachten/PDF/2025/Gutachten_2025-Produktivit%C3%A4t-KI-barrierefrei.pdf" title="Gutachten - Wie wird KI die Produktivität in Deutschland verändern?" target="_blank" >Wie wird KI die Produktivität in Deutschland verändern?</a>« schreibt das Institut der deutschen Wirtschaft Köln e. V.</p>
+<blockquote>
+<p>Ein „Produktivitätswunder“ wird in Deutschland gemäß den hier gesetzten Annahmen trotz der fortschreitenden Digitalisierung und des künftigen Einsatzes von KI nicht gesehen. Eine Projektion der Produktivitätsentwicklung, die die potenziellen Effekte von KI mitberücksichtigt, zeigt ein jahresdurchschnittliches Produktivitätswachstum in Deutschland von 0,9 Prozent für die Jahre 2025 bis 2030 und von 1,2 Prozent für die Jahre 2030 bis 2040.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

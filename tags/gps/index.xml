@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>gps on maik.io</title>
+    <link>https://maik.io/tags/gps/</link>
+    <description>Recent content in gps on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Tue, 26 Sep 2017 22:00:00 +0000</lastBuildDate>
+    <atom:link href="https://maik.io/tags/gps/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>locate the modules</title>
+      <link>https://maik.io/notes/2017-09-26-locate-the-modules/</link>
+      <pubDate>Tue, 26 Sep 2017 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2017-09-26-locate-the-modules/</guid>
+      <description>&lt;p&gt;networkworld.com schreibt in »&lt;a href=&#34;https://www.networkworld.com/article/3228114/internet-of-things/up-next-disposable-iot.html&#34; target=&#34;_blank&#34; &gt;Up next: Disposable IoT&lt;/a&gt;«:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;The modules don’t need a GPS receiver to report their location: That’s all handled by Sigfox’s network. It’s able to locate the modules by comparing the strength of the signal received by its different base stations. For now it’s accurate to within a few kilometers for 80 percent of devices.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Diese Chips könnten dem Logistikmarkt eine deutlichere Transparenz schaffen und gleichzeitig ein weiteres Sicherheitskriterium für mögliche Crowdsourcing-Lieferungen à la Uber bieten.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>networkworld.com schreibt in »<a href="https://www.networkworld.com/article/3228114/internet-of-things/up-next-disposable-iot.html" target="_blank" >Up next: Disposable IoT</a>«:</p>
+<blockquote>
+<p>The modules don’t need a GPS receiver to report their location: That’s all handled by Sigfox’s network. It’s able to locate the modules by comparing the strength of the signal received by its different base stations. For now it’s accurate to within a few kilometers for 80 percent of devices.</p>
+</blockquote>
+<p>Diese Chips könnten dem Logistikmarkt eine deutlichere Transparenz schaffen und gleichzeitig ein weiteres Sicherheitskriterium für mögliche Crowdsourcing-Lieferungen à la Uber bieten.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

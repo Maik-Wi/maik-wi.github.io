@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>fly.io on maik.io</title>
+    <link>https://maik.io/tags/fly.io/</link>
+    <description>Recent content in fly.io on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Wed, 10 May 2023 23:06:22 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/fly.io/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>articles-to-feed für BibBot</title>
+      <link>https://maik.io/notes/2023-05-10-articles-to-feed-fuer-bibbot/</link>
+      <pubDate>Wed, 10 May 2023 23:06:22 +0200</pubDate>
+      <guid>https://maik.io/notes/2023-05-10-articles-to-feed-fuer-bibbot/</guid>
+      <description>„Read-Later in BibBot“</description>
+      <content:encoded>
+      <![CDATA[<p>Nachdem ich den BibBot <a href="https://maik.io/posts/2023-05-08-bibbot/" target="_blank" >installiert</a> hatte, hat mir <a href="https://stefanwehrmeyer.com/" target="_blank" >Stefan</a> den Hinweis auf sein Repository <a href="https://github.com/stefanw/articles-to-feed" title="GitHub - stefanw/articles-to-feed" target="_blank" >articles-to-feed</a> gegeben<sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup>.</p>
+<p>Das Script läuft wie <a href="https://maik.io/posts/2023-05-07-freshrss-on-fly-io/" target="_blank" >mein FreshRSS</a> auf fly.io und ermöglicht es, Artikel in eine Datenbank zu schicken und per RSS-Feed zu abonnieren.</p>
+<h2 id="workaround-für-die-installation">Workaround für die Installation</h2>
+<p>Ich konnte die Anleitung von Stefan nicht 1:1 umsetzen, da ich eine Fehlermeldung in fly.io erhalten habe.</p>
+<p>Nachdem ich meinen eigenen App-Namen gewählt hatte, musste ich noch die Region anpassen.</p>
+<pre tabindex="0"><code>datasette publish fly \
+    --app articles-to-feed-dein-app-name \
+    --create-volume 1 \
+    --create-db articles \
+    --install datasette-init \
+    --install datasette-atom \
+    --install datasette-auth-tokens \
+    --install datasette-auth-passwords \
+    --metadata metadata.yml \
+    --plugins-dir ./plugins/ \
+    --region ams
+</code></pre><p>Hier habe ich die Fehlermeldung erhalten, dass mein Volumen nicht angelegt werden konnte.</p>
+<p>Das habe ich mit folgendem Befehl manuell gemacht:</p>
+<pre tabindex="0"><code>flyctl volumes create articlestofeeddeinappname -a articles-to-feed-dein-app-name
+</code></pre><p>Achtet darauf, dass die Region identisch ist.</p>
+<p>Nun habe ich ein Update nachgeschoben, aber ohne den Befehl zum Anlegen eines Volumes:</p>
+<pre tabindex="0"><code>datasette publish fly \
+    --app articles-to-feed-dein-app-name \
+    --create-db articles \
+    --install datasette-init \
+    --install datasette-atom \
+    --install datasette-auth-tokens \
+    --install datasette-auth-passwords \
+    --metadata metadata.yml \
+    --plugins-dir ./plugins/ \
+    --region ams
+</code></pre><p>Nun konnte ich die App mit folgendem Befehl starten:</p>
+<pre tabindex="0"><code>flyctl --app articles-to-feed-dein-App-name secrets set BOT_TOKEN=DEIN-TOKEN PASSWORD_HASH=DEIN-HASH
+</code></pre><p>Funktioniert wunderbar und macht das Internet ein bisschen besser.</p>
+<div class="footnotes" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn:1">
+<p>Zugegeben, auf meine <a href="https://chaos.social/@stwe/110320851060906552" target="_blank" >Frage</a> hin.&#160;<a href="#fnref:1" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+</ol>
+</div>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>FreshRSS on fly.io</title>
+      <link>https://maik.io/notes/2023-05-07-freshrss-on-fly-io/</link>
+      <pubDate>Sun, 07 May 2023 14:52:06 +0200</pubDate>
+      <guid>https://maik.io/notes/2023-05-07-freshrss-on-fly-io/</guid>
+      <description>A free Open-Source-Feed-Reader</description>
+      <content:encoded>
+      <![CDATA[<p>In der Vergangenheit habe ich meine FreshRSS per Docker auf meinem Unraid-Server laufen lassen. Das wollte ich gerne ändern.</p>
+<p>Sathyajith Bhat beschreibt in seinem Blogpost »<em><a href="https://sathyasays.com/2022/09/05/self-hosting-freshrss-fly-io-free/" title="Self-hosting FreshRSS on Fly.io in under 10 minutes" target="_blank" >Self-hosting FreshRSS (for free) on Fly.io in under 10 minutes</a></em> « wie man <a href="https://freshrss.org" target="_blank" >FreshRSS</a> kostenfrei auf der Entwicklungsplattform <a href="https://fly.io" target="_blank" >fly.io</a> installiert. Auch im kostenfreien Tarif kann man eine eigene Domain aufschalten und sich ein SSL-Zertifikat generieren lassen. Grandios!</p>
+<p>Mein FressRSS läuft seit einigen Wochen problemlos. Ausschließlich beim Import meiner weit über 1000 abonnierten Seiten bin ich an die Grenzen des kostenfreien Tarifs gekommen. Wenn man den Import allerdings wiederholt, bekommt man auch alle Feeds importiert.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>youtube-dl on maik.io</title>
+    <link>https://maik.io/tags/youtube-dl/</link>
+    <description>Recent content in youtube-dl on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Sat, 12 Aug 2023 23:52:03 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/youtube-dl/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Illegal umgangen</title>
+      <link>https://maik.io/notes/2023-08-12-illegal-umgangen/</link>
+      <pubDate>Sat, 12 Aug 2023 23:52:03 +0200</pubDate>
+      <guid>https://maik.io/notes/2023-08-12-illegal-umgangen/</guid>
+      <description>&lt;p&gt;Friedhelm Greis in »&lt;a href=&#34;https://www.golem.de/news/urheberrecht-webseite-von-youtube-dl-ist-offline-2308-176704.html&#34; title=&#34;Webseite von Youtube-dl ist offline&#34; target=&#34;_blank&#34; &gt;Webseite von Youtube-dl ist offline&lt;/a&gt;« für golem.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Youtube-dl ist ein quelloffener Download-Manager für Video- und Audioinhalte auf Youtube. Obwohl Youtube-dl.org nicht den Quellcode der Software auf Github bereitstellt, sondern nur – wie die Entwickler schreiben – eine Visitenkarte im Internet darstellt, wurde Uberspace verklagt. Das Gericht sieht es als gegeben an, dass die sogenannte Rolling-Cipher-Technologie von Youtube eine Schutzmaßnahme im Sinne des Urheberrechts ist und diese durch Youtube-dl illegal umgangen wird.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Friedhelm Greis in »<a href="https://www.golem.de/news/urheberrecht-webseite-von-youtube-dl-ist-offline-2308-176704.html" title="Webseite von Youtube-dl ist offline" target="_blank" >Webseite von Youtube-dl ist offline</a>« für golem.de:</p>
+<blockquote>
+<p>Youtube-dl ist ein quelloffener Download-Manager für Video- und Audioinhalte auf Youtube. Obwohl Youtube-dl.org nicht den Quellcode der Software auf Github bereitstellt, sondern nur – wie die Entwickler schreiben – eine Visitenkarte im Internet darstellt, wurde Uberspace verklagt. Das Gericht sieht es als gegeben an, dass die sogenannte Rolling-Cipher-Technologie von Youtube eine Schutzmaßnahme im Sinne des Urheberrechts ist und diese durch Youtube-dl illegal umgangen wird.</p>
+</blockquote>
+<p>Zum einen setzt YouTube keinen wirksamen Kopierschutz bei den Videos ein, bei den Filmen zum Kauf hingegen schon.
+Ich <a href="https://www.golem.de/0705/52530.html" title="Gericht erklärt DVD-Kopierschutz für wirkungslos" target="_blank" >erinnere</a> an den lächerlich schwachen Kopierschutz von DVDs, der nicht als ausreichende Schutzmaßnahme galt.</p>
+<p>Zum anderen halte ich es für falsch, den Betreiber eines Werbeplatzes zu verklagen, weil man Hersteller oder Nutzer des Tools nicht greifen kann.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>youtube-dl auf iOS</title>
+      <link>https://maik.io/notes/2020-12-05-youtube-dl-auf-ios/</link>
+      <pubDate>Fri, 04 Dec 2020 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2020-12-05-youtube-dl-auf-ios/</guid>
+      <description>&lt;p&gt;Greg beschreibt in &lt;a href=&#34;https://nonprofitworkflows.wordpress.com/2020/11/25/using-youtube-dl-on-ipad/&#34; target=&#34;_blank&#34; &gt;seinem Blog&lt;/a&gt; wie man &lt;code&gt;youtube-dl&lt;/code&gt; und &lt;code&gt;ffmpeg&lt;/code&gt; auf seinem iPad installieren kann.&lt;/p&gt;
+&lt;p&gt;Grundlage dafür ist die App &lt;a href=&#34;https://holzschu.github.io/a-Shell_iOS/&#34; target=&#34;_blank&#34; &gt;a-Shell&lt;/a&gt;. Sie emuliert ein umfangreiches Terminal und ermöglicht das ausführen diverser Kommandozeilenprogramme.In der App können wir mittels &lt;code&gt;pip&lt;/code&gt; die Bibliothek &lt;code&gt;youtube-dl&lt;/code&gt; runterladen.Die Programmbibliothek &lt;code&gt;ffmpeg&lt;/code&gt;￼ &lt;a href=&#34;https://github.com/holzschu/a-Shell-commands/releases/download/0.1/ffmpeg.wasm&#34; target=&#34;_blank&#34; &gt;laden wir von GitHub&lt;/a&gt; runter und legen sie im Pfad &lt;code&gt;/a-Shell/bin/&lt;/code&gt; ab.&lt;/p&gt;
+&lt;p&gt;Im Grunde sind wir nun fertig und können &lt;code&gt;youtube-dl&lt;/code&gt; wir am Desktop verwenden.&lt;/p&gt;
+&lt;p&gt;Federico Viticci &lt;a href=&#34;https://www.macstories.net/linked/downloading-youtube-videos-on-ipad-with-youtube-dl-and-a-shell/&#34; target=&#34;_blank&#34; &gt;umschrieb&lt;/a&gt; noch wie man das ganze mit Workflow koppeln kann.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Greg beschreibt in <a href="https://nonprofitworkflows.wordpress.com/2020/11/25/using-youtube-dl-on-ipad/" target="_blank" >seinem Blog</a> wie man <code>youtube-dl</code> und <code>ffmpeg</code> auf seinem iPad installieren kann.</p>
+<p>Grundlage dafür ist die App <a href="https://holzschu.github.io/a-Shell_iOS/" target="_blank" >a-Shell</a>. Sie emuliert ein umfangreiches Terminal und ermöglicht das ausführen diverser Kommandozeilenprogramme.In der App können wir mittels <code>pip</code> die Bibliothek <code>youtube-dl</code> runterladen.Die Programmbibliothek <code>ffmpeg</code>￼ <a href="https://github.com/holzschu/a-Shell-commands/releases/download/0.1/ffmpeg.wasm" target="_blank" >laden wir von GitHub</a> runter und legen sie im Pfad <code>/a-Shell/bin/</code> ab.</p>
+<p>Im Grunde sind wir nun fertig und können <code>youtube-dl</code> wir am Desktop verwenden.</p>
+<p>Federico Viticci <a href="https://www.macstories.net/linked/downloading-youtube-videos-on-ipad-with-youtube-dl-and-a-shell/" target="_blank" >umschrieb</a> noch wie man das ganze mit Workflow koppeln kann.</p>
+<p>Welche Plattformen und Formate <code>youtube-dl</code> unterstützt kann man auf der <a href="https://github.com/ytdl-org/youtube-dl" target="_blank" >GitHub-Seite</a> nachlesen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

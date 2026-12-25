@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>solution paths on maik.io</title>
+    <link>https://maik.io/tags/solution-paths/</link>
+    <description>Recent content in solution paths on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Wed, 08 Jan 2025 21:31:00 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/solution-paths/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Bestmögliche Lösung</title>
+      <link>https://maik.io/notes/2025-01-08-bestmoegliche-loesung/</link>
+      <pubDate>Wed, 08 Jan 2025 21:31:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-01-08-bestmoegliche-loesung/</guid>
+      <description>&lt;p&gt;Modelle werden nicht automatisch besser, je mehr Daten sie erhalten – das habe ich hier bereits erwähnt. Interessant ist jedoch der Ansatz, der gefunden werden muss, um Modelle dennoch zu verbessern. Der folgende Ansatz ist einer der ersten von den ich lese.&lt;/p&gt;
+&lt;p&gt;Dr. Wolfgang Stieler schreibt in »&lt;a href=&#34;https://www.heise.de/hintergrund/OpenAI-o3-Revolutionaeres-KI-Modell-mit-hohem-Rechenaufwand-und-Preisschild-10231782.html?seite=all&#34; title=&#34;OpenAI o3: Revolutionäres KI-Modell mit hohem Rechenaufwand und Preisschild&#34; target=&#34;_blank&#34; &gt;OpenAI o3: Revolutionäres KI-Modell mit hohem Rechenaufwand und Preisschild&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Die KI-Branche regierte darauf mit einer Strategie, die unter dem Schlagwort &amp;ldquo;test-time compute&amp;rdquo; bekannt geworden ist. Diese Strategie greift eine zentrale Schwäche großer Sprachmodelle auf: Sie berechnen immer das nächste, zum Input passende Token, dann hängen sie den Output vorne an den Prompt und wiederholen die Prozedur. Das funktioniert zwar für Texte, aber nicht für komplexe Probleme, bei denen die KI schrittweise mögliche Lösungswege ausprobiert und wenn sie in eine Sackgasse gerät, wieder neu ansetzen müsste.&lt;/p&gt;
+&lt;p&gt;Modelle wie o3 oder Gemini 2 berechnen zunächst Teillösungen, deren Qualität sie dann intern überprüfen, bevor sie mit dem nächsten Schritt weitermachen. Gibt man so einem Modell also etwa eine Programmieraufgabe, könnte es diese Aufgabe zunächst in Unterprobleme zerlegen. Dann erstellt es den Code für das erste Unterproblem und prüft, ob der überhaupt lauffähig ist. Erst dann geht es weiter. Um die bestmögliche Lösung zu finden, verfolgen die Modelle dabei zig verschiedene Lösungswege und wählen dann den besten aus. Das funktioniert natürlich nicht nur für Programmieraufgaben.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Modelle werden nicht automatisch besser, je mehr Daten sie erhalten – das habe ich hier bereits erwähnt. Interessant ist jedoch der Ansatz, der gefunden werden muss, um Modelle dennoch zu verbessern. Der folgende Ansatz ist einer der ersten von den ich lese.</p>
+<p>Dr. Wolfgang Stieler schreibt in »<a href="https://www.heise.de/hintergrund/OpenAI-o3-Revolutionaeres-KI-Modell-mit-hohem-Rechenaufwand-und-Preisschild-10231782.html?seite=all" title="OpenAI o3: Revolutionäres KI-Modell mit hohem Rechenaufwand und Preisschild" target="_blank" >OpenAI o3: Revolutionäres KI-Modell mit hohem Rechenaufwand und Preisschild</a>« für heise.de:</p>
+<blockquote>
+<p>Die KI-Branche regierte darauf mit einer Strategie, die unter dem Schlagwort &ldquo;test-time compute&rdquo; bekannt geworden ist. Diese Strategie greift eine zentrale Schwäche großer Sprachmodelle auf: Sie berechnen immer das nächste, zum Input passende Token, dann hängen sie den Output vorne an den Prompt und wiederholen die Prozedur. Das funktioniert zwar für Texte, aber nicht für komplexe Probleme, bei denen die KI schrittweise mögliche Lösungswege ausprobiert und wenn sie in eine Sackgasse gerät, wieder neu ansetzen müsste.</p>
+<p>Modelle wie o3 oder Gemini 2 berechnen zunächst Teillösungen, deren Qualität sie dann intern überprüfen, bevor sie mit dem nächsten Schritt weitermachen. Gibt man so einem Modell also etwa eine Programmieraufgabe, könnte es diese Aufgabe zunächst in Unterprobleme zerlegen. Dann erstellt es den Code für das erste Unterproblem und prüft, ob der überhaupt lauffähig ist. Erst dann geht es weiter. Um die bestmögliche Lösung zu finden, verfolgen die Modelle dabei zig verschiedene Lösungswege und wählen dann den besten aus. Das funktioniert natürlich nicht nur für Programmieraufgaben.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

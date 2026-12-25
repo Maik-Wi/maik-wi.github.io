@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>prototype on maik.io</title>
+    <link>https://maik.io/tags/prototype/</link>
+    <description>Recent content in prototype on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Fri, 25 Jul 2025 19:38:30 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/prototype/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Ist keine Open Source</title>
+      <link>https://maik.io/notes/2025-07-25-ist-keine-open-source/</link>
+      <pubDate>Fri, 25 Jul 2025 19:38:30 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-07-25-ist-keine-open-source/</guid>
+      <description>&lt;p&gt;Nicola Hauptmann schreibt in »&lt;a href=&#34;https://www.egovernment.de/ki-assistenz-f13-steht-als-open-source-bereit-a-1e8fb78dbf61f2edba98b39e94d5b823/&#34; title=&#34;KI-Assistenz F13 steht als Open Source bereit&#34; target=&#34;_blank&#34; &gt;KI-Assistenz F13 steht als Open Source bereit&lt;/a&gt;« für egovernment.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;F13, die KI-Assistenz aus Baden-Württemberg, steht jetzt als Open-Source-Software für Bund, Ländern und Kommunen zur Verfügung. Das Land lädt alle Interessierten zur Zusammenarbeit und Weiterentwicklung in der neuen Open-Source-Community ein.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Der verlinkte Artikel vermittelt den Eindruck, es handle sich um ein offenes System. Doch laut der &lt;a href=&#34;https://f13-os.de/faq/#hintergrund-zu-ki-sprachmodellen-und-die-datengrundlage-von-f13&#34; target=&#34;_blank&#34; &gt;Dokumentation von F13&lt;/a&gt; steckt hinter dem Frontend ein Sprachmodell von OpenAI und das ist nicht offen zugänglich. Ob das wirklich Open Source ist, bleibt fraglich. In der Open-Source-Community gilt: Software, die auf nicht einsehbare Binärdateien angewiesen ist, ist keine Open Source.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Nicola Hauptmann schreibt in »<a href="https://www.egovernment.de/ki-assistenz-f13-steht-als-open-source-bereit-a-1e8fb78dbf61f2edba98b39e94d5b823/" title="KI-Assistenz F13 steht als Open Source bereit" target="_blank" >KI-Assistenz F13 steht als Open Source bereit</a>« für egovernment.de:</p>
+<blockquote>
+<p>F13, die KI-Assistenz aus Baden-Württemberg, steht jetzt als Open-Source-Software für Bund, Ländern und Kommunen zur Verfügung. Das Land lädt alle Interessierten zur Zusammenarbeit und Weiterentwicklung in der neuen Open-Source-Community ein.</p>
+</blockquote>
+<p>Der verlinkte Artikel vermittelt den Eindruck, es handle sich um ein offenes System. Doch laut der <a href="https://f13-os.de/faq/#hintergrund-zu-ki-sprachmodellen-und-die-datengrundlage-von-f13" target="_blank" >Dokumentation von F13</a> steckt hinter dem Frontend ein Sprachmodell von OpenAI und das ist nicht offen zugänglich. Ob das wirklich Open Source ist, bleibt fraglich. In der Open-Source-Community gilt: Software, die auf nicht einsehbare Binärdateien angewiesen ist, ist keine Open Source.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Smooth OTF action</title>
+      <link>https://maik.io/notes/2024-05-08-smooth-otf-action/</link>
+      <pubDate>Wed, 08 May 2024 19:01:09 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-05-08-smooth-otf-action/</guid>
+      <description>&lt;p&gt;Auf &lt;a href=&#34;https://hackaday.com/2024/05/08/3d-printed-fidget-knife-snaps-back-and-forth-all-day-long/&#34; target=&#34;_blank&#34; &gt;hackaday.com&lt;/a&gt; bin ich über das äußerst clevere Design eines Messers des Users @&lt;a href=&#34;https://www.printables.com/de/@uhltimate_548874&#34; target=&#34;_blank&#34; &gt;uhltimate_548874&lt;/a&gt; gestolpert.
+Es lässt sich mechanisch mit dem Daumen aus und einklappen.&lt;/p&gt;
+&lt;p&gt;Es wird in »&lt;a href=&#34;https://www.printables.com/de/model/863424-otf-fidget-knife-only-3-parts&#34; target=&#34;_blank&#34; &gt;OTF Fidget Knife - only 3 Parts von uhltimate&lt;/a&gt;« für printables.com wie folgt beschrieben.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;This compact design is perfect for restless hands, providing smooth OTF action for endless fidgeting fun.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Auf <a href="https://hackaday.com/2024/05/08/3d-printed-fidget-knife-snaps-back-and-forth-all-day-long/" target="_blank" >hackaday.com</a> bin ich über das äußerst clevere Design eines Messers des Users @<a href="https://www.printables.com/de/@uhltimate_548874" target="_blank" >uhltimate_548874</a> gestolpert.
+Es lässt sich mechanisch mit dem Daumen aus und einklappen.</p>
+<p>Es wird in »<a href="https://www.printables.com/de/model/863424-otf-fidget-knife-only-3-parts" target="_blank" >OTF Fidget Knife - only 3 Parts von uhltimate</a>« für printables.com wie folgt beschrieben.</p>
+<blockquote>
+<p>This compact design is perfect for restless hands, providing smooth OTF action for endless fidgeting fun.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

@@ -1,0 +1,385 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Artificial intelligence on maik.io</title>
+    <link>https://maik.io/en/tags/artificial-intelligence/</link>
+    <description>Recent content in Artificial intelligence on maik.io</description>
+    <generator>maik.io</generator>
+    <language>en</language>
+    <lastBuildDate>Wed, 19 Nov 2025 21:00:03 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/en/tags/artificial-intelligence/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Not Primarily Due to Technical Superiority</title>
+      <link>https://maik.io/en/notes/2025-11-19-nicht-vor-allem-aus-technischer-%C3%BCberlegenheit/</link>
+      <pubDate>Wed, 19 Nov 2025 21:00:03 +0200</pubDate>
+      <guid>https://maik.io/en/notes/2025-11-19-nicht-vor-allem-aus-technischer-%C3%BCberlegenheit/</guid>
+      <description>&lt;p&gt;In his article »&lt;a href=&#34;https://www.linuxfoundation.org/blog/revealing-the-hidden-economics-of-open-models-in-the-ai-era&#34; title=&#34;Revealing the Hidden Economics of Open Models in the AI Era&#34; target=&#34;_blank&#34; &gt;Revealing the Hidden Economics of Open Models in the AI Era&lt;/a&gt;« Frank Nagle summarizes the study »&lt;a href=&#34;https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5767103&#34; title=&#34;The Latent Role of Open Models in the AI Economy&#34; target=&#34;_blank&#34; &gt;The Latent Role of Open Models in the AI Economy&lt;/a&gt;«, which he co-authored with Daniel Yue from Georgia Tech.&lt;/p&gt;
+&lt;p&gt;He shows how clearly open AI models are underestimated in the current market. The basis is an unusually extensive dataset on usage, pricing, and performance of various models.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>In his article »<a href="https://www.linuxfoundation.org/blog/revealing-the-hidden-economics-of-open-models-in-the-ai-era" title="Revealing the Hidden Economics of Open Models in the AI Era" target="_blank" >Revealing the Hidden Economics of Open Models in the AI Era</a>« Frank Nagle summarizes the study »<a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5767103" title="The Latent Role of Open Models in the AI Economy" target="_blank" >The Latent Role of Open Models in the AI Economy</a>«, which he co-authored with Daniel Yue from Georgia Tech.</p>
+<p>He shows how clearly open AI models are underestimated in the current market. The basis is an unusually extensive dataset on usage, pricing, and performance of various models.</p>
+<p>The authors make it clear that closed models do shape the market, but not primarily due to technical superiority. The decisive factors are instead habits, risk aversion, and a lack of information. At the same time, open models are quickly catching up in terms of performance, are significantly cheaper, and could enable annual savings in the double-digit billions for the global AI economy.</p>
+<p>This contrast between perceived and actual value creation runs through the entire text. It points to parallels with early open-source development and indicates what still largely unused significance open models could assume in the AI field. The summary therefore provides a clear reason to examine the underlying study more closely.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>The same commons</title>
+      <link>https://maik.io/en/notes/2025-11-14-the-same-commons/</link>
+      <pubDate>Fri, 14 Nov 2025 07:19:55 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2025-11-14-the-same-commons/</guid>
+      <description>&lt;p&gt;Once again, attention is being drawn to the underfunding of open-source projects, especially small software libraries. They&amp;rsquo;re hard to monetize, yet many companies rely on them. This time the criticism is aimed at Google. The company could do more, but has for many years supported the projects with staff time and funding.&lt;/p&gt;
+&lt;p&gt;Steven J. Vaughan-Nichols writes in »&lt;a href=&#34;https://thenewstack.io/ffmpeg-to-google-fund-us-or-stop-sending-bugs/&#34; title=&#34;FFmpeg to Google: Fund Us or Stop Sending Bugs&#34; target=&#34;_blank&#34; &gt;FFmpeg to Google: Fund Us or Stop Sending Bugs&lt;/a&gt;« for thenewstack.io:&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Once again, attention is being drawn to the underfunding of open-source projects, especially small software libraries. They&rsquo;re hard to monetize, yet many companies rely on them. This time the criticism is aimed at Google. The company could do more, but has for many years supported the projects with staff time and funding.</p>
+<p>Steven J. Vaughan-Nichols writes in »<a href="https://thenewstack.io/ffmpeg-to-google-fund-us-or-stop-sending-bugs/" title="FFmpeg to Google: Fund Us or Stop Sending Bugs" target="_blank" >FFmpeg to Google: Fund Us or Stop Sending Bugs</a>« for thenewstack.io:</p>
+<blockquote>
+<p>Lorenc added, in an e-mail to me, that “Creating and publishing software under an open source license is an act of contribution to the digital commons. Finding and publishing information about security issues in that software is also an act of contribution to the same commons.</p>
+</blockquote>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>250 manipulated documents</title>
+      <link>https://maik.io/en/notes/2025-10-16-250-manipulierte-dokumente/</link>
+      <pubDate>Thu, 16 Oct 2025 04:24:20 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2025-10-16-250-manipulierte-dokumente/</guid>
+      <description>&lt;p&gt;The study &amp;ldquo;&lt;a href=&#34;https://arxiv.org/abs/2510.07192&#34; title=&#34;Poisoning Attacks on LLMs Require a Near-constant Number of Poison Samples&#34; target=&#34;_blank&#34; &gt;Poisoning Attacks on LLMs Require a Near-constant Number of Poison Samples&lt;/a&gt;&amp;rdquo; shows that as few as about 250 manipulated documents are enough to poison even large language models with false information.&lt;/p&gt;
+&lt;p&gt;With comparatively little effort, propaganda can be injected or faulty code generated when AI is used in software development.&lt;/p&gt;
+&lt;p&gt;This turns artificial intelligence into the largest black box in IT.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>The study &ldquo;<a href="https://arxiv.org/abs/2510.07192" title="Poisoning Attacks on LLMs Require a Near-constant Number of Poison Samples" target="_blank" >Poisoning Attacks on LLMs Require a Near-constant Number of Poison Samples</a>&rdquo; shows that as few as about 250 manipulated documents are enough to poison even large language models with false information.</p>
+<p>With comparatively little effort, propaganda can be injected or faulty code generated when AI is used in software development.</p>
+<p>This turns artificial intelligence into the largest black box in IT.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Only about five percent</title>
+      <link>https://maik.io/en/notes/2025-10-13-nur-rund-fuenf-prozent/</link>
+      <pubDate>Mon, 13 Oct 2025 18:23:59 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2025-10-13-nur-rund-fuenf-prozent/</guid>
+      <description>&lt;p&gt;The study &amp;ldquo;&lt;a href=&#34;https://www.artificialintelligence-news.com/wp-content/uploads/2025/08/ai_report_2025.pdf&#34; target=&#34;_blank&#34; &gt;The GenAI Divide: STATE OF AI IN BUSINESS 2025&lt;/a&gt;&amp;rdquo; shows that most companies derive little benefit from their AI initiatives. Despite billions in investment, only about five percent manage to extract real economic value from generative AI.&lt;/p&gt;
+&lt;p&gt;The main problem isn&amp;rsquo;t the technology. It&amp;rsquo;s that most systems don&amp;rsquo;t learn, don&amp;rsquo;t retain context, and don&amp;rsquo;t integrate into everyday work. ChatGPT and similar tools are widespread, but usually only help with isolated tasks. Real transformation only occurs when AI is embedded in processes and improves over time.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>The study &ldquo;<a href="https://www.artificialintelligence-news.com/wp-content/uploads/2025/08/ai_report_2025.pdf" target="_blank" >The GenAI Divide: STATE OF AI IN BUSINESS 2025</a>&rdquo; shows that most companies derive little benefit from their AI initiatives. Despite billions in investment, only about five percent manage to extract real economic value from generative AI.</p>
+<p>The main problem isn&rsquo;t the technology. It&rsquo;s that most systems don&rsquo;t learn, don&rsquo;t retain context, and don&rsquo;t integrate into everyday work. ChatGPT and similar tools are widespread, but usually only help with isolated tasks. Real transformation only occurs when AI is embedded in processes and improves over time.</p>
+<p>In-house developments fail twice as often as collaborations with specialized vendors. Moreover, companies get the biggest gains not in marketing but in everyday, often overlooked areas like support, procurement, or administration.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Block AI crawlers</title>
+      <link>https://maik.io/en/notes/2025-07-02-block-ai-crawlers/</link>
+      <pubDate>Wed, 02 Jul 2025 17:51:27 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2025-07-02-block-ai-crawlers/</guid>
+      <description>&lt;p&gt;Matthew Prince writes in »&lt;a href=&#34;https://blog.cloudflare.com/content-independence-day-no-ai-crawl-without-compensation/&#34; title=&#34;Content Independence Day: no AI crawl without compensation!&#34; target=&#34;_blank&#34; &gt;Content Independence Day: no AI crawl without compensation!&lt;/a&gt;« for cloudflare.com:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;That changes today, July 1, what we’re calling Content Independence Day. Cloudflare, along with a majority of the world’s leading publishers and AI companies, is changing the default to block AI crawlers unless they pay creators for their content. That content is the fuel that powers AI engines, and so it’s only fair that content creators are compensated directly for it.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Matthew Prince writes in »<a href="https://blog.cloudflare.com/content-independence-day-no-ai-crawl-without-compensation/" title="Content Independence Day: no AI crawl without compensation!" target="_blank" >Content Independence Day: no AI crawl without compensation!</a>« for cloudflare.com:</p>
+<blockquote>
+<p>That changes today, July 1, what we’re calling Content Independence Day. Cloudflare, along with a majority of the world’s leading publishers and AI companies, is changing the default to block AI crawlers unless they pay creators for their content. That content is the fuel that powers AI engines, and so it’s only fair that content creators are compensated directly for it.</p>
+</blockquote>
+<p>This is interesting, because roughly one fifth of all internet traffic runs through Cloudflare. If it works, other providers will likely follow. For hosting providers this could be a real advantage. Their servers would be under less load and perhaps the whole thing could even be cross-subsidized, provided rights holders go along. It’s possible this will turn into a cat‑and‑mouse game. Either way, it remains interesting.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>More unpredictable</title>
+      <link>https://maik.io/en/notes/2024-12-16-more-unpredictable/</link>
+      <pubDate>Mon, 16 Dec 2024 06:32:07 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2024-12-16-more-unpredictable/</guid>
+      <description>&lt;p&gt;Jeffrey Dastin writes in »&lt;a href=&#34;https://www.reuters.com/technology/artificial-intelligence/ai-with-reasoning-power-will-be-less-predictable-ilya-sutskever-says-2024-12-14/&#34; title=&#34;AI with reasoning power will be less predictable, Ilya Sutskever says&#34; target=&#34;_blank&#34; &gt;AI with reasoning power will be less predictable, Ilya Sutskever says&lt;/a&gt;« for reuters.com:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;The more a system reasons, the more unpredictable it becomes. — Ilya Sutskever&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;The text was automatically translated from German into English. The German quotations were also translated in sense.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Jeffrey Dastin writes in »<a href="https://www.reuters.com/technology/artificial-intelligence/ai-with-reasoning-power-will-be-less-predictable-ilya-sutskever-says-2024-12-14/" title="AI with reasoning power will be less predictable, Ilya Sutskever says" target="_blank" >AI with reasoning power will be less predictable, Ilya Sutskever says</a>« for reuters.com:</p>
+<blockquote>
+<p>The more a system reasons, the more unpredictable it becomes. — Ilya Sutskever</p>
+</blockquote>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Foursquare Open Source Places</title>
+      <link>https://maik.io/en/notes/2024-11-19-foursquare-open-source-places/</link>
+      <pubDate>Tue, 19 Nov 2024 20:51:08 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2024-11-19-foursquare-open-source-places/</guid>
+      <description>&lt;p&gt;Foursquare makes parts of its database publicly available.&lt;/p&gt;
+&lt;p&gt;Gary Little writes in &amp;ldquo;&lt;a href=&#34;https://location.foursquare.com/resources/blog/products/foursquare-open-source-places-a-new-foundational-dataset-for-the-geospatial-community/&#34; title=&#34;Foursquare Open Source Places: A new foundational dataset for the geospatial community&#34; target=&#34;_blank&#34; &gt;Foursquare Open Source Places: A new foundational dataset for the geospatial community&lt;/a&gt;&amp;rdquo; for foursquare.com:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;In an effort to change that dynamic, we are announcing today the general availability of a foundational open data set, Foursquare Open Source Places (“FSQ OS Places”). This base layer of 100mm+ global places of interest (“POI”) includes 22 core attributes (see schema here) that will be updated monthly and available for commercial use under the Apache 2.0 license framework.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Foursquare makes parts of its database publicly available.</p>
+<p>Gary Little writes in &ldquo;<a href="https://location.foursquare.com/resources/blog/products/foursquare-open-source-places-a-new-foundational-dataset-for-the-geospatial-community/" title="Foursquare Open Source Places: A new foundational dataset for the geospatial community" target="_blank" >Foursquare Open Source Places: A new foundational dataset for the geospatial community</a>&rdquo; for foursquare.com:</p>
+<blockquote>
+<p>In an effort to change that dynamic, we are announcing today the general availability of a foundational open data set, Foursquare Open Source Places (“FSQ OS Places”). This base layer of 100mm+ global places of interest (“POI”) includes 22 core attributes (see schema here) that will be updated monthly and available for commercial use under the Apache 2.0 license framework.</p>
+</blockquote>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Auf den menschlichen Touch angewiesen</title>
+      <link>https://maik.io/en/notes/2024-09-02-auf-den-menschlichen-touch-angewiesen/</link>
+      <pubDate>Mon, 02 Sep 2024 10:33:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2024-09-02-auf-den-menschlichen-touch-angewiesen/</guid>
+      <description>&lt;p&gt;Recently I had a conversation with an experienced manager responsible for over 300 employees. She expressed the view that in the next ten years we could see such significant advances in artificial intelligence (AI) that the skills shortage will no longer be a problem and we could all work less for the same productivity. I find that perspective interesting, but I&amp;rsquo;m more skeptical about what AI can actually do.&lt;/p&gt;
+&lt;p&gt;While AI can certainly help automate repetitive tasks, I find the fear that AI could fully replace human creativity and complex interpersonal skills problematic. Creativity is more than recognizing patterns; it involves creating something entirely new — something that often has subtle, authentic nuances.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Recently I had a conversation with an experienced manager responsible for over 300 employees. She expressed the view that in the next ten years we could see such significant advances in artificial intelligence (AI) that the skills shortage will no longer be a problem and we could all work less for the same productivity. I find that perspective interesting, but I&rsquo;m more skeptical about what AI can actually do.</p>
+<p>While AI can certainly help automate repetitive tasks, I find the fear that AI could fully replace human creativity and complex interpersonal skills problematic. Creativity is more than recognizing patterns; it involves creating something entirely new — something that often has subtle, authentic nuances.</p>
+<p>One example illustrates this point: a taxi driver whose only task is to get me from A to B doesn&rsquo;t have to be creative. Such a job could theoretically be taken over by AI or an autonomous vehicle, especially on routine routes. A human taxi driver, however, who knows their way around and pays attention to cultural subtleties, can provide an additional dimension — for example, by noticing that I&rsquo;m hungry and offering tips for good restaurants. This kind of extra human interaction and individualized care will be hard to replace entirely by machines.</p>
+<p>In the future we&rsquo;ll likely see both automated, emotionally oriented services that are inexpensive, and premium services that offer deeper human interaction. This will be especially apparent in areas like elder care. Robots might be able to take over basic caregiving tasks, but they will probably be unable to pick up the subtle interpersonal nuances that are important to many people&rsquo;s well-being.</p>
+<p>In summary, I believe we&rsquo;ll see a coexistence of automated and human services in the future, each with its own pros and cons. AI will certainly make many tasks more efficient, but human creativity and empathy will remain areas where we&rsquo;ll likely be dependent on the human touch for a long time.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Output wird zunehmend unsinniger</title>
+      <link>https://maik.io/en/notes/2024-08-23-output-wird-zunehmend-unsinniger/</link>
+      <pubDate>Fri, 23 Aug 2024 16:31:58 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2024-08-23-output-wird-zunehmend-unsinniger/</guid>
+      <description>&lt;p&gt;This study »&lt;a href=&#34;https://www.nature.com/articles/s41586-024-07566-y&#34; title=&#34;AI models collapse when trained on recursively generated data - Nature&#34; target=&#34;_blank&#34; &gt;AI models collapse when trained on recursively generated data&lt;/a&gt;« compellingly shows what happens when an AI uses its own texts as a basis. If this process is repeated — i.e., the AI is repeatedly fed its own generated texts — a clear pattern emerges by the ninth iteration at the latest: the output becomes increasingly nonsensical.&lt;/p&gt;
+&lt;p&gt;Therefore, developers of AI models must carefully weigh which sources are truly valuable and which are better avoided. In this context, applying digital fingerprints to texts could make sense, if not become essential, to prevent AIs from consuming their own output&lt;sup id=&#34;fnref:1&#34;&gt;&lt;a href=&#34;#fn:1&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;1&lt;/a&gt;&lt;/sup&gt;. Technically, however, this will not provide complete protection, since these mechanisms could be circumvented by using different GPT models. Even if AI providers agree on common fingerprinting methods, truly free chatbots running on local hardware will always be able to bypass such measures.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>This study »<a href="https://www.nature.com/articles/s41586-024-07566-y" title="AI models collapse when trained on recursively generated data - Nature" target="_blank" >AI models collapse when trained on recursively generated data</a>« compellingly shows what happens when an AI uses its own texts as a basis. If this process is repeated — i.e., the AI is repeatedly fed its own generated texts — a clear pattern emerges by the ninth iteration at the latest: the output becomes increasingly nonsensical.</p>
+<p>Therefore, developers of AI models must carefully weigh which sources are truly valuable and which are better avoided. In this context, applying digital fingerprints to texts could make sense, if not become essential, to prevent AIs from consuming their own output<sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup>. Technically, however, this will not provide complete protection, since these mechanisms could be circumvented by using different GPT models. Even if AI providers agree on common fingerprinting methods, truly free chatbots running on local hardware will always be able to bypass such measures.</p>
+<p>Maybe this technology is also doomed to fail — time will tell.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+<div class="footnotes" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn:1">
+<p>The proverb &ldquo;eat your own dog food&rdquo; rings truer here than ever.&#160;<a href="#fnref:1" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+</ol>
+</div>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Human creativity</title>
+      <link>https://maik.io/en/notes/2024-08-20-human-creativity/</link>
+      <pubDate>Tue, 20 Aug 2024 19:42:02 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2024-08-20-human-creativity/</guid>
+      <description>&lt;p&gt;The developers of Procreate® have a clear stance on generative AI: they firmly reject its use in their products. In a &lt;a href=&#34;https://procreate.com/ai&#34; title=&#34;Creativity is made, not generated -- Procreate®&#34; target=&#34;_blank&#34; &gt;Statement&lt;/a&gt; they emphasize:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Generative AI is ripping the humanity out of things. Built on a foundation of theft, the technology is steering us toward a barren future. We think machine learning is a compelling technology with a lot of merit, but the path generative AI is on is wrong for us.&lt;/p&gt;
+&lt;p&gt;We&amp;rsquo;re here for the humans. We&amp;rsquo;re not chasing a technology that is a moral threat to our greatest jewel: human creativity. In this technological rush, this might make us an exception or seem at risk of being left behind. But we see this road less travelled as the more exciting and fruitful one for our community.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>The developers of Procreate® have a clear stance on generative AI: they firmly reject its use in their products. In a <a href="https://procreate.com/ai" title="Creativity is made, not generated -- Procreate®" target="_blank" >Statement</a> they emphasize:</p>
+<blockquote>
+<p>Generative AI is ripping the humanity out of things. Built on a foundation of theft, the technology is steering us toward a barren future. We think machine learning is a compelling technology with a lot of merit, but the path generative AI is on is wrong for us.</p>
+<p>We&rsquo;re here for the humans. We&rsquo;re not chasing a technology that is a moral threat to our greatest jewel: human creativity. In this technological rush, this might make us an exception or seem at risk of being left behind. But we see this road less travelled as the more exciting and fruitful one for our community.</p>
+</blockquote>
+<p>A bold statement, which I think is a good one. AI will undoubtedly change many processes, but true creativity remains something only we humans can create.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Botshit</title>
+      <link>https://maik.io/en/notes/2024-07-17-botshit/</link>
+      <pubDate>Wed, 17 Jul 2024 19:52:32 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2024-07-17-botshit/</guid>
+      <description>&lt;p&gt;The article »&lt;a href=&#34;https://hbr.org/2024/07/the-risks-of-botshit&#34; title=&#34;The Risks of Botshit&#34; target=&#34;_blank&#34; &gt;The Risks of Botshit&lt;/a&gt;« by Ian P. McCarthy, Timothy R. Hannigan, and André Spicer examines the risks and potential applications of chatbots within organizations. In summary, the following recommendation can be drawn:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;In these contexts, this risk can be managed through training and limiting the range of responses and vocabulary of the chatbot’s LLM model. To ensure reliability and avoid botshit risks, the scope of chatbot use should be more confined and the guardrails (i.e., rules, guidelines, or limitations for chatbot use) more restrictive.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>The article »<a href="https://hbr.org/2024/07/the-risks-of-botshit" title="The Risks of Botshit" target="_blank" >The Risks of Botshit</a>« by Ian P. McCarthy, Timothy R. Hannigan, and André Spicer examines the risks and potential applications of chatbots within organizations. In summary, the following recommendation can be drawn:</p>
+<blockquote>
+<p>In these contexts, this risk can be managed through training and limiting the range of responses and vocabulary of the chatbot’s LLM model. To ensure reliability and avoid botshit risks, the scope of chatbot use should be more confined and the guardrails (i.e., rules, guidelines, or limitations for chatbot use) more restrictive.</p>
+</blockquote>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Raspberry Pi AI Kit</title>
+      <link>https://maik.io/en/notes/2024-06-04-raspberry-pi-ai-kit/</link>
+      <pubDate>Tue, 04 Jun 2024 21:44:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2024-06-04-raspberry-pi-ai-kit/</guid>
+      <description>&lt;p&gt;Raspberry Pi Ltd. recently announced the launch of its &amp;ldquo;&lt;a href=&#34;https://www.raspberrypi.com/products/ai-kit/&#34; title=&#34;Buy a Raspberry Pi AI Kit – Raspberry Pi&#34; target=&#34;_blank&#34; &gt;Raspberry Pi AI Kit&lt;/a&gt;&amp;rdquo;. It includes an M.2 HAT+ with a Hailo-8L AI accelerator module. It pairs perfectly with the Raspberry Pi 5 and aims to enable both hobbyists and researchers to develop AI applications.&lt;/p&gt;
+&lt;p&gt;Despite accelerators having existed for several years, I consider this announcement noteworthy. The use of AI chips is still relatively limited, with most tasks being handled by the GPU. I&amp;rsquo;m confident the Raspberry Pi&amp;rsquo;s creatively progressive community will identify use cases where such a chip is significantly more efficient than a dedicated graphics card.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Raspberry Pi Ltd. recently announced the launch of its &ldquo;<a href="https://www.raspberrypi.com/products/ai-kit/" title="Buy a Raspberry Pi AI Kit – Raspberry Pi" target="_blank" >Raspberry Pi AI Kit</a>&rdquo;. It includes an M.2 HAT+ with a Hailo-8L AI accelerator module. It pairs perfectly with the Raspberry Pi 5 and aims to enable both hobbyists and researchers to develop AI applications.</p>
+<p>Despite accelerators having existed for several years, I consider this announcement noteworthy. The use of AI chips is still relatively limited, with most tasks being handled by the GPU. I&rsquo;m confident the Raspberry Pi&rsquo;s creatively progressive community will identify use cases where such a chip is significantly more efficient than a dedicated graphics card.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>More data to train</title>
+      <link>https://maik.io/en/notes/2024-05-12-more-data-to-train/</link>
+      <pubDate>Sun, 12 May 2024 18:32:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2024-05-12-more-data-to-train/</guid>
+      <description>&lt;p&gt;Interesting fact: OpenAI&amp;rsquo;s Whisper was developed only because the company had already copied, analyzed, and used every usable text on the internet to train its LLM. With Whisper they were able to transcribe the audio tracks of YouTube videos and use those for training as well.&lt;/p&gt;
+&lt;p&gt;indiatimes.com writes in &amp;ldquo;&lt;a href=&#34;https://economictimes.indiatimes.com/tech/technology/how-tech-giants-cut-corners-to-harvest-data-for-ai/articleshow/109093168.cms&#34; title=&#34;How tech giants cut corners to harvest data for AI&#34; target=&#34;_blank&#34; &gt;How tech giants cut corners to harvest data for AI&lt;/a&gt;&amp;rdquo;:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;The artificial intelligence lab had exhausted every reservoir of reputable English-language text on the internet as it developed its latest AI system. It needed more data to train the next version of its technology &amp;ndash; lots more.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Interesting fact: OpenAI&rsquo;s Whisper was developed only because the company had already copied, analyzed, and used every usable text on the internet to train its LLM. With Whisper they were able to transcribe the audio tracks of YouTube videos and use those for training as well.</p>
+<p>indiatimes.com writes in &ldquo;<a href="https://economictimes.indiatimes.com/tech/technology/how-tech-giants-cut-corners-to-harvest-data-for-ai/articleshow/109093168.cms" title="How tech giants cut corners to harvest data for AI" target="_blank" >How tech giants cut corners to harvest data for AI</a>&rdquo;:</p>
+<blockquote>
+<p>The artificial intelligence lab had exhausted every reservoir of reputable English-language text on the internet as it developed its latest AI system. It needed more data to train the next version of its technology &ndash; lots more.</p>
+</blockquote>
+<p>I predict: podcasts have probably already been analyzed too. Chats and data from assistants like Alexa or Siri could be next.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Nicht einfach reparieren</title>
+      <link>https://maik.io/en/notes/2024-05-02-nicht-einfach-reparieren/</link>
+      <pubDate>Thu, 02 May 2024 18:52:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2024-05-02-nicht-einfach-reparieren/</guid>
+      <description>&lt;p&gt;I learned something new! Although it&amp;rsquo;s almost obvious, it wasn&amp;rsquo;t clear to me. Right now we can&amp;rsquo;t simply fix faulty large language models when they make mistakes or spread false information. That&amp;rsquo;s because LLMs are created using neural networks. Neural networks learn on their own and build mathematical probabilities by repeatedly computing certain things with small variations. So if you want to change something in an LLM, you&amp;rsquo;d have to adjust countless such probabilities. This process is so labor-intensive that it&amp;rsquo;s easier to create a new LLM. That&amp;rsquo;s why GPTs are released as larger, major version updates.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>I learned something new! Although it&rsquo;s almost obvious, it wasn&rsquo;t clear to me. Right now we can&rsquo;t simply fix faulty large language models when they make mistakes or spread false information. That&rsquo;s because LLMs are created using neural networks. Neural networks learn on their own and build mathematical probabilities by repeatedly computing certain things with small variations. So if you want to change something in an LLM, you&rsquo;d have to adjust countless such probabilities. This process is so labor-intensive that it&rsquo;s easier to create a new LLM. That&rsquo;s why GPTs are released as larger, major version updates.</p>
+<p>On the topic, Katharine Miller wrote the interesting article &ldquo;<a href="https://hai.stanford.edu/news/how-do-we-fix-and-update-large-language-models" title="Machine Learning - How Do We Fix and Update Large Language Models?" target="_blank" >How Do We Fix and Update Large Language Models?</a>&rdquo; for stanford.edu back in February 2023.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Whembat</title>
+      <link>https://maik.io/en/notes/2024-02-17-whembat/</link>
+      <pubDate>Sat, 17 Feb 2024 10:03:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2024-02-17-whembat/</guid>
+      <description>&lt;p&gt;The service &lt;a href=&#34;https://whembat.com/de&#34; title=&#34;Whembat - KI-gestützte Fahrradsuche&#34; target=&#34;_blank&#34; &gt;Whembat&lt;/a&gt; helps you search for a stolen bike across various platforms using image recognition.&lt;/p&gt;
+&lt;p&gt;The text was automatically translated from German into English. The German quotations were also translated in sense.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>The service <a href="https://whembat.com/de" title="Whembat - KI-gestützte Fahrradsuche" target="_blank" >Whembat</a> helps you search for a stolen bike across various platforms using image recognition.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>A bot that fails</title>
+      <link>https://maik.io/en/notes/2024-02-06-a-bot-that-fails/</link>
+      <pubDate>Tue, 06 Feb 2024 11:33:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2024-02-06-a-bot-that-fails/</guid>
+      <description>&lt;p&gt;The article »&lt;a href=&#34;https://pluralistic.net/2024/02/05/cyber-dunning-kruger/&#34; title=&#34;Pluralistic: How I got scammed 05 Feb 2024 – Pluralistic: Daily links from Cory Doctorow&#34; target=&#34;_blank&#34; &gt;Pluralistic: How I got scammed&lt;/a&gt;« by Cory Doctorow recounts an experience of fraud. Even someone as savvy as he is isn&amp;rsquo;t immune to scams. In the process, he also examines the issues surrounding artificial intelligence.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;we&amp;rsquo;re nowhere near a place where bots can steal your job, we&amp;rsquo;re certainly at the point where your boss can be suckered into firing you and replacing you with a bot that fails at doing your job&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>The article »<a href="https://pluralistic.net/2024/02/05/cyber-dunning-kruger/" title="Pluralistic: How I got scammed 05 Feb 2024 – Pluralistic: Daily links from Cory Doctorow" target="_blank" >Pluralistic: How I got scammed</a>« by Cory Doctorow recounts an experience of fraud. Even someone as savvy as he is isn&rsquo;t immune to scams. In the process, he also examines the issues surrounding artificial intelligence.</p>
+<blockquote>
+<p>we&rsquo;re nowhere near a place where bots can steal your job, we&rsquo;re certainly at the point where your boss can be suckered into firing you and replacing you with a bot that fails at doing your job</p>
+</blockquote>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Keine KI</title>
+      <link>https://maik.io/en/notes/2023-12-10-keine-ki/</link>
+      <pubDate>Sun, 10 Dec 2023 15:52:50 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2023-12-10-keine-ki/</guid>
+      <description>&lt;p&gt;Robbie Antenesse explains very well in his article &amp;ldquo;&lt;a href=&#34;https://robbie.antenesse.net/2023/12/09/what-chatgpt-is-and-why-it-cant-replace-you.html&#34; title=&#34;How ChatGPT Works (In Simple Terms) and Why You Still Matter&#34; target=&#34;_blank&#34; &gt;How ChatGPT Works (In Simple Terms) and Why You Still Matter&lt;/a&gt;&amp;rdquo; what Large Language Models (LLMs) and Generative Pretrained Transformers (GPTs) are and why they are not artificial intelligence (AI).&lt;/p&gt;
+&lt;p&gt;The text was automatically translated from German into English. The German quotations were also translated in sense.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Robbie Antenesse explains very well in his article &ldquo;<a href="https://robbie.antenesse.net/2023/12/09/what-chatgpt-is-and-why-it-cant-replace-you.html" title="How ChatGPT Works (In Simple Terms) and Why You Still Matter" target="_blank" >How ChatGPT Works (In Simple Terms) and Why You Still Matter</a>&rdquo; what Large Language Models (LLMs) and Generative Pretrained Transformers (GPTs) are and why they are not artificial intelligence (AI).</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Who would pay</title>
+      <link>https://maik.io/en/notes/2023-05-08-who-would-pay/</link>
+      <pubDate>Mon, 08 May 2023 20:56:51 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2023-05-08-who-would-pay/</guid>
+      <description>&lt;p&gt;Dylan Patel writes for &lt;a href=&#34;https://www.semianalysis.com/p/google-we-have-no-moat-and-neither&#34; target=&#34;_blank&#34; &gt;Google &amp;ldquo;We Have No Moat, And Neither Does OpenAI&amp;rdquo;&lt;/a&gt;&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;This recent progress has direct, immediate implications for our business strategy. Who would pay for a Google product with usage restrictions if there is a free, high-quality alternative without them?&lt;/p&gt;
+&lt;p&gt;And we should not expect to be able to catch up. The modern internet runs on open source for a reason. Open source has some significant advantages that we cannot replicate.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Dylan Patel writes for <a href="https://www.semianalysis.com/p/google-we-have-no-moat-and-neither" target="_blank" >Google &ldquo;We Have No Moat, And Neither Does OpenAI&rdquo;</a></p>
+<blockquote>
+<p>This recent progress has direct, immediate implications for our business strategy. Who would pay for a Google product with usage restrictions if there is a free, high-quality alternative without them?</p>
+<p>And we should not expect to be able to catch up. The modern internet runs on open source for a reason. Open source has some significant advantages that we cannot replicate.</p>
+</blockquote>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Ghost Minitaur</title>
+      <link>https://maik.io/en/notes/2017-10-19-ghost-minitaur/</link>
+      <pubDate>Thu, 19 Oct 2017 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2017-10-19-ghost-minitaur/</guid>
+      <description>&lt;h3 id=&#34;ghost-minitaur&#34;&gt;&lt;a href=&#34;https://www.youtube.com/watch?v=hM1Gd3wbA_U&#34; title=&#34;Unassuming mobile robot&#34; target=&#34;_blank&#34; &gt;Ghost Minitaur&lt;/a&gt;&lt;/h3&gt;
+&lt;blockquote&gt;
+&lt;p&gt;‘Ghost Minitaur’ is a 4-legged robot that can traverse tough terrain, jump, climb stairs, open doors, and even climb fences. The company hopes it could be used as a platform for “developing commercial unmanned ground vehicles (UGVs), advanced gait and locomotion research, and machine learning and training applications.”&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;It&amp;rsquo;s crazy how far robotics has come, and the thing is apparently powered by a Raspberry Pi &lt;em&gt;(see 0:45)&lt;/em&gt;.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<h3 id="ghost-minitaur"><a href="https://www.youtube.com/watch?v=hM1Gd3wbA_U" title="Unassuming mobile robot" target="_blank" >Ghost Minitaur</a></h3>
+<blockquote>
+<p>‘Ghost Minitaur’ is a 4-legged robot that can traverse tough terrain, jump, climb stairs, open doors, and even climb fences. The company hopes it could be used as a platform for “developing commercial unmanned ground vehicles (UGVs), advanced gait and locomotion research, and machine learning and training applications.”</p>
+</blockquote>
+<p>It&rsquo;s crazy how far robotics has come, and the thing is apparently powered by a Raspberry Pi <em>(see 0:45)</em>.</p>
+<p>Source: <a href="https://twitter.com/mashable/status/921390306611773442" target="_blank" >@mashable</a></p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

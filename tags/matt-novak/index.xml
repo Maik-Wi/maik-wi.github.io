@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>matt novak on maik.io</title>
+    <link>https://maik.io/tags/matt-novak/</link>
+    <description>Recent content in matt novak on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Fri, 10 May 2024 10:05:39 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/matt-novak/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Excessive Bluetooth communication</title>
+      <link>https://maik.io/notes/2024-05-10-excessive-bluetooth-communication/</link>
+      <pubDate>Fri, 10 May 2024 10:05:39 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-05-10-excessive-bluetooth-communication/</guid>
+      <description>&lt;p&gt;Denken wir uns eine Hochglanz-Zukunft aus, in der dein Überleben von der Qualität einer Smartphone-App abhängt. In dieses Szenario umgewandelt, würde ein kleiner Softwarefehler nicht mehr lediglich eine Sicherheitslücke darstellen, sondern zu einer existenziellen Gefahr mutieren. Futuristisch anmutend, ist dies jedoch bereits unsere Realität. So kam es vor, dass die Applikation t:connect den Akku der zugehörigen Insulinpumpe &lt;a href=&#34;https://die-clevere-insulinpumpe.de/&#34; target=&#34;_blank&#34; &gt;t:slim X2&lt;/a&gt; über Nacht entleert und das lebenserhaltende Gerät fast zur Todesfalle wurde.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Denken wir uns eine Hochglanz-Zukunft aus, in der dein Überleben von der Qualität einer Smartphone-App abhängt. In dieses Szenario umgewandelt, würde ein kleiner Softwarefehler nicht mehr lediglich eine Sicherheitslücke darstellen, sondern zu einer existenziellen Gefahr mutieren. Futuristisch anmutend, ist dies jedoch bereits unsere Realität. So kam es vor, dass die Applikation t:connect den Akku der zugehörigen Insulinpumpe <a href="https://die-clevere-insulinpumpe.de/" target="_blank" >t:slim X2</a> über Nacht entleert und das lebenserhaltende Gerät fast zur Todesfalle wurde.</p>
+<p>Matt Novak schreibt in »<a href="https://gizmodo.com/fda-recall-injured-faulty-diabetes-app-insulin-pump-1851467117" target="_blank" >224 Injured After Glitchy Diabetes App Drains Insulin Pump Batteries</a>« für gizmodo.com:</p>
+<blockquote>
+<p>“The reason for the recall is due to an issue with the software that may cause the mobile app to crash and be automatically relaunched by the iOS operating system,” the FDA recall explained. “This cycle intermittently repeats, which leads to excessive Bluetooth communication that may result in pump battery drain and may lead to the pump shutting down sooner than typically expected.”</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

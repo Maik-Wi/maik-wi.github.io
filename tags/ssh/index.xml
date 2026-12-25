@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>ssh on maik.io</title>
+    <link>https://maik.io/tags/ssh/</link>
+    <description>Recent content in ssh on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Tue, 19 Nov 2024 19:45:58 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/ssh/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Bjorn CyberViking</title>
+      <link>https://maik.io/notes/2024-11-19-bjorn-cyberviking/</link>
+      <pubDate>Tue, 19 Nov 2024 19:45:58 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-11-19-bjorn-cyberviking/</guid>
+      <description>&lt;p&gt;Vor etwa &lt;a href=&#34;https://www.reddit.com/r/pwnagotchi/comments/1d76chf/bjorn_cyberviking_updates_teasing/?show=original&#34; target=&#34;_blank&#34; &gt;sechs Monaten&lt;/a&gt; wurde das Projekt angekündigt, und seitdem verfolge ich gespannt das &lt;a href=&#34;https://www.reddit.com/r/Bjorn_CyberViking/&#34; target=&#34;_blank&#34; &gt;Reddit von Bjorn Cyberviking&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Gestern war es endlich so weit: Ich hatte alle Teile beisammen, um die &lt;a href=&#34;https://github.com/infinition/Bjorn&#34; target=&#34;_blank&#34; &gt;Alpha-Version&lt;/a&gt; seines kleinen Wikingers zu installieren.&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; decoding=&#34;async&#34; src=&#34;https://images.unsplash.com/photo-1732038096162-d7b3dcfbeb35?crop=entropy&amp;amp;cs=tinysrgb&amp;amp;fit=max&amp;amp;fm=jpg&amp;amp;ixid=M3w2NjYyNTZ8MHwxfGFsbHwxfHx8fHx8Mnx8MTczMjAzODM1M3w&amp;amp;ixlib=rb-4.0.3&amp;amp;q=80&amp;amp;w=1080&#34; alt=&#34;Bjorn CyberViking&#34;&gt;
+&lt;/p&gt;
+&lt;p&gt;Das Gadget bietet schon eine reihe an Funktionen. Es kann aktive Hosts und offene Ports im Netzwerk erkennen, Schwachstellen-Scans mit Tools wie Nmap durchführen und sogar Brute-Force-Angriffe auf Dienste wie FTP, SSH, SMB, RDP, Telnet und SQL starten. Außerdem ermöglicht es das Extrahieren von Daten aus angreifbaren Diensten.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Vor etwa <a href="https://www.reddit.com/r/pwnagotchi/comments/1d76chf/bjorn_cyberviking_updates_teasing/?show=original" target="_blank" >sechs Monaten</a> wurde das Projekt angekündigt, und seitdem verfolge ich gespannt das <a href="https://www.reddit.com/r/Bjorn_CyberViking/" target="_blank" >Reddit von Bjorn Cyberviking</a>.</p>
+<p>Gestern war es endlich so weit: Ich hatte alle Teile beisammen, um die <a href="https://github.com/infinition/Bjorn" target="_blank" >Alpha-Version</a> seines kleinen Wikingers zu installieren.</p>
+<p><img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1732038096162-d7b3dcfbeb35?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3w2NjYyNTZ8MHwxfGFsbHwxfHx8fHx8Mnx8MTczMjAzODM1M3w&amp;ixlib=rb-4.0.3&amp;q=80&amp;w=1080" alt="Bjorn CyberViking">
+</p>
+<p>Das Gadget bietet schon eine reihe an Funktionen. Es kann aktive Hosts und offene Ports im Netzwerk erkennen, Schwachstellen-Scans mit Tools wie Nmap durchführen und sogar Brute-Force-Angriffe auf Dienste wie FTP, SSH, SMB, RDP, Telnet und SQL starten. Außerdem ermöglicht es das Extrahieren von Daten aus angreifbaren Diensten.</p>
+<p>Alle Aktionen werden in Echtzeit sowohl auf einem e-Paper-Display als auch über ein Webinterface angezeigt.</p>
+<p>Die Weihnachtszeit steht vor der Tür – die Zeit, in der die Nerds traditionell die IT-Probleme der Familie lösen. Warum also nicht den kleinen Wikinger gleich mitlaufen lassen? Während man Druckerprobleme behebt und veraltete Router neu konfiguriert, kann das Gadget unauffällig das Heimnetzwerk scannen, Schwachstellen aufspüren und potenzielle Sicherheitslücken sichtbar machen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Erhöhte Sensibilität</title>
+      <link>https://maik.io/notes/2024-04-22-erhoehte-sensibilitaet/</link>
+      <pubDate>Mon, 22 Apr 2024 06:33:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-04-22-erhoehte-sensibilitaet/</guid>
+      <description>&lt;p&gt;Florian v. Samson schreibt in »&lt;a href=&#34;https://www.heise.de/hintergrund/Nach-XZ-Backdoor-Open-Source-Software-als-Risiko-oder-strategischer-Vorteil-9692061.html&#34; title=&#34;Nach XZ-Backdoor: Open-Source-Software als Risiko oder strategischer Vorteil?&#34; target=&#34;_blank&#34; &gt;Nach XZ-Backdoor: Open-Source-Software als Risiko oder strategischer Vorteil?&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Es stellt sich daher die Frage, wie viele solcher Unterwanderungen in Firmen und FLOSS-Projekten bereits erfolgreich waren und wie viele Schwachstellen dadurch eingebaut wurden und ausnutzbar sind. Insofern sollte dieser Vorfall ein Anlass für alle sein, die an Softwareentwicklungsprojekten beteiligt sind, über solche Möglichkeiten zu reflektieren und Maßnahmen umzusetzen, solche Risiken zu minimieren. Dazu gehören sowohl eine erhöhte Sensibilität gegenüber Social Engineering als auch technische Maßnahmen.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Florian v. Samson schreibt in »<a href="https://www.heise.de/hintergrund/Nach-XZ-Backdoor-Open-Source-Software-als-Risiko-oder-strategischer-Vorteil-9692061.html" title="Nach XZ-Backdoor: Open-Source-Software als Risiko oder strategischer Vorteil?" target="_blank" >Nach XZ-Backdoor: Open-Source-Software als Risiko oder strategischer Vorteil?</a>« für heise.de:</p>
+<blockquote>
+<p>Es stellt sich daher die Frage, wie viele solcher Unterwanderungen in Firmen und FLOSS-Projekten bereits erfolgreich waren und wie viele Schwachstellen dadurch eingebaut wurden und ausnutzbar sind. Insofern sollte dieser Vorfall ein Anlass für alle sein, die an Softwareentwicklungsprojekten beteiligt sind, über solche Möglichkeiten zu reflektieren und Maßnahmen umzusetzen, solche Risiken zu minimieren. Dazu gehören sowohl eine erhöhte Sensibilität gegenüber Social Engineering als auch technische Maßnahmen.</p>
+</blockquote>
+<p>Die Aussage trifft den Nagel auf den Kopf. Bei politischen Debatten um die Sicherheit von OSS bleibt eine Frage ungefragt: Wie wahrscheinlich ist ein Angriff? Wie einfach ist es, eine Firma zu infiltrieren? Unsere Zeit ist geprägt durch Outsourcing in Softwareentwicklung. Hier wird meist nur die Feature-Liste abgeprüft. Zudem ist Fluktuation bei Personal durch Fachkräftemangel omnipräsent.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Social Engineering-Übernahmeversuche</title>
+      <link>https://maik.io/notes/2024-04-21-social-engineering-uebernahmeversuche/</link>
+      <pubDate>Sun, 21 Apr 2024 10:55:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-04-21-social-engineering-uebernahmeversuche/</guid>
+      <description>&lt;p&gt;Der kürzliche versuchte Backdoor-Angriff auf XZ Utils (CVE-2024-3094) könnte kein Einzelfall sein, wie ein &lt;a href=&#34;https://openjsf.org/blog/openssf-openjs-alert-social-engineering-takeovers&#34; title=&#34;Open Source Security (OpenSSF) and OpenJS Foundations Issue Alert for Social Engineering Takeovers of Open Source Projects | OpenJS Foundation&#34; target=&#34;_blank&#34; &gt;ähnlicher Übernahmeversuch der OpenJS Foundation zeigt&lt;/a&gt;. Sie rufen Open-Source-Maintainer dazu auf, wachsam zu sein und sich gegen Social Engineering-Übernahmeversuche zu schützen. Verdächtige Muster wie aggressive Anfragen von Unbekannten und undurchsichtige PRs sollten alarmieren. Empfohlene Sicherheitsmaßnahmen umfassen starke Authentifizierung, Sicherheitsrichtlinien und regelmäßige Überprüfungen von Maintainer-Zugriffen. Zudem wird eine verstärkte Unterstützung von Open-Source-Projekten durch öffentliche und private Organisationen wie die Linux Foundation und das Sovereign Tech Fund gefordert, um die Sicherheit und Stabilität der Open-Source-Infrastruktur zu gewährleisten.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Der kürzliche versuchte Backdoor-Angriff auf XZ Utils (CVE-2024-3094) könnte kein Einzelfall sein, wie ein <a href="https://openjsf.org/blog/openssf-openjs-alert-social-engineering-takeovers" title="Open Source Security (OpenSSF) and OpenJS Foundations Issue Alert for Social Engineering Takeovers of Open Source Projects | OpenJS Foundation" target="_blank" >ähnlicher Übernahmeversuch der OpenJS Foundation zeigt</a>. Sie rufen Open-Source-Maintainer dazu auf, wachsam zu sein und sich gegen Social Engineering-Übernahmeversuche zu schützen. Verdächtige Muster wie aggressive Anfragen von Unbekannten und undurchsichtige PRs sollten alarmieren. Empfohlene Sicherheitsmaßnahmen umfassen starke Authentifizierung, Sicherheitsrichtlinien und regelmäßige Überprüfungen von Maintainer-Zugriffen. Zudem wird eine verstärkte Unterstützung von Open-Source-Projekten durch öffentliche und private Organisationen wie die Linux Foundation und das Sovereign Tech Fund gefordert, um die Sicherheit und Stabilität der Open-Source-Infrastruktur zu gewährleisten.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Klarstellung und Analyse</title>
+      <link>https://maik.io/notes/2024-04-20-klarstellung-und-analyse/</link>
+      <pubDate>Sat, 20 Apr 2024 00:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2024-04-20-klarstellung-und-analyse/</guid>
+      <description>Reaktion auf die Pressemitteilung des DATABUNDs</description>
+      <content:encoded>
+      <![CDATA[<p>Kürzlich hat der <a href="https://databund.de" target="_blank" >DATABUND – Verband der mittelständischen IT-Dienstleister und Softwarehersteller für den öffentlichen Sektor e. V.</a> eine <a href="https://databund.de/2024/04/19/opensource-ist-nicht-die-loesung-aller-probleme/" title="OpenSource ist nicht die Lösung aller Probleme" target="_blank" >Pressemitteilung</a> herausgegeben, die bei mir einige Irritationen hervorgerufen hat, da darin falsche Informationen verbreitet werden.</p>
+<p>Nachfolgend möchte ich einige Punkte näher beleuchten und richtigstellen:</p>
+<p><strong>1. Zur Bezeichnung des Angriffs als &ldquo;SSH-Hack&rdquo;:</strong>
+Der Titel &ldquo;Pressemitteilung SSH-Hack&rdquo; erweckt den Eindruck eines klassischen Hacks, jedoch handelt es sich in diesem Fall um einen Supply-Chain-Angriff. Im Gegensatz zu einem direkten Hack erfolgt ein Supply-Chain-Angriff mittelbar über Drittanbieter, in diesem Fall die Bibliothek <code>XZ Utils</code><sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup>. Die korrekte Terminologie ist wichtig, um die Herkunft oder Ziele des Angriffs korrekt zu beschreiben.</p>
+<p><strong>2. Zur Zuweisung der Täterrolle:</strong>
+Die Behauptung, dass chinesische Angreifer involviert waren, basierte auf frühen Annahmen, die sich später als unzutreffend erwiesen.<sup id="fnref:2"><a href="#fn:2" class="footnote-ref" role="doc-noteref">2</a></sup> Aktuelle Erkenntnisse deuten darauf hin, dass die Unterwanderung von Russland ausging. Hier besteht offensichtlich ein Mangel an gründlicher Recherche seitens des DATABUNDs.</p>
+<p><strong>3. Zur Verantwortlichkeit für den Quellcode:</strong>
+Die Aussage, dass Community-Entwickler keine Verantwortung für ihren Code übernehmen und keine Konsequenzen für Fahrlässigkeit oder Fehlverhalten zu befürchten haben, ist nicht korrekt. Tatsächlich ist es möglich, Zusicherungen von Open-Source-Herstellern<sup id="fnref:3"><a href="#fn:3" class="footnote-ref" role="doc-noteref">3</a></sup> zu erhalten, ähnlich wie bei proprietärer Software.
+Update: Tim hat ergänzt, dass Entwicklerinnen und Entwickler bei grober Fahrlässigkeit oder sogar vorsätzlichem Fehlverhalten persönlich für ihre Handlungen haftbar gemacht werden können. <sup id="fnref:4"><a href="#fn:4" class="footnote-ref" role="doc-noteref">4</a></sup></p>
+<p><strong>4. Zur Beschaffung von Software ohne Garantien:</strong>
+Die Annahme, dass öffentliche Verwaltungen nur Software mit Garantien beschaffen, ist nicht zutreffend. Produkte wie Firefox, KeePass oder VLC Player werden ohne explizite Garantien in Verwaltungen eingesetzt. Die Entscheidung, welche Software beschafft wird, hängt von verschiedenen Faktoren ab, und nicht immer ist eine umfassende Gewährleistung möglich oder erforderlich.</p>
+<p><strong>5. Zur Bedeutung von Open Source und digitaler Souveränität:</strong>
+Die Aussage des DATABUNDs, dass digitale Souveränität nicht nur auf ein Lizenzmodell beschränkt sein sollte, ist zwar grundsätzlich richtig, vernachlässigt jedoch die essenzielle Rolle offener Standards und Datenformate, die oft mit Open Source einhergehen. Diese ermöglichen echte Wahlfreiheit und Teilhabe, indem sie Interoperabilität und Unabhängigkeit von einzelnen Anbietern fördern.</p>
+<p>Aus fachlicher Perspektive betrachtet erscheint die Pressemeldung als wenig fundiert und unseriös. Sie scheint die Beibehaltung bestehender Geschäftspraktiken zu fordern, um jegliche Veränderungen zu vermeiden und den Status quo beizubehalten.</p>
+<p><em>(Disclaimer: Ich beziehe mich auf die Pressemeldung die am 20. April 2024 um circa 10 Uhr veröffentlicht war. Ich arbeite für einen IT-Dienstleister der öffentlichen Verwaltung und bin in einer Position ähnlich der eines Open-Source-Beauftragten tätig.)</em></p>
+<div class="footnotes" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn:1">
+<p><a href="https://boehs.org/node/everything-i-know-about-the-xz-backdoor" target="_blank" >https://boehs.org/node/everything-i-know-about-the-xz-backdoor</a>&#160;<a href="#fnref:1" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+<li id="fn:2">
+<p><a href="https://rheaeve.substack.com/p/xz-backdoor-times-damned-times-and" target="_blank" >https://rheaeve.substack.com/p/xz-backdoor-times-damned-times-and</a>&#160;<a href="#fnref:2" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+<li id="fn:3">
+<p><a href="https://de.wikipedia.org/wiki/Gesch%C3%A4ftsmodelle_f%C3%BCr_Open-Source-Software" target="_blank" >https://de.wikipedia.org/wiki/Gesch%C3%A4ftsmodelle_f%C3%BCr_Open-Source-Software</a>&#160;<a href="#fnref:3" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+<li id="fn:4">
+<p><a href="https://hub.tschlotfeldt.de/display/035c9b09-c13a-44fa-a0a2-03357636049d" target="_blank" >https://hub.tschlotfeldt.de/display/035c9b09-c13a-44fa-a0a2-03357636049d</a>&#160;<a href="#fnref:4" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+</ol>
+</div>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Aufgabe von öffentlichem Interesse</title>
+      <link>https://maik.io/notes/2024-04-05-aufgabe-von-oeffentlichem-interesse/</link>
+      <pubDate>Fri, 05 Apr 2024 12:01:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-04-05-aufgabe-von-oeffentlichem-interesse/</guid>
+      <description>&lt;p&gt;Adriana Groh schreibt in »&lt;a href=&#34;https://www.sovereigntechfund.de/de/neuigkeiten/xz-anzeichen-strukturelle-herausforderung&#34; title=&#34;xz-Vorfall: Anzeichen einer strukturellen Herausforderung | Sovereign…&#34; target=&#34;_blank&#34; &gt;xz-Vorfall: Anzeichen einer strukturellen Herausforderung&lt;/a&gt;« für sovereigntechfund.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Grundlegende Komponenten werden von sehr vielen Unternehmen und Organisationen eingebaut und genutzt, ohne dass diese deren Pflege sicherstellen. Wir sehen hierin eine Aufgabe von öffentlichem Interesse, weswegen diese langfristig nicht alleine in der Verantwortung von Ehrenamtlichen und auch nicht alleine in der des privatwirtschaftlichen Sektors liegen sollte. Die Relevanz dieser Aufgabe muss in der Breite der Gesellschaft anerkannt und ihr die dementsprechende Priorität eingeräumt werden.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Adriana Groh schreibt in »<a href="https://www.sovereigntechfund.de/de/neuigkeiten/xz-anzeichen-strukturelle-herausforderung" title="xz-Vorfall: Anzeichen einer strukturellen Herausforderung | Sovereign…" target="_blank" >xz-Vorfall: Anzeichen einer strukturellen Herausforderung</a>« für sovereigntechfund.de:</p>
+<blockquote>
+<p>Grundlegende Komponenten werden von sehr vielen Unternehmen und Organisationen eingebaut und genutzt, ohne dass diese deren Pflege sicherstellen. Wir sehen hierin eine Aufgabe von öffentlichem Interesse, weswegen diese langfristig nicht alleine in der Verantwortung von Ehrenamtlichen und auch nicht alleine in der des privatwirtschaftlichen Sektors liegen sollte. Die Relevanz dieser Aufgabe muss in der Breite der Gesellschaft anerkannt und ihr die dementsprechende Priorität eingeräumt werden.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Blogging over SSH</title>
+      <link>https://maik.io/notes/2020-01-11-blogging-over-ssh/</link>
+      <pubDate>Sat, 11 Jan 2020 23:00:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2020-01-11-blogging-over-ssh/</guid>
+      <description>&lt;p&gt;Wieder mal liegt dieses Blog etwas brach. Bisher hatte ich mit einem iOS Shortcut Workflow gebloggt, der aber irgendwie nicht mehr funktionierte. Ich hatte den Ablauf noch mal angepasst, technisch funktionierte es wieder, aber praktikabel war es eher nicht.&lt;/p&gt;
+&lt;p&gt;Mal wieder kurz googeln, wie andere das Problem gelöst haben, bin ich auf den &lt;a href=&#34;https://rosemaryorchard.com/blog/workflow-upload-blog-post-via-ssh/&#34; target=&#34;_blank&#34; &gt;Beitrag&lt;/a&gt; von &lt;a href=&#34;https://rosemaryorchard.com&#34; target=&#34;_blank&#34; &gt;Rosemary Orchard&lt;/a&gt; gestolpert.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;This Workflow takes advantage of the stdin input option for the Run Script Over SSH action, in simple terms it means that you can give this action input as well as using variables as input in the script section. – &lt;a href=&#34;https://rosemaryorchard.com/blog/workflow-upload-blog-post-via-ssh/&#34; target=&#34;_blank&#34; &gt;Rosemary Orchard von 27. August 2018&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Wieder mal liegt dieses Blog etwas brach. Bisher hatte ich mit einem iOS Shortcut Workflow gebloggt, der aber irgendwie nicht mehr funktionierte. Ich hatte den Ablauf noch mal angepasst, technisch funktionierte es wieder, aber praktikabel war es eher nicht.</p>
+<p>Mal wieder kurz googeln, wie andere das Problem gelöst haben, bin ich auf den <a href="https://rosemaryorchard.com/blog/workflow-upload-blog-post-via-ssh/" target="_blank" >Beitrag</a> von <a href="https://rosemaryorchard.com" target="_blank" >Rosemary Orchard</a> gestolpert.</p>
+<blockquote>
+<p>This Workflow takes advantage of the stdin input option for the Run Script Over SSH action, in simple terms it means that you can give this action input as well as using variables as input in the script section. – <a href="https://rosemaryorchard.com/blog/workflow-upload-blog-post-via-ssh/" target="_blank" >Rosemary Orchard von 27. August 2018</a></p>
+</blockquote>
+<p>Ich schreibe meine Beiträge in einer App meiner Wahl (aktuell iA Writer) und veröffentliche dann mit dem Workflow.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

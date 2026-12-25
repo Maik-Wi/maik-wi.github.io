@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>cloudflare on maik.io</title>
+    <link>https://maik.io/tags/cloudflare/</link>
+    <description>Recent content in cloudflare on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Mon, 08 Dec 2025 19:56:59 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/cloudflare/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Nur den großen Hyperscalern</title>
+      <link>https://maik.io/notes/2025-12-08-nur-den-gro%C3%9Fen-hyperscalern/</link>
+      <pubDate>Mon, 08 Dec 2025 19:56:59 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-12-08-nur-den-gro%C3%9Fen-hyperscalern/</guid>
+      <description>&lt;p&gt;Immer wenn Meldungen wie »&lt;a href=&#34;https://www.heise.de/news/Neuer-DDoS-Spitzenwert-29-7-Terabit-pro-Sekunde-11106956.html?seite=all&#34; title=&#34;Neuer DDoS-Spitzenwert: 29,7 Terabit pro Sekunde&#34; target=&#34;_blank&#34; &gt;Neuer DDoS-Spitzenwert: 29,7 Terabit pro Sekunde&lt;/a&gt;« auftauchen, erinnere ich mich an ein Gespräch, in dem ein Kollege dies als Beleg für die Notwendigkeit digitaler Souveränität deutete. Ich sah das damals anders und notiere die Gedanken dazu noch einmal.&lt;/p&gt;
+&lt;p&gt;Angriffe in dieser Größenordnung können derzeit nicht viele Rechenzentren abwehren. Verlässlich gelingt das nur den großen Hyperscalern. Wer sich von ihnen lösen und dennoch wirksam schützen will, bräuchte andere regulatorische oder strukturelle Voraussetzungen. Zwei Ansätze liegen nahe.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Immer wenn Meldungen wie »<a href="https://www.heise.de/news/Neuer-DDoS-Spitzenwert-29-7-Terabit-pro-Sekunde-11106956.html?seite=all" title="Neuer DDoS-Spitzenwert: 29,7 Terabit pro Sekunde" target="_blank" >Neuer DDoS-Spitzenwert: 29,7 Terabit pro Sekunde</a>« auftauchen, erinnere ich mich an ein Gespräch, in dem ein Kollege dies als Beleg für die Notwendigkeit digitaler Souveränität deutete. Ich sah das damals anders und notiere die Gedanken dazu noch einmal.</p>
+<p>Angriffe in dieser Größenordnung können derzeit nicht viele Rechenzentren abwehren. Verlässlich gelingt das nur den großen Hyperscalern. Wer sich von ihnen lösen und dennoch wirksam schützen will, bräuchte andere regulatorische oder strukturelle Voraussetzungen. Zwei Ansätze liegen nahe.</p>
+<p>Erstens: Angriffe bereits im Backbone zu filtern oder zu blockieren. Das würde allerdings voraussetzen, dass Betreiber ihre <a href="https://www.bundesnetzagentur.de/DE/Vportal/TK/InternetTelefon/Netzneutralitaet/start.html" target="_blank" >Netzneutralität</a> nicht mehr vollständig einhalten und den gesamten Datenverkehr überwachen und unterschiedlich behandeln. Im Extremfall müssten sie sogar verschlüsselte Verbindungen wie HTTPS aufbrechen. Gegen solche Eingriffe wird seit Langem <a href="https://netzpolitik.org/2015/save-the-internet-wieder-einmal-zeit-fuer-die-rettung-der-netzneutralitaet/" target="_blank" >argumentiert</a>.</p>
+<p>Zweitens: Eine grundlegende Weiterentwicklung der Internetarchitektur. Heute greifen viele Nutzer auf die Ressourcen weniger zentraler Anbieter zu, um Webseiten oder Dienste zu erreichen. Das erzeugt ein Trichterprinzip, bei dem die Endpunkte stabiler sein müssen als die Vielzahl möglicher Angreifer. Würde man dieses Prinzip auflösen und stärker auf Peer-to-Peer-Verbindungen setzen, ähnlich dem Bittorrent-Protokoll, ließen sich Ziele breiter verteilen. Anfragen wie DNS oder die Auslieferung von Webseiten könnten dann über viele kleine Knoten laufen und wären schwerer zu überlasten.</p>
+<p>Ob dies tatsächlich die einzigen Wege sind oder technisch überhaupt funktioniert, weiß ich nicht. Ich halte die Überlegungen fest, um sie später mit der tatsächlichen Entwicklung vergleichen zu können.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Feature File</title>
+      <link>https://maik.io/notes/2025-11-20-feature-file/</link>
+      <pubDate>Thu, 20 Nov 2025 13:47:16 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-11-20-feature-file/</guid>
+      <description>&lt;p&gt;Die Lage der digitalen Souveränität ist absurder, als man denkt. Ein Teil der Infrastruktur großer Techkonzerne läuft nicht nur über Cloudflare, sondern hängt faktisch an einem einzelnen Menschen, der die Updates einspielt. Ein globales System mit Milliarden Nutzern, gestützt von genau einer Datei.&lt;/p&gt;
+&lt;p&gt;Tagesspiegel Background schreibt in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/update-fehler-legte-cloudflare-lahm&#34; title=&#34;Ausfall am Dienstag: Update-Fehler legte Cloudflare lahm - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;Ausfall am Dienstag: Update-Fehler legte Cloudflare lahm&lt;/a&gt;«:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Das sogenannte „Feature File“ verdoppelte sich in der Größe und wurde anschließend auf alle Server des globalen Cloudflare-Netzes verteilt. Die Software, die den Datenverkehr durch das Netzwerk leitet, konnte die unerwartet große Datei jedoch nicht verarbeiten und stürzte ab. In der Folge kam es zu weitreichenden Störungen – unter anderem bei X, ChatGPT, Energie- und Verkehrsbehörden in den USA sowie bei zahlreichen Konzernen und öffentlichen Diensten.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Die Lage der digitalen Souveränität ist absurder, als man denkt. Ein Teil der Infrastruktur großer Techkonzerne läuft nicht nur über Cloudflare, sondern hängt faktisch an einem einzelnen Menschen, der die Updates einspielt. Ein globales System mit Milliarden Nutzern, gestützt von genau einer Datei.</p>
+<p>Tagesspiegel Background schreibt in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/update-fehler-legte-cloudflare-lahm" title="Ausfall am Dienstag: Update-Fehler legte Cloudflare lahm - Tagesspiegel Background" target="_blank" >Ausfall am Dienstag: Update-Fehler legte Cloudflare lahm</a>«:</p>
+<blockquote>
+<p>Das sogenannte „Feature File“ verdoppelte sich in der Größe und wurde anschließend auf alle Server des globalen Cloudflare-Netzes verteilt. Die Software, die den Datenverkehr durch das Netzwerk leitet, konnte die unerwartet große Datei jedoch nicht verarbeiten und stürzte ab. In der Folge kam es zu weitreichenden Störungen – unter anderem bei X, ChatGPT, Energie- und Verkehrsbehörden in den USA sowie bei zahlreichen Konzernen und öffentlichen Diensten.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Schützt vor der Abhängigkeit</title>
+      <link>https://maik.io/notes/2025-03-03-schuetzt-vor-der-abhaengigkeit/</link>
+      <pubDate>Mon, 03 Mar 2025 18:02:12 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-03-03-schuetzt-vor-der-abhaengigkeit/</guid>
+      <description>&lt;p&gt;Caspar Clemens Mierau schreibt in »&lt;a href=&#34;https://www.golem.de/news/digitale-souveraenitaet-warum-unternehmen-aus-us-diensten-aussteigen-sollten-2503-193825.html&#34; title=&#34;Digitale Souveränität: Warum Unternehmen aus US-Diensten aussteigen sollten - Golem.de&#34; target=&#34;_blank&#34; &gt;Digitale Souveränität: Warum Unternehmen aus US-Diensten aussteigen sollten&lt;/a&gt;« für golem.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Technologische Vielfalt mag nicht immer reibungslos laufen – aber sie schützt vor der Abhängigkeit von einzelnen Akteuren. Und genau darum geht es jetzt. Wer diesen Weg nicht allein gehen will, sollte sich andere Akteure am Markt suchen, mit denen er diese Probleme in kooperativen Gemeinschaften angeht. Gerade bei Technologien, die nicht zum Kern des eigenen Geschäfts gehören, bietet es sich an, organisationsübergreifend am Markt zu agieren und Infrastrukturen aufzubauen, die robust sind.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Caspar Clemens Mierau schreibt in »<a href="https://www.golem.de/news/digitale-souveraenitaet-warum-unternehmen-aus-us-diensten-aussteigen-sollten-2503-193825.html" title="Digitale Souveränität: Warum Unternehmen aus US-Diensten aussteigen sollten - Golem.de" target="_blank" >Digitale Souveränität: Warum Unternehmen aus US-Diensten aussteigen sollten</a>« für golem.de:</p>
+<blockquote>
+<p>Technologische Vielfalt mag nicht immer reibungslos laufen – aber sie schützt vor der Abhängigkeit von einzelnen Akteuren. Und genau darum geht es jetzt. Wer diesen Weg nicht allein gehen will, sollte sich andere Akteure am Markt suchen, mit denen er diese Probleme in kooperativen Gemeinschaften angeht. Gerade bei Technologien, die nicht zum Kern des eigenen Geschäfts gehören, bietet es sich an, organisationsübergreifend am Markt zu agieren und Infrastrukturen aufzubauen, die robust sind.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>1.1.1.1</title>
+      <link>https://maik.io/notes/2018-04-01-1-1-1-1/</link>
+      <pubDate>Sun, 01 Apr 2018 22:00:00 +0200</pubDate>
+      <guid>https://maik.io/notes/2018-04-01-1-1-1-1/</guid>
+      <description>&lt;p&gt;Cloudflare hat nun auch ein eigenen DNS-Resolvern und verspricht damit kein Unfug zu machen und ist dabei noch schneller als Google und das will schon was heißen.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Cloudflare gibt an, sein weltweites Netz von DNS-Resolvern beantworte Anfragen sogar schneller als Googles öffentlicher Resolver unter der Adresse 8.8.8.8. Zudem speichere man keine IP-Daten und lösche alle Logs nach 24 Stunden. Man wolle die Ergebnisse der jährlichen Auditierungen durch eine Prüfgesellschaft veröffentlichen. – &lt;a href=&#34;https://www.heise.de/newsticker/meldung/1-1-1-1-Cloudflare-bietet-datenschutzfreundlichen-und-schnellen-DNS-Dienst-4009673.html&#34; target=&#34;_blank&#34; &gt;Heise&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Cloudflare hat nun auch ein eigenen DNS-Resolvern und verspricht damit kein Unfug zu machen und ist dabei noch schneller als Google und das will schon was heißen.</p>
+<blockquote>
+<p>Cloudflare gibt an, sein weltweites Netz von DNS-Resolvern beantworte Anfragen sogar schneller als Googles öffentlicher Resolver unter der Adresse 8.8.8.8. Zudem speichere man keine IP-Daten und lösche alle Logs nach 24 Stunden. Man wolle die Ergebnisse der jährlichen Auditierungen durch eine Prüfgesellschaft veröffentlichen. – <a href="https://www.heise.de/newsticker/meldung/1-1-1-1-Cloudflare-bietet-datenschutzfreundlichen-und-schnellen-DNS-Dienst-4009673.html" target="_blank" >Heise</a></p>
+</blockquote>
+<p>Neben <a href="https://1.1.1.1" target="_blank" >1.1.1.1</a>, <a href="https://developers.google.com/speed/public-dns/" target="_blank" >8.8.8.8</a> sei noch <a href="http://quad9.net/" target="_blank" >9.9.9.9</a> und die DNS-<a href="https://www.ccc.de/de/censorship/dns-howto" target="_blank" >Server des CCC</a> empfohlen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

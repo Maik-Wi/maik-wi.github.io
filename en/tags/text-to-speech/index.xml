@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Text-to-Speech on maik.io</title>
+    <link>https://maik.io/en/tags/text-to-speech/</link>
+    <description>Recent content in Text-to-Speech on maik.io</description>
+    <generator>maik.io</generator>
+    <language>en</language>
+    <lastBuildDate>Wed, 23 Dec 2026 10:57:32 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/en/tags/text-to-speech/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Update Modern MiniFlux Theme</title>
+      <link>https://maik.io/en/notes/2026-12-23-update-modern-miniflux-theme/</link>
+      <pubDate>Wed, 23 Dec 2026 10:57:32 +0100</pubDate>
+      <guid>https://maik.io/en/notes/2026-12-23-update-modern-miniflux-theme/</guid>
+      <description>&lt;p&gt;I have updated my Modern MiniFlux Theme and added a read-aloud feature. By clicking the play icon in the floating action bar, the current article can be read aloud. The speech rate can be adjusted in four levels during playback.&lt;/p&gt;
+&lt;p&gt;The browser saves the reading position and the selected speed locally. This allows playback to continue after reopening the article. Depending on the system voice, the last started text section may be repeated.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>I have updated my Modern MiniFlux Theme and added a read-aloud feature. By clicking the play icon in the floating action bar, the current article can be read aloud. The speech rate can be adjusted in four levels during playback.</p>
+<p>The browser saves the reading position and the selected speed locally. This allows playback to continue after reopening the article. Depending on the system voice, the last started text section may be repeated.</p>
+<p>The feature uses the Web Speech API and the available system voices. No additional speech service is integrated. Speech processing depends on the browser and the chosen voice.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

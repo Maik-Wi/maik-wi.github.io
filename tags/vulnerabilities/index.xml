@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>vulnerabilities on maik.io</title>
+    <link>https://maik.io/tags/vulnerabilities/</link>
+    <description>Recent content in vulnerabilities on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Mon, 07 Dec 2026 17:21:12 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/vulnerabilities/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Angriffe erschweren</title>
+      <link>https://maik.io/notes/2026-12-07-angriffe-erschweren/</link>
+      <pubDate>Mon, 07 Dec 2026 17:21:12 +0100</pubDate>
+      <guid>https://maik.io/notes/2026-12-07-angriffe-erschweren/</guid>
+      <description>&lt;p&gt;Mike Faust unter schreibt in »&lt;a href=&#34;https://www.golem.de/news/cyberangriffe-auf-us-behoerden-verwendetes-ki-tool-fuehrt-nach-china-2612-216070.html&#34; title=&#34;Cyberangriffe auf US-Behörden: Verwendetes KI-Tool führt nach China - Golem&#34; target=&#34;_blank&#34; &gt;Cyberangriffe auf US-Behörden: Verwendetes KI-Tool führt nach China&lt;/a&gt;« für golem.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Artex wurde dem Bericht zufolge im Sommer 2026 von einem chinesischen Entwickler veröffentlicht und ursprünglich zur Abwehr von Cyberangriffen konzipiert. Inzwischen nutzen Angreifer das quelloffene Framework jedoch für eigene Operationen. Es kann bekannte, noch nicht geschlossene Sicherheitslücken bei zahlreichen potenziellen Zielen gleichzeitig oder in kurzer Folge angreifen.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Mike Faust unter schreibt in »<a href="https://www.golem.de/news/cyberangriffe-auf-us-behoerden-verwendetes-ki-tool-fuehrt-nach-china-2612-216070.html" title="Cyberangriffe auf US-Behörden: Verwendetes KI-Tool führt nach China - Golem" target="_blank" >Cyberangriffe auf US-Behörden: Verwendetes KI-Tool führt nach China</a>« für golem.de:</p>
+<blockquote>
+<p>Artex wurde dem Bericht zufolge im Sommer 2026 von einem chinesischen Entwickler veröffentlicht und ursprünglich zur Abwehr von Cyberangriffen konzipiert. Inzwischen nutzen Angreifer das quelloffene Framework jedoch für eigene Operationen. Es kann bekannte, noch nicht geschlossene Sicherheitslücken bei zahlreichen potenziellen Zielen gleichzeitig oder in kurzer Folge angreifen.</p>
+</blockquote>
+<p>Angesichts der wiederholten Angriffe auf Regierungseinrichtungen stellt sich die Frage, warum deren Dienste überhaupt weltweit erreichbar sein müssen und der Zugriff nicht auf IP-Adressen aus Deutschland beschränkt wird.</p>
+<p>Eine solche Beschränkung bietet keine vollständige Sicherheit. Angreifer könnten etwa einen Proxyserver in Deutschland beziehungsweise dem jeweiligen Lamd nutzen und so die Beschränkung umgehen. Dennoch würde es solche Angriffe erschweren und möglicherweise früher erkennbar machen.</p>
+<p>Welchen Mehrwert es hat, dass staatliche Dienste auch außerhalb des jeweiligen Landes erreichbar sind, bleibt mir unklar.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Komplettverzicht</title>
+      <link>https://maik.io/notes/2026-10-27-komplettverzicht/</link>
+      <pubDate>Tue, 27 Oct 2026 07:25:24 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-10-27-komplettverzicht/</guid>
+      <description>&lt;p&gt;Christiane Rebhan schreibt in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/wo-keine-schwachstelle-ist-kann-keine-ki-sie-ausnutzen?utm_source=product&amp;amp;utm_medium=email&amp;amp;utm_campaign=di-briefing-vollprodukt&amp;amp;utm_term=2026-10-27&amp;amp;utm_content=article-briefing&#34; title=&#34;BACS-Chef Florian Schütz: „Wo keine Schwachstelle ist, kann keine KI sie ausnutzen“ - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;BACS-Chef Florian Schütz: „Wo keine Schwachstelle ist, kann keine KI sie ausnutzen“&lt;/a&gt;« für tagesspiegel.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;Vor kurzem haben wir darüber berichtet, dass die Schweizer Bundesbehörden ihre Arbeitsplätze auf Open Source umstellen wollen. Wie läuft das Projekt und was war der Antrieb?&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Die Idee dahinter ist, digitale Souveränität zu fördern und damit eine gewisse Abhängigkeit von globalen Lieferanten für Büroautomationssysteme – einer der Hauptbetroffenen ist Microsoft – zu reduzieren. Es gab ein nationales Testzentrum im Kanton Zug. Dort wird Software, bei der es kein kommerzielles Interesse gibt, getestet. Wir wollen mit diesem Projekt (BOSS: Büroautomation Open Source Software) nur einen Teil der Arbeitsplätze ersetzen, es geht nicht um Komplettverzicht. Denn wenn wir nur diese Open-Source-Software verwenden und keine Weiterentwicklungskapazitäten im Haus haben, schaffen wir neue Abhängigkeit, falls das Projekt stagniert. Außerdem muss man beachten: Open-Source-Software ist statistisch nicht sicherer.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Christiane Rebhan schreibt in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/wo-keine-schwachstelle-ist-kann-keine-ki-sie-ausnutzen?utm_source=product&amp;utm_medium=email&amp;utm_campaign=di-briefing-vollprodukt&amp;utm_term=2026-10-27&amp;utm_content=article-briefing" title="BACS-Chef Florian Schütz: „Wo keine Schwachstelle ist, kann keine KI sie ausnutzen“ - Tagesspiegel Background" target="_blank" >BACS-Chef Florian Schütz: „Wo keine Schwachstelle ist, kann keine KI sie ausnutzen“</a>« für tagesspiegel.de:</p>
+<blockquote>
+<p><strong>Vor kurzem haben wir darüber berichtet, dass die Schweizer Bundesbehörden ihre Arbeitsplätze auf Open Source umstellen wollen. Wie läuft das Projekt und was war der Antrieb?</strong></p>
+<p>Die Idee dahinter ist, digitale Souveränität zu fördern und damit eine gewisse Abhängigkeit von globalen Lieferanten für Büroautomationssysteme – einer der Hauptbetroffenen ist Microsoft – zu reduzieren. Es gab ein nationales Testzentrum im Kanton Zug. Dort wird Software, bei der es kein kommerzielles Interesse gibt, getestet. Wir wollen mit diesem Projekt (BOSS: Büroautomation Open Source Software) nur einen Teil der Arbeitsplätze ersetzen, es geht nicht um Komplettverzicht. Denn wenn wir nur diese Open-Source-Software verwenden und keine Weiterentwicklungskapazitäten im Haus haben, schaffen wir neue Abhängigkeit, falls das Projekt stagniert. Außerdem muss man beachten: Open-Source-Software ist statistisch nicht sicherer.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>SBOM für KI</title>
+      <link>https://maik.io/notes/2026-05-12-sbom-fuer-ki/</link>
+      <pubDate>Tue, 12 May 2026 19:02:29 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-05-12-sbom-fuer-ki/</guid>
+      <description>&lt;p&gt;Die Richtlinie »&lt;a href=&#34;https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/260512_G7_Richtlinie_SBOM_for_AI.html&#34; title=&#34;BSI - Presse - BSI veröffentlicht G7-Richtlinie zu Software Bill of Materials for AI&#34; target=&#34;_blank&#34; &gt;Software Bill of Materials for AI&lt;/a&gt;« stammt aus einem Rahmenwerk der G7-Staaten. Sie schlägt vor, ein Konzept aus der Softwareentwicklung auf KI-Systeme zu übertragen. Bei der Software Bill of Materials handelt es sich um eine Art Stückliste, die alle Bestandteile einer Software auflistet.&lt;/p&gt;
+&lt;p&gt;Bei KI soll eine solche Stückliste die statischen und dynamischen Eigenschaften eines Systems erfassen. Dazu zählen die verwendeten Modelle, die Trainingsdaten und die Lernverfahren sowie Merkmale zur Sicherheit. Die Liste soll maschinenlesbar sein und sich automatisch erzeugen lassen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Die Richtlinie »<a href="https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/260512_G7_Richtlinie_SBOM_for_AI.html" title="BSI - Presse - BSI veröffentlicht G7-Richtlinie zu Software Bill of Materials for AI" target="_blank" >Software Bill of Materials for AI</a>« stammt aus einem Rahmenwerk der G7-Staaten. Sie schlägt vor, ein Konzept aus der Softwareentwicklung auf KI-Systeme zu übertragen. Bei der Software Bill of Materials handelt es sich um eine Art Stückliste, die alle Bestandteile einer Software auflistet.</p>
+<p>Bei KI soll eine solche Stückliste die statischen und dynamischen Eigenschaften eines Systems erfassen. Dazu zählen die verwendeten Modelle, die Trainingsdaten und die Lernverfahren sowie Merkmale zur Sicherheit. Die Liste soll maschinenlesbar sein und sich automatisch erzeugen lassen.</p>
+<p>Als Mindestangaben nennen die Dokumente unter anderem Informationen zu Modellen und Datensätzen, zu Ein- und Ausgabeeigenschaften und zum Einsatzbereich. Hinzu kommen Angaben zu Standards der Cybersicherheit und Verweise auf bekannte Schwachstellen.</p>
+<p>Die Kernaussage lautet, dass KI-Systeme erst durch eine standardisierte und transparente Dokumentation nachvollziehbar werden. Erst dann ließen sie sich für alle Beteiligten verlässlich einsetzen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>syft</title>
+      <link>https://maik.io/notes/2025-01-11-syft/</link>
+      <pubDate>Sat, 11 Jan 2025 11:18:55 +0000</pubDate>
+      <guid>https://maik.io/notes/2025-01-11-syft/</guid>
+      <description>&lt;p&gt;Die Erstellung einer Software Bill of Materials (SBOM) für Container-Images stellt heute kein Problem mehr dar. Mit dem hilfreichen Tool »&lt;a href=&#34;https://github.com/anchore/syft&#34; title=&#34;syft&#34; target=&#34;_blank&#34; &gt;syft&lt;/a&gt;« lässt sich problemlos eine SBOM im gewünschten Format generieren. Dieser Prozess kann zudem vollautomatisiert erfolgen.&lt;/p&gt;
+&lt;p&gt;Die Installation gestaltet sich sehr einfach und auch die Ausführung ist unkompliziert.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Die Erstellung einer Software Bill of Materials (SBOM) für Container-Images stellt heute kein Problem mehr dar. Mit dem hilfreichen Tool »<a href="https://github.com/anchore/syft" title="syft" target="_blank" >syft</a>« lässt sich problemlos eine SBOM im gewünschten Format generieren. Dieser Prozess kann zudem vollautomatisiert erfolgen.</p>
+<p>Die Installation gestaltet sich sehr einfach und auch die Ausführung ist unkompliziert.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Lücke in einer Krypto-Bibliothek</title>
+      <link>https://maik.io/notes/2024-09-08-luecke-in-einer-krypto-bibliothek/</link>
+      <pubDate>Sun, 08 Sep 2024 07:33:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-09-08-luecke-in-einer-krypto-bibliothek/</guid>
+      <description>&lt;p&gt;Dirk Knop schreibt in »&lt;a href=&#34;https://www.heise.de/news/Yubikey-Cloning-Angriff-Offenbar-moeglich-aber-nicht-trivial-9856972.html?seite=all&#34; title=&#34;Yubikey: Cloning-Angriff über Seitenkanal&#34; target=&#34;_blank&#34; &gt;Yubikey: Cloning-Angriff über Seitenkanal&lt;/a&gt;« für heise.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Der Hersteller Yubico hat eine Sicherheitsmitteilung zu der Schwachstelle herausgegeben und ordnet sie darin ein. Der Fehler geht auf eine Lücke in einer Krypto-Bibliothek von Infineon zurück, die Yubico in den alten Firmware-Versionen einsetzt. &amp;ldquo;Angreifer können das Problem ausnutzen als Teil eines fortschrittlichen und gezielten Angriffs, um private Schlüssel wiederherzustellen&amp;rdquo;, erklären die Entwickler von Yubico.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Dirk Knop schreibt in »<a href="https://www.heise.de/news/Yubikey-Cloning-Angriff-Offenbar-moeglich-aber-nicht-trivial-9856972.html?seite=all" title="Yubikey: Cloning-Angriff über Seitenkanal" target="_blank" >Yubikey: Cloning-Angriff über Seitenkanal</a>« für heise.de</p>
+<blockquote>
+<p>Der Hersteller Yubico hat eine Sicherheitsmitteilung zu der Schwachstelle herausgegeben und ordnet sie darin ein. Der Fehler geht auf eine Lücke in einer Krypto-Bibliothek von Infineon zurück, die Yubico in den alten Firmware-Versionen einsetzt. &ldquo;Angreifer können das Problem ausnutzen als Teil eines fortschrittlichen und gezielten Angriffs, um private Schlüssel wiederherzustellen&rdquo;, erklären die Entwickler von Yubico.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Zahlreiche Sicherheitslücken</title>
+      <link>https://maik.io/notes/2024-09-03-zahlreiche-sicherheitsluecken/</link>
+      <pubDate>Tue, 03 Sep 2024 10:44:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-09-03-zahlreiche-sicherheitsluecken/</guid>
+      <description>&lt;p&gt;Das Bundesamt für Sicherheit in der Informationstechnik (BSI) hat zahlreiche Sicherheitslücken in den Open-Source-Projekten Mastodon und Matrix aufgedeckt. Diese aktive Mitarbeit durch kontinuierliche Prüfung der Sicherheit in Open-Source-Projekten finde ich äußerst begrüßenswert.&lt;/p&gt;
+&lt;p&gt;Stefan Krempl schreibt in »&lt;a href=&#34;https://www.heise.de/news/BSI-findet-Sicherheitsluecken-in-Matrix-und-Mastodon-9853779.html?seite=all&#34; title=&#34;BSI deckt schwerwiegende Sicherheitslücken in Matrix und Mastodon auf&#34; target=&#34;_blank&#34; &gt;BSI deckt schwerwiegende Sicherheitslücken in Matrix und Mastodon auf&lt;/a&gt;« für heise.de.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Das Bundesamt für Sicherheit in der Informationstechnik (BSI) hat zahlreiche Sicherheitslücken in den Open-Source-Projekten Mastodon und Matrix aufgedeckt. Diese aktive Mitarbeit durch kontinuierliche Prüfung der Sicherheit in Open-Source-Projekten finde ich äußerst begrüßenswert.</p>
+<p>Stefan Krempl schreibt in »<a href="https://www.heise.de/news/BSI-findet-Sicherheitsluecken-in-Matrix-und-Mastodon-9853779.html?seite=all" title="BSI deckt schwerwiegende Sicherheitslücken in Matrix und Mastodon auf" target="_blank" >BSI deckt schwerwiegende Sicherheitslücken in Matrix und Mastodon auf</a>« für heise.de.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Abhängigkeiten sogar um das Fünf- bis Sechsfache erhöhen</title>
+      <link>https://maik.io/notes/2024-08-13-abhaengigkeiten-sogar-um-das-fuenf--bis-sechsfache-erhoehen/</link>
+      <pubDate>Tue, 13 Aug 2024 19:58:00 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-08-13-abhaengigkeiten-sogar-um-das-fuenf--bis-sechsfache-erhoehen/</guid>
+      <description>&lt;p&gt;Robert Lippert schreibt in »&lt;a href=&#34;https://www.heise.de/news/Software-Security-Entwickler-ertrinken-in-technischen-Schulden-9829755.html?seite=all&#34; title=&#34;Software Security: Entwickler ertrinken in technischen Schulden&#34; target=&#34;_blank&#34; &gt;Entwickler ertrinken in technischen Schulden&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Die Ursachen für Sicherheitsprobleme sind laut Studie dabei nicht so eindeutig identifizierbar, wie viele Menschen meinen. 70,2 Prozent der untersuchten Anwendungen weisen sicherheitsrelevante Fehler in Drittanbietercode auf, wie eingebundenen Bibliotheken oder quelloffenem Code; doch auch unternehmenseigene Anwendungen sind zu 63,4 Prozent mit Fehlern ihrer Development-Teams belastet.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Die Anzahl der direkten und transitiven Abhängigkeiten variiert dabei je nach Programmiersprache, wobei die &amp;ldquo;Abhängigkeiten der Abhängigkeiten&amp;rdquo; in den meisten Fällen die Lieferkette verdoppeln. Sprachen wie Java und JavaScript können die Zahl der Abhängigkeiten sogar um das Fünf- bis Sechsfache erhöhen.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Robert Lippert schreibt in »<a href="https://www.heise.de/news/Software-Security-Entwickler-ertrinken-in-technischen-Schulden-9829755.html?seite=all" title="Software Security: Entwickler ertrinken in technischen Schulden" target="_blank" >Entwickler ertrinken in technischen Schulden</a>« für heise.de:</p>
+<blockquote>
+<p>Die Ursachen für Sicherheitsprobleme sind laut Studie dabei nicht so eindeutig identifizierbar, wie viele Menschen meinen. 70,2 Prozent der untersuchten Anwendungen weisen sicherheitsrelevante Fehler in Drittanbietercode auf, wie eingebundenen Bibliotheken oder quelloffenem Code; doch auch unternehmenseigene Anwendungen sind zu 63,4 Prozent mit Fehlern ihrer Development-Teams belastet.</p>
+</blockquote>
+<blockquote>
+<p>Die Anzahl der direkten und transitiven Abhängigkeiten variiert dabei je nach Programmiersprache, wobei die &ldquo;Abhängigkeiten der Abhängigkeiten&rdquo; in den meisten Fällen die Lieferkette verdoppeln. Sprachen wie Java und JavaScript können die Zahl der Abhängigkeiten sogar um das Fünf- bis Sechsfache erhöhen.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Reihe von Aufgaben</title>
+      <link>https://maik.io/notes/2024-03-02-reihe-von-aufgaben/</link>
+      <pubDate>Sat, 02 Mar 2024 12:23:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-03-02-reihe-von-aufgaben/</guid>
+      <description>&lt;p&gt;caschy schreibt in »&lt;a href=&#34;https://stadt-bremerhaven.de/klarna-ki-ersetzt-700-vollzeitmitarbeiter/&#34; title=&#34;Klarna: KI ersetzt 700 Vollzeitmitarbeiter&#34; target=&#34;_blank&#34; &gt;Klarna: KI ersetzt 700 Vollzeitmitarbeiter&lt;/a&gt;« für stadt-bremerhaven.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;In der Klarna-App integriert, soll der Assistent das Durchführen von Einkauf und Zahlung für die 150 Millionen Kunden von Klarna weltweit verbessern. Der Assistent ist in der Lage, eine Reihe von Aufgaben zu bewältigen, vom mehrsprachigen Kundenservice, über die Verwaltung von Rückerstattungen und Retouren, bis hin zur Unterstützung eines verantwortungsbewussten Finanzverhaltens.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;In naher Zukunft werden KI-Sicherheitslücken ein Thema von großer Bedeutung sein. Es ist nicht schwer vorstellbar, dass Angreifer durch die Überlistung von Chatbot in der Lage sein könnten, betrügerische Handlungen wie die Auszahlung von Erstattungen für nicht getätigte Einkäufe durchzuführen. Auch Fehler in der Implementierung könnten dazu führen dass Chatbots Schadecode ausführen.
+Die fortschreitende Integration von KI-Technologien in verschiedenen Bereichen unseres Lebens bringt zweifellos auch neue Sicherheitsrisiken mit sich. Es wird entscheidend sein, dass Entwickler und Sicherheitsexperten proaktiv daran arbeiten, robuste Sicherheitsmaßnahmen zu implementieren, um solche potenziellen Angriffe zu minimieren.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>caschy schreibt in »<a href="https://stadt-bremerhaven.de/klarna-ki-ersetzt-700-vollzeitmitarbeiter/" title="Klarna: KI ersetzt 700 Vollzeitmitarbeiter" target="_blank" >Klarna: KI ersetzt 700 Vollzeitmitarbeiter</a>« für stadt-bremerhaven.de:</p>
+<blockquote>
+<p>In der Klarna-App integriert, soll der Assistent das Durchführen von Einkauf und Zahlung für die 150 Millionen Kunden von Klarna weltweit verbessern. Der Assistent ist in der Lage, eine Reihe von Aufgaben zu bewältigen, vom mehrsprachigen Kundenservice, über die Verwaltung von Rückerstattungen und Retouren, bis hin zur Unterstützung eines verantwortungsbewussten Finanzverhaltens.</p>
+</blockquote>
+<p>In naher Zukunft werden KI-Sicherheitslücken ein Thema von großer Bedeutung sein. Es ist nicht schwer vorstellbar, dass Angreifer durch die Überlistung von Chatbot in der Lage sein könnten, betrügerische Handlungen wie die Auszahlung von Erstattungen für nicht getätigte Einkäufe durchzuführen. Auch Fehler in der Implementierung könnten dazu führen dass Chatbots Schadecode ausführen.
+Die fortschreitende Integration von KI-Technologien in verschiedenen Bereichen unseres Lebens bringt zweifellos auch neue Sicherheitsrisiken mit sich. Es wird entscheidend sein, dass Entwickler und Sicherheitsexperten proaktiv daran arbeiten, robuste Sicherheitsmaßnahmen zu implementieren, um solche potenziellen Angriffe zu minimieren.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Deine Verantwortung</title>
+      <link>https://maik.io/notes/2017-06-06-deine-verantwortung/</link>
+      <pubDate>Tue, 06 Jun 2017 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2017-06-06-deine-verantwortung/</guid>
+      <description>&lt;p&gt;jugendhackt.org schreibt in »&lt;a href=&#34;https://jugendhackt.org/wie-gehe-ich-mit-einer-sicherheitsluecke-um-die-ich-entdeckt-habe/&#34; target=&#34;_blank&#34; &gt;Wie gehe ich mit einer Sicherheitslücke um, die ich entdeckt habe?&lt;/a&gt;«:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Andere Leute davor zu schützen, ist deine Verantwortung, wenn du Kenntnis von einer Schwachstelle hast. Deshalb ist es immer das Richtige – und auch das einzig Richtige – deinen Teil dazu beizutragen, dass die Schwachstelle beseitigt wird.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>jugendhackt.org schreibt in »<a href="https://jugendhackt.org/wie-gehe-ich-mit-einer-sicherheitsluecke-um-die-ich-entdeckt-habe/" target="_blank" >Wie gehe ich mit einer Sicherheitslücke um, die ich entdeckt habe?</a>«:</p>
+<blockquote>
+<p>Andere Leute davor zu schützen, ist deine Verantwortung, wenn du Kenntnis von einer Schwachstelle hast. Deshalb ist es immer das Richtige – und auch das einzig Richtige – deinen Teil dazu beizutragen, dass die Schwachstelle beseitigt wird.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

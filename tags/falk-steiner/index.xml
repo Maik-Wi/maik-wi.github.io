@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>falk steiner on maik.io</title>
+    <link>https://maik.io/tags/falk-steiner/</link>
+    <description>Recent content in falk steiner on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Tue, 03 Nov 2026 21:16:20 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/falk-steiner/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Business Continuity</title>
+      <link>https://maik.io/notes/2026-11-03-business-continuity/</link>
+      <pubDate>Tue, 03 Nov 2026 21:16:20 +0100</pubDate>
+      <guid>https://maik.io/notes/2026-11-03-business-continuity/</guid>
+      <description>&lt;p&gt;Falk Steiner schreibt in »&lt;a href=&#34;https://www.heise.de/meinung/Kommentar-Merz-hohles-Souveraenitaetsversprechen-11510653.html?seite=all&#34; title=&#34;Google-Cloud sei „sicher“: Kanzler-TÜV gegen Expertenmeinungen&#34; target=&#34;_blank&#34; &gt;Google-Cloud sei „sicher“: Kanzler-TÜV gegen Expertenmeinungen&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Die Auswahl des Cloudanbieters ist keine Herzensangelegenheit, sondern eine nüchterne, rationale Abwägung entlang vorab definierter Kriterien. Eines davon ist die Business Continuity. Also die Fähigkeit, den Betrieb im Krisenfall aufrechtzuerhalten. Genau dies ist aber der Pferdefuß der US-Cloudanbieter. Das ist allen Beteiligten längst bewusst.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Keine neue Erkenntnis aber wahr.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Falk Steiner schreibt in »<a href="https://www.heise.de/meinung/Kommentar-Merz-hohles-Souveraenitaetsversprechen-11510653.html?seite=all" title="Google-Cloud sei „sicher“: Kanzler-TÜV gegen Expertenmeinungen" target="_blank" >Google-Cloud sei „sicher“: Kanzler-TÜV gegen Expertenmeinungen</a>« für heise.de:</p>
+<blockquote>
+<p>Die Auswahl des Cloudanbieters ist keine Herzensangelegenheit, sondern eine nüchterne, rationale Abwägung entlang vorab definierter Kriterien. Eines davon ist die Business Continuity. Also die Fähigkeit, den Betrieb im Krisenfall aufrechtzuerhalten. Genau dies ist aber der Pferdefuß der US-Cloudanbieter. Das ist allen Beteiligten längst bewusst.</p>
+</blockquote>
+<p>Keine neue Erkenntnis aber wahr.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Kategorie Hobbyentwickler</title>
+      <link>https://maik.io/notes/2026-06-07-kategorie-hobbyentwickler/</link>
+      <pubDate>Sun, 07 Jun 2026 12:42:53 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-06-07-kategorie-hobbyentwickler/</guid>
+      <description>&lt;p&gt;Falk Steiner schreibt in »&lt;a href=&#34;https://www.heise.de/hintergrund/Missing-Link-Europa-im-Souveraenitaetsdreieck-11320648.html?seite=all&#34; title=&#34;Missing Link: Europa im Souveränitätsdreieck&#34; target=&#34;_blank&#34; &gt;Missing Link: Europa im Souveränitätsdreieck&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Und immer wieder stellt sich heraus, dass auch Riesen auf den Schultern von Zwergen stehen. Wer sich die „Software Bill of Materials“, die Abhängigkeiten einiger bekannter Anbieter anschaut, wird erstaunt sein, wie oft Bestandteile integriert sind, die eher der Kategorie Hobbyentwickler zuzuordnen sind.&lt;/p&gt;
+&lt;p&gt;Oder von Entwicklern, die weit jenseits des eigenen Rechtskreises agieren.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Das Streben nach Souveränität lässt sich ähnlich betrachten wie das Streben nach Sicherheit. So wie Software immer Sicherheitslücken haben wird, wird es auch immer Abhängigkeiten geben. Entscheidend ist, wie man handelt, wenn solche Lücken oder kritische Abhängigkeiten bekannt werden. Bislang akzeptieren wir sie oder lassen uns von Versprechen beruhigen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Falk Steiner schreibt in »<a href="https://www.heise.de/hintergrund/Missing-Link-Europa-im-Souveraenitaetsdreieck-11320648.html?seite=all" title="Missing Link: Europa im Souveränitätsdreieck" target="_blank" >Missing Link: Europa im Souveränitätsdreieck</a>« für heise.de:</p>
+<blockquote>
+<p>Und immer wieder stellt sich heraus, dass auch Riesen auf den Schultern von Zwergen stehen. Wer sich die „Software Bill of Materials“, die Abhängigkeiten einiger bekannter Anbieter anschaut, wird erstaunt sein, wie oft Bestandteile integriert sind, die eher der Kategorie Hobbyentwickler zuzuordnen sind.</p>
+<p>Oder von Entwicklern, die weit jenseits des eigenen Rechtskreises agieren.</p>
+</blockquote>
+<p>Das Streben nach Souveränität lässt sich ähnlich betrachten wie das Streben nach Sicherheit. So wie Software immer Sicherheitslücken haben wird, wird es auch immer Abhängigkeiten geben. Entscheidend ist, wie man handelt, wenn solche Lücken oder kritische Abhängigkeiten bekannt werden. Bislang akzeptieren wir sie oder lassen uns von Versprechen beruhigen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Bayerischen souveränen Arbeitsplatz</title>
+      <link>https://maik.io/notes/2026-05-28-bayerischen-souveraenen-arbeitsplatz/</link>
+      <pubDate>Thu, 28 May 2026 07:01:29 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-05-28-bayerischen-souveraenen-arbeitsplatz/</guid>
+      <description>&lt;p&gt;Falk Steiner schreibt in »&lt;a href=&#34;https://www.heise.de/news/Bayrisches-Digitalministerium-will-Arbeitsplaetze-ohne-Microsoft-11308878.html?seite=all&#34; title=&#34;Bayrisches Digitalministerium will Arbeitsplätze ohne Microsoft&#34; target=&#34;_blank&#34; &gt;Bayrisches Digitalministerium will Arbeitsplätze ohne Microsoft&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Im ersten Schritt soll ein „souveräner Basisarbeitsplatz“ entstehen, mit dem Erfahrungen gesammelt werden sollen. Dabei soll neben Lösungen des Zentrums für Digitale Souveränität (ZenDiS) auch Anwendungen aus der BayernCloudSchule erprobt werden. Daraus soll dann ein modulares Konzept für einen bayerischen souveränen Arbeitsplatz entstehen.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Den Namen LiMux verwendet bewusst niemand. Entscheidend ist außerdem, dass die Lösung bayerisch souverän ist. Ziel ist die Unabhängigkeit von internationalen Partnern und den 15 anderen Bundesländern.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Falk Steiner schreibt in »<a href="https://www.heise.de/news/Bayrisches-Digitalministerium-will-Arbeitsplaetze-ohne-Microsoft-11308878.html?seite=all" title="Bayrisches Digitalministerium will Arbeitsplätze ohne Microsoft" target="_blank" >Bayrisches Digitalministerium will Arbeitsplätze ohne Microsoft</a>« für heise.de:</p>
+<blockquote>
+<p>Im ersten Schritt soll ein „souveräner Basisarbeitsplatz“ entstehen, mit dem Erfahrungen gesammelt werden sollen. Dabei soll neben Lösungen des Zentrums für Digitale Souveränität (ZenDiS) auch Anwendungen aus der BayernCloudSchule erprobt werden. Daraus soll dann ein modulares Konzept für einen bayerischen souveränen Arbeitsplatz entstehen.</p>
+</blockquote>
+<p>Den Namen LiMux verwendet bewusst niemand. Entscheidend ist außerdem, dass die Lösung bayerisch souverän ist. Ziel ist die Unabhängigkeit von internationalen Partnern und den 15 anderen Bundesländern.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Mehrfach deutlich verschärft</title>
+      <link>https://maik.io/notes/2025-09-19-mehrfach-deutlich-verschaerft/</link>
+      <pubDate>Fri, 19 Sep 2025 06:56:08 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-09-19-mehrfach-deutlich-verschaerft/</guid>
+      <description>&lt;p&gt;Falk Steiner schreibt in »&lt;a href=&#34;https://www.heise.de/news/Irland-Ehemalige-Meta-Lobbyistin-wird-Datenschutzbeauftragte-10661867.html&#34; title=&#34;Irland: Ehemalige Meta-Lobbyistin wird Datenschutzbeauftragte | heise online&#34; target=&#34;_blank&#34; &gt;Irland: Ehemalige Meta-Lobbyistin wird Datenschutzbeauftragte&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Auch jenseits der Kritik an Sweeneys Ernennung wird vor allem ein Aspekt in Zukunft eine Rolle spielen: Wie sich die europäischen Datenschutzaufsichtsbehörden bei ihren gemeinsamen Beschlüssen gegenüber den Vorlagen aus Dublin verhalten werden. In einigen Mitgliedstaaten wurden zuletzt ausgesprochen wirtschaftsnahe Datenschutzbeauftragte benannt – was sich auch in den verbindlichen Beschlüssen des Europäischen Datenschutzausschusses widerspiegelt, mit denen die Entscheidungen einzelner Aufsichtsbehörden überstimmt werden können. Das betraf in der Vergangenheit vor allem Irland – die DPC-Entscheidungen wurden mehrfach deutlich verschärft.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Falk Steiner schreibt in »<a href="https://www.heise.de/news/Irland-Ehemalige-Meta-Lobbyistin-wird-Datenschutzbeauftragte-10661867.html" title="Irland: Ehemalige Meta-Lobbyistin wird Datenschutzbeauftragte | heise online" target="_blank" >Irland: Ehemalige Meta-Lobbyistin wird Datenschutzbeauftragte</a>« für heise.de:</p>
+<blockquote>
+<p>Auch jenseits der Kritik an Sweeneys Ernennung wird vor allem ein Aspekt in Zukunft eine Rolle spielen: Wie sich die europäischen Datenschutzaufsichtsbehörden bei ihren gemeinsamen Beschlüssen gegenüber den Vorlagen aus Dublin verhalten werden. In einigen Mitgliedstaaten wurden zuletzt ausgesprochen wirtschaftsnahe Datenschutzbeauftragte benannt – was sich auch in den verbindlichen Beschlüssen des Europäischen Datenschutzausschusses widerspiegelt, mit denen die Entscheidungen einzelner Aufsichtsbehörden überstimmt werden können. Das betraf in der Vergangenheit vor allem Irland – die DPC-Entscheidungen wurden mehrfach deutlich verschärft.</p>
+</blockquote>
+<p>Bricht die europäische Einigkeit jetzt auch beim Datenschutz auseinander?</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Kein positives Signal</title>
+      <link>https://maik.io/notes/2025-04-11-kein-positives-signal/</link>
+      <pubDate>Fri, 11 Apr 2025 21:33:00 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-04-11-kein-positives-signal/</guid>
+      <description>&lt;p&gt;Falk Steiner schreibt in »&lt;a href=&#34;https://www.heise.de/news/Digitale-Souveraenitaet-Bundesinnenministerium-serviert-ZenDiS-Chefin-ab-10349053.html?seite=all&#34; title=&#34;Digitale Souveränität: Bundesinnenministerium serviert ZenDiS-Chefin ab &#34; target=&#34;_blank&#34; &gt;Digitale Souveränität: Bundesinnenministerium serviert ZenDiS-Chefin ab &lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Eine von zwei Geschäftsführern des Zentrums für Digitale Souveränität (ZenDiS), einer bundeseigenen GmbH, ist mit sofortiger Wirkung freigestellt worden. Jutta Horstmann war erst im Oktober 2024 zur Geschäftsführerin des ZenDiS berufen worden, um dort die „Strategie zur Stärkung der Digitalen Souveränität“ weiter voranzutreiben.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Heute Morgen las ich in einer nicht verlinkbaren Veröffentlichung der SZ über die Nachricht. Auch wenn ich ihren Vorgänger sympathischer fand, halte ich diese Entscheidung für unpassend. Die betroffene Person hat in den letzten Monaten einen exzellenten Eindruck hinterlassen. Darüber hinaus senden die ständigen Personalwechsel beim ZenDiS kein positives Signal in Bezug auf digitale Souveränität und den Einsatz von Open Source in der Verwaltung.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Falk Steiner schreibt in »<a href="https://www.heise.de/news/Digitale-Souveraenitaet-Bundesinnenministerium-serviert-ZenDiS-Chefin-ab-10349053.html?seite=all" title="Digitale Souveränität: Bundesinnenministerium serviert ZenDiS-Chefin ab " target="_blank" >Digitale Souveränität: Bundesinnenministerium serviert ZenDiS-Chefin ab </a>« für heise.de:</p>
+<blockquote>
+<p>Eine von zwei Geschäftsführern des Zentrums für Digitale Souveränität (ZenDiS), einer bundeseigenen GmbH, ist mit sofortiger Wirkung freigestellt worden. Jutta Horstmann war erst im Oktober 2024 zur Geschäftsführerin des ZenDiS berufen worden, um dort die „Strategie zur Stärkung der Digitalen Souveränität“ weiter voranzutreiben.</p>
+</blockquote>
+<p>Heute Morgen las ich in einer nicht verlinkbaren Veröffentlichung der SZ über die Nachricht. Auch wenn ich ihren Vorgänger sympathischer fand, halte ich diese Entscheidung für unpassend. Die betroffene Person hat in den letzten Monaten einen exzellenten Eindruck hinterlassen. Darüber hinaus senden die ständigen Personalwechsel beim ZenDiS kein positives Signal in Bezug auf digitale Souveränität und den Einsatz von Open Source in der Verwaltung.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Bullshit-Bingo-Republik</title>
+      <link>https://maik.io/notes/2025-03-28-bullshit-bingo-republik/</link>
+      <pubDate>Fri, 28 Mar 2025 21:35:19 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-03-28-bullshit-bingo-republik/</guid>
+      <description>&lt;p&gt;Falk Steiner schreibt in »&lt;a href=&#34;https://www.heise.de/meinung/Kommentar-zur-Schwarz-Roten-Digitalpolitik-Bullshit-Bingo-reloadad-10331650.html?seite=all&#34; title=&#34;Kommentar zur Schwarz-Roten Digitalpolitik: Bullshit-Bingo reloaded&#34; target=&#34;_blank&#34; &gt;Kommentar zur Schwarz-Roten Digitalpolitik: Bullshit-Bingo reloaded&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Statt echter Digitalpolitik segelt Deutschland mit Schwarz-Rot weiter durch die Bullshit-Bingo-Republik der Reallabor-Leuchttürme.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Falk Steiner schreibt in »<a href="https://www.heise.de/meinung/Kommentar-zur-Schwarz-Roten-Digitalpolitik-Bullshit-Bingo-reloadad-10331650.html?seite=all" title="Kommentar zur Schwarz-Roten Digitalpolitik: Bullshit-Bingo reloaded" target="_blank" >Kommentar zur Schwarz-Roten Digitalpolitik: Bullshit-Bingo reloaded</a>« für heise.de:</p>
+<blockquote>
+<p>Statt echter Digitalpolitik segelt Deutschland mit Schwarz-Rot weiter durch die Bullshit-Bingo-Republik der Reallabor-Leuchttürme.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>US-Souveränität verletzen</title>
+      <link>https://maik.io/notes/2025-02-22-us-souveraenitaet-verletzen/</link>
+      <pubDate>Sat, 22 Feb 2025 19:59:48 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-02-22-us-souveraenitaet-verletzen/</guid>
+      <description>&lt;p&gt;Falk Steiner schreibt in »&lt;a href=&#34;https://www.heise.de/news/DSA-und-Co-US-Praesident-laesst-Digitalgesetze-im-Ausland-pruefen-10292156.html?seite=all&#34; title=&#34;DSA und Co: US-Präsident lässt Digitalgesetze im Ausland prüfen&#34; target=&#34;_blank&#34; &gt;DSA und Co: US-Präsident lässt Digitalgesetze im Ausland prüfen&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Seit 2019, so das Schreiben, hätten verschiedene Handelspartner der USA Digitalsteuern eingeführt, mit denen US-Unternehmen geplündert werden sollten. Außerdem hätten Partner Regeln für digitale Dienste eingeführt, die US-Unternehmen stärker als die eigenen betreffen würden und etwa Kosten für Datenlokalisierung und Transitgebühren bei lokalen Anbietern erzeugen würden. Dies würde die US-Souveränität verletzen, argumentiert der Präsident.Zwar wird nicht exakt aufgeführt, was genau der US-Präsident meint, aber in einem „Fact Sheet“ erläutert das Weiße Haus, was damit auch gemeint ist: angeblich unfaire Praktiken bei der juristischen Behandlung von US-Unternehmen.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Falk Steiner schreibt in »<a href="https://www.heise.de/news/DSA-und-Co-US-Praesident-laesst-Digitalgesetze-im-Ausland-pruefen-10292156.html?seite=all" title="DSA und Co: US-Präsident lässt Digitalgesetze im Ausland prüfen" target="_blank" >DSA und Co: US-Präsident lässt Digitalgesetze im Ausland prüfen</a>« für heise.de:</p>
+<blockquote>
+<p>Seit 2019, so das Schreiben, hätten verschiedene Handelspartner der USA Digitalsteuern eingeführt, mit denen US-Unternehmen geplündert werden sollten. Außerdem hätten Partner Regeln für digitale Dienste eingeführt, die US-Unternehmen stärker als die eigenen betreffen würden und etwa Kosten für Datenlokalisierung und Transitgebühren bei lokalen Anbietern erzeugen würden. Dies würde die US-Souveränität verletzen, argumentiert der Präsident.Zwar wird nicht exakt aufgeführt, was genau der US-Präsident meint, aber in einem „Fact Sheet“ erläutert das Weiße Haus, was damit auch gemeint ist: angeblich unfaire Praktiken bei der juristischen Behandlung von US-Unternehmen.</p>
+</blockquote>
+<p>Es ist erstaunlich, dass #TheOrangeGuy und seine Unterstützer nicht begreifen, dass es bei Verordnungen wie dem DMA oder der DSGVO nicht um die Bevorzugung europäischer Dienste geht, sondern darum, einheitliche Standards zu etablieren.</p>
+<p>Wir in Europa sollten uns davon nicht abbringen lassen. Schließlich zwingt niemand US-Unternehmen dazu, ihre Dienste hier anzubieten.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Der technische Abstand</title>
+      <link>https://maik.io/notes/2025-01-16-der-technische-abstand/</link>
+      <pubDate>Thu, 16 Jan 2025 06:57:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-01-16-der-technische-abstand/</guid>
+      <description>&lt;p&gt;Während die Europäische Kommission nur wenig Dringlichkeit für eine stärkere digitale Souveränität sieht, spüren Unternehmen aufgrund ihrer Abhängigkeiten einen deutlich stärkeren Druck.&lt;/p&gt;
+&lt;p&gt;Falk Steiner schreibt in »&lt;a href=&#34;https://www.heise.de/news/Abhaengigkeit-von-USA-und-China-Deutsche-Wirtschaft-will-digitale-Souveraenitaet-10244453.html?seite=all&#34; title=&#34;Abhängigkeit von USA und China: Deutsche Wirtschaft will digitale Souveränität&#34; target=&#34;_blank&#34; &gt;Abhängigkeit von USA und China: Deutsche Wirtschaft will digitale Souveränität&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Fast alle vom Bitkom befragten Unternehmen (95 Prozent) halten den Ausgang der US-Präsidentschaftswahl für einen Anlass, neu auf Beziehungen zu schauen. Die Hälfte meint, dass sie ihre Lieferketten angesichts der Regierung Trump II wohl ändern müsse. Forscher der Stiftung Wissenschaft und Politik sind zu dem Schluss gekommen, dass es für Europa vorerst darum gehen müsse, &amp;ldquo;möglichst gute Deals&amp;rdquo; mit Trump zu erreichen. Mittelfristig müsse der technische Abstand zu den USA wieder verringert werden, was eine schwierige Aufgabe sei.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Während die Europäische Kommission nur wenig Dringlichkeit für eine stärkere digitale Souveränität sieht, spüren Unternehmen aufgrund ihrer Abhängigkeiten einen deutlich stärkeren Druck.</p>
+<p>Falk Steiner schreibt in »<a href="https://www.heise.de/news/Abhaengigkeit-von-USA-und-China-Deutsche-Wirtschaft-will-digitale-Souveraenitaet-10244453.html?seite=all" title="Abhängigkeit von USA und China: Deutsche Wirtschaft will digitale Souveränität" target="_blank" >Abhängigkeit von USA und China: Deutsche Wirtschaft will digitale Souveränität</a>« für heise.de:</p>
+<blockquote>
+<p>Fast alle vom Bitkom befragten Unternehmen (95 Prozent) halten den Ausgang der US-Präsidentschaftswahl für einen Anlass, neu auf Beziehungen zu schauen. Die Hälfte meint, dass sie ihre Lieferketten angesichts der Regierung Trump II wohl ändern müsse. Forscher der Stiftung Wissenschaft und Politik sind zu dem Schluss gekommen, dass es für Europa vorerst darum gehen müsse, &ldquo;möglichst gute Deals&rdquo; mit Trump zu erreichen. Mittelfristig müsse der technische Abstand zu den USA wieder verringert werden, was eine schwierige Aufgabe sei.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Kein Recht auf Datenschutz</title>
+      <link>https://maik.io/notes/2024-09-29-kein-recht-auf-datenschutz/</link>
+      <pubDate>Sun, 29 Sep 2024 19:18:33 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-09-29-kein-recht-auf-datenschutz/</guid>
+      <description>&lt;p&gt;Falk Steiner schreibt in »&lt;a href=&#34;https://www.heise.de/news/Bundesrat-draengt-auf-IP-Vorratsdatenspeicherung-9955586.html?seite=all&#34; title=&#34;Bundesrat drängt auf IP-Vorratsdatenspeicherung​ vom 27.09.24, 12:12&#34; target=&#34;_blank&#34; &gt;Bundesrat drängt auf IP-Vorratsdatenspeicherung​&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Den Antrag hatte Hessen im April eingebracht. Dessen Ministerpräsident Boris Rhein (CDU) sagte am Vormittag im Plenum des Bundesrates: Seit September 2022 seien 38.000 Verfahren gegen Straftäter nicht weiterverfolgt worden, weil es keine IP-Adressen-Speicherung gegeben habe. Das dürfe angesichts dessen, was der Europäische Gerichtshof für zulässig erklärt habe, ein untragbarer Zustand: „Kinderschänder haben kein Recht auf Datenschutz.“ Die entsetzlichen Taten seien ein Massenphänomen, sagte Rhein unter Bezug auf die Ermittlungen gegen die Plattform Elysium mit insgesamt 111.000 Nutzern. Es sei reiner Zufall gewesen, dass Elysium durch einen der speichernden Provider abgeschaltet werden konnte.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Falk Steiner schreibt in »<a href="https://www.heise.de/news/Bundesrat-draengt-auf-IP-Vorratsdatenspeicherung-9955586.html?seite=all" title="Bundesrat drängt auf IP-Vorratsdatenspeicherung​ vom 27.09.24, 12:12" target="_blank" >Bundesrat drängt auf IP-Vorratsdatenspeicherung​</a>« für heise.de:</p>
+<blockquote>
+<p>Den Antrag hatte Hessen im April eingebracht. Dessen Ministerpräsident Boris Rhein (CDU) sagte am Vormittag im Plenum des Bundesrates: Seit September 2022 seien 38.000 Verfahren gegen Straftäter nicht weiterverfolgt worden, weil es keine IP-Adressen-Speicherung gegeben habe. Das dürfe angesichts dessen, was der Europäische Gerichtshof für zulässig erklärt habe, ein untragbarer Zustand: „Kinderschänder haben kein Recht auf Datenschutz.“ Die entsetzlichen Taten seien ein Massenphänomen, sagte Rhein unter Bezug auf die Ermittlungen gegen die Plattform Elysium mit insgesamt 111.000 Nutzern. Es sei reiner Zufall gewesen, dass Elysium durch einen der speichernden Provider abgeschaltet werden konnte.</p>
+</blockquote>
+<p>Mit der Aussage „Kinderschänder haben kein Recht auf Datenschutz&quot; ignoriert Boris Rhein, dass dadurch auch das Recht auf Datenschutz für unschuldige Menschen ausgehebelt wird.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Versehentlich Millionen Passwörter</title>
+      <link>https://maik.io/notes/2024-09-29-versehentlich-millionen-passwoerter/</link>
+      <pubDate>Sun, 29 Sep 2024 19:14:54 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-09-29-versehentlich-millionen-passwoerter/</guid>
+      <description>&lt;p&gt;Falk Steiner schreibt in »&lt;a href=&#34;https://www.heise.de/news/Passwoerter-im-Klartext-Meta-muss-91-Millionen-Euro-zahlen-9955698.html?seite=all&#34; title=&#34;Wegen Passwörtern im Klartext: Meta muss 91 Millionen Euro zahlen​&#34; target=&#34;_blank&#34; &gt;Meta muss 91 Millionen Euro zahlen​&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Im Jahr 2019 zeigte die Firma selbst an, dass sie versehentlich Millionen Passwörter für Facebook- und Instagram-Nutzer im Klartext gespeichert hatte.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Falk Steiner schreibt in »<a href="https://www.heise.de/news/Passwoerter-im-Klartext-Meta-muss-91-Millionen-Euro-zahlen-9955698.html?seite=all" title="Wegen Passwörtern im Klartext: Meta muss 91 Millionen Euro zahlen​" target="_blank" >Meta muss 91 Millionen Euro zahlen​</a>« für heise.de:</p>
+<blockquote>
+<p>Im Jahr 2019 zeigte die Firma selbst an, dass sie versehentlich Millionen Passwörter für Facebook- und Instagram-Nutzer im Klartext gespeichert hatte.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Wissen denn wirklich</title>
+      <link>https://maik.io/notes/2024-09-26-wissen-denn-wirklich/</link>
+      <pubDate>Thu, 26 Sep 2024 19:54:47 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-09-26-wissen-denn-wirklich/</guid>
+      <description>&lt;p&gt;Falk Steiner schreibt in »&lt;a href=&#34;https://www.heise.de/news/Cybersicherheit-Es-geht-um-die-Wurst-9954918.html?seite=all&#34; title=&#34;Cybersicherheit: Es geht um die Wurst&#34; target=&#34;_blank&#34; &gt;Cybersicherheit: &amp;ldquo;Es geht um die Wurst&amp;rdquo;&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Daher müssten vor allem die neuen EU-Regelwerke NIS2 und Cyber Resilience Act, die sie als Zwillinge begreife, praktisch mit Leben gefüllt werden. Unternehmen würden mit modernen Methoden wie konsequenter Nutzung einer Software Bill of Materials (BOM) deutliche Verbesserungen bei der IT-Sicherheit erzielen. &amp;ldquo;Wie viele Hersteller wissen denn wirklich, welche Libraries in welchen Versionen in ihren Produkten verbaut sind?&amp;rdquo;, fragt Plattner mit Blick auf Software-Lieferketten.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Falk Steiner schreibt in »<a href="https://www.heise.de/news/Cybersicherheit-Es-geht-um-die-Wurst-9954918.html?seite=all" title="Cybersicherheit: Es geht um die Wurst" target="_blank" >Cybersicherheit: &ldquo;Es geht um die Wurst&rdquo;</a>« für heise.de:</p>
+<blockquote>
+<p>Daher müssten vor allem die neuen EU-Regelwerke NIS2 und Cyber Resilience Act, die sie als Zwillinge begreife, praktisch mit Leben gefüllt werden. Unternehmen würden mit modernen Methoden wie konsequenter Nutzung einer Software Bill of Materials (BOM) deutliche Verbesserungen bei der IT-Sicherheit erzielen. &ldquo;Wie viele Hersteller wissen denn wirklich, welche Libraries in welchen Versionen in ihren Produkten verbaut sind?&rdquo;, fragt Plattner mit Blick auf Software-Lieferketten.</p>
+</blockquote>
+<p>Ich möchte das betonen, da ich eine ähnliche Empfindung habe.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

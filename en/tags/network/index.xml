@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>network on maik.io</title>
+    <link>https://maik.io/en/tags/network/</link>
+    <description>Recent content in network on maik.io</description>
+    <generator>maik.io</generator>
+    <language>en</language>
+    <lastBuildDate>Sat, 29 Mar 2025 10:12:32 +0000</lastBuildDate>
+    <atom:link href="https://maik.io/en/tags/network/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>MacsyZones</title>
+      <link>https://maik.io/en/notes/2025-03-29-macsyzones/</link>
+      <pubDate>Sat, 29 Mar 2025 10:12:32 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2025-03-29-macsyzones/</guid>
+      <description>&lt;p&gt;If macOS’s built-in window-management features aren’t enough, &lt;a href=&#34;https://macsyzones.com/&#34; title=&#34;MacsyZones, FancyZones for macOS&#34; target=&#34;_blank&#34; &gt;MacsyZones&lt;/a&gt; offers a promising alternative. This open-source window manager lets you organize windows much like on Windows, but with extended customization options. The source code is available at &lt;a href=&#34;https://github.com/rohanrhu/MacsyZones&#34; target=&#34;_blank&#34; &gt;öffentlich zugänglich&lt;/a&gt;, and the software can be purchased to support further development.&lt;/p&gt;
+&lt;p&gt;The text was automatically translated from German into English. The German quotations were also translated in sense.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>If macOS’s built-in window-management features aren’t enough, <a href="https://macsyzones.com/" title="MacsyZones, FancyZones for macOS" target="_blank" >MacsyZones</a> offers a promising alternative. This open-source window manager lets you organize windows much like on Windows, but with extended customization options. The source code is available at <a href="https://github.com/rohanrhu/MacsyZones" target="_blank" >öffentlich zugänglich</a>, and the software can be purchased to support further development.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>netbeep</title>
+      <link>https://maik.io/en/notes/2024-08-10-netbeep/</link>
+      <pubDate>Sat, 10 Aug 2024 05:53:32 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2024-08-10-netbeep/</guid>
+      <description>&lt;p&gt;&amp;ldquo;&lt;a href=&#34;https://github.com/combatwombat/netbeep?tab=readme-ov-file&#34; title=&#34;GitHub - combatwombat/netbeep: Chrome and Firefox extension to play sounds on network requests, depending on request type and file size. vom &#34; target=&#34;_blank&#34; &gt;netbeep&lt;/a&gt;&amp;rdquo; is an entertaining and useless browser extension for Chrome and Firefox. It plays sounds as soon as network traffic occurs while a page is loading. That said, one wonders why they didn&amp;rsquo;t include the nostalgic sounds of old modems.&lt;/p&gt;
+&lt;p&gt;The text was automatically translated from German into English. The German quotations were also translated in sense.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>&ldquo;<a href="https://github.com/combatwombat/netbeep?tab=readme-ov-file" title="GitHub - combatwombat/netbeep: Chrome and Firefox extension to play sounds on network requests, depending on request type and file size. vom " target="_blank" >netbeep</a>&rdquo; is an entertaining and useless browser extension for Chrome and Firefox. It plays sounds as soon as network traffic occurs while a page is loading. That said, one wonders why they didn&rsquo;t include the nostalgic sounds of old modems.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Adguard DNS</title>
+      <link>https://maik.io/en/notes/2019-01-01-adguard-dns/</link>
+      <pubDate>Tue, 01 Jan 2019 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2019-01-01-adguard-dns/</guid>
+      <description>&lt;p&gt;Not yet another DNS.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;code&gt;176.103.130.130&lt;/code&gt; or &lt;code&gt;176.103.130.131&lt;/code&gt; for &amp;ldquo;Default&amp;rdquo;;&lt;/p&gt;
+&lt;p&gt;&lt;code&gt;176.103.130.132&lt;/code&gt; or &lt;code&gt;176.103.130.134&lt;/code&gt; for &amp;ldquo;Family protection&amp;rdquo;.&lt;/p&gt;
+&lt;p&gt;DNS-over-TLS:&lt;br&gt;
+Use &lt;code&gt;dns.adguard.com&lt;/code&gt; string for &amp;ldquo;Default&amp;rdquo; or dns-&lt;code&gt;family.adguard.com&lt;/code&gt; for &amp;ldquo;Family protection&amp;rdquo;.&lt;/p&gt;
+&lt;p&gt;DNS-over-HTTPS:&lt;br&gt;
+Use &lt;code&gt;https://dns.adguard.com/dns-query&lt;/code&gt; for &amp;ldquo;Default&amp;rdquo; and &lt;code&gt;https://dns-family.adguard.com/dns-query&lt;/code&gt; for &amp;ldquo;Family protection&amp;rdquo; mode.&lt;br&gt;
+– Vasily Bagirov on &lt;a href=&#34;https://adguard.com/en/blog/adguard-dns-announcement/&#34; target=&#34;_blank&#34; &gt;18. Dezember 2018&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;The text was automatically translated from German into English. The German quotations were also translated in sense.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Not yet another DNS.</p>
+<blockquote>
+<p><code>176.103.130.130</code> or <code>176.103.130.131</code> for &ldquo;Default&rdquo;;</p>
+<p><code>176.103.130.132</code> or <code>176.103.130.134</code> for &ldquo;Family protection&rdquo;.</p>
+<p>DNS-over-TLS:<br>
+Use <code>dns.adguard.com</code> string for &ldquo;Default&rdquo; or dns-<code>family.adguard.com</code> for &ldquo;Family protection&rdquo;.</p>
+<p>DNS-over-HTTPS:<br>
+Use <code>https://dns.adguard.com/dns-query</code> for &ldquo;Default&rdquo; and <code>https://dns-family.adguard.com/dns-query</code> for &ldquo;Family protection&rdquo; mode.<br>
+– Vasily Bagirov on <a href="https://adguard.com/en/blog/adguard-dns-announcement/" target="_blank" >18. Dezember 2018</a></p>
+</blockquote>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

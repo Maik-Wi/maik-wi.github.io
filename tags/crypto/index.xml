@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>crypto on maik.io</title>
+    <link>https://maik.io/tags/crypto/</link>
+    <description>Recent content in crypto on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Sun, 08 Sep 2024 07:33:00 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/crypto/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Lücke in einer Krypto-Bibliothek</title>
+      <link>https://maik.io/notes/2024-09-08-luecke-in-einer-krypto-bibliothek/</link>
+      <pubDate>Sun, 08 Sep 2024 07:33:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-09-08-luecke-in-einer-krypto-bibliothek/</guid>
+      <description>&lt;p&gt;Dirk Knop schreibt in »&lt;a href=&#34;https://www.heise.de/news/Yubikey-Cloning-Angriff-Offenbar-moeglich-aber-nicht-trivial-9856972.html?seite=all&#34; title=&#34;Yubikey: Cloning-Angriff über Seitenkanal&#34; target=&#34;_blank&#34; &gt;Yubikey: Cloning-Angriff über Seitenkanal&lt;/a&gt;« für heise.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Der Hersteller Yubico hat eine Sicherheitsmitteilung zu der Schwachstelle herausgegeben und ordnet sie darin ein. Der Fehler geht auf eine Lücke in einer Krypto-Bibliothek von Infineon zurück, die Yubico in den alten Firmware-Versionen einsetzt. &amp;ldquo;Angreifer können das Problem ausnutzen als Teil eines fortschrittlichen und gezielten Angriffs, um private Schlüssel wiederherzustellen&amp;rdquo;, erklären die Entwickler von Yubico.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Dirk Knop schreibt in »<a href="https://www.heise.de/news/Yubikey-Cloning-Angriff-Offenbar-moeglich-aber-nicht-trivial-9856972.html?seite=all" title="Yubikey: Cloning-Angriff über Seitenkanal" target="_blank" >Yubikey: Cloning-Angriff über Seitenkanal</a>« für heise.de</p>
+<blockquote>
+<p>Der Hersteller Yubico hat eine Sicherheitsmitteilung zu der Schwachstelle herausgegeben und ordnet sie darin ein. Der Fehler geht auf eine Lücke in einer Krypto-Bibliothek von Infineon zurück, die Yubico in den alten Firmware-Versionen einsetzt. &ldquo;Angreifer können das Problem ausnutzen als Teil eines fortschrittlichen und gezielten Angriffs, um private Schlüssel wiederherzustellen&rdquo;, erklären die Entwickler von Yubico.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Cryptokitties</title>
+      <link>https://maik.io/notes/2017-12-11-cryptokitties/</link>
+      <pubDate>Mon, 11 Dec 2017 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2017-12-11-cryptokitties/</guid>
+      <description>&lt;p&gt;golem.de schreibt in »&lt;a href=&#34;https://www.golem.de/news/cryptokitties-mein-leben-als-kryptokatzenzuechter-1712-131588.html&#34; target=&#34;_blank&#34; &gt;Mein Leben als Kryptokatzenzüchter&lt;/a&gt;«:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Der Grund für die teils hohen Preise im Spiel ergibt sich aus der zugrundeliegenden Technik und dem Erfolg von Cryptokitties.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Das moderne Pokémonkarten sammeln 🧑‍💻&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>golem.de schreibt in »<a href="https://www.golem.de/news/cryptokitties-mein-leben-als-kryptokatzenzuechter-1712-131588.html" target="_blank" >Mein Leben als Kryptokatzenzüchter</a>«:</p>
+<blockquote>
+<p>Der Grund für die teils hohen Preise im Spiel ergibt sich aus der zugrundeliegenden Technik und dem Erfolg von Cryptokitties.</p>
+</blockquote>
+<p>Das moderne Pokémonkarten sammeln 🧑‍💻</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Nicht vorbei gehen</title>
+      <link>https://maik.io/notes/2017-09-03-nicht-vorbei-gehen/</link>
+      <pubDate>Sun, 03 Sep 2017 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2017-09-03-nicht-vorbei-gehen/</guid>
+      <description>&lt;p&gt;finanzmarktwelt.de schreibt in »&lt;a href=&#34;https://finanzmarktwelt.de/bitcoin-blase-eine-antwort-an-die-kritiker-67515/&#34; target=&#34;_blank&#34; &gt;Bitcoin-Blase: eine Antwort an die Kritiker&lt;/a&gt;«:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Bitcoins seien wie Windows 98 – der technische Fortschritt werde auch an den Kryptowährungen nicht vorbeigehen.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Der Artikel ist nicht sonderlich informativ, aber das Zitat gilt es zu sichern.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>finanzmarktwelt.de schreibt in »<a href="https://finanzmarktwelt.de/bitcoin-blase-eine-antwort-an-die-kritiker-67515/" target="_blank" >Bitcoin-Blase: eine Antwort an die Kritiker</a>«:</p>
+<blockquote>
+<p>Bitcoins seien wie Windows 98 – der technische Fortschritt werde auch an den Kryptowährungen nicht vorbeigehen.</p>
+</blockquote>
+<p>Der Artikel ist nicht sonderlich informativ, aber das Zitat gilt es zu sichern.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

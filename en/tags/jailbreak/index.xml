@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>jailbreak on maik.io</title>
+    <link>https://maik.io/en/tags/jailbreak/</link>
+    <description>Recent content in jailbreak on maik.io</description>
+    <generator>maik.io</generator>
+    <language>en</language>
+    <lastBuildDate>Fri, 21 Nov 2025 17:15:12 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/en/tags/jailbreak/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Stylistic camouflage</title>
+      <link>https://maik.io/en/notes/2025-11-21-25-stilistische-tarnung/</link>
+      <pubDate>Fri, 21 Nov 2025 17:15:12 +0200</pubDate>
+      <guid>https://maik.io/en/notes/2025-11-21-25-stilistische-tarnung/</guid>
+      <description>&lt;blockquote&gt;
+&lt;p&gt;Die Kunst ist eine Tochter der Freiheit.
+– Friedrich Schiller.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;One of the studies, »&lt;a href=&#34;https://arxiv.org/abs/2511.15304&#34; title=&#34;[2511.15304] Adversarial Poetry as a Universal Single-Turn Jailbreak Mechanism in Large Language Models&#34; target=&#34;_blank&#34; &gt;Adversarial Poetry as a Universal Single-Turn Jailbreak Mechanism in Large Language Models&lt;/a&gt;« by Bisconti et al., shows that this freedom becomes a problem for many AI models. As soon as queries are made in poetic form, even modern systems respond with significantly less restraint. The researchers found that verse-like “adversarial poetry” prompts significantly weaken the security technology of various models and are effective solely through stylistic camouflage.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<blockquote>
+<p>Die Kunst ist eine Tochter der Freiheit.
+– Friedrich Schiller.</p>
+</blockquote>
+<p>One of the studies, »<a href="https://arxiv.org/abs/2511.15304" title="[2511.15304] Adversarial Poetry as a Universal Single-Turn Jailbreak Mechanism in Large Language Models" target="_blank" >Adversarial Poetry as a Universal Single-Turn Jailbreak Mechanism in Large Language Models</a>« by Bisconti et al., shows that this freedom becomes a problem for many AI models. As soon as queries are made in poetic form, even modern systems respond with significantly less restraint. The researchers found that verse-like “adversarial poetry” prompts significantly weaken the security technology of various models and are effective solely through stylistic camouflage.</p>
+<p>The results suggest that not only content but also forms of expression are relevant to security. Poems, rhymes, or metaphors create a linguistic ambiguity that bypasses many filters. The study thus reveals an unexpected vulnerability in the design of current AI systems and shows that creativity can have not only aesthetic but also technical consequences.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>92 %</title>
+      <link>https://maik.io/en/notes/2025-11-07-92-prozent/</link>
+      <pubDate>Fri, 07 Nov 2025 19:57:28 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2025-11-07-92-prozent/</guid>
+      <description>&lt;p&gt;Cisco&amp;rsquo;s study &amp;ldquo;&lt;a href=&#34;https://arxiv.org/pdf/2511.03247&#34; target=&#34;_blank&#34; &gt;Death by a Thousand Prompts: Open Model Vulnerability Analysis&lt;/a&gt;&amp;rdquo; shows that so‑called multi‑turn jailbreaks against open AI models (Open-Weight-LLMs) succeed in up to 92% of cases, revealing serious security vulnerabilities in their architecture.&lt;/p&gt;
+&lt;p&gt;The text was automatically translated from German into English. The German quotations were also translated in sense.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Cisco&rsquo;s study &ldquo;<a href="https://arxiv.org/pdf/2511.03247" target="_blank" >Death by a Thousand Prompts: Open Model Vulnerability Analysis</a>&rdquo; shows that so‑called multi‑turn jailbreaks against open AI models (Open-Weight-LLMs) succeed in up to 92% of cases, revealing serious security vulnerabilities in their architecture.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

@@ -1,0 +1,304 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>espionage on maik.io</title>
+    <link>https://maik.io/tags/espionage/</link>
+    <description>Recent content in espionage on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Mon, 07 Dec 2026 17:21:12 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/espionage/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Angriffe erschweren</title>
+      <link>https://maik.io/notes/2026-12-07-angriffe-erschweren/</link>
+      <pubDate>Mon, 07 Dec 2026 17:21:12 +0100</pubDate>
+      <guid>https://maik.io/notes/2026-12-07-angriffe-erschweren/</guid>
+      <description>&lt;p&gt;Mike Faust unter schreibt in »&lt;a href=&#34;https://www.golem.de/news/cyberangriffe-auf-us-behoerden-verwendetes-ki-tool-fuehrt-nach-china-2612-216070.html&#34; title=&#34;Cyberangriffe auf US-Behörden: Verwendetes KI-Tool führt nach China - Golem&#34; target=&#34;_blank&#34; &gt;Cyberangriffe auf US-Behörden: Verwendetes KI-Tool führt nach China&lt;/a&gt;« für golem.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Artex wurde dem Bericht zufolge im Sommer 2026 von einem chinesischen Entwickler veröffentlicht und ursprünglich zur Abwehr von Cyberangriffen konzipiert. Inzwischen nutzen Angreifer das quelloffene Framework jedoch für eigene Operationen. Es kann bekannte, noch nicht geschlossene Sicherheitslücken bei zahlreichen potenziellen Zielen gleichzeitig oder in kurzer Folge angreifen.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Mike Faust unter schreibt in »<a href="https://www.golem.de/news/cyberangriffe-auf-us-behoerden-verwendetes-ki-tool-fuehrt-nach-china-2612-216070.html" title="Cyberangriffe auf US-Behörden: Verwendetes KI-Tool führt nach China - Golem" target="_blank" >Cyberangriffe auf US-Behörden: Verwendetes KI-Tool führt nach China</a>« für golem.de:</p>
+<blockquote>
+<p>Artex wurde dem Bericht zufolge im Sommer 2026 von einem chinesischen Entwickler veröffentlicht und ursprünglich zur Abwehr von Cyberangriffen konzipiert. Inzwischen nutzen Angreifer das quelloffene Framework jedoch für eigene Operationen. Es kann bekannte, noch nicht geschlossene Sicherheitslücken bei zahlreichen potenziellen Zielen gleichzeitig oder in kurzer Folge angreifen.</p>
+</blockquote>
+<p>Angesichts der wiederholten Angriffe auf Regierungseinrichtungen stellt sich die Frage, warum deren Dienste überhaupt weltweit erreichbar sein müssen und der Zugriff nicht auf IP-Adressen aus Deutschland beschränkt wird.</p>
+<p>Eine solche Beschränkung bietet keine vollständige Sicherheit. Angreifer könnten etwa einen Proxyserver in Deutschland beziehungsweise dem jeweiligen Lamd nutzen und so die Beschränkung umgehen. Dennoch würde es solche Angriffe erschweren und möglicherweise früher erkennbar machen.</p>
+<p>Welchen Mehrwert es hat, dass staatliche Dienste auch außerhalb des jeweiligen Landes erreichbar sind, bleibt mir unklar.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Nicht so sicher</title>
+      <link>https://maik.io/notes/2026-04-22-nicht-so-sicher/</link>
+      <pubDate>Wed, 22 Apr 2026 06:14:37 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-04-22-nicht-so-sicher/</guid>
+      <description>&lt;p&gt;Es stellt sich raus, Signal ist doch gar &lt;a href=&#34;https://www.spiegel.de/politik/deutschland/phishing-alarm-in-berliner-regierungsviertel-julia-kloeckner-opfer-des-signal-hacks-a-7f5fc795-d0c2-4325-b726-4109531270bc&#34; title=&#34;Bundestagspräsidentin Klöckner ist Opfer des Signal-Hacks&#34; target=&#34;_blank&#34; &gt;nicht so sicher&lt;/a&gt;. Zwar ist hier erneut menschliches versagen das einfallstor aber trotzdem bemerkenswert, da der Messenger als sicher behandelt wird. Sicher im Sinne der verschlüsselung vielleicht, aber was genau hat er getan damit man sich nicht als Support ausgeben kann? Was hat er genau getan um seine User zu informieren?&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Es stellt sich raus, Signal ist doch gar <a href="https://www.spiegel.de/politik/deutschland/phishing-alarm-in-berliner-regierungsviertel-julia-kloeckner-opfer-des-signal-hacks-a-7f5fc795-d0c2-4325-b726-4109531270bc" title="Bundestagspräsidentin Klöckner ist Opfer des Signal-Hacks" target="_blank" >nicht so sicher</a>. Zwar ist hier erneut menschliches versagen das einfallstor aber trotzdem bemerkenswert, da der Messenger als sicher behandelt wird. Sicher im Sinne der verschlüsselung vielleicht, aber was genau hat er getan damit man sich nicht als Support ausgeben kann? Was hat er genau getan um seine User zu informieren?</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Aus der Distanz</title>
+      <link>https://maik.io/notes/2025-12-20-aus-der-distanz/</link>
+      <pubDate>Sat, 20 Dec 2025 07:58:35 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-12-20-aus-der-distanz/</guid>
+      <description>&lt;p&gt;Bei den Anschlägen vom 11. September brauchte es noch einige Extremisten, die ein Verkehrsmittel kaperten. Heute kann &lt;a href=&#34;https://www.golem.de/news/frankreich-ermittelt-hacking-versuch-auf-2-000-personen-faehre-2512-203434.html&#34; title=&#34;Frankreich ermittelt: Verdächtige auf 2.000-Personen-Fähre mit Malware erwischt - Golem.de&#34; target=&#34;_blank&#34; &gt;Vergleichbares&lt;/a&gt; aus der Distanz geschehen, gesteuert vom Homeoffice aus.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Bei den Anschlägen vom 11. September brauchte es noch einige Extremisten, die ein Verkehrsmittel kaperten. Heute kann <a href="https://www.golem.de/news/frankreich-ermittelt-hacking-versuch-auf-2-000-personen-faehre-2512-203434.html" title="Frankreich ermittelt: Verdächtige auf 2.000-Personen-Fähre mit Malware erwischt - Golem.de" target="_blank" >Vergleichbares</a> aus der Distanz geschehen, gesteuert vom Homeoffice aus.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Across npm and PyPI</title>
+      <link>https://maik.io/notes/2025-08-04-across-npm-and-pypi/</link>
+      <pubDate>Mon, 04 Aug 2025 07:11:23 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-08-04-across-npm-and-pypi/</guid>
+      <description>&lt;p&gt;Sonatype berichtet in einem aktuellen Whitepaper über eine auffällige Zunahme von Malware-Funden in Open-Source-Artefakten. In der Analyse »&lt;a href=&#34;https://www.sonatype.com/blog/sonatype-uncovers-global-espionage-campaign-in-open-source-ecosystems&#34; title=&#34;Sonatype uncovers global espionage campaign in open source ecosystems&#34; target=&#34;_blank&#34; &gt;Sonatype uncovers global espionage campaign in open source ecosystems&lt;/a&gt;« schreibt das Unternehmen auf sonatype.com auf, wie viele infizierte Pakete sie gezählt haben.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Between January and July 2025, Sonatype blocked 234 unique malware packages traced to Lazarus across npm and PyPI. These packages mimic popular developer tools but function as espionage implants, designed to steal secrets, profile hosts, and open persistent backdoors into critical infrastructure. The campaign reveals over 36,000 potential victims — and counting.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Sonatype berichtet in einem aktuellen Whitepaper über eine auffällige Zunahme von Malware-Funden in Open-Source-Artefakten. In der Analyse »<a href="https://www.sonatype.com/blog/sonatype-uncovers-global-espionage-campaign-in-open-source-ecosystems" title="Sonatype uncovers global espionage campaign in open source ecosystems" target="_blank" >Sonatype uncovers global espionage campaign in open source ecosystems</a>« schreibt das Unternehmen auf sonatype.com auf, wie viele infizierte Pakete sie gezählt haben.</p>
+<blockquote>
+<p>Between January and July 2025, Sonatype blocked 234 unique malware packages traced to Lazarus across npm and PyPI. These packages mimic popular developer tools but function as espionage implants, designed to steal secrets, profile hosts, and open persistent backdoors into critical infrastructure. The campaign reveals over 36,000 potential victims — and counting.</p>
+</blockquote>
+<p>Es zeigt die zunehmende Gefahr von systematisch die Angriffe auf das Open-Source-Ökosystem.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>access to keys</title>
+      <link>https://maik.io/notes/2025-07-22-access-to-keys/</link>
+      <pubDate>Tue, 22 Jul 2025 07:54:03 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-07-22-access-to-keys/</guid>
+      <description>&lt;p&gt;Ellen Nakashima, Yvonne Wingett Sanchez und Joseph Menn schreiben in »&lt;a href=&#34;https://www.washingtonpost.com/technology/2025/07/20/microsoft-sharepoint-hack/&#34; title=&#34;Global hack on Microsoft product hits U.S., state agencies, researchers say - The Washington Post&#34; target=&#34;_blank&#34; &gt;Global hack on Microsoft product hits U.S., state agencies, researchers say&lt;/a&gt;« für washingtonpost.com:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;What’s also alarming, researchers said, is that the hackers have gained access to keys that may allow them to regain entry even after a system is patched.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Mal wieder wurde eine Sicherheitslücke in Microsofts Software ausgenutzt. Und natürlich gilt: Kein System ist völlig sicher. Aber wenn fast alle dieselbe Software verwenden, wird aus einem Fehler ein flächendeckendes Risiko. Genau das ist bei Microsoft Office, Sharepoint oder Windows der Fall.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Ellen Nakashima, Yvonne Wingett Sanchez und Joseph Menn schreiben in »<a href="https://www.washingtonpost.com/technology/2025/07/20/microsoft-sharepoint-hack/" title="Global hack on Microsoft product hits U.S., state agencies, researchers say - The Washington Post" target="_blank" >Global hack on Microsoft product hits U.S., state agencies, researchers say</a>« für washingtonpost.com:</p>
+<blockquote>
+<p>What’s also alarming, researchers said, is that the hackers have gained access to keys that may allow them to regain entry even after a system is patched.</p>
+</blockquote>
+<p>Mal wieder wurde eine Sicherheitslücke in Microsofts Software ausgenutzt. Und natürlich gilt: Kein System ist völlig sicher. Aber wenn fast alle dieselbe Software verwenden, wird aus einem Fehler ein flächendeckendes Risiko. Genau das ist bei Microsoft Office, Sharepoint oder Windows der Fall.</p>
+<p>Dass eine so dominante Software ein Sicherheitsproblem darstellt, ist kein Zufall, sondern eine direkte Folge der Marktkonzentration. Ein Monokultur-System ist effizient, aber fragil. Microsofts Stellung auf dem Markt ist nicht Ergebnis überlegener Technik, sondern jahrzehntelanger Abhängigkeiten.</p>
+<p>Digitale Souveränität beginnt mit Vielfalt. Wer ernsthaft über Sicherheit spricht, muss auch über Alternativen sprechen und sie einsetzen. Denn nur ein diverser Markt erschwert Angriffe wirklich.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Sogar als das wichtigste</title>
+      <link>https://maik.io/notes/2025-07-10-sogar-als-das-wichtigste/</link>
+      <pubDate>Thu, 10 Jul 2025 07:37:36 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-07-10-sogar-als-das-wichtigste/</guid>
+      <description>&lt;p&gt;Marie-Claire Koch schreibt in »&lt;a href=&#34;https://www.heise.de/news/Security-Bericht-On-Premises-Angebote-erleben-Renaissance-10478727.html?seite=all&#34; title=&#34;Security-Bericht: On-Premises-Angebote erleben Renaissance&#34; target=&#34;_blank&#34; &gt;Security-Bericht: On-Premises-Angebote erleben Renaissance&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Ein zentrales Ergebnis des Berichts ist die wachsende Bedeutung der digitalen Souveränität. 70 Prozent der Unternehmen empfinden die Abhängigkeit von nicht-europäischer Technik als zu hoch. 78 Prozent der Entscheider in Europa geben an, dass das Thema Souveränität für sie wichtiger geworden ist. Für 59 Prozent ist dies inzwischen ein entscheidendes Kaufkriterium, 11 Prozent sehen digitale Souveränität sogar als das wichtigste.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Marie-Claire Koch schreibt in »<a href="https://www.heise.de/news/Security-Bericht-On-Premises-Angebote-erleben-Renaissance-10478727.html?seite=all" title="Security-Bericht: On-Premises-Angebote erleben Renaissance" target="_blank" >Security-Bericht: On-Premises-Angebote erleben Renaissance</a>« für heise.de:</p>
+<blockquote>
+<p>Ein zentrales Ergebnis des Berichts ist die wachsende Bedeutung der digitalen Souveränität. 70 Prozent der Unternehmen empfinden die Abhängigkeit von nicht-europäischer Technik als zu hoch. 78 Prozent der Entscheider in Europa geben an, dass das Thema Souveränität für sie wichtiger geworden ist. Für 59 Prozent ist dies inzwischen ein entscheidendes Kaufkriterium, 11 Prozent sehen digitale Souveränität sogar als das wichtigste.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Wahrscheinlich auch weiter</title>
+      <link>https://maik.io/notes/2025-06-24-wahrscheinlich-auch-weiter/</link>
+      <pubDate>Tue, 24 Jun 2025 06:58:00 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-06-24-wahrscheinlich-auch-weiter/</guid>
+      <description>&lt;p&gt;Daniel AJ Sokolov schreibt in »&lt;a href=&#34;https://www.heise.de/news/Deepseek-soll-heimlich-Chinas-Volksarmee-helfen-10456869.html?seite=all&#34; title=&#34;Deepseek soll Nutzerdaten an chinesische Geheimdienste weiterreichen - heise.de&#34; target=&#34;_blank&#34; &gt;Deepseek soll Nutzerdaten an chinesische Geheimdienste weiterreichen&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Einerseits versucht Deepseek laut dem Bericht, über Briefkastenfirmen im Ausland US-Sanktionen gegen die Volksrepublik zu umgehen. Andererseits reiche Deepseek Daten über seine Nutzer sowie Statistiken freizügig an chinesische Geheimdienste weiter. &amp;ldquo;Nach unserem Wissensstand hat Deepseek willentlich Chinas Militär- und Geheimdienstunterfangen unterstützt und wird das wahrscheinlich auch weiter tun&amp;rdquo;, zitiert die Nachrichtenagentur den Beamten aus dem US-Außenministerium, ohne seinen Namen zu nennen.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Daniel AJ Sokolov schreibt in »<a href="https://www.heise.de/news/Deepseek-soll-heimlich-Chinas-Volksarmee-helfen-10456869.html?seite=all" title="Deepseek soll Nutzerdaten an chinesische Geheimdienste weiterreichen - heise.de" target="_blank" >Deepseek soll Nutzerdaten an chinesische Geheimdienste weiterreichen</a>« für heise.de:</p>
+<blockquote>
+<p>Einerseits versucht Deepseek laut dem Bericht, über Briefkastenfirmen im Ausland US-Sanktionen gegen die Volksrepublik zu umgehen. Andererseits reiche Deepseek Daten über seine Nutzer sowie Statistiken freizügig an chinesische Geheimdienste weiter. &ldquo;Nach unserem Wissensstand hat Deepseek willentlich Chinas Militär- und Geheimdienstunterfangen unterstützt und wird das wahrscheinlich auch weiter tun&rdquo;, zitiert die Nachrichtenagentur den Beamten aus dem US-Außenministerium, ohne seinen Namen zu nennen.</p>
+</blockquote>
+<p>Überrasschung! Daten, die wir in ein kostenloses LLM eingeben, werden ausgelesen und weitergegeben. Aus meiner Sicht ist das erst der Anfang. Auch bei kostenpflichtigen LLMs wird es künftig so sein, dass Nutzerdaten verarbeitet werden. Es ist nur eine Frage der Zeit, bis gesponserte Inhalte und Werbung eingeblendet werden. Meistens werden dabei nicht die eigentlichen Kundendaten, sondern nur Metadaten weitergegeben. Die Art der Monetarisierung bleibt also überall ähnlich. Egal ob bei Apps, Spielen, Videostreaming oder LLMs.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Hintertüren in SuperMicro-Servern zurückzuziehen</title>
+      <link>https://maik.io/notes/2018-10-22-hinterturen-in-supermicro-servern-zuruckzuziehen/</link>
+      <pubDate>Mon, 22 Oct 2018 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-10-22-hinterturen-in-supermicro-servern-zuruckzuziehen/</guid>
+      <description>&lt;p&gt;Scheinbar ist an der Story mit den Spionagechips wirklich nichts dran. Nachdem die Führungsetage der betroffenen Unternehmen Bloomberg zum Dementi aufgefordert hat, liefert die Story noch mehr Potenzial für Verschwörungstheorien.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Apple-CEO Tim Cook machte den Anfang, nun springen ihm Amazons Cloudsparten-Chef Andy Jassy und SuperMicros-Vorstandsvorsitzender Charles Liang bei: Alle drei fordern die Finanznachrichtenagentur Bloomberg auf, ihre Story über angebliche Hardware-Hintertüren in SuperMicro-Servern zurückzuziehen. – Patrick Beuth am &lt;a href=&#34;http://www.spiegel.de/netzwelt/web/apple-amazon-supermicro-bloomberg-soll-spionage-story-zurueckziehen-a-1234648.html&#34; target=&#34;_blank&#34; &gt;23. Oktober 2018&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Scheinbar ist an der Story mit den Spionagechips wirklich nichts dran. Nachdem die Führungsetage der betroffenen Unternehmen Bloomberg zum Dementi aufgefordert hat, liefert die Story noch mehr Potenzial für Verschwörungstheorien.</p>
+<blockquote>
+<p>Apple-CEO Tim Cook machte den Anfang, nun springen ihm Amazons Cloudsparten-Chef Andy Jassy und SuperMicros-Vorstandsvorsitzender Charles Liang bei: Alle drei fordern die Finanznachrichtenagentur Bloomberg auf, ihre Story über angebliche Hardware-Hintertüren in SuperMicro-Servern zurückzuziehen. – Patrick Beuth am <a href="http://www.spiegel.de/netzwelt/web/apple-amazon-supermicro-bloomberg-soll-spionage-story-zurueckziehen-a-1234648.html" target="_blank" >23. Oktober 2018</a></p>
+</blockquote>
+<p><strong>Andere Beiträge zum Thema</strong></p>
+<ul>
+<li><a href="__GHOST_URL__/blog/direkt-auf-die-mainboards-geloetet" >Direkt auf die Mainboards gelötet</a></li>
+<li><a href="__GHOST_URL__/blog/fertigung-einzelner-chips" >Fertigung einzelner Chips</a></li>
+</ul>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Fertigung einzelner Chips</title>
+      <link>https://maik.io/notes/2018-10-07-fertigung-einzelner-chips/</link>
+      <pubDate>Sun, 07 Oct 2018 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-10-07-fertigung-einzelner-chips/</guid>
+      <description>&lt;p&gt;Die Berichterstattung zum Spionagechip hört einfach nicht auf. Das &lt;a href=&#34;http://www.faz.net/1.5825755&#34; target=&#34;_blank&#34; &gt;Bundesamt für Sicherheit in der Informationstechnik fordert nun ebenfalls eine Stellungnahme von Amazon und Apple&lt;/a&gt;.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;„Solche Angriffe sind nicht nur über winzige Bauteile denkbar, sondern können schon bei der Fertigung einzelner Chips zum Tragen kommen“, sagte Caspar. – Sven Astheimer am &lt;a href=&#34;http://www.faz.net/1.5825755&#34; target=&#34;_blank&#34; &gt;07. Oktober 2018&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Beim Lesen der vielen Artikel zu der Meldung ist mir der Gedanke ebenfalls schon gekommen.&lt;/p&gt;
+&lt;p&gt;Wer reiskorngroße Chips auf Boards löten kann, der kann auch Chips so manipulieren, dass sich ein Chip im Chip versteckt. Die Möglichkeiten sind schier riesig.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Die Berichterstattung zum Spionagechip hört einfach nicht auf. Das <a href="http://www.faz.net/1.5825755" target="_blank" >Bundesamt für Sicherheit in der Informationstechnik fordert nun ebenfalls eine Stellungnahme von Amazon und Apple</a>.</p>
+<blockquote>
+<p>„Solche Angriffe sind nicht nur über winzige Bauteile denkbar, sondern können schon bei der Fertigung einzelner Chips zum Tragen kommen“, sagte Caspar. – Sven Astheimer am <a href="http://www.faz.net/1.5825755" target="_blank" >07. Oktober 2018</a></p>
+</blockquote>
+<p>Beim Lesen der vielen Artikel zu der Meldung ist mir der Gedanke ebenfalls schon gekommen.</p>
+<p>Wer reiskorngroße Chips auf Boards löten kann, der kann auch Chips so manipulieren, dass sich ein Chip im Chip versteckt. Die Möglichkeiten sind schier riesig.</p>
+<p><strong>Was kann die Gesellschaft nur tun?</strong></p>
+<p>Ich glaube inzwischen, hier kann es nur zwei Antworten geben: Erste und einfachste, gar nichts; zweite, durch offene Hardware, die durch die Community gesichtet werden kann.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Direkt auf die Mainboards gelötet</title>
+      <link>https://maik.io/notes/2018-10-05-direkt-auf-die-mainboards-gelotet/</link>
+      <pubDate>Fri, 05 Oct 2018 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-10-05-direkt-auf-die-mainboards-gelotet/</guid>
+      <description>&lt;p&gt;Aktuell gibt es ein Gerücht, das besagt, dass zusätzliche Mikrochips auf Mainboards gelötet wurden, um Daten von Unternehmen abzusaugen. Caschy von &lt;a href=&#34;https://stadt-bremerhaven.de/&#34; target=&#34;_blank&#34; &gt;Caschys Blog (aka stadt-bremerhaven.de)&lt;/a&gt; fasst es wie folgt zusammen.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Chinesische Mini-Chips, aufgelötet auf den Cloud-Servern dieser Unternehmen, die vermutlich den absoluten Lauschangriff ermöglichen. Definitiv Stoff für einen Film, wenn es denn so wäre, wie von Bloomberg behauptet. Die Chips wurden bei Zulieferern des Server-Herstellers Supermicro direkt auf die Mainboards gelötet und sollen dann u.a. bei Amazon und Apple zum Einsatz gekommen sein. Seit 2015 soll nach Entdeckung eine groß angelegte Ermittlung der US-Geheimdienste laufen. – caschy am &lt;a href=&#34;https://stadt-bremerhaven.de/unfassbare-geschichte-mini-chips-aus-china-sollen-apple-und-amazon-ausspioniert-haben/&#34; target=&#34;_blank&#34; &gt;05. Oktober 2018&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Aktuell gibt es ein Gerücht, das besagt, dass zusätzliche Mikrochips auf Mainboards gelötet wurden, um Daten von Unternehmen abzusaugen. Caschy von <a href="https://stadt-bremerhaven.de/" target="_blank" >Caschys Blog (aka stadt-bremerhaven.de)</a> fasst es wie folgt zusammen.</p>
+<blockquote>
+<p>Chinesische Mini-Chips, aufgelötet auf den Cloud-Servern dieser Unternehmen, die vermutlich den absoluten Lauschangriff ermöglichen. Definitiv Stoff für einen Film, wenn es denn so wäre, wie von Bloomberg behauptet. Die Chips wurden bei Zulieferern des Server-Herstellers Supermicro direkt auf die Mainboards gelötet und sollen dann u.a. bei Amazon und Apple zum Einsatz gekommen sein. Seit 2015 soll nach Entdeckung eine groß angelegte Ermittlung der US-Geheimdienste laufen. – caschy am <a href="https://stadt-bremerhaven.de/unfassbare-geschichte-mini-chips-aus-china-sollen-apple-und-amazon-ausspioniert-haben/" target="_blank" >05. Oktober 2018</a></p>
+</blockquote>
+<p>Bin gespannt, was dazu noch veröffentlicht wird.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Mangelnder Selbstbeherrschung</title>
+      <link>https://maik.io/notes/2018-08-23-mangelnder-selbstbeherrschung/</link>
+      <pubDate>Thu, 23 Aug 2018 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-08-23-mangelnder-selbstbeherrschung/</guid>
+      <description>&lt;p&gt;Die Inkraftsetzung der DSGVO ermöglicht es der Autorin Katharina Nocun, ihre Nutzungsdaten von Unternehmen zu beziehen. In dieser Ausgabe beschreibt sie, was &lt;a href=&#34;https://www.zeit.de/digital/datenschutz/2018-08/streaming-dienst-netflix-datenschutz-nocun&#34; target=&#34;_blank&#34; &gt;Netflix über ihre Sehgewohnheiten weiß&lt;/a&gt;.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Demnach können Serienmarathons Ausdruck mangelnder Selbstbeherrschung sein. Forscher fanden einen Zusammenhang zwischen Binge Watching und dem Wunsch nach Realitätsflucht. Menschen, die sich eine Folge nach der anderen ansehen, sitzen meist allein vor dem Bildschirm und leiden häufiger an Depressionen. – Katharina Nocun am &lt;a href=&#34;https://www.zeit.de/digital/datenschutz/2018-08/streaming-dienst-netflix-datenschutz-nocun&#34; target=&#34;_blank&#34; &gt;21. Aug 2018&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Die Inkraftsetzung der DSGVO ermöglicht es der Autorin Katharina Nocun, ihre Nutzungsdaten von Unternehmen zu beziehen. In dieser Ausgabe beschreibt sie, was <a href="https://www.zeit.de/digital/datenschutz/2018-08/streaming-dienst-netflix-datenschutz-nocun" target="_blank" >Netflix über ihre Sehgewohnheiten weiß</a>.</p>
+<blockquote>
+<p>Demnach können Serienmarathons Ausdruck mangelnder Selbstbeherrschung sein. Forscher fanden einen Zusammenhang zwischen Binge Watching und dem Wunsch nach Realitätsflucht. Menschen, die sich eine Folge nach der anderen ansehen, sitzen meist allein vor dem Bildschirm und leiden häufiger an Depressionen. – Katharina Nocun am <a href="https://www.zeit.de/digital/datenschutz/2018-08/streaming-dienst-netflix-datenschutz-nocun" target="_blank" >21. Aug 2018</a></p>
+</blockquote>
+<p>Jetzt macht die Lügenpresse™ uns auch noch das Binge-Watching schlecht.</p>
+<p>Ein Detail in dem Artikel beruhigt mich aber ganz besonders.</p>
+<blockquote>
+<p>Ich bin schon immer unfähig gewesen, selbst das schlechteste Buch zur Seite zu legen, ich muss alles zu Ende lesen. – Katharina Nocun am <a href="https://www.zeit.de/digital/datenschutz/2018-08/streaming-dienst-netflix-datenschutz-nocun" target="_blank" >21. Aug 2018</a></p>
+</blockquote>
+<p>Ich bin nicht allein.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Automatisierte Eingabe von Befehlen</title>
+      <link>https://maik.io/notes/2018-08-20-automatisierte-eingabe-von-befehlen/</link>
+      <pubDate>Mon, 20 Aug 2018 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-08-20-automatisierte-eingabe-von-befehlen/</guid>
+      <description>&lt;p&gt;Der Sicherheitsforscher Vincent Yiu demonstriert eine Sicherheitslücke, bei der sich ein USB-Kabel zum Aufladen von Smartphones oder anderen Geräten als Tastatur an einem Computer anmeldet und beliebige Tastaturbefehle ausführen kann.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Die Kabel verfügen über eine alternative Firmware und melden sich als Eingabeinterface (HID) an Computern an. Anschließend könnte eine automatisierte Eingabe von Befehlen einen Trojaner installieren, führt Yiu in einem Blogeintrag aus. – Dennis Schirrmacher am &lt;a href=&#34;https://www.heise.de/security/meldung/USBHarpoon-Gefaehrliche-USB-Ladekabel-vorgestellt-4142285.html&#34; target=&#34;_blank&#34; &gt;21.08.2018&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;In &lt;a href=&#34;https://vincentyiu.co.uk/usbninja/&#34; target=&#34;_blank&#34; &gt;seinem Blogpost&lt;/a&gt; demonstriert er das Ganze auch noch mal in einem Video.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Der Sicherheitsforscher Vincent Yiu demonstriert eine Sicherheitslücke, bei der sich ein USB-Kabel zum Aufladen von Smartphones oder anderen Geräten als Tastatur an einem Computer anmeldet und beliebige Tastaturbefehle ausführen kann.</p>
+<blockquote>
+<p>Die Kabel verfügen über eine alternative Firmware und melden sich als Eingabeinterface (HID) an Computern an. Anschließend könnte eine automatisierte Eingabe von Befehlen einen Trojaner installieren, führt Yiu in einem Blogeintrag aus. – Dennis Schirrmacher am <a href="https://www.heise.de/security/meldung/USBHarpoon-Gefaehrliche-USB-Ladekabel-vorgestellt-4142285.html" target="_blank" >21.08.2018</a></p>
+</blockquote>
+<p>In <a href="https://vincentyiu.co.uk/usbninja/" target="_blank" >seinem Blogpost</a> demonstriert er das Ganze auch noch mal in einem Video.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>300 Minuten Material</title>
+      <link>https://maik.io/notes/2018-08-13-300-minuten-material/</link>
+      <pubDate>Mon, 13 Aug 2018 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-08-13-300-minuten-material/</guid>
+      <description>&lt;p&gt;Kein biometrisches Passwort ist sicher. Weder der &lt;a href=&#34;https://www.ccc.de/updates/2013/ccc-breaks-apple-touchid&#34; target=&#34;_blank&#34; &gt;Fingerabdruck&lt;/a&gt;, noch die &lt;a href=&#34;https://www.ccc.de/de/updates/2017/iriden&#34; target=&#34;_blank&#34; &gt;Iris&lt;/a&gt;, noch die Stimme. Letzteres haben Sicherheitsforscher John Seymour und Azeem Aqil bewiesen, indem sie aus 10 Minuten Material 300 Minuten machten. Im zweiten Schritt gaben sie die Daten einem selbstlernenden Programm als Grundlage, um dann im dritten Schritt mittels Text-to-Speech (TTS) die Spracherkennung auszutricksen.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Damit werden aus 10 Minuten 300 Minuten Material, mit dem die Forscher das Training des Netzes dann abschlossen.  – Uli Ries am &lt;a href=&#34;https://www.heise.de/newsticker/meldung/Die-eigene-Stimme-als-Passwort-Besser-nicht-4134163.html&#34; target=&#34;_blank&#34; &gt;13. Aug 2018&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Kein biometrisches Passwort ist sicher. Weder der <a href="https://www.ccc.de/updates/2013/ccc-breaks-apple-touchid" target="_blank" >Fingerabdruck</a>, noch die <a href="https://www.ccc.de/de/updates/2017/iriden" target="_blank" >Iris</a>, noch die Stimme. Letzteres haben Sicherheitsforscher John Seymour und Azeem Aqil bewiesen, indem sie aus 10 Minuten Material 300 Minuten machten. Im zweiten Schritt gaben sie die Daten einem selbstlernenden Programm als Grundlage, um dann im dritten Schritt mittels Text-to-Speech (TTS) die Spracherkennung auszutricksen.</p>
+<blockquote>
+<p>Damit werden aus 10 Minuten 300 Minuten Material, mit dem die Forscher das Training des Netzes dann abschlossen.  – Uli Ries am <a href="https://www.heise.de/newsticker/meldung/Die-eigene-Stimme-als-Passwort-Besser-nicht-4134163.html" target="_blank" >13. Aug 2018</a></p>
+</blockquote>
+<p>Es bleibt dabei: Am sichersten ist ein alphanumerischer Code.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Jederzeit umgedreht werden</title>
+      <link>https://maik.io/notes/2018-01-27-jederzeit-umgedreht-werden/</link>
+      <pubDate>Sat, 27 Jan 2018 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-01-27-jederzeit-umgedreht-werden/</guid>
+      <description>&lt;p&gt;macmark.de schreibt in »&lt;a href=&#34;http://www.macmark.de/blog/osx_blog_2018-01-a.php&#34; target=&#34;_blank&#34; &gt;Antivirus als Spionage-Tool&lt;/a&gt;«:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Wenn einem Sicherheit oder Datenschutz wichtig sind, sollte man sich im Klaren darüber sein, dass jede moderne AV jederzeit umgedreht werden kann und als Doppelagent nach beliebig definierten Zielen auf Deinem Rechner suchen und diese rausschicken kann.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;AV steht hier für Antivirensoftware.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>macmark.de schreibt in »<a href="http://www.macmark.de/blog/osx_blog_2018-01-a.php" target="_blank" >Antivirus als Spionage-Tool</a>«:</p>
+<blockquote>
+<p>Wenn einem Sicherheit oder Datenschutz wichtig sind, sollte man sich im Klaren darüber sein, dass jede moderne AV jederzeit umgedreht werden kann und als Doppelagent nach beliebig definierten Zielen auf Deinem Rechner suchen und diese rausschicken kann.</p>
+</blockquote>
+<p>AV steht hier für Antivirensoftware.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Einen einzigartigen Fingerabdruck</title>
+      <link>https://maik.io/notes/2017-07-16-einen-einzigartigen-fingerabdruck/</link>
+      <pubDate>Sun, 16 Jul 2017 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2017-07-16-einen-einzigartigen-fingerabdruck/</guid>
+      <description>&lt;p&gt;netzpiloten.de schreibt in »&lt;a href=&#34;http://www.netzpiloten.de/fotos-metadaten-strafverfolgung/&#34; target=&#34;_blank&#34; &gt;So entschlüsselt die Strafverfolgung eure Fotos&lt;/a&gt;«:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Zukünftig könnten Werkzeuge, die der Unterstützung der Polizei dienen, beispielsweise Audioaufnahmen (die direkt in die Kamera eingebaut sind), oder eine Wasserzeichen enthalten. Ich baue derzeit die Forschungserkenntnisse aus, die darauf hindeuten, dass jeder Bildsensor (die elektronische Einheit, die das eigentliche Bild aufnimmt) aufgrund der Art, wie er auf Licht reagiert, einen einzigartigen Fingerabdruck hat. Wer das nächste Mal ein Foto macht, sollte dies im Hinterkopf haben.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>netzpiloten.de schreibt in »<a href="http://www.netzpiloten.de/fotos-metadaten-strafverfolgung/" target="_blank" >So entschlüsselt die Strafverfolgung eure Fotos</a>«:</p>
+<blockquote>
+<p>Zukünftig könnten Werkzeuge, die der Unterstützung der Polizei dienen, beispielsweise Audioaufnahmen (die direkt in die Kamera eingebaut sind), oder eine Wasserzeichen enthalten. Ich baue derzeit die Forschungserkenntnisse aus, die darauf hindeuten, dass jeder Bildsensor (die elektronische Einheit, die das eigentliche Bild aufnimmt) aufgrund der Art, wie er auf Licht reagiert, einen einzigartigen Fingerabdruck hat. Wer das nächste Mal ein Foto macht, sollte dies im Hinterkopf haben.</p>
+</blockquote>
+<p>Für jemanden der sich schon länger mit Digitalen Bilder beschäftigt sollte es grundsätzlich nicht neu sein, dass Bilder mehr Informationen enthalten, als auf den ersten Blick ersichtlich ist. Dennoch sind die Erkenntnisse und die Tatsache, welche Schlussfolge man aus verschiedenen Daten ziehen kann, sehr spannend.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

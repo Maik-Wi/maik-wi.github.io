@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>reviewing on maik.io</title>
+    <link>https://maik.io/tags/reviewing/</link>
+    <description>Recent content in reviewing on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Tue, 01 Jul 2025 19:19:16 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/reviewing/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>More pressure</title>
+      <link>https://maik.io/notes/2025-07-01-more-pressure/</link>
+      <pubDate>Tue, 01 Jul 2025 19:19:16 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-07-01-more-pressure/</guid>
+      <description>&lt;p&gt;Pedro Tavares schreibt in »&lt;a href=&#34;https://ordep.dev/posts/writing-code-was-never-the-bottleneck&#34; title=&#34;Writing Code Was Never The Bottleneck&#34; target=&#34;_blank&#34; &gt;Writing Code Was Never The Bottleneck&lt;/a&gt;« für ordep.dev:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Tools like Claude can speed up initial implementation. Still, the result is often more code flowing through systems and more pressure on the people responsible for reviewing, integrating, and maintaining it.&lt;/p&gt;
+&lt;p&gt;This becomes especially clear when:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;It’s unclear whether the author fully understands what they submitted.&lt;/li&gt;
+&lt;li&gt;The generated code introduces unfamiliar patterns or breaks established conventions.&lt;/li&gt;
+&lt;li&gt;Edge cases and unintended side effects aren’t obvious.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;We end up in a situation where code is more straightforward to produce but more complex to verify, which doesn’t necessarily make teams move faster overall.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Pedro Tavares schreibt in »<a href="https://ordep.dev/posts/writing-code-was-never-the-bottleneck" title="Writing Code Was Never The Bottleneck" target="_blank" >Writing Code Was Never The Bottleneck</a>« für ordep.dev:</p>
+<blockquote>
+<p>Tools like Claude can speed up initial implementation. Still, the result is often more code flowing through systems and more pressure on the people responsible for reviewing, integrating, and maintaining it.</p>
+<p>This becomes especially clear when:</p>
+<ul>
+<li>It’s unclear whether the author fully understands what they submitted.</li>
+<li>The generated code introduces unfamiliar patterns or breaks established conventions.</li>
+<li>Edge cases and unintended side effects aren’t obvious.</li>
+</ul>
+<p>We end up in a situation where code is more straightforward to produce but more complex to verify, which doesn’t necessarily make teams move faster overall.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

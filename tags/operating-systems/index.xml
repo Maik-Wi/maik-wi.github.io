@@ -1,0 +1,369 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>operating systems on maik.io</title>
+    <link>https://maik.io/tags/operating-systems/</link>
+    <description>Recent content in operating systems on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Sat, 29 Mar 2025 11:12:32 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/operating-systems/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>MacsyZones</title>
+      <link>https://maik.io/notes/2025-03-29-macsyzones/</link>
+      <pubDate>Sat, 29 Mar 2025 11:12:32 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-03-29-macsyzones/</guid>
+      <description>&lt;p&gt;Sollten die integrierten Funktionen für das Fenstermanagement von macOS nicht ausreichen, bietet &lt;a href=&#34;https://macsyzones.com/&#34; title=&#34;MacsyZones, FancyZones for macOS&#34; target=&#34;_blank&#34; &gt;MacsyZones&lt;/a&gt;, eine vielversprechende Alternative. Dieser Open-Source-Fenstermanager ermöglicht die Organisation von Fenstern ähnlich wie unter Windows, jedoch mit erweiterten Anpassungsmöglichkeiten. Der Quellcode ist &lt;a href=&#34;https://github.com/rohanrhu/MacsyZones&#34; target=&#34;_blank&#34; &gt;öffentlich zugänglich&lt;/a&gt;, und die Software kann erworben werden, um die Weiterentwicklung zu unterstützen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Sollten die integrierten Funktionen für das Fenstermanagement von macOS nicht ausreichen, bietet <a href="https://macsyzones.com/" title="MacsyZones, FancyZones for macOS" target="_blank" >MacsyZones</a>, eine vielversprechende Alternative. Dieser Open-Source-Fenstermanager ermöglicht die Organisation von Fenstern ähnlich wie unter Windows, jedoch mit erweiterten Anpassungsmöglichkeiten. Der Quellcode ist <a href="https://github.com/rohanrhu/MacsyZones" target="_blank" >öffentlich zugänglich</a>, und die Software kann erworben werden, um die Weiterentwicklung zu unterstützen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>OpenSnitch</title>
+      <link>https://maik.io/notes/2024-11-16-opensnitch/</link>
+      <pubDate>Sat, 16 Nov 2024 11:56:26 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-11-16-opensnitch/</guid>
+      <description>&lt;p&gt;&lt;a href=&#34;https://www.obdev.at/de/products/littlesnitch/index.html&#34; target=&#34;_blank&#34; &gt;Little Snitch&lt;/a&gt; ist eine seit Jahren bewährte Firewall-Lösung für macOS. Der Entwickler Simone Margaritelli ließ sich davon inspirieren und entwickelte mit »&lt;a href=&#34;https://github.com/evilsocket/opensnitch&#34; title=&#34;GitHub - evilsocket/opensnitch: OpenSnitch is a GNU/Linux interactive application firewall inspired by Little Snitch.&#34; target=&#34;_blank&#34; &gt;OpenSnitch&lt;/a&gt;« eine Open-Source-Variante für Linux-Systeme. Zwar ist sie optisch nicht ganz so ansprechend, aber ebenso funktional und nützlich.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><a href="https://www.obdev.at/de/products/littlesnitch/index.html" target="_blank" >Little Snitch</a> ist eine seit Jahren bewährte Firewall-Lösung für macOS. Der Entwickler Simone Margaritelli ließ sich davon inspirieren und entwickelte mit »<a href="https://github.com/evilsocket/opensnitch" title="GitHub - evilsocket/opensnitch: OpenSnitch is a GNU/Linux interactive application firewall inspired by Little Snitch." target="_blank" >OpenSnitch</a>« eine Open-Source-Variante für Linux-Systeme. Zwar ist sie optisch nicht ganz so ansprechend, aber ebenso funktional und nützlich.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Reminders MenuBar</title>
+      <link>https://maik.io/notes/2024-10-26-reminders-menubar/</link>
+      <pubDate>Sat, 26 Oct 2024 12:58:24 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-10-26-reminders-menubar/</guid>
+      <description>&lt;p&gt;Für alle, die macOS nutzen und gerne mit der Erinnerungen-App arbeiten, habe ich einen hilfreichen Tipp für eine praktische Open-Source-Anwendung:&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://github.com/DamascenoRafael/reminders-menubar&#34; target=&#34;_blank&#34; &gt;Reminders MenuBar&lt;/a&gt; ist eine einfache Menüleisten-App für macOS. Mit dieser Anwendung kannst du schnell und unkompliziert neue Erinnerungen hinzufügen oder bestehende abhaken. Entwickelt wurde sie mit SwiftUI, und sie nutzt die Apple Erinnerungen als Quelle.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Für alle, die macOS nutzen und gerne mit der Erinnerungen-App arbeiten, habe ich einen hilfreichen Tipp für eine praktische Open-Source-Anwendung:</p>
+<p><a href="https://github.com/DamascenoRafael/reminders-menubar" target="_blank" >Reminders MenuBar</a> ist eine einfache Menüleisten-App für macOS. Mit dieser Anwendung kannst du schnell und unkompliziert neue Erinnerungen hinzufügen oder bestehende abhaken. Entwickelt wurde sie mit SwiftUI, und sie nutzt die Apple Erinnerungen als Quelle.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>BananaBin</title>
+      <link>https://maik.io/notes/2024-07-01-bananabin/</link>
+      <pubDate>Mon, 01 Jul 2024 20:12:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-07-01-bananabin/</guid>
+      <description>&lt;p&gt;Die Anwendung »&lt;a href=&#34;https://bananabin.app/&#34; title=&#34;BananaBin&#34; target=&#34;_blank&#34; &gt;BananaBin&lt;/a&gt;« wirkt auf den ersten Blick nett, ist jedoch letztlich eine Spielerei, die Systemressourcen beansprucht und zudem fehlerhaft ist. Es handelt sich um einen Papierkorb für Akten (Files), den dem haben Fliegen eigentlich kein Interesse.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Die Anwendung »<a href="https://bananabin.app/" title="BananaBin" target="_blank" >BananaBin</a>« wirkt auf den ersten Blick nett, ist jedoch letztlich eine Spielerei, die Systemressourcen beansprucht und zudem fehlerhaft ist. Es handelt sich um einen Papierkorb für Akten (Files), den dem haben Fliegen eigentlich kein Interesse.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Hyprland Starter</title>
+      <link>https://maik.io/notes/2024-06-30-hyprland-starter/</link>
+      <pubDate>Sun, 30 Jun 2024 20:33:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-06-30-hyprland-starter/</guid>
+      <description>&lt;p&gt;&lt;a href=&#34;%e2%80%8chttps://gitlab.com/stephan-raabe/&#34; title=&#34;Gitlab Profil von Stephan Raabe&#34; &gt;Stephan Raabe&lt;/a&gt; entwickelt ein Skript, das die &lt;a href=&#34;https://gitlab.com/stephan-raabe/hyprland-starter&#34; target=&#34;_blank&#34; &gt;Installation von Hyprland&lt;/a&gt; zum Kinderspiel macht. Zudem veröffentlicht er regelmäßig Videos auf seiner Website &lt;a href=&#34;https://www.ml4w.com/&#34; title=&#34;My Linux für work&#34; target=&#34;_blank&#34; &gt;ml4w.com&lt;/a&gt;, in denen er über Updates des Skripts informiert.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><a href="%e2%80%8chttps://gitlab.com/stephan-raabe/" title="Gitlab Profil von Stephan Raabe" >Stephan Raabe</a> entwickelt ein Skript, das die <a href="https://gitlab.com/stephan-raabe/hyprland-starter" target="_blank" >Installation von Hyprland</a> zum Kinderspiel macht. Zudem veröffentlicht er regelmäßig Videos auf seiner Website <a href="https://www.ml4w.com/" title="My Linux für work" target="_blank" >ml4w.com</a>, in denen er über Updates des Skripts informiert.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Zed</title>
+      <link>https://maik.io/notes/2024-01-27-zed/</link>
+      <pubDate>Sat, 27 Jan 2024 08:17:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-01-27-zed/</guid>
+      <description>&lt;p&gt;Der Code-Editor &lt;a href=&#34;https://zed.dev/&#34; target=&#34;_blank&#34; &gt;Zed&lt;/a&gt;, der zuerst nur für macOS verfügbar war, wurde von den Entwicklern jetzt als Open Source veröffentlicht. Das bedeutet, dass der Quellcode für alle zugänglich ist und jeder diesen Editor nun verwenden, anpassen und weiterentwickeln kann. Zed ist ein leistungsstarker Editor, der von den Erstellern von Atom und Tree-sitter entwickelt wurde. Er ermöglicht es mehreren Benutzern gleichzeitig, an einem Code-Projekt zu arbeiten.
+Es bleibt abzuwarten, ob es Linux-Enthusiasten gibt, die sich dafür interessieren und die Arbeit übernehmen möchten.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Der Code-Editor <a href="https://zed.dev/" target="_blank" >Zed</a>, der zuerst nur für macOS verfügbar war, wurde von den Entwicklern jetzt als Open Source veröffentlicht. Das bedeutet, dass der Quellcode für alle zugänglich ist und jeder diesen Editor nun verwenden, anpassen und weiterentwickeln kann. Zed ist ein leistungsstarker Editor, der von den Erstellern von Atom und Tree-sitter entwickelt wurde. Er ermöglicht es mehreren Benutzern gleichzeitig, an einem Code-Projekt zu arbeiten.
+Es bleibt abzuwarten, ob es Linux-Enthusiasten gibt, die sich dafür interessieren und die Arbeit übernehmen möchten.</p>
+<p><strong>Update 10. Juli 2024</strong>
+2024 Zed ist nun auch für Linux vergübar.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>My First Mac</title>
+      <link>https://maik.io/notes/2024-01-24-my-first-mac/</link>
+      <pubDate>Wed, 24 Jan 2024 22:01:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-01-24-my-first-mac/</guid>
+      <description>&lt;p&gt;&lt;img loading=&#34;lazy&#34; decoding=&#34;async&#34; src=&#34;https://cdsassets.apple.com/live/I2F2FLC5/mac/powermacg4.240x240.png#center&#34; alt=&#34;Power Mac G4&#34;&gt;
+&lt;/p&gt;
+&lt;p&gt;Zum &lt;a href=&#34;https://www.theverge.com/24048479/apple-mac-40-anniversary&#34; title=&#34;The Mac turns 40 — and keeps on moving&#34; target=&#34;_blank&#34; &gt;40. Geburtstag des Apple Macs&lt;/a&gt; haben viele Leute&lt;sup id=&#34;fnref:1&#34;&gt;&lt;a href=&#34;#fn:1&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;1&lt;/a&gt;&lt;/sup&gt; im Internet über ihre ersten Erfahrungen mit dem Mac berichtet. Ich möchte mich dem anschließen und erzählen, wie es bei mir war.&lt;/p&gt;
+&lt;p&gt;Mein erster Mac war ein gebrauchter &lt;a href=&#34;https://en.wikipedia.org/wiki/Power_Mac_G4&#34; target=&#34;_blank&#34; &gt;Power Mac G4&lt;/a&gt;, den ich auf eBay gekauft habe. Eigentlich hatte ich schon einen leistungsstarken PC mit Windows XP. Aber ich war neugierig, was es außer Windows und Linux noch gibt. Nach nur wenigen Monaten habe ich meinen 3.2 GHz schnelleren Windows-PC verkauft und saß nur noch vor meinem Mac mit 400 Megahertz. Dort habe ich gelernt, mit Photoshop umzugehen, und mir einen iPod sowie eine gebrauchte Spiegelreflexkamera zugelegt.
+Das war eine aufregende Zeit, in der ich viel über Unix, die Shell und die Anpassung des Betriebssystems gelernt habe. Ich habe sogar das kleine Apple-Logo oben links in der Ecke gegen ein buntes Retro-Apple-Logo ausgetauscht, ohne dass das System jemals abgestürzt ist.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><img loading="lazy" decoding="async" src="https://cdsassets.apple.com/live/I2F2FLC5/mac/powermacg4.240x240.png#center" alt="Power Mac G4">
+</p>
+<p>Zum <a href="https://www.theverge.com/24048479/apple-mac-40-anniversary" title="The Mac turns 40 — and keeps on moving" target="_blank" >40. Geburtstag des Apple Macs</a> haben viele Leute<sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup> im Internet über ihre ersten Erfahrungen mit dem Mac berichtet. Ich möchte mich dem anschließen und erzählen, wie es bei mir war.</p>
+<p>Mein erster Mac war ein gebrauchter <a href="https://en.wikipedia.org/wiki/Power_Mac_G4" target="_blank" >Power Mac G4</a>, den ich auf eBay gekauft habe. Eigentlich hatte ich schon einen leistungsstarken PC mit Windows XP. Aber ich war neugierig, was es außer Windows und Linux noch gibt. Nach nur wenigen Monaten habe ich meinen 3.2 GHz schnelleren Windows-PC verkauft und saß nur noch vor meinem Mac mit 400 Megahertz. Dort habe ich gelernt, mit Photoshop umzugehen, und mir einen iPod sowie eine gebrauchte Spiegelreflexkamera zugelegt.
+Das war eine aufregende Zeit, in der ich viel über Unix, die Shell und die Anpassung des Betriebssystems gelernt habe. Ich habe sogar das kleine Apple-Logo oben links in der Ecke gegen ein buntes Retro-Apple-Logo ausgetauscht, ohne dass das System jemals abgestürzt ist.</p>
+<p>Vielleicht ist das der Grund, warum ich macOS so liebe. Es ist ein stabiles Unix-basiertes Betriebssystem, das auch noch gut aussieht und einfach zu bedienen ist, ohne mich einzuschränken. Wenn ich erweiterte Einstellungen suche, finde ich sie meistens nicht über die normale Benutzeroberfläche, sondern vielleicht über einen Befehl in der Kommandozeile, aber sie sind vorhanden.
+Keine Windows- oder Linux-Version war in den letzten Jahren so stabil wie macOS. Und selbst wenn mein System mal abgestürzt ist, wusste ich, dass ich immer ein Time Machine-Backup habe – etwas, das kein anderer Betriebssystemhersteller so leicht macht wie Apple.</p>
+<p>Auch wenn ich das Gefühl habe, dass sich macOS in den letzten Jahren mehr und mehr verschließt, bleibt es trotzdem mein bevorzugtes Betriebssystem.
+Ich wünschte mir nur, es gäbe eine Linux-Distribution, die genauso hübsch<sup id="fnref:2"><a href="#fn:2" class="footnote-ref" role="doc-noteref">2</a></sup> und stabil ist wie macOS seit Jahren.</p>
+<div class="footnotes" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn:1">
+<p><a href="https://mastodon.social/@iphoneblog/111812260812155162#" target="_blank" >Alex</a>, <a href="https://wormsandviruses.com/2024/01/my-first-macintosh/" target="_blank" >Jack</a>,
+<a href="https://marcel.io/posts/my-first-mac" target="_blank" >Marcel</a>, <a href="https://niklasbarning.de/2024/01/25/mein-erster-mac/" target="_blank" >Niklas</a>, <a href="https://knuspermagier.de/posts/2024/my-first-mac" target="_blank" >Philipp</a>, <a href="https://christowski.de/blog/2024/01/my-first-mac/" target="_blank" >Christoph</a>, <a href="https://maurice-renck.de/de/blog/2024/40-jahre-mac" target="_blank" >Maurice</a>&#160;<a href="#fnref:1" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+<li id="fn:2">
+<p>Bevor es jemand vorschlägt: Elementary mag zwar schick aussehen, aber ich habe es schon mehrmals zum Absturz gebracht.&#160;<a href="#fnref:2" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+</ol>
+</div>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Rumps</title>
+      <link>https://maik.io/notes/2023-09-27-rumps/</link>
+      <pubDate>Wed, 27 Sep 2023 11:55:59 +0100</pubDate>
+      <guid>https://maik.io/notes/2023-09-27-rumps/</guid>
+      <description>&lt;p&gt;&lt;a href=&#34;https://github.com/jaredks/rumps/tree/master&#34; title=&#34;GitHub - jaredks/rumps: Ridiculously Uncomplicated macOS Python Statusbar apps&#34; target=&#34;_blank&#34; &gt;rumps&lt;/a&gt; steht für »Ridiculously Uncomplicated macOS Python Statusbar Apps« und ist eine macOS Application die es ermöglicht Pythonscripte aus der Menübar auszuführen.
+Sie ist Open Source und wird von &lt;a href=&#34;https://github.com/jaredks&#34; target=&#34;_blank&#34; &gt;Jared Suttles&lt;/a&gt; entwickelte.&lt;/p&gt;
+&lt;p&gt;Wer immer mal wieder Pythonscripte ausführt, sollte sich die Anwendung mal ansehen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><a href="https://github.com/jaredks/rumps/tree/master" title="GitHub - jaredks/rumps: Ridiculously Uncomplicated macOS Python Statusbar apps" target="_blank" >rumps</a> steht für »Ridiculously Uncomplicated macOS Python Statusbar Apps« und ist eine macOS Application die es ermöglicht Pythonscripte aus der Menübar auszuführen.
+Sie ist Open Source und wird von <a href="https://github.com/jaredks" target="_blank" >Jared Suttles</a> entwickelte.</p>
+<p>Wer immer mal wieder Pythonscripte ausführt, sollte sich die Anwendung mal ansehen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Applite</title>
+      <link>https://maik.io/notes/2023-08-12-applite/</link>
+      <pubDate>Sat, 12 Aug 2023 08:41:47 +0200</pubDate>
+      <guid>https://maik.io/notes/2023-08-12-applite/</guid>
+      <description>&lt;p&gt;&lt;a href=&#34;https://aerolite.dev/applite/index.html&#34; title=&#34;Applite&#34; target=&#34;_blank&#34; &gt;Applite&lt;/a&gt; ist eine quelloffene Anwendung für macOS. Sie erzeugt eine GUI für die CLI Anwendung &lt;a href=&#34;https://github.com/Homebrew/homebrew-cask&#34; target=&#34;_blank&#34; &gt;Homebrew Cask&lt;/a&gt;. Damit ist sie ein Ersatz für den App Store. Geschrieben wurde die Anwendung von &lt;a href=&#34;https://github.com/milanvarady&#34; target=&#34;_blank&#34; &gt;Milán Várady&lt;/a&gt;.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><a href="https://aerolite.dev/applite/index.html" title="Applite" target="_blank" >Applite</a> ist eine quelloffene Anwendung für macOS. Sie erzeugt eine GUI für die CLI Anwendung <a href="https://github.com/Homebrew/homebrew-cask" target="_blank" >Homebrew Cask</a>. Damit ist sie ein Ersatz für den App Store. Geschrieben wurde die Anwendung von <a href="https://github.com/milanvarady" target="_blank" >Milán Várady</a>.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Nicht mehr direkt öffentlichen</title>
+      <link>https://maik.io/notes/2023-06-27-nicht-mehr-direkt-oeffentlichen/</link>
+      <pubDate>Tue, 27 Jun 2023 22:55:45 +0200</pubDate>
+      <guid>https://maik.io/notes/2023-06-27-nicht-mehr-direkt-oeffentlichen/</guid>
+      <description>&lt;p&gt;Red Hat will sein Quellcode hinter eine Paywall packen. Mein Verständnis von Open ist ein anderes aber wir werden sehen wir die Open Source Community darauf reagiert.&lt;/p&gt;
+&lt;p&gt;Sebastian Grüner schreibt in »&lt;a href=&#34;https://www.golem.de/news/linux-distribution-red-hat-teilt-gegen-rebuilder-und-deren-nutzer-aus-2306-175323.html&#34; title=&#34;Red Hat teilt gegen Rebuilder und deren Nutzer aus&#34; target=&#34;_blank&#34; &gt;Red Hat teilt gegen Rebuilder und deren Nutzer aus&lt;/a&gt;« für golem.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Red Hat hatte angekündigt, dass das Unternehmen künftig nicht mehr direkt öffentlichen Zugang zum Quellcode seiner Enterprise-Linux-Distribution RHEL bieten will.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Red Hat will sein Quellcode hinter eine Paywall packen. Mein Verständnis von Open ist ein anderes aber wir werden sehen wir die Open Source Community darauf reagiert.</p>
+<p>Sebastian Grüner schreibt in »<a href="https://www.golem.de/news/linux-distribution-red-hat-teilt-gegen-rebuilder-und-deren-nutzer-aus-2306-175323.html" title="Red Hat teilt gegen Rebuilder und deren Nutzer aus" target="_blank" >Red Hat teilt gegen Rebuilder und deren Nutzer aus</a>« für golem.de:</p>
+<blockquote>
+<p>Red Hat hatte angekündigt, dass das Unternehmen künftig nicht mehr direkt öffentlichen Zugang zum Quellcode seiner Enterprise-Linux-Distribution RHEL bieten will.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Game Porting Toolkits</title>
+      <link>https://maik.io/notes/2023-06-07-game-porting-toolkits/</link>
+      <pubDate>Wed, 07 Jun 2023 17:29:36 +0200</pubDate>
+      <guid>https://maik.io/notes/2023-06-07-game-porting-toolkits/</guid>
+      <description>&lt;p&gt;Sebastian Grüner schreibt in »&lt;a href=&#34;https://www.golem.de/news/game-porting-toolkit-wie-apple-windows-spiele-auf-macos-bringen-will-2306-174755.html&#34; title=&#34;Golem.de: IT-News für Profis&#34; target=&#34;_blank&#34; &gt;Wie Apple Windows-Spiele auf MacOS bringen will&lt;/a&gt;« für Golem.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Apple nennt dies in seinen öffentlichen Ankündigungen oft nur Emulationsschicht oder Ausführumgebung. Klar ist jedoch, dass es sich dabei letztlich um Wine handelt, das Windows-Spiele auf Unix-artigen Systemen ausführbar macht und seit Jahren für MacOS bereitsteht. In der Read-Me-Datei des Game Porting Toolkits nennt Apple dann auch Wine und erklärt, dass dieses per Homebrew über ein Apple-Repository installiert werden solle.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Sebastian Grüner schreibt in »<a href="https://www.golem.de/news/game-porting-toolkit-wie-apple-windows-spiele-auf-macos-bringen-will-2306-174755.html" title="Golem.de: IT-News für Profis" target="_blank" >Wie Apple Windows-Spiele auf MacOS bringen will</a>« für Golem.de:</p>
+<blockquote>
+<p>Apple nennt dies in seinen öffentlichen Ankündigungen oft nur Emulationsschicht oder Ausführumgebung. Klar ist jedoch, dass es sich dabei letztlich um Wine handelt, das Windows-Spiele auf Unix-artigen Systemen ausführbar macht und seit Jahren für MacOS bereitsteht. In der Read-Me-Datei des Game Porting Toolkits nennt Apple dann auch Wine und erklärt, dass dieses per Homebrew über ein Apple-Repository installiert werden solle.</p>
+</blockquote>
+<p>Wer hätte das gedacht, ein Wine-Fork aus dem Hause Apple. Die Software darf ausschließlich in der Entwicklung beziehungsweise Portierung von Games eingesetzt werden. Dennoch wird die Wine-Community sicherlich Codeverbesserungen für den Betrieb unter macOS rausziehen können. Das wiederum wird <a href="https://www.codeweavers.com/crossover" target="_blank" >Crossover</a> zu Gute kommen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>distrosea.com</title>
+      <link>https://maik.io/notes/2023-05-10-distrosea.com/</link>
+      <pubDate>Wed, 10 May 2023 17:02:30 +0200</pubDate>
+      <guid>https://maik.io/notes/2023-05-10-distrosea.com/</guid>
+      <description>&lt;p&gt;Auf &lt;a href=&#34;https://distrosea.com/&#34; title=&#34;Test drive Linux distros online!&#34; target=&#34;_blank&#34; &gt;distrosea.com&lt;/a&gt; kann man Linux Distribution testen ohne irgendwas installieren zu müssen. Ich hab mehrere Systeme getestet, lief immer gleich ab, war immer stabil. Gute Sache.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Auf <a href="https://distrosea.com/" title="Test drive Linux distros online!" target="_blank" >distrosea.com</a> kann man Linux Distribution testen ohne irgendwas installieren zu müssen. Ich hab mehrere Systeme getestet, lief immer gleich ab, war immer stabil. Gute Sache.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Falsisign</title>
+      <link>https://maik.io/notes/2020-05-11-falsisign/</link>
+      <pubDate>Mon, 11 May 2020 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2020-05-11-falsisign/</guid>
+      <description>&lt;p&gt;Vor kurzem bin ich über das Skript &lt;code&gt;falsisign.sh&lt;/code&gt; (&lt;a href=&#34;https://gitlab.com/edouardklein/falsisign&#34; target=&#34;_blank&#34; &gt;Quellcode auf GitLab&lt;/a&gt;) &lt;a href=&#34;https://mkln.org/2020/04/so-tun-als-ob-es-ausgedruckt-unterschrieben-und-wieder-eingescannt-waere/&#34; target=&#34;_blank&#34; &gt;gestolpert&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Manche festgefahrene Behördenhengste akzeptieren digitale Unterschriften nicht. Mit diesem Skript &lt;code&gt;falsisign.sh&lt;/code&gt; kann man eine digitale Unterschrift auf ein PDF setzen und Filter auf das PDF anwenden, sodass es aussieht, als wäre es gedruckt und erneut gescannt worden.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Vor kurzem bin ich über das Skript <code>falsisign.sh</code> (<a href="https://gitlab.com/edouardklein/falsisign" target="_blank" >Quellcode auf GitLab</a>) <a href="https://mkln.org/2020/04/so-tun-als-ob-es-ausgedruckt-unterschrieben-und-wieder-eingescannt-waere/" target="_blank" >gestolpert</a>.</p>
+<p>Manche festgefahrene Behördenhengste akzeptieren digitale Unterschriften nicht. Mit diesem Skript <code>falsisign.sh</code> kann man eine digitale Unterschrift auf ein PDF setzen und Filter auf das PDF anwenden, sodass es aussieht, als wäre es gedruckt und erneut gescannt worden.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Recreated every default Apple wallpaper</title>
+      <link>https://maik.io/notes/2019-09-27-recreated-every-default-apple-wallpaper/</link>
+      <pubDate>Fri, 27 Sep 2019 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2019-09-27-recreated-every-default-apple-wallpaper/</guid>
+      <description>&lt;p&gt;Drei Jungs, die &lt;a href=&#34;https://www.youtube.com/watch?time_continue=38&amp;amp;#038;v=5yZuaAQKnkY&#34; title=&#34;Video der drei&#34; target=&#34;_blank&#34; &gt;sich aufmachen&lt;/a&gt;, die Standardhintergrundbilder von Apple macOS zu besuchen und nachzufotografieren. Es ist nett, den Dreien auf ihrer Reise zu folgen.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;My friends and I visited and recreated every default Apple wallpaper on a one week road trip. Starting with MacOS Mojave in Death Valley National Park, we traveled to each of Apple’s California Locations to try and make an identical photo to their wallpapers that come installed with every new Mac computer.&lt;br&gt;
+We visited Mojave, Sierra, High Sierra, El Capitan, Yosemite, and Mavericks. Now we just have to go visit Catalina for the MacOS Catalina launch! –  am &lt;a href=&#34;https://www.youtube.com/watch?time_continue=38&amp;amp;#038;v=5yZuaAQKnkY&#34; title=&#34;YouTube&#34; target=&#34;_blank&#34; &gt;Andrew Levitt&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Drei Jungs, die <a href="https://www.youtube.com/watch?time_continue=38&amp;#038;v=5yZuaAQKnkY" title="Video der drei" target="_blank" >sich aufmachen</a>, die Standardhintergrundbilder von Apple macOS zu besuchen und nachzufotografieren. Es ist nett, den Dreien auf ihrer Reise zu folgen.</p>
+<blockquote>
+<p>My friends and I visited and recreated every default Apple wallpaper on a one week road trip. Starting with MacOS Mojave in Death Valley National Park, we traveled to each of Apple’s California Locations to try and make an identical photo to their wallpapers that come installed with every new Mac computer.<br>
+We visited Mojave, Sierra, High Sierra, El Capitan, Yosemite, and Mavericks. Now we just have to go visit Catalina for the MacOS Catalina launch! –  am <a href="https://www.youtube.com/watch?time_continue=38&amp;#038;v=5yZuaAQKnkY" title="YouTube" target="_blank" >Andrew Levitt</a></p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>prefers-color-scheme</title>
+      <link>https://maik.io/notes/2018-10-23-prefers-color-scheme/</link>
+      <pubDate>Tue, 23 Oct 2018 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-10-23-prefers-color-scheme/</guid>
+      <description>&lt;p&gt;Mit macOS 10.14 führte Apple das dunkle Layout ein. Ich finde es deutlich angenehmer, wenn ich zur späten Stunde am Computer sitze. Websites halten sich daran aber noch nicht, da ein einheitlicher Standard fehlte.&lt;br&gt;
+Safari macht in der Preview-Version den Anfang.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Added prefers-color-scheme media query support for styling dark mode content (r237156) – Jon Davis am &lt;a href=&#34;https://webkit.org/blog/8475/release-notes-for-safari-technology-preview-68/&#34; title=&#34;Release Notes for Safari Technology Preview 68&#34; target=&#34;_blank&#34; &gt;24. Oktober 2018&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Dank der bereits bekannten Media Query sollte die Umsetzung für alle machbar sein.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Mit macOS 10.14 führte Apple das dunkle Layout ein. Ich finde es deutlich angenehmer, wenn ich zur späten Stunde am Computer sitze. Websites halten sich daran aber noch nicht, da ein einheitlicher Standard fehlte.<br>
+Safari macht in der Preview-Version den Anfang.</p>
+<blockquote>
+<p>Added prefers-color-scheme media query support for styling dark mode content (r237156) – Jon Davis am <a href="https://webkit.org/blog/8475/release-notes-for-safari-technology-preview-68/" title="Release Notes for Safari Technology Preview 68" target="_blank" >24. Oktober 2018</a></p>
+</blockquote>
+<p>Dank der bereits bekannten Media Query sollte die Umsetzung für alle machbar sein.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Symbolische Links erstellen</title>
+      <link>https://maik.io/notes/2018-09-07-symbolische-links-erstellen/</link>
+      <pubDate>Fri, 07 Sep 2018 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-09-07-symbolische-links-erstellen/</guid>
+      <description>&lt;p&gt;Symbolische Links (Symbolic Links) sind Verlinkungen von Ordnern innerhalb eines Betriebssystems. Im Gegensatz zu Alias unter macOS oder Verknüpfungen unter Windows kann man auf Verknüpfungen verlinken. Für andere Anwendungen sieht diese Verknüpfung wie ein Ordner aus.&lt;/p&gt;
+&lt;p&gt;Mir ist das Thema nicht neu, aber so selten, wie ich diese Funktion brauche, vergesse ich immer wieder den Befehl dazu. Also schreibe ich mir das jetzt auf, damit ich nicht immer googeln muss.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Symbolische Links (Symbolic Links) sind Verlinkungen von Ordnern innerhalb eines Betriebssystems. Im Gegensatz zu Alias unter macOS oder Verknüpfungen unter Windows kann man auf Verknüpfungen verlinken. Für andere Anwendungen sieht diese Verknüpfung wie ein Ordner aus.</p>
+<p>Mir ist das Thema nicht neu, aber so selten, wie ich diese Funktion brauche, vergesse ich immer wieder den Befehl dazu. Also schreibe ich mir das jetzt auf, damit ich nicht immer googeln muss.</p>
+<p>Wichtig ist, dass der Quell- und der Zielpfad richtig angegeben wird.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">ln -s Pfad/zur/Quelle Pfad/zum/Ziel
+</span></span></code></pre></div><p>Löschen kann man das gewohnt mit dem <code>rm</code>-Befehl:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">rm -rf Pfad/zum/Ziel
+</span></span></code></pre></div>]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Dejalu</title>
+      <link>https://maik.io/notes/2018-08-08-dejalu/</link>
+      <pubDate>Wed, 08 Aug 2018 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-08-08-dejalu/</guid>
+      <description>&lt;h3 id=&#34;dejalu-for-mac&#34;&gt;&lt;a href=&#34;https://dejalu.me&#34; target=&#34;_blank&#34; &gt;Dejalu for Mac&lt;/a&gt;&lt;/h3&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Fast and Simple Email Client for Mac&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Hübscher Mail-Client. Noch wenig Funktion. Noch in Beta!&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<h3 id="dejalu-for-mac"><a href="https://dejalu.me" target="_blank" >Dejalu for Mac</a></h3>
+<blockquote>
+<p>Fast and Simple Email Client for Mac</p>
+</blockquote>
+<p>Hübscher Mail-Client. Noch wenig Funktion. Noch in Beta!</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Fresh new dark theme</title>
+      <link>https://maik.io/notes/2018-06-02-fresh-new-dark-theme/</link>
+      <pubDate>Sat, 02 Jun 2018 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-06-02-fresh-new-dark-theme/</guid>
+      <description>&lt;p&gt;Viele Apps besitzen schon einen Darkmodus, aber einen einheitlichen Standard gibt es unter iOS und macOS dafür noch nicht. &lt;a href=&#34;https://twitter.com/stroughtonsmith/status/1002893737037582336?ref_src=twsrc%5Etfw&#34; target=&#34;_blank&#34; &gt;Steve Troughton Smith fand&lt;/a&gt; in macOS 10.14 einen Hinweis auf genau so einen Modus.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Developer Steve Troughton Smith today tweeted photos of macOS 10.14 with some very juicy details about Apple’s upcoming operating system. The OS is very clearly sporting a fresh new dark theme, presumably a toggle-able setting, with the dark UI affecting all application chrome. You can also see an icon for a Mac News app in the Dock, as well as a first look at Xcode 10. — &lt;a href=&#34;https://9to5mac.com/2018/06/02/leaked-macos-10-14-screenshots-show-off-new-dark-mode-apple-news-app-xcode-10/&#34; target=&#34;_blank&#34; &gt;9to5mac.com&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Viele Apps besitzen schon einen Darkmodus, aber einen einheitlichen Standard gibt es unter iOS und macOS dafür noch nicht. <a href="https://twitter.com/stroughtonsmith/status/1002893737037582336?ref_src=twsrc%5Etfw" target="_blank" >Steve Troughton Smith fand</a> in macOS 10.14 einen Hinweis auf genau so einen Modus.</p>
+<blockquote>
+<p>Developer Steve Troughton Smith today tweeted photos of macOS 10.14 with some very juicy details about Apple’s upcoming operating system. The OS is very clearly sporting a fresh new dark theme, presumably a toggle-able setting, with the dark UI affecting all application chrome. You can also see an icon for a Mac News app in the Dock, as well as a first look at Xcode 10. — <a href="https://9to5mac.com/2018/06/02/leaked-macos-10-14-screenshots-show-off-new-dark-mode-apple-news-app-xcode-10/" target="_blank" >9to5mac.com</a></p>
+</blockquote>
+<p>Das ist sowohl für den Mac als auch für iPhones und iPads sehr wünschenswert.</p>
+<p>Thanks <a href="https://512pixels.net/2018/06/macos-10-14-dark-mode-leaked/" target="_blank" >Stephen</a></p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>make trade offs</title>
+      <link>https://maik.io/notes/2018-04-20-make-trade-offs/</link>
+      <pubDate>Fri, 20 Apr 2018 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-04-20-make-trade-offs/</guid>
+      <description>&lt;p&gt;Tim Cook hält das Zusammenlegen von iOS und MacOS für &lt;a href=&#34;https://stadt-bremerhaven.de/apple-tim-cook-haelt-fusion-aus-ios-und-macos-fuer-keine-gute-idee/&#34; target=&#34;_blank&#34; &gt;keine gute Idee.&lt;/a&gt;&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;„We don’t believe in sort of watering down one for the other. Both [The Mac and iPad] are incredible. One of the reasons that both of them are incredible is because we pushed them to do what they do well. And if you begin to merge the two … you begin to make trade offs and compromises.&lt;/p&gt;
+&lt;p&gt;So maybe the company would be more efficient at the end of the day. But that’s not what it’s about. You know it’s about giving people things that they can then use to help them change the world or express their passion or express their creativity. So this merger thing that some folks are fixated on, I don’t think that’s what users want.“&lt;br&gt;
+&lt;a href=&#34;https://stadt-bremerhaven.de/apple-tim-cook-haelt-fusion-aus-ios-und-macos-fuer-keine-gute-idee/&#34; target=&#34;_blank&#34; &gt;Quelle: stadt-bremerhaven.de&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Tim Cook hält das Zusammenlegen von iOS und MacOS für <a href="https://stadt-bremerhaven.de/apple-tim-cook-haelt-fusion-aus-ios-und-macos-fuer-keine-gute-idee/" target="_blank" >keine gute Idee.</a></p>
+<blockquote>
+<p>„We don’t believe in sort of watering down one for the other. Both [The Mac and iPad] are incredible. One of the reasons that both of them are incredible is because we pushed them to do what they do well. And if you begin to merge the two … you begin to make trade offs and compromises.</p>
+<p>So maybe the company would be more efficient at the end of the day. But that’s not what it’s about. You know it’s about giving people things that they can then use to help them change the world or express their passion or express their creativity. So this merger thing that some folks are fixated on, I don’t think that’s what users want.“<br>
+<a href="https://stadt-bremerhaven.de/apple-tim-cook-haelt-fusion-aus-ios-und-macos-fuer-keine-gute-idee/" target="_blank" >Quelle: stadt-bremerhaven.de</a></p>
+</blockquote>
+<p>Ich sehe das anders, aktuell mag es keine gute Idee sein, aber je mehr sich die beiden Plattformen annähern, desto unumgänglicher wird dieser Schritt.</p>
+<p>Das iPad und der Mac sind für sich tolle Geräte, aber das iPad ist immer noch mehr ein Konsumgerät, weil das OS vielen produktiven Anwendungsfällen nicht gerecht wird. Der Mac hingegen ist eine Produktionsmaschine, aber nicht so sexy wie ein iPad.</p>
+<p>Die Fusion wird kommen, nur werden die verschiedenen Betriebssysteme nicht so aussehen oder funktionieren, wie sie es jetzt tun. Eine Zwischenlösung wird kommen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>First 40 years</title>
+      <link>https://maik.io/notes/2018-02-15-first-40-years/</link>
+      <pubDate>Wed, 14 Feb 2018 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-02-15-first-40-years/</guid>
+      <description>&lt;p&gt;Asymco, das ist aktuell Horace Dediu, Founder und Autor der Seite sowie dessen Twitter-Account. Heute veröffentlichte Dediu folgende Grafik mit den Computerverkäufen der letzten 40 Jahre.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Personal computing, the first 40 years. — &lt;a href=&#34;https://twitter.com/asymco/status/831961922312470528/photo/1&#34; target=&#34;_blank&#34; &gt;@asymco&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; decoding=&#34;async&#34; src=&#34;https://file.maik.io/2018/2018-02-first-40-years.jpg&#34; alt=&#34;&#34;&gt;
+&lt;/p&gt;
+&lt;p&gt;Das finde ich superspannend. Nokia macht zum Beispiel einen Knick, als 2010 Android und iPhone gleich viele Geräte verkaufen. Parallel verliert der iPod Touch in dem Jahr an Verkaufszahlen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Asymco, das ist aktuell Horace Dediu, Founder und Autor der Seite sowie dessen Twitter-Account. Heute veröffentlichte Dediu folgende Grafik mit den Computerverkäufen der letzten 40 Jahre.</p>
+<blockquote>
+<p>Personal computing, the first 40 years. — <a href="https://twitter.com/asymco/status/831961922312470528/photo/1" target="_blank" >@asymco</a></p>
+</blockquote>
+<p><img loading="lazy" decoding="async" src="https://file.maik.io/2018/2018-02-first-40-years.jpg" alt="">
+</p>
+<p>Das finde ich superspannend. Nokia macht zum Beispiel einen Knick, als 2010 Android und iPhone gleich viele Geräte verkaufen. Parallel verliert der iPod Touch in dem Jahr an Verkaufszahlen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

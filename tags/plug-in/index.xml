@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>plug-in on maik.io</title>
+    <link>https://maik.io/tags/plug-in/</link>
+    <description>Recent content in plug-in on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Fri, 30 Aug 2024 23:44:00 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/plug-in/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Keylogger im Gepäck</title>
+      <link>https://maik.io/notes/2024-08-30-keylogger-im-gepaeck/</link>
+      <pubDate>Fri, 30 Aug 2024 23:44:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-08-30-keylogger-im-gepaeck/</guid>
+      <description>&lt;p&gt;Ich wusste gar nicht, dass Pidgin noch verwendet wird. Wer Pidgin jedoch noch im Einsatz hat, sollte überprüfen, ob das ss-otr Plugin installiert ist und es gegebenenfalls deinstallieren.&lt;/p&gt;
+&lt;p&gt;Dennis Schirrmacher schreibt in »&lt;a href=&#34;https://www.heise.de/news/Multi-Plattform-Messenger-Pidgin-Plug-in-hatte-Keylogger-im-Gepaeck-9852426.html?seite=all&#34; title=&#34;Multi-Plattform-Messenger: Pidgin-Plug-in hatte Keylogger im Gepäck&#34; target=&#34;_blank&#34; &gt;Pidgin-Plug-in hatte Keylogger im Gepäck&lt;/a&gt;« für heise.de&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Ich wusste gar nicht, dass Pidgin noch verwendet wird. Wer Pidgin jedoch noch im Einsatz hat, sollte überprüfen, ob das ss-otr Plugin installiert ist und es gegebenenfalls deinstallieren.</p>
+<p>Dennis Schirrmacher schreibt in »<a href="https://www.heise.de/news/Multi-Plattform-Messenger-Pidgin-Plug-in-hatte-Keylogger-im-Gepaeck-9852426.html?seite=all" title="Multi-Plattform-Messenger: Pidgin-Plug-in hatte Keylogger im Gepäck" target="_blank" >Pidgin-Plug-in hatte Keylogger im Gepäck</a>« für heise.de</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>BibBot</title>
+      <link>https://maik.io/notes/2023-05-08-bibbot/</link>
+      <pubDate>Mon, 08 May 2023 14:29:26 +0200</pubDate>
+      <guid>https://maik.io/notes/2023-05-08-bibbot/</guid>
+      <description>Mit Bibliothekszugang durch die Paywall</description>
+      <content:encoded>
+      <![CDATA[<p>Stefan Wehrmeyer entwickelt die Browsererweiterung <a href="https://stefanw.github.io/bibbot/" target="_blank" >BibBot</a>, die es ermöglicht Artikel hinter einer Bezahlschranke lesen zu können.</p>
+<blockquote>
+<p>Browser-Erweiterung, um Premiumangebote deutscher Nachrichtenseiten über Ihren Bibliothekszugang zu nutzen.</p>
+</blockquote>
+<h2></h2>
+<p>Wie funktioniert das Plug-in?</p>
+<p>Wenn man einen Artikel hinter einer Paywall ansurft, öffnet die Erweiterung im Hintergrund den Zugang zum Pressearchiv einer unterstützten Bibliothek, sucht den betroffenen Artikel und lädt den Inhalt dynamisch auf der ursprünglichen Seite nach.</p>
+<p>Eine Mitgliedschaft in der örtlichen Bibliothek kostet hier in Hamburg <a href="https://www.buecherhallen.de/gebuehren.html" target="_blank" >40€ im Jahr</a>, die Kosten können bei der Steuererklärung aber geltend<sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup> gemacht werden.</p>
+<p>Einziges Manko, die Erweiterung funktioniert eigentlich nur im Chrome und Firefox wirklich gut. Apple signiert die Erweiterung nicht, daher keine Erweiterung<sup id="fnref:2"><a href="#fn:2" class="footnote-ref" role="doc-noteref">2</a></sup> für Safari und zurzeit keine App für iPhone oder iPad.</p>
+<div class="footnotes" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn:1">
+<p>Konkret geht es um Bildungskosten die man steuerlich absetzen kann. <a href="https://www.steuertipps-sonderausgaben.de/fachartikel-zum-thema-steuern/bildungskosten-steuerlich-absetzen/#:~:text=Ausgaben%20f%c3%bcr%20Lehrg%c3%a4nge%2C%20Kurse%2C%20Tagungen,oder%20Binden%20von%20Abschlussarbeiten%20entstehen." target="_blank" >Steuertipps Sonderausgaben</a> erklärt es ganz gut.&#160;<a href="#fnref:1" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+<li id="fn:2">
+<p>Es gibt zwar eine Erweiterung für Safari auf dem Mac, die muss man nach jedem erneuten Start von Safari manuell freigeben werden.&#160;<a href="#fnref:2" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+</ol>
+</div>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

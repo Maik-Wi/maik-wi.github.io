@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>geography on maik.io</title>
+    <link>https://maik.io/tags/geography/</link>
+    <description>Recent content in geography on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Sat, 06 Jul 2019 22:00:00 +0000</lastBuildDate>
+    <atom:link href="https://maik.io/tags/geography/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>MapSCII</title>
+      <link>https://maik.io/notes/2019-07-06-mapscii/</link>
+      <pubDate>Sat, 06 Jul 2019 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2019-07-06-mapscii/</guid>
+      <description>&lt;p&gt;Google Maps für das Terminal ist mittels &lt;a href=&#34;https://github.com/rastapasta/mapscii&#34; target=&#34;_blank&#34; &gt;MapSCII&lt;/a&gt; möglich. MapSCII ist eine in Node.js geschriebene Oberfläche für &lt;a href=&#34;https://www.openstreetmap.org/&#34; target=&#34;_blank&#34; &gt;OpenStreetMap&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Nettes Projekt, mit dem man etwas rumspielen kann, sinnvoll nutzen kann man das aber wohl kaum.&lt;/p&gt;
+&lt;p&gt;Thank you &lt;a href=&#34;https://twitter.com/climagic/status/1147882211372175360&#34; target=&#34;_blank&#34; &gt;@climagic&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Google Maps für das Terminal ist mittels <a href="https://github.com/rastapasta/mapscii" target="_blank" >MapSCII</a> möglich. MapSCII ist eine in Node.js geschriebene Oberfläche für <a href="https://www.openstreetmap.org/" target="_blank" >OpenStreetMap</a>.</p>
+<p>Nettes Projekt, mit dem man etwas rumspielen kann, sinnvoll nutzen kann man das aber wohl kaum.</p>
+<p>Thank you <a href="https://twitter.com/climagic/status/1147882211372175360" target="_blank" >@climagic</a></p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>formate on maik.io</title>
+    <link>https://maik.io/tags/formate/</link>
+    <description>Recent content in formate on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Tue, 24 Jul 2018 22:00:00 +0000</lastBuildDate>
+    <atom:link href="https://maik.io/tags/formate/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Fünf verschiedene Datentypen</title>
+      <link>https://maik.io/notes/2018-07-24-fuenf-verschiedene-datentypen/</link>
+      <pubDate>Tue, 24 Jul 2018 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-07-24-fuenf-verschiedene-datentypen/</guid>
+      <description>&lt;p&gt;Facebook, Google, Microsoft und Twitter arbeiten an einer offenen Schnittstelle, um Nutzerdaten von einem Netzwerk zum anderen umziehen zu können.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Theoretisch sei es dann möglich, Daten von jedem beliebigen Dienst zu einem anderen zu übertragen, sofern diese auf die Standardformate des Projekts setzen. Bislang haben die beteiligten Unternehmen Adapter für sieben verschiedene Service-Provider und fünf verschiedene Datentypen entwickelt. – Sebastian Grüner am &lt;a href=&#34;https://www.golem.de/news/dsgvo-web-unternehmen-starten-oss-projekt-zum-nutzerdatentransfer-1807-135650.html&#34; target=&#34;_blank&#34; &gt;24. Jul 2018&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Damit werden Lösungen wie &lt;a href=&#34;http://brettterpstra.com/2016/02/04/slogger-with-day-one-2/&#34; target=&#34;_blank&#34; &gt;Slogger&lt;/a&gt;, oder &lt;a href=&#34;https://help.twitter.com/de/managing-your-account/how-to-download-your-twitter-archive&#34; target=&#34;_blank&#34; &gt;Twitterarchive&lt;/a&gt; obsolet.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Facebook, Google, Microsoft und Twitter arbeiten an einer offenen Schnittstelle, um Nutzerdaten von einem Netzwerk zum anderen umziehen zu können.</p>
+<blockquote>
+<p>Theoretisch sei es dann möglich, Daten von jedem beliebigen Dienst zu einem anderen zu übertragen, sofern diese auf die Standardformate des Projekts setzen. Bislang haben die beteiligten Unternehmen Adapter für sieben verschiedene Service-Provider und fünf verschiedene Datentypen entwickelt. – Sebastian Grüner am <a href="https://www.golem.de/news/dsgvo-web-unternehmen-starten-oss-projekt-zum-nutzerdatentransfer-1807-135650.html" target="_blank" >24. Jul 2018</a></p>
+</blockquote>
+<p>Damit werden Lösungen wie <a href="http://brettterpstra.com/2016/02/04/slogger-with-day-one-2/" target="_blank" >Slogger</a>, oder <a href="https://help.twitter.com/de/managing-your-account/how-to-download-your-twitter-archive" target="_blank" >Twitterarchive</a> obsolet.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

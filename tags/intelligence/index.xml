@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>intelligence on maik.io</title>
+    <link>https://maik.io/tags/intelligence/</link>
+    <description>Recent content in intelligence on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Mon, 07 Dec 2026 17:21:12 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/intelligence/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Angriffe erschweren</title>
+      <link>https://maik.io/notes/2026-12-07-angriffe-erschweren/</link>
+      <pubDate>Mon, 07 Dec 2026 17:21:12 +0100</pubDate>
+      <guid>https://maik.io/notes/2026-12-07-angriffe-erschweren/</guid>
+      <description>&lt;p&gt;Mike Faust unter schreibt in »&lt;a href=&#34;https://www.golem.de/news/cyberangriffe-auf-us-behoerden-verwendetes-ki-tool-fuehrt-nach-china-2612-216070.html&#34; title=&#34;Cyberangriffe auf US-Behörden: Verwendetes KI-Tool führt nach China - Golem&#34; target=&#34;_blank&#34; &gt;Cyberangriffe auf US-Behörden: Verwendetes KI-Tool führt nach China&lt;/a&gt;« für golem.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Artex wurde dem Bericht zufolge im Sommer 2026 von einem chinesischen Entwickler veröffentlicht und ursprünglich zur Abwehr von Cyberangriffen konzipiert. Inzwischen nutzen Angreifer das quelloffene Framework jedoch für eigene Operationen. Es kann bekannte, noch nicht geschlossene Sicherheitslücken bei zahlreichen potenziellen Zielen gleichzeitig oder in kurzer Folge angreifen.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Mike Faust unter schreibt in »<a href="https://www.golem.de/news/cyberangriffe-auf-us-behoerden-verwendetes-ki-tool-fuehrt-nach-china-2612-216070.html" title="Cyberangriffe auf US-Behörden: Verwendetes KI-Tool führt nach China - Golem" target="_blank" >Cyberangriffe auf US-Behörden: Verwendetes KI-Tool führt nach China</a>« für golem.de:</p>
+<blockquote>
+<p>Artex wurde dem Bericht zufolge im Sommer 2026 von einem chinesischen Entwickler veröffentlicht und ursprünglich zur Abwehr von Cyberangriffen konzipiert. Inzwischen nutzen Angreifer das quelloffene Framework jedoch für eigene Operationen. Es kann bekannte, noch nicht geschlossene Sicherheitslücken bei zahlreichen potenziellen Zielen gleichzeitig oder in kurzer Folge angreifen.</p>
+</blockquote>
+<p>Angesichts der wiederholten Angriffe auf Regierungseinrichtungen stellt sich die Frage, warum deren Dienste überhaupt weltweit erreichbar sein müssen und der Zugriff nicht auf IP-Adressen aus Deutschland beschränkt wird.</p>
+<p>Eine solche Beschränkung bietet keine vollständige Sicherheit. Angreifer könnten etwa einen Proxyserver in Deutschland beziehungsweise dem jeweiligen Lamd nutzen und so die Beschränkung umgehen. Dennoch würde es solche Angriffe erschweren und möglicherweise früher erkennbar machen.</p>
+<p>Welchen Mehrwert es hat, dass staatliche Dienste auch außerhalb des jeweiligen Landes erreichbar sind, bleibt mir unklar.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>In der grundlegenden Technik</title>
+      <link>https://maik.io/notes/2026-10-06-in-der-grundlegenden-technik/</link>
+      <pubDate>Tue, 06 Oct 2026 10:28:29 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-10-06-in-der-grundlegenden-technik/</guid>
+      <description>&lt;p&gt;Tim Elsner schreibt in »&lt;a href=&#34;https://www.golem.de/news/mein-irrtum-warum-die-grenzen-von-llms-weiter-entfernt-sind-als-ich-dachte-2610-213065.html&#34; title=&#34;Mein Irrtum: Warum die Grenzen von LLMs weiter entfernt sind, als ich dachte - Golem&#34; target=&#34;_blank&#34; &gt;Mein Irrtum: Warum die Grenzen von LLMs weiter entfernt sind, als ich dachte&lt;/a&gt;« für golem.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Das Wachstum von Daten und Rechenleistung, selbst von besseren Trainingsstrategien, wird uns keine echte Intelligenz bescheren. Dafür ist das aktuelle Grundprinzip, wie LLMs funktionieren, zu limitiert.&lt;/p&gt;
+&lt;p&gt;Denn das ist im Kern immer noch eine mittlerweile neun Jahre alte Veröffentlichung, etwas nachjustiert und technisch modernisiert. Für echten Fortschritt bräuchte es aber Innovationen in der grundlegenden Technik, die hinter LLMs steckt.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Tim Elsner schreibt in »<a href="https://www.golem.de/news/mein-irrtum-warum-die-grenzen-von-llms-weiter-entfernt-sind-als-ich-dachte-2610-213065.html" title="Mein Irrtum: Warum die Grenzen von LLMs weiter entfernt sind, als ich dachte - Golem" target="_blank" >Mein Irrtum: Warum die Grenzen von LLMs weiter entfernt sind, als ich dachte</a>« für golem.de:</p>
+<blockquote>
+<p>Das Wachstum von Daten und Rechenleistung, selbst von besseren Trainingsstrategien, wird uns keine echte Intelligenz bescheren. Dafür ist das aktuelle Grundprinzip, wie LLMs funktionieren, zu limitiert.</p>
+<p>Denn das ist im Kern immer noch eine mittlerweile neun Jahre alte Veröffentlichung, etwas nachjustiert und technisch modernisiert. Für echten Fortschritt bräuchte es aber Innovationen in der grundlegenden Technik, die hinter LLMs steckt.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Missachtung der staatlichen Schutzpflicht</title>
+      <link>https://maik.io/notes/2026-01-21-missachtung-der-staatlichen-schutzpflicht/</link>
+      <pubDate>Wed, 21 Jan 2026 20:28:37 +0100</pubDate>
+      <guid>https://maik.io/notes/2026-01-21-missachtung-der-staatlichen-schutzpflicht/</guid>
+      <description>&lt;p&gt;Stefan Krempl schreibt in »&lt;a href=&#34;https://www.heise.de/news/Staatstrojaner-Buergerrechtler-rufen-den-Menschenrechtsgerichtshof-an-11147999.html?seite=all&#34; title=&#34;Staatstrojaner: Bürgerrechtler rufen den Menschenrechtsgerichtshof an&#34; target=&#34;_blank&#34; &gt;Staatstrojaner: Bürgerrechtler rufen den Menschenrechtsgerichtshof an&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Ein zentrales Argument betrifft die allgemeine IT-Sicherheit. Staatstrojaner funktionieren meist durch das Ausnutzen von Sicherheitslücken. Dies schafft für den Staat einen problematischen Anreiz: Anstatt solche Hintertüren den Herstellern zu melden, damit sie zum Schutz aller Nutzer geschlossen werden, halten die Dienste sie geheim. Die GFF sieht darin eine Missachtung der staatlichen Schutzpflicht. Mit ihrer Initiative SpywareShield fordert die Organisation auch ein verbindliches Schwachstellenmanagement durch den Staat.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Stefan Krempl schreibt in »<a href="https://www.heise.de/news/Staatstrojaner-Buergerrechtler-rufen-den-Menschenrechtsgerichtshof-an-11147999.html?seite=all" title="Staatstrojaner: Bürgerrechtler rufen den Menschenrechtsgerichtshof an" target="_blank" >Staatstrojaner: Bürgerrechtler rufen den Menschenrechtsgerichtshof an</a>« für heise.de:</p>
+<blockquote>
+<p>Ein zentrales Argument betrifft die allgemeine IT-Sicherheit. Staatstrojaner funktionieren meist durch das Ausnutzen von Sicherheitslücken. Dies schafft für den Staat einen problematischen Anreiz: Anstatt solche Hintertüren den Herstellern zu melden, damit sie zum Schutz aller Nutzer geschlossen werden, halten die Dienste sie geheim. Die GFF sieht darin eine Missachtung der staatlichen Schutzpflicht. Mit ihrer Initiative SpywareShield fordert die Organisation auch ein verbindliches Schwachstellenmanagement durch den Staat.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Aus der Distanz</title>
+      <link>https://maik.io/notes/2025-12-20-aus-der-distanz/</link>
+      <pubDate>Sat, 20 Dec 2025 07:58:35 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-12-20-aus-der-distanz/</guid>
+      <description>&lt;p&gt;Bei den Anschlägen vom 11. September brauchte es noch einige Extremisten, die ein Verkehrsmittel kaperten. Heute kann &lt;a href=&#34;https://www.golem.de/news/frankreich-ermittelt-hacking-versuch-auf-2-000-personen-faehre-2512-203434.html&#34; title=&#34;Frankreich ermittelt: Verdächtige auf 2.000-Personen-Fähre mit Malware erwischt - Golem.de&#34; target=&#34;_blank&#34; &gt;Vergleichbares&lt;/a&gt; aus der Distanz geschehen, gesteuert vom Homeoffice aus.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Bei den Anschlägen vom 11. September brauchte es noch einige Extremisten, die ein Verkehrsmittel kaperten. Heute kann <a href="https://www.golem.de/news/frankreich-ermittelt-hacking-versuch-auf-2-000-personen-faehre-2512-203434.html" title="Frankreich ermittelt: Verdächtige auf 2.000-Personen-Fähre mit Malware erwischt - Golem.de" target="_blank" >Vergleichbares</a> aus der Distanz geschehen, gesteuert vom Homeoffice aus.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Selbstheilung</title>
+      <link>https://maik.io/notes/2024-11-01-selbstheilung/</link>
+      <pubDate>Fri, 01 Nov 2024 12:07:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-11-01-selbstheilung/</guid>
+      <description>&lt;p&gt;Achim Sawall schreibt in »&lt;a href=&#34;https://www.golem.de/news/huawei-kein-festnetzbetreiber-kommt-mehr-ohne-ai-aus-2410-190376.html&#34; title=&#34;Huawei: Kein Festnetzbetreiber kommt mehr ohne AI aus&#34; target=&#34;_blank&#34; &gt;Huawei: Kein Festnetzbetreiber kommt mehr ohne AI aus&lt;/a&gt;« für golem.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Dem Festnetzbetreiber helfe die AI laut Wang mit Selbstheilung und autonomem Netzbetrieb.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Ich habe diese Aussage schon so oft gehört, dass ich langsam daran zweifle, ob es jemals autonome Netze mit Selbstheilungsfähigkeiten geben wird.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Achim Sawall schreibt in »<a href="https://www.golem.de/news/huawei-kein-festnetzbetreiber-kommt-mehr-ohne-ai-aus-2410-190376.html" title="Huawei: Kein Festnetzbetreiber kommt mehr ohne AI aus" target="_blank" >Huawei: Kein Festnetzbetreiber kommt mehr ohne AI aus</a>« für golem.de</p>
+<blockquote>
+<p>Dem Festnetzbetreiber helfe die AI laut Wang mit Selbstheilung und autonomem Netzbetrieb.</p>
+</blockquote>
+<p>Ich habe diese Aussage schon so oft gehört, dass ich langsam daran zweifle, ob es jemals autonome Netze mit Selbstheilungsfähigkeiten geben wird.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Bessere Chancen</title>
+      <link>https://maik.io/notes/2012-12-17-bessere-chancen/</link>
+      <pubDate>Mon, 17 Dec 2012 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2012-12-17-bessere-chancen/</guid>
+      <description>&lt;blockquote&gt;
+&lt;p&gt;je intelligenter du bist, desto besser stehen deine Chancen an dieser Welt zu Grunde zu gehen. — tza (@t5a) &lt;a href=&#34;https://twitter.com/t5a/status/250494873336152065&#34; target=&#34;_blank&#34; &gt;25. September 2012&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<blockquote>
+<p>je intelligenter du bist, desto besser stehen deine Chancen an dieser Welt zu Grunde zu gehen. — tza (@t5a) <a href="https://twitter.com/t5a/status/250494873336152065" target="_blank" >25. September 2012</a></p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

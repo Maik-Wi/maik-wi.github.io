@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>shadow on maik.io</title>
+    <link>https://maik.io/tags/shadow/</link>
+    <description>Recent content in shadow on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Fri, 04 Sep 2026 11:11:11 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/shadow/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Abendrot</title>
+      <link>https://maik.io/notes/2026-09-04-abendrot/</link>
+      <pubDate>Fri, 04 Sep 2026 11:11:11 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-09-04-abendrot/</guid>
+      <description>&lt;p&gt;&lt;img loading=&#34;lazy&#34; decoding=&#34;async&#34; src=&#34;https://images.unsplash.com/photo-1767603811537-1f6d7bfff414?ixid=M3w2NjYyNTZ8MHwxfGFsbHw0fHx8fHx8Mnx8MTc2NzYwNDUxNnw&amp;amp;ixlib=rb-4.1.0&#34; alt=&#34;Abendrot&#34;&gt;
+&lt;/p&gt;
+&lt;p&gt;Das Foto zeigt einen Sonnenuntergang über einem ruhigen See. Kräftige Orange-Töne färben den Himmel und spiegeln sich im Wasser. Dunkle Wolken ziehen über den weichen blauen Himmel. Im Vordergrund sind Schilfhalme zu sehen. Sie ragen als Silhouetten ins Bild und geben der Szene Tiefe.&lt;/p&gt;
+&lt;p&gt;Dies und weitere Fotos kannst du kostenfrei und in voller Auflösung auf &lt;a href=&#34;https://unsplash.com/de/@maik_wi&#34; target=&#34;_blank&#34; &gt;unsplash.com&lt;/a&gt; runterladen. &lt;a href=&#34;https://unsplash.com/photos/AX2EWmXM3xE&#34; target=&#34;_blank&#34; &gt;Hier geht es  zum Foto&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1767603811537-1f6d7bfff414?ixid=M3w2NjYyNTZ8MHwxfGFsbHw0fHx8fHx8Mnx8MTc2NzYwNDUxNnw&amp;ixlib=rb-4.1.0" alt="Abendrot">
+</p>
+<p>Das Foto zeigt einen Sonnenuntergang über einem ruhigen See. Kräftige Orange-Töne färben den Himmel und spiegeln sich im Wasser. Dunkle Wolken ziehen über den weichen blauen Himmel. Im Vordergrund sind Schilfhalme zu sehen. Sie ragen als Silhouetten ins Bild und geben der Szene Tiefe.</p>
+<p>Dies und weitere Fotos kannst du kostenfrei und in voller Auflösung auf <a href="https://unsplash.com/de/@maik_wi" target="_blank" >unsplash.com</a> runterladen. <a href="https://unsplash.com/photos/AX2EWmXM3xE" target="_blank" >Hier geht es  zum Foto</a></p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>CSS Shadows</title>
+      <link>https://maik.io/notes/2020-01-17-css-shadows/</link>
+      <pubDate>Fri, 17 Jan 2020 23:00:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2020-01-17-css-shadows/</guid>
+      <description>&lt;p&gt;Schatten in CSS von Hand zu schreiben ist zwar möglich aber ein Krampf. Es gibt schon seit Jahren diverse Tools, um visuell schöne Schatten zu erstellen. Ein weiteres Tool ist von &lt;a href=&#34;https://brumm.af/&#34; target=&#34;_blank&#34; &gt;Philipp Brumm&lt;/a&gt;.&lt;/p&gt;
+&lt;h3 id=&#34;smooth-shadow&#34;&gt;&lt;a href=&#34;https://brumm.af/shadows&#34; title=&#34;Make a smooth css shadow&#34; target=&#34;_blank&#34; &gt;Smooth Shadow&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Für alle die nicht wissen was gemeint ist, ein simpler Schatten in CSS kann so aussehen:&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-css&#34; data-lang=&#34;css&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;nt&#34;&gt;box-shadow&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;:&lt;/span&gt; &lt;span class=&#34;nt&#34;&gt;0&lt;/span&gt; &lt;span class=&#34;nt&#34;&gt;2&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;.&lt;/span&gt;&lt;span class=&#34;nc&#34;&gt;8px&lt;/span&gt; &lt;span class=&#34;nt&#34;&gt;2&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;.&lt;/span&gt;&lt;span class=&#34;nc&#34;&gt;2px&lt;/span&gt; &lt;span class=&#34;nt&#34;&gt;rgba&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;(&lt;/span&gt;&lt;span class=&#34;nt&#34;&gt;0&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;nt&#34;&gt;0&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;nt&#34;&gt;0&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;nt&#34;&gt;0&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;.&lt;/span&gt;&lt;span class=&#34;nc&#34;&gt;02&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;),&lt;/span&gt; &lt;span class=&#34;nt&#34;&gt;0&lt;/span&gt; &lt;span class=&#34;nt&#34;&gt;6&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;.&lt;/span&gt;&lt;span class=&#34;nc&#34;&gt;7px&lt;/span&gt; &lt;span class=&#34;nt&#34;&gt;5&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;.&lt;/span&gt;&lt;span class=&#34;nc&#34;&gt;3px&lt;/span&gt; &lt;span class=&#34;nt&#34;&gt;rgba&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;(&lt;/span&gt;&lt;span class=&#34;nt&#34;&gt;0&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;nt&#34;&gt;0&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;nt&#34;&gt;0&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;nt&#34;&gt;0&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;.&lt;/span&gt;&lt;span class=&#34;nc&#34;&gt;028&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;),&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Schatten in CSS von Hand zu schreiben ist zwar möglich aber ein Krampf. Es gibt schon seit Jahren diverse Tools, um visuell schöne Schatten zu erstellen. Ein weiteres Tool ist von <a href="https://brumm.af/" target="_blank" >Philipp Brumm</a>.</p>
+<h3 id="smooth-shadow"><a href="https://brumm.af/shadows" title="Make a smooth css shadow" target="_blank" >Smooth Shadow</a></h3>
+<p>Für alle die nicht wissen was gemeint ist, ein simpler Schatten in CSS kann so aussehen:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-css" data-lang="css"><span class="line"><span class="cl"><span class="nt">box-shadow</span><span class="o">:</span> <span class="nt">0</span> <span class="nt">2</span><span class="p">.</span><span class="nc">8px</span> <span class="nt">2</span><span class="p">.</span><span class="nc">2px</span> <span class="nt">rgba</span><span class="o">(</span><span class="nt">0</span><span class="o">,</span> <span class="nt">0</span><span class="o">,</span> <span class="nt">0</span><span class="o">,</span> <span class="nt">0</span><span class="p">.</span><span class="nc">02</span><span class="o">),</span> <span class="nt">0</span> <span class="nt">6</span><span class="p">.</span><span class="nc">7px</span> <span class="nt">5</span><span class="p">.</span><span class="nc">3px</span> <span class="nt">rgba</span><span class="o">(</span><span class="nt">0</span><span class="o">,</span> <span class="nt">0</span><span class="o">,</span> <span class="nt">0</span><span class="o">,</span> <span class="nt">0</span><span class="p">.</span><span class="nc">028</span><span class="o">),</span>
+</span></span></code></pre></div>]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>tutorial on maik.io</title>
+    <link>https://maik.io/en/tags/tutorial/</link>
+    <description>Recent content in tutorial on maik.io</description>
+    <generator>maik.io</generator>
+    <language>en</language>
+    <lastBuildDate>Sun, 23 Jun 2024 20:33:00 +0000</lastBuildDate>
+    <atom:link href="https://maik.io/en/tags/tutorial/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Helle und dunkle Layouts</title>
+      <link>https://maik.io/en/notes/2024-06-23-helle-und-dunkle-layouts/</link>
+      <pubDate>Sun, 23 Jun 2024 20:33:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2024-06-23-helle-und-dunkle-layouts/</guid>
+      <description>&lt;p&gt;I learned something new: the repository &amp;ldquo;&lt;a href=&#34;https://github.com/scarmuega/choose-your-side&#34; title=&#34;scarmuega/choose-your-side: Example of how to use Theme-dependent images in your README&#34; target=&#34;_blank&#34; &gt;scarmuega/choose-your-side&lt;/a&gt;&amp;rdquo; explains how to define images differently for light and dark layouts on GitHub.&lt;/p&gt;
+&lt;p&gt;Basically, you append &lt;code&gt;?sanitize=true#gh-light-mode-only&lt;/code&gt; to the image URL for the light layout and &lt;code&gt;?sanitize=true#gh-dark-mode-only&lt;/code&gt; for the dark layout.&lt;/p&gt;
+&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;## Light Theme
+![Yoda](https://raw.githubusercontent.com/scarmuega/choose-your-side/master/yoda.svg?sanitize=true#gh-light-mode-only)
+
+## Dark Theme
+![Vader](https://raw.githubusercontent.com/scarmuega/choose-your-side/master/vader.svg?sanitize=true#gh-dark-mode-only)
+&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;The text was automatically translated from German into English. The German quotations were also translated in sense.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>I learned something new: the repository &ldquo;<a href="https://github.com/scarmuega/choose-your-side" title="scarmuega/choose-your-side: Example of how to use Theme-dependent images in your README" target="_blank" >scarmuega/choose-your-side</a>&rdquo; explains how to define images differently for light and dark layouts on GitHub.</p>
+<p>Basically, you append <code>?sanitize=true#gh-light-mode-only</code> to the image URL for the light layout and <code>?sanitize=true#gh-dark-mode-only</code> for the dark layout.</p>
+<pre tabindex="0"><code>## Light Theme
+![Yoda](https://raw.githubusercontent.com/scarmuega/choose-your-side/master/yoda.svg?sanitize=true#gh-light-mode-only)
+
+## Dark Theme
+![Vader](https://raw.githubusercontent.com/scarmuega/choose-your-side/master/vader.svg?sanitize=true#gh-dark-mode-only)
+</code></pre><p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Style RSS Feeds</title>
+      <link>https://maik.io/en/notes/2024-02-27-style-rss-feeds/</link>
+      <pubDate>Tue, 27 Feb 2024 06:54:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2024-02-27-style-rss-feeds/</guid>
+      <description>&lt;p&gt;In his article »&lt;a href=&#34;https://bleepbloop.studio/posts/did-you-know-you-can-style-rss-feeds&#34; title=&#34;BLEEPBLOOP.studio | Did you know, that you can style RSS Feeds?&#34; target=&#34;_blank&#34; &gt;Did you know, that you can style RSS Feeds?&lt;/a&gt;«, Nils Riedemann explains how to make your RSS feed more attractive. Although this isn&amp;rsquo;t relevant to me at the moment, I&amp;rsquo;ll note it here anyway.&lt;/p&gt;
+&lt;p&gt;The text was automatically translated from German into English. The German quotations were also translated in sense.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>In his article »<a href="https://bleepbloop.studio/posts/did-you-know-you-can-style-rss-feeds" title="BLEEPBLOOP.studio | Did you know, that you can style RSS Feeds?" target="_blank" >Did you know, that you can style RSS Feeds?</a>«, Nils Riedemann explains how to make your RSS feed more attractive. Although this isn&rsquo;t relevant to me at the moment, I&rsquo;ll note it here anyway.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Blogging over SSH</title>
+      <link>https://maik.io/en/notes/2020-01-11-blogging-over-ssh/</link>
+      <pubDate>Sat, 11 Jan 2020 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2020-01-11-blogging-over-ssh/</guid>
+      <description>&lt;p&gt;Once again this blog has been a bit neglected. So far I had been blogging with an iOS Shortcut workflow, but it somehow stopped working. I adjusted the process again — technically it worked, but it wasn&amp;rsquo;t very practical.&lt;/p&gt;
+&lt;p&gt;I briefly googled how others had solved the problem and came across &lt;a href=&#34;https://rosemaryorchard.com/blog/workflow-upload-blog-post-via-ssh/&#34; target=&#34;_blank&#34; &gt;Post&lt;/a&gt; from &lt;a href=&#34;https://rosemaryorchard.com&#34; target=&#34;_blank&#34; &gt;Rosemary Orchard&lt;/a&gt;.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;This workflow uses the stdin input option of the Run Script Over SSH action — in simple terms, it lets you pass input to that action as well as use variables as input in the script section. – &lt;a href=&#34;https://rosemaryorchard.com/blog/workflow-upload-blog-post-via-ssh/&#34; target=&#34;_blank&#34; &gt;Rosemary Orchard von 27. August 2018&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Once again this blog has been a bit neglected. So far I had been blogging with an iOS Shortcut workflow, but it somehow stopped working. I adjusted the process again — technically it worked, but it wasn&rsquo;t very practical.</p>
+<p>I briefly googled how others had solved the problem and came across <a href="https://rosemaryorchard.com/blog/workflow-upload-blog-post-via-ssh/" target="_blank" >Post</a> from <a href="https://rosemaryorchard.com" target="_blank" >Rosemary Orchard</a>.</p>
+<blockquote>
+<p>This workflow uses the stdin input option of the Run Script Over SSH action — in simple terms, it lets you pass input to that action as well as use variables as input in the script section. – <a href="https://rosemaryorchard.com/blog/workflow-upload-blog-post-via-ssh/" target="_blank" >Rosemary Orchard von 27. August 2018</a></p>
+</blockquote>
+<p>I write my posts in an app of my choice (currently iA Writer) and then publish them with the workflow.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Auto Updates Homebridge &amp; Pi-Hole</title>
+      <link>https://maik.io/en/notes/2019-02-25-auto-updates-homebridge-pi-hole/</link>
+      <pubDate>Mon, 25 Feb 2019 06:02:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2019-02-25-auto-updates-homebridge-pi-hole/</guid>
+      <description>&lt;p&gt;After doing some research, I couldn&amp;rsquo;t find any reason not to automatically update your Raspberry Pi and the services &lt;a href=&#34;https://pi-hole.net&#34; target=&#34;_blank&#34; &gt;Pi-Hole&lt;/a&gt; and &lt;a href=&#34;https://homebridge.io&#34; target=&#34;_blank&#34; &gt;Homebridge&lt;/a&gt;. That increases security, and you also don&amp;rsquo;t have to log into the system repeatedly and can effectively disable &lt;code&gt;SSH&lt;/code&gt;.&lt;/p&gt;
+&lt;p&gt;I wrote the following script and have it run once a day via &lt;code&gt;Cron&lt;/code&gt;.&lt;/p&gt;
+&lt;p&gt;Maybe someone else can use this.&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;nb&#34;&gt;echo&lt;/span&gt; &lt;span class=&#34;s2&#34;&gt;&amp;#34;####### UPDATE DES SYSTEMS #######&amp;#34;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;sudo apt-get update
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;sudo apt-get upgrade -y
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;sudo apt-get autoremove -y
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;sudo apt-get dist-upgrade -y
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;sudo apt-get autoclean
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;nb&#34;&gt;echo&lt;/span&gt; &lt;span class=&#34;s2&#34;&gt;&amp;#34;####### UPDATE VON PI-HOLE #######&amp;#34;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;pihole -up
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;pihole updateGravity
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;You&amp;rsquo;ll need to adapt the Homebridge part to your plugins.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>After doing some research, I couldn&rsquo;t find any reason not to automatically update your Raspberry Pi and the services <a href="https://pi-hole.net" target="_blank" >Pi-Hole</a> and <a href="https://homebridge.io" target="_blank" >Homebridge</a>. That increases security, and you also don&rsquo;t have to log into the system repeatedly and can effectively disable <code>SSH</code>.</p>
+<p>I wrote the following script and have it run once a day via <code>Cron</code>.</p>
+<p>Maybe someone else can use this.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl"><span class="nb">echo</span> <span class="s2">&#34;####### UPDATE DES SYSTEMS #######&#34;</span>
+</span></span><span class="line"><span class="cl">sudo apt-get update
+</span></span><span class="line"><span class="cl">sudo apt-get upgrade -y
+</span></span><span class="line"><span class="cl">sudo apt-get autoremove -y
+</span></span><span class="line"><span class="cl">sudo apt-get dist-upgrade -y
+</span></span><span class="line"><span class="cl">sudo apt-get autoclean
+</span></span><span class="line"><span class="cl"><span class="nb">echo</span> <span class="s2">&#34;####### UPDATE VON PI-HOLE #######&#34;</span>
+</span></span><span class="line"><span class="cl">pihole -up
+</span></span><span class="line"><span class="cl">pihole updateGravity
+</span></span></code></pre></div><p>You&rsquo;ll need to adapt the Homebridge part to your plugins.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Chmod Calculator</title>
+      <link>https://maik.io/en/notes/2017-08-30-chmod-calculator/</link>
+      <pubDate>Wed, 30 Aug 2017 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2017-08-30-chmod-calculator/</guid>
+      <description>&lt;p&gt;I&amp;rsquo;m by no means a Bash pro and feel like I have to look up every third command. When it comes to access permissions on Unix systems, I also keep forgetting the right command.&lt;/p&gt;
+&lt;p&gt;The tool &lt;a href=&#34;https://chmodcommand.com/&#34; target=&#34;_blank&#34; &gt;Chmod Calculator&lt;/a&gt; helps me here — I had to use it in my last Raspberry project.&lt;/p&gt;
+&lt;p&gt;Good tools need to be self-explanatory, and that&amp;rsquo;s true for the Chmod Calculator. Just click together what you need and paste the command it spits out into the terminal.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>I&rsquo;m by no means a Bash pro and feel like I have to look up every third command. When it comes to access permissions on Unix systems, I also keep forgetting the right command.</p>
+<p>The tool <a href="https://chmodcommand.com/" target="_blank" >Chmod Calculator</a> helps me here — I had to use it in my last Raspberry project.</p>
+<p>Good tools need to be self-explanatory, and that&rsquo;s true for the Chmod Calculator. Just click together what you need and paste the command it spits out into the terminal.</p>
+<p>Works, and the link is now added to the blog.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Disable Gmail spam filters</title>
+      <link>https://maik.io/en/notes/2010-05-26-spamfilter-von-gmail-deaktivieren/</link>
+      <pubDate>Tue, 25 May 2010 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2010-05-26-spamfilter-von-gmail-deaktivieren/</guid>
+      <description>&lt;p&gt;I’m often asked how to disable the spam filter in &lt;a href=&#34;http://mail.google.com/mail/?hl=de&#34; target=&#34;_blank&#34; &gt;Google Mail&lt;/a&gt;. It seems this &amp;ldquo;trick&amp;rdquo; isn’t yet widely known, so no worries — I’m happy to share how to bypass the filter.&lt;/p&gt;
+&lt;p&gt;Personally, I sometimes found Google’s spam filter a bit too aggressive. Important emails occasionally ended up in the spam folder, which caused confusion. Instead of accepting that, there is actually a small &amp;ldquo;trick&amp;rdquo; to bypass the filter and regain full control over our emails.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>I’m often asked how to disable the spam filter in <a href="http://mail.google.com/mail/?hl=de" target="_blank" >Google Mail</a>. It seems this &ldquo;trick&rdquo; isn’t yet widely known, so no worries — I’m happy to share how to bypass the filter.</p>
+<p>Personally, I sometimes found Google’s spam filter a bit too aggressive. Important emails occasionally ended up in the spam folder, which caused confusion. Instead of accepting that, there is actually a small &ldquo;trick&rdquo; to bypass the filter and regain full control over our emails.</p>
+<p>Just follow these simple steps:</p>
+<ol>
+<li><strong>Sign in</strong>: Open the Gmail web interface and sign in to your account.</li>
+<li><strong>Open Settings</strong>: Click the &ldquo;Settings&rdquo; button in the top right.</li>
+<li><strong>Open the Filters tab</strong>: Go to the &ldquo;Filters&rdquo; tab.</li>
+<li><strong>Create a new filter</strong>: Click the option to create a new filter.</li>
+<li><strong>Enter filter criteria</strong>: In the &ldquo;Has the words:&rdquo; field enter the command <code>in:spam</code>. Leave the other fields empty.</li>
+<li><strong>Proceed to the next step</strong>: Click &ldquo;Next step&rdquo;.</li>
+<li><strong>Adjust spam behavior</strong>: Check &ldquo;Never mark it as spam&rdquo;.</li>
+<li><strong>Save changes</strong>: Finally, click &ldquo;Save&rdquo;.</li>
+</ol>
+<p>Voilà! Your spam filter is now disabled and you’ll receive all your emails directly in your inbox.</p>
+<p>It’s important to note that you’re now responsible for checking and sorting your emails yourself. Make sure to also configure your email clients like <a href="http://en.wikipedia.org/wiki/Outlook" target="_blank" >Outlook</a>, <a href="http://en.wikipedia.org/wiki/Apple_mail" target="_blank" >Mail</a>, or <a href="http://en.wikipedia.org/wiki/Mozilla_Thunderbird" target="_blank" >Thunderbird</a> to use spam filters as needed.</p>
+<p>If you have any questions or need help, I’m happy to assist. Let’s enjoy a stress-free email experience!</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

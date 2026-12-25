@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>decoupling on maik.io</title>
+    <link>https://maik.io/tags/decoupling/</link>
+    <description>Recent content in decoupling on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Fri, 16 Jan 2026 07:01:05 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/decoupling/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Erschwert werden</title>
+      <link>https://maik.io/notes/2026-01-16-erschwert-werden/</link>
+      <pubDate>Fri, 16 Jan 2026 07:01:05 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-01-16-erschwert-werden/</guid>
+      <description>&lt;p&gt;Oliver Voß schreibt in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/so-souveraen-ist-amazons-europacloud&#34; title=&#34;Start in Potsdam: So souverän ist Amazons Europacloud - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;Start in Potsdam: So souverän ist Amazons Europacloud&lt;/a&gt;« hinter einer Paywalll von tagesspiegel.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Neben der Sorge vor Datenabflüssen soll auch ein „Kill-Switch-Szenario“ ausgeschlossen werden, also das Abschalten von Diensten auf politischen Druck. „Wir können alles auf unbegrenzte Zeit weiterbetreiben und können auch Software im Extremfall selbst weiterentwickeln“, sagte Michael Hanisch, Technologiechef bei AWS Deutschland. Eine aktuelle Kopie der Quellcodes werde in hiesigen Rechenzentren gespeichert. Die Programme könnten in den europäischen AWS-Entwicklungszentren bei Bedarf gewartet oder ergänzt werden.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Oliver Voß schreibt in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/so-souveraen-ist-amazons-europacloud" title="Start in Potsdam: So souverän ist Amazons Europacloud - Tagesspiegel Background" target="_blank" >Start in Potsdam: So souverän ist Amazons Europacloud</a>« hinter einer Paywalll von tagesspiegel.de:</p>
+<blockquote>
+<p>Neben der Sorge vor Datenabflüssen soll auch ein „Kill-Switch-Szenario“ ausgeschlossen werden, also das Abschalten von Diensten auf politischen Druck. „Wir können alles auf unbegrenzte Zeit weiterbetreiben und können auch Software im Extremfall selbst weiterentwickeln“, sagte Michael Hanisch, Technologiechef bei AWS Deutschland. Eine aktuelle Kopie der Quellcodes werde in hiesigen Rechenzentren gespeichert. Die Programme könnten in den europäischen AWS-Entwicklungszentren bei Bedarf gewartet oder ergänzt werden.</p>
+</blockquote>
+<p>Ich bin weiterhin skeptisch gegenüber den vermeintlich souveränen Lösungen der US-Konzerne. Zwar ist davon auszugehen, dass AWS Deutschland über ausreichend Personal und Fachwissen verfügt, um ein solches Angebot weiterzuentwickeln. Offen bleibt in der Berichterstattung jedoch eine zentrale Frage: Wie aktuell ist die zugrunde liegende Kopie des Quellcodes überhaupt? Sollte im Ernstfall auf Basis einer stark veralteten Version weitergearbeitet werden müssen, wäre damit wenig gewonnen. Im folgenden Zitat wird meine Skepsis erneut unterstrichen.</p>
+<blockquote>
+<p>Durch die deutschen Gesellschaften soll auch der Zugriff von US-Behörden auf Grundlage des Cloud Acts erschwert werden. „Alle Anfragen von Gerichten werden innerhalb der EU beantwortet“, sagt Hanisch. Damit sei man nur an EU-Recht gebunden und die Haftungsfrage in Streitfällen anders. Der AWS-Manager weist aber auch darauf hin, dass auf Grundlage des Cloud Acts noch nie Daten von Kunden außerhalb der USA herausgeben werden mussten – zumindest seit dem Jahr 2020, in dem entsprechende Dokumentationen begonnen wurden.</p>
+</blockquote>
+<p>Beim Lesen entsteht der Eindruck, dass selbst der Autor nicht davon ausgeht, die souveräne deutsche Amazon-Cloud sei tatsächlich vor dem Cloud Act geschützt. Schließlich ist lediglich davon die Rede, der Zugriff werde erschwert, nicht ausgeschlossen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>
