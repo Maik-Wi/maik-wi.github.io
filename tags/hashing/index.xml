@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Hashing on maik.io</title>
+    <link>https://maik.io/tags/hashing/</link>
+    <description>Recent content in Hashing on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Mon, 28 Dec 2026 14:57:13 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/hashing/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Freenet</title>
+      <link>https://maik.io/notes/2026-12-28-freenet/</link>
+      <pubDate>Mon, 28 Dec 2026 14:57:13 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-12-28-freenet/</guid>
+      <description>&lt;p&gt;Oliver Nickel schreibt in »&lt;a href=&#34;https://www.golem.de/news/peer-to-peer-freenet-1-0-soll-eine-alternative-zum-internet-ohne-dns-sein-2612-216759.html&#34; title=&#34;Peer-to-Peer: Freenet 1.0 soll eine Alternative zum Internet ohne DNS sein&#34; target=&#34;_blank&#34; &gt;Peer-to-Peer: Freenet 1.0 soll eine Alternative zum Internet ohne DNS sein&lt;/a&gt;« golem.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Ein mit der Applikation angemeldetes System dient als Client und als Rechen- und Speicherressource für das gesamte Netzwerk. Es werden von jeder teilnehmenden Instanz also Daten herunter- und hochgeladen. Der Zugriff zum Freenet erfolgt zudem über ein von Clarkes Nonprofit-Organisation gehostetes Gateway.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;&lt;a href=&#34;https://freenet.org&#34; target=&#34;_blank&#34; &gt;Freenet&lt;/a&gt; ist im Grunde also ein DNS-Torrent-Netzwerk. Das hat zunächst einmal nichts mit Filesharing zu tun, könnte dafür aber genutzt werden. In einem Internet, das im Wesentlichen von wenigen großen Providern getragen wird, kann das eine Sache sein, die man sich zumindest einmal merken sollte.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Oliver Nickel schreibt in »<a href="https://www.golem.de/news/peer-to-peer-freenet-1-0-soll-eine-alternative-zum-internet-ohne-dns-sein-2612-216759.html" title="Peer-to-Peer: Freenet 1.0 soll eine Alternative zum Internet ohne DNS sein" target="_blank" >Peer-to-Peer: Freenet 1.0 soll eine Alternative zum Internet ohne DNS sein</a>« golem.de:</p>
+<blockquote>
+<p>Ein mit der Applikation angemeldetes System dient als Client und als Rechen- und Speicherressource für das gesamte Netzwerk. Es werden von jeder teilnehmenden Instanz also Daten herunter- und hochgeladen. Der Zugriff zum Freenet erfolgt zudem über ein von Clarkes Nonprofit-Organisation gehostetes Gateway.</p>
+</blockquote>
+<p><a href="https://freenet.org" target="_blank" >Freenet</a> ist im Grunde also ein DNS-Torrent-Netzwerk. Das hat zunächst einmal nichts mit Filesharing zu tun, könnte dafür aber genutzt werden. In einem Internet, das im Wesentlichen von wenigen großen Providern getragen wird, kann das eine Sache sein, die man sich zumindest einmal merken sollte.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

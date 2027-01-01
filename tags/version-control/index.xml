@@ -1,0 +1,478 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>version control on maik.io</title>
+    <link>https://maik.io/tags/version-control/</link>
+    <description>Recent content in version control on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Sun, 15 Dec 2024 14:14:10 +0000</lastBuildDate>
+    <atom:link href="https://maik.io/tags/version-control/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>markitdown</title>
+      <link>https://maik.io/notes/2024-12-14-markitdown-index/</link>
+      <pubDate>Sun, 15 Dec 2024 14:14:10 +0000</pubDate>
+      <guid>https://maik.io/notes/2024-12-14-markitdown-index/</guid>
+      <description>&lt;p&gt;Für alle, die es verpasst haben: Die Hölle hat offiziell Minusgrade erreicht – Microsoft hat tatsächlich ein Tool unter einer freien Lizenz veröffentlicht! Und nicht nur das, es ermöglicht den Export von Inhalten aus ihrem proprietären Format in die offene Syntax Markdown. Die in Python geschriebene Software heißt »&lt;a href=&#34;https://github.com/microsoft/markitdown&#34; title=&#34;markitdown&#34; target=&#34;_blank&#34; &gt;markitdown&lt;/a&gt;« und ist im &lt;a href=&#34;https://github.com/microsoft/&#34; target=&#34;_blank&#34; &gt;GitHub-Account von Microsoft&lt;/a&gt; zu finden. Das ist schon ein historischer Moment, wenn man bedenkt, wie sehr Microsoft in den letzten Jahrzehnten auf Open Source gepfiffen hat und alles daransetzte, Nutzer in ihrem goldenen Käfig (a.k.a. Login-Effekt) einzusperren. Na ja, vielleicht haben sie ja doch ein paar gute Vorsätze fürs nächste Jahr.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Für alle, die es verpasst haben: Die Hölle hat offiziell Minusgrade erreicht – Microsoft hat tatsächlich ein Tool unter einer freien Lizenz veröffentlicht! Und nicht nur das, es ermöglicht den Export von Inhalten aus ihrem proprietären Format in die offene Syntax Markdown. Die in Python geschriebene Software heißt »<a href="https://github.com/microsoft/markitdown" title="markitdown" target="_blank" >markitdown</a>« und ist im <a href="https://github.com/microsoft/" target="_blank" >GitHub-Account von Microsoft</a> zu finden. Das ist schon ein historischer Moment, wenn man bedenkt, wie sehr Microsoft in den letzten Jahrzehnten auf Open Source gepfiffen hat und alles daransetzte, Nutzer in ihrem goldenen Käfig (a.k.a. Login-Effekt) einzusperren. Na ja, vielleicht haben sie ja doch ein paar gute Vorsätze fürs nächste Jahr.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Auto Squash in GitHub Respository</title>
+      <link>https://maik.io/notes/2024-10-25-auto-squash-in-github-respository/</link>
+      <pubDate>Fri, 25 Oct 2024 16:19:35 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-10-25-auto-squash-in-github-respository/</guid>
+      <description>&lt;p&gt;Das Blog wird mit dem CMS Hugo betrieben und die Inhalte versioniert auf GitHub abgelegt. Gelegentlich werden auf GitHub auch Dateien abgelegt, die im Blog verlinkt werden sollen. Diese Dateien befinden sich in einem anderen &lt;a href=&#34;https://github.com/Maik-Wi/maik-wi.github.io&#34; target=&#34;_blank&#34; &gt;öffentlichen Repository&lt;/a&gt;, für das eine Versionierung nicht erforderlich ist.&lt;/p&gt;
+&lt;p&gt;Um die Anzahl der Commits zu reduzieren, wurde eine Automatisierung mittels &lt;code&gt;Squash Commits&lt;/code&gt; implementiert. Dies geschieht durch den Einsatz von GitHub Actions, wodurch alle Änderungen auf einen einzigen Commit zusammengeführt werden. Im Folgenden wird der Prozess beschrieben.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Das Blog wird mit dem CMS Hugo betrieben und die Inhalte versioniert auf GitHub abgelegt. Gelegentlich werden auf GitHub auch Dateien abgelegt, die im Blog verlinkt werden sollen. Diese Dateien befinden sich in einem anderen <a href="https://github.com/Maik-Wi/maik-wi.github.io" target="_blank" >öffentlichen Repository</a>, für das eine Versionierung nicht erforderlich ist.</p>
+<p>Um die Anzahl der Commits zu reduzieren, wurde eine Automatisierung mittels <code>Squash Commits</code> implementiert. Dies geschieht durch den Einsatz von GitHub Actions, wodurch alle Änderungen auf einen einzigen Commit zusammengeführt werden. Im Folgenden wird der Prozess beschrieben.</p>
+<p>Zunächst ist der Zugriff auf die Repository-Einstellungen erforderlich. Unter dem Abschnitt „Actions&quot; findet sich die Option „Actions Permissions&quot;, mit der die Erlaubnis zur Verwendung von Actions von Drittanbietern oder aus dem GitHub Marketplace festgelegt werden kann. Diese Einstellung kann allerdings durch Organisationsrichtlinien oder Sicherheitsvorgaben eingeschränkt sein, um mögliche Sicherheitsrisiken zu minimieren.</p>
+<p>Nach erfolgreicher Konfiguration lässt sich die Funktionalität überprüfen, indem die GitHub Action getestet und in das eigene Repository integriert wird.</p>
+<p>Nachfolgend ist der Code für die GitHub Action aufgeführt.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-yaml" data-lang="yaml"><span class="line"><span class="cl"><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l">Squash Commits</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="nt">on</span><span class="p">:</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">  </span><span class="nt">push</span><span class="p">:</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">    </span><span class="nt">branches</span><span class="p">:</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">      </span>- <span class="l">main</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="nt">jobs</span><span class="p">:</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">  </span><span class="nt">squash_commits</span><span class="p">:</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">    </span><span class="nt">runs-on</span><span class="p">:</span><span class="w"> </span><span class="l">ubuntu-latest</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">    </span><span class="nt">steps</span><span class="p">:</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">      </span>- <span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l">Checkout Repository</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">        </span><span class="nt">uses</span><span class="p">:</span><span class="w"> </span><span class="l">actions/checkout@v2</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">      </span>- <span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l">Configure Git</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">        </span><span class="nt">run</span><span class="p">:</span><span class="w"> </span><span class="p">|</span><span class="sd">
+</span></span></span><span class="line"><span class="cl"><span class="sd">          git config --global user.email &#34;your-email@example.com&#34;
+</span></span></span><span class="line"><span class="cl"><span class="sd">          git config --global user.name &#34;Your Name&#34;</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">      </span>- <span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l">Squash all commits</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">        </span><span class="nt">run</span><span class="p">:</span><span class="w"> </span><span class="p">|</span><span class="sd">
+</span></span></span><span class="line"><span class="cl"><span class="sd">          git reset --soft $(git commit-tree HEAD^{tree} -m &#34;Single commit&#34;)
+</span></span></span><span class="line"><span class="cl"><span class="sd">          git commit --amend -m &#34;Squashed commit&#34;</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">      </span>- <span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l">Push changes</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="w">        </span><span class="nt">run</span><span class="p">:</span><span class="w"> </span><span class="p">|</span><span class="sd">
+</span></span></span><span class="line"><span class="cl"><span class="sd">          git push --force</span><span class="w">
+</span></span></span></code></pre></div>]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Winamp</title>
+      <link>https://maik.io/notes/2024-09-25-winamp/</link>
+      <pubDate>Wed, 25 Sep 2024 11:19:08 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-09-25-winamp/</guid>
+      <description>&lt;p&gt;Der Media Player Winamp ist nun &lt;a href=&#34;https://github.com/WinampDesktop/winamp#09&#34; title=&#34;GitHub - WinampDesktop/winamp: Iconic media player&#34; target=&#34;_blank&#34; &gt;open source&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Update: Winamp wurde unter einer speziellen Lizenz veröffentlicht, die den vier Freiheiten von Open Source nicht gerecht wird und nicht vollständig durchdacht war. Daher ist das Projekt inzwischen nicht mehr quelloffen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Der Media Player Winamp ist nun <a href="https://github.com/WinampDesktop/winamp#09" title="GitHub - WinampDesktop/winamp: Iconic media player" target="_blank" >open source</a></p>
+<p>Update: Winamp wurde unter einer speziellen Lizenz veröffentlicht, die den vier Freiheiten von Open Source nicht gerecht wird und nicht vollständig durchdacht war. Daher ist das Projekt inzwischen nicht mehr quelloffen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Helle und dunkle Layouts</title>
+      <link>https://maik.io/notes/2024-06-23-helle-und-dunkle-layouts/</link>
+      <pubDate>Sun, 23 Jun 2024 21:33:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-06-23-helle-und-dunkle-layouts/</guid>
+      <description>&lt;p&gt;Ich habe etwas Neues gelernt: Im Repository »&lt;a href=&#34;https://github.com/scarmuega/choose-your-side&#34; title=&#34;scarmuega/choose-your-side: Example of how to use Theme-dependent images in your README&#34; target=&#34;_blank&#34; &gt;scarmuega/choose-your-side&lt;/a&gt;« wird erklärt, wie man auf GitHub Bilder unterschiedlich für helle und dunkle Layouts definieren kann.&lt;/p&gt;
+&lt;p&gt;Im Grunde genommen hängt man &lt;code&gt;?sanitize=true#gh-light-mode-only&lt;/code&gt; an die URL des Bildes für das helle Layout und &lt;code&gt;?sanitize=true#gh-dark-mode-only&lt;/code&gt; für das dunkle Layout.&lt;/p&gt;
+&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;## Light Theme
+![Yoda](https://raw.githubusercontent.com/scarmuega/choose-your-side/master/yoda.svg?sanitize=true#gh-light-mode-only)
+
+## Dark Theme
+![Vader](https://raw.githubusercontent.com/scarmuega/choose-your-side/master/vader.svg?sanitize=true#gh-dark-mode-only)
+&lt;/code&gt;&lt;/pre&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Ich habe etwas Neues gelernt: Im Repository »<a href="https://github.com/scarmuega/choose-your-side" title="scarmuega/choose-your-side: Example of how to use Theme-dependent images in your README" target="_blank" >scarmuega/choose-your-side</a>« wird erklärt, wie man auf GitHub Bilder unterschiedlich für helle und dunkle Layouts definieren kann.</p>
+<p>Im Grunde genommen hängt man <code>?sanitize=true#gh-light-mode-only</code> an die URL des Bildes für das helle Layout und <code>?sanitize=true#gh-dark-mode-only</code> für das dunkle Layout.</p>
+<pre tabindex="0"><code>## Light Theme
+![Yoda](https://raw.githubusercontent.com/scarmuega/choose-your-side/master/yoda.svg?sanitize=true#gh-light-mode-only)
+
+## Dark Theme
+![Vader](https://raw.githubusercontent.com/scarmuega/choose-your-side/master/vader.svg?sanitize=true#gh-dark-mode-only)
+</code></pre>]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Twitch-downloader</title>
+      <link>https://maik.io/notes/2023-12-15-twitch-downloader/</link>
+      <pubDate>Fri, 15 Dec 2023 21:45:38 +0100</pubDate>
+      <guid>https://maik.io/notes/2023-12-15-twitch-downloader/</guid>
+      <description>&lt;p&gt;Den &lt;a href=&#34;https://github.com/ytdl-org/youtube-dl&#34; target=&#34;_blank&#34; &gt;youtube-dl&lt;/a&gt; kennt man, aber den &lt;a href=&#34;https://github.com/jybp/twitch-downloader&#34; title=&#34;GitHub - jybp/twitch-downloader: Download Twitch VODs and Clips&#34; target=&#34;_blank&#34; &gt;twitch-downloader&lt;/a&gt; habe ich neu für mich entdeckt. Funktioniert ähnlich simple wie der &lt;code&gt;youtube-dl&lt;/code&gt; oder &lt;code&gt;yt-dlp&lt;/code&gt; .&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Den <a href="https://github.com/ytdl-org/youtube-dl" target="_blank" >youtube-dl</a> kennt man, aber den <a href="https://github.com/jybp/twitch-downloader" title="GitHub - jybp/twitch-downloader: Download Twitch VODs and Clips" target="_blank" >twitch-downloader</a> habe ich neu für mich entdeckt. Funktioniert ähnlich simple wie der <code>youtube-dl</code> oder <code>yt-dlp</code> .</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Hugo kostenlos mit GitHub und DigitalOcean</title>
+      <link>https://maik.io/notes/2023-11-18-hugo-kostenlos-mit-github-und-digitalocean/</link>
+      <pubDate>Sat, 18 Nov 2023 13:53:54 +0100</pubDate>
+      <guid>https://maik.io/notes/2023-11-18-hugo-kostenlos-mit-github-und-digitalocean/</guid>
+      <description>&lt;p&gt;&lt;img loading=&#34;lazy&#34; decoding=&#34;async&#34; src=&#34;https://images.unsplash.com/photo-1737737351943-82e01f866e53?crop=entropy&amp;amp;cs=tinysrgb&amp;amp;fit=max&amp;amp;fm=jpg&amp;amp;ixid=M3w2NjYyNTZ8MHwxfGFsbHwxfHx8fHx8Mnx8MTczNzczNzQzM3w&amp;amp;ixlib=rb-4.0.3&amp;amp;q=80&amp;amp;w=1080&#34; alt=&#34;Hugo&#34;&gt;
+&lt;/p&gt;
+&lt;p&gt;Dieses Tutorial beschreibt, wie ein Hugo-Blog mit GitHub als Versionskontrollsystem und DigitalOcean App Platform als Hosting-Dienst konfiguriert wird. Die Anleitung basiert auf macOS, die beschriebenen Schritte können jedoch auch unter Linux ausgeführt werden. Dafür muss Homebrew (über &lt;code&gt;brew&lt;/code&gt;) durch &lt;code&gt;sudo apt-get&lt;/code&gt; ersetzt werden.&lt;/p&gt;
+&lt;h3 id=&#34;voraussetzungen&#34;&gt;Voraussetzungen&lt;/h3&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;macOS oder Linux:&lt;/strong&gt; Betriebssystem.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Homebrew (oder apt-get für Linux):&lt;/strong&gt; Paketmanager. Installieren unter macOS mit:
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;/bin/bash -c &lt;span class=&#34;s2&#34;&gt;&amp;#34;&lt;/span&gt;&lt;span class=&#34;k&#34;&gt;$(&lt;/span&gt;curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh&lt;span class=&#34;k&#34;&gt;)&lt;/span&gt;&lt;span class=&#34;s2&#34;&gt;&amp;#34;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Git:&lt;/strong&gt; Installieren mit:
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;brew install git
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Hugo:&lt;/strong&gt; Installieren mit:
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;brew install hugo
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;GitHub-Konto:&lt;/strong&gt; &lt;a href=&#34;https://github.com/&#34; target=&#34;_blank&#34; &gt;GitHub&lt;/a&gt; für Versionskontrolle.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;DigitalOcean-Konto:&lt;/strong&gt; &lt;a href=&#34;https://www.digitalocean.com/&#34; target=&#34;_blank&#34; &gt;DigitalOcean&lt;/a&gt; für das Hosting. Es wird ein Konto mit einer Zahlungsmethode benötigt (Kosten entstehen nicht).&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h3 id=&#34;schritt-1-neues-hugo-projekt-erstellen&#34;&gt;Schritt 1: Neues Hugo-Projekt erstellen&lt;/h3&gt;
+&lt;ol&gt;
+&lt;li&gt;Terminal öffnen und folgenden Befehl ausführen, um ein neues Hugo-Projekt zu erstellen:
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;hugo new site example.com
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;Hinweis: &lt;code&gt;example.com&lt;/code&gt; ist ein Platzhalter. Hier muss die eigene Domain eingesetzt werden.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1737737351943-82e01f866e53?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3w2NjYyNTZ8MHwxfGFsbHwxfHx8fHx8Mnx8MTczNzczNzQzM3w&amp;ixlib=rb-4.0.3&amp;q=80&amp;w=1080" alt="Hugo">
+</p>
+<p>Dieses Tutorial beschreibt, wie ein Hugo-Blog mit GitHub als Versionskontrollsystem und DigitalOcean App Platform als Hosting-Dienst konfiguriert wird. Die Anleitung basiert auf macOS, die beschriebenen Schritte können jedoch auch unter Linux ausgeführt werden. Dafür muss Homebrew (über <code>brew</code>) durch <code>sudo apt-get</code> ersetzt werden.</p>
+<h3 id="voraussetzungen">Voraussetzungen</h3>
+<ol>
+<li><strong>macOS oder Linux:</strong> Betriebssystem.</li>
+<li><strong>Homebrew (oder apt-get für Linux):</strong> Paketmanager. Installieren unter macOS mit:
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">/bin/bash -c <span class="s2">&#34;</span><span class="k">$(</span>curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh<span class="k">)</span><span class="s2">&#34;</span>
+</span></span></code></pre></div></li>
+<li><strong>Git:</strong> Installieren mit:
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">brew install git
+</span></span></code></pre></div></li>
+<li><strong>Hugo:</strong> Installieren mit:
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">brew install hugo
+</span></span></code></pre></div></li>
+<li><strong>GitHub-Konto:</strong> <a href="https://github.com/" target="_blank" >GitHub</a> für Versionskontrolle.</li>
+<li><strong>DigitalOcean-Konto:</strong> <a href="https://www.digitalocean.com/" target="_blank" >DigitalOcean</a> für das Hosting. Es wird ein Konto mit einer Zahlungsmethode benötigt (Kosten entstehen nicht).</li>
+</ol>
+<h3 id="schritt-1-neues-hugo-projekt-erstellen">Schritt 1: Neues Hugo-Projekt erstellen</h3>
+<ol>
+<li>Terminal öffnen und folgenden Befehl ausführen, um ein neues Hugo-Projekt zu erstellen:
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">hugo new site example.com
+</span></span></code></pre></div></li>
+</ol>
+<p>Hinweis: <code>example.com</code> ist ein Platzhalter. Hier muss die eigene Domain eingesetzt werden.</p>
+<ol start="2">
+<li>Wechsel in das Projektverzeichnis:
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl"><span class="nb">cd</span> example.com
+</span></span></code></pre></div></li>
+<li>Das Theme &ldquo;PaperMod&rdquo; hinzufügen:
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">git init
+</span></span><span class="line"><span class="cl">git submodule add https://github.com/adityatelange/hugo-PaperMod.git themes/PaperMod
+</span></span><span class="line"><span class="cl"><span class="nb">echo</span> <span class="s1">&#39;theme = &#34;PaperMod&#34;&#39;</span> &gt;&gt; config.toml
+</span></span></code></pre></div></li>
+<li>Beispiel-Inhalte generieren:
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">hugo new posts/welcome.md
+</span></span><span class="line"><span class="cl"><span class="nb">echo</span> <span class="s2">&#34;---
+</span></span></span><span class="line"><span class="cl"><span class="s2">title: &#39;Willkommen&#39;
+</span></span></span><span class="line"><span class="cl"><span class="s2">date: </span><span class="k">$(</span>date +%Y-%m-%dT%H:%M:%S%z<span class="k">)</span><span class="s2">
+</span></span></span><span class="line"><span class="cl"><span class="s2">draft: false
+</span></span></span><span class="line"><span class="cl"><span class="s2">---
+</span></span></span><span class="line"><span class="cl"><span class="s2">Dies ist der erste Beitrag.&#34;</span> &gt; content/posts/welcome.md
+</span></span></code></pre></div></li>
+<li>Projekt lokal starten, um die Inhalte zu überprüfen:
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">hugo server
+</span></span></code></pre></div>Der Blog ist unter <a href="http://localhost:1313" target="_blank" >http://localhost:1313</a> verfügbar.</li>
+</ol>
+<h3 id="schritt-2-projekt-zu-github-hochladen">Schritt 2: Projekt zu GitHub hochladen</h3>
+<ol>
+<li>Neues Repository auf GitHub erstellen. Name: <code>example.com</code>.</li>
+<li>Terminal öffnen und das Projekt zu GitHub hochladen:
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">git remote add origin https://github.com/&lt;dein-benutzername&gt;/example.com.git
+</span></span><span class="line"><span class="cl">git branch -M main
+</span></span><span class="line"><span class="cl">git add .
+</span></span><span class="line"><span class="cl">git commit -m <span class="s2">&#34;Initial commit&#34;</span>
+</span></span><span class="line"><span class="cl">git push -u origin main
+</span></span></code></pre></div></li>
+</ol>
+<h3 id="schritt-3-deployment-mit-digitalocean-app-platform">Schritt 3: Deployment mit DigitalOcean App Platform</h3>
+<ol>
+<li><a href="https://cloud.digitalocean.com/apps" target="_blank" >DigitalOcean App Platform</a> öffnen.</li>
+<li>Auf <strong>&ldquo;Create App&rdquo;</strong> klicken und GitHub als Quelle auswählen.</li>
+<li>GitHub-Zugriff gewähren und das Repository <code>example.com</code> auswählen.</li>
+<li>Folgende Einstellungen konfigurieren:
+<ul>
+<li><strong>Branch:</strong> <code>main</code></li>
+<li><strong>Build Command:</strong> <code>hugo</code></li>
+<li><strong>Publish Directory:</strong> <code>public</code></li>
+</ul>
+</li>
+<li>Auf &ldquo;Next&rdquo; klicken und den kostenlosen Plan auswählen.</li>
+<li>App bereitstellen, indem auf <strong>&ldquo;Deploy&rdquo;</strong> geklickt wird.</li>
+</ol>
+<h3 id="schritt-4-domain-konfigurieren">Schritt 4: Domain konfigurieren</h3>
+<ol>
+<li>Auf DigitalOcean zur App navigieren und <strong>&ldquo;Settings&rdquo;</strong> öffnen.</li>
+<li>Unter &ldquo;Domain&rdquo; auf <strong>&ldquo;Add Domain&rdquo;</strong> klicken und <code>example.com</code> eingeben.</li>
+<li>DNS-Einträge auf der Domain-Registrar-Seite anpassen:
+<ul>
+<li>Typ: <code>CNAME</code></li>
+<li>Name: <code>@</code></li>
+<li>Ziel: Die von DigitalOcean bereitgestellte Adresse.</li>
+</ul>
+</li>
+<li>Die Änderung kann bis zu 24 Stunden dauern.</li>
+</ol>
+<h3 id="schritt-5-blog-testen">Schritt 5: Blog testen</h3>
+<p>Nach Abschluss der Konfiguration ist der Blog unter <code>https://example.com</code> erreichbar.</p>
+<h3 id="disclaimer">Disclaimer</h3>
+<p>Die beschriebene Konfiguration basiert auf meiner persönlichen Erfahrung und kann je nach individuellen Anforderungen variieren. Es wird empfohlen, die offizielle Dokumentation von Hugo, GitHub und DigitalOcean zu konsultieren, um detaillierte Informationen zu erhalten.
+Da DigitalOcean und GitHub weder europäische noch deutsche Anbieter sind, ist es im Hinblick auf die DSGVO wichtig, genau zu prüfen, welche Benutzerdaten gespeichert oder verarbeitet werden. In meinem Fall werden keinerlei Besucherdaten gespeichert oder ausgewertet, weshalb dies keine Einschränkung darstellt.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>CSS Loaders</title>
+      <link>https://maik.io/notes/2023-11-16-css-loaders/</link>
+      <pubDate>Thu, 16 Nov 2023 07:04:34 +0100</pubDate>
+      <guid>https://maik.io/notes/2023-11-16-css-loaders/</guid>
+      <description>&lt;p&gt;&lt;a href=&#34;https://css-loaders.com/&#34; title=&#34;CSS Loaders: A collection of more than 500 loading animations&#34; target=&#34;_blank&#34; &gt;CSS Loaders&lt;/a&gt; ist eine umfangreiche Kollektion an Ladebalken die mittels CSS Animation gebaut wurden.
+Danke an &lt;a href=&#34;https://github.com/Afif13/&#34; title=&#34;GitHub-Account von Temani Afif&#34; target=&#34;_blank&#34; &gt;Temani Afif&lt;/a&gt; für die tolle Sammlung.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><a href="https://css-loaders.com/" title="CSS Loaders: A collection of more than 500 loading animations" target="_blank" >CSS Loaders</a> ist eine umfangreiche Kollektion an Ladebalken die mittels CSS Animation gebaut wurden.
+Danke an <a href="https://github.com/Afif13/" title="GitHub-Account von Temani Afif" target="_blank" >Temani Afif</a> für die tolle Sammlung.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Illegal umgangen</title>
+      <link>https://maik.io/notes/2023-08-12-illegal-umgangen/</link>
+      <pubDate>Sat, 12 Aug 2023 23:52:03 +0200</pubDate>
+      <guid>https://maik.io/notes/2023-08-12-illegal-umgangen/</guid>
+      <description>&lt;p&gt;Friedhelm Greis in »&lt;a href=&#34;https://www.golem.de/news/urheberrecht-webseite-von-youtube-dl-ist-offline-2308-176704.html&#34; title=&#34;Webseite von Youtube-dl ist offline&#34; target=&#34;_blank&#34; &gt;Webseite von Youtube-dl ist offline&lt;/a&gt;« für golem.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Youtube-dl ist ein quelloffener Download-Manager für Video- und Audioinhalte auf Youtube. Obwohl Youtube-dl.org nicht den Quellcode der Software auf Github bereitstellt, sondern nur – wie die Entwickler schreiben – eine Visitenkarte im Internet darstellt, wurde Uberspace verklagt. Das Gericht sieht es als gegeben an, dass die sogenannte Rolling-Cipher-Technologie von Youtube eine Schutzmaßnahme im Sinne des Urheberrechts ist und diese durch Youtube-dl illegal umgangen wird.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Friedhelm Greis in »<a href="https://www.golem.de/news/urheberrecht-webseite-von-youtube-dl-ist-offline-2308-176704.html" title="Webseite von Youtube-dl ist offline" target="_blank" >Webseite von Youtube-dl ist offline</a>« für golem.de:</p>
+<blockquote>
+<p>Youtube-dl ist ein quelloffener Download-Manager für Video- und Audioinhalte auf Youtube. Obwohl Youtube-dl.org nicht den Quellcode der Software auf Github bereitstellt, sondern nur – wie die Entwickler schreiben – eine Visitenkarte im Internet darstellt, wurde Uberspace verklagt. Das Gericht sieht es als gegeben an, dass die sogenannte Rolling-Cipher-Technologie von Youtube eine Schutzmaßnahme im Sinne des Urheberrechts ist und diese durch Youtube-dl illegal umgangen wird.</p>
+</blockquote>
+<p>Zum einen setzt YouTube keinen wirksamen Kopierschutz bei den Videos ein, bei den Filmen zum Kauf hingegen schon.
+Ich <a href="https://www.golem.de/0705/52530.html" title="Gericht erklärt DVD-Kopierschutz für wirkungslos" target="_blank" >erinnere</a> an den lächerlich schwachen Kopierschutz von DVDs, der nicht als ausreichende Schutzmaßnahme galt.</p>
+<p>Zum anderen halte ich es für falsch, den Betreiber eines Werbeplatzes zu verklagen, weil man Hersteller oder Nutzer des Tools nicht greifen kann.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>QR designer</title>
+      <link>https://maik.io/notes/2023-06-13-qr-designer/</link>
+      <pubDate>Tue, 13 Jun 2023 16:47:09 +0200</pubDate>
+      <guid>https://maik.io/notes/2023-06-13-qr-designer/</guid>
+      <description>&lt;p&gt;Mit dem &lt;a href=&#34;https://github.com/kochrt/qr-designer&#34; title=&#34;GitHub - kochrt/qr-designer: QR designer web app with a novel method of designing qr codes that does not take advantage of error correction&#34; target=&#34;_blank&#34; &gt;QR designer&lt;/a&gt; lassen sich schöne QR-Codes erstellen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Mit dem <a href="https://github.com/kochrt/qr-designer" title="GitHub - kochrt/qr-designer: QR designer web app with a novel method of designing qr codes that does not take advantage of error correction" target="_blank" >QR designer</a> lassen sich schöne QR-Codes erstellen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Swing</title>
+      <link>https://maik.io/notes/2023-06-12-swing/</link>
+      <pubDate>Mon, 12 Jun 2023 21:43:23 +0200</pubDate>
+      <guid>https://maik.io/notes/2023-06-12-swing/</guid>
+      <description>&lt;p&gt;&lt;a href=&#34;https://github.com/swing-opensource/swingmusic&#34; title=&#34;GitHub - swing-opensource/swingmusic: Swing Music is a beautiful, self-hosted music player for your local audio files. Like a cooler Spotify ... but bring your own music.&#34; target=&#34;_blank&#34; &gt;Swing&lt;/a&gt; ist ein quelloffener Webplayer für die lokale Musikbibliothek. Erinnert ein wenig an den Player von Spotify, aber etwas aufgeräumter.&lt;/p&gt;
+&lt;p&gt;Installation mittels Docker lief reibungslos und flott ab.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><a href="https://github.com/swing-opensource/swingmusic" title="GitHub - swing-opensource/swingmusic: Swing Music is a beautiful, self-hosted music player for your local audio files. Like a cooler Spotify ... but bring your own music." target="_blank" >Swing</a> ist ein quelloffener Webplayer für die lokale Musikbibliothek. Erinnert ein wenig an den Player von Spotify, aber etwas aufgeräumter.</p>
+<p>Installation mittels Docker lief reibungslos und flott ab.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Kaum etwas verstecken</title>
+      <link>https://maik.io/notes/2022-01-23-kaum-etwas-verstecken/</link>
+      <pubDate>Sun, 23 Jan 2022 05:40:25 +0200</pubDate>
+      <guid>https://maik.io/notes/2022-01-23-kaum-etwas-verstecken/</guid>
+      <description>&lt;p&gt;zammad.com schreibt in »&lt;a href=&#34;https://zammad.com/de/blog/zammad-tools&#34; title=&#34;Tools im Einsatz bei Zammad: Im Zweifel Open Source!&#34; target=&#34;_blank&#34; &gt;Tools im Einsatz bei Zammad: Im Zweifel Open Source!&lt;/a&gt;«:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Wer alles öffentlich macht, kann kaum etwas verstecken, und so tendiert das Risiko einer unschönen Überraschung gen Null.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>zammad.com schreibt in »<a href="https://zammad.com/de/blog/zammad-tools" title="Tools im Einsatz bei Zammad: Im Zweifel Open Source!" target="_blank" >Tools im Einsatz bei Zammad: Im Zweifel Open Source!</a>«:</p>
+<blockquote>
+<p>Wer alles öffentlich macht, kann kaum etwas verstecken, und so tendiert das Risiko einer unschönen Überraschung gen Null.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>UnicornHatScroll</title>
+      <link>https://maik.io/notes/2021-03-28-unicornhatscroll/</link>
+      <pubDate>Sun, 28 Mar 2021 16:59:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2021-03-28-unicornhatscroll/</guid>
+      <description>&lt;p&gt;Langsam, aber sicher werde ich warm mit dem UnicornHat. Ich habe mir Bibliotheken wie &lt;a href=&#34;https://github.com/SeanCline/Gif2UnicornHat&#34; target=&#34;_blank&#34; &gt;Gif2UnicornHat&lt;/a&gt; und &lt;a href=&#34;https://github.com/SeanCline/UnicornHatWeather&#34; target=&#34;_blank&#34; &gt;UnicornHatWeather&lt;/a&gt; angesehen.&lt;/p&gt;
+&lt;p&gt;Für meine Idee, Text auf dem kleinen Pixel-Display anzeigen zu können, bin ich über &lt;a href=&#34;https://github.com/topshed/UnicornHatScroll&#34; target=&#34;_blank&#34; &gt;UnicornHatScroll&lt;/a&gt; gestolpert.&lt;br&gt;
+Im Wesentlichen handelt es sich dabei um zwei Python-Skripte, die es ermöglichen, Lauftext auf dem Display anzuzeigen.&lt;/p&gt;
+&lt;p&gt;Neben dem aktuellen Bitcoin-Kurs lasse ich mir auch die Anzahl von ungelesenen E-Mails und die Uhrzeit anzeigen und habe vor, mir anzeigen zu lassen, sobald die Internetbandbreite absinkt.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Langsam, aber sicher werde ich warm mit dem UnicornHat. Ich habe mir Bibliotheken wie <a href="https://github.com/SeanCline/Gif2UnicornHat" target="_blank" >Gif2UnicornHat</a> und <a href="https://github.com/SeanCline/UnicornHatWeather" target="_blank" >UnicornHatWeather</a> angesehen.</p>
+<p>Für meine Idee, Text auf dem kleinen Pixel-Display anzeigen zu können, bin ich über <a href="https://github.com/topshed/UnicornHatScroll" target="_blank" >UnicornHatScroll</a> gestolpert.<br>
+Im Wesentlichen handelt es sich dabei um zwei Python-Skripte, die es ermöglichen, Lauftext auf dem Display anzuzeigen.</p>
+<p>Neben dem aktuellen Bitcoin-Kurs lasse ich mir auch die Anzahl von ungelesenen E-Mails und die Uhrzeit anzeigen und habe vor, mir anzeigen zu lassen, sobald die Internetbandbreite absinkt.</p>
+<p>Hier mal ein kleines Beispiel, wie ich den Bitcoin-Kurs von Coinbase Pro abfrage:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-python" data-lang="python"><span class="line"><span class="cl"><span class="ch">#!/usr/bin/env python</span>
+</span></span><span class="line"><span class="cl"><span class="c1"># -*- coding: utf-8 -*-</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="c1"># Dieses Script zeigt den aktuellen Bitcoinkurs von Coinbase Pro.</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="kn">from</span> <span class="nn">UHScroll</span> <span class="kn">import</span> <span class="o">*</span>
+</span></span><span class="line"><span class="cl"><span class="kn">import</span> <span class="nn">cbpro</span>
+</span></span><span class="line"><span class="cl"><span class="kn">import</span> <span class="nn">datetime</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="n">public_client</span> <span class="o">=</span> <span class="n">cbpro</span><span class="o">.</span><span class="n">PublicClient</span><span class="p">()</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="nb">print</span> <span class="s1">&#39;----------------------------&#39;</span>
+</span></span><span class="line"><span class="cl"><span class="n">data_btc</span> <span class="o">=</span> <span class="n">public_client</span><span class="o">.</span><span class="n">get_product_ticker</span><span class="p">(</span><span class="n">product_id</span><span class="o">=</span><span class="s1">&#39;BTC-EUR&#39;</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl"><span class="n">btc_price</span> <span class="o">=</span> <span class="n">data_btc</span><span class="p">[</span><span class="s1">&#39;price&#39;</span><span class="p">]</span>
+</span></span><span class="line"><span class="cl"><span class="n">btc_time</span> <span class="o">=</span> <span class="n">data_btc</span><span class="p">[</span><span class="s1">&#39;time&#39;</span><span class="p">]</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="n">btc_new_price</span> <span class="o">=</span> <span class="nb">str</span><span class="p">(</span><span class="n">btc_price</span><span class="p">)</span><span class="o">.</span><span class="n">split</span><span class="p">(</span><span class="s1">&#39;.&#39;</span><span class="p">)[</span><span class="mi">0</span><span class="p">]</span>
+</span></span><span class="line"><span class="cl"><span class="n">btc_old_price_temp</span> <span class="o">=</span> <span class="nb">open</span><span class="p">(</span><span class="s2">&#34;.btc&#34;</span><span class="p">,</span> <span class="s2">&#34;r&#34;</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl"><span class="n">btc_old_price</span> <span class="o">=</span> <span class="n">btc_old_price_temp</span><span class="o">.</span><span class="n">readline</span><span class="p">()</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="c1"># Ausgabe im Terminal macht die Fehlersuche leichter</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="nb">print</span> <span class="s1">&#39;Bitcoinkurs von Coinbase Pro&#39;</span>
+</span></span><span class="line"><span class="cl"><span class="nb">print</span> <span class="s1">&#39;Neuer Preis: &#39;</span> <span class="o">+</span> <span class="n">btc_new_price</span> <span class="o">+</span> <span class="s1">&#39; Euro&#39;</span>
+</span></span><span class="line"><span class="cl"><span class="nb">print</span> <span class="s1">&#39;Alter Preis: &#39;</span><span class="o">+</span> <span class="n">btc_old_price</span> <span class="o">+</span> <span class="s1">&#39; Euro&#39;</span>
+</span></span><span class="line"><span class="cl"><span class="nb">print</span> <span class="s1">&#39;----------------------------&#39;</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="c1"># Ich speichere den aktuellen Kurs immer zwischen und gleiche ihn mit dem aktuellen ab.</span>
+</span></span><span class="line"><span class="cl"><span class="c1"># Ist der alte Wert kleiner als der neue, ist der Text grün,</span>
+</span></span><span class="line"><span class="cl"><span class="c1"># ist der alte Wert höher als der neue, ist der Lauftext rot.</span>
+</span></span><span class="line"><span class="cl"><span class="c1"># Bleibt er gleich, ist der Text gelb.</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="k">if</span> <span class="nb">str</span><span class="p">(</span><span class="n">btc_new_price</span><span class="p">)</span> <span class="o">&gt;</span> <span class="nb">str</span><span class="p">(</span><span class="n">btc_old_price</span><span class="p">):</span>
+</span></span><span class="line"><span class="cl">    <span class="n">unicorn_scroll</span><span class="p">(</span><span class="s1">&#39;~bcoin&#39;</span><span class="p">,</span><span class="s1">&#39;white&#39;</span><span class="p">,</span><span class="mi">120</span><span class="p">,</span><span class="mf">0.095</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">    <span class="n">unicorn_scroll</span><span class="p">(</span><span class="n">btc_new_price</span><span class="o">+</span><span class="s1">&#39;~euros&#39;</span><span class="o">+</span><span class="s1">&#39; + + + &#39;</span><span class="o">+</span><span class="n">btc_new_price</span><span class="o">+</span><span class="s1">&#39;~euros&#39;</span><span class="p">,</span><span class="s1">&#39;green&#39;</span><span class="p">,</span><span class="mi">180</span><span class="p">,</span><span class="mf">0.12</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl"><span class="k">elif</span> <span class="nb">str</span><span class="p">(</span><span class="n">btc_new_price</span><span class="p">)</span> <span class="o">&lt;</span> <span class="nb">str</span><span class="p">(</span><span class="n">btc_old_price</span><span class="p">):</span>
+</span></span><span class="line"><span class="cl">    <span class="n">unicorn_scroll</span><span class="p">(</span><span class="s1">&#39;~bcoin&#39;</span><span class="p">,</span><span class="s1">&#39;white&#39;</span><span class="p">,</span><span class="mi">180</span><span class="p">,</span><span class="mf">0.12</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">    <span class="n">unicorn_scroll</span><span class="p">(</span><span class="n">btc_new_price</span><span class="o">+</span><span class="s1">&#39;~euros&#39;</span><span class="o">+</span><span class="s1">&#39; + + + &#39;</span><span class="o">+</span><span class="n">btc_new_price</span><span class="o">+</span><span class="s1">&#39;~euros&#39;</span><span class="p">,</span><span class="s1">&#39;red&#39;</span><span class="p">,</span><span class="mi">120</span><span class="p">,</span><span class="mf">0.095</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl"><span class="k">else</span><span class="p">:</span>
+</span></span><span class="line"><span class="cl">    <span class="n">unicorn_scroll</span><span class="p">(</span><span class="s1">&#39;~bcoin&#39;</span><span class="p">,</span><span class="s1">&#39;white&#39;</span><span class="p">,</span><span class="mi">120</span><span class="p">,</span><span class="mf">0.095</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">    <span class="n">unicorn_scroll</span><span class="p">(</span><span class="n">btc_new_price</span><span class="o">+</span><span class="s1">&#39;~euros&#39;</span><span class="o">+</span><span class="s1">&#39; + + + &#39;</span><span class="o">+</span><span class="n">btc_new_price</span><span class="o">+</span><span class="s1">&#39;~euros&#39;</span><span class="p">,</span><span class="s1">&#39;yellow&#39;</span><span class="p">,</span><span class="mi">120</span><span class="p">,</span><span class="mf">0.095</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="c1"># hier wird der Wert der aktuellen Ausgabe in deine Datei geschrieben</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="n">file</span> <span class="o">=</span> <span class="nb">open</span><span class="p">(</span><span class="s2">&#34;.btc&#34;</span><span class="p">,</span><span class="s2">&#34;w&#34;</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl"><span class="n">file</span><span class="o">.</span><span class="n">write</span><span class="p">(</span><span class="n">btc_new_price</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl"><span class="n">file</span><span class="o">.</span><span class="n">close</span><span class="p">()</span>
+</span></span></code></pre></div><p><a href="https://github.com/Maik-Wi/UnicornHatScroll" target="_blank" >Meine Skripte</a> habe ich auf Github hochgeladen und können von euch beliebig getestet, kopiert und verbessert werden.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>OpenHaystack</title>
+      <link>https://maik.io/notes/2021-03-04-openhaystack/</link>
+      <pubDate>Thu, 04 Mar 2021 21:03:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2021-03-04-openhaystack/</guid>
+      <description>&lt;p&gt;Secure Mobile Networking Lab auf &lt;a href=&#34;https://github.com/seemoo-lab/openhaystack&#34; title=&#34;seemoo-lab/openhaystack&#34; target=&#34;_blank&#34; &gt;GitHub&lt;/a&gt;&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;OpenHaystack is a framework for tracking personal Bluetooth devices via Apple’s massive Find My network. Use it to create your own tracking tags that you can append to physical objects (keyrings, backpacks, …) or integrate it into other Bluetooth-capable devices such as notebooks.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Noch bevor Apple die AirTags offiziell vorstellen konnte, veröffentlichten ein paar Darmstädter Studenten eine reverse-engineerte Version auf GitHub.&lt;/p&gt;
+&lt;p&gt;Ich hoffe, das Protokoll wird von Apple nun nicht mehr geändert, damit die offene Version lange Bestand hat. Ich denke da an einen Raspberry-Tracker am Fahrrad oder im Auto.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Secure Mobile Networking Lab auf <a href="https://github.com/seemoo-lab/openhaystack" title="seemoo-lab/openhaystack" target="_blank" >GitHub</a></p>
+<blockquote>
+<p>OpenHaystack is a framework for tracking personal Bluetooth devices via Apple’s massive Find My network. Use it to create your own tracking tags that you can append to physical objects (keyrings, backpacks, …) or integrate it into other Bluetooth-capable devices such as notebooks.</p>
+</blockquote>
+<p>Noch bevor Apple die AirTags offiziell vorstellen konnte, veröffentlichten ein paar Darmstädter Studenten eine reverse-engineerte Version auf GitHub.</p>
+<p>Ich hoffe, das Protokoll wird von Apple nun nicht mehr geändert, damit die offene Version lange Bestand hat. Ich denke da an einen Raspberry-Tracker am Fahrrad oder im Auto.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Falsisign</title>
+      <link>https://maik.io/notes/2020-05-11-falsisign/</link>
+      <pubDate>Mon, 11 May 2020 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2020-05-11-falsisign/</guid>
+      <description>&lt;p&gt;Vor kurzem bin ich über das Skript &lt;code&gt;falsisign.sh&lt;/code&gt; (&lt;a href=&#34;https://gitlab.com/edouardklein/falsisign&#34; target=&#34;_blank&#34; &gt;Quellcode auf GitLab&lt;/a&gt;) &lt;a href=&#34;https://mkln.org/2020/04/so-tun-als-ob-es-ausgedruckt-unterschrieben-und-wieder-eingescannt-waere/&#34; target=&#34;_blank&#34; &gt;gestolpert&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Manche festgefahrene Behördenhengste akzeptieren digitale Unterschriften nicht. Mit diesem Skript &lt;code&gt;falsisign.sh&lt;/code&gt; kann man eine digitale Unterschrift auf ein PDF setzen und Filter auf das PDF anwenden, sodass es aussieht, als wäre es gedruckt und erneut gescannt worden.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Vor kurzem bin ich über das Skript <code>falsisign.sh</code> (<a href="https://gitlab.com/edouardklein/falsisign" target="_blank" >Quellcode auf GitLab</a>) <a href="https://mkln.org/2020/04/so-tun-als-ob-es-ausgedruckt-unterschrieben-und-wieder-eingescannt-waere/" target="_blank" >gestolpert</a>.</p>
+<p>Manche festgefahrene Behördenhengste akzeptieren digitale Unterschriften nicht. Mit diesem Skript <code>falsisign.sh</code> kann man eine digitale Unterschrift auf ein PDF setzen und Filter auf das PDF anwenden, sodass es aussieht, als wäre es gedruckt und erneut gescannt worden.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Mobiles Blogging mit Kirby, Coda und Kurzbefehle für iOS</title>
+      <link>https://maik.io/notes/2018-10-24-mobiles-blogging-mit-kirby-coda-und-kurzbefehle-fur-ios/</link>
+      <pubDate>Wed, 24 Oct 2018 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-10-24-mobiles-blogging-mit-kirby-coda-und-kurzbefehle-fur-ios/</guid>
+      <description>&lt;p&gt;Dropbox hat schon vor einigen Wochen angekündigt, sein &lt;a href=&#34;https://www.golem.de/news/cloud-dropbox-faehrt-linux-support-zurueck-1808-136009.html&#34; target=&#34;_blank&#34; &gt;Support für Linuxsysteme einzustellen&lt;/a&gt;. Dieses Blog wird mit &lt;a href=&#34;https://getkirby.com/&#34; target=&#34;_blank&#34; &gt;Kirby CMS&lt;/a&gt; angetrieben und lag bisher &lt;a href=&#34;https://getkirby.com/docs/cookbook/dropbox&#34; target=&#34;_blank&#34; &gt;in meiner Dropbox, synchronisiert mit meinem Uberspace&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Viel zu lange habe ich gewartet, um mir eine Alternative zu überlegen bzw. zu bauen.&lt;/p&gt;
+&lt;p&gt;Wichtig war mir, das mobile Bloggen vom iPhone, da dort 90 Prozent meiner Beiträge entstehen.&lt;/p&gt;
+&lt;p&gt;Also habe ich mir erst mal angesehen, wie andere ihren Workflow aufgebaut haben. Im Grunde sind die Vorgehensweisen bei allen ähnlich.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Dropbox hat schon vor einigen Wochen angekündigt, sein <a href="https://www.golem.de/news/cloud-dropbox-faehrt-linux-support-zurueck-1808-136009.html" target="_blank" >Support für Linuxsysteme einzustellen</a>. Dieses Blog wird mit <a href="https://getkirby.com/" target="_blank" >Kirby CMS</a> angetrieben und lag bisher <a href="https://getkirby.com/docs/cookbook/dropbox" target="_blank" >in meiner Dropbox, synchronisiert mit meinem Uberspace</a>.</p>
+<p>Viel zu lange habe ich gewartet, um mir eine Alternative zu überlegen bzw. zu bauen.</p>
+<p>Wichtig war mir, das mobile Bloggen vom iPhone, da dort 90 Prozent meiner Beiträge entstehen.</p>
+<p>Also habe ich mir erst mal angesehen, wie andere ihren Workflow aufgebaut haben. Im Grunde sind die Vorgehensweisen bei allen ähnlich.</p>
+<ul>
+<li><a href="https://www.macstories.net/ios/publishing-articles-to-wordpress-with-workflow-on-ios/" target="_blank" >FEDERICO VITICCI</a></li>
+<li><a href="https://danieldavidwallace.com/2016/01/17/blogging-on-an-ipad-with-workflow-ulysses-and-drafts/" target="_blank" >Daniel David Wallace</a></li>
+<li><a href="https://medium.com/@meeq/microblogging-on-ios-with-jekyll-using-working-copy-app-and-workflow-app-77684dabe77e" target="_blank" >Christopher Bonhage</a></li>
+<li><a href="https://www.jordanmerrick.com/posts/some-workflows-for-working-copy" target="_blank" >Jordan Merrick</a></li>
+</ul>
+<p>Die ersten zwei Links kommen nicht infrage, weil sie <a href="https://de.wordpress.org" target="_blank" >WordPress</a> als Bloggingplattform voraussetzen. Ich nutze Kirby und möchte aktuell nicht zurück zu WordPress.</p>
+<p>Die folgenden zwei setzen <a href="https://jekyllrb.com" target="_blank" >Jekyll</a> als Bloggingplattform ein, ein dateibasiertes System, genauso wie bei Kirby. Jekyll läuft auch auf <a href="http://github.com/" target="_blank" >GitHub</a>, daher wird <a href="https://de.wikipedia.org/wiki/Git" target="_blank" >Git</a> als Versionskontrolle und Übertragungstechnik genutzt.</p>
+<p>Bevor ich Git einsetze, möchte ich das erst mal komplett verstanden haben. Also habe ich mir den <a href="https://www.youtube.com/watch?v=Nkz7TnhFvWU&amp;list=PL58qjcU5nk8s-UQHfzeVajBDwkbWqwSc6" target="_blank" >Crashkurs von Brotcrunsher auf YouTube</a> angesehen. Fazit? Git ist super für die Entwicklung von Software oder zur Verwaltung von großen Projekten. Für ein kleines Kirby-Blog aber total überdimensioniert. Ich benötige im Grunde ja nur eine Übertragung von iOS zum Server.</p>
+<p>Also habe ich mir folgenden sehr einfachen Workflow zusammengeschrieben. Er fasst ein Zitat zusammen, erstellt mir schon den benötigten Ordner samt <code>article.txt</code> und öffnet <a href="https://panic.com/coda-ios/" target="_blank" >Coda für iOS</a>. Zusätzlich werden Metadaten des zitierten Artikels gesammelt und als Backup in der iCloud abgelegt.</p>
+<p><a href="https://www.icloud.com/shortcuts/1ca235b2c8b940bba26d988bc77058b0" target="_blank" >Download des Kurzbefehls</a></p>
+<p>Der Shortcut ist auf meine Bedürfnisse angepasst, aber vielleicht kann ja trotzdem jemand was damit anfangen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>RFID controlled MP3 player</title>
+      <link>https://maik.io/notes/2018-10-13-rfid-controlled-mp3-player/</link>
+      <pubDate>Sat, 13 Oct 2018 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-10-13-rfid-controlled-mp3-player/</guid>
+      <description>&lt;p&gt;Bei den Ikea-Hackern bin ich auf ein Projekt von Claus Naeveke gestoßen, der im Grunde eine &lt;a href=&#34;https://tonies.de&#34; target=&#34;_blank&#34; &gt;Toniebox&lt;/a&gt; &lt;a href=&#34;https://www.ikeahackers.net/2018/10/rfid-shelf-mp3-player.html&#34; target=&#34;_blank&#34; &gt;in ein Ikea LACK-Regal gebaut&lt;/a&gt; hat.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;My “RFID Shelf”-project is a LACK shelf which is able to play music placing RFID (Radio Frequency Identification) tags on it. Essentially, you can say it’s an RFID controlled MP3 player. The reason for this project was I wanted to enable little kids to choose their own music or fairy tale like I did by switching tapes (or even vinyls) when I was a kid. In times of MP3 and Spotify that’s kind of hard, so I created this shelf. – Claus Naeveke am &lt;a href=&#34;https://www.ikeahackers.net/2018/10/rfid-shelf-mp3-player.html&#34; target=&#34;_blank&#34; &gt;12. Oktober 2018&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Bei den Ikea-Hackern bin ich auf ein Projekt von Claus Naeveke gestoßen, der im Grunde eine <a href="https://tonies.de" target="_blank" >Toniebox</a> <a href="https://www.ikeahackers.net/2018/10/rfid-shelf-mp3-player.html" target="_blank" >in ein Ikea LACK-Regal gebaut</a> hat.</p>
+<blockquote>
+<p>My “RFID Shelf”-project is a LACK shelf which is able to play music placing RFID (Radio Frequency Identification) tags on it. Essentially, you can say it’s an RFID controlled MP3 player. The reason for this project was I wanted to enable little kids to choose their own music or fairy tale like I did by switching tapes (or even vinyls) when I was a kid. In times of MP3 and Spotify that’s kind of hard, so I created this shelf. – Claus Naeveke am <a href="https://www.ikeahackers.net/2018/10/rfid-shelf-mp3-player.html" target="_blank" >12. Oktober 2018</a></p>
+</blockquote>
+<p>Eine vollständige Anleitung und die benötigte Software gibt’s <a href="https://github.com/TheNitek/RfidShelf/blob/master/README.md" target="_blank" >auf GitHub</a>.</p>
+<p>Ziemlich cool und nicht nur für Kids interessant.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

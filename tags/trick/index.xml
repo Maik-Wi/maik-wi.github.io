@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>trick on maik.io</title>
+    <link>https://maik.io/tags/trick/</link>
+    <description>Recent content in trick on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Sun, 23 Jun 2024 21:33:00 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/trick/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Helle und dunkle Layouts</title>
+      <link>https://maik.io/notes/2024-06-23-helle-und-dunkle-layouts/</link>
+      <pubDate>Sun, 23 Jun 2024 21:33:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-06-23-helle-und-dunkle-layouts/</guid>
+      <description>&lt;p&gt;Ich habe etwas Neues gelernt: Im Repository »&lt;a href=&#34;https://github.com/scarmuega/choose-your-side&#34; title=&#34;scarmuega/choose-your-side: Example of how to use Theme-dependent images in your README&#34; target=&#34;_blank&#34; &gt;scarmuega/choose-your-side&lt;/a&gt;« wird erklärt, wie man auf GitHub Bilder unterschiedlich für helle und dunkle Layouts definieren kann.&lt;/p&gt;
+&lt;p&gt;Im Grunde genommen hängt man &lt;code&gt;?sanitize=true#gh-light-mode-only&lt;/code&gt; an die URL des Bildes für das helle Layout und &lt;code&gt;?sanitize=true#gh-dark-mode-only&lt;/code&gt; für das dunkle Layout.&lt;/p&gt;
+&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;## Light Theme
+![Yoda](https://raw.githubusercontent.com/scarmuega/choose-your-side/master/yoda.svg?sanitize=true#gh-light-mode-only)
+
+## Dark Theme
+![Vader](https://raw.githubusercontent.com/scarmuega/choose-your-side/master/vader.svg?sanitize=true#gh-dark-mode-only)
+&lt;/code&gt;&lt;/pre&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Ich habe etwas Neues gelernt: Im Repository »<a href="https://github.com/scarmuega/choose-your-side" title="scarmuega/choose-your-side: Example of how to use Theme-dependent images in your README" target="_blank" >scarmuega/choose-your-side</a>« wird erklärt, wie man auf GitHub Bilder unterschiedlich für helle und dunkle Layouts definieren kann.</p>
+<p>Im Grunde genommen hängt man <code>?sanitize=true#gh-light-mode-only</code> an die URL des Bildes für das helle Layout und <code>?sanitize=true#gh-dark-mode-only</code> für das dunkle Layout.</p>
+<pre tabindex="0"><code>## Light Theme
+![Yoda](https://raw.githubusercontent.com/scarmuega/choose-your-side/master/yoda.svg?sanitize=true#gh-light-mode-only)
+
+## Dark Theme
+![Vader](https://raw.githubusercontent.com/scarmuega/choose-your-side/master/vader.svg?sanitize=true#gh-dark-mode-only)
+</code></pre>]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>no@thankyou.com</title>
+      <link>https://maik.io/notes/2024-02-25-no-at-thankyou-com/</link>
+      <pubDate>Sun, 25 Feb 2024 22:54:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-02-25-no-at-thankyou-com/</guid>
+      <description>&lt;p&gt;&lt;a href=&#34;https://cyberplace.social/@GossiTheDog/109960821891110896&#34; title=&#34;Kevin Beaumont - @GossiTheDog@cyberplace.social&#34; target=&#34;_blank&#34; &gt;Kevin Beaumont&lt;/a&gt; auf Mastodon:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;lol, a way to bypass the Microsoft account requirement in Windows 11 - type username &lt;a href=&#34;mailto:no@thankyou.com&#34; &gt;no@thankyou.com&lt;/a&gt;, any password, and it bumps you to local account creation.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><a href="https://cyberplace.social/@GossiTheDog/109960821891110896" title="Kevin Beaumont - @GossiTheDog@cyberplace.social" target="_blank" >Kevin Beaumont</a> auf Mastodon:</p>
+<blockquote>
+<p>lol, a way to bypass the Microsoft account requirement in Windows 11 - type username <a href="mailto:no@thankyou.com" >no@thankyou.com</a>, any password, and it bumps you to local account creation.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

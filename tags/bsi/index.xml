@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>bsi on maik.io</title>
+    <link>https://maik.io/tags/bsi/</link>
+    <description>Recent content in bsi on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Mon, 27 Apr 2026 16:18:00 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/bsi/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Cloud Souveränität</title>
+      <link>https://maik.io/notes/2026-04-27-cloud-souveraenitaet/</link>
+      <pubDate>Mon, 27 Apr 2026 16:18:00 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-04-27-cloud-souveraenitaet/</guid>
+      <description>&lt;p&gt;Benjamin Hilbricht und Oliver Voß schreibt in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/die-bsi-kriterien-fuer-souveraene-clouds&#34; title=&#34;C3A-Katalog: Die BSI-Kriterien für souveräne Clouds - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;C3A-Katalog: Die BSI-Kriterien für souveräne Clouds&lt;/a&gt;« für tagesspiegel.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;ol&gt;
+&lt;li&gt;Strategische Souveränität: Der Cloud-Anbieter muss EU- oder deutschem Recht unterliegen. Deutsche oder EU-Behörden müssen eine effektive Kontrolle vornehmen können. Wenn sich ein amerikanischer, chinesischer oder sonstiger Nicht-EU-Akteur in einen Cloud-Anbieter einkauft oder ihn übernimmt, muss das Unternehmen drei Monate im Voraus seine Kunden davor warnen.&lt;/li&gt;
+&lt;li&gt;Rechtliche Souveränität: Einmal im Jahr muss der Cloud-Anbieter Nicht-EU-Gesetze identifizieren, die sich auf sein Geschäft auswirken, und eine Risikoanalyse vornehmen. Ein Beispiel wäre der US Cloud Act. Außerdem enthält der Abschnitt ein Kriterium für den Verteidigungsfall. Als souverän gelten Cloud-Anbieter, die Wissen, Fähigkeiten und Personal vorhalten, sodass der Staat die Cloud-Services im Verteidigungsfall selbst steuern kann.&lt;/li&gt;
+&lt;li&gt;Datensouveränität: Dieser Punkt ist sehr umfangreich. Hier spezifizieren Kriterien, ob und wie viel Kontrolle die Kunden über die Metadaten und Daten haben und wo diese gespeichert werden. Es wird verlangt, dass der Cloud-Anbieter ein externes Management für kryptografische Schlüssel zulässt. Dadurch würde gewährleistet, dass er Kundendaten nicht selbst entschlüsseln kann. Auch die Möglichkeit, die Nutzeridentitäten außerhalb der Cloud zu managen, gilt als Muss.&lt;/li&gt;
+&lt;li&gt;Betriebssouveränität: Auch dieser Punkt ist sehr umfangreich. Unter anderem finden sich hier die eingangs erwähnten Kriterien, dass die Rechenzentren 90 Tage lang ohne jegliche Verbindung zu Nicht-EU-Staaten laufen können müssen. „Wir müssen die Kabel zu den US-Backbones physisch rausziehen können und trotzdem muss ein Rechenzentrum in Europa betriebsfähig bleiben“, sagt BSI-Vize Caspers.&lt;/li&gt;
+&lt;li&gt;Lieferketten: Hier müssen souveräne Unternehmen ihre Abhängigkeiten in Software, Hardware und Diensten inventarisieren und am besten einen dokumentierten Prozess für den Problemfall vorhalten.&lt;/li&gt;
+&lt;li&gt;Technologische Souveränität: Hier verlangt das Bundesamt, dass es ein Backup des Quellcodes auf einem Speicher in der EU gibt. Der Code darf nicht älter sein als 24 Stunden und muss dokumentiert sein. Cloud-Anbieter, die in Deutschland tätig sein wollen, müssen für den Notfall eine Strategie vorhalten, wie sie ihre Dienste weiter liefern können. Zusätzlich können sie nachweisen, dass sie eigene Leute haben, die die Entwicklung und Wartung der Dienste übernehmen können, falls die Lieferung aus dem EU-Ausland abbricht.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Der Artikel ist auch über das oben genannte Zitat hinaus interessant. Den C3A-Katalog kann man &lt;a href=&#34;https://www.bsi.bund.de/SharedDocs/Downloads/EN/BSI/Publications/CloudComputing/C3A_Cloud_Computing_Autonomy.pdf?__blob=publicationFile&#34; target=&#34;_blank&#34; &gt;hier&lt;/a&gt; einsehen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Benjamin Hilbricht und Oliver Voß schreibt in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/die-bsi-kriterien-fuer-souveraene-clouds" title="C3A-Katalog: Die BSI-Kriterien für souveräne Clouds - Tagesspiegel Background" target="_blank" >C3A-Katalog: Die BSI-Kriterien für souveräne Clouds</a>« für tagesspiegel.de:</p>
+<blockquote>
+<ol>
+<li>Strategische Souveränität: Der Cloud-Anbieter muss EU- oder deutschem Recht unterliegen. Deutsche oder EU-Behörden müssen eine effektive Kontrolle vornehmen können. Wenn sich ein amerikanischer, chinesischer oder sonstiger Nicht-EU-Akteur in einen Cloud-Anbieter einkauft oder ihn übernimmt, muss das Unternehmen drei Monate im Voraus seine Kunden davor warnen.</li>
+<li>Rechtliche Souveränität: Einmal im Jahr muss der Cloud-Anbieter Nicht-EU-Gesetze identifizieren, die sich auf sein Geschäft auswirken, und eine Risikoanalyse vornehmen. Ein Beispiel wäre der US Cloud Act. Außerdem enthält der Abschnitt ein Kriterium für den Verteidigungsfall. Als souverän gelten Cloud-Anbieter, die Wissen, Fähigkeiten und Personal vorhalten, sodass der Staat die Cloud-Services im Verteidigungsfall selbst steuern kann.</li>
+<li>Datensouveränität: Dieser Punkt ist sehr umfangreich. Hier spezifizieren Kriterien, ob und wie viel Kontrolle die Kunden über die Metadaten und Daten haben und wo diese gespeichert werden. Es wird verlangt, dass der Cloud-Anbieter ein externes Management für kryptografische Schlüssel zulässt. Dadurch würde gewährleistet, dass er Kundendaten nicht selbst entschlüsseln kann. Auch die Möglichkeit, die Nutzeridentitäten außerhalb der Cloud zu managen, gilt als Muss.</li>
+<li>Betriebssouveränität: Auch dieser Punkt ist sehr umfangreich. Unter anderem finden sich hier die eingangs erwähnten Kriterien, dass die Rechenzentren 90 Tage lang ohne jegliche Verbindung zu Nicht-EU-Staaten laufen können müssen. „Wir müssen die Kabel zu den US-Backbones physisch rausziehen können und trotzdem muss ein Rechenzentrum in Europa betriebsfähig bleiben“, sagt BSI-Vize Caspers.</li>
+<li>Lieferketten: Hier müssen souveräne Unternehmen ihre Abhängigkeiten in Software, Hardware und Diensten inventarisieren und am besten einen dokumentierten Prozess für den Problemfall vorhalten.</li>
+<li>Technologische Souveränität: Hier verlangt das Bundesamt, dass es ein Backup des Quellcodes auf einem Speicher in der EU gibt. Der Code darf nicht älter sein als 24 Stunden und muss dokumentiert sein. Cloud-Anbieter, die in Deutschland tätig sein wollen, müssen für den Notfall eine Strategie vorhalten, wie sie ihre Dienste weiter liefern können. Zusätzlich können sie nachweisen, dass sie eigene Leute haben, die die Entwicklung und Wartung der Dienste übernehmen können, falls die Lieferung aus dem EU-Ausland abbricht.</li>
+</ol>
+</blockquote>
+<p>Der Artikel ist auch über das oben genannte Zitat hinaus interessant. Den C3A-Katalog kann man <a href="https://www.bsi.bund.de/SharedDocs/Downloads/EN/BSI/Publications/CloudComputing/C3A_Cloud_Computing_Autonomy.pdf?__blob=publicationFile" target="_blank" >hier</a> einsehen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Auf dem europäischen Markt verpflichtend</title>
+      <link>https://maik.io/notes/2025-09-04-auf-dem-europaeischen-markt-verpflichtend/</link>
+      <pubDate>Wed, 03 Sep 2025 21:55:31 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-09-04-auf-dem-europaeischen-markt-verpflichtend/</guid>
+      <description>&lt;p&gt;Das Bundesamt für Sicherheit schreibt in »&lt;a href=&#34;https://www.bsi.bund.de/DE/Service-Navi/Presse/Alle-Meldungen-News/Meldungen/SBOM-Shared-Vision_250903.html&#34; title=&#34;SBOM: Internationale Behörden veröffentlichen gemeinsames Zielbild&#34; target=&#34;_blank&#34; &gt;SBOM: Internationale Behörden veröffentlichen gemeinsames Zielbild&lt;/a&gt;« auf bsi.bund.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Mit dem Cyber Resilience Act (CRA) werden SBOMs als eine Grundlage für die Behandlung von Schwachstellen in Produkten mit digitalen Elementen auf dem europäischen Markt verpflichtend vorgeschrieben. Um den Umgang mit SBOMs bereits heute einfacher zu gestalten, hat das BSI die Technische Richtlinie TR-03183-2 mit formellen und fachlichen Vorgaben zu SBOM als Handreichung veröffentlicht. In der TR-03183-2 werden zum Beispiel notwendige Datenfelder, der Umfang und die möglichen Formate definiert.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Das Bundesamt für Sicherheit schreibt in »<a href="https://www.bsi.bund.de/DE/Service-Navi/Presse/Alle-Meldungen-News/Meldungen/SBOM-Shared-Vision_250903.html" title="SBOM: Internationale Behörden veröffentlichen gemeinsames Zielbild" target="_blank" >SBOM: Internationale Behörden veröffentlichen gemeinsames Zielbild</a>« auf bsi.bund.de:</p>
+<blockquote>
+<p>Mit dem Cyber Resilience Act (CRA) werden SBOMs als eine Grundlage für die Behandlung von Schwachstellen in Produkten mit digitalen Elementen auf dem europäischen Markt verpflichtend vorgeschrieben. Um den Umgang mit SBOMs bereits heute einfacher zu gestalten, hat das BSI die Technische Richtlinie TR-03183-2 mit formellen und fachlichen Vorgaben zu SBOM als Handreichung veröffentlicht. In der TR-03183-2 werden zum Beispiel notwendige Datenfelder, der Umfang und die möglichen Formate definiert.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Kein klares Bild</title>
+      <link>https://maik.io/notes/2025-08-25-bsi-chefin-plattner-eu-markt-fur-digitale-souveranitat-starken---tagesspiegel-background/</link>
+      <pubDate>Mon, 25 Aug 2025 12:20:49 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-08-25-bsi-chefin-plattner-eu-markt-fur-digitale-souveranitat-starken---tagesspiegel-background/</guid>
+      <description>&lt;p&gt;Tagesspiegel Background schreibt in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/bsi-chefin-plattner-eu-markt-fuer-digitale-souveraenitaet-staerken&#34; title=&#34;BSI-Chefin Plattner: EU-Markt für digitale Souveränität stärken - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;BSI-Chefin Plattner: EU-Markt für digitale Souveränität stärken&lt;/a&gt;«:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;„Je mehr vertrauenswürdige Produkte verfügbar sind, desto souveräner können wir entscheiden – und desto sicherer wird die digitale Zukunft“, sagt Plattner nun. Deshalb arbeite das BSI eng mit nationalen, europäischen wie internationalen Herstellern und Open-Source-Communities zusammen.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Frau Plattner wechselt ihre Position spürbar oft. Das hinterlässt kein klares Bild.&lt;/p&gt;
+&lt;p&gt;Denn völlige Unabhängigkeit lässt sich kurzfristig ohnehin nicht erreichen. Unsere Abhängigkeiten sind das Ergebnis von Jahrzehnten und sie verschwinden nicht in wenigen Jahren. Das eigentliche Problem liegt weniger in der Beschaffung von Chips, Software oder Hardware, sondern darin, dass Deutschland und Europa beim Aufbau von eigenem Know-how viel zu lange gezögert haben. Hier fehlen uns Fachkräfte, Erfahrung und Strukturen, die man nicht von heute auf morgen nachholen kann.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Tagesspiegel Background schreibt in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/bsi-chefin-plattner-eu-markt-fuer-digitale-souveraenitaet-staerken" title="BSI-Chefin Plattner: EU-Markt für digitale Souveränität stärken - Tagesspiegel Background" target="_blank" >BSI-Chefin Plattner: EU-Markt für digitale Souveränität stärken</a>«:</p>
+<blockquote>
+<p>„Je mehr vertrauenswürdige Produkte verfügbar sind, desto souveräner können wir entscheiden – und desto sicherer wird die digitale Zukunft“, sagt Plattner nun. Deshalb arbeite das BSI eng mit nationalen, europäischen wie internationalen Herstellern und Open-Source-Communities zusammen.</p>
+</blockquote>
+<p>Frau Plattner wechselt ihre Position spürbar oft. Das hinterlässt kein klares Bild.</p>
+<p>Denn völlige Unabhängigkeit lässt sich kurzfristig ohnehin nicht erreichen. Unsere Abhängigkeiten sind das Ergebnis von Jahrzehnten und sie verschwinden nicht in wenigen Jahren. Das eigentliche Problem liegt weniger in der Beschaffung von Chips, Software oder Hardware, sondern darin, dass Deutschland und Europa beim Aufbau von eigenem Know-how viel zu lange gezögert haben. Hier fehlen uns Fachkräfte, Erfahrung und Strukturen, die man nicht von heute auf morgen nachholen kann.</p>
+<p>Politisch betrachtet war ihre Aussage vor zwei Wochen trotzdem unglücklich. Wer in dieser Lage führt, braucht eine Botschaft, die Orientierung gibt und Mut macht. Ein Satz wie „Wir schaffen das – Schritt für Schritt, mit klaren Zielen“ hätte diese Wirkung gehabt. Er hätte gezeigt, dass Souveränität zwar ein langer Weg ist, man ihn aber konsequent gehen will. Genau diese Mischung aus Realismus und Zuversicht fehlt in der Debatte gerade.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Wissen denn wirklich</title>
+      <link>https://maik.io/notes/2024-09-26-wissen-denn-wirklich/</link>
+      <pubDate>Thu, 26 Sep 2024 19:54:47 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-09-26-wissen-denn-wirklich/</guid>
+      <description>&lt;p&gt;Falk Steiner schreibt in »&lt;a href=&#34;https://www.heise.de/news/Cybersicherheit-Es-geht-um-die-Wurst-9954918.html?seite=all&#34; title=&#34;Cybersicherheit: Es geht um die Wurst&#34; target=&#34;_blank&#34; &gt;Cybersicherheit: &amp;ldquo;Es geht um die Wurst&amp;rdquo;&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Daher müssten vor allem die neuen EU-Regelwerke NIS2 und Cyber Resilience Act, die sie als Zwillinge begreife, praktisch mit Leben gefüllt werden. Unternehmen würden mit modernen Methoden wie konsequenter Nutzung einer Software Bill of Materials (BOM) deutliche Verbesserungen bei der IT-Sicherheit erzielen. &amp;ldquo;Wie viele Hersteller wissen denn wirklich, welche Libraries in welchen Versionen in ihren Produkten verbaut sind?&amp;rdquo;, fragt Plattner mit Blick auf Software-Lieferketten.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Falk Steiner schreibt in »<a href="https://www.heise.de/news/Cybersicherheit-Es-geht-um-die-Wurst-9954918.html?seite=all" title="Cybersicherheit: Es geht um die Wurst" target="_blank" >Cybersicherheit: &ldquo;Es geht um die Wurst&rdquo;</a>« für heise.de:</p>
+<blockquote>
+<p>Daher müssten vor allem die neuen EU-Regelwerke NIS2 und Cyber Resilience Act, die sie als Zwillinge begreife, praktisch mit Leben gefüllt werden. Unternehmen würden mit modernen Methoden wie konsequenter Nutzung einer Software Bill of Materials (BOM) deutliche Verbesserungen bei der IT-Sicherheit erzielen. &ldquo;Wie viele Hersteller wissen denn wirklich, welche Libraries in welchen Versionen in ihren Produkten verbaut sind?&rdquo;, fragt Plattner mit Blick auf Software-Lieferketten.</p>
+</blockquote>
+<p>Ich möchte das betonen, da ich eine ähnliche Empfindung habe.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Zahlreiche Sicherheitslücken</title>
+      <link>https://maik.io/notes/2024-09-03-zahlreiche-sicherheitsluecken/</link>
+      <pubDate>Tue, 03 Sep 2024 10:44:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-09-03-zahlreiche-sicherheitsluecken/</guid>
+      <description>&lt;p&gt;Das Bundesamt für Sicherheit in der Informationstechnik (BSI) hat zahlreiche Sicherheitslücken in den Open-Source-Projekten Mastodon und Matrix aufgedeckt. Diese aktive Mitarbeit durch kontinuierliche Prüfung der Sicherheit in Open-Source-Projekten finde ich äußerst begrüßenswert.&lt;/p&gt;
+&lt;p&gt;Stefan Krempl schreibt in »&lt;a href=&#34;https://www.heise.de/news/BSI-findet-Sicherheitsluecken-in-Matrix-und-Mastodon-9853779.html?seite=all&#34; title=&#34;BSI deckt schwerwiegende Sicherheitslücken in Matrix und Mastodon auf&#34; target=&#34;_blank&#34; &gt;BSI deckt schwerwiegende Sicherheitslücken in Matrix und Mastodon auf&lt;/a&gt;« für heise.de.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Das Bundesamt für Sicherheit in der Informationstechnik (BSI) hat zahlreiche Sicherheitslücken in den Open-Source-Projekten Mastodon und Matrix aufgedeckt. Diese aktive Mitarbeit durch kontinuierliche Prüfung der Sicherheit in Open-Source-Projekten finde ich äußerst begrüßenswert.</p>
+<p>Stefan Krempl schreibt in »<a href="https://www.heise.de/news/BSI-findet-Sicherheitsluecken-in-Matrix-und-Mastodon-9853779.html?seite=all" title="BSI deckt schwerwiegende Sicherheitslücken in Matrix und Mastodon auf" target="_blank" >BSI deckt schwerwiegende Sicherheitslücken in Matrix und Mastodon auf</a>« für heise.de.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Weiter geheim</title>
+      <link>https://maik.io/notes/2024-08-26-weiter-geheim/</link>
+      <pubDate>Mon, 26 Aug 2024 06:33:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-08-26-weiter-geheim/</guid>
+      <description>&lt;p&gt;Achim Sawall schreibt in »&lt;a href=&#34;https://www.golem.de/news/bsi-pruefung-der-sicherheit-von-huawei-bleibt-ein-staatsgeheimnis-2408-188365.html&#34; title=&#34;BSI: Prüfung der Sicherheit von Huawei bleibt ein Staatsgeheimnis&#34; target=&#34;_blank&#34; &gt;Prüfung der Sicherheit von Huawei bleibt ein Staatsgeheimnis&lt;/a&gt;« für golem.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Das BSI (Bundesamt für Sicherheit in der Informationstechnik) muss seine technisch-fachliche Bewertung vermeintlicher Sicherheitsprobleme von Huawei 5G-Technik in deutschen Mobilfunknetzen weiter geheim halten.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Dass die Bewertung so lange geheim bleiben muss und Huawei komplett aus den Netzen der drei Mobilfunkanbieter verschwunden ist, kann ich nachvollziehen, wenn die Risiken so hoch sind. Ich hoffe jedoch, dass alles offengelegt wird, sobald Huawei raus ist – &lt;a href=&#34;https://www.tagesschau.de/inland/huawei-5g-verboten-100.html&#34; target=&#34;_blank&#34; &gt;voraussichtlich 2030&lt;/a&gt;. Dann können alle Technologieanbieter Maßnahmen für die zukünftige Zusammenarbeit ableiten.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Achim Sawall schreibt in »<a href="https://www.golem.de/news/bsi-pruefung-der-sicherheit-von-huawei-bleibt-ein-staatsgeheimnis-2408-188365.html" title="BSI: Prüfung der Sicherheit von Huawei bleibt ein Staatsgeheimnis" target="_blank" >Prüfung der Sicherheit von Huawei bleibt ein Staatsgeheimnis</a>« für golem.de:</p>
+<blockquote>
+<p>Das BSI (Bundesamt für Sicherheit in der Informationstechnik) muss seine technisch-fachliche Bewertung vermeintlicher Sicherheitsprobleme von Huawei 5G-Technik in deutschen Mobilfunknetzen weiter geheim halten.</p>
+</blockquote>
+<p>Dass die Bewertung so lange geheim bleiben muss und Huawei komplett aus den Netzen der drei Mobilfunkanbieter verschwunden ist, kann ich nachvollziehen, wenn die Risiken so hoch sind. Ich hoffe jedoch, dass alles offengelegt wird, sobald Huawei raus ist – <a href="https://www.tagesschau.de/inland/huawei-5g-verboten-100.html" target="_blank" >voraussichtlich 2030</a>. Dann können alle Technologieanbieter Maßnahmen für die zukünftige Zusammenarbeit ableiten.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Sicheren Austausch</title>
+      <link>https://maik.io/notes/2024-07-25-sicheren-austausch/</link>
+      <pubDate>Thu, 25 Jul 2024 21:13:27 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-07-25-sicheren-austausch/</guid>
+      <description>&lt;p&gt;Bechtle schreibt in »&lt;a href=&#34;https://www.bechtle.com/ueber-bechtle/presse/pressemeldungen/2024/bechtle-gewinnt-apple-ausschreibung-der-bundesverwaltung#09&#34; title=&#34;Bechtle gewinnt Apple Ausschreibung der Bundesverwaltung vom &#34; target=&#34;_blank&#34; &gt;Bechtle gewinnt Apple Ausschreibung der Bundesverwaltung&lt;/a&gt;«:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Die Apple iNDIGO-Plattform bietet eine umfassende Kombination aus integrierten Sicherheitsfunktionen, regelmäßigen Updates, hardwarebasierter Verschlüsselung und strengen Datenschutzrichtlinien. Sie ist vom Bundesamt für Sicherheit in der Informationstechnik (BSI) freigegeben für den sicheren Austausch vertraulicher Inhalte, die als Verschlusssache und „Nur für den Dienstgebrauch“ (VS-NfD) eingestuft sind.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Bechtle schreibt in »<a href="https://www.bechtle.com/ueber-bechtle/presse/pressemeldungen/2024/bechtle-gewinnt-apple-ausschreibung-der-bundesverwaltung#09" title="Bechtle gewinnt Apple Ausschreibung der Bundesverwaltung vom " target="_blank" >Bechtle gewinnt Apple Ausschreibung der Bundesverwaltung</a>«:</p>
+<blockquote>
+<p>Die Apple iNDIGO-Plattform bietet eine umfassende Kombination aus integrierten Sicherheitsfunktionen, regelmäßigen Updates, hardwarebasierter Verschlüsselung und strengen Datenschutzrichtlinien. Sie ist vom Bundesamt für Sicherheit in der Informationstechnik (BSI) freigegeben für den sicheren Austausch vertraulicher Inhalte, die als Verschlusssache und „Nur für den Dienstgebrauch“ (VS-NfD) eingestuft sind.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

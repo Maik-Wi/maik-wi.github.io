@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>benjamin schilz on maik.io</title>
+    <link>https://maik.io/tags/benjamin-schilz/</link>
+    <description>Recent content in benjamin schilz on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Mon, 08 Sep 2025 11:00:30 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/benjamin-schilz/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Im Ernstfall</title>
+      <link>https://maik.io/notes/2025-09-08-im-ernstfall/</link>
+      <pubDate>Mon, 08 Sep 2025 11:00:30 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-09-08-im-ernstfall/</guid>
+      <description>&lt;p&gt;Der Artikel »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/digitale-souveraenitaet-oder-souveraenitaets-washing&#34; title=&#34;Tech-Konzerne auf dem Prüfstand: Digitale Souveränität oder Souveränitäts-Washing?&#34; target=&#34;_blank&#34; &gt;Tech-Konzerne auf dem Prüfstand: Digitale Souveränität oder Souveränitäts-Washing?&lt;/a&gt;« von Benjamin Schilz für tagesspiegel.de erklärt verständlich, welche gesetzlichen Regeln für US-Unternehmen gelten – selbst wenn sie Souveränität versprechen.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Drei US-Regularien machen im Ernstfall auch EU-Server gläsern:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;Die FISA Section 702 erlaubt US-Geheimdiensten wie NSA und FBI den Zugriff auf Kommunikationsinhalte und Metadaten, sofern diese über US-Dienste laufen oder auf deren Infrastruktur gespeichert sind. Microsoft darf betroffene Kunden über die Kooperation nicht informieren.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Der CLOUD Act (2018) verpflichtet US-Unternehmen, auf richterliche Anordnung auch Daten herauszugeben, die sich physisch außerhalb der USA befinden. Die Betroffenen erfahren nicht vom Zugriff. Ein Widerspruch zum Artikel 48 der DSGVO, der Auskünfte an Drittstaaten nur bei bilateralen Abkommen zulässt.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Der Executive Order 12333 erlaubt US-Geheimdiensten die massenhafte und anlasslose Sammlung ausländischer Kommunikationsdaten, auch wenn diese lediglich „transitieren“ – also über Backbone-Infrastruktur oder Content Delivery Networks (CDNs) der USA geleitet werden. Für den Zugriff ist keine richterliche Kontrolle erforderlich.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Der Artikel »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/digitale-souveraenitaet-oder-souveraenitaets-washing" title="Tech-Konzerne auf dem Prüfstand: Digitale Souveränität oder Souveränitäts-Washing?" target="_blank" >Tech-Konzerne auf dem Prüfstand: Digitale Souveränität oder Souveränitäts-Washing?</a>« von Benjamin Schilz für tagesspiegel.de erklärt verständlich, welche gesetzlichen Regeln für US-Unternehmen gelten – selbst wenn sie Souveränität versprechen.</p>
+<blockquote>
+<p>Drei US-Regularien machen im Ernstfall auch EU-Server gläsern:</p>
+<ul>
+<li>
+<p>Die FISA Section 702 erlaubt US-Geheimdiensten wie NSA und FBI den Zugriff auf Kommunikationsinhalte und Metadaten, sofern diese über US-Dienste laufen oder auf deren Infrastruktur gespeichert sind. Microsoft darf betroffene Kunden über die Kooperation nicht informieren.</p>
+</li>
+<li>
+<p>Der CLOUD Act (2018) verpflichtet US-Unternehmen, auf richterliche Anordnung auch Daten herauszugeben, die sich physisch außerhalb der USA befinden. Die Betroffenen erfahren nicht vom Zugriff. Ein Widerspruch zum Artikel 48 der DSGVO, der Auskünfte an Drittstaaten nur bei bilateralen Abkommen zulässt.</p>
+</li>
+<li>
+<p>Der Executive Order 12333 erlaubt US-Geheimdiensten die massenhafte und anlasslose Sammlung ausländischer Kommunikationsdaten, auch wenn diese lediglich „transitieren“ – also über Backbone-Infrastruktur oder Content Delivery Networks (CDNs) der USA geleitet werden. Für den Zugriff ist keine richterliche Kontrolle erforderlich.</p>
+</li>
+</ul>
+</blockquote>
+<p>Ebenso bringt er auf den Punkt, was echte Souveränität ausmacht.</p>
+<blockquote>
+<p>Eine souveräne Cloud-Infrastruktur setzt drei Faktoren voraus: vollständige technologische Auditierbarkeit, rechtliche Exklusivität im Geltungsbereich der EU und operative Steuerbarkeit ohne Rückkanäle in Drittstaaten.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

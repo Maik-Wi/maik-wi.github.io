@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>digitalocean on maik.io</title>
+    <link>https://maik.io/tags/digitalocean/</link>
+    <description>Recent content in digitalocean on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Sat, 18 Nov 2023 13:53:54 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/digitalocean/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Hugo kostenlos mit GitHub und DigitalOcean</title>
+      <link>https://maik.io/notes/2023-11-18-hugo-kostenlos-mit-github-und-digitalocean/</link>
+      <pubDate>Sat, 18 Nov 2023 13:53:54 +0100</pubDate>
+      <guid>https://maik.io/notes/2023-11-18-hugo-kostenlos-mit-github-und-digitalocean/</guid>
+      <description>&lt;p&gt;&lt;img loading=&#34;lazy&#34; decoding=&#34;async&#34; src=&#34;https://images.unsplash.com/photo-1737737351943-82e01f866e53?crop=entropy&amp;amp;cs=tinysrgb&amp;amp;fit=max&amp;amp;fm=jpg&amp;amp;ixid=M3w2NjYyNTZ8MHwxfGFsbHwxfHx8fHx8Mnx8MTczNzczNzQzM3w&amp;amp;ixlib=rb-4.0.3&amp;amp;q=80&amp;amp;w=1080&#34; alt=&#34;Hugo&#34;&gt;
+&lt;/p&gt;
+&lt;p&gt;Dieses Tutorial beschreibt, wie ein Hugo-Blog mit GitHub als Versionskontrollsystem und DigitalOcean App Platform als Hosting-Dienst konfiguriert wird. Die Anleitung basiert auf macOS, die beschriebenen Schritte können jedoch auch unter Linux ausgeführt werden. Dafür muss Homebrew (über &lt;code&gt;brew&lt;/code&gt;) durch &lt;code&gt;sudo apt-get&lt;/code&gt; ersetzt werden.&lt;/p&gt;
+&lt;h3 id=&#34;voraussetzungen&#34;&gt;Voraussetzungen&lt;/h3&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;macOS oder Linux:&lt;/strong&gt; Betriebssystem.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Homebrew (oder apt-get für Linux):&lt;/strong&gt; Paketmanager. Installieren unter macOS mit:
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;/bin/bash -c &lt;span class=&#34;s2&#34;&gt;&amp;#34;&lt;/span&gt;&lt;span class=&#34;k&#34;&gt;$(&lt;/span&gt;curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh&lt;span class=&#34;k&#34;&gt;)&lt;/span&gt;&lt;span class=&#34;s2&#34;&gt;&amp;#34;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Git:&lt;/strong&gt; Installieren mit:
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;brew install git
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Hugo:&lt;/strong&gt; Installieren mit:
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;brew install hugo
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;GitHub-Konto:&lt;/strong&gt; &lt;a href=&#34;https://github.com/&#34; target=&#34;_blank&#34; &gt;GitHub&lt;/a&gt; für Versionskontrolle.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;DigitalOcean-Konto:&lt;/strong&gt; &lt;a href=&#34;https://www.digitalocean.com/&#34; target=&#34;_blank&#34; &gt;DigitalOcean&lt;/a&gt; für das Hosting. Es wird ein Konto mit einer Zahlungsmethode benötigt (Kosten entstehen nicht).&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h3 id=&#34;schritt-1-neues-hugo-projekt-erstellen&#34;&gt;Schritt 1: Neues Hugo-Projekt erstellen&lt;/h3&gt;
+&lt;ol&gt;
+&lt;li&gt;Terminal öffnen und folgenden Befehl ausführen, um ein neues Hugo-Projekt zu erstellen:
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;hugo new site example.com
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;Hinweis: &lt;code&gt;example.com&lt;/code&gt; ist ein Platzhalter. Hier muss die eigene Domain eingesetzt werden.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1737737351943-82e01f866e53?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3w2NjYyNTZ8MHwxfGFsbHwxfHx8fHx8Mnx8MTczNzczNzQzM3w&amp;ixlib=rb-4.0.3&amp;q=80&amp;w=1080" alt="Hugo">
+</p>
+<p>Dieses Tutorial beschreibt, wie ein Hugo-Blog mit GitHub als Versionskontrollsystem und DigitalOcean App Platform als Hosting-Dienst konfiguriert wird. Die Anleitung basiert auf macOS, die beschriebenen Schritte können jedoch auch unter Linux ausgeführt werden. Dafür muss Homebrew (über <code>brew</code>) durch <code>sudo apt-get</code> ersetzt werden.</p>
+<h3 id="voraussetzungen">Voraussetzungen</h3>
+<ol>
+<li><strong>macOS oder Linux:</strong> Betriebssystem.</li>
+<li><strong>Homebrew (oder apt-get für Linux):</strong> Paketmanager. Installieren unter macOS mit:
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">/bin/bash -c <span class="s2">&#34;</span><span class="k">$(</span>curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh<span class="k">)</span><span class="s2">&#34;</span>
+</span></span></code></pre></div></li>
+<li><strong>Git:</strong> Installieren mit:
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">brew install git
+</span></span></code></pre></div></li>
+<li><strong>Hugo:</strong> Installieren mit:
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">brew install hugo
+</span></span></code></pre></div></li>
+<li><strong>GitHub-Konto:</strong> <a href="https://github.com/" target="_blank" >GitHub</a> für Versionskontrolle.</li>
+<li><strong>DigitalOcean-Konto:</strong> <a href="https://www.digitalocean.com/" target="_blank" >DigitalOcean</a> für das Hosting. Es wird ein Konto mit einer Zahlungsmethode benötigt (Kosten entstehen nicht).</li>
+</ol>
+<h3 id="schritt-1-neues-hugo-projekt-erstellen">Schritt 1: Neues Hugo-Projekt erstellen</h3>
+<ol>
+<li>Terminal öffnen und folgenden Befehl ausführen, um ein neues Hugo-Projekt zu erstellen:
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">hugo new site example.com
+</span></span></code></pre></div></li>
+</ol>
+<p>Hinweis: <code>example.com</code> ist ein Platzhalter. Hier muss die eigene Domain eingesetzt werden.</p>
+<ol start="2">
+<li>Wechsel in das Projektverzeichnis:
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl"><span class="nb">cd</span> example.com
+</span></span></code></pre></div></li>
+<li>Das Theme &ldquo;PaperMod&rdquo; hinzufügen:
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">git init
+</span></span><span class="line"><span class="cl">git submodule add https://github.com/adityatelange/hugo-PaperMod.git themes/PaperMod
+</span></span><span class="line"><span class="cl"><span class="nb">echo</span> <span class="s1">&#39;theme = &#34;PaperMod&#34;&#39;</span> &gt;&gt; config.toml
+</span></span></code></pre></div></li>
+<li>Beispiel-Inhalte generieren:
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">hugo new posts/welcome.md
+</span></span><span class="line"><span class="cl"><span class="nb">echo</span> <span class="s2">&#34;---
+</span></span></span><span class="line"><span class="cl"><span class="s2">title: &#39;Willkommen&#39;
+</span></span></span><span class="line"><span class="cl"><span class="s2">date: </span><span class="k">$(</span>date +%Y-%m-%dT%H:%M:%S%z<span class="k">)</span><span class="s2">
+</span></span></span><span class="line"><span class="cl"><span class="s2">draft: false
+</span></span></span><span class="line"><span class="cl"><span class="s2">---
+</span></span></span><span class="line"><span class="cl"><span class="s2">Dies ist der erste Beitrag.&#34;</span> &gt; content/posts/welcome.md
+</span></span></code></pre></div></li>
+<li>Projekt lokal starten, um die Inhalte zu überprüfen:
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">hugo server
+</span></span></code></pre></div>Der Blog ist unter <a href="http://localhost:1313" target="_blank" >http://localhost:1313</a> verfügbar.</li>
+</ol>
+<h3 id="schritt-2-projekt-zu-github-hochladen">Schritt 2: Projekt zu GitHub hochladen</h3>
+<ol>
+<li>Neues Repository auf GitHub erstellen. Name: <code>example.com</code>.</li>
+<li>Terminal öffnen und das Projekt zu GitHub hochladen:
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">git remote add origin https://github.com/&lt;dein-benutzername&gt;/example.com.git
+</span></span><span class="line"><span class="cl">git branch -M main
+</span></span><span class="line"><span class="cl">git add .
+</span></span><span class="line"><span class="cl">git commit -m <span class="s2">&#34;Initial commit&#34;</span>
+</span></span><span class="line"><span class="cl">git push -u origin main
+</span></span></code></pre></div></li>
+</ol>
+<h3 id="schritt-3-deployment-mit-digitalocean-app-platform">Schritt 3: Deployment mit DigitalOcean App Platform</h3>
+<ol>
+<li><a href="https://cloud.digitalocean.com/apps" target="_blank" >DigitalOcean App Platform</a> öffnen.</li>
+<li>Auf <strong>&ldquo;Create App&rdquo;</strong> klicken und GitHub als Quelle auswählen.</li>
+<li>GitHub-Zugriff gewähren und das Repository <code>example.com</code> auswählen.</li>
+<li>Folgende Einstellungen konfigurieren:
+<ul>
+<li><strong>Branch:</strong> <code>main</code></li>
+<li><strong>Build Command:</strong> <code>hugo</code></li>
+<li><strong>Publish Directory:</strong> <code>public</code></li>
+</ul>
+</li>
+<li>Auf &ldquo;Next&rdquo; klicken und den kostenlosen Plan auswählen.</li>
+<li>App bereitstellen, indem auf <strong>&ldquo;Deploy&rdquo;</strong> geklickt wird.</li>
+</ol>
+<h3 id="schritt-4-domain-konfigurieren">Schritt 4: Domain konfigurieren</h3>
+<ol>
+<li>Auf DigitalOcean zur App navigieren und <strong>&ldquo;Settings&rdquo;</strong> öffnen.</li>
+<li>Unter &ldquo;Domain&rdquo; auf <strong>&ldquo;Add Domain&rdquo;</strong> klicken und <code>example.com</code> eingeben.</li>
+<li>DNS-Einträge auf der Domain-Registrar-Seite anpassen:
+<ul>
+<li>Typ: <code>CNAME</code></li>
+<li>Name: <code>@</code></li>
+<li>Ziel: Die von DigitalOcean bereitgestellte Adresse.</li>
+</ul>
+</li>
+<li>Die Änderung kann bis zu 24 Stunden dauern.</li>
+</ol>
+<h3 id="schritt-5-blog-testen">Schritt 5: Blog testen</h3>
+<p>Nach Abschluss der Konfiguration ist der Blog unter <code>https://example.com</code> erreichbar.</p>
+<h3 id="disclaimer">Disclaimer</h3>
+<p>Die beschriebene Konfiguration basiert auf meiner persönlichen Erfahrung und kann je nach individuellen Anforderungen variieren. Es wird empfohlen, die offizielle Dokumentation von Hugo, GitHub und DigitalOcean zu konsultieren, um detaillierte Informationen zu erhalten.
+Da DigitalOcean und GitHub weder europäische noch deutsche Anbieter sind, ist es im Hinblick auf die DSGVO wichtig, genau zu prüfen, welche Benutzerdaten gespeichert oder verarbeitet werden. In meinem Fall werden keinerlei Besucherdaten gespeichert oder ausgewertet, weshalb dies keine Einschränkung darstellt.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

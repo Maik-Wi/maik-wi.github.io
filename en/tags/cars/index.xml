@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>cars on maik.io</title>
+    <link>https://maik.io/en/tags/cars/</link>
+    <description>Recent content in cars on maik.io</description>
+    <generator>maik.io</generator>
+    <language>en</language>
+    <lastBuildDate>Wed, 21 Jan 2026 11:01:04 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/en/tags/cars/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Winter Landscape</title>
+      <link>https://maik.io/en/notes/2026-01-21-winterlandschaft/</link>
+      <pubDate>Wed, 21 Jan 2026 11:01:04 +0100</pubDate>
+      <guid>https://maik.io/en/notes/2026-01-21-winterlandschaft/</guid>
+      <description>&lt;p&gt;&lt;img loading=&#34;lazy&#34; decoding=&#34;async&#34; src=&#34;https://images.unsplash.com/photo-1765310101996-d305054c9b25?ixid=M3w2NjYyNTZ8MHwxfGFsbHwxfHx8fHx8Mnx8MTc2NTMxMDE1NXw&amp;amp;ixlib=rb-4.1.0&#34; alt=&#34;winter landscape&#34;&gt;
+&lt;/p&gt;
+&lt;p&gt;This photo shows a tranquil winter landscape with a winding road lined by snow-covered trees. Two cars are driving along the road, surrounded by dense forest and a cloud-filled sky. The scene conveys a sense of calm and serenity in nature’s winter embrace.&lt;/p&gt;
+&lt;p&gt;This and more photos can be downloaded for free and in full resolution on &lt;a href=&#34;https://unsplash.com/de/@maik_wi&#34; target=&#34;_blank&#34; &gt;unsplash.com&lt;/a&gt;. &lt;a href=&#34;https://unsplash.com/photos/e5WrAriLhFI&#34; target=&#34;_blank&#34; &gt;View the photo here&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;The text was automatically translated from German into English. The German quotations were also translated in sense.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1765310101996-d305054c9b25?ixid=M3w2NjYyNTZ8MHwxfGFsbHwxfHx8fHx8Mnx8MTc2NTMxMDE1NXw&amp;ixlib=rb-4.1.0" alt="winter landscape">
+</p>
+<p>This photo shows a tranquil winter landscape with a winding road lined by snow-covered trees. Two cars are driving along the road, surrounded by dense forest and a cloud-filled sky. The scene conveys a sense of calm and serenity in nature’s winter embrace.</p>
+<p>This and more photos can be downloaded for free and in full resolution on <a href="https://unsplash.com/de/@maik_wi" target="_blank" >unsplash.com</a>. <a href="https://unsplash.com/photos/e5WrAriLhFI" target="_blank" >View the photo here</a></p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Auto Updates Homebridge &amp; Pi-Hole</title>
+      <link>https://maik.io/en/notes/2019-02-25-auto-updates-homebridge-pi-hole/</link>
+      <pubDate>Mon, 25 Feb 2019 06:02:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2019-02-25-auto-updates-homebridge-pi-hole/</guid>
+      <description>&lt;p&gt;After doing some research, I couldn&amp;rsquo;t find any reason not to automatically update your Raspberry Pi and the services &lt;a href=&#34;https://pi-hole.net&#34; target=&#34;_blank&#34; &gt;Pi-Hole&lt;/a&gt; and &lt;a href=&#34;https://homebridge.io&#34; target=&#34;_blank&#34; &gt;Homebridge&lt;/a&gt;. That increases security, and you also don&amp;rsquo;t have to log into the system repeatedly and can effectively disable &lt;code&gt;SSH&lt;/code&gt;.&lt;/p&gt;
+&lt;p&gt;I wrote the following script and have it run once a day via &lt;code&gt;Cron&lt;/code&gt;.&lt;/p&gt;
+&lt;p&gt;Maybe someone else can use this.&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;nb&#34;&gt;echo&lt;/span&gt; &lt;span class=&#34;s2&#34;&gt;&amp;#34;####### UPDATE DES SYSTEMS #######&amp;#34;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;sudo apt-get update
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;sudo apt-get upgrade -y
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;sudo apt-get autoremove -y
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;sudo apt-get dist-upgrade -y
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;sudo apt-get autoclean
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;nb&#34;&gt;echo&lt;/span&gt; &lt;span class=&#34;s2&#34;&gt;&amp;#34;####### UPDATE VON PI-HOLE #######&amp;#34;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;pihole -up
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;pihole updateGravity
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;You&amp;rsquo;ll need to adapt the Homebridge part to your plugins.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>After doing some research, I couldn&rsquo;t find any reason not to automatically update your Raspberry Pi and the services <a href="https://pi-hole.net" target="_blank" >Pi-Hole</a> and <a href="https://homebridge.io" target="_blank" >Homebridge</a>. That increases security, and you also don&rsquo;t have to log into the system repeatedly and can effectively disable <code>SSH</code>.</p>
+<p>I wrote the following script and have it run once a day via <code>Cron</code>.</p>
+<p>Maybe someone else can use this.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl"><span class="nb">echo</span> <span class="s2">&#34;####### UPDATE DES SYSTEMS #######&#34;</span>
+</span></span><span class="line"><span class="cl">sudo apt-get update
+</span></span><span class="line"><span class="cl">sudo apt-get upgrade -y
+</span></span><span class="line"><span class="cl">sudo apt-get autoremove -y
+</span></span><span class="line"><span class="cl">sudo apt-get dist-upgrade -y
+</span></span><span class="line"><span class="cl">sudo apt-get autoclean
+</span></span><span class="line"><span class="cl"><span class="nb">echo</span> <span class="s2">&#34;####### UPDATE VON PI-HOLE #######&#34;</span>
+</span></span><span class="line"><span class="cl">pihole -up
+</span></span><span class="line"><span class="cl">pihole updateGravity
+</span></span></code></pre></div><p>You&rsquo;ll need to adapt the Homebridge part to your plugins.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

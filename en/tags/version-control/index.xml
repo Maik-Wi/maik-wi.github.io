@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>version control on maik.io</title>
+    <link>https://maik.io/en/tags/version-control/</link>
+    <description>Recent content in version control on maik.io</description>
+    <generator>maik.io</generator>
+    <language>en</language>
+    <lastBuildDate>Sun, 23 Jun 2024 20:33:00 +0000</lastBuildDate>
+    <atom:link href="https://maik.io/en/tags/version-control/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Helle und dunkle Layouts</title>
+      <link>https://maik.io/en/notes/2024-06-23-helle-und-dunkle-layouts/</link>
+      <pubDate>Sun, 23 Jun 2024 20:33:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2024-06-23-helle-und-dunkle-layouts/</guid>
+      <description>&lt;p&gt;I learned something new: the repository &amp;ldquo;&lt;a href=&#34;https://github.com/scarmuega/choose-your-side&#34; title=&#34;scarmuega/choose-your-side: Example of how to use Theme-dependent images in your README&#34; target=&#34;_blank&#34; &gt;scarmuega/choose-your-side&lt;/a&gt;&amp;rdquo; explains how to define images differently for light and dark layouts on GitHub.&lt;/p&gt;
+&lt;p&gt;Basically, you append &lt;code&gt;?sanitize=true#gh-light-mode-only&lt;/code&gt; to the image URL for the light layout and &lt;code&gt;?sanitize=true#gh-dark-mode-only&lt;/code&gt; for the dark layout.&lt;/p&gt;
+&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;## Light Theme
+![Yoda](https://raw.githubusercontent.com/scarmuega/choose-your-side/master/yoda.svg?sanitize=true#gh-light-mode-only)
+
+## Dark Theme
+![Vader](https://raw.githubusercontent.com/scarmuega/choose-your-side/master/vader.svg?sanitize=true#gh-dark-mode-only)
+&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;The text was automatically translated from German into English. The German quotations were also translated in sense.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>I learned something new: the repository &ldquo;<a href="https://github.com/scarmuega/choose-your-side" title="scarmuega/choose-your-side: Example of how to use Theme-dependent images in your README" target="_blank" >scarmuega/choose-your-side</a>&rdquo; explains how to define images differently for light and dark layouts on GitHub.</p>
+<p>Basically, you append <code>?sanitize=true#gh-light-mode-only</code> to the image URL for the light layout and <code>?sanitize=true#gh-dark-mode-only</code> for the dark layout.</p>
+<pre tabindex="0"><code>## Light Theme
+![Yoda](https://raw.githubusercontent.com/scarmuega/choose-your-side/master/yoda.svg?sanitize=true#gh-light-mode-only)
+
+## Dark Theme
+![Vader](https://raw.githubusercontent.com/scarmuega/choose-your-side/master/vader.svg?sanitize=true#gh-dark-mode-only)
+</code></pre><p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Twitch-downloader</title>
+      <link>https://maik.io/en/notes/2023-12-15-twitch-downloader/</link>
+      <pubDate>Fri, 15 Dec 2023 20:45:38 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2023-12-15-twitch-downloader/</guid>
+      <description>&lt;p&gt;You might know &lt;a href=&#34;https://github.com/ytdl-org/youtube-dl&#34; target=&#34;_blank&#34; &gt;youtube-dl&lt;/a&gt;, but I only recently discovered &lt;a href=&#34;https://github.com/jybp/twitch-downloader&#34; title=&#34;GitHub - jybp/twitch-downloader: Download Twitch VODs and Clips&#34; target=&#34;_blank&#34; &gt;twitch-downloader&lt;/a&gt;. It works just as simply as &lt;code&gt;youtube-dl&lt;/code&gt; or &lt;code&gt;yt-dlp&lt;/code&gt;.&lt;/p&gt;
+&lt;p&gt;The text was automatically translated from German into English. The German quotations were also translated in sense.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>You might know <a href="https://github.com/ytdl-org/youtube-dl" target="_blank" >youtube-dl</a>, but I only recently discovered <a href="https://github.com/jybp/twitch-downloader" title="GitHub - jybp/twitch-downloader: Download Twitch VODs and Clips" target="_blank" >twitch-downloader</a>. It works just as simply as <code>youtube-dl</code> or <code>yt-dlp</code>.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Falsisign</title>
+      <link>https://maik.io/en/notes/2020-05-11-falsisign/</link>
+      <pubDate>Mon, 11 May 2020 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2020-05-11-falsisign/</guid>
+      <description>&lt;p&gt;I recently came across the script &lt;code&gt;falsisign.sh&lt;/code&gt; (&lt;a href=&#34;https://gitlab.com/edouardklein/falsisign&#34; target=&#34;_blank&#34; &gt;source code on GitLab&lt;/a&gt;) and found it interesting.&lt;/p&gt;
+&lt;p&gt;Some inflexible bureaucrats in government agencies still refuse to accept digital signatures. With the &lt;code&gt;falsisign.sh&lt;/code&gt; script, you can add a digital signature to a PDF and apply filters to make it look as if it were printed out and scanned again.&lt;/p&gt;
+&lt;p&gt;The text was automatically translated from German into English. The German quotations were also translated in sense.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>I recently came across the script <code>falsisign.sh</code> (<a href="https://gitlab.com/edouardklein/falsisign" target="_blank" >source code on GitLab</a>) and found it interesting.</p>
+<p>Some inflexible bureaucrats in government agencies still refuse to accept digital signatures. With the <code>falsisign.sh</code> script, you can add a digital signature to a PDF and apply filters to make it look as if it were printed out and scanned again.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

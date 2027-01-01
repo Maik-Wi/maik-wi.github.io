@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>starscout on maik.io</title>
+    <link>https://maik.io/tags/starscout/</link>
+    <description>Recent content in starscout on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Fri, 20 Dec 2024 22:58:41 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/starscout/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Be verified beyond star counts</title>
+      <link>https://maik.io/notes/2024-12-20-be-verified-beyond-star-counts/</link>
+      <pubDate>Fri, 20 Dec 2024 22:58:41 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-12-20-be-verified-beyond-star-counts/</guid>
+      <description>&lt;p&gt;Man kann den Sternen auf GitHub nicht trauen – das habe ich jetzt gelernt. Ähnlich wie auf anderen sozialen Netzwerken lassen sich auch auf GitHub Sterne kaufen. Dadurch entsteht der trügerische Eindruck, eine Software sei besonders populär und vertrauenswürdig. Leider wird diese Taktik offenbar häufig genutzt, um Malware zu verbreiten.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://cyberinsider.com/github-plagued-by-4-5-million-fake-stars-problem-misleading-users/&#34; title=&#34;The Rise of Fake GitHub Stars: A Growing Security Threat&#34; target=&#34;_blank&#34; &gt;The Rise of Fake GitHub Stars: A Growing Security Threat&lt;/a&gt; für cyberinsider.com&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Man kann den Sternen auf GitHub nicht trauen – das habe ich jetzt gelernt. Ähnlich wie auf anderen sozialen Netzwerken lassen sich auch auf GitHub Sterne kaufen. Dadurch entsteht der trügerische Eindruck, eine Software sei besonders populär und vertrauenswürdig. Leider wird diese Taktik offenbar häufig genutzt, um Malware zu verbreiten.</p>
+<p><a href="https://cyberinsider.com/github-plagued-by-4-5-million-fake-stars-problem-misleading-users/" title="The Rise of Fake GitHub Stars: A Growing Security Threat" target="_blank" >The Rise of Fake GitHub Stars: A Growing Security Threat</a> für cyberinsider.com</p>
+<blockquote>
+<p>That being said, it is recommended that repository activity be verified beyond star counts. Look for meaningful contributions like issues, pull requests, and active discussions. Additionally, reputation metrics, such as OpenSSF Scorecards, should be considered, as they provide a holistic evaluation of software security.</p>
+<p>GitHub is also responsible for tackling this problem. The paper suggests the implementation of weighted popularity metrics that account for account authenticity and activity diversity. Also, it is recommended that the platform enhances moderation systems to correlate fake star activity with malicious repositories for timely takedowns.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

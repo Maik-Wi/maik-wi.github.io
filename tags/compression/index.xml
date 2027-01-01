@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>compression on maik.io</title>
+    <link>https://maik.io/tags/compression/</link>
+    <description>Recent content in compression on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Sun, 15 Mar 2026 11:07:27 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/compression/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>image-compressor</title>
+      <link>https://maik.io/notes/2026-03-15-image-compressor/</link>
+      <pubDate>Sun, 15 Mar 2026 11:07:27 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-03-15-image-compressor/</guid>
+      <description>&lt;p&gt;Auf GitHub bin ich auf »&lt;a href=&#34;https://img-compress.pages.dev&#34; target=&#34;_blank&#34; &gt;image-compressor&lt;/a&gt;« (&lt;a href=&#34;https://github.com/Sethispr/image-compressor&#34; title=&#34;Sethispr/image-compressor at opensourceprojects.dev&#34; target=&#34;_blank&#34; &gt;source code&lt;/a&gt;) gestoßen. Der Dienst verarbeitet Bilder direkt im Browser und verkleinert sie lokal. Das stärkt die Privatsphäre und spart Serverressourcen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Auf GitHub bin ich auf »<a href="https://img-compress.pages.dev" target="_blank" >image-compressor</a>« (<a href="https://github.com/Sethispr/image-compressor" title="Sethispr/image-compressor at opensourceprojects.dev" target="_blank" >source code</a>) gestoßen. Der Dienst verarbeitet Bilder direkt im Browser und verkleinert sie lokal. Das stärkt die Privatsphäre und spart Serverressourcen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Sicherheitsvorfall in XZ-Utils</title>
+      <link>https://maik.io/notes/2026-02-26-sicherheitsvorfall-in-xz-utils/</link>
+      <pubDate>Thu, 26 Feb 2026 19:09:18 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-02-26-sicherheitsvorfall-in-xz-utils/</guid>
+      <description>&lt;p&gt;Das Video »&lt;a href=&#34;https://www.youtube.com/watch?v=aoag03mSuXQ&#34; title=&#34;Das Internet stand nur Wochen vor einer Katastrophe und niemand wusste davon - YouTube&#34; target=&#34;_blank&#34; &gt;Das Internet stand nur Wochen vor einer Katastrophe und niemand wusste davon&lt;/a&gt;« von &lt;a href=&#34;https://www.youtube.com/@veritasium&#34; target=&#34;_blank&#34; &gt;Veritasium&lt;/a&gt; auf YouTube liefert eine fundierte und zugleich verständliche Einordnung des &lt;a href=&#34;https://de.wikipedia.org/wiki/XZ_Utils_Backdoor&#34; target=&#34;_blank&#34; &gt;Sicherheitsvorfalls rund um XZ-Utils&lt;/a&gt;. Es zeigt, wie komplex der Angriff aufgebaut war, und erklärt zugleich die Grundlagen von Verschlüsselung und Datenkomprimierung. Die Inhalte werden klar und niedrigschwellig vermittelt.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Das Video »<a href="https://www.youtube.com/watch?v=aoag03mSuXQ" title="Das Internet stand nur Wochen vor einer Katastrophe und niemand wusste davon - YouTube" target="_blank" >Das Internet stand nur Wochen vor einer Katastrophe und niemand wusste davon</a>« von <a href="https://www.youtube.com/@veritasium" target="_blank" >Veritasium</a> auf YouTube liefert eine fundierte und zugleich verständliche Einordnung des <a href="https://de.wikipedia.org/wiki/XZ_Utils_Backdoor" target="_blank" >Sicherheitsvorfalls rund um XZ-Utils</a>. Es zeigt, wie komplex der Angriff aufgebaut war, und erklärt zugleich die Grundlagen von Verschlüsselung und Datenkomprimierung. Die Inhalte werden klar und niedrigschwellig vermittelt.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Stirling-PDF</title>
+      <link>https://maik.io/notes/2024-11-30-stirling-pdf/</link>
+      <pubDate>Sat, 30 Nov 2024 11:07:28 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-11-30-stirling-pdf/</guid>
+      <description>&lt;p&gt;Wenn du häufig mit PDFs arbeitest und Änderungen vornehmen möchtest, solltest du »&lt;a href=&#34;https://github.com/Stirling-Tools/Stirling-PDF&#34; title=&#34;GitHub - Stirling-Tools/Stirling-PDF: #1 Locally hosted web application that allows you to perform various operations on PDF files&#34; target=&#34;_blank&#34; &gt;Stirling-PDF&lt;/a&gt;« in Betracht ziehen. Diese webbasierte Applikation kann entweder auf einem eigenen Server gehostet werden oder du nutzt den Service direkt vom Anbieter.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Wenn du häufig mit PDFs arbeitest und Änderungen vornehmen möchtest, solltest du »<a href="https://github.com/Stirling-Tools/Stirling-PDF" title="GitHub - Stirling-Tools/Stirling-PDF: #1 Locally hosted web application that allows you to perform various operations on PDF files" target="_blank" >Stirling-PDF</a>« in Betracht ziehen. Diese webbasierte Applikation kann entweder auf einem eigenen Server gehostet werden oder du nutzt den Service direkt vom Anbieter.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

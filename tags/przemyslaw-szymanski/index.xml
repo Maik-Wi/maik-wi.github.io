@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>przemyslaw szymanski on maik.io</title>
+    <link>https://maik.io/tags/przemyslaw-szymanski/</link>
+    <description>Recent content in przemyslaw szymanski on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Sat, 16 Nov 2024 10:21:00 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/przemyslaw-szymanski/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Einschließlich Google</title>
+      <link>https://maik.io/notes/2024-11-16-einschliesslich-google/</link>
+      <pubDate>Sat, 16 Nov 2024 10:21:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-11-16-einschliesslich-google/</guid>
+      <description>&lt;p&gt;Ich habe großen Respekt vor der Schwarz-Gruppe und ihrer &lt;a href=&#34;https://www.youtube.com/watch?v=Xqy5xZ2NIco&amp;amp;pp=ygUKc2Nod2Fyei1pdA%3D%3D&#34; title=&#34;Warum sich Lidl gerade für immer verändert&#34; target=&#34;_blank&#34; &gt;beeindruckend schnellen Positionierung im IT-Markt&lt;/a&gt; – das erfordert definitiv eine hohe Kompetenz. Allerdings hat mich die folgende Aussage ziemlich irritiert: Wie möchte man wirklich sicherstellen, dass Google keinen Zugriff auf die Daten hat?&lt;/p&gt;
+&lt;p&gt;Przemyslaw Szymanski schreibt in »&lt;a href=&#34;https://www.golem.de/news/cloud-schwarz-gruppe-kooperiert-umfassend-mit-google-2411-190802.html&#34; title=&#34;Cloud: Schwarz Gruppe kooperiert umfassend mit Google&#34; target=&#34;_blank&#34; &gt;Cloud: Schwarz Gruppe kooperiert umfassend mit Google&lt;/a&gt;« für golem.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Bei der Lösung unter dem Dach der Schwartz Gruppe wird Stackit, die Cloudeinheit von Schwarz Digits, lokalen Speicherplatz für den Google Workspace bereitstellen und eine Verschlüsselungslösung für Kunden anbieten.&lt;/p&gt;
+&lt;p&gt;So entstehe eine sichere Lösung für Effizienz am Arbeitsplatz, betonte die Schwarz Gruppe. Damit werde der Zugriff durch Dritte, einschließlich Google selbst, verhindert. Die Daten der Kunden würden innerhalb der Europäischen Union verbleiben.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Ich habe großen Respekt vor der Schwarz-Gruppe und ihrer <a href="https://www.youtube.com/watch?v=Xqy5xZ2NIco&amp;pp=ygUKc2Nod2Fyei1pdA%3D%3D" title="Warum sich Lidl gerade für immer verändert" target="_blank" >beeindruckend schnellen Positionierung im IT-Markt</a> – das erfordert definitiv eine hohe Kompetenz. Allerdings hat mich die folgende Aussage ziemlich irritiert: Wie möchte man wirklich sicherstellen, dass Google keinen Zugriff auf die Daten hat?</p>
+<p>Przemyslaw Szymanski schreibt in »<a href="https://www.golem.de/news/cloud-schwarz-gruppe-kooperiert-umfassend-mit-google-2411-190802.html" title="Cloud: Schwarz Gruppe kooperiert umfassend mit Google" target="_blank" >Cloud: Schwarz Gruppe kooperiert umfassend mit Google</a>« für golem.de</p>
+<blockquote>
+<p>Bei der Lösung unter dem Dach der Schwartz Gruppe wird Stackit, die Cloudeinheit von Schwarz Digits, lokalen Speicherplatz für den Google Workspace bereitstellen und eine Verschlüsselungslösung für Kunden anbieten.</p>
+<p>So entstehe eine sichere Lösung für Effizienz am Arbeitsplatz, betonte die Schwarz Gruppe. Damit werde der Zugriff durch Dritte, einschließlich Google selbst, verhindert. Die Daten der Kunden würden innerhalb der Europäischen Union verbleiben.</p>
+</blockquote>
+<p>Wer die Hoheit über den Sourcecode hat, hat auch die Kontrolle über die Daten – dabei spielt es keine Rolle, wo diese abgelegt sind oder wie gut sie verschlüsselt werden. Denn wer die Anwendung steuert, hat zwangsläufig Zugriff auf die Daten. Am Ende müssen Dateien immer les- und schreibbar sein, sonst könnten sie ja nicht im Browser bearbeitet werden.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>operating system on maik.io</title>
+    <link>https://maik.io/tags/operating-system/</link>
+    <description>Recent content in operating system on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Sun, 27 Oct 2024 12:11:00 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/operating-system/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Screenshots alle 10 Millisekunden</title>
+      <link>https://maik.io/notes/2024-10-27-screenshots-alle-10-millisekunden/</link>
+      <pubDate>Sun, 27 Oct 2024 12:11:00 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-10-27-screenshots-alle-10-millisekunden/</guid>
+      <description>&lt;p&gt;Mark Mantel schreibt in »&lt;a href=&#34;https://www.heise.de/news/Moderne-Datenkraken-Smart-TVs-tracken-sogar-Konsolenzocker-9994787.html?seite=all&#34; title=&#34;Moderne Datenkraken: Smart-TVs tracken sogar HDMI-Inhalte&#34; target=&#34;_blank&#34; &gt;Moderne Datenkraken: Smart-TVs tracken sogar HDMI-Inhalte&lt;/a&gt;« für heise.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Samsung wirbt unter dem Banner Samsung Ads offen mit der Datensammlerei. Alle 500 Millisekunden erstellen die Smart-TVs Screenshots, schreibt Samsung. LG ist noch sammelfreudiger mit Screenshots alle 10 Millisekunden. Beide Hersteller übermitteln die Fingerabdrücke gebündelt: LG alle 15 Sekunden, Samsung jede Minute. Volumenmäßig sind die Uploads mit zwei bis sechs Kilobyte pro Intervall überschaubar. Problematisch ist primär der Abgleich für personalisierte Werbung.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Mark Mantel schreibt in »<a href="https://www.heise.de/news/Moderne-Datenkraken-Smart-TVs-tracken-sogar-Konsolenzocker-9994787.html?seite=all" title="Moderne Datenkraken: Smart-TVs tracken sogar HDMI-Inhalte" target="_blank" >Moderne Datenkraken: Smart-TVs tracken sogar HDMI-Inhalte</a>« für heise.de</p>
+<blockquote>
+<p>Samsung wirbt unter dem Banner Samsung Ads offen mit der Datensammlerei. Alle 500 Millisekunden erstellen die Smart-TVs Screenshots, schreibt Samsung. LG ist noch sammelfreudiger mit Screenshots alle 10 Millisekunden. Beide Hersteller übermitteln die Fingerabdrücke gebündelt: LG alle 15 Sekunden, Samsung jede Minute. Volumenmäßig sind die Uploads mit zwei bis sechs Kilobyte pro Intervall überschaubar. Problematisch ist primär der Abgleich für personalisierte Werbung.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>MS-DOS 4.0 ist Open Source</title>
+      <link>https://maik.io/notes/2024-04-26-ms-dos-4-0-ist-open-source/</link>
+      <pubDate>Fri, 26 Apr 2024 15:03:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-04-26-ms-dos-4-0-ist-open-source/</guid>
+      <description>&lt;p&gt;Scott Hanselman und Jeff Wilcox schreiben in »&lt;a href=&#34;https://cloudblogs.microsoft.com/opensource/2024/04/25/open-sourcing-ms-dos-4-0/&#34; title=&#34;Open sourcing MS-DOS 4.0  - Microsoft Open Source Blog&#34; target=&#34;_blank&#34; &gt;Open sourcing MS-DOS 4.0&lt;/a&gt;« für microsoft.com:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Today, in partnership with IBM and in the spirit of open innovation, we’re releasing the source code to MS-DOS 4.00 under the MIT license. There’s a somewhat complex and fascinating history behind the 4.0 versions of DOS, as Microsoft partnered with IBM for portions of the code but also created a branch of DOS called Multitasking DOS that did not see a wide release.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Scott Hanselman und Jeff Wilcox schreiben in »<a href="https://cloudblogs.microsoft.com/opensource/2024/04/25/open-sourcing-ms-dos-4-0/" title="Open sourcing MS-DOS 4.0  - Microsoft Open Source Blog" target="_blank" >Open sourcing MS-DOS 4.0</a>« für microsoft.com:</p>
+<blockquote>
+<p>Today, in partnership with IBM and in the spirit of open innovation, we’re releasing the source code to MS-DOS 4.00 under the MIT license. There’s a somewhat complex and fascinating history behind the 4.0 versions of DOS, as Microsoft partnered with IBM for portions of the code but also created a branch of DOS called Multitasking DOS that did not see a wide release.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Faszinierend zu beobachten</title>
+      <link>https://maik.io/notes/2024-04-13-faszinierend-zu-beobachten/</link>
+      <pubDate>Sat, 13 Apr 2024 07:04:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-04-13-faszinierend-zu-beobachten/</guid>
+      <description>&lt;p&gt;Erinnert ihr euch noch an die Zeit, als es möglich war, macOS auf konventionellen Computern zu installieren? Was waren die notwendigen Schritte und wie begann überhaupt das Ganze? Christian Rentrop geht diesem nostalgischen Thema in seinem Artikel »&lt;a href=&#34;https://www.golem.de/news/macs-im-eigenbau-ein-nachruf-auf-den-hackintosh-2404-184093.html&#34; title=&#34;Golem.de: IT-News für Profis&#34; target=&#34;_blank&#34; &gt;Macs im Eigenbau: Ein Nachruf auf den Hackintosh&lt;/a&gt;« auf den Grund. Einmal wagte ich selbst den Versuch, macOS 10.4 auf einem Netbook zu installieren, allerdings mit wenig Erfolg. Seither habe ich die Entwicklung lediglich aus der Distanz verfolgt und habe keinen weiteren Versuch unternommen.
+Es war faszinierend zu beobachten, wie die Szene ständig neue Wege fand, um Unterstützung für bestimmte Komponenten zu suchen. Bei einer kleinen Google-Suche kann man beeindruckende Modifikationen entdecken, die sich in Sachen Design definitiv nicht verstecken müssen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Erinnert ihr euch noch an die Zeit, als es möglich war, macOS auf konventionellen Computern zu installieren? Was waren die notwendigen Schritte und wie begann überhaupt das Ganze? Christian Rentrop geht diesem nostalgischen Thema in seinem Artikel »<a href="https://www.golem.de/news/macs-im-eigenbau-ein-nachruf-auf-den-hackintosh-2404-184093.html" title="Golem.de: IT-News für Profis" target="_blank" >Macs im Eigenbau: Ein Nachruf auf den Hackintosh</a>« auf den Grund. Einmal wagte ich selbst den Versuch, macOS 10.4 auf einem Netbook zu installieren, allerdings mit wenig Erfolg. Seither habe ich die Entwicklung lediglich aus der Distanz verfolgt und habe keinen weiteren Versuch unternommen.
+Es war faszinierend zu beobachten, wie die Szene ständig neue Wege fand, um Unterstützung für bestimmte Komponenten zu suchen. Bei einer kleinen Google-Suche kann man beeindruckende Modifikationen entdecken, die sich in Sachen Design definitiv nicht verstecken müssen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Evolution of the Scrollbar</title>
+      <link>https://maik.io/notes/2023-10-07-evolution-of-the-scrollbar/</link>
+      <pubDate>Sat, 07 Oct 2023 21:24:16 +0100</pubDate>
+      <guid>https://maik.io/notes/2023-10-07-evolution-of-the-scrollbar/</guid>
+      <description>&lt;p&gt;&lt;a href=&#34;https://scrollbars.matoseb.com/&#34; title=&#34;Evolution of the Scrollbar&#34; target=&#34;_blank&#34; &gt;Evolution of the Scrollbar&lt;/a&gt; ist eine kleine aber interessante Seite, die Scrollbars im laufe der Zeit und Betriebssysteme auflistet.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><a href="https://scrollbars.matoseb.com/" title="Evolution of the Scrollbar" target="_blank" >Evolution of the Scrollbar</a> ist eine kleine aber interessante Seite, die Scrollbars im laufe der Zeit und Betriebssysteme auflistet.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Proprietary software is antisocial</title>
+      <link>https://maik.io/notes/2022-04-04-proprietary-software-is-antisocial/</link>
+      <pubDate>Mon, 04 Apr 2022 11:06:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2022-04-04-proprietary-software-is-antisocial/</guid>
+      <description>&lt;p&gt;Vor kurzem habe ich ein zwei Jahrzehnte altes Gespräch zwischen LWN und Richard Stallman durchgeblättert. Schon zu dieser frühen Zeit stach sein bemerkenswert konfrontativer Stil hervor.&lt;/p&gt;
+&lt;p&gt;LWN schreibt in »&lt;a href=&#34;https://lwn.net/2002/features/rms.php3&#34; title=&#34;[DE] LWN: Interview with Richard M. Stallman |&#34; target=&#34;_blank&#34; &gt;Interview with Richard M. Stallman |&lt;/a&gt;«&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Proprietary software is antisocial, so developing it is wrong. In most cases, the user of proprietary software is expected to promise not to share with anyone else. It&amp;rsquo;s wrong to make that agreement, wrong to keep it if you have made it, and especially wrong to lure someone else into making such a promise. Using part of the proceeds of this antisocial activity for a worthy cause cannot justify it.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Vor kurzem habe ich ein zwei Jahrzehnte altes Gespräch zwischen LWN und Richard Stallman durchgeblättert. Schon zu dieser frühen Zeit stach sein bemerkenswert konfrontativer Stil hervor.</p>
+<p>LWN schreibt in »<a href="https://lwn.net/2002/features/rms.php3" title="[DE] LWN: Interview with Richard M. Stallman |" target="_blank" >Interview with Richard M. Stallman |</a>«</p>
+<blockquote>
+<p>Proprietary software is antisocial, so developing it is wrong. In most cases, the user of proprietary software is expected to promise not to share with anyone else. It&rsquo;s wrong to make that agreement, wrong to keep it if you have made it, and especially wrong to lure someone else into making such a promise. Using part of the proceeds of this antisocial activity for a worthy cause cannot justify it.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>iOS iPhone compatibility</title>
+      <link>https://maik.io/notes/2018-06-26-ios-iphone-compatibility/</link>
+      <pubDate>Mon, 25 Jun 2018 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-06-26-ios-iphone-compatibility/</guid>
+      <description>&lt;p&gt;&lt;a href=&#34;https://www.statista.com/&#34; target=&#34;_blank&#34; &gt;Statista&lt;/a&gt; hat ausgewertet, wie lange Apple die iPhones mit Updates versorgt. Im Schnitt sind es fünf Jahre.&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; decoding=&#34;async&#34; src=&#34;https://file.maik.io/2018/2018-06-ios-iphone-compatibility.jpg&#34; alt=&#34;&#34;&gt;
+&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://www.statista.com/chart/5824/ios-iphone-compatibility/&#34; target=&#34;_blank&#34; &gt;Quelle: Statista&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Außerdem ist deutlich sichtbar, dass Apple die Geräte nicht absichtlich langsamer macht, ganz im Gegenteil: Die Geräte halten länger und werden länger mit Updates versorgt.&lt;/p&gt;
+&lt;p&gt;Ich finde, die Grafik unterstützt auch die Aussage, dass man mit einem S-Modell meist besser fährt. Statistisch lässt sich das aber erst in einigen Jahren sicher sagen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><a href="https://www.statista.com/" target="_blank" >Statista</a> hat ausgewertet, wie lange Apple die iPhones mit Updates versorgt. Im Schnitt sind es fünf Jahre.</p>
+<p><img loading="lazy" decoding="async" src="https://file.maik.io/2018/2018-06-ios-iphone-compatibility.jpg" alt="">
+</p>
+<p><a href="https://www.statista.com/chart/5824/ios-iphone-compatibility/" target="_blank" >Quelle: Statista</a></p>
+<p>Außerdem ist deutlich sichtbar, dass Apple die Geräte nicht absichtlich langsamer macht, ganz im Gegenteil: Die Geräte halten länger und werden länger mit Updates versorgt.</p>
+<p>Ich finde, die Grafik unterstützt auch die Aussage, dass man mit einem S-Modell meist besser fährt. Statistisch lässt sich das aber erst in einigen Jahren sicher sagen.</p>
+<p>{Thanks <a href="https://www.aptgetupdate.de/2018/06/26/wie-lange-unterstuetzt-apple-alte-iphone-modelle/" target="_blank" >Björn</a>}</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>iCloud Betriebssystem</title>
+      <link>https://maik.io/notes/2009-05-08-icloud-betriebssystem/</link>
+      <pubDate>Fri, 08 May 2009 00:00:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2009-05-08-icloud-betriebssystem/</guid>
+      <description>&lt;p&gt;&lt;img loading=&#34;lazy&#34; decoding=&#34;async&#34; src=&#34;https://file.maik.io/2009/2009-05-icloud1-550x344.jpg&#34; alt=&#34;Screenshot&#34;&gt;
+&lt;/p&gt;
+&lt;p&gt;Schon eine ganze Weile gibt es die Vorstellung, immer und überall seinen PC nutzen zu können. Es ist völlig egal, ob man bei Freunden oder auf der Arbeit ist.&lt;/p&gt;
+&lt;p&gt;Die Lösung nennt sich Cloud-Computering. Dabei spielt sich das komplette Betriebssystem im Browser ab. In der Vergangenheit habe ich bereits von EyeOS berichtet.&lt;/p&gt;
+&lt;p&gt;EyeOS muss man selber installieren und bietet verhältnismäßig wenig Funktionen. Nun gibt es einen Anbieter, der dir die Aufgabe der Installation abnimmt und Dir einen online Speicher zur Verfügung stellt und das alles auch noch kostenfrei.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><img loading="lazy" decoding="async" src="https://file.maik.io/2009/2009-05-icloud1-550x344.jpg" alt="Screenshot">
+</p>
+<p>Schon eine ganze Weile gibt es die Vorstellung, immer und überall seinen PC nutzen zu können. Es ist völlig egal, ob man bei Freunden oder auf der Arbeit ist.</p>
+<p>Die Lösung nennt sich Cloud-Computering. Dabei spielt sich das komplette Betriebssystem im Browser ab. In der Vergangenheit habe ich bereits von EyeOS berichtet.</p>
+<p>EyeOS muss man selber installieren und bietet verhältnismäßig wenig Funktionen. Nun gibt es einen Anbieter, der dir die Aufgabe der Installation abnimmt und Dir einen online Speicher zur Verfügung stellt und das alles auch noch kostenfrei.</p>
+<p>Der Anbieter und das Betriebssystem nennen sich iCloud. Noch ist das Projekt in der Alphaphase, soll aber auch später kostenfrei bleiben. Bisher funktioniert iCloud nur im Internetexplorer wirklich gut, aber an der Kompatibilität zu anderen Browsern wird gearbeitet.</p>
+<p>iCloud kommt mit einer schönen Sidebar und im Sil von Windows Vista daher.
+Ich bin wirklich gespannt, wie das weiter geht. 😊</p>
+<p>Finden könnt ihr das ganze unter <a href="http://icloud.com/" target="_blank" >icloud.com</a>.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>crisis on maik.io</title>
+    <link>https://maik.io/tags/crisis/</link>
+    <description>Recent content in crisis on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Wed, 21 Jan 2026 19:58:12 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/crisis/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Cloudbasierte Kommunikation im Krisenfall</title>
+      <link>https://maik.io/notes/2026-01-21-cloudbasierte-kommunikation-im-krisenfall/</link>
+      <pubDate>Wed, 21 Jan 2026 19:58:12 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-01-21-cloudbasierte-kommunikation-im-krisenfall/</guid>
+      <description>&lt;p&gt;Stefan Krempl schreibt in »&lt;a href=&#34;https://www.heise.de/news/Microsoft-Alternative-Sozialversicherer-erproben-OpenDesk-fuer-den-Ernstfall-11149572.html?seite=all&#34; title=&#34;Microsoft-Alternative: Sozialversicherer erproben OpenDesk für den Ernstfall | heise online&#34; target=&#34;_blank&#34; &gt;Microsoft-Alternative: Sozialversicherer erproben OpenDesk für den Ernstfall&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Unter dem Namen „Cloudbasierte Kommunikation im Krisenfall“ (CKKI) startete vor wenigen Tagen ein Pilotprojekt, das einen Perspektivwechsel markiert. Die Deutsche Rentenversicherung Bund, die Bundesagentur für Arbeit sowie die IT-Dienstleister Bitmarck und BG-Phoenics erproben dabei OpenDesk, die vom Zentrum für digitale Souveränität (Zendis) entwickelte Open-Source-Alternative zum Office-Paket Microsoft 365. Ziel ist die Etablierung eines voll funktionsfähigen Notfallarbeitsplatzes, der unabhängig von der primären IT-Infrastruktur existiert.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Stefan Krempl schreibt in »<a href="https://www.heise.de/news/Microsoft-Alternative-Sozialversicherer-erproben-OpenDesk-fuer-den-Ernstfall-11149572.html?seite=all" title="Microsoft-Alternative: Sozialversicherer erproben OpenDesk für den Ernstfall | heise online" target="_blank" >Microsoft-Alternative: Sozialversicherer erproben OpenDesk für den Ernstfall</a>« für heise.de:</p>
+<blockquote>
+<p>Unter dem Namen „Cloudbasierte Kommunikation im Krisenfall“ (CKKI) startete vor wenigen Tagen ein Pilotprojekt, das einen Perspektivwechsel markiert. Die Deutsche Rentenversicherung Bund, die Bundesagentur für Arbeit sowie die IT-Dienstleister Bitmarck und BG-Phoenics erproben dabei OpenDesk, die vom Zentrum für digitale Souveränität (Zendis) entwickelte Open-Source-Alternative zum Office-Paket Microsoft 365. Ziel ist die Etablierung eines voll funktionsfähigen Notfallarbeitsplatzes, der unabhängig von der primären IT-Infrastruktur existiert.</p>
+</blockquote>
+<p>Ich halte openDesk für eine geeignete Kommunikationsplattform im Krisenfall. Die browserbasierte Architektur ist nicht immer ideal. Da Nextcloud jedoch als Dateispeicher dient, lassen sich Client und LibreOffice nachinstallieren. Damit wird die Plattform insgesamt gut nutzbar. Man könnte von einem openDesk+ sprechen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Gruppenmeinung</title>
+      <link>https://maik.io/notes/2024-12-08-gruppenmeinung/</link>
+      <pubDate>Sun, 08 Dec 2024 21:07:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-12-08-gruppenmeinung/</guid>
+      <description>&lt;p&gt;Lea Dohm schreibt in »&lt;a href=&#34;https://www.zdf.de/nachrichten/wissen/klimaschutz-gruppen-psychologie-terrax-lea-dohm-kolumne-100.html&#34; title=&#34;Warum Klimaschutz kontaminiert ist | Terra-X-Kolumne&#34; target=&#34;_blank&#34; &gt;Warum Klimaschutz kontaminiert ist&lt;/a&gt;« für zdf.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Wenn wir zu einer Gruppe dazu gehören möchten, wollen wir das eher nicht durch ein Abweichen von der Gruppenmeinung gefährden. Wir glauben dann also lieber das, was auch unsere Gruppe glaubt. Hält unsere Bezugsgruppe den Klimawandel zum Beispiel für ungefährlich, dann vertreten wir das mit höherer Wahrscheinlichkeit auch selbst. Dieser Effekt, die sogenannte Kontamination von Fakten durch soziale Bedeutungen, besteht unabhängig von wissenschaftlichen Fakten und auch unabhängig von unserem Bildungshintergrund.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Lea Dohm schreibt in »<a href="https://www.zdf.de/nachrichten/wissen/klimaschutz-gruppen-psychologie-terrax-lea-dohm-kolumne-100.html" title="Warum Klimaschutz kontaminiert ist | Terra-X-Kolumne" target="_blank" >Warum Klimaschutz kontaminiert ist</a>« für zdf.de:</p>
+<blockquote>
+<p>Wenn wir zu einer Gruppe dazu gehören möchten, wollen wir das eher nicht durch ein Abweichen von der Gruppenmeinung gefährden. Wir glauben dann also lieber das, was auch unsere Gruppe glaubt. Hält unsere Bezugsgruppe den Klimawandel zum Beispiel für ungefährlich, dann vertreten wir das mit höherer Wahrscheinlichkeit auch selbst. Dieser Effekt, die sogenannte Kontamination von Fakten durch soziale Bedeutungen, besteht unabhängig von wissenschaftlichen Fakten und auch unabhängig von unserem Bildungshintergrund.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Auf 2000 Jahre ausdehnen</title>
+      <link>https://maik.io/notes/2024-05-14-auf-2000-jahre-ausdehnen/</link>
+      <pubDate>Tue, 14 May 2024 23:33:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-05-14-auf-2000-jahre-ausdehnen/</guid>
+      <description>&lt;p&gt;Ob es letztes Jahr warm war? Ja, es war wärmer als in den letzten 2000 Jahren.&lt;/p&gt;
+&lt;p&gt;Jan Kixmüller schreibt in »&lt;a href=&#34;https://www.tagesspiegel.de/wissen/sperr-1700-tote-2000-attribution-23uhr-warmster-sommer-seit-der-romerzeit-cccc-11654717.html&#34; title=&#34;Wärmster Sommer seit der Römerzeit: „Man sieht, wie dramatisch die jüngste globale Erwärmung ist“&#34; target=&#34;_blank&#34; &gt;Wärmster Sommer seit der Römerzeit: „Man sieht, wie dramatisch die jüngste globale Erwärmung ist“&lt;/a&gt;« für tagesspiegel.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Das gesamte Jahr 2023 war bereits als das wärmste Jahr seit Beginn der Aufzeichnungen identifiziert worden, die Messwerte für diesen Vergleich reichten allerdings bestenfalls bis 1850 zurück. Das Team aus Cambridge konnte nun mithilfe von Baumringen den Vergleich für den Sommer auf 2000 Jahre ausdehnen.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Ob es letztes Jahr warm war? Ja, es war wärmer als in den letzten 2000 Jahren.</p>
+<p>Jan Kixmüller schreibt in »<a href="https://www.tagesspiegel.de/wissen/sperr-1700-tote-2000-attribution-23uhr-warmster-sommer-seit-der-romerzeit-cccc-11654717.html" title="Wärmster Sommer seit der Römerzeit: „Man sieht, wie dramatisch die jüngste globale Erwärmung ist“" target="_blank" >Wärmster Sommer seit der Römerzeit: „Man sieht, wie dramatisch die jüngste globale Erwärmung ist“</a>« für tagesspiegel.de:</p>
+<blockquote>
+<p>Das gesamte Jahr 2023 war bereits als das wärmste Jahr seit Beginn der Aufzeichnungen identifiziert worden, die Messwerte für diesen Vergleich reichten allerdings bestenfalls bis 1850 zurück. Das Team aus Cambridge konnte nun mithilfe von Baumringen den Vergleich für den Sommer auf 2000 Jahre ausdehnen.</p>
+</blockquote>
+<p>Der Artikel versteckt sich hinter einer Paywall. Wer ihn lesen möchte, kann bei archive.md nachschauen, ob er dort verfügbar ist.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>The world is failing</title>
+      <link>https://maik.io/notes/2024-05-09-the-world-is-failing/</link>
+      <pubDate>Thu, 09 May 2024 10:29:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-05-09-the-world-is-failing/</guid>
+      <description>&lt;p&gt;Dieser düstere Artikel offenbart uns die bittere Wahrheit über die Klimakrise. Initial debattieren wir über eine 1,5 °C Eindämmung der globalen Erwärmung, doch die Erderwärmung auf 2,5 °C ist bereits Realität.&lt;/p&gt;
+&lt;p&gt;Damian Carrington schreibt in »&lt;a href=&#34;https://www.theguardian.com/environment/article/2024/may/08/world-scientists-climate-failure-survey-global-temperature&#34; title=&#34;World’s top climate scientists expect global heating to blast past 1.5C target&#34; target=&#34;_blank&#34; &gt;World’s top climate scientists expect global heating to blast past 1.5C target&lt;/a&gt;« für theguardian.com:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;The experts were clear on why the world is failing to tackle the climate crisis. A lack of political will was cited by almost three-quarters of the respondents, while 60% also blamed vested corporate interests, such as the fossil fuel industry.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Dieser düstere Artikel offenbart uns die bittere Wahrheit über die Klimakrise. Initial debattieren wir über eine 1,5 °C Eindämmung der globalen Erwärmung, doch die Erderwärmung auf 2,5 °C ist bereits Realität.</p>
+<p>Damian Carrington schreibt in »<a href="https://www.theguardian.com/environment/article/2024/may/08/world-scientists-climate-failure-survey-global-temperature" title="World’s top climate scientists expect global heating to blast past 1.5C target" target="_blank" >World’s top climate scientists expect global heating to blast past 1.5C target</a>« für theguardian.com:</p>
+<blockquote>
+<p>The experts were clear on why the world is failing to tackle the climate crisis. A lack of political will was cited by almost three-quarters of the respondents, while 60% also blamed vested corporate interests, such as the fossil fuel industry.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Bieterwettbewerb</title>
+      <link>https://maik.io/notes/2020-04-03-bieterwettbewerb/</link>
+      <pubDate>Fri, 03 Apr 2020 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2020-04-03-bieterwettbewerb/</guid>
+      <description>&lt;p&gt;Die Auswirkungen der Coronakrise beschäftigen die schlausten Menschen auf dem Planeten und jeder tut, was er kann. Mister „Der Markt wird es schon regeln“ alias Donald Trump zieht sich aus der Verantwortung und lässt Bundesstaaten um Beatmungsgeräte bieten.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Schon vor drei Tagen hatte Cuomo kritisiert, dass zwischen den Bundesstaaten ein Bieterwettbewerb entbrannt sei, der die Preise hochtreibe: „Es ist, als wäre man bei Ebay mit 50 anderen Staaten.“ New Jerseys Gouverneur Phil Murphy schlägt in die gleiche Kerbe: „Es ist der Wilde Westen, und das hier sind verrückte Märkte.“ Murphys Amtskollege Ned Lamont aus Connecticut fühlt sich an den Preisvergleich bei Uber erinnert: „Nur dass dir das Auto in der letzten Minute vor der Nase wegfährt, weil dich jemand überboten hat.“ – Tim Sohr an &lt;a href=&#34;https://stern.de/politik/ausland/die-usa-zerfallen-vor-unseren-augen---kapitalismus-in-seiner-schrecklichsten-form--9210548.html&#34; target=&#34;_blank&#34; &gt;03. April 2020&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Die Auswirkungen der Coronakrise beschäftigen die schlausten Menschen auf dem Planeten und jeder tut, was er kann. Mister „Der Markt wird es schon regeln“ alias Donald Trump zieht sich aus der Verantwortung und lässt Bundesstaaten um Beatmungsgeräte bieten.</p>
+<blockquote>
+<p>Schon vor drei Tagen hatte Cuomo kritisiert, dass zwischen den Bundesstaaten ein Bieterwettbewerb entbrannt sei, der die Preise hochtreibe: „Es ist, als wäre man bei Ebay mit 50 anderen Staaten.“ New Jerseys Gouverneur Phil Murphy schlägt in die gleiche Kerbe: „Es ist der Wilde Westen, und das hier sind verrückte Märkte.“ Murphys Amtskollege Ned Lamont aus Connecticut fühlt sich an den Preisvergleich bei Uber erinnert: „Nur dass dir das Auto in der letzten Minute vor der Nase wegfährt, weil dich jemand überboten hat.“ – Tim Sohr an <a href="https://stern.de/politik/ausland/die-usa-zerfallen-vor-unseren-augen---kapitalismus-in-seiner-schrecklichsten-form--9210548.html" target="_blank" >03. April 2020</a></p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

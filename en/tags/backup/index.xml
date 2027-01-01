@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>backup on maik.io</title>
+    <link>https://maik.io/en/tags/backup/</link>
+    <description>Recent content in backup on maik.io</description>
+    <generator>maik.io</generator>
+    <language>en</language>
+    <lastBuildDate>Sat, 22 Mar 2025 17:59:27 +0000</lastBuildDate>
+    <atom:link href="https://maik.io/en/tags/backup/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>PlexDBRepair</title>
+      <link>https://maik.io/en/notes/2025-03-22-plexdbrepair/</link>
+      <pubDate>Sat, 22 Mar 2025 17:59:27 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2025-03-22-plexdbrepair/</guid>
+      <description>&lt;p&gt;I&amp;rsquo;ve been using Plex for several years, initially on a Mac mini and more recently running it in a Docker container. Every so often a problem with the database crops up. Until now I had to search forums for fixes to repair a corrupted database. Recently the issue reappeared, and someone has simplified the repair process with an automated script. The script is available at »&lt;a href=&#34;https://github.com/ChuckPa/PlexDBRepair&#34; title=&#34;ChuckPa/PlexDBRepair: Database repair utility for Plex Media Server databases&#34; target=&#34;_blank&#34; &gt;ChuckPa/PlexDBRepair&lt;/a&gt;«. The procedure is straightforward: clone the repository, run &lt;code&gt;./DBRepair.sh&lt;/code&gt;, choose the option &lt;code&gt;1&lt;/code&gt; to stop the Plex Media Server, and then select &lt;code&gt;2&lt;/code&gt; for the automatic repair. The whole process takes only a few minutes and requires no further input, except at the end to choose option &lt;code&gt;7&lt;/code&gt; to restart the Plex Media Server.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>I&rsquo;ve been using Plex for several years, initially on a Mac mini and more recently running it in a Docker container. Every so often a problem with the database crops up. Until now I had to search forums for fixes to repair a corrupted database. Recently the issue reappeared, and someone has simplified the repair process with an automated script. The script is available at »<a href="https://github.com/ChuckPa/PlexDBRepair" title="ChuckPa/PlexDBRepair: Database repair utility for Plex Media Server databases" target="_blank" >ChuckPa/PlexDBRepair</a>«. The procedure is straightforward: clone the repository, run <code>./DBRepair.sh</code>, choose the option <code>1</code> to stop the Plex Media Server, and then select <code>2</code> for the automatic repair. The whole process takes only a few minutes and requires no further input, except at the end to choose option <code>7</code> to restart the Plex Media Server.</p>
+<p>Wonderful piece of software that saved me another hour I could spend on more interesting things.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

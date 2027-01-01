@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>economics on maik.io</title>
+    <link>https://maik.io/tags/economics/</link>
+    <description>Recent content in economics on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Sun, 08 Feb 2026 16:56:37 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/economics/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Fällt der gesamtwirtschaftliche Nutzen</title>
+      <link>https://maik.io/notes/2026-02-08-faellt-der-gesamtwirtschaftliche-nutzen/</link>
+      <pubDate>Sun, 08 Feb 2026 16:56:37 +0100</pubDate>
+      <guid>https://maik.io/notes/2026-02-08-faellt-der-gesamtwirtschaftliche-nutzen/</guid>
+      <description>&lt;p&gt;In der Studie »&lt;a href=&#34;https://arxiv.org/pdf/2601.15494&#34; title=&#34;Vibe Coding Kills Open Source&#34; target=&#34;_blank&#34; &gt;Vibe Coding Kills Open Source&lt;/a&gt;« untersuchen Miklós Koren, Gábor Békés, Julian Hinz und Aaron Lohmann die möglichen Auswirkungen von KI-gestütztem Programmieren auf Open-Source-Software. KI senkt die Kosten, bestehende Bibliotheken zu nutzen und neue Anwendungen darauf aufzubauen. Gleichzeitig nimmt aber die direkte Beteiligung ab. Weniger Entwickler lesen Dokumentationen, melden Fehler oder beteiligen sich an öffentlichen Diskussionen.
+Diese Formen der Beteiligung stellen heute eine wesentliche Quelle für Sichtbarkeit, Nachfrage und Einkommen von Maintainerinnen und Maintainern dar. In ihrem ökonomischen Modell zeigen die Autoren, dass bei wachsendem Vibe Coding unter den heutigen Finanzierungsmechanismen weniger neue Open-Source-Projekte entstehen und bestehende seltener weiterentwickelt werden. Die verfügbare Open-Source-Software nimmt ab, ihre durchschnittliche Qualität sinkt. Obwohl die Produktivität gestiegen ist, ist der gesamtwirtschaftliche Nutzen dadurch geringer. Die Studie kommt zu dem Schluss, dass Open Source in seiner heutigen Form nur dann bestehen kann, wenn sich die Vergütung und Anreizstrukturen für Maintainer grundlegend ändern.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>In der Studie »<a href="https://arxiv.org/pdf/2601.15494" title="Vibe Coding Kills Open Source" target="_blank" >Vibe Coding Kills Open Source</a>« untersuchen Miklós Koren, Gábor Békés, Julian Hinz und Aaron Lohmann die möglichen Auswirkungen von KI-gestütztem Programmieren auf Open-Source-Software. KI senkt die Kosten, bestehende Bibliotheken zu nutzen und neue Anwendungen darauf aufzubauen. Gleichzeitig nimmt aber die direkte Beteiligung ab. Weniger Entwickler lesen Dokumentationen, melden Fehler oder beteiligen sich an öffentlichen Diskussionen.
+Diese Formen der Beteiligung stellen heute eine wesentliche Quelle für Sichtbarkeit, Nachfrage und Einkommen von Maintainerinnen und Maintainern dar. In ihrem ökonomischen Modell zeigen die Autoren, dass bei wachsendem Vibe Coding unter den heutigen Finanzierungsmechanismen weniger neue Open-Source-Projekte entstehen und bestehende seltener weiterentwickelt werden. Die verfügbare Open-Source-Software nimmt ab, ihre durchschnittliche Qualität sinkt. Obwohl die Produktivität gestiegen ist, ist der gesamtwirtschaftliche Nutzen dadurch geringer. Die Studie kommt zu dem Schluss, dass Open Source in seiner heutigen Form nur dann bestehen kann, wenn sich die Vergütung und Anreizstrukturen für Maintainer grundlegend ändern.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Nicht vor allem aus technischer Überlegenheit</title>
+      <link>https://maik.io/notes/2025-11-19-nicht-vor-allem-aus-technischer-%C3%BCberlegenheit/</link>
+      <pubDate>Wed, 19 Nov 2025 21:00:03 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-11-19-nicht-vor-allem-aus-technischer-%C3%BCberlegenheit/</guid>
+      <description>&lt;p&gt;In seinem Artikel »&lt;a href=&#34;https://www.linuxfoundation.org/blog/revealing-the-hidden-economics-of-open-models-in-the-ai-era&#34; title=&#34;Revealing the Hidden Economics of Open Models in the AI Era&#34; target=&#34;_blank&#34; &gt;Revealing the Hidden Economics of Open Models in the AI Era&lt;/a&gt;« fasst Frank Nagle die Studie »&lt;a href=&#34;https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5767103&#34; title=&#34;The Latent Role of Open Models in the AI Economy&#34; target=&#34;_blank&#34; &gt;The Latent Role of Open Models in the AI Economy&lt;/a&gt;« zusammen, die er gemeinsam mit Daniel Yue von der Georgia Tech verfasst hat.&lt;/p&gt;
+&lt;p&gt;Er zeigt, wie deutlich offene KI-Modelle im aktuellen Markt unterschätzt werden. Grundlage ist ein ungewöhnlich umfangreicher Datensatz zu Nutzung, Preisen und Leistungsfähigkeit verschiedener Modelle.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>In seinem Artikel »<a href="https://www.linuxfoundation.org/blog/revealing-the-hidden-economics-of-open-models-in-the-ai-era" title="Revealing the Hidden Economics of Open Models in the AI Era" target="_blank" >Revealing the Hidden Economics of Open Models in the AI Era</a>« fasst Frank Nagle die Studie »<a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5767103" title="The Latent Role of Open Models in the AI Economy" target="_blank" >The Latent Role of Open Models in the AI Economy</a>« zusammen, die er gemeinsam mit Daniel Yue von der Georgia Tech verfasst hat.</p>
+<p>Er zeigt, wie deutlich offene KI-Modelle im aktuellen Markt unterschätzt werden. Grundlage ist ein ungewöhnlich umfangreicher Datensatz zu Nutzung, Preisen und Leistungsfähigkeit verschiedener Modelle.</p>
+<p>Die Autoren machen deutlich, dass geschlossene Modelle zwar den Markt prägen, dies aber nicht vor allem aus technischer Überlegenheit heraus. Ausschlaggebend sind vielmehr Gewohnheiten, Risikovermeidung und fehlende Informationen. Zugleich holen offene Modelle bei der Leistungsfähigkeit schnell auf, sind deutlich günstiger und könnten der globalen KI-Ökonomie jedes Jahr Einsparungen in zweistelliger Milliardenhöhe ermöglichen.</p>
+<p>Dieser Gegensatz zwischen wahrgenommener und tatsächlicher Wertschöpfung zieht sich durch den gesamten Text. Er verweist auf Parallelen zur frühen Open-Source-Entwicklung und deutet an, welche bislang ungenutzte Bedeutung offenen Modellen im KI-Bereich zukommen könnte. Die Zusammenfassung liefert damit einen klaren Grund, sich mit der zugrunde liegenden Studie näher zu befassen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Why the super rich are inevitable</title>
+      <link>https://maik.io/notes/2022-12-30-why-the-super-rich-are-inevitable/</link>
+      <pubDate>Fri, 30 Dec 2022 00:03:00 +0200</pubDate>
+      <guid>https://maik.io/notes/2022-12-30-why-the-super-rich-are-inevitable/</guid>
+      <description>&lt;p&gt;Schon mal was vom Yard Sale Model gehört? Es beschreibt die Tatsache, dass es in unserem Wirtschaftsmodell immer viele Arme und sehr wenig superreiche geben muss.&lt;/p&gt;
+&lt;p&gt;Im Essay &lt;a href=&#34;https://pudding.cool/2022/12/yard-sale/&#34; title=&#34;Why the super rich are inevitable&#34; target=&#34;_blank&#34; &gt;Why the super rich are inevitable&lt;/a&gt; von &lt;a href=&#34;https://pudding.cool/&#34; target=&#34;_blank&#34; &gt;The Pudding&lt;/a&gt; wird das anschaulich beschrieben und begründet.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Schon mal was vom Yard Sale Model gehört? Es beschreibt die Tatsache, dass es in unserem Wirtschaftsmodell immer viele Arme und sehr wenig superreiche geben muss.</p>
+<p>Im Essay <a href="https://pudding.cool/2022/12/yard-sale/" title="Why the super rich are inevitable" target="_blank" >Why the super rich are inevitable</a> von <a href="https://pudding.cool/" target="_blank" >The Pudding</a> wird das anschaulich beschrieben und begründet.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Tragödie des Gemeinguts</title>
+      <link>https://maik.io/notes/2019-06-21-tragodie-des-gemeinguts/</link>
+      <pubDate>Fri, 21 Jun 2019 12:48:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2019-06-21-tragodie-des-gemeinguts/</guid>
+      <description>&lt;p&gt;Warum verhalten sich Menschen in Anonymität nicht selten asozial? Die Frage stellt sich Mai in ihrem Video &lt;em&gt;»Spieltheorie des Lebens | Tragödie des Gemeinguts«&lt;/em&gt; und erklärt anhand des Öffentliche-Güter-Spiels, warum das so ist. Am Ende des Videos hält sie noch ein paar Fakten bereit, wie es gelingen könnte, dass alle Mitspieler beim Öffentliche-Güter-Spiel ehrlicher spielen. Schaut euch das Video an und abonniert den Kanal, es ist eigentlich immer interessant, was die Mai vorträgt.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Warum verhalten sich Menschen in Anonymität nicht selten asozial? Die Frage stellt sich Mai in ihrem Video <em>»Spieltheorie des Lebens | Tragödie des Gemeinguts«</em> und erklärt anhand des Öffentliche-Güter-Spiels, warum das so ist. Am Ende des Videos hält sie noch ein paar Fakten bereit, wie es gelingen könnte, dass alle Mitspieler beim Öffentliche-Güter-Spiel ehrlicher spielen. Schaut euch das Video an und abonniert den Kanal, es ist eigentlich immer interessant, was die Mai vorträgt.</p>
+<h3 id="youtubecomwatchviipb"><a href="https://www.youtube.com/watch?v=IIpbgWyPsWQ" title="Spieltheorie des Lebens | Tragödie des Gemeinguts" target="_blank" >youtube.com/watch?v=IIpb…</a></h3>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Wirklich tolles Zitat von Bertolt Brecht</title>
+      <link>https://maik.io/notes/2012-10-20-wirklich-tolles-zitat-von-bertolt-brecht/</link>
+      <pubDate>Sat, 20 Oct 2012 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2012-10-20-wirklich-tolles-zitat-von-bertolt-brecht/</guid>
+      <description>&lt;blockquote&gt;
+&lt;p&gt;Reicher Mann und armer Mann&lt;br&gt;
+standen da und sahn sich an.&lt;br&gt;
+Und der Arme sagte bleich:&lt;br&gt;
+»wär ich nicht arm, wärst du nicht reich«.&lt;br&gt;
+— &lt;a href=&#34;http://de.wikiquote.org/wiki/Diskussion:Bertolt_Brecht&#34; target=&#34;_blank&#34; &gt;Bertolt Brecht&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<blockquote>
+<p>Reicher Mann und armer Mann<br>
+standen da und sahn sich an.<br>
+Und der Arme sagte bleich:<br>
+»wär ich nicht arm, wärst du nicht reich«.<br>
+— <a href="http://de.wikiquote.org/wiki/Diskussion:Bertolt_Brecht" target="_blank" >Bertolt Brecht</a></p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

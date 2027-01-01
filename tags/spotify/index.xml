@@ -1,0 +1,342 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>spotify on maik.io</title>
+    <link>https://maik.io/tags/spotify/</link>
+    <description>Recent content in spotify on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Sun, 21 Dec 2025 16:05:05 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/spotify/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Öffentlich zugänglich</title>
+      <link>https://maik.io/notes/2025-12-21-oeffentlich-zugaenglich/</link>
+      <pubDate>Sun, 21 Dec 2025 16:05:05 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-12-21-oeffentlich-zugaenglich/</guid>
+      <description>&lt;p&gt;Nach dem Hack bei Spotify wurde der gesamte Musikkatalog &lt;a href=&#34;https://annas-archive.se/blog/backing-up-spotify.html&#34; title=&#34;Backing up Spotify&#34; target=&#34;_blank&#34; &gt;öffentlich zugänglich&lt;/a&gt; gemacht.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Nach dem Hack bei Spotify wurde der gesamte Musikkatalog <a href="https://annas-archive.se/blog/backing-up-spotify.html" title="Backing up Spotify" target="_blank" >öffentlich zugänglich</a> gemacht.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Musik entdeckt</title>
+      <link>https://maik.io/notes/2025-01-06-musik-entdeckt/</link>
+      <pubDate>Mon, 06 Jan 2025 17:19:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-01-06-musik-entdeckt/</guid>
+      <description>&lt;p&gt;Tifanny Ng hat in »&lt;a href=&#34;https://www.heise.de/ratgeber/Befreie-dich-vom-Spotify-Algorithmus-So-entdeckst-du-wieder-neue-Musik-10226057.html?seite=all&#34; title=&#34;Befreie dich vom Spotify-Algorithmus: So entdeckst du wieder neue Musik&#34; target=&#34;_blank&#34; &gt;Befreie dich vom Spotify-Algorithmus: So entdeckst du wieder neue Musik&lt;/a&gt;« einen tollen Artikel geschrieben wie man wieder Musik entdeckt.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Tifanny Ng hat in »<a href="https://www.heise.de/ratgeber/Befreie-dich-vom-Spotify-Algorithmus-So-entdeckst-du-wieder-neue-Musik-10226057.html?seite=all" title="Befreie dich vom Spotify-Algorithmus: So entdeckst du wieder neue Musik" target="_blank" >Befreie dich vom Spotify-Algorithmus: So entdeckst du wieder neue Musik</a>« einen tollen Artikel geschrieben wie man wieder Musik entdeckt.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>spsgsb auf Github</title>
+      <link>https://maik.io/notes/2024-11-14-spsgsb-auf-github/</link>
+      <pubDate>Thu, 14 Nov 2024 19:54:11 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-11-14-spsgsb-auf-github/</guid>
+      <description>&lt;p&gt;Seit ich erfahren habe, dass Spotify den Car Thing eingestellt hat, hoffe ich darauf, dass man die Hardware dennoch sinnvoll nutzen kann. Spotify hat vorbildlich das nötige Material bereitgestellt, um eine Nachnutzung zu ermöglichen. Es wäre großartig, wenn alle Hersteller so transparent wären.&lt;/p&gt;
+&lt;p&gt;Mike Faust schreibt in »&lt;a href=&#34;https://www.golem.de/news/car-thing-spotify-gadget-dank-open-source-nicht-voellig-nutzlos-2411-190786.html&#34; title=&#34;Golem.de: IT-News für Profis&#34; target=&#34;_blank&#34; &gt;Spotify-Gadget dank Open Source nicht völlig nutzlos&lt;/a&gt;« für golem.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Hinzu kommt, dass Spotify den Uboot- und Kernelcode ohne Ankündigung unter dem Namen spsgsb auf Github veröffentlichte. Als Grund, warum dies nicht öffentlich gemacht wurde, nennt Jeff die Hardware des Car Thing.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Seit ich erfahren habe, dass Spotify den Car Thing eingestellt hat, hoffe ich darauf, dass man die Hardware dennoch sinnvoll nutzen kann. Spotify hat vorbildlich das nötige Material bereitgestellt, um eine Nachnutzung zu ermöglichen. Es wäre großartig, wenn alle Hersteller so transparent wären.</p>
+<p>Mike Faust schreibt in »<a href="https://www.golem.de/news/car-thing-spotify-gadget-dank-open-source-nicht-voellig-nutzlos-2411-190786.html" title="Golem.de: IT-News für Profis" target="_blank" >Spotify-Gadget dank Open Source nicht völlig nutzlos</a>« für golem.de:</p>
+<blockquote>
+<p>Hinzu kommt, dass Spotify den Uboot- und Kernelcode ohne Ankündigung unter dem Namen spsgsb auf Github veröffentlichte. Als Grund, warum dies nicht öffentlich gemacht wurde, nennt Jeff die Hardware des Car Thing.</p>
+</blockquote>
+<p>In der Zwischenzeit halte ich weiterhin Ausschau nach einem solchen Gerät.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Spotube</title>
+      <link>https://maik.io/notes/2024-07-13-spotube/</link>
+      <pubDate>Sat, 13 Jul 2024 21:11:44 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-07-13-spotube/</guid>
+      <description>&lt;p&gt;&lt;a href=&#34;https://github.com/KRTirtho/spotube&#34; title=&#34;KRTirtho/spotube: 🎧 Open source Spotify client that doesn&amp;#39;t require Premium nor uses Electron! Available for both desktop &amp;amp; mobile! vom &#34; target=&#34;_blank&#34; &gt;Spotube&lt;/a&gt; ist ein Open-Source-Spotify-Client, der plattformübergreifend funktioniert, ohne dass eine Premium-Abonnement oder die Abhängigkeit von Electron erforderlich ist. Entwickelt von Kingkor Roy Tirtho und seinem Team, nutzt Spotube die öffentliche API von Spotify sowie YouTube, Piped.video oder JioSaavn als Audioquellen. So können Nutzer ihre Lieblingssongs sowohl auf Desktop-Computern als auch auf mobilen Geräten genießen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><a href="https://github.com/KRTirtho/spotube" title="KRTirtho/spotube: 🎧 Open source Spotify client that doesn&#39;t require Premium nor uses Electron! Available for both desktop &amp; mobile! vom " target="_blank" >Spotube</a> ist ein Open-Source-Spotify-Client, der plattformübergreifend funktioniert, ohne dass eine Premium-Abonnement oder die Abhängigkeit von Electron erforderlich ist. Entwickelt von Kingkor Roy Tirtho und seinem Team, nutzt Spotube die öffentliche API von Spotify sowie YouTube, Piped.video oder JioSaavn als Audioquellen. So können Nutzer ihre Lieblingssongs sowohl auf Desktop-Computern als auch auf mobilen Geräten genießen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>10 Milliaraden</title>
+      <link>https://maik.io/notes/2019-10-10-10-milliaraden/</link>
+      <pubDate>Thu, 10 Oct 2019 08:10:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2019-10-10-10-milliaraden/</guid>
+      <description>&lt;p&gt;&lt;img loading=&#34;lazy&#34; decoding=&#34;async&#34; src=&#34;https://i.ibb.co/BcQSVgL/cover.jpg&#34; alt=&#34;Bild eines iPhones auf dem Spotify mit der zugehörigen App läuft.&#34;&gt;
+&lt;/p&gt;
+&lt;p&gt;Irgendwann habe ich irgendwo mal den Tipp aufgeschnappt, mir das Hörbuch 10 Milliarden von Stephen Emmott auf Spotify anzuhören.&lt;/p&gt;
+&lt;p&gt;In weniger als 120 Minuten bekommt man das Problem der zunehmenden Weltbevölkerung und deren zunehmender Konsum zulasten der Umwelt präsentiert. Der Autor Stephen Emmott liefert keine Antworten. Er schafft es eher, dass man sein Konsumverhalten überdenkt.&lt;/p&gt;
+&lt;p&gt;Investiert die Zeit in das Buch, es lohnt sich.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><img loading="lazy" decoding="async" src="https://i.ibb.co/BcQSVgL/cover.jpg" alt="Bild eines iPhones auf dem Spotify mit der zugehörigen App läuft.">
+</p>
+<p>Irgendwann habe ich irgendwo mal den Tipp aufgeschnappt, mir das Hörbuch 10 Milliarden von Stephen Emmott auf Spotify anzuhören.</p>
+<p>In weniger als 120 Minuten bekommt man das Problem der zunehmenden Weltbevölkerung und deren zunehmender Konsum zulasten der Umwelt präsentiert. Der Autor Stephen Emmott liefert keine Antworten. Er schafft es eher, dass man sein Konsumverhalten überdenkt.</p>
+<p>Investiert die Zeit in das Buch, es lohnt sich.</p>
+<p><a href="https://open.spotify.com/album/3Hw5oKiyG7I5Aic1rWZYwh?si=pc1r51spQ9-RuaDKu8rGCA" target="_blank" >Zum Hörbuch auf Spotity →</a></p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Now an Apple Watch app</title>
+      <link>https://maik.io/notes/2018-11-02-now-an-apple-watch-app/</link>
+      <pubDate>Fri, 02 Nov 2018 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-11-02-now-an-apple-watch-app/</guid>
+      <description>&lt;blockquote&gt;
+&lt;p&gt;Just updated the TestFlight build, and there’s now an Apple Watch app. Right now it’s limited to controlling playback on the phone, however (no offline support). –  am &lt;a href=&#34;https://www.reddit.com/r/apple/comments/9tkawq/its_happening_spotify_is_testing_an_apple_watch/&#34; target=&#34;_blank&#34; &gt;03. November 2018&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Oh, das ist krass! Ich hoffe, die Steuerung ist nur der Anfang und die Offlinefunktionalität wird nachgereicht.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<blockquote>
+<p>Just updated the TestFlight build, and there’s now an Apple Watch app. Right now it’s limited to controlling playback on the phone, however (no offline support). –  am <a href="https://www.reddit.com/r/apple/comments/9tkawq/its_happening_spotify_is_testing_an_apple_watch/" target="_blank" >03. November 2018</a></p>
+</blockquote>
+<p>Oh, das ist krass! Ich hoffe, die Steuerung ist nur der Anfang und die Offlinefunktionalität wird nachgereicht.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>RFID controlled MP3 player</title>
+      <link>https://maik.io/notes/2018-10-13-rfid-controlled-mp3-player/</link>
+      <pubDate>Sat, 13 Oct 2018 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-10-13-rfid-controlled-mp3-player/</guid>
+      <description>&lt;p&gt;Bei den Ikea-Hackern bin ich auf ein Projekt von Claus Naeveke gestoßen, der im Grunde eine &lt;a href=&#34;https://tonies.de&#34; target=&#34;_blank&#34; &gt;Toniebox&lt;/a&gt; &lt;a href=&#34;https://www.ikeahackers.net/2018/10/rfid-shelf-mp3-player.html&#34; target=&#34;_blank&#34; &gt;in ein Ikea LACK-Regal gebaut&lt;/a&gt; hat.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;My “RFID Shelf”-project is a LACK shelf which is able to play music placing RFID (Radio Frequency Identification) tags on it. Essentially, you can say it’s an RFID controlled MP3 player. The reason for this project was I wanted to enable little kids to choose their own music or fairy tale like I did by switching tapes (or even vinyls) when I was a kid. In times of MP3 and Spotify that’s kind of hard, so I created this shelf. – Claus Naeveke am &lt;a href=&#34;https://www.ikeahackers.net/2018/10/rfid-shelf-mp3-player.html&#34; target=&#34;_blank&#34; &gt;12. Oktober 2018&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Bei den Ikea-Hackern bin ich auf ein Projekt von Claus Naeveke gestoßen, der im Grunde eine <a href="https://tonies.de" target="_blank" >Toniebox</a> <a href="https://www.ikeahackers.net/2018/10/rfid-shelf-mp3-player.html" target="_blank" >in ein Ikea LACK-Regal gebaut</a> hat.</p>
+<blockquote>
+<p>My “RFID Shelf”-project is a LACK shelf which is able to play music placing RFID (Radio Frequency Identification) tags on it. Essentially, you can say it’s an RFID controlled MP3 player. The reason for this project was I wanted to enable little kids to choose their own music or fairy tale like I did by switching tapes (or even vinyls) when I was a kid. In times of MP3 and Spotify that’s kind of hard, so I created this shelf. – Claus Naeveke am <a href="https://www.ikeahackers.net/2018/10/rfid-shelf-mp3-player.html" target="_blank" >12. Oktober 2018</a></p>
+</blockquote>
+<p>Eine vollständige Anleitung und die benötigte Software gibt’s <a href="https://github.com/TheNitek/RfidShelf/blob/master/README.md" target="_blank" >auf GitHub</a>.</p>
+<p>Ziemlich cool und nicht nur für Kids interessant.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Gewaltig gekürzt</title>
+      <link>https://maik.io/notes/2018-10-09-gewaltig-gekurzt/</link>
+      <pubDate>Tue, 09 Oct 2018 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-10-09-gewaltig-gekurzt/</guid>
+      <description>&lt;p&gt;&lt;em&gt;Hubert Léveillé Gauvin&lt;/em&gt; hat Musiksongs analysiert und herausgefunden, dass die Künstler schneller zum Punkt kommen. Schuld dafür ist seiner Ansicht nach Spotify beziehungsweise die Streamingdienste in Summe.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Den Liedern ist deutlich anzumerken, dass sie viel schneller beginnen. Es gibt praktisch keine Intros mehr. In den 1980er Jahren dauerte es im Durchschnitt 23 Sekunden, bis der Song wirklich begann. Heute sind wir bei fünf Sekunden angekommen. Man hat gewaltig gekürzt. – Hakan Tanriverdi am &lt;a href=&#34;https://www.sueddeutsche.de/digital/zehn-jahre-spotify-es-gibt-keine-intros-mehr-1.4155727&#34; target=&#34;_blank&#34; &gt;07. Oktober 2018&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><em>Hubert Léveillé Gauvin</em> hat Musiksongs analysiert und herausgefunden, dass die Künstler schneller zum Punkt kommen. Schuld dafür ist seiner Ansicht nach Spotify beziehungsweise die Streamingdienste in Summe.</p>
+<blockquote>
+<p>Den Liedern ist deutlich anzumerken, dass sie viel schneller beginnen. Es gibt praktisch keine Intros mehr. In den 1980er Jahren dauerte es im Durchschnitt 23 Sekunden, bis der Song wirklich begann. Heute sind wir bei fünf Sekunden angekommen. Man hat gewaltig gekürzt. – Hakan Tanriverdi am <a href="https://www.sueddeutsche.de/digital/zehn-jahre-spotify-es-gibt-keine-intros-mehr-1.4155727" target="_blank" >07. Oktober 2018</a></p>
+</blockquote>
+<p>Irgendwo habe ich das schon mal gelesen. Leider hier nicht verewigt, daher mit diesem Artikel nachgeholt.</p>
+<p>Bin gespannt, wann jemand <em>Netflix</em> mal durchanalysiert und was dabei herauskommt.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Die Ärzte on Spotify</title>
+      <link>https://maik.io/notes/2018-09-06-die-arzte-on-spotify/</link>
+      <pubDate>Thu, 06 Sep 2018 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-09-06-die-arzte-on-spotify/</guid>
+      <description>&lt;p&gt;Die Ärzte waren bisher nicht auf Spotify, vermutlich, weil sie das ausbeuterische Abrechnungsmodell nicht unterstützen wollten.&lt;/p&gt;
+&lt;p&gt;Farin hat sich in einem Interview der Westfälischen Nachrichten mal zu folgender Anekdote hinreißen lassen.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;Auf Spotify gibt es kein Racing Team, keine Ärzte. Warum?&lt;/strong&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;Farin:&lt;/strong&gt; Weil ich strikt dagegen bin. Wenn ich jemandem etwas schenken möchte, dann mache ich das persönlich.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;Ist das denn schenken?&lt;/strong&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;Farin:&lt;/strong&gt; Ja. Folgende Anekdote dazu. Die Leute von Spotify waren sich so sicher, dass diese komischen Krautbands, von denen sie noch nie etwas gehört haben, auch mitmachen würden. Und dann waren wir für ein paar Tage auf Spotify, bis unsere Anwälte Einspruch erhoben haben. Es waren ungefähr 200.000 Abrufe. Und ein Jahr später kam die Abrechnung. Ich hätte es fast nicht bemerkt.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Die Ärzte waren bisher nicht auf Spotify, vermutlich, weil sie das ausbeuterische Abrechnungsmodell nicht unterstützen wollten.</p>
+<p>Farin hat sich in einem Interview der Westfälischen Nachrichten mal zu folgender Anekdote hinreißen lassen.</p>
+<blockquote>
+<p><strong>Auf Spotify gibt es kein Racing Team, keine Ärzte. Warum?</strong></p>
+</blockquote>
+<blockquote>
+<p><strong>Farin:</strong> Weil ich strikt dagegen bin. Wenn ich jemandem etwas schenken möchte, dann mache ich das persönlich.</p>
+</blockquote>
+<blockquote>
+<p><strong>Ist das denn schenken?</strong></p>
+</blockquote>
+<blockquote>
+<p><strong>Farin:</strong> Ja. Folgende Anekdote dazu. Die Leute von Spotify waren sich so sicher, dass diese komischen Krautbands, von denen sie noch nie etwas gehört haben, auch mitmachen würden. Und dann waren wir für ein paar Tage auf Spotify, bis unsere Anwälte Einspruch erhoben haben. Es waren ungefähr 200.000 Abrufe. Und ein Jahr später kam die Abrechnung. Ich hätte es fast nicht bemerkt.</p>
+</blockquote>
+<blockquote>
+<p>— Carsten Vogel am <a href="http://www.wn.de/Muenster/Kultur/2015/05/1965240-Interview-mit-Farin-Urlaub-Kannste-nicht-mal-dein-Bregen-anstrengen" target="_blank" >06. Mai 2015</a></p>
+</blockquote>
+<p>Ab dem 16. November 2018 soll damit aber Schluss sein, so Spotify in einem Tweet.</p>
+<blockquote>
+<p>Die Ärzte. 16. November 2018. Es ist nie zu spät dem Profil zu folgen. <a href="https://t.co/mjGrsh5NFV" target="_blank" >https://t.co/mjGrsh5NFV</a> <a href="https://twitter.com/hashtag/Die%C3%84rzte?src=hash&amp;ref_src=twsrc%5Etfw" target="_blank" >#DieÄrzte</a> <a href="https://t.co/8mBZj3FKMq" target="_blank" >pic.twitter.com/8mBZj3FKMq</a></p>
+</blockquote>
+<blockquote>
+<p>— SpotifyDE (@SpotifyDE) <a href="https://twitter.com/SpotifyDE/status/1038113840838463488?ref_src=twsrc%5Etfw" target="_blank" >7. September 2018</a></p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Zahlen Musikfans</title>
+      <link>https://maik.io/notes/2018-05-22-zahlen-musikfans/</link>
+      <pubDate>Mon, 21 May 2018 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-05-22-zahlen-musikfans/</guid>
+      <description>&lt;p&gt;Ich nutze Spotify schon länger als der Dienst in Deutschland verfügbar ist. Nicht nur das Preismodel der Flatrate hat mich als zahlenden Kunden über Jahre gehalten. Gerade die gut funktionierenden Algorithmen, die mir steht’s neue Musik vorgeschlagen haben die ich wirklich gut fand, haben mich dazu bewegt nicht zu Apple Musik zu wechseln, obwohl sich das Ökosystem deutlich besser in meine Hardwarelandschaft einreihen würde.&lt;/p&gt;
+&lt;p&gt;Dennis Pohl &lt;a href=&#34;http://www.spiegel.de/kultur/musik/spotify-wie-der-streaming-gigant-musik-zur-monokultur-macht-a-1201972.html&#34; title=&#34;Wie Spotify Musik zur Monokultur macht&#34; target=&#34;_blank&#34; &gt;schreibt für den Spiegel&lt;/a&gt;  wie Spotify aktuell seine KI ihrer Server trainiert, und wie sich die Musikindustrie auf das noch immer relativ junge Streamingmodel eingestellt hat.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Ich nutze Spotify schon länger als der Dienst in Deutschland verfügbar ist. Nicht nur das Preismodel der Flatrate hat mich als zahlenden Kunden über Jahre gehalten. Gerade die gut funktionierenden Algorithmen, die mir steht’s neue Musik vorgeschlagen haben die ich wirklich gut fand, haben mich dazu bewegt nicht zu Apple Musik zu wechseln, obwohl sich das Ökosystem deutlich besser in meine Hardwarelandschaft einreihen würde.</p>
+<p>Dennis Pohl <a href="http://www.spiegel.de/kultur/musik/spotify-wie-der-streaming-gigant-musik-zur-monokultur-macht-a-1201972.html" title="Wie Spotify Musik zur Monokultur macht" target="_blank" >schreibt für den Spiegel</a>  wie Spotify aktuell seine KI ihrer Server trainiert, und wie sich die Musikindustrie auf das noch immer relativ junge Streamingmodel eingestellt hat.</p>
+<p>Er stellt die These auf, dass Songs die in der breiten Masse auf anklang treffen eher in die automatisch generierten Playlisten landen.</p>
+<blockquote>
+<p>Die Rechnung zahlen Musikfans, denen zwar die Illusion einer Auswahl aus über 30 Millionen Songs vorgegaukelt wird, denen der Weg zu wirklich interessanten Inhalten jedoch erschwert wird. Von einer musikalischen Monokultur profitiert am Ende niemand. Außer Spotify. — <a href="http://www.spiegel.de/kultur/musik/spotify-wie-der-streaming-gigant-musik-zur-monokultur-macht-a-1201972.html" title="Streaming: Wie Spotify Musik zur Monokultur macht" target="_blank" >Dennis Pohl</a>
+Ich habe in letzter Zeit ebenfalls das Gefühl, dass die Songs die mir so präsentiert werden, weniger gut auf meinen Geschmack treffen und musikalische Perlen es sehr selten in die Playlisten schaffen.</p>
+</blockquote>
+<p>Auch die von der Community erstellten Playlisten sind nicht mehr so einfach erreichbar, wie das beim Start von Spotify war.</p>
+<p>Vielleicht sollte ich Apple Music auf kurz oder lang noch mal eine Chance geben.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Spotify-App für die Apple Watch</title>
+      <link>https://maik.io/notes/2018-03-26-spotify-app-fur-die-apple-watch/</link>
+      <pubDate>Mon, 26 Mar 2018 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-03-26-spotify-app-fur-die-apple-watch/</guid>
+      <description>&lt;p&gt;Mit Watch OS 5 &lt;a href=&#34;https://stadt-bremerhaven.de/watchos-5-soll-streamkit-beinhalten-und-spotify-direkt-auf-die-apple-watch-streamen-lassen/&#34; target=&#34;_blank&#34; &gt;soll StreamKit auf die Uhr kommen&lt;/a&gt;. Das soll es Anbietern erleichtern, ihren Content direkt von der Watch abzuspielen. Spotify möchte gleich als Erster dabei sein.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Typisch Apple ist diese Funktion erst einmal nur für den eigenen Musikdienst Apple Music vorhanden, wer Spotify oder einen anderen Anbieter nutzt, muss sich wie bisher behelfen. Das könnte sich zur WWDC dieses Jahr ändern, dann soll mit watchOS 5 nämlich nicht nur StreamKit eingeführt werden, sondern auch gleich eine Spotify-App für die Apple Watch zur Verfügung stehen.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Mit Watch OS 5 <a href="https://stadt-bremerhaven.de/watchos-5-soll-streamkit-beinhalten-und-spotify-direkt-auf-die-apple-watch-streamen-lassen/" target="_blank" >soll StreamKit auf die Uhr kommen</a>. Das soll es Anbietern erleichtern, ihren Content direkt von der Watch abzuspielen. Spotify möchte gleich als Erster dabei sein.</p>
+<blockquote>
+<p>Typisch Apple ist diese Funktion erst einmal nur für den eigenen Musikdienst Apple Music vorhanden, wer Spotify oder einen anderen Anbieter nutzt, muss sich wie bisher behelfen. Das könnte sich zur WWDC dieses Jahr ändern, dann soll mit watchOS 5 nämlich nicht nur StreamKit eingeführt werden, sondern auch gleich eine Spotify-App für die Apple Watch zur Verfügung stehen.</p>
+</blockquote>
+<p>Gerade beim Joggen vermisse ich die fehlende App von Spotify schon sehr.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Simpler Spotify-Hack</title>
+      <link>https://maik.io/notes/2018-02-22-simpler-spotify-hack/</link>
+      <pubDate>Thu, 22 Feb 2018 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-02-22-simpler-spotify-hack/</guid>
+      <description>&lt;p&gt;Heute las ich von einem &lt;a href=&#34;https://www.musicbusinessworldwide.com/great-big-spotify-scam-bulgarian-playlister-swindle-way-fortune-streaming-service/&#34; target=&#34;_blank&#34; &gt;supersimplen Spotify-Hack&lt;/a&gt;, der Spotify vermutlich ein paar Millionen gekostet hat.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Man nehme viele kurze Einzelmusikstücke (die Lieder spielten im Schnitt ca. 43 Sekunden pro Titel, sie lagen somit knapp über den geforderten 30 Sekunden, für die gezahlt wird), fasse sie zu den beiden Playlists „Soulful Music“ und „Music from the heart“ (enthielt ca. 467 Tracks) zusammen, generiere 1200 Spotify-Premium-Accounts pro Playlist, programmiere einen Bot, um die eigenen Playlists immerwährend abzuspielen – und schon kann&amp;rsquo;s losgehen mit dem Geld verdienen. – &lt;a href=&#34;http://tarnkappe.info/genial-legal-betrueger-ergaunert-millionen-bei-spotify/&#34; target=&#34;_blank&#34; &gt;Antonia auf tarnkappe.info&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Heute las ich von einem <a href="https://www.musicbusinessworldwide.com/great-big-spotify-scam-bulgarian-playlister-swindle-way-fortune-streaming-service/" target="_blank" >supersimplen Spotify-Hack</a>, der Spotify vermutlich ein paar Millionen gekostet hat.</p>
+<blockquote>
+<p>Man nehme viele kurze Einzelmusikstücke (die Lieder spielten im Schnitt ca. 43 Sekunden pro Titel, sie lagen somit knapp über den geforderten 30 Sekunden, für die gezahlt wird), fasse sie zu den beiden Playlists „Soulful Music“ und „Music from the heart“ (enthielt ca. 467 Tracks) zusammen, generiere 1200 Spotify-Premium-Accounts pro Playlist, programmiere einen Bot, um die eigenen Playlists immerwährend abzuspielen – und schon kann&rsquo;s losgehen mit dem Geld verdienen. – <a href="http://tarnkappe.info/genial-legal-betrueger-ergaunert-millionen-bei-spotify/" target="_blank" >Antonia auf tarnkappe.info</a></p>
+</blockquote>
+<p>Kaum zu glauben, dass Spotify selbst keinen Algorithmus zur Sicherung des eigenen Geldes hat. Schöne neue Startupwelt. ‍♂️</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Den Wegfall von Spotify</title>
+      <link>https://maik.io/notes/2018-02-12-den-wegfall-von-spotify/</link>
+      <pubDate>Mon, 12 Feb 2018 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-02-12-den-wegfall-von-spotify/</guid>
+      <description>&lt;p&gt;golem.de schreibt in »&lt;a href=&#34;https://www.golem.de/news/musikstreaming-aeltere-geraete-verlieren-spotify-integration-1802-132664.html&#34; target=&#34;_blank&#34; &gt;Ältere Geräte verlieren Spotify-Integration&lt;/a&gt;«:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Den Wegfall von Spotify begründet der Hersteller damit, dass die Infrastruktur des Protokolls verändert wurde und somit auch die betreffenden Abspielgeräte überarbeitet werden müssten, berichtet The Verge. In der Stellungnahme von Spotify heißt es fälschlicherweise, dass Spotify Connect auf den oben genannten Produkten abgeschaltet werde. Allerdings unterstützen diese lediglich kein Spotify Connect, sondern nur das ältere Verfahren Custom Integration, das von Spotify nicht mehr angeboten wird.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>golem.de schreibt in »<a href="https://www.golem.de/news/musikstreaming-aeltere-geraete-verlieren-spotify-integration-1802-132664.html" target="_blank" >Ältere Geräte verlieren Spotify-Integration</a>«:</p>
+<blockquote>
+<p>Den Wegfall von Spotify begründet der Hersteller damit, dass die Infrastruktur des Protokolls verändert wurde und somit auch die betreffenden Abspielgeräte überarbeitet werden müssten, berichtet The Verge. In der Stellungnahme von Spotify heißt es fälschlicherweise, dass Spotify Connect auf den oben genannten Produkten abgeschaltet werde. Allerdings unterstützen diese lediglich kein Spotify Connect, sondern nur das ältere Verfahren Custom Integration, das von Spotify nicht mehr angeboten wird.</p>
+</blockquote>
+<p>Beim Kauf eines neuen Lautsprechers empfehle ich darauf zu achten, dass er auf langlebige Standards wie Bluetooth, DLNA oder AirPlay setzt. Wenn es ein smarter Lautsprecher sein soll, sollte er möglichst viele und unterschiedliche Eingangsquellen besitzen. Sonst macht man sich zu sehr abhängig von Unternehmen und ihrem Interesse an alten Schnittstellen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Mehr als die Hälfte</title>
+      <link>https://maik.io/notes/2018-01-25-mehr-als-die-halfte/</link>
+      <pubDate>Thu, 25 Jan 2018 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-01-25-mehr-als-die-halfte/</guid>
+      <description>&lt;p&gt;golem.de schreibt in »&lt;a href=&#34;https://www.golem.de/news/illegale-kopien-deutsche-nutzer-pfeifen-weiter-auf-das-urheberrecht-1801-132408.html&#34; target=&#34;_blank&#34; &gt;Illegale Kopien: Deutsche Nutzer pfeifen weiter auf das Urheberrecht&lt;/a&gt;«:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Jeweils mehr als die Hälfte der deutschen Onlinenutzer von Musik oder Bewegtbildinhalten gibt nichts für die Nutzung dieser Inhalte aus, nur &lt;strong&gt;etwa ein Viertel bezahlt für alles&lt;/strong&gt;. Das ergab eine Studie zur Nutzung urheberrechtlich geschützter Inhalte im Internet durch deutsche Verbraucher des Max-Planck-Instituts für Innovation und Wettbewerb. &lt;strong&gt;Die übrigen nutzen einen Teil der Inhalte kostenfrei, während sie für andere bezahlen.&lt;/strong&gt;&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>golem.de schreibt in »<a href="https://www.golem.de/news/illegale-kopien-deutsche-nutzer-pfeifen-weiter-auf-das-urheberrecht-1801-132408.html" target="_blank" >Illegale Kopien: Deutsche Nutzer pfeifen weiter auf das Urheberrecht</a>«:</p>
+<blockquote>
+<p>Jeweils mehr als die Hälfte der deutschen Onlinenutzer von Musik oder Bewegtbildinhalten gibt nichts für die Nutzung dieser Inhalte aus, nur <strong>etwa ein Viertel bezahlt für alles</strong>. Das ergab eine Studie zur Nutzung urheberrechtlich geschützter Inhalte im Internet durch deutsche Verbraucher des Max-Planck-Instituts für Innovation und Wettbewerb. <strong>Die übrigen nutzen einen Teil der Inhalte kostenfrei, während sie für andere bezahlen.</strong></p>
+</blockquote>
+<p>Ich hätte vermutet, die Zahl der Raubkopierer sei deutlicher zurückgegangen. Gerade bei Musik. Spotify und Apple Music liefern wirklich ein gutes Angebot.<br>
+Neue Erkenntnisse liefert die Studie aber auch nicht, würden die Angebote attraktiver, würde weniger geteilt werden. Die Medienindustrie hofft immer noch auf ein Comeback und verbaut sich zumindest hier viele Chancen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Unterdrücken oder zurückhalten</title>
+      <link>https://maik.io/notes/2018-01-13-unterdrucken-oder-zuruckhalten/</link>
+      <pubDate>Sat, 13 Jan 2018 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-01-13-unterdrucken-oder-zuruckhalten/</guid>
+      <description>&lt;p&gt;amypink.com schreibt in »&lt;a href=&#34;https://www.amypink.com/2018/01/13/peter-sunde-ueber-die-zukunft-der-medien-der-pirate-bay-gruender-verraet-warum-netflix-spotify-co-gefaehrlich-sind/&#34; target=&#34;_blank&#34; &gt;Der Pirate Bay Gründer verrät, warum Netflix, Spotify &amp;amp; Co. gefährlich sind&lt;/a&gt;«:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Wenn wir nicht aufpassen, leben wir bald in einer Welt, in der nicht nur die Medien, sondern auch Informationen im Allgemeinen, in den Händen weniger Konzerne liegen, die darüber frei entscheiden können, wem sie diese zugänglich machen und wem nicht. Und daran wären wir selbst schuld. Die Lösung ist, dass wir ein System entwickeln, bei dem gewährleistet wird, dass niemand, aus welchen Gründen auch immer, Informationen unterdrücken oder zurückhalten kann.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>amypink.com schreibt in »<a href="https://www.amypink.com/2018/01/13/peter-sunde-ueber-die-zukunft-der-medien-der-pirate-bay-gruender-verraet-warum-netflix-spotify-co-gefaehrlich-sind/" target="_blank" >Der Pirate Bay Gründer verrät, warum Netflix, Spotify &amp; Co. gefährlich sind</a>«:</p>
+<blockquote>
+<p>Wenn wir nicht aufpassen, leben wir bald in einer Welt, in der nicht nur die Medien, sondern auch Informationen im Allgemeinen, in den Händen weniger Konzerne liegen, die darüber frei entscheiden können, wem sie diese zugänglich machen und wem nicht. Und daran wären wir selbst schuld. Die Lösung ist, dass wir ein System entwickeln, bei dem gewährleistet wird, dass niemand, aus welchen Gründen auch immer, Informationen unterdrücken oder zurückhalten kann.</p>
+</blockquote>
+<p>Ich möchte Peter Sunde hier nur beipflichten und gleichzeitig beklagen, dass man als User* keine Chance hat, als mit der Masse bzw. dem, was einem geboten wird, mitzulaufen.</p>
+<p><em>Mit User sind hier technikuninteressierte Menschen gemeint, deren Stärken woanders liegen und die im Digitalen nur konsumieren wollen.</em></p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Was Musik mit Nutzdaten zutun hat</title>
+      <link>https://maik.io/notes/2017-04-18-was-musik-mit-nutzdaten-zutun-hat/</link>
+      <pubDate>Tue, 18 Apr 2017 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2017-04-18-was-musik-mit-nutzdaten-zutun-hat/</guid>
+      <description>&lt;p&gt;Man könnte sagen, ich bin Kunde der ersten Stunde beim schwedischen Streamingdienst. Damals könnte ich Spotify in Deutschland nur mit einem schwedischen Account nutzen, den ich mit einem britischen PayPal-Account bezahlt habe.&lt;/p&gt;
+&lt;p&gt;Seit her bin ich überzeugt von dem Dienst, meine Treue geriet jedoch ins Wanken, nach dem ich den Artikel von Stefan Mey gelesen habe.&lt;/p&gt;
+&lt;p&gt;Stefan Mey schreibt in »&lt;a href=&#34;http://www.fluter.de/was-macht-spotify-mit-meinen-daten&#34; target=&#34;_blank&#34; &gt;Was macht Spotify mit meinen Daten?&lt;/a&gt;« für fluter.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Und obwohl Spotify mit knapp 2 Milliarden Euro (Stand 2015) insgesamt viel Geld eingenommen hat, hat das Start-up ganze 173 Mio. Euro Verlust gemacht. […]&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Man könnte sagen, ich bin Kunde der ersten Stunde beim schwedischen Streamingdienst. Damals könnte ich Spotify in Deutschland nur mit einem schwedischen Account nutzen, den ich mit einem britischen PayPal-Account bezahlt habe.</p>
+<p>Seit her bin ich überzeugt von dem Dienst, meine Treue geriet jedoch ins Wanken, nach dem ich den Artikel von Stefan Mey gelesen habe.</p>
+<p>Stefan Mey schreibt in »<a href="http://www.fluter.de/was-macht-spotify-mit-meinen-daten" target="_blank" >Was macht Spotify mit meinen Daten?</a>« für fluter.de:</p>
+<blockquote>
+<p>Und obwohl Spotify mit knapp 2 Milliarden Euro (Stand 2015) insgesamt viel Geld eingenommen hat, hat das Start-up ganze 173 Mio. Euro Verlust gemacht. […]</p>
+</blockquote>
+<p>Mein Fazit aus dem Artikel? Spotify muss Geld verdienen und wenn der Grundpreis, den ich einwerfe, nicht dafür ausreicht den Dienst zu finanzieren, akzeptiere ich die Sammelwut bis zu einem gewissen Maß.Das Verhältnis von Verfügbarkeit, Nutzbarkeit und Features zum Preis ist so viel besser als bei <em>Apple Music</em> oder gar dem verkümmerten Streamingdienst von Amazon.</p>
+<p>Spannend ist auch, wie sich die Einnahmen verteilen.</p>
+<blockquote>
+<p>Von einem Monatsabo zu 9,99 Euro verblieben demnach 2,08 Euro bei der Streamingplattform selbst, 1,67 Euro gingen als Steuern an den Staat, ganze 4,56 Euro gingen an die Plattenlabels und nur 0,68 Euro an die Musiker. Dazu kommt noch ein Euro, der über Verwertungsgesellschaften an die Leute ausgeschüttet wird, die die Songs und die Liedtexte geschrieben haben.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

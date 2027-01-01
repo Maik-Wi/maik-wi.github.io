@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>gandi on maik.io</title>
+    <link>https://maik.io/tags/gandi/</link>
+    <description>Recent content in gandi on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Sat, 13 Jan 2018 23:00:00 +0000</lastBuildDate>
+    <atom:link href="https://maik.io/tags/gandi/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>DNS Eintrag bei gandi.net</title>
+      <link>https://maik.io/notes/2018-01-13-dns-eintrag-bei-gandi-net/</link>
+      <pubDate>Sat, 13 Jan 2018 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-01-13-dns-eintrag-bei-gandi-net/</guid>
+      <description>&lt;p&gt;Ich habe meine Domain schon seit einiger Zeit bei &lt;a href=&#34;https://www.gandi.net/&#34; target=&#34;_blank&#34; &gt;Gandi&lt;/a&gt; und kann mir nicht merken, wie ich einen DNS-Eintrag für &lt;a href=&#34;https://uberspace.de&#34; target=&#34;_blank&#34; &gt;Uberspace&lt;/a&gt; erstelle.&lt;/p&gt;
+&lt;p&gt;Daher hier eine kleine Anleitung, die eventuell auch für andere interessant sein könnte.&lt;/p&gt;
+&lt;p&gt;Im ersten Schritt legen wir die Domain im Uberspace mit folgendem Befehl an:&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;uberspace-add-domain -d domain.tld -w
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Soll eine Subdomain angelegt werden, muss der Befehl wie folgt aussehen:&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;uberspace-add-domain -d sub.domain.tld -w
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Wenn der Befehl mit Enter bestätigt wurde, erhalten wir folgende Meldung:&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Ich habe meine Domain schon seit einiger Zeit bei <a href="https://www.gandi.net/" target="_blank" >Gandi</a> und kann mir nicht merken, wie ich einen DNS-Eintrag für <a href="https://uberspace.de" target="_blank" >Uberspace</a> erstelle.</p>
+<p>Daher hier eine kleine Anleitung, die eventuell auch für andere interessant sein könnte.</p>
+<p>Im ersten Schritt legen wir die Domain im Uberspace mit folgendem Befehl an:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">uberspace-add-domain -d domain.tld -w
+</span></span></code></pre></div><p>Soll eine Subdomain angelegt werden, muss der Befehl wie folgt aussehen:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">uberspace-add-domain -d sub.domain.tld -w
+</span></span></code></pre></div><p>Wenn der Befehl mit Enter bestätigt wurde, erhalten wir folgende Meldung:</p>
+<pre tabindex="0"><code>The webserver&#39;s configuration is adapted; it will get active within at most 5 minutes. Now you can use the following records for your dns: A -&gt; 12.34.56.78 AAAA -&gt; 2002:0:0:0:0:0:c22:384e
+</code></pre><p>Nun editiert ihr den DNS-Eintrag auf <a href="https://www.gandi.net/" target="_blank" >gandi.net</a>. Das Tool zum Ändern findet man wie folgt:</p>
+<p><code>Domains &gt; domain.tld &gt; DNS Records &gt; Add</code></p>
+<figure>
+
+    <img loading="lazy" src="__GHOST_URL__/content/images/wordpress/2021/12/screenshotgandi-ea009d35.jpg"
+         alt="DNS Eintrag bei gandi.net"/> 
+</figure>
+
+<p>Jetzt auf Add klicken und A für IPv4 wählen. Bei Name muss ein <em>@</em> eingegeben werden, wenn die Domain ohne Subdomain eingetragen werden soll. Wenn eine Subdomain hinterlegt werden soll, dann muss hier nur die Second-Level-Domain rein. Also bei der Subdomain <em><a href="https://www.domain.tld" target="_blank" >www.domain.tld</a></em> nur das <em>www</em>.</p>
+<p>Bei IPv4 Address muss die im Terminal angegebene IP-Adresse rein. In diesem Beispiel also <em>12.34.56.78</em>.</p>
+<p>Jetzt noch den Button Create klicken und fünf bis fünfzehn Minuten warten, und die Domain sollte auf dein Uberspace zeigen.</p>
+<p>Das Ganze wiederholen wir dann mit AAAA für eine IPv6-Umleitung.</p>
+<p>Mehr zum Thema Domains findet man im <a href="https://wiki.uberspace.de/domain:verwalten" target="_blank" >Wiki von Uberspace</a>.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

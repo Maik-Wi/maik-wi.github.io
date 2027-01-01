@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>oversight on maik.io</title>
+    <link>https://maik.io/tags/oversight/</link>
+    <description>Recent content in oversight on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Thu, 13 Nov 2025 08:31:16 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/oversight/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Automatisierter Überwachungs- und Entscheidungshilfen</title>
+      <link>https://maik.io/notes/2025-11-13-automatisierter-ueberwachungs--und-entscheidungshilfen/</link>
+      <pubDate>Thu, 13 Nov 2025 08:31:16 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-11-13-automatisierter-ueberwachungs--und-entscheidungshilfen/</guid>
+      <description>&lt;p&gt;Stefan Krempl schreibt in »&lt;a href=&#34;https://www.heise.de/news/Arbeitsrecht-EU-Abgeordnete-sind-gegen-Kuendigung-durch-KI-11076207.html?seite=all&#34; title=&#34;Arbeitsrecht: EU-Abgeordnete sind gegen Kündigung durch KI&#34; target=&#34;_blank&#34; &gt;Arbeitsrecht: EU-Abgeordnete sind gegen Kündigung durch KI&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;EU-Abgeordnete machen sich für ein Gesetz stark, das den Einsatz algorithmischer Entscheidungssysteme und von KI in Unternehmen einhegen soll. Der Ausschuss für Beschäftigung und soziale Angelegenheiten des EU-Parlaments hat dazu mit der deutlichen Mehrheit von 41 zu 6 Stimmen bei 4 Enthaltungen eine Reihe von Empfehlungen ausgesprochen. Ziel ist, die transparente, faire und sichere Anwendung automatisierter Überwachungs- und Entscheidungshilfen am Arbeitsplatz zu gewährleisten.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Stefan Krempl schreibt in »<a href="https://www.heise.de/news/Arbeitsrecht-EU-Abgeordnete-sind-gegen-Kuendigung-durch-KI-11076207.html?seite=all" title="Arbeitsrecht: EU-Abgeordnete sind gegen Kündigung durch KI" target="_blank" >Arbeitsrecht: EU-Abgeordnete sind gegen Kündigung durch KI</a>« für heise.de:</p>
+<blockquote>
+<p>EU-Abgeordnete machen sich für ein Gesetz stark, das den Einsatz algorithmischer Entscheidungssysteme und von KI in Unternehmen einhegen soll. Der Ausschuss für Beschäftigung und soziale Angelegenheiten des EU-Parlaments hat dazu mit der deutlichen Mehrheit von 41 zu 6 Stimmen bei 4 Enthaltungen eine Reihe von Empfehlungen ausgesprochen. Ziel ist, die transparente, faire und sichere Anwendung automatisierter Überwachungs- und Entscheidungshilfen am Arbeitsplatz zu gewährleisten.</p>
+</blockquote>
+<p>Als ich den Artikel gelesen habe, habe ich mich zuerst gefragt, warum dieser Bereich überhaupt reguliert werden soll. Im nächsten Moment wurde mir klar, wo die eigentliche Lücke liegt.</p>
+<p>In Deutschland kann ein Arbeitgeber im Grunde nur aus drei Gründen kündigen.</p>
+<p><strong>Personenbedingte Kündigung</strong>
+etwa bei dauerhaft eingeschränkter Arbeitsfähigkeit oder fehlender Arbeitserlaubnis</p>
+<p><strong>Verhaltensbedingte Kündigung</strong>
+Pflichtverstöße des Arbeitnehmers, meist nach einer Abmahnung</p>
+<p><strong>Betriebsbedingte Kündigung</strong>
+Wegfall des Arbeitsplatzes und eine Sozialauswahl nach Kriterien wie Alter, Unterhaltspflichten, Betriebszugehörigkeit oder Schwerbehinderung</p>
+<p>Verhaltens- und betriebsbedingte Kündigungen sind aus meiner Sicht klar geregelt und schützen Beschäftigte zuverlässig. Die personenbedingte Kündigung empfinde ich dagegen als unscharf. Gerichte stufen sie häufig als unwirksam ein, und Fachleute raten meist davon ab. Genau hier sehe ich die Schwachstelle. KI-Systeme könnten diese Lücke nutzen und scheinbar stichhaltige Begründungen für personenbedingte Kündigungen formulieren. Damit ließe sich eine Entscheidung untermauern, die in Wirklichkeit von persönlichen Motiven geprägt ist.</p>
+<p>Ich finde, hier braucht es klare Vorgaben.</p>
+<p>Hinweis: Ich bin kein Jurist. Ich habe einige Jahre Personalverantwortung getragen, und Kündigungen gehörten dazu. Für mich müssen Unternehmen handlungsfähig bleiben, wenn wirtschaftliche Gründe es erfordern. Persönliche Beweggründe sollten dabei keinen Einfluss haben.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

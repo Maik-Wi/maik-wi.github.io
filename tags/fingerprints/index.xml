@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>fingerprints on maik.io</title>
+    <link>https://maik.io/tags/fingerprints/</link>
+    <description>Recent content in fingerprints on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Mon, 02 Sep 2024 10:33:00 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/fingerprints/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Fingerabdrücke von Reisenden</title>
+      <link>https://maik.io/notes/2024-09-02-fingerabdruecke-von-reisenden/</link>
+      <pubDate>Mon, 02 Sep 2024 10:33:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-09-02-fingerabdruecke-von-reisenden/</guid>
+      <description>&lt;p&gt;Stefan Krempl schreibt in »&lt;a href=&#34;https://www.heise.de/news/Neue-Verhandlungen-ueber-Zugriff-von-US-Behoerden-auf-EU-Biometriedaten-9853331.html?seite=all&#34; title=&#34;US-Behörden bestehen auf Zugang zu EU-Biometriedaten: Verhandlungen beginnen&#34; target=&#34;_blank&#34; &gt;US-Behörden bestehen auf Zugang zu EU-Biometriedaten: Verhandlungen beginnen&lt;/a&gt;« für heise.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Im Rahmen der von Washington verlangten &amp;ldquo;Enhanced Border Security Partnership&amp;rdquo; (EBSP) wären die Behörden in der Lage, &amp;ldquo;die Fingerabdrücke von Reisenden, die eine Einreise oder einen Einwanderungsstatus anstreben, mit ihren entsprechenden Straf-, Terror- und Identitätsregistern abzugleichen&amp;rdquo;. Sie erhielten dann zahlreiche personenbezogene Daten, falls dabei ein Treffer erzielt würde. Eine solche Übereinkunft soll neue Bedingung für die zukünftige Teilnahme am Visa Waiver Programm (VWP) werden. Aktuell erlaubt dieses Programm über den vereinfachten ESTA-Antrag eine visumfreie Einreise in die USA.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Stefan Krempl schreibt in »<a href="https://www.heise.de/news/Neue-Verhandlungen-ueber-Zugriff-von-US-Behoerden-auf-EU-Biometriedaten-9853331.html?seite=all" title="US-Behörden bestehen auf Zugang zu EU-Biometriedaten: Verhandlungen beginnen" target="_blank" >US-Behörden bestehen auf Zugang zu EU-Biometriedaten: Verhandlungen beginnen</a>« für heise.de</p>
+<blockquote>
+<p>Im Rahmen der von Washington verlangten &ldquo;Enhanced Border Security Partnership&rdquo; (EBSP) wären die Behörden in der Lage, &ldquo;die Fingerabdrücke von Reisenden, die eine Einreise oder einen Einwanderungsstatus anstreben, mit ihren entsprechenden Straf-, Terror- und Identitätsregistern abzugleichen&rdquo;. Sie erhielten dann zahlreiche personenbezogene Daten, falls dabei ein Treffer erzielt würde. Eine solche Übereinkunft soll neue Bedingung für die zukünftige Teilnahme am Visa Waiver Programm (VWP) werden. Aktuell erlaubt dieses Programm über den vereinfachten ESTA-Antrag eine visumfreie Einreise in die USA.</p>
+</blockquote>
+<p>Das klingt in meiner Vorstellung wirklich beängstigend. Was ist wenn es zu einer falschen Meledung kommt? Ich frage mich, wie dabei die Rechte des Einzelnen geschützt werden können. Biometriedaten, die einmal preisgegeben wurden, sind verbrannt. Sie können nicht erneut verwendet werden, um irgendetwas zu verschlüsseln. Stattdessen ermöglichen sie den US-Behörden den Aufbau einer gigantischen Datenbank.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Output wird zunehmend unsinniger</title>
+      <link>https://maik.io/notes/2024-08-23-output-wird-zunehmend-unsinniger/</link>
+      <pubDate>Fri, 23 Aug 2024 18:31:58 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-08-23-output-wird-zunehmend-unsinniger/</guid>
+      <description>&lt;p&gt;Diese Studie »&lt;a href=&#34;https://www.nature.com/articles/s41586-024-07566-y&#34; title=&#34;AI models collapse when trained on recursively generated data - Nature&#34; target=&#34;_blank&#34; &gt;AI models collapse when trained on recursively generated data&lt;/a&gt;« zeigt auf spannende Weise, was passiert, wenn eine KI ihre eigenen Texte als Grundlage verwendet. Wird dieser Prozess mehrfach wiederholt, also die KI immer wieder mit ihren eigenen generierten Texten gefüttert, zeigt sich spätestens beim neunten Durchlauf ein deutliches Muster: Der Output wird zunehmend unsinniger.&lt;/p&gt;
+&lt;p&gt;Deshalb müssen Entwickler von KI-Modellen genau abwägen, welche Quellen wirklich wertvoll sind und welche besser vermieden werden sollten. In diesem Zusammenhang könnte der Einsatz digitaler Fingerabdrücke in Texten sinnvoll, wenn nicht sogar zwingend notwendig werden, um zu verhindern, dass KIs ihre eigenen Ergüsse fressen&lt;sup id=&#34;fnref:1&#34;&gt;&lt;a href=&#34;#fn:1&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;1&lt;/a&gt;&lt;/sup&gt;. Technisch gesehen wird dies jedoch keinen vollständigen Schutz bieten können, da diese Mechanismen durch den Einsatz verschiedener GPT-Modelle umgangen werden könnten. Selbst wenn sich Anbieter von KIs auf gemeinsame Methoden für Fingerabdrücke einigen, werden wirklich freie Chatbots, die auf lokaler Hardware laufen, diese Maßnahmen immer umgehen können.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Diese Studie »<a href="https://www.nature.com/articles/s41586-024-07566-y" title="AI models collapse when trained on recursively generated data - Nature" target="_blank" >AI models collapse when trained on recursively generated data</a>« zeigt auf spannende Weise, was passiert, wenn eine KI ihre eigenen Texte als Grundlage verwendet. Wird dieser Prozess mehrfach wiederholt, also die KI immer wieder mit ihren eigenen generierten Texten gefüttert, zeigt sich spätestens beim neunten Durchlauf ein deutliches Muster: Der Output wird zunehmend unsinniger.</p>
+<p>Deshalb müssen Entwickler von KI-Modellen genau abwägen, welche Quellen wirklich wertvoll sind und welche besser vermieden werden sollten. In diesem Zusammenhang könnte der Einsatz digitaler Fingerabdrücke in Texten sinnvoll, wenn nicht sogar zwingend notwendig werden, um zu verhindern, dass KIs ihre eigenen Ergüsse fressen<sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup>. Technisch gesehen wird dies jedoch keinen vollständigen Schutz bieten können, da diese Mechanismen durch den Einsatz verschiedener GPT-Modelle umgangen werden könnten. Selbst wenn sich Anbieter von KIs auf gemeinsame Methoden für Fingerabdrücke einigen, werden wirklich freie Chatbots, die auf lokaler Hardware laufen, diese Maßnahmen immer umgehen können.</p>
+<p>Vielleicht ist diese Technologie auch zum Scheitern verurteilt – das wird die Zukunft zeigen.</p>
+<div class="footnotes" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn:1">
+<p>Das Sprichwort &ldquo;eat your own dog food&rdquo; trifft hier besser denn je.&#160;<a href="#fnref:1" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+</ol>
+</div>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

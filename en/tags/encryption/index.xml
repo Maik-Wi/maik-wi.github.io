@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>encryption on maik.io</title>
+    <link>https://maik.io/en/tags/encryption/</link>
+    <description>Recent content in encryption on maik.io</description>
+    <generator>maik.io</generator>
+    <language>en</language>
+    <lastBuildDate>Sun, 17 Aug 2025 16:03:52 +0000</lastBuildDate>
+    <atom:link href="https://maik.io/en/tags/encryption/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Yes</title>
+      <link>https://maik.io/en/notes/2025-08-17-yes/</link>
+      <pubDate>Sun, 17 Aug 2025 16:03:52 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2025-08-17-yes/</guid>
+      <description>&lt;p&gt;Alexander Rudolph writes in »&lt;a href=&#34;https://www.digitaljournal.com/tech-science/microsoft-says-u-s-law-takes-precedence-over-canadian-data-sovereignty/article&#34; title=&#34;Microsoft says U.S. law takes precedence over Canadian data sovereignty&#34; target=&#34;_blank&#34; &gt;Microsoft says U.S. law takes precedence over Canadian data sovereignty&lt;/a&gt;« for digitaljournal.com:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;Does this affect the federal government and military?&lt;/strong&gt;
+Yes.&lt;/p&gt;
+&lt;p&gt;It appears that it does not matter if the target is an individual, organization, or government. As long as the legal request is considered valid in the United States, the target or location of the data does not matter.&lt;/p&gt;
+&lt;p&gt;As an example, the Department of National Defence and Canadian Armed Forces make significant use of Microsoft 365. They have their own defence-tailored instance called Defence 365, which serves as a common cloud infrastructure for collaboration across DND/CAF, with stakeholders and other government departments.&lt;/p&gt;
+&lt;p&gt;In theory, any data on or using Microsoft or a U.S.-based organization’s products and infrastructure which is not isolated from the Internet could be subpoenaed by the United States government.&lt;/p&gt;
+&lt;p&gt;The current United States administration has shown to base a significant amount of its foreign and economic policy on dubious or false pretenses with little basis in rational, informed evidence or reality. As a result, we cannot expect that all legal requests received by Microsoft or other tech giants will be evidence-based or rational.&lt;/p&gt;
+&lt;p&gt;Thus, this revelation represents a significant risk to the Government of Canada and its military.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Alexander Rudolph writes in »<a href="https://www.digitaljournal.com/tech-science/microsoft-says-u-s-law-takes-precedence-over-canadian-data-sovereignty/article" title="Microsoft says U.S. law takes precedence over Canadian data sovereignty" target="_blank" >Microsoft says U.S. law takes precedence over Canadian data sovereignty</a>« for digitaljournal.com:</p>
+<blockquote>
+<p><strong>Does this affect the federal government and military?</strong>
+Yes.</p>
+<p>It appears that it does not matter if the target is an individual, organization, or government. As long as the legal request is considered valid in the United States, the target or location of the data does not matter.</p>
+<p>As an example, the Department of National Defence and Canadian Armed Forces make significant use of Microsoft 365. They have their own defence-tailored instance called Defence 365, which serves as a common cloud infrastructure for collaboration across DND/CAF, with stakeholders and other government departments.</p>
+<p>In theory, any data on or using Microsoft or a U.S.-based organization’s products and infrastructure which is not isolated from the Internet could be subpoenaed by the United States government.</p>
+<p>The current United States administration has shown to base a significant amount of its foreign and economic policy on dubious or false pretenses with little basis in rational, informed evidence or reality. As a result, we cannot expect that all legal requests received by Microsoft or other tech giants will be evidence-based or rational.</p>
+<p>Thus, this revelation represents a significant risk to the Government of Canada and its military.</p>
+</blockquote>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>access to keys</title>
+      <link>https://maik.io/en/notes/2025-07-22-access-to-keys/</link>
+      <pubDate>Tue, 22 Jul 2025 05:54:03 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2025-07-22-access-to-keys/</guid>
+      <description>&lt;p&gt;Ellen Nakashima, Yvonne Wingett Sanchez and Joseph Menn write in »&lt;a href=&#34;https://www.washingtonpost.com/technology/2025/07/20/microsoft-sharepoint-hack/&#34; title=&#34;Global hack on Microsoft product hits U.S., state agencies, researchers say - The Washington Post&#34; target=&#34;_blank&#34; &gt;Global hack on Microsoft product hits U.S., state agencies, researchers say&lt;/a&gt;« for washingtonpost.com:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;What’s also alarming, researchers said, is that the hackers have gained access to keys that may allow them to regain entry even after a system is patched.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Once again, a security vulnerability in Microsoft&amp;rsquo;s software was exploited. And of course: no system is completely secure. But when almost everyone uses the same software, a single flaw becomes a widespread risk. That&amp;rsquo;s exactly the case with Microsoft Office, SharePoint, or Windows.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Ellen Nakashima, Yvonne Wingett Sanchez and Joseph Menn write in »<a href="https://www.washingtonpost.com/technology/2025/07/20/microsoft-sharepoint-hack/" title="Global hack on Microsoft product hits U.S., state agencies, researchers say - The Washington Post" target="_blank" >Global hack on Microsoft product hits U.S., state agencies, researchers say</a>« for washingtonpost.com:</p>
+<blockquote>
+<p>What’s also alarming, researchers said, is that the hackers have gained access to keys that may allow them to regain entry even after a system is patched.</p>
+</blockquote>
+<p>Once again, a security vulnerability in Microsoft&rsquo;s software was exploited. And of course: no system is completely secure. But when almost everyone uses the same software, a single flaw becomes a widespread risk. That&rsquo;s exactly the case with Microsoft Office, SharePoint, or Windows.</p>
+<p>That such dominant software poses a security problem is no accident, but a direct consequence of market concentration. A monoculture system is efficient, but fragile. Microsoft&rsquo;s position in the market is not the result of superior technology, but of decades of dependency.</p>
+<p>Digital sovereignty begins with diversity. Anyone who seriously talks about security must also talk about alternatives—and use them. Because only a diverse market truly makes attacks harder.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>StatiCrypt</title>
+      <link>https://maik.io/en/notes/2023-05-01-staticrypt/</link>
+      <pubDate>Mon, 01 May 2023 16:34:33 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2023-05-01-staticrypt/</guid>
+      <description>&lt;p&gt;With &lt;a href=&#34;https://robinmoisson.github.io/staticrypt&#34; target=&#34;_blank&#34; &gt;StatiCrypt&lt;/a&gt; you can encrypt static HTML pages. That way they can only be viewed after entering a password.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://robinmoisson.github.io/staticrypt&#34; target=&#34;_blank&#34; &gt;StatiCrypt - Password protect static HTML&lt;/a&gt;:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;StatiCrypt uses AES-256 with WebCrypto to encrypt your html string with your long password, in your browser (client side).
+Download your encrypted string in a HTML page with a password prompt you can upload anywhere (see example).&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;The text was automatically translated from German into English. The German quotations were also translated in sense.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>With <a href="https://robinmoisson.github.io/staticrypt" target="_blank" >StatiCrypt</a> you can encrypt static HTML pages. That way they can only be viewed after entering a password.</p>
+<p><a href="https://robinmoisson.github.io/staticrypt" target="_blank" >StatiCrypt - Password protect static HTML</a>:</p>
+<blockquote>
+<p>StatiCrypt uses AES-256 with WebCrypto to encrypt your html string with your long password, in your browser (client side).
+Download your encrypted string in a HTML page with a password prompt you can upload anywhere (see example).</p>
+</blockquote>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

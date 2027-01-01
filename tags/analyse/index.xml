@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>analyse on maik.io</title>
+    <link>https://maik.io/tags/analyse/</link>
+    <description>Recent content in analyse on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Mon, 01 May 2023 22:03:47 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/analyse/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Voller Tippfehler</title>
+      <link>https://maik.io/notes/2023-05-01-voller-tippfehler/</link>
+      <pubDate>Mon, 01 May 2023 22:03:47 +0200</pubDate>
+      <guid>https://maik.io/notes/2023-05-01-voller-tippfehler/</guid>
+      <description>&lt;p&gt;Heute hatte ich im Auto mit meinem Schwager eine Diskussion darüber, wie man maschinell generierte Texte erkennen könnte. Meine Vermutung waren Rechtschreibfehler beziehungsweise – der Klassiker – falsche Kommatasetzung.&lt;/p&gt;
+&lt;p&gt;Zu Hause angekommen musste ich doch noch mal goo­geln und fand folgenden aufschlussreichen Artikel.&lt;/p&gt;
+&lt;p&gt;Melissa Heikkiläschreibt in »&lt;a href=&#34;https://www.heise.de/hintergrund/Wie-man-KI-generierte-Texte-erkennen-kann-7434812.html&#34; title=&#34;Wie man KI-generierte Texte erkennen kann&#34; target=&#34;_blank&#34; &gt;Wie man KI-generierte Texte erkennen kann&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Doch in Wirklichkeit sind von Menschen geschriebene Texte eher voller Tippfehler bei gleichzeitig hoher Variabilität. Sie enthalten oft verschiedene Stile und Slangbegriffe. &amp;ldquo;Sprachmodelle generieren hingegen sehr, sehr selten Tippfehler. Sie sind viel besser darin, perfekte Texte zu generieren&amp;rdquo;, sagt Ippolito. Und: &amp;ldquo;Ein Tippfehler im Text ist eigentlich ein sehr guter Indikator dafür, dass er von Menschen geschrieben wurde.&amp;rdquo;&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Heute hatte ich im Auto mit meinem Schwager eine Diskussion darüber, wie man maschinell generierte Texte erkennen könnte. Meine Vermutung waren Rechtschreibfehler beziehungsweise – der Klassiker – falsche Kommatasetzung.</p>
+<p>Zu Hause angekommen musste ich doch noch mal goo­geln und fand folgenden aufschlussreichen Artikel.</p>
+<p>Melissa Heikkiläschreibt in »<a href="https://www.heise.de/hintergrund/Wie-man-KI-generierte-Texte-erkennen-kann-7434812.html" title="Wie man KI-generierte Texte erkennen kann" target="_blank" >Wie man KI-generierte Texte erkennen kann</a>« für heise.de:</p>
+<blockquote>
+<p>Doch in Wirklichkeit sind von Menschen geschriebene Texte eher voller Tippfehler bei gleichzeitig hoher Variabilität. Sie enthalten oft verschiedene Stile und Slangbegriffe. &ldquo;Sprachmodelle generieren hingegen sehr, sehr selten Tippfehler. Sie sind viel besser darin, perfekte Texte zu generieren&rdquo;, sagt Ippolito. Und: &ldquo;Ein Tippfehler im Text ist eigentlich ein sehr guter Indikator dafür, dass er von Menschen geschrieben wurde.&rdquo;</p>
+</blockquote>
+<blockquote>
+<p>Scott Aaronson, Informatiker an der University of Texas, der ein Jahr lang selbst als Forscher bei OpenAI tätig war, hat außerdem eine Form von Wasserzeichen für längere Texte entwickelt, die von Modellen wie GPT-3 generiert wurden. &ldquo;Das ist ein ansonsten unauffälliges geheimes Signal in der Wortwahl, mit dem man später beweisen kann, dass es von GPT stammt&rdquo;, erläutert er in seinem Blog. Ein Sprecher von OpenAI bestätigte, dass das Unternehmen selbst an Wasserzeichen für computergenerierte Texte arbeitet. Außerdem besagten seine Geschäftsbedingungen, dass Benutzer von der KI generierten Text deutlich kennzeichnen sollten: &ldquo;Und zwar so, dass das niemand übersehen oder missverstehen kann.&rdquo;</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

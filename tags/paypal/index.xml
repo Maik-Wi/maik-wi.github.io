@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>paypal on maik.io</title>
+    <link>https://maik.io/tags/paypal/</link>
+    <description>Recent content in paypal on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Sun, 26 Feb 2012 23:00:00 +0000</lastBuildDate>
+    <atom:link href="https://maik.io/tags/paypal/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Mein Mac ist sauber</title>
+      <link>https://maik.io/notes/2012-02-26-mein-mac-ist-sauber/</link>
+      <pubDate>Sun, 26 Feb 2012 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2012-02-26-mein-mac-ist-sauber/</guid>
+      <description>&lt;p&gt;Es kommt zwar nicht oft vor, aber manchmal gibt es auch unter Mac OS X Schadsoftware. Eine aktuelle Bedrohung geht von Flashback.G aus, welches eure Passwörter haben will. Am liebsten hat es die Zugangsdaten von PayPal oder zu eurer Bank.&lt;/p&gt;
+&lt;p&gt;Zutritt verschafft sich die Software über eine Sicherheitslücke bei veralteten Java-Installationen und schreibt dann alles mit, was ihr so in eure Tastatur hämmert. Außerdem soll die Software andere Apps wie Safari, Chrome oder Skype manipulieren.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Es kommt zwar nicht oft vor, aber manchmal gibt es auch unter Mac OS X Schadsoftware. Eine aktuelle Bedrohung geht von Flashback.G aus, welches eure Passwörter haben will. Am liebsten hat es die Zugangsdaten von PayPal oder zu eurer Bank.</p>
+<p>Zutritt verschafft sich die Software über eine Sicherheitslücke bei veralteten Java-Installationen und schreibt dann alles mit, was ihr so in eure Tastatur hämmert. Außerdem soll die Software andere Apps wie Safari, Chrome oder Skype manipulieren.</p>
+<p>Keine Panik, ihr könnt ziemlich leicht herausfinden, ob ihr betroffen seid. Ladet euch einfach den kostenfreien Virenscanner „VirusBarrier Express von Intego“ aus dem Mac App Store runter und lasst eure gesamte Festplatte abscannen.</p>
+<p>Als nächstes prüft ihr, ob euer Mac alle Updates bekommen hat, die er so braucht. Klickt dazu einfach auf den Apfel links oben und auf „Softwareaktualisierung…“. Euer Mac sucht nun nach möglichen Updates und will diese im Anschluss ggf. auch installieren. Wenn das alles getan ist, seid ihr auf der sicheren Seite.</p>
+<p><strong>UPDATE:</strong> Inzwischen gibt es ein kostenfreies Tool, das es ermöglicht herauszufinden, ob man betroffen ist. Laden könnt ihr das Tool <a href="https://github.com/jils/FlashbackChecker/wiki" target="_blank" >hier</a>, der Rest erklärt sich von selbst.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

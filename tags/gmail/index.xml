@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>gmail on maik.io</title>
+    <link>https://maik.io/tags/gmail/</link>
+    <description>Recent content in gmail on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Wed, 26 May 2010 00:00:00 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/gmail/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Spamfilter von GMail deaktivieren</title>
+      <link>https://maik.io/notes/2010-05-26-spamfilter-von-gmail-deaktivieren/</link>
+      <pubDate>Wed, 26 May 2010 00:00:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2010-05-26-spamfilter-von-gmail-deaktivieren/</guid>
+      <description>&lt;p&gt;Immer wieder werde ich gefragt, wie man den Spamfilter in &lt;a href=&#34;http://mail.google.com/mail/?hl=de&#34; target=&#34;_blank&#34; &gt;Google Mail&lt;/a&gt;  deaktivieren kann. Es scheint, als sei dieser &amp;ldquo;Trick&amp;rdquo; noch nicht allen bekannt, aber keine Sorge, ich teile gerne mein Wissen darüber, wie man den Filter umgehen kann.&lt;/p&gt;
+&lt;p&gt;Persönlich fand ich den Google-Spamfilter manchmal etwas zu aggressiv. Es kam vor, dass wichtige E-Mails im Spamordner landeten, was für Verwirrung sorgte. Aber anstatt uns damit abzufinden, gibt es tatsächlich einen kleinen &amp;ldquo;Trick&amp;rdquo;, um den Filter zu umgehen und die volle Kontrolle über unsere E-Mails zurückzugewinnen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Immer wieder werde ich gefragt, wie man den Spamfilter in <a href="http://mail.google.com/mail/?hl=de" target="_blank" >Google Mail</a>  deaktivieren kann. Es scheint, als sei dieser &ldquo;Trick&rdquo; noch nicht allen bekannt, aber keine Sorge, ich teile gerne mein Wissen darüber, wie man den Filter umgehen kann.</p>
+<p>Persönlich fand ich den Google-Spamfilter manchmal etwas zu aggressiv. Es kam vor, dass wichtige E-Mails im Spamordner landeten, was für Verwirrung sorgte. Aber anstatt uns damit abzufinden, gibt es tatsächlich einen kleinen &ldquo;Trick&rdquo;, um den Filter zu umgehen und die volle Kontrolle über unsere E-Mails zurückzugewinnen.</p>
+<p>Folge einfach diesen einfachen Schritten:</p>
+<ol>
+<li><strong>Einloggen</strong>: Öffne die Google Mail Weboberfläche und logge dich in deinen Account ein.</li>
+<li><strong>Einstellungen aufrufen</strong>: Klicke oben rechts auf die Schaltfläche &ldquo;Einstellungen&rdquo;.</li>
+<li><strong>Filter-Menü öffnen</strong>: Gehe zum Reiter &ldquo;Filter&rdquo;.</li>
+<li><strong>Neuen Filter erstellen</strong>: Klicke auf die Option, einen neuen Filter zu erstellen.</li>
+<li><strong>Filterkriterien eingeben</strong>: Gib im Feld &ldquo;Mit diesen Wörtern:&rdquo; den Befehl <code>in:spam</code> ein. Die anderen Felder bleiben leer.</li>
+<li><strong>Weiter zum nächsten Schritt</strong>: Klicke auf &ldquo;Nächster Schritt&rdquo;.</li>
+<li><strong>Spam-Verhalten anpassen</strong>: Setze ein Häkchen bei &ldquo;Niemals als Spam einstufen&rdquo;.</li>
+<li><strong>Änderungen speichern</strong>: Klicke abschließend auf &ldquo;Speichern&rdquo;.</li>
+</ol>
+<p>Voilà! Dein Spamfilter ist nun deaktiviert und du erhältst alle deine E-Mails direkt in deinem Posteingang.</p>
+<p>Es ist jedoch wichtig zu beachten, dass du nun selbst die Verantwortung für die Überprüfung und Sortierung deiner E-Mails übernehmen musst. Stelle sicher, dass du auch deine E-Mail-Clients wie <a href="http://de.wikipedia.org/wiki/Outlook" target="_blank" >Outlook</a>, <a href="http://de.wikipedia.org/wiki/Apple_mail" target="_blank" >Mail</a> oder <a href="http://de.wikipedia.org/wiki/Mozilla_Thunderbird" target="_blank" >Thunderbird</a>  entsprechend einstellst, um Spamfilter zu verwenden.</p>
+<p>Wenn du noch Fragen hast oder Hilfe benötigst, stehe ich gerne zur Verfügung. Lass uns gemeinsam eine stressfreie E-Mail-Erfahrung genießen!</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Spamfilter von GMail deaktivieren</title>
+      <link>https://maik.io/notes/2010-05-25-spamfilter-von-gmail-deaktivieren/</link>
+      <pubDate>Tue, 25 May 2010 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2010-05-25-spamfilter-von-gmail-deaktivieren/</guid>
+      <description>&lt;p&gt;Ich dachte eigentlich, der “Trick” sei bekannt, aber trotzdem fragen mich Leute, wo sie den Spamfilter von &lt;a href=&#34;http://mail.google.com/mail/?hl=de&#34; target=&#34;_blank&#34; &gt;GoogleMail&lt;/a&gt; deaktivieren können.&lt;/p&gt;
+&lt;p&gt;Ich selbst finde auch, dass der Google-Spamfilter etwas zu stark aussortiert. Oft bekam ich Mails nicht, weil sie im Spamordner lagen. Leider kann man den Filter nicht wirklich verfeinern, sondern muss entweder damit leben oder ihn (durch einen Trick) deaktivieren.&lt;/p&gt;
+&lt;p&gt;Also, los geht&amp;rsquo;s, was ist zu tun?&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Logg dich in die GoogleMail-Weboberfläche ein –&amp;gt; &lt;a href=&#34;https://www.google.com/accounts/ServiceLogin?service=mail&amp;amp;passive=true&amp;amp;rm=false&amp;amp;continue=http%3A%2F%2Fmail.google.com%2Fmail%2F%3Fhl%3Dde&amp;amp;tab=wm&amp;amp;ui=html&amp;amp;zy=l&amp;amp;bsv=1eic6yu9oa4y3&amp;amp;scc=1&amp;amp;ltmpl=default&amp;amp;ltmplcache=2&amp;amp;hl=de&#34; target=&#34;_blank&#34; &gt;Link zum Login&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Klicke oben rechts auf &lt;strong&gt;Einstellungen&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;Gehe nun auf den Reiter &lt;strong&gt;Filter&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;Klicke auf &lt;strong&gt;Neuen Filter erstellen&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;Im Feld für &lt;strong&gt;„Mit diesen Wörtern:“&lt;/strong&gt; gibst du folgendes ein: &lt;strong&gt;in:spam&lt;/strong&gt; , die anderen Felder bleiben leer&lt;/li&gt;
+&lt;li&gt;Klicke nun auf &lt;strong&gt;Nächster Schritt&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;Mache einen Haken bei &lt;strong&gt;Niemals als Spam einstufen&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;Nun nur noch &lt;strong&gt;Speichern&lt;/strong&gt; und fertig&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Du solltest aber beachten, dass du nun alle Nachrichten erhältst. Stelle deinen Client (&lt;a href=&#34;http://de.wikipedia.org/wiki/Outlook&#34; target=&#34;_blank&#34; &gt;Outlook&lt;/a&gt;, &lt;a href=&#34;http://de.wikipedia.org/wiki/Apple_mail&#34; target=&#34;_blank&#34; &gt;Mail&lt;/a&gt;, &lt;a href=&#34;http://de.wikipedia.org/wiki/Mozilla_Thunderbird&#34; target=&#34;_blank&#34; &gt;Thunderbird&lt;/a&gt; usw.) so ein, dass diese die Mails nach Spamfiltern sortieren.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Ich dachte eigentlich, der “Trick” sei bekannt, aber trotzdem fragen mich Leute, wo sie den Spamfilter von <a href="http://mail.google.com/mail/?hl=de" target="_blank" >GoogleMail</a> deaktivieren können.</p>
+<p>Ich selbst finde auch, dass der Google-Spamfilter etwas zu stark aussortiert. Oft bekam ich Mails nicht, weil sie im Spamordner lagen. Leider kann man den Filter nicht wirklich verfeinern, sondern muss entweder damit leben oder ihn (durch einen Trick) deaktivieren.</p>
+<p>Also, los geht&rsquo;s, was ist zu tun?</p>
+<ul>
+<li>Logg dich in die GoogleMail-Weboberfläche ein –&gt; <a href="https://www.google.com/accounts/ServiceLogin?service=mail&amp;passive=true&amp;rm=false&amp;continue=http%3A%2F%2Fmail.google.com%2Fmail%2F%3Fhl%3Dde&amp;tab=wm&amp;ui=html&amp;zy=l&amp;bsv=1eic6yu9oa4y3&amp;scc=1&amp;ltmpl=default&amp;ltmplcache=2&amp;hl=de" target="_blank" >Link zum Login</a></li>
+<li>Klicke oben rechts auf <strong>Einstellungen</strong></li>
+<li>Gehe nun auf den Reiter <strong>Filter</strong></li>
+<li>Klicke auf <strong>Neuen Filter erstellen</strong></li>
+<li>Im Feld für <strong>„Mit diesen Wörtern:“</strong> gibst du folgendes ein: <strong>in:spam</strong> , die anderen Felder bleiben leer</li>
+<li>Klicke nun auf <strong>Nächster Schritt</strong></li>
+<li>Mache einen Haken bei <strong>Niemals als Spam einstufen</strong></li>
+<li>Nun nur noch <strong>Speichern</strong> und fertig</li>
+</ul>
+<p>Du solltest aber beachten, dass du nun alle Nachrichten erhältst. Stelle deinen Client (<a href="http://de.wikipedia.org/wiki/Outlook" target="_blank" >Outlook</a>, <a href="http://de.wikipedia.org/wiki/Apple_mail" target="_blank" >Mail</a>, <a href="http://de.wikipedia.org/wiki/Mozilla_Thunderbird" target="_blank" >Thunderbird</a> usw.) so ein, dass diese die Mails nach Spamfiltern sortieren.</p>
+<p>Solltet ihr noch Fragen haben, immer her damit.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

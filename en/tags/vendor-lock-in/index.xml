@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>vendor lock-in on maik.io</title>
+    <link>https://maik.io/en/tags/vendor-lock-in/</link>
+    <description>Recent content in vendor lock-in on maik.io</description>
+    <generator>maik.io</generator>
+    <language>en</language>
+    <lastBuildDate>Tue, 13 Jan 2026 20:11:53 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/en/tags/vendor-lock-in/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Open RAN für technische Souveränität</title>
+      <link>https://maik.io/en/notes/2026-01-13-open-ran-fuer-technische-souveraenitaet/</link>
+      <pubDate>Tue, 13 Jan 2026 20:11:53 +0200</pubDate>
+      <guid>https://maik.io/en/notes/2026-01-13-open-ran-fuer-technische-souveraenitaet/</guid>
+      <description>&lt;p&gt;Today I looked into Open RAN to understand the technology behind it and why the topic has been discussed politically for around five years.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://de.wikipedia.org/wiki/Funkzugangsnetz&#34; title=&#34;Funkzugangsnetz – Wikipedia&#34; target=&#34;_blank&#34; &gt;Open RAN&lt;/a&gt; refers to an open approach to the radio access network in 5G mobile communications. Central network functions are decoupled from one another and connected via standardized interfaces. As a result, network operators are no longer tied to a single manufacturer. Hardware and software from different vendors can be combined and replaced as needed.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Today I looked into Open RAN to understand the technology behind it and why the topic has been discussed politically for around five years.</p>
+<p><a href="https://de.wikipedia.org/wiki/Funkzugangsnetz" title="Funkzugangsnetz – Wikipedia" target="_blank" >Open RAN</a> refers to an open approach to the radio access network in 5G mobile communications. Central network functions are decoupled from one another and connected via standardized interfaces. As a result, network operators are no longer tied to a single manufacturer. Hardware and software from different vendors can be combined and replaced as needed.</p>
+<p>This is where the connection to digital sovereignty lies. Operating critical network infrastructure requires control over technology, supply chains, and further development. Closed systems create dependencies that are difficult to resolve. Open RAN reduces this vendor lock-in and enables freedom of choice. Individual components can be replaced without rebuilding the entire network. Vendors can be changed if economic, security-related, or political reasons make this necessary.</p>
+<p>A broad deployment of Open RAN is therefore considered a suitable path forward. Open interfaces promote competition, lower market entry barriers, and encourage innovation. Above all, they ensure interchangeability and reduce structural dependencies. Digital sovereignty is thereby strengthened and made technically achievable.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

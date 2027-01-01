@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>static site generators on maik.io</title>
+    <link>https://maik.io/tags/static-site-generators/</link>
+    <description>Recent content in static site generators on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Mon, 22 Apr 2024 17:43:00 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/static-site-generators/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>HugoMods</title>
+      <link>https://maik.io/notes/2024-04-22-hugomods/</link>
+      <pubDate>Mon, 22 Apr 2024 17:43:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-04-22-hugomods/</guid>
+      <description>&lt;p&gt;Wer das CMS &lt;a href=&#34;https://gohugo.io&#34; target=&#34;_blank&#34; &gt;Hugo&lt;/a&gt; einsetzt, dem sei &lt;a href=&#34;https://hugomods.com/&#34; title=&#34;HugoMods | Hugo Modules and Tools&#34; target=&#34;_blank&#34; &gt;HugoMods&lt;/a&gt; empfohlen. Hier werden Tools und Plugins für das Content-Management-System gebündelt.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Wer das CMS <a href="https://gohugo.io" target="_blank" >Hugo</a> einsetzt, dem sei <a href="https://hugomods.com/" title="HugoMods | Hugo Modules and Tools" target="_blank" >HugoMods</a> empfohlen. Hier werden Tools und Plugins für das Content-Management-System gebündelt.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Externe Umleitung in Hugo</title>
+      <link>https://maik.io/notes/2023-12-17-externe-umleitung-in-hugo/</link>
+      <pubDate>Sun, 17 Dec 2023 10:55:00 +0200</pubDate>
+      <guid>https://maik.io/notes/2023-12-17-externe-umleitung-in-hugo/</guid>
+      <description>&lt;p&gt;Als Blogger hatte ich heute den Wunsch, URLs, die auf ein Unterverzeichnis zeigen, auch extern umzuleiten.&lt;/p&gt;
+&lt;p&gt;In dem Blogpost »&lt;a href=&#34;https://dannorth.net/hugo-redirects/#the-solution&#34; title=&#34;Using Hugo as a redirect service&#34; target=&#34;_blank&#34; &gt;Using Hugo as a redirect service&lt;/a&gt;« von Daniel Terhorst-North stieß ich auf eine super schlanke Lösung.&lt;/p&gt;
+&lt;p&gt;Um dies zu erreichen, muss die folgende Datei im Theme-Ordner angelegt werden: &lt;code&gt;/layouts/redirect/single.html&lt;/code&gt;.&lt;/p&gt;
+&lt;p&gt;Der Datei muss der folgende Quellcode hinzugefügt werden:&lt;/p&gt;
+&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;{{- template &amp;#34;_internal/alias.html&amp;#34; (dict &amp;#34;Permalink&amp;#34; .Params.target) -}}
+&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;Nun kann man eine Datei erstellen und die Weiterleitung mit den folgenden vier Zeilen definieren. Dabei bestimmt der Dateiname auch das Verzeichnis der Quell-URL:&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Als Blogger hatte ich heute den Wunsch, URLs, die auf ein Unterverzeichnis zeigen, auch extern umzuleiten.</p>
+<p>In dem Blogpost »<a href="https://dannorth.net/hugo-redirects/#the-solution" title="Using Hugo as a redirect service" target="_blank" >Using Hugo as a redirect service</a>« von Daniel Terhorst-North stieß ich auf eine super schlanke Lösung.</p>
+<p>Um dies zu erreichen, muss die folgende Datei im Theme-Ordner angelegt werden: <code>/layouts/redirect/single.html</code>.</p>
+<p>Der Datei muss der folgende Quellcode hinzugefügt werden:</p>
+<pre tabindex="0"><code>{{- template &#34;_internal/alias.html&#34; (dict &#34;Permalink&#34; .Params.target) -}}
+</code></pre><p>Nun kann man eine Datei erstellen und die Weiterleitung mit den folgenden vier Zeilen definieren. Dabei bestimmt der Dateiname auch das Verzeichnis der Quell-URL:</p>
+<pre tabindex="0"><code>---
+type: redirect
+target: https://google.de
+---
+</code></pre>]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>noindex &amp; nofollow in Grav</title>
+      <link>https://maik.io/notes/2020-03-16-noindex-nofollow-in-grav/</link>
+      <pubDate>Mon, 16 Mar 2020 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2020-03-16-noindex-nofollow-in-grav/</guid>
+      <description>&lt;p&gt;Da die Anweisungen in meiner &lt;code&gt;robots.txt&lt;/code&gt; oft ignoriert werden, wollte ich das &lt;code&gt;noindex&lt;/code&gt;-Attribut in mein kleines Blog einbauen. Ich experimentierte also mit &lt;code&gt;page.find()&lt;/code&gt;, fand nach kurzem Googeln aber eine &lt;a href=&#34;https://discourse.getgrav.org/t/no-follow-no-index/1029&#34; target=&#34;_blank&#34; &gt;schönere und viel einfachere Lösung&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Einfach folgenden Code in den Kopfteil der Seite packen.&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-twig&#34; data-lang=&#34;twig&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;cp&#34;&gt;{%&lt;/span&gt; &lt;span class=&#34;k&#34;&gt;if&lt;/span&gt; &lt;span class=&#34;nv&#34;&gt;header.robots&lt;/span&gt; &lt;span class=&#34;cp&#34;&gt;%}&lt;/span&gt;&lt;span class=&#34;x&#34;&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;x&#34;&gt;    
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;cp&#34;&gt;{%&lt;/span&gt; &lt;span class=&#34;k&#34;&gt;endif&lt;/span&gt; &lt;span class=&#34;cp&#34;&gt;%}&lt;/span&gt;&lt;span class=&#34;x&#34;&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Und für jede Seite, die vom Crawler durch Google ausgeschlossen werden soll, &lt;code&gt;robots: noindex,nofollow&lt;/code&gt; in die Markdowndatei des Blogposts schreiben.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Da die Anweisungen in meiner <code>robots.txt</code> oft ignoriert werden, wollte ich das <code>noindex</code>-Attribut in mein kleines Blog einbauen. Ich experimentierte also mit <code>page.find()</code>, fand nach kurzem Googeln aber eine <a href="https://discourse.getgrav.org/t/no-follow-no-index/1029" target="_blank" >schönere und viel einfachere Lösung</a>.</p>
+<p>Einfach folgenden Code in den Kopfteil der Seite packen.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-twig" data-lang="twig"><span class="line"><span class="cl"><span class="cp">{%</span> <span class="k">if</span> <span class="nv">header.robots</span> <span class="cp">%}</span><span class="x">
+</span></span></span><span class="line"><span class="cl"><span class="x">    
+</span></span></span><span class="line"><span class="cl"><span class="cp">{%</span> <span class="k">endif</span> <span class="cp">%}</span><span class="x">
+</span></span></span></code></pre></div><p>Und für jede Seite, die vom Crawler durch Google ausgeschlossen werden soll, <code>robots: noindex,nofollow</code> in die Markdowndatei des Blogposts schreiben.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

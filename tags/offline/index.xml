@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>offline on maik.io</title>
+    <link>https://maik.io/tags/offline/</link>
+    <description>Recent content in offline on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Sat, 13 Dec 2025 11:44:38 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/offline/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Backup-System für iOS</title>
+      <link>https://maik.io/notes/2025-12-13-backup-system-fuer-ios/</link>
+      <pubDate>Sat, 13 Dec 2025 11:44:38 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-12-13-backup-system-fuer-ios/</guid>
+      <description>&lt;p&gt;Der User &lt;a href=&#34;https://github.com/giovi321&#34; target=&#34;_blank&#34; &gt;giovi321&lt;/a&gt; hat ein Gadget entwickelt, das als &lt;a href=&#34;https://github.com/giovi321/ios-backup-machine&#34; title=&#34;GitHub - giovi321/ios-backup-machine: Offline, portable and automatic iPhone backup system&#34; target=&#34;_blank&#34; &gt;Backup-System für iOS&lt;/a&gt; gedacht ist. Es funktioniert offline und kommt ohne iCloud oder iTunes aus. Als Hardware-Hacker-Projekt für die Weihnachtszeit könnte das für manche interessant sein.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Der User <a href="https://github.com/giovi321" target="_blank" >giovi321</a> hat ein Gadget entwickelt, das als <a href="https://github.com/giovi321/ios-backup-machine" title="GitHub - giovi321/ios-backup-machine: Offline, portable and automatic iPhone backup system" target="_blank" >Backup-System für iOS</a> gedacht ist. Es funktioniert offline und kommt ohne iCloud oder iTunes aus. Als Hardware-Hacker-Projekt für die Weihnachtszeit könnte das für manche interessant sein.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

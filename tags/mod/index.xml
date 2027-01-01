@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>mod on maik.io</title>
+    <link>https://maik.io/tags/mod/</link>
+    <description>Recent content in mod on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Wed, 05 May 2021 19:05:00 +0000</lastBuildDate>
+    <atom:link href="https://maik.io/tags/mod/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>MacBook Pi</title>
+      <link>https://maik.io/notes/2021-05-05-macbook-pi/</link>
+      <pubDate>Wed, 05 May 2021 19:05:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2021-05-05-macbook-pi/</guid>
+      <description>&lt;p&gt;Der User &lt;a href=&#34;https://www.reddit.com/user/littlespleen/&#34; target=&#34;_blank&#34; &gt;littlespleen&lt;/a&gt; hat auf &lt;a href=&#34;https://www.reddit.com/r/raspberry_pi/comments/n4xzd0/macbook_pi_from_an_old_a1181_and_rpi4/&#34; title=&#34;Macbook Pi from an old A1181 and rpi4&#34; target=&#34;_blank&#34; &gt;reddit.net&lt;/a&gt; ein Projekt vorgestellt, bei dem er einen Raspberry Pi 4 in ein altes MacBook eingebaut hat.&lt;/p&gt;
+&lt;p&gt;Das Display steuert er mittels Controller-Board an, im CD-Laufwerk steckt eine Verlängerung des Kartenlesers.&lt;br&gt;
+Den Power-Button hat er mit den GPIO-Pins verbunden, und der Strom kommt aus einem kleinen Akku beziehungsweise von einem USB-C-Ladekabel.&lt;/p&gt;
+&lt;p&gt;Auf &lt;a href=&#34;https://youtu.be/q96JgvMsuWc&#34; target=&#34;_blank&#34; &gt;YouTube&lt;/a&gt; gibt es auch noch ein Video dazu. Ziemlich cool.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Der User <a href="https://www.reddit.com/user/littlespleen/" target="_blank" >littlespleen</a> hat auf <a href="https://www.reddit.com/r/raspberry_pi/comments/n4xzd0/macbook_pi_from_an_old_a1181_and_rpi4/" title="Macbook Pi from an old A1181 and rpi4" target="_blank" >reddit.net</a> ein Projekt vorgestellt, bei dem er einen Raspberry Pi 4 in ein altes MacBook eingebaut hat.</p>
+<p>Das Display steuert er mittels Controller-Board an, im CD-Laufwerk steckt eine Verlängerung des Kartenlesers.<br>
+Den Power-Button hat er mit den GPIO-Pins verbunden, und der Strom kommt aus einem kleinen Akku beziehungsweise von einem USB-C-Ladekabel.</p>
+<p>Auf <a href="https://youtu.be/q96JgvMsuWc" target="_blank" >YouTube</a> gibt es auch noch ein Video dazu. Ziemlich cool.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

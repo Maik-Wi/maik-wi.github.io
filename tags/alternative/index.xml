@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>alternative on maik.io</title>
+    <link>https://maik.io/tags/alternative/</link>
+    <description>Recent content in alternative on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Mon, 01 Jun 2026 12:26:23 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/alternative/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Nicht submandantenfähig</title>
+      <link>https://maik.io/notes/2026-06-01-nicht-submandantenfaehig/</link>
+      <pubDate>Mon, 01 Jun 2026 12:26:23 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-06-01-nicht-submandantenfaehig/</guid>
+      <description>&lt;p&gt;Elena Metz schreibt in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/zuerich-plant-praxistest-mit-open-desk&#34; title=&#34;Microsoft-Alternative: Zürich plant Praxistest mit Open Desk - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;Microsoft-Alternative: Zürich plant Praxistest mit Open Desk&lt;/a&gt;« für background.tagesspiegel.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Kritisch sehen die Autor:innen außerdem, dass Open Desk nicht submandantenfähig ist, was bedeutet, dass Unterorganisationen oder Tochtergesellschaften nicht als in sich geschlossene Einheiten in einer einzigen Software-Instanz abgebildet und verwaltet werden können. Das System kann so nicht automatisiert wachsen (skalieren), Onboarding und Wartung werden aufwendiger.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Die Funktion steht seit Langem auf der Roadmap des ZenDiS. Ein erfahrener Softwarearchitekt wies mich darauf hin, dass die Mandantentrennung möglicherweise entbehrlich ist, da Kubernetes die Trennung und das Ressourcenmanagement übernehmen könnte. Mir fehlt allerdings das Know-how, um das seriös bewerten zu können.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Elena Metz schreibt in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/zuerich-plant-praxistest-mit-open-desk" title="Microsoft-Alternative: Zürich plant Praxistest mit Open Desk - Tagesspiegel Background" target="_blank" >Microsoft-Alternative: Zürich plant Praxistest mit Open Desk</a>« für background.tagesspiegel.de:</p>
+<blockquote>
+<p>Kritisch sehen die Autor:innen außerdem, dass Open Desk nicht submandantenfähig ist, was bedeutet, dass Unterorganisationen oder Tochtergesellschaften nicht als in sich geschlossene Einheiten in einer einzigen Software-Instanz abgebildet und verwaltet werden können. Das System kann so nicht automatisiert wachsen (skalieren), Onboarding und Wartung werden aufwendiger.</p>
+</blockquote>
+<p>Die Funktion steht seit Langem auf der Roadmap des ZenDiS. Ein erfahrener Softwarearchitekt wies mich darauf hin, dass die Mandantentrennung möglicherweise entbehrlich ist, da Kubernetes die Trennung und das Ressourcenmanagement übernehmen könnte. Mir fehlt allerdings das Know-how, um das seriös bewerten zu können.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Dauerhaft konkurrenzfähig</title>
+      <link>https://maik.io/notes/2025-09-18-dauerhaft-konkurrenzfaehig/</link>
+      <pubDate>Thu, 18 Sep 2025 06:34:15 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-09-18-dauerhaft-konkurrenzfaehig/</guid>
+      <description>&lt;p&gt;Tagesspiegel Background schreibt in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/test-fuer-office-alternative-im-digitalministerium-startet&#34; title=&#34;Open Desk: Test für Office-Alternative im Digitalministerium startet - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;Open Desk: Test für Office-Alternative im Digitalministerium startet&lt;/a&gt;«:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;„Bevor wir damit die ganze Verwaltung beglücken, sollten wir ein Gefühl dafür bekommen, ob das wirklich die Lösung ist“, hatte Staatssekretär Thomas Jarzombek kürzlich beim Internet Governance Forum gesagt. Er sei ein großer Fan von Open Source, aber am Ende müssten die Dinge auch ans Laufen kommen. Der CDU-Politiker zeigte sich dabei skeptisch mit Blick auf die Lösung des Zendis. „Das ist eine Truppe, die mit 30 Mitarbeitern Microsoft schlagen soll.“ Das könne man für realistisch halten oder auch nicht. Jarzombek bezweifelte zudem, dass eine Lösung, die nur für die Verwaltung entwickelt wurde, dauerhaft konkurrenzfähig sein könne. Es brauche stattdessen womöglich Lösungen, die auch am Markt funktionieren. „Die Alternative zu closed source aus Amerika muss vielleicht auch mal closed source aus Europa sein“, sagte Jarzombek.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Tagesspiegel Background schreibt in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/test-fuer-office-alternative-im-digitalministerium-startet" title="Open Desk: Test für Office-Alternative im Digitalministerium startet - Tagesspiegel Background" target="_blank" >Open Desk: Test für Office-Alternative im Digitalministerium startet</a>«:</p>
+<blockquote>
+<p>„Bevor wir damit die ganze Verwaltung beglücken, sollten wir ein Gefühl dafür bekommen, ob das wirklich die Lösung ist“, hatte Staatssekretär Thomas Jarzombek kürzlich beim Internet Governance Forum gesagt. Er sei ein großer Fan von Open Source, aber am Ende müssten die Dinge auch ans Laufen kommen. Der CDU-Politiker zeigte sich dabei skeptisch mit Blick auf die Lösung des Zendis. „Das ist eine Truppe, die mit 30 Mitarbeitern Microsoft schlagen soll.“ Das könne man für realistisch halten oder auch nicht. Jarzombek bezweifelte zudem, dass eine Lösung, die nur für die Verwaltung entwickelt wurde, dauerhaft konkurrenzfähig sein könne. Es brauche stattdessen womöglich Lösungen, die auch am Markt funktionieren. „Die Alternative zu closed source aus Amerika muss vielleicht auch mal closed source aus Europa sein“, sagte Jarzombek.</p>
+</blockquote>
+<p>Ich habe Sorge um das ZenDiS und um openDesk.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Staatliche Microsoft-Alternative</title>
+      <link>https://maik.io/notes/2024-06-25-staatliche-microsoft-alternative/</link>
+      <pubDate>Tue, 25 Jun 2024 16:38:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-06-25-staatliche-microsoft-alternative/</guid>
+      <description>&lt;p&gt;Den Artikel »&lt;a href=&#34;https://www.heise.de/hintergrund/openDesk-Ob-die-staatliche-Microsoft-Alternative-eine-Chance-hat-9764072.html&#34; title=&#34;openDesk: Hat die staatliche Microsoft-Alternative eine Chance?&#34; target=&#34;_blank&#34; &gt;openDesk: Hat die staatliche Microsoft-Alternative eine Chance?&lt;/a&gt;« von Christian Wölbert lege ich hier ohne jeglichen Kommentar ab.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Den Artikel »<a href="https://www.heise.de/hintergrund/openDesk-Ob-die-staatliche-Microsoft-Alternative-eine-Chance-hat-9764072.html" title="openDesk: Hat die staatliche Microsoft-Alternative eine Chance?" target="_blank" >openDesk: Hat die staatliche Microsoft-Alternative eine Chance?</a>« von Christian Wölbert lege ich hier ohne jeglichen Kommentar ab.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

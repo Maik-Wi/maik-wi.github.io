@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>reader on maik.io</title>
+    <link>https://maik.io/tags/reader/</link>
+    <description>Recent content in reader on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Tue, 10 Nov 2026 18:24:35 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/reader/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Modern Miniflux Theme</title>
+      <link>https://maik.io/notes/2026-11-10-modern-miniflux-theme/</link>
+      <pubDate>Tue, 10 Nov 2026 18:24:35 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-11-10-modern-miniflux-theme/</guid>
+      <description>&lt;p&gt;Seit ich mein Feedbin-Abo gekündigt habe, nutze ich Miniflux als Backend. Der Dienst ist schlank, und sein Fokus liegt auf dem Lesen der Inhalte. Genau das schätze ich.&lt;/p&gt;
+&lt;p&gt;Am Design störte mich, dass die Oberfläche auf mich weder zeitgemäß wirkte noch den Inhalt in den Mittelpunkt stellte.&lt;/p&gt;
+&lt;p&gt;Miniflux unterstützt zum Glück eigenes CSS. Davon habe ich ausgiebig Gebrauch gemacht und das Theme deutlich angepasst.&lt;/p&gt;
+&lt;p&gt;Das neue Theme bringt folgende Vorteile mit.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Seit ich mein Feedbin-Abo gekündigt habe, nutze ich Miniflux als Backend. Der Dienst ist schlank, und sein Fokus liegt auf dem Lesen der Inhalte. Genau das schätze ich.</p>
+<p>Am Design störte mich, dass die Oberfläche auf mich weder zeitgemäß wirkte noch den Inhalt in den Mittelpunkt stellte.</p>
+<p>Miniflux unterstützt zum Glück eigenes CSS. Davon habe ich ausgiebig Gebrauch gemacht und das Theme deutlich angepasst.</p>
+<p>Das neue Theme bringt folgende Vorteile mit.</p>
+<ul>
+<li>Die Optik orientiert sich an Feedbin, sowohl hell als auch dunkel.</li>
+<li>Der Wechsel erfolgt automatisch über die Systemeinstellung.</li>
+<li>Die Hauptnavigation steht zentriert als Symbolleiste, Beschriftungen erscheinen nur beim aktiven Menüpunkt oder beim Überfahren mit der Maus.</li>
+<li>Artikel werden auf eine feste Lesebreite begrenzt, der Fließtext nutzt eine Serifenschrift, und der Titel steht zentriert.</li>
+<li>Die Aktionsleiste für den Artikel schwebt am unteren Rand.</li>
+<li>Der ausgewählte Eintrag in der Liste ist durch eine dünne Akzentkante markiert.</li>
+<li>Einstellungen, Tabellen und Formulare folgen einheitlichen Abständen und Rundungen.</li>
+<li>Unter 600 Pixel Bildschirmbreite passen sich Navigation, Tabellen und Dialoge an. Favicons, Schlagworte, Anhänge sowie Kategorie- und Lesezeitangaben im Artikelkopf sind ausgeblendet.</li>
+<li>Wenn das System reduzierte Bewegung verlangt, entfallen die Animationen.</li>
+</ul>
+<p>Hier sind ein paar Vorschaubilder:</p>
+<p><img loading="lazy" decoding="async" src="https://file.maik.io/2026/miniflux_theme_article_view_unread.png" alt="">
+
+<img loading="lazy" decoding="async" src="https://file.maik.io/2026/miniflux_theme_settings_article_with_images.png" alt="">
+
+<img loading="lazy" decoding="async" src="https://file.maik.io/2026/miniflux_theme_browser.png" alt="">
+</p>
+<p>Der CSS-Code und ein wenig JavaScript liegen in einem GitHub-Repository, damit ich Änderungen bei Bedarf schnell einspielen kann. Verbesserungsvorschläge nehme ich gerne über GitHub entgegen. Hier geht es zum Repo: <a href="https://github.com/Maik-Wi/modern-mini-flux-theme" target="_blank" >Maik-Wi/modern-mini-flux-theme</a></p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>BookLore</title>
+      <link>https://maik.io/notes/2025-11-15-booklore/</link>
+      <pubDate>Sat, 15 Nov 2025 11:38:26 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-11-15-booklore/</guid>
+      <description>&lt;p&gt;»&lt;a href=&#34;https://github.com/booklore-app/booklore&#34; title=&#34;GitHub - booklore-app/booklore: BookLore: A self-hosted, multi-user digital library with smart shelves, auto metadata, Kobo &amp;amp; KOReader sync, BookDrop imports, OPDS support, and a built-in reader for EPUB, PDF, and comics.&#34; target=&#34;_blank&#34; &gt;BookLore&lt;/a&gt;« ist eine moderne Open-Source-Webanwendung, die sich auf das Selbsthosting digitaler Bibliotheken spezialisiert. Sie verwaltet und öffnet E-Books, PDFs und Comics in einer zentralen Sammlung. Die Software erkennt Metadaten automatisch, bietet integrierte Lesefunktionen und unterstützt OPDS-Feeds sowie Geräte wie Kobo oder KOReader. Damit eignet sich BookLore als Alternative zu Calibre oder kommerziellen Diensten.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>»<a href="https://github.com/booklore-app/booklore" title="GitHub - booklore-app/booklore: BookLore: A self-hosted, multi-user digital library with smart shelves, auto metadata, Kobo &amp; KOReader sync, BookDrop imports, OPDS support, and a built-in reader for EPUB, PDF, and comics." target="_blank" >BookLore</a>« ist eine moderne Open-Source-Webanwendung, die sich auf das Selbsthosting digitaler Bibliotheken spezialisiert. Sie verwaltet und öffnet E-Books, PDFs und Comics in einer zentralen Sammlung. Die Software erkennt Metadaten automatisch, bietet integrierte Lesefunktionen und unterstützt OPDS-Feeds sowie Geräte wie Kobo oder KOReader. Damit eignet sich BookLore als Alternative zu Calibre oder kommerziellen Diensten.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Open RSS</title>
+      <link>https://maik.io/notes/2025-01-02-open-rss/</link>
+      <pubDate>Thu, 02 Jan 2025 22:44:34 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-01-02-open-rss/</guid>
+      <description>&lt;p&gt;Ein neuer Dienst sorgt derzeit für Aufsehen: »&lt;a href=&#34;https://openrss.org/&#34; target=&#34;_blank&#34; &gt;Open RSS&lt;/a&gt;«. Er wurde ins Leben gerufen, um das Web zugänglicher zu machen. Der Dienst ermöglicht es, RSS-Feeds auch für Websites zu abonnieren, die von Haus aus keine Feeds anbieten. Hinter dem Service steht eine gemeinnützige Organisation, die sich durch Spenden finanziert.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Ein neuer Dienst sorgt derzeit für Aufsehen: »<a href="https://openrss.org/" target="_blank" >Open RSS</a>«. Er wurde ins Leben gerufen, um das Web zugänglicher zu machen. Der Dienst ermöglicht es, RSS-Feeds auch für Websites zu abonnieren, die von Haus aus keine Feeds anbieten. Hinter dem Service steht eine gemeinnützige Organisation, die sich durch Spenden finanziert.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Digg Reader is shutting down</title>
+      <link>https://maik.io/notes/2018-03-14-digg-reader-is-shutting-down/</link>
+      <pubDate>Wed, 14 Mar 2018 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-03-14-digg-reader-is-shutting-down/</guid>
+      <description>&lt;p&gt;Wie der ein RSS-Dienst der die Grätsche macht. Diesmal &lt;a href=&#34;https://digg.zendesk.com/hc/en-us/articles/360000678608&#34; target=&#34;_blank&#34; &gt;verabschiedet sich Digg mit seinem kostenfreien Digg Reader&lt;/a&gt;.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Digg Reader is shutting down on March 26, 2018. Bummer, we know. We’d like to thank you for using Digg Reader for the past four years, and we’d also like you to have your feeds and keep reading them where you want. Thankfully, this is pretty easy.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Nach &lt;a href=&#34;https://feedafever.com&#34; target=&#34;_blank&#34; &gt;Fever&lt;/a&gt;, &lt;a href=&#34;https://tt-rss.org&#34; target=&#34;_blank&#34; &gt;TinyTinyRSS&lt;/a&gt; und &lt;a href=&#34;https://miniflux.net&#34; target=&#34;_blank&#34; &gt;Miniflux&lt;/a&gt; bin ich aktuell bei &lt;a href=&#34;https://www.inoreader.com/&#34; target=&#34;_blank&#34; &gt;Inoreader&lt;/a&gt;.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Wie der ein RSS-Dienst der die Grätsche macht. Diesmal <a href="https://digg.zendesk.com/hc/en-us/articles/360000678608" target="_blank" >verabschiedet sich Digg mit seinem kostenfreien Digg Reader</a>.</p>
+<blockquote>
+<p>Digg Reader is shutting down on March 26, 2018. Bummer, we know. We’d like to thank you for using Digg Reader for the past four years, and we’d also like you to have your feeds and keep reading them where you want. Thankfully, this is pretty easy.</p>
+</blockquote>
+<p>Nach <a href="https://feedafever.com" target="_blank" >Fever</a>, <a href="https://tt-rss.org" target="_blank" >TinyTinyRSS</a> und <a href="https://miniflux.net" target="_blank" >Miniflux</a> bin ich aktuell bei <a href="https://www.inoreader.com/" target="_blank" >Inoreader</a>.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

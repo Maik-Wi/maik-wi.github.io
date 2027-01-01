@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>kit on maik.io</title>
+    <link>https://maik.io/tags/kit/</link>
+    <description>Recent content in kit on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Tue, 04 Jun 2024 22:44:00 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/kit/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Raspberry Pi AI Kit</title>
+      <link>https://maik.io/notes/2024-06-04-raspberry-pi-ai-kit/</link>
+      <pubDate>Tue, 04 Jun 2024 22:44:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-06-04-raspberry-pi-ai-kit/</guid>
+      <description>&lt;p&gt;Die Raspberry Pi Ltd. hat kürzlich die Einführung ihres »&lt;a href=&#34;https://www.raspberrypi.com/products/ai-kit/&#34; title=&#34;Buy a Raspberry Pi AI Kit – Raspberry Pi&#34; target=&#34;_blank&#34; &gt;Raspberry Pi AI Kit&lt;/a&gt;« bekannt gegeben. Dieses beinhaltet ein M.2 HAT+ mit einem Hailo-8L KI-Beschleunigermodul. Es harmoniert perfekt mit dem Raspberry Pi 5 und zielt darauf ab, sowohl Privatnutzern als auch Forschern die Entwicklung von KI-Anwendungen zu ermöglichen.&lt;/p&gt;
+&lt;p&gt;Trotz der Existenz von Beschleunigermodulen seit etlichen Jahren, sehe ich diese Ankündigung als bemerkenswert an. Der Gebrauch von KI-Chips ist in einem überschaubaren Bereich, wobei die meisten Aufgaben auf der GPU berechnet werden. Ich bin zuversichtlich, dass die progressiv kreative Community rund um den Raspberry Pi hier Anwendungsfälle ermitteln wird, wo ein solcher Chip deutlich effizienter arbeitet als eine dedizierte Grafikkarte.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Die Raspberry Pi Ltd. hat kürzlich die Einführung ihres »<a href="https://www.raspberrypi.com/products/ai-kit/" title="Buy a Raspberry Pi AI Kit – Raspberry Pi" target="_blank" >Raspberry Pi AI Kit</a>« bekannt gegeben. Dieses beinhaltet ein M.2 HAT+ mit einem Hailo-8L KI-Beschleunigermodul. Es harmoniert perfekt mit dem Raspberry Pi 5 und zielt darauf ab, sowohl Privatnutzern als auch Forschern die Entwicklung von KI-Anwendungen zu ermöglichen.</p>
+<p>Trotz der Existenz von Beschleunigermodulen seit etlichen Jahren, sehe ich diese Ankündigung als bemerkenswert an. Der Gebrauch von KI-Chips ist in einem überschaubaren Bereich, wobei die meisten Aufgaben auf der GPU berechnet werden. Ich bin zuversichtlich, dass die progressiv kreative Community rund um den Raspberry Pi hier Anwendungsfälle ermitteln wird, wo ein solcher Chip deutlich effizienter arbeitet als eine dedizierte Grafikkarte.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

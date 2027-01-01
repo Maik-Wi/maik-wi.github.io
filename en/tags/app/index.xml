@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>app on maik.io</title>
+    <link>https://maik.io/en/tags/app/</link>
+    <description>Recent content in app on maik.io</description>
+    <generator>maik.io</generator>
+    <language>en</language>
+    <lastBuildDate>Fri, 10 May 2024 09:05:39 +0000</lastBuildDate>
+    <atom:link href="https://maik.io/en/tags/app/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Excessive Bluetooth communication</title>
+      <link>https://maik.io/en/notes/2024-05-10-excessive-bluetooth-communication/</link>
+      <pubDate>Fri, 10 May 2024 09:05:39 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2024-05-10-excessive-bluetooth-communication/</guid>
+      <description>&lt;p&gt;Imagine a glossy future in which your survival depends on the quality of a smartphone app. In such a scenario, a small software bug would no longer be merely a security flaw but would mutate into an existential threat. Although it sounds futuristic, this is already our reality. For example, the t:connect app drained the battery of the associated insulin pump &lt;a href=&#34;https://die-clevere-insulinpumpe.de/&#34; target=&#34;_blank&#34; &gt;t:slim X2&lt;/a&gt; overnight, turning the life‑sustaining device into an almost deadly trap.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Imagine a glossy future in which your survival depends on the quality of a smartphone app. In such a scenario, a small software bug would no longer be merely a security flaw but would mutate into an existential threat. Although it sounds futuristic, this is already our reality. For example, the t:connect app drained the battery of the associated insulin pump <a href="https://die-clevere-insulinpumpe.de/" target="_blank" >t:slim X2</a> overnight, turning the life‑sustaining device into an almost deadly trap.</p>
+<p>Matt Novak writes in &ldquo;<a href="https://gizmodo.com/fda-recall-injured-faulty-diabetes-app-insulin-pump-1851467117" target="_blank" >224 Injured After Glitchy Diabetes App Drains Insulin Pump Batteries</a>&rdquo; for gizmodo.com:</p>
+<blockquote>
+<p>“The reason for the recall is due to an issue with the software that may cause the mobile app to crash and be automatically relaunched by the iOS operating system,” the FDA recall explained. “This cycle intermittently repeats, which leads to excessive Bluetooth communication that may result in pump battery drain and may lead to the pump shutting down sooner than typically expected.”</p>
+</blockquote>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>iPad Calculator</title>
+      <link>https://maik.io/en/notes/2023-05-04-ipad-calculator/</link>
+      <pubDate>Thu, 04 May 2023 12:27:58 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2023-05-04-ipad-calculator/</guid>
+      <description>&lt;p&gt;To this day, the iPhone&amp;rsquo;s Calculator app isn&amp;rsquo;t available on the iPad. Lake Edwards used that as the impetus to build a web app called &lt;a href=&#34;https://lake-e.github.io/iPad-Calculator/about&#34; title=&#34;iPad Calculator&#34; target=&#34;_blank&#34; &gt;iPad Calculator&lt;/a&gt;. It doesn&amp;rsquo;t include all the features of the original iPhone Calculator app, but it looks identical. Good Job!&lt;/p&gt;
+&lt;p&gt;The text was automatically translated from German into English. The German quotations were also translated in sense.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>To this day, the iPhone&rsquo;s Calculator app isn&rsquo;t available on the iPad. Lake Edwards used that as the impetus to build a web app called <a href="https://lake-e.github.io/iPad-Calculator/about" title="iPad Calculator" target="_blank" >iPad Calculator</a>. It doesn&rsquo;t include all the features of the original iPhone Calculator app, but it looks identical. Good Job!</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>PiXel ScaLer</title>
+      <link>https://maik.io/en/notes/2022-01-22-pixel-scaler/</link>
+      <pubDate>Sat, 22 Jan 2022 06:44:23 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2022-01-22-pixel-scaler/</guid>
+      <description>&lt;p&gt;Here&amp;rsquo;s a quick recommendation for pixel artists. The tool &lt;a href=&#34;https://irokaru.github.io/pixel-scaler/&#34; title=&#34;ぴくせる すけゐらぁ&#34; target=&#34;_blank&#34; &gt;PiXel ScaLer&lt;/a&gt; scales up small pixel graphics by several times while preserving the pixel structure.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;PiXel ScaLer is a scaling application that provides a relatively easy way to convert pixel art to illustration style art using xBRjs. You may use the converted pixel art for personal or commercial use within the limits of your conscience.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;The text was automatically translated from German into English. The German quotations were also translated in sense.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Here&rsquo;s a quick recommendation for pixel artists. The tool <a href="https://irokaru.github.io/pixel-scaler/" title="ぴくせる すけゐらぁ" target="_blank" >PiXel ScaLer</a> scales up small pixel graphics by several times while preserving the pixel structure.</p>
+<blockquote>
+<p>PiXel ScaLer is a scaling application that provides a relatively easy way to convert pixel art to illustration style art using xBRjs. You may use the converted pixel art for personal or commercial use within the limits of your conscience.</p>
+</blockquote>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>BestPhotos</title>
+      <link>https://maik.io/en/notes/2021-07-21-bestphotos/</link>
+      <pubDate>Wed, 21 Jul 2021 19:07:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2021-07-21-bestphotos/</guid>
+      <description>&lt;p&gt;Using the app &lt;a href=&#34;https://apps.apple.com/de/app/bestphotos-library-manager/id1168605247&#34; target=&#34;_blank&#34; &gt;BestPhotos - Library Manager&lt;/a&gt;, I’ve spent the last few weeks cleaning up and organizing my photo library.&lt;/p&gt;
+&lt;p&gt;Now I just need a tool that can smartly determine location information. It’s not uncommon for me to have taken photos with an iPhone and a digital camera at the same spot. Surely you can use artificial intelligence to fill in locations intelligently, since certain subjects have been photographed thousands of times and their coordinates could therefore be determined easily.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Using the app <a href="https://apps.apple.com/de/app/bestphotos-library-manager/id1168605247" target="_blank" >BestPhotos - Library Manager</a>, I’ve spent the last few weeks cleaning up and organizing my photo library.</p>
+<p>Now I just need a tool that can smartly determine location information. It’s not uncommon for me to have taken photos with an iPhone and a digital camera at the same spot. Surely you can use artificial intelligence to fill in locations intelligently, since certain subjects have been photographed thousands of times and their coordinates could therefore be determined easily.</p>
+<p>I’d appreciate any pointers.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Exifshot App</title>
+      <link>https://maik.io/en/notes/2020-03-30-exifshot-app/</link>
+      <pubDate>Mon, 30 Mar 2020 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2020-03-30-exifshot-app/</guid>
+      <description>&lt;p&gt;Every now and then you might want to share a photo that also shows its metadata. For that one use case, &lt;a href=&#34;https://exifshot.com/app/&#34; target=&#34;_blank&#34; &gt;Exifshot App&lt;/a&gt; is really handy.&lt;/p&gt;
+&lt;p&gt;But beware, it only really works well in Chrome or Firefox.&lt;/p&gt;
+&lt;p&gt;The text was automatically translated from German into English. The German quotations were also translated in sense.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Every now and then you might want to share a photo that also shows its metadata. For that one use case, <a href="https://exifshot.com/app/" target="_blank" >Exifshot App</a> is really handy.</p>
+<p>But beware, it only really works well in Chrome or Firefox.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

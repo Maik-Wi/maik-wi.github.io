@@ -1,0 +1,339 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>linux on maik.io</title>
+    <link>https://maik.io/tags/linux/</link>
+    <description>Recent content in linux on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Sun, 06 Dec 2026 08:00:51 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/linux/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>unkernel</title>
+      <link>https://maik.io/notes/2026-12-06-unkernel/</link>
+      <pubDate>Sun, 06 Dec 2026 08:00:51 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-12-06-unkernel/</guid>
+      <description>&lt;p&gt;Neulich bin ich auf »&lt;a href=&#34;https://github.com/pithings/unkernel&#34; title=&#34;pithings/unkernel: A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second.&#34; target=&#34;_blank&#34; &gt;pithings/unkernel&lt;/a&gt;« gestoßen. Dabei handelt es sich um ein Linux Kernel der im Browser läuft. Ich habe kein Anwendungsfall dafür, finde es aber spannend.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Neulich bin ich auf »<a href="https://github.com/pithings/unkernel" title="pithings/unkernel: A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second." target="_blank" >pithings/unkernel</a>« gestoßen. Dabei handelt es sich um ein Linux Kernel der im Browser läuft. Ich habe kein Anwendungsfall dafür, finde es aber spannend.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Techo5 Dot</title>
+      <link>https://maik.io/notes/2026-12-01-techo5-dot/</link>
+      <pubDate>Tue, 01 Dec 2026 18:27:10 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-12-01-techo5-dot/</guid>
+      <description>&lt;p&gt;Wer noch einen älteren Amazon Echo Dot ungenutzt herumliegen hat, sollte sich das Projekt »&lt;a href=&#34;https://github.com/HuskerMinion/techo5-dot&#34; title=&#34;techo5-dot&#34; target=&#34;_blank&#34; &gt;techo5-dot&lt;/a&gt;« ansehen. Die Software entfernt das vorinstallierte Amazon-System und installiert stattdessen ein schlankes Linux. Anschließend lässt sich der Lautsprecher über AirPlay oder Spotify Connect ansteuern oder in Home Assistant einbinden.&lt;/p&gt;
+&lt;p&gt;Ich habe hier noch das Modell C78MP8 liegen. Sobald auch diese Revision unterstützt wird, zieht das Gerät bei mir als kompakter AirPlay-Lautsprecher ins Badezimmer um.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Wer noch einen älteren Amazon Echo Dot ungenutzt herumliegen hat, sollte sich das Projekt »<a href="https://github.com/HuskerMinion/techo5-dot" title="techo5-dot" target="_blank" >techo5-dot</a>« ansehen. Die Software entfernt das vorinstallierte Amazon-System und installiert stattdessen ein schlankes Linux. Anschließend lässt sich der Lautsprecher über AirPlay oder Spotify Connect ansteuern oder in Home Assistant einbinden.</p>
+<p>Ich habe hier noch das Modell C78MP8 liegen. Sobald auch diese Revision unterstützt wird, zieht das Gerät bei mir als kompakter AirPlay-Lautsprecher ins Badezimmer um.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Interessante Randnotiz</title>
+      <link>https://maik.io/notes/2026-09-30-interessante-randnotiz/</link>
+      <pubDate>Wed, 30 Sep 2026 19:56:21 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-09-30-interessante-randnotiz/</guid>
+      <description>&lt;p&gt;Die Meldung »&lt;a href=&#34;https://www.heise.de/news/Niederlande-bauen-souveraenen-Behoerdendesktop-auf-NixOS-Basis-11470285.html?seite=all&#34; title=&#34;Niederlande bauen souveränen Behördendesktop auf NixOS-Basis&#34; target=&#34;_blank&#34; &gt;Niederlande bauen souveränen Behördendesktop auf NixOS-Basis&lt;/a&gt;« ist vorerst nur eine interessante Randnotiz. Ob der Einsatz von Linux in der Verwaltung zu besserer Finanzierung freier Software führt, ist weiterhin unklar. Die Erfahrung aus dem Server-Markt spricht dafür, dass nur wenige Firmen davon wirtschaftlich profitieren werden. Nicht aber das Ökosystem.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Die Meldung »<a href="https://www.heise.de/news/Niederlande-bauen-souveraenen-Behoerdendesktop-auf-NixOS-Basis-11470285.html?seite=all" title="Niederlande bauen souveränen Behördendesktop auf NixOS-Basis" target="_blank" >Niederlande bauen souveränen Behördendesktop auf NixOS-Basis</a>« ist vorerst nur eine interessante Randnotiz. Ob der Einsatz von Linux in der Verwaltung zu besserer Finanzierung freier Software führt, ist weiterhin unklar. Die Erfahrung aus dem Server-Markt spricht dafür, dass nur wenige Firmen davon wirtschaftlich profitieren werden. Nicht aber das Ökosystem.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Ein cooles Konzept</title>
+      <link>https://maik.io/notes/2026-09-24-ein-cooles-konzept/</link>
+      <pubDate>Thu, 24 Sep 2026 19:20:23 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-09-24-ein-cooles-konzept/</guid>
+      <description>&lt;p&gt;Author schreibt in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/findet-schleswig-holsteins-modell-nachahmer&#34; title=&#34;Open Source in den Bundesländern: Findet Schleswig-Holsteins Modell Nachahmer? - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;Open Source in den Bundesländern: Findet Schleswig-Holsteins Modell Nachahmer?&lt;/a&gt;« für tagesspiegel.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Der Landesdigitalminister Steffen Schütz (BSW) will das aber nicht als reine Sparaktion verstanden wissen. Open Source sei nicht einfach billiger als die klassischen US-Hyperscaler-Produkte. „Die Kosten habe ich ja eh schon“, betonte Schütz am Dienstag gegenüber Tagesspiegel Background. „Wir wollten ein cooles Konzept, das Konzept war entscheidend.“&lt;/p&gt;
+&lt;p&gt;Denn schon seit der vergangenen Legislatur in Thüringen will das Land auf Open-Source-Produkte umsteigen. Einiges ist schon in den Landesbehörden im Einsatz und kostet entsprechend Geld. Schütz geht zwar davon aus, dass ein Umstieg auf mehr Open Source auf die lange Sicht Kosten spare, gegenüber dem Fall, dass Thüringen einfach weiter bei den US-Produkten bleibt. „Wir können absehen, was wir einsparen“, sagt der Minister. „Aber damit ist es nicht getan.“ Ganz wichtig seien auch Schulungen für das Personal. Somit entstehen durch den Umstieg zunächst auch Mehrkosten.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Author schreibt in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/findet-schleswig-holsteins-modell-nachahmer" title="Open Source in den Bundesländern: Findet Schleswig-Holsteins Modell Nachahmer? - Tagesspiegel Background" target="_blank" >Open Source in den Bundesländern: Findet Schleswig-Holsteins Modell Nachahmer?</a>« für tagesspiegel.de:</p>
+<blockquote>
+<p>Der Landesdigitalminister Steffen Schütz (BSW) will das aber nicht als reine Sparaktion verstanden wissen. Open Source sei nicht einfach billiger als die klassischen US-Hyperscaler-Produkte. „Die Kosten habe ich ja eh schon“, betonte Schütz am Dienstag gegenüber Tagesspiegel Background. „Wir wollten ein cooles Konzept, das Konzept war entscheidend.“</p>
+<p>Denn schon seit der vergangenen Legislatur in Thüringen will das Land auf Open-Source-Produkte umsteigen. Einiges ist schon in den Landesbehörden im Einsatz und kostet entsprechend Geld. Schütz geht zwar davon aus, dass ein Umstieg auf mehr Open Source auf die lange Sicht Kosten spare, gegenüber dem Fall, dass Thüringen einfach weiter bei den US-Produkten bleibt. „Wir können absehen, was wir einsparen“, sagt der Minister. „Aber damit ist es nicht getan.“ Ganz wichtig seien auch Schulungen für das Personal. Somit entstehen durch den Umstieg zunächst auch Mehrkosten.</p>
+</blockquote>
+<p>Open Source in der Verwaltung ist kein Sparprogramm. Im Vordergrund steht die digitale Souveränität: Wechselfähigkeit zwischen Anbietern bleibt erhalten, Know-how entsteht in der eigenen Organisation. Kosten können sinken, müssen sie aber nicht zwangsläufig.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Enge Verdrahtung</title>
+      <link>https://maik.io/notes/2026-06-09-enge-verdrahtung/</link>
+      <pubDate>Tue, 09 Jun 2026 11:52:55 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-06-09-enge-verdrahtung/</guid>
+      <description>&lt;p&gt;Frauke Niemeyer schreibt in »&lt;a href=&#34;https://www.n-tv.de/politik/Was-wir-gerade-machen-ist-einzigartig-id30900768.html&#34; title=&#34;Was wir gerade machen, ist einzigartig&#34; target=&#34;_blank&#34; &gt;&amp;ldquo;Was wir gerade machen, ist einzigartig&amp;rdquo;&lt;/a&gt;« für n-tv.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Beim Browser ist das sehr einfach. Aber es existiert beispielsweise eine enge Verdrahtung von SAP zu Microsoft Excel. Das ist ein Problem, wenn man auf Microsoft Office verzichten möchte. Wir müssen Fachanwendungen wie SAP so umstellen, dass sie gut mit einem Open-Document-Format kommunizieren können. Über eine offene Schnittstelle mit einem offenen Standard, der durch möglichst viele lesbar ist.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Frauke Niemeyer schreibt in »<a href="https://www.n-tv.de/politik/Was-wir-gerade-machen-ist-einzigartig-id30900768.html" title="Was wir gerade machen, ist einzigartig" target="_blank" >&ldquo;Was wir gerade machen, ist einzigartig&rdquo;</a>« für n-tv.de:</p>
+<blockquote>
+<p>Beim Browser ist das sehr einfach. Aber es existiert beispielsweise eine enge Verdrahtung von SAP zu Microsoft Excel. Das ist ein Problem, wenn man auf Microsoft Office verzichten möchte. Wir müssen Fachanwendungen wie SAP so umstellen, dass sie gut mit einem Open-Document-Format kommunizieren können. Über eine offene Schnittstelle mit einem offenen Standard, der durch möglichst viele lesbar ist.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Rückläufig</title>
+      <link>https://maik.io/notes/2026-02-26-ruecklaeufig/</link>
+      <pubDate>Thu, 26 Feb 2026 19:30:43 +0100</pubDate>
+      <guid>https://maik.io/notes/2026-02-26-ruecklaeufig/</guid>
+      <description>&lt;p&gt;Michael Plura schreibt in »&lt;a href=&#34;https://www.heise.de/news/Frischer-Wind-mit-X-GhostBSD-wechselt-von-X-org-auf-XLibre-11191755.html?seite=all&#34; title=&#34;Frischer Wind mit X: GhostBSD wechselt von X.org auf XLibre&#34; target=&#34;_blank&#34; &gt;Frischer Wind mit X: GhostBSD wechselt von X.org auf XLibre&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Die Entscheidung, von X.Org zu XLibre zu wechseln, sei also technisch begründet, da die Weiterentwicklung von X.Org dank IBM/Red Hat nicht nur eingefroren, sondern wegen massenhaft gelöschtem Code sogar rückläufig sei. Deswegen richtete der X.Org-Entwickler Enrico Weigelt im Juni 2025 seinen Fork namens XLibre ein, bei dem ausnahmslos alle, die X voranbringen wollen, willkommen sind.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Michael Plura schreibt in »<a href="https://www.heise.de/news/Frischer-Wind-mit-X-GhostBSD-wechselt-von-X-org-auf-XLibre-11191755.html?seite=all" title="Frischer Wind mit X: GhostBSD wechselt von X.org auf XLibre" target="_blank" >Frischer Wind mit X: GhostBSD wechselt von X.org auf XLibre</a>« für heise.de:</p>
+<blockquote>
+<p>Die Entscheidung, von X.Org zu XLibre zu wechseln, sei also technisch begründet, da die Weiterentwicklung von X.Org dank IBM/Red Hat nicht nur eingefroren, sondern wegen massenhaft gelöschtem Code sogar rückläufig sei. Deswegen richtete der X.Org-Entwickler Enrico Weigelt im Juni 2025 seinen Fork namens XLibre ein, bei dem ausnahmslos alle, die X voranbringen wollen, willkommen sind.</p>
+</blockquote>
+<blockquote>
+<p>IBM und Red Hat hinterlassen zunehmend den Eindruck, mit ihrer Produktpolitik monopolistische Standards in dem Feld zementieren zu wollen.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Wird dafür Vorwände finden</title>
+      <link>https://maik.io/notes/2026-02-12-wird-dafuer-vorwaende-finden/</link>
+      <pubDate>Thu, 12 Feb 2026 18:20:36 +0100</pubDate>
+      <guid>https://maik.io/notes/2026-02-12-wird-dafuer-vorwaende-finden/</guid>
+      <description>&lt;p&gt;Daniel Weber schreibt in »&lt;a href=&#34;https://u-labs.de/portal/oss-strategie-sh-fehler/&#34; title=&#34;Open Source statt Microsoft: Hier irrt sich Schleswig-Holstein! | U-Labs&#34; target=&#34;_blank&#34; &gt;Open Source statt Microsoft: Hier irrt sich Schleswig-Holstein!&lt;/a&gt;« für u-labs.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Wer will, der kann mit FOSS arbeiten. Wer hingegen in Wahrheit Konzernen Millionen in den Rachen werfen möchte, wird dafür Vorwände finden.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Ein lesenswerter Artikel, der anhand aktueller Fälle und der Open-Source-Strategie von Schleswig-Holstein zeigt, wo die Lage komplexer ist, als es zunächst wirkt. Der Ton ist stellenweise sehr zugespitzt. Inhaltlich sind die aufgeführten Punkte jedoch zutreffend.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Daniel Weber schreibt in »<a href="https://u-labs.de/portal/oss-strategie-sh-fehler/" title="Open Source statt Microsoft: Hier irrt sich Schleswig-Holstein! | U-Labs" target="_blank" >Open Source statt Microsoft: Hier irrt sich Schleswig-Holstein!</a>« für u-labs.de:</p>
+<blockquote>
+<p>Wer will, der kann mit FOSS arbeiten. Wer hingegen in Wahrheit Konzernen Millionen in den Rachen werfen möchte, wird dafür Vorwände finden.</p>
+</blockquote>
+<p>Ein lesenswerter Artikel, der anhand aktueller Fälle und der Open-Source-Strategie von Schleswig-Holstein zeigt, wo die Lage komplexer ist, als es zunächst wirkt. Der Ton ist stellenweise sehr zugespitzt. Inhaltlich sind die aufgeführten Punkte jedoch zutreffend.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Open Source Award</title>
+      <link>https://maik.io/notes/2026-01-30-open-source-award/</link>
+      <pubDate>Fri, 30 Jan 2026 18:17:07 +0100</pubDate>
+      <guid>https://maik.io/notes/2026-01-30-open-source-award/</guid>
+      <description>&lt;p&gt;Frank Karlitschek wurde mit dem Open Source Award in der Kategorie &lt;em&gt;Business &amp;amp; Impact&lt;/em&gt; ausgezeichnet. In einem &lt;a href=&#34;https://gardinerbryant.com/interview-with-european-open-source-award-winners-greg-kh-jenny-molloy-and-frank-karlitschek/&#34; title=&#34;Interview with European Open Source Award winners Greg KH, Jenny Molloy, and Frank Karlitschek&#34; target=&#34;_blank&#34; &gt;Interview&lt;/a&gt; sprach er offen und unprätentiös über seine Arbeit an Nextcloud.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Frank Karlitschek wurde mit dem Open Source Award in der Kategorie <em>Business &amp; Impact</em> ausgezeichnet. In einem <a href="https://gardinerbryant.com/interview-with-european-open-source-award-winners-greg-kh-jenny-molloy-and-frank-karlitschek/" title="Interview with European Open Source Award winners Greg KH, Jenny Molloy, and Frank Karlitschek" target="_blank" >Interview</a> sprach er offen und unprätentiös über seine Arbeit an Nextcloud.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>800 Linux-PCs</title>
+      <link>https://maik.io/notes/2026-01-29-800-linux-pcs/</link>
+      <pubDate>Thu, 29 Jan 2026 21:29:06 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-01-29-800-linux-pcs/</guid>
+      <description>&lt;p&gt;tagesspiegel.de schreibt in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/etwa-800-linux-pcs-fuer-die-schleswig-holsteiner-verwaltung-bis-jahresende&#34; title=&#34;Deutschlands Open-Source-Vorreiter: Etwa 800 Linux-PCs für die Schleswig-Holsteiner Verwaltung bis Jahresende - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;Deutschlands Open-Source-Vorreiter: Etwa 800 Linux-PCs für die Schleswig-Holsteiner Verwaltung bis Jahresende&lt;/a&gt;«:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Die flächendeckende Umstellung der Landesverwaltung ist demnach noch in der Detailplanung. Sie wird voraussichtlich über zwei Jahre dauern. „Aktuell geplant ist die Umstellung von etwa 250 Arbeitsplätzen im Sommer 2026“, berichtet der Minister, „weitere 500 Arbeitsplätze sollen bis zum Ende des Jahres 2026 folgen. Bis Ende 2027 sollen nach derzeitiger Planung und vorausgesetzt, dass das erste Flächenrollout erfolgreich verlaufen ist, 2500 Linux-Geräte in der Fläche sein.“ Ab 2028 muss die Landesverwaltung also Wege finden, die restlichen etwa 35.700 Geräte umzustellen oder durch Linux-PCs zu ersetzen.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>tagesspiegel.de schreibt in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/etwa-800-linux-pcs-fuer-die-schleswig-holsteiner-verwaltung-bis-jahresende" title="Deutschlands Open-Source-Vorreiter: Etwa 800 Linux-PCs für die Schleswig-Holsteiner Verwaltung bis Jahresende - Tagesspiegel Background" target="_blank" >Deutschlands Open-Source-Vorreiter: Etwa 800 Linux-PCs für die Schleswig-Holsteiner Verwaltung bis Jahresende</a>«:</p>
+<blockquote>
+<p>Die flächendeckende Umstellung der Landesverwaltung ist demnach noch in der Detailplanung. Sie wird voraussichtlich über zwei Jahre dauern. „Aktuell geplant ist die Umstellung von etwa 250 Arbeitsplätzen im Sommer 2026“, berichtet der Minister, „weitere 500 Arbeitsplätze sollen bis zum Ende des Jahres 2026 folgen. Bis Ende 2027 sollen nach derzeitiger Planung und vorausgesetzt, dass das erste Flächenrollout erfolgreich verlaufen ist, 2500 Linux-Geräte in der Fläche sein.“ Ab 2028 muss die Landesverwaltung also Wege finden, die restlichen etwa 35.700 Geräte umzustellen oder durch Linux-PCs zu ersetzen.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Berlins Open-Source-Strategie</title>
+      <link>https://maik.io/notes/2026-01-21-berlins-open-source-strategie/</link>
+      <pubDate>Wed, 21 Jan 2026 20:13:50 +0100</pubDate>
+      <guid>https://maik.io/notes/2026-01-21-berlins-open-source-strategie/</guid>
+      <description>&lt;p&gt;Berlin hat seine &lt;a href=&#34;https://www.berlin.de/moderne-verwaltung/_assets/02_anlage-rs_open-source-strategie-fuer-das-land-berlin_20260114.pdf?ts=1768477958&#34; target=&#34;_blank&#34; &gt;Open-Source-Strategie&lt;/a&gt; veröffentlicht. &lt;a href=&#34;https://www.heise.de/news/Digitale-Unabhaengigkeit-Berlins-vorsichtiger-Abschied-von-Microsoft-Co-11148087.html?seite=all&#34; title=&#34;Digitale Unabhängigkeit: Berlins vorsichtiger Abschied von Microsoft &amp;amp; Co.&#34; target=&#34;_blank&#34; &gt;Andere&lt;/a&gt; haben das bereits eingeordnet. Entscheidend ist ein Punkt, Berlin ist erst das zweite Land überhaupt, das eine solche Strategie vorlegt. Was daraus wird, lässt sich nun beobachten. Dafür sind die nächsten vier Jahre angesetzt.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Berlin hat seine <a href="https://www.berlin.de/moderne-verwaltung/_assets/02_anlage-rs_open-source-strategie-fuer-das-land-berlin_20260114.pdf?ts=1768477958" target="_blank" >Open-Source-Strategie</a> veröffentlicht. <a href="https://www.heise.de/news/Digitale-Unabhaengigkeit-Berlins-vorsichtiger-Abschied-von-Microsoft-Co-11148087.html?seite=all" title="Digitale Unabhängigkeit: Berlins vorsichtiger Abschied von Microsoft &amp; Co." target="_blank" >Andere</a> haben das bereits eingeordnet. Entscheidend ist ein Punkt, Berlin ist erst das zweite Land überhaupt, das eine solche Strategie vorlegt. Was daraus wird, lässt sich nun beobachten. Dafür sind die nächsten vier Jahre angesetzt.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Unseren Digitalstandort stärken</title>
+      <link>https://maik.io/notes/2026-01-06-unseren-digitalstandort-staerken/</link>
+      <pubDate>Tue, 06 Jan 2026 17:04:07 +0100</pubDate>
+      <guid>https://maik.io/notes/2026-01-06-unseren-digitalstandort-staerken/</guid>
+      <description>&lt;p&gt;Axel Kannenberg schreibt in »&lt;a href=&#34;https://www.heise.de/news/Schleswig-Holstein-Open-Source-ist-praxistauglich-trotz-Umstellungsproblemen-11131005.html?seite=all&#34; title=&#34;Schleswig-Holstein: Open Source ist praxistauglich trotz Umstellungsproblemen&#34; target=&#34;_blank&#34; &gt;Schleswig-Holstein: Open Source ist praxistauglich trotz Umstellungsproblemen&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Es macht keinen Sinn, mit unseren Lizenzgebühren länger den technologischen Fortschritt anderswo in der Welt zu finanzieren, wenn wir gleichzeitig mit unseren öffentlichen Budgets auch unseren Digitalstandort stärken können.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Axel Kannenberg schreibt in »<a href="https://www.heise.de/news/Schleswig-Holstein-Open-Source-ist-praxistauglich-trotz-Umstellungsproblemen-11131005.html?seite=all" title="Schleswig-Holstein: Open Source ist praxistauglich trotz Umstellungsproblemen" target="_blank" >Schleswig-Holstein: Open Source ist praxistauglich trotz Umstellungsproblemen</a>« für heise.de:</p>
+<blockquote>
+<p>Es macht keinen Sinn, mit unseren Lizenzgebühren länger den technologischen Fortschritt anderswo in der Welt zu finanzieren, wenn wir gleichzeitig mit unseren öffentlichen Budgets auch unseren Digitalstandort stärken können.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Backup-System für iOS</title>
+      <link>https://maik.io/notes/2025-12-13-backup-system-fuer-ios/</link>
+      <pubDate>Sat, 13 Dec 2025 11:44:38 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-12-13-backup-system-fuer-ios/</guid>
+      <description>&lt;p&gt;Der User &lt;a href=&#34;https://github.com/giovi321&#34; target=&#34;_blank&#34; &gt;giovi321&lt;/a&gt; hat ein Gadget entwickelt, das als &lt;a href=&#34;https://github.com/giovi321/ios-backup-machine&#34; title=&#34;GitHub - giovi321/ios-backup-machine: Offline, portable and automatic iPhone backup system&#34; target=&#34;_blank&#34; &gt;Backup-System für iOS&lt;/a&gt; gedacht ist. Es funktioniert offline und kommt ohne iCloud oder iTunes aus. Als Hardware-Hacker-Projekt für die Weihnachtszeit könnte das für manche interessant sein.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Der User <a href="https://github.com/giovi321" target="_blank" >giovi321</a> hat ein Gadget entwickelt, das als <a href="https://github.com/giovi321/ios-backup-machine" title="GitHub - giovi321/ios-backup-machine: Offline, portable and automatic iPhone backup system" target="_blank" >Backup-System für iOS</a> gedacht ist. Es funktioniert offline und kommt ohne iCloud oder iTunes aus. Als Hardware-Hacker-Projekt für die Weihnachtszeit könnte das für manche interessant sein.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Als Vorreiter allein</title>
+      <link>https://maik.io/notes/2025-09-24-als-vorreiter-allein/</link>
+      <pubDate>Wed, 24 Sep 2025 07:50:13 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-09-24-als-vorreiter-allein/</guid>
+      <description>&lt;p&gt;Stefan Krempl schreibt in »&lt;a href=&#34;https://www.heise.de/news/Open-Source-Umstellung-Schleswig-Holsteins-Digitalminister-raeumt-Probleme-ein-10667810.html?seite=all&#34; title=&#34;Open-Source-Umstellung: Schleswig-Holsteins Digitalminister räumt Probleme ein&#34; target=&#34;_blank&#34; &gt;Open-Source-Umstellung: Schleswig-Holsteins Digitalminister räumt Probleme ein&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Obwohl die Opposition die Software-Wende grundsätzlich befürwortet, kritisiert sie ein schlechtes Management des Prozesses. Auch die Landesdatenschutzbeauftragte Marit Hansen mahnt zur Vorsicht. Sie empfiehlt, das Tempo zu drosseln und sich stärker mit anderen Bundesländern abzustimmen, anstatt als Vorreiter allein voranzupreschen. Zugleich betont die Kontrolleurin aber: „Monopole sind immer schwierig.“ Damit liefere sich die Verwaltung einem Anbieter wie Microsoft aus. Der Cloud Act ermögliche es US-Behörden zudem prinzipiell, auf Nutzerdaten von US-Unternehmen zuzugreifen, auch wenn sie auf Servern im Ausland lägen.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Stefan Krempl schreibt in »<a href="https://www.heise.de/news/Open-Source-Umstellung-Schleswig-Holsteins-Digitalminister-raeumt-Probleme-ein-10667810.html?seite=all" title="Open-Source-Umstellung: Schleswig-Holsteins Digitalminister räumt Probleme ein" target="_blank" >Open-Source-Umstellung: Schleswig-Holsteins Digitalminister räumt Probleme ein</a>« für heise.de:</p>
+<blockquote>
+<p>Obwohl die Opposition die Software-Wende grundsätzlich befürwortet, kritisiert sie ein schlechtes Management des Prozesses. Auch die Landesdatenschutzbeauftragte Marit Hansen mahnt zur Vorsicht. Sie empfiehlt, das Tempo zu drosseln und sich stärker mit anderen Bundesländern abzustimmen, anstatt als Vorreiter allein voranzupreschen. Zugleich betont die Kontrolleurin aber: „Monopole sind immer schwierig.“ Damit liefere sich die Verwaltung einem Anbieter wie Microsoft aus. Der Cloud Act ermögliche es US-Behörden zudem prinzipiell, auf Nutzerdaten von US-Unternehmen zuzugreifen, auch wenn sie auf Servern im Ausland lägen.</p>
+</blockquote>
+<p>Schade, dass dieses Zitat anonym bleibt. Es wirkt so, als würde hier bewusst Stimmung gemacht oder es fehlt der Opposition schlicht die Kompetenz im Thema. Mir ist jedenfalls kein Bundesland bekannt, das die komplette Umstellung auf offene Systeme geschafft hätte oder auch nur konkret plant. Vor allem der Abschied von Outlook gilt bei den meisten IT-Dienstleistern als extrem schwierig. Mit wem soll man sich da also ernsthaft austauschen?</p>
+<p>Was Schleswig-Holstein wagt, ist Pionierarbeit. Natürlich kann das noch scheitern. Aber genau deshalb braucht es Rückhalt und konstruktive Hilfe – nicht bloßes Stänkern, um im Gespräch zu bleiben.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Stärkung der digitalen Souveränität</title>
+      <link>https://maik.io/notes/2025-09-17-staerkung-der-digitalen-souveraenitaet/</link>
+      <pubDate>Wed, 17 Sep 2025 17:53:28 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-09-17-staerkung-der-digitalen-souveraenitaet/</guid>
+      <description>&lt;p&gt;Daniel AJ Sokolov schreibt in »&lt;a href=&#34;https://www.heise.de/news/Oesterreichs-Bundesheer-stellt-auf-LibreOffice-um-10660756.html?seite=all&#34; title=&#34;Österreichs Bundesheer stellt auf LibreOffice um&#34; target=&#34;_blank&#34; &gt;Österreichs Bundesheer stellt auf LibreOffice um&lt;/a&gt;« heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Österreichs Streitkräfte haben von Microsofts Office-Programmen auf das quelloffene LibreOffice-Paket umgestellt. Motiv sind nicht die eingesparten Softwarelizenz-Gebühren für zirka 16.000 Arbeitsplätze. „Uns war ganz wichtig, darzustellen, dass wir das primär (…) zur Stärkung der digitalen Souveränität machen, um unsere Unabhängigkeit, was die IKT-Infrastruktur angeht, zu behalten, und (&amp;hellip;) sicherzustellen, dass Daten nur bei uns im Haus verarbeitet werden“, betont Michael Hillebrand von der Direktion 6 IKT und Cyber des österreichischen Bundesheers.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Daniel AJ Sokolov schreibt in »<a href="https://www.heise.de/news/Oesterreichs-Bundesheer-stellt-auf-LibreOffice-um-10660756.html?seite=all" title="Österreichs Bundesheer stellt auf LibreOffice um" target="_blank" >Österreichs Bundesheer stellt auf LibreOffice um</a>« heise.de:</p>
+<blockquote>
+<p>Österreichs Streitkräfte haben von Microsofts Office-Programmen auf das quelloffene LibreOffice-Paket umgestellt. Motiv sind nicht die eingesparten Softwarelizenz-Gebühren für zirka 16.000 Arbeitsplätze. „Uns war ganz wichtig, darzustellen, dass wir das primär (…) zur Stärkung der digitalen Souveränität machen, um unsere Unabhängigkeit, was die IKT-Infrastruktur angeht, zu behalten, und (&hellip;) sicherzustellen, dass Daten nur bei uns im Haus verarbeitet werden“, betont Michael Hillebrand von der Direktion 6 IKT und Cyber des österreichischen Bundesheers.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Intel sein Open-Source-Engagement verringert</title>
+      <link>https://maik.io/notes/2025-07-23-intel-sein-open-source-engagement-verringert/</link>
+      <pubDate>Wed, 23 Jul 2025 10:03:10 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-07-23-intel-sein-open-source-engagement-verringert/</guid>
+      <description>&lt;p&gt;Moritz Förster schreibt in »&lt;a href=&#34;https://www.heise.de/news/Intel-legt-die-Axt-an-Clear-Linux-OS-abrupt-abgekuendigt-10496226.html?seite=all&#34; title=&#34;Intel legt die Axt an: Clear Linux OS abrupt abgekündigt | heise online&#34; target=&#34;_blank&#34; &gt;Intel legt die Axt an: Clear Linux OS abrupt abgekündigt&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Sicher ist allerdings, dass Intel sein Open-Source-Engagement verringert. Wie Phoronix dokumentiert hat, haben seit Jahresbeginn viele Linux-Entwickler und -Maintainer Intel verlassen. Das hat inzwischen auch technische Auswirkungen, da teils niemand mit den gleichen Kenntnissen als Ersatz zur Verfügung steht. Wie Intel künftig mit anderen Distributoren zusammenarbeitet, ist ebenfalls offen.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Moritz Förster schreibt in »<a href="https://www.heise.de/news/Intel-legt-die-Axt-an-Clear-Linux-OS-abrupt-abgekuendigt-10496226.html?seite=all" title="Intel legt die Axt an: Clear Linux OS abrupt abgekündigt | heise online" target="_blank" >Intel legt die Axt an: Clear Linux OS abrupt abgekündigt</a>« für heise.de:</p>
+<blockquote>
+<p>Sicher ist allerdings, dass Intel sein Open-Source-Engagement verringert. Wie Phoronix dokumentiert hat, haben seit Jahresbeginn viele Linux-Entwickler und -Maintainer Intel verlassen. Das hat inzwischen auch technische Auswirkungen, da teils niemand mit den gleichen Kenntnissen als Ersatz zur Verfügung steht. Wie Intel künftig mit anderen Distributoren zusammenarbeitet, ist ebenfalls offen.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Ganzheitlich umgesetzt</title>
+      <link>https://maik.io/notes/2025-02-26-ganzheitlich-umgesetzt/</link>
+      <pubDate>Wed, 26 Feb 2025 21:42:54 +0000</pubDate>
+      <guid>https://maik.io/notes/2025-02-26-ganzheitlich-umgesetzt/</guid>
+      <description>&lt;p&gt;In ihrem Artikel »&lt;a href=&#34;https://www.egovernment.de/grau-ist-alle-theorie-a-f17a071f67594dd8fd76e878fd41cfe9/&#34; title=&#34;Grau ist alle Theorie&#34; target=&#34;_blank&#34; &gt;Grau ist alle Theorie&lt;/a&gt;« beschreibt Susanne Ehneß die Ansichten von Christian Grams, einem IT-Experten der Gemeinde Fuldatal. Er steht der Digitalisierung der Verwaltung kritisch gegenüber, insbesondere im Hinblick auf den Einsatz von Open-Source-Software.&lt;/p&gt;
+&lt;p&gt;Seine Hauptsorge: Viele Fachanwendungen, die auf Microsoft-Produkten basieren, funktionieren unter Linux nicht. Das ist ein berechtigter Punkt. Ein Wechsel weg von einzelnen Anbietern funktioniert nur, wenn er ganzheitlich umgesetzt wird – halbherzige Lösungen bringen wenig. Ein zentraler Schritt wäre der Umstieg auf offene Dateiformate, anstelle von proprietären wie Excel oder Microsoft Word. Sobald dieser Wechsel erfolgt ist, sollte der Einsatz von Open-Source-Software keine größeren Probleme mehr bereiten.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>In ihrem Artikel »<a href="https://www.egovernment.de/grau-ist-alle-theorie-a-f17a071f67594dd8fd76e878fd41cfe9/" title="Grau ist alle Theorie" target="_blank" >Grau ist alle Theorie</a>« beschreibt Susanne Ehneß die Ansichten von Christian Grams, einem IT-Experten der Gemeinde Fuldatal. Er steht der Digitalisierung der Verwaltung kritisch gegenüber, insbesondere im Hinblick auf den Einsatz von Open-Source-Software.</p>
+<p>Seine Hauptsorge: Viele Fachanwendungen, die auf Microsoft-Produkten basieren, funktionieren unter Linux nicht. Das ist ein berechtigter Punkt. Ein Wechsel weg von einzelnen Anbietern funktioniert nur, wenn er ganzheitlich umgesetzt wird – halbherzige Lösungen bringen wenig. Ein zentraler Schritt wäre der Umstieg auf offene Dateiformate, anstelle von proprietären wie Excel oder Microsoft Word. Sobald dieser Wechsel erfolgt ist, sollte der Einsatz von Open-Source-Software keine größeren Probleme mehr bereiten.</p>
+<p>Ein weiteres Hindernis sieht Grams in fehlendem Know-how. Das kann ich mir gut vorstellen. Dennoch bin ich überzeugt, dass Veränderung nur dann stattfindet, wenn Menschen gefordert werden. Jede Umstellung ist anfangs mühsam, und es liegt in der Natur des Menschen, sich gegen Veränderungen zu wehren. Deshalb muss eine Migration sorgfältig geplant und umfassend betrachtet werden – nicht nur technisch, sondern auch mit Blick auf die Menschen, die sie betrifft. Besonders kleine Gemeinden ohne eigenen IT-Support stehen hier vor einer großen Herausforderung.</p>
+<p>Am Ende des Artikels wird der Wunsch nach mehr Zentralisierung geäußert. Obwohl das föderale System viele Vorteile hat, wäre es aus meiner Sicht sinnvoll, zumindest für den Start neuer Digitalisierungsprojekte eine einheitliche, bundesweite Strategie festzulegen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Mehr als unhaltbar</title>
+      <link>https://maik.io/notes/2025-01-22-mehr-als-unhaltbar/</link>
+      <pubDate>Wed, 22 Jan 2025 18:38:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-01-22-mehr-als-unhaltbar/</guid>
+      <description>&lt;p&gt;Dirk Knop schreibt in »&lt;a href=&#34;https://www.heise.de/news/KI-Bots-legen-Linux-News-Seite-und-weitere-lahm-10251997.html?seite=all&#34; title=&#34;KI-Bots legen Linux-News-Seite und weitere lahm&#34; target=&#34;_blank&#34; &gt;KI-Bots legen Linux-News-Seite und weitere lahm&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;KI-Bots würden sich selbst nicht als solche ausweisen. Das Einzige, was sie von der Webseite nicht lesen, sei die &amp;ldquo;robots.txt&amp;rdquo;, schiebt Corbet nach. Er beschreibt die derzeitige Situation als &amp;ldquo;mehr als unhaltbar&amp;rdquo;.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Es ist erstaunlich, wie KI-Bots heute wie kleine digitale Sturmsoldaten Server überfallen können, ohne dass es eine rechtliche Grundlage gibt, um dem Einhalt zu gebieten. Man kann sich das bildlich vorstellen: Ein Unternehmen schickt so viele Leute, um in einem Laden einfach nur zu stöbern, dass kein echter Kunde mehr hineinkommt. Der Laden macht null Umsatz, kann jedoch nicht zwischen echten und falschen Kunden unterscheiden. Je länger dieses Spielchen dauert, desto wahrscheinlicher ist es, dass der Laden schließen muss. In der analogen Welt wäre das undenkbar, im Cyberspace jedoch bittere Realität.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Dirk Knop schreibt in »<a href="https://www.heise.de/news/KI-Bots-legen-Linux-News-Seite-und-weitere-lahm-10251997.html?seite=all" title="KI-Bots legen Linux-News-Seite und weitere lahm" target="_blank" >KI-Bots legen Linux-News-Seite und weitere lahm</a>« für heise.de:</p>
+<blockquote>
+<p>KI-Bots würden sich selbst nicht als solche ausweisen. Das Einzige, was sie von der Webseite nicht lesen, sei die &ldquo;robots.txt&rdquo;, schiebt Corbet nach. Er beschreibt die derzeitige Situation als &ldquo;mehr als unhaltbar&rdquo;.</p>
+</blockquote>
+<p>Es ist erstaunlich, wie KI-Bots heute wie kleine digitale Sturmsoldaten Server überfallen können, ohne dass es eine rechtliche Grundlage gibt, um dem Einhalt zu gebieten. Man kann sich das bildlich vorstellen: Ein Unternehmen schickt so viele Leute, um in einem Laden einfach nur zu stöbern, dass kein echter Kunde mehr hineinkommt. Der Laden macht null Umsatz, kann jedoch nicht zwischen echten und falschen Kunden unterscheiden. Je länger dieses Spielchen dauert, desto wahrscheinlicher ist es, dass der Laden schließen muss. In der analogen Welt wäre das undenkbar, im Cyberspace jedoch bittere Realität.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>overworked and volunteer maintainers</title>
+      <link>https://maik.io/notes/2024-12-17-overworked-and-volunteer-maintainers/</link>
+      <pubDate>Tue, 17 Dec 2024 20:12:44 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-12-17-overworked-and-volunteer-maintainers/</guid>
+      <description>&lt;p&gt;Obwohl der Artikel von Randy Bias, betitelt »&lt;a href=&#34;https://thenewstack.io/avoiding-a-geopolitical-open-source-apocalypse/&#34; title=&#34;Avoiding a Geopolitical Open Source Apocalypse&#34; target=&#34;_blank&#34; &gt;Avoiding a Geopolitical Open Source Apocalypse&lt;/a&gt;«, schon etwas zurückliegt - er wurde im Oktober 2024 veröffentlicht - bleibt er nach wie vor relevant. Die Publikation ist auf thenewstack.io zu finden und liefert gute Gedankenanstöße bzgl der Zusammenarbeit der Ost- und Westmächte für ein gemeinsames sicheres Open-Source-Ökosystem.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Some think that open source software is generally more secure, but is it? Open source software mainly made in the West has well-documented security issues of its own, due in part to its heavy reliance on overworked and volunteer maintainers.  Securing open source software requires time, energy and diligence. Unfortunately, many projects are very thinly resourced and lack the expertise required to look for security risks diligently.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Obwohl der Artikel von Randy Bias, betitelt »<a href="https://thenewstack.io/avoiding-a-geopolitical-open-source-apocalypse/" title="Avoiding a Geopolitical Open Source Apocalypse" target="_blank" >Avoiding a Geopolitical Open Source Apocalypse</a>«, schon etwas zurückliegt - er wurde im Oktober 2024 veröffentlicht - bleibt er nach wie vor relevant. Die Publikation ist auf thenewstack.io zu finden und liefert gute Gedankenanstöße bzgl der Zusammenarbeit der Ost- und Westmächte für ein gemeinsames sicheres Open-Source-Ökosystem.</p>
+<blockquote>
+<p>Some think that open source software is generally more secure, but is it? Open source software mainly made in the West has well-documented security issues of its own, due in part to its heavy reliance on overworked and volunteer maintainers.  Securing open source software requires time, energy and diligence. Unfortunately, many projects are very thinly resourced and lack the expertise required to look for security risks diligently.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>OpenSnitch</title>
+      <link>https://maik.io/notes/2024-11-16-opensnitch/</link>
+      <pubDate>Sat, 16 Nov 2024 11:56:26 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-11-16-opensnitch/</guid>
+      <description>&lt;p&gt;&lt;a href=&#34;https://www.obdev.at/de/products/littlesnitch/index.html&#34; target=&#34;_blank&#34; &gt;Little Snitch&lt;/a&gt; ist eine seit Jahren bewährte Firewall-Lösung für macOS. Der Entwickler Simone Margaritelli ließ sich davon inspirieren und entwickelte mit »&lt;a href=&#34;https://github.com/evilsocket/opensnitch&#34; title=&#34;GitHub - evilsocket/opensnitch: OpenSnitch is a GNU/Linux interactive application firewall inspired by Little Snitch.&#34; target=&#34;_blank&#34; &gt;OpenSnitch&lt;/a&gt;« eine Open-Source-Variante für Linux-Systeme. Zwar ist sie optisch nicht ganz so ansprechend, aber ebenso funktional und nützlich.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><a href="https://www.obdev.at/de/products/littlesnitch/index.html" target="_blank" >Little Snitch</a> ist eine seit Jahren bewährte Firewall-Lösung für macOS. Der Entwickler Simone Margaritelli ließ sich davon inspirieren und entwickelte mit »<a href="https://github.com/evilsocket/opensnitch" title="GitHub - evilsocket/opensnitch: OpenSnitch is a GNU/Linux interactive application firewall inspired by Little Snitch." target="_blank" >OpenSnitch</a>« eine Open-Source-Variante für Linux-Systeme. Zwar ist sie optisch nicht ganz so ansprechend, aber ebenso funktional und nützlich.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Waydroid</title>
+      <link>https://maik.io/notes/2024-08-31-waydroid/</link>
+      <pubDate>Sat, 31 Aug 2024 13:43:07 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-08-31-waydroid/</guid>
+      <description>&lt;p&gt;»&lt;a href=&#34;https://waydro.id/&#34; title=&#34;Waydroid | Android in a Linux container&#34; target=&#34;_blank&#34; &gt;Waydroid&lt;/a&gt;« ist ein spannendes Projekt, das ein vollständiges Android-System in einem Linux-Container bereitstellt. Es läuft auf ARM-, ARM64-, x86- und x86_64-CPUs und hat direkten Zugriff auf die Hardware, da es sich nicht um eine virtuelle Maschine (VM) handelt.&lt;/p&gt;
+&lt;p&gt;Obwohl es beinahe offensichtlich ist, möchte ich es dennoch erwähnen: Dieses Projekt ist &lt;a href=&#34;https://github.com/waydroid&#34; target=&#34;_blank&#34; &gt;Open Source&lt;/a&gt;.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>»<a href="https://waydro.id/" title="Waydroid | Android in a Linux container" target="_blank" >Waydroid</a>« ist ein spannendes Projekt, das ein vollständiges Android-System in einem Linux-Container bereitstellt. Es läuft auf ARM-, ARM64-, x86- und x86_64-CPUs und hat direkten Zugriff auf die Hardware, da es sich nicht um eine virtuelle Maschine (VM) handelt.</p>
+<p>Obwohl es beinahe offensichtlich ist, möchte ich es dennoch erwähnen: Dieses Projekt ist <a href="https://github.com/waydroid" target="_blank" >Open Source</a>.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

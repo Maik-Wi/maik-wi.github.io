@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>dr. christopher kunz on maik.io</title>
+    <link>https://maik.io/tags/dr.-christopher-kunz/</link>
+    <description>Recent content in dr. christopher kunz on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Fri, 10 Jan 2025 21:49:00 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/dr.-christopher-kunz/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>97 Prozent weniger Entwicklungszeit</title>
+      <link>https://maik.io/notes/2025-01-10-97-prozent-weniger-entwicklungszeit/</link>
+      <pubDate>Fri, 10 Jan 2025 21:49:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-01-10-97-prozent-weniger-entwicklungszeit/</guid>
+      <description>&lt;p&gt;Dr. Christopher Kunz schreibt in »&lt;a href=&#34;https://www.heise.de/news/Wegen-Rechtsstreit-Automattic-kuendigt-Mitarbeit-an-Wordpress-fast-komplett-auf-10236304.html?seite=all&#34; title=&#34;Wegen Rechtsstreit: Automattic kündigt Mitarbeit an Wordpress fast komplett auf&#34; target=&#34;_blank&#34; &gt;Wegen Rechtsstreit: Automattic kündigt Mitarbeit an Wordpress fast komplett auf&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Wie drastisch diese Reduzierung ausfällt, zeigt sich beim Blick in das &amp;ldquo;Five for the Future&amp;rdquo;-Programm, in dem das Wordpress-Projekt personelle und finanzielle Mitarbeit nutznießender Unternehmen bündelt. Derzeit spendet Automattic 1430 Stunden pro Woche, will künftig also 97 Prozent weniger Entwicklungszeit investieren. Wie die entsprechende Profilseite bei &amp;ldquo;Five for the Future&amp;rdquo; ausführt, teilen diese Stunden sich auf fast hundert Mitarbeitende in 17 Teams quer durch das Wordpress-Ökosystem auf.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Dr. Christopher Kunz schreibt in »<a href="https://www.heise.de/news/Wegen-Rechtsstreit-Automattic-kuendigt-Mitarbeit-an-Wordpress-fast-komplett-auf-10236304.html?seite=all" title="Wegen Rechtsstreit: Automattic kündigt Mitarbeit an Wordpress fast komplett auf" target="_blank" >Wegen Rechtsstreit: Automattic kündigt Mitarbeit an Wordpress fast komplett auf</a>« für heise.de:</p>
+<blockquote>
+<p>Wie drastisch diese Reduzierung ausfällt, zeigt sich beim Blick in das &ldquo;Five for the Future&rdquo;-Programm, in dem das Wordpress-Projekt personelle und finanzielle Mitarbeit nutznießender Unternehmen bündelt. Derzeit spendet Automattic 1430 Stunden pro Woche, will künftig also 97 Prozent weniger Entwicklungszeit investieren. Wie die entsprechende Profilseite bei &ldquo;Five for the Future&rdquo; ausführt, teilen diese Stunden sich auf fast hundert Mitarbeitende in 17 Teams quer durch das Wordpress-Ökosystem auf.</p>
+</blockquote>
+<p>Bold move, bold move!</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Keine absolute Sicherheit</title>
+      <link>https://maik.io/notes/2024-03-30-keine-absolute-sicherheit/</link>
+      <pubDate>Sat, 30 Mar 2024 22:03:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-03-30-keine-absolute-sicherheit/</guid>
+      <description>&lt;p&gt;Ein möglicher staatlicher Akteur hat eine Backdoor in der &lt;code&gt;liblzma&lt;/code&gt;-Bibliothek platziert, die möglicherweise die Authentifizierungsfunktion von &lt;code&gt;OpenSSH&lt;/code&gt; beeinflusst.&lt;sup id=&#34;fnref:1&#34;&gt;&lt;a href=&#34;#fn:1&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;1&lt;/a&gt;&lt;/sup&gt;&lt;/p&gt;
+&lt;p&gt;Die große Security-Community ist alarmiert und warnt vor potenziell betroffenen Linux-Distributionen und macOS-Anwendungen, während die genaue Funktionsweise und potenzielle Ausnutzung der Hintertür noch unklar ist.&lt;/p&gt;
+&lt;p&gt;Diese Situation verdeutlicht die Risiken in der Open-Source-Entwicklung, die ich in den letzten Monaten im meinem Team thematisiere.
+Es wird deutlich, dass blinde Vertrauen allein nicht ausreicht und es keine absolute Sicherheit in der Softwareentwicklung geben kann. Dies liegt daran, dass es nahezu unmöglich ist, jeden einzelnen Code auf potenzielle Schwachstellen zu prüfen, insbesondere wenn es um versteckte Hintertüren geht, die von mächtigen Akteuren bewusst platziert werden können.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Ein möglicher staatlicher Akteur hat eine Backdoor in der <code>liblzma</code>-Bibliothek platziert, die möglicherweise die Authentifizierungsfunktion von <code>OpenSSH</code> beeinflusst.<sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup></p>
+<p>Die große Security-Community ist alarmiert und warnt vor potenziell betroffenen Linux-Distributionen und macOS-Anwendungen, während die genaue Funktionsweise und potenzielle Ausnutzung der Hintertür noch unklar ist.</p>
+<p>Diese Situation verdeutlicht die Risiken in der Open-Source-Entwicklung, die ich in den letzten Monaten im meinem Team thematisiere.
+Es wird deutlich, dass blinde Vertrauen allein nicht ausreicht und es keine absolute Sicherheit in der Softwareentwicklung geben kann. Dies liegt daran, dass es nahezu unmöglich ist, jeden einzelnen Code auf potenzielle Schwachstellen zu prüfen, insbesondere wenn es um versteckte Hintertüren geht, die von mächtigen Akteuren bewusst platziert werden können.</p>
+<div class="footnotes" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn:1">
+<p>Dr. Christopher Kunz berichtet in »<a href="https://www.heise.de/news/Hintertuer-in-xz-Bibliothek-gefaehrdet-SSH-Verbindungen-9671317.html" title="Hintertür in xz-Bibliothek gefährdet SSH-Verbindungen" target="_blank" >Hintertür in xz-Bibliothek gefährdet SSH-Verbindungen</a>« für heise.de&#160;<a href="#fnref:1" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+</ol>
+</div>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

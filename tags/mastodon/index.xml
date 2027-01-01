@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>mastodon on maik.io</title>
+    <link>https://maik.io/tags/mastodon/</link>
+    <description>Recent content in mastodon on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Sat, 11 Jan 2025 18:40:31 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/mastodon/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>fediverse:creator</title>
+      <link>https://maik.io/notes/2025-01-11-fediverse-creator/</link>
+      <pubDate>Sat, 11 Jan 2025 18:40:31 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-01-11-fediverse-creator/</guid>
+      <description>&lt;p&gt;Matthias Ott hat vor sechs Monaten den Beitrag »&lt;a href=&#34;https://matthiasott.com/notes/highlighting-blogging-on-mastodon&#34; title=&#34;Highlighting Blogging on Mastodon · Matthias Ott&#34; target=&#34;_blank&#34; &gt;Highlighting Blogging on Mastodon&lt;/a&gt;« geschrieben und heute habe ich das Metatag nun auch in diese kleine Seite eingebaut.&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-html&#34; data-lang=&#34;html&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;p&#34;&gt;&amp;lt;&lt;/span&gt;&lt;span class=&#34;nt&#34;&gt;meta&lt;/span&gt; &lt;span class=&#34;na&#34;&gt;property&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;=&lt;/span&gt;&lt;span class=&#34;s&#34;&gt;&amp;#34;fediverse:creator&amp;#34;&lt;/span&gt; &lt;span class=&#34;na&#34;&gt;content&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;=&lt;/span&gt;&lt;span class=&#34;s&#34;&gt;&amp;#34;@maik@norden.social&amp;#34;&lt;/span&gt; &lt;span class=&#34;p&#34;&gt;/&amp;gt;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Matthias Ott hat vor sechs Monaten den Beitrag »<a href="https://matthiasott.com/notes/highlighting-blogging-on-mastodon" title="Highlighting Blogging on Mastodon · Matthias Ott" target="_blank" >Highlighting Blogging on Mastodon</a>« geschrieben und heute habe ich das Metatag nun auch in diese kleine Seite eingebaut.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-html" data-lang="html"><span class="line"><span class="cl"><span class="p">&lt;</span><span class="nt">meta</span> <span class="na">property</span><span class="o">=</span><span class="s">&#34;fediverse:creator&#34;</span> <span class="na">content</span><span class="o">=</span><span class="s">&#34;@maik@norden.social&#34;</span> <span class="p">/&gt;</span>
+</span></span></code></pre></div>]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Phanpy</title>
+      <link>https://maik.io/notes/2024-10-12-phanpy/</link>
+      <pubDate>Sat, 12 Oct 2024 10:42:38 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-10-12-phanpy/</guid>
+      <description>&lt;p&gt;Es erscheint fast unglaublich, aber »&lt;a href=&#34;https://phanpy.social/&#34; title=&#34;Phanpy&#34; target=&#34;_blank&#34; &gt;Phanpy&lt;/a&gt;« wurde hier bisher noch nicht erwähnt. Es handelt sich um einen Mastodon-Client, der vollständig im Browser läuft und keine Installation erfordert.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://github.com/cheeaun/phanpy&#34; target=&#34;_blank&#34; &gt;Phanpy ist nicht nur Open Source&lt;/a&gt;, sondern wird auch sehr aktiv entwickelt – und das schon seit gut zwei Jahren.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Es erscheint fast unglaublich, aber »<a href="https://phanpy.social/" title="Phanpy" target="_blank" >Phanpy</a>« wurde hier bisher noch nicht erwähnt. Es handelt sich um einen Mastodon-Client, der vollständig im Browser läuft und keine Installation erfordert.</p>
+<p><a href="https://github.com/cheeaun/phanpy" target="_blank" >Phanpy ist nicht nur Open Source</a>, sondern wird auch sehr aktiv entwickelt – und das schon seit gut zwei Jahren.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Zahlreiche Sicherheitslücken</title>
+      <link>https://maik.io/notes/2024-09-03-zahlreiche-sicherheitsluecken/</link>
+      <pubDate>Tue, 03 Sep 2024 10:44:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-09-03-zahlreiche-sicherheitsluecken/</guid>
+      <description>&lt;p&gt;Das Bundesamt für Sicherheit in der Informationstechnik (BSI) hat zahlreiche Sicherheitslücken in den Open-Source-Projekten Mastodon und Matrix aufgedeckt. Diese aktive Mitarbeit durch kontinuierliche Prüfung der Sicherheit in Open-Source-Projekten finde ich äußerst begrüßenswert.&lt;/p&gt;
+&lt;p&gt;Stefan Krempl schreibt in »&lt;a href=&#34;https://www.heise.de/news/BSI-findet-Sicherheitsluecken-in-Matrix-und-Mastodon-9853779.html?seite=all&#34; title=&#34;BSI deckt schwerwiegende Sicherheitslücken in Matrix und Mastodon auf&#34; target=&#34;_blank&#34; &gt;BSI deckt schwerwiegende Sicherheitslücken in Matrix und Mastodon auf&lt;/a&gt;« für heise.de.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Das Bundesamt für Sicherheit in der Informationstechnik (BSI) hat zahlreiche Sicherheitslücken in den Open-Source-Projekten Mastodon und Matrix aufgedeckt. Diese aktive Mitarbeit durch kontinuierliche Prüfung der Sicherheit in Open-Source-Projekten finde ich äußerst begrüßenswert.</p>
+<p>Stefan Krempl schreibt in »<a href="https://www.heise.de/news/BSI-findet-Sicherheitsluecken-in-Matrix-und-Mastodon-9853779.html?seite=all" title="BSI deckt schwerwiegende Sicherheitslücken in Matrix und Mastodon auf" target="_blank" >BSI deckt schwerwiegende Sicherheitslücken in Matrix und Mastodon auf</a>« für heise.de.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>MastoFeed</title>
+      <link>https://maik.io/notes/2024-05-04-mastofeed/</link>
+      <pubDate>Sat, 04 May 2024 10:23:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-05-04-mastofeed/</guid>
+      <description>&lt;p&gt;Wer einen Inhalte eines RSS-Feed automatisch in seinen Mastodon-Account veröffentlichen will, der schaut sich am besten mal »&lt;a href=&#34;https://mastofeed.org/&#34; title=&#34;MastoFeed - Send your RSS Feeds to Mastodon&#34; target=&#34;_blank&#34; &gt;MastoFeed&lt;/a&gt;« an. Funktioniert meiner Erfahrung nach sehr zuverlässig.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Wer einen Inhalte eines RSS-Feed automatisch in seinen Mastodon-Account veröffentlichen will, der schaut sich am besten mal »<a href="https://mastofeed.org/" title="MastoFeed - Send your RSS Feeds to Mastodon" target="_blank" >MastoFeed</a>« an. Funktioniert meiner Erfahrung nach sehr zuverlässig.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Einer Art DDoS-Angriff</title>
+      <link>https://maik.io/notes/2024-05-01-einer-art-ddos-angriff/</link>
+      <pubDate>Wed, 01 May 2024 20:36:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-05-01-einer-art-ddos-angriff/</guid>
+      <description>&lt;p&gt;Ich habe etwas Neues gelernt: Aufgrund von Schwachstellen im Architekturentwurf von Mastodon können große Accounts Websites &lt;a href=&#34;https://news.itsfoss.com/mastodon-link-problem/&#34; title=&#34;Please Don’t Share Our Links on Mastodon: Here’s Why!&#34; target=&#34;_blank&#34; &gt;für einen kurzen Moment mit einer Art DDoS-Angriff unerreichbar machen&lt;/a&gt;. Danke für die Information. Die Entwickler von Mastodon sind sich des Problems bewusst, aber planen es erst mit Version 4.4.0 zu beheben. Aktuell verwenden wir &lt;a href=&#34;https://github.com/mastodon/mastodon/releases&#34; target=&#34;_blank&#34; &gt;Version 4.2.8&lt;/a&gt;.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Ich habe etwas Neues gelernt: Aufgrund von Schwachstellen im Architekturentwurf von Mastodon können große Accounts Websites <a href="https://news.itsfoss.com/mastodon-link-problem/" title="Please Don’t Share Our Links on Mastodon: Here’s Why!" target="_blank" >für einen kurzen Moment mit einer Art DDoS-Angriff unerreichbar machen</a>. Danke für die Information. Die Entwickler von Mastodon sind sich des Problems bewusst, aber planen es erst mit Version 4.4.0 zu beheben. Aktuell verwenden wir <a href="https://github.com/mastodon/mastodon/releases" target="_blank" >Version 4.2.8</a>.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>ActivityPub Server</title>
+      <link>https://maik.io/notes/2024-03-24-activitypub-server/</link>
+      <pubDate>Sun, 24 Mar 2024 19:43:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-03-24-activitypub-server/</guid>
+      <description>&lt;p&gt;&lt;a href=&#34;https://gitlab.com/edent/activitypub-single-php-file&#34; title=&#34;Terence Eden / ActivityPub-Single-PHP-File · GitLab&#34; target=&#34;_blank&#34; &gt;ActivityPub Server in a Single PHP File&lt;/a&gt; von &lt;a href=&#34;https://gitlab.com/edent/&#34; target=&#34;_blank&#34; &gt;Terence Eden&lt;/a&gt; beschreibt schon was ist. Sollte man im Auge behalten, denn es kann die Nutzung von eigenen Domains im Fediverse enorm vereinfachen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><a href="https://gitlab.com/edent/activitypub-single-php-file" title="Terence Eden / ActivityPub-Single-PHP-File · GitLab" target="_blank" >ActivityPub Server in a Single PHP File</a> von <a href="https://gitlab.com/edent/" target="_blank" >Terence Eden</a> beschreibt schon was ist. Sollte man im Auge behalten, denn es kann die Nutzung von eigenen Domains im Fediverse enorm vereinfachen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Kleinere Instanzen</title>
+      <link>https://maik.io/notes/2024-02-19-kleinere-instanzen/</link>
+      <pubDate>Mon, 19 Feb 2024 13:00:05 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-02-19-kleinere-instanzen/</guid>
+      <description>&lt;p&gt;Martin Holland schreibt in »&lt;a href=&#34;https://www.heise.de/news/Mastodon-Spamwelle-zeigt-Schwaechen-auf-und-weckt-Sorge-vor-schlimmerer-Methode-9632055.html?seite=all&#34; title=&#34;Mastodon: Spamwelle zeigt Schwächen auf und weckt Sorge vor schlimmerer Methode&#34; target=&#34;_blank&#34; &gt;Mastodon: Spamwelle zeigt Schwächen auf und weckt Sorge vor schlimmerer Methode&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Anders als bei früheren Spamwellen erfolgt die vor allem über kleinere Instanzen, auf denen automatisiert neue Accounts angelegt werden, die massenhaft Nachrichten absetzen und die Benachrichtigungen einiger User überfluten.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Martin Holland schreibt in »<a href="https://www.heise.de/news/Mastodon-Spamwelle-zeigt-Schwaechen-auf-und-weckt-Sorge-vor-schlimmerer-Methode-9632055.html?seite=all" title="Mastodon: Spamwelle zeigt Schwächen auf und weckt Sorge vor schlimmerer Methode" target="_blank" >Mastodon: Spamwelle zeigt Schwächen auf und weckt Sorge vor schlimmerer Methode</a>« für heise.de:</p>
+<blockquote>
+<p>Anders als bei früheren Spamwellen erfolgt die vor allem über kleinere Instanzen, auf denen automatisiert neue Accounts angelegt werden, die massenhaft Nachrichten absetzen und die Benachrichtigungen einiger User überfluten.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>tagesschau@ard.social</title>
+      <link>https://maik.io/notes/2023-05-09-tagesschau-at-ard.social/</link>
+      <pubDate>Tue, 09 May 2023 13:17:54 +0200</pubDate>
+      <guid>https://maik.io/notes/2023-05-09-tagesschau-at-ard.social/</guid>
+      <description>&lt;p&gt;Frida Kammerer schreibt »&lt;a href=&#34;https://www.tagesschau.de/multimedia/mastodon-tagesschau-100.html&#34; title=&#34;Experiment mit dezentraler Plattform: tagesschau startet auf Mastodon&#34; target=&#34;_blank&#34; &gt;Experiment mit dezentraler Plattform: tagesschau startet auf Mastodon&lt;/a&gt;« für &lt;a href=&#34;https://www.tagesschau.de/&#34; target=&#34;_blank&#34; &gt;tagesschau.de&lt;/a&gt;&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Die Social-Media-Redaktion der tagesschau geht mit dem Launch auf den Mikroblogging-Dienst Mastodon (&lt;a href=&#34;mailto:tagesschau@ard.social&#34; &gt;tagesschau@ard.social&lt;/a&gt;) erste Schritte in eine Digitalwelt jenseits kommerzieller Plattformen.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Für mich gehört die Tagesschau zu den seriöseren Medienhäusern und daher halte ich es für richtig und wichtig, unabhängig in Recherche und Plattform agieren zu können.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Frida Kammerer schreibt »<a href="https://www.tagesschau.de/multimedia/mastodon-tagesschau-100.html" title="Experiment mit dezentraler Plattform: tagesschau startet auf Mastodon" target="_blank" >Experiment mit dezentraler Plattform: tagesschau startet auf Mastodon</a>« für <a href="https://www.tagesschau.de/" target="_blank" >tagesschau.de</a></p>
+<blockquote>
+<p>Die Social-Media-Redaktion der tagesschau geht mit dem Launch auf den Mikroblogging-Dienst Mastodon (<a href="mailto:tagesschau@ard.social" >tagesschau@ard.social</a>) erste Schritte in eine Digitalwelt jenseits kommerzieller Plattformen.</p>
+</blockquote>
+<p>Für mich gehört die Tagesschau zu den seriöseren Medienhäusern und daher halte ich es für richtig und wichtig, unabhängig in Recherche und Plattform agieren zu können.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

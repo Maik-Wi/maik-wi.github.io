@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>attack on maik.io</title>
+    <link>https://maik.io/tags/attack/</link>
+    <description>Recent content in attack on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Fri, 07 Nov 2025 20:57:28 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/attack/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>92 %</title>
+      <link>https://maik.io/notes/2025-11-07-92-prozent/</link>
+      <pubDate>Fri, 07 Nov 2025 20:57:28 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-11-07-92-prozent/</guid>
+      <description>&lt;p&gt;Die Untersuchung »&lt;a href=&#34;https://arxiv.org/pdf/2511.03247&#34; target=&#34;_blank&#34; &gt;Death by a Thousand Prompts: Open Model Vulnerability Analysis&lt;/a&gt;« von Cisco zeigt, dass sogenannte Multi-Turn-Jailbreaks bei offenen KI-Modellen (Open-Weight-LLMs) in bis zu 92 % der Fälle erfolgreich sind und damit gravierende Sicherheitslücken in deren Architektur offenlegen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Die Untersuchung »<a href="https://arxiv.org/pdf/2511.03247" target="_blank" >Death by a Thousand Prompts: Open Model Vulnerability Analysis</a>« von Cisco zeigt, dass sogenannte Multi-Turn-Jailbreaks bei offenen KI-Modellen (Open-Weight-LLMs) in bis zu 92 % der Fälle erfolgreich sind und damit gravierende Sicherheitslücken in deren Architektur offenlegen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>250 manipulierte Dokumente</title>
+      <link>https://maik.io/notes/2025-10-16-250-manipulierte-dokumente/</link>
+      <pubDate>Thu, 16 Oct 2025 06:24:20 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-10-16-250-manipulierte-dokumente/</guid>
+      <description>&lt;p&gt;Die Studie »&lt;a href=&#34;https://arxiv.org/abs/2510.07192&#34; title=&#34;Poisoning Attacks on LLMs Require a Near-constant Number of Poison Samples&#34; target=&#34;_blank&#34; &gt;Poisoning Attacks on LLMs Require a Near-constant Number of Poison Samples&lt;/a&gt;« zeigt, dass schon rund 250 manipulierte Dokumente genügen, um selbst große Sprachmodelle mit falschen Informationen zu vergiften.&lt;/p&gt;
+&lt;p&gt;Mit vergleichsweise wenig Aufwand lässt sich Propaganda einschleusen oder fehlerhafter Code erzeugen, wenn KI in der Softwareentwicklung eingesetzt wird.&lt;/p&gt;
+&lt;p&gt;Damit wird künstliche Intelligenz zur größten Blackbox der IT.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Die Studie »<a href="https://arxiv.org/abs/2510.07192" title="Poisoning Attacks on LLMs Require a Near-constant Number of Poison Samples" target="_blank" >Poisoning Attacks on LLMs Require a Near-constant Number of Poison Samples</a>« zeigt, dass schon rund 250 manipulierte Dokumente genügen, um selbst große Sprachmodelle mit falschen Informationen zu vergiften.</p>
+<p>Mit vergleichsweise wenig Aufwand lässt sich Propaganda einschleusen oder fehlerhafter Code erzeugen, wenn KI in der Softwareentwicklung eingesetzt wird.</p>
+<p>Damit wird künstliche Intelligenz zur größten Blackbox der IT.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Viele Versuche gleichzeitig</title>
+      <link>https://maik.io/notes/2024-12-13-viele-versuche-gleichzeitig/</link>
+      <pubDate>Fri, 13 Dec 2024 21:41:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-12-13-viele-versuche-gleichzeitig/</guid>
+      <description>&lt;p&gt;Dirk Knop schreibt in »&lt;a href=&#34;https://www.heise.de/news/Microsoft-Azure-MFA-Schutz-war-aushebelbar-10198961.html?seite=all&#34; title=&#34;MFA-Schutz von Microsofts Azure war aushebelbar&#34; target=&#34;_blank&#34; &gt;MFA-Schutz von Microsofts Azure war aushebelbar&lt;/a&gt;« für heise.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Nach der Eingabe eines gültigen Nutzernamens und Passworts werden User darum gebeten, ihre Identität zu bestätigen. Microsoft unterstützt mehrere MFA-Methoden dafür, etwa auch einen Verifikationscode eines Authenticators. In einer Session erlaubte Microsoft bis zu zehn Fehlversuche. Indem die IT-Forscher nun in schneller Folge neue Sessions erstellten und Verifikationscodes durchprobierten, war es rasch möglich, die eine Million Möglichkeiten des sechsstelligen Codes durchzuprobieren. Es ließen sich viele Versuche gleichzeitig starten.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Dirk Knop schreibt in »<a href="https://www.heise.de/news/Microsoft-Azure-MFA-Schutz-war-aushebelbar-10198961.html?seite=all" title="MFA-Schutz von Microsofts Azure war aushebelbar" target="_blank" >MFA-Schutz von Microsofts Azure war aushebelbar</a>« für heise.de</p>
+<blockquote>
+<p>Nach der Eingabe eines gültigen Nutzernamens und Passworts werden User darum gebeten, ihre Identität zu bestätigen. Microsoft unterstützt mehrere MFA-Methoden dafür, etwa auch einen Verifikationscode eines Authenticators. In einer Session erlaubte Microsoft bis zu zehn Fehlversuche. Indem die IT-Forscher nun in schneller Folge neue Sessions erstellten und Verifikationscodes durchprobierten, war es rasch möglich, die eine Million Möglichkeiten des sechsstelligen Codes durchzuprobieren. Es ließen sich viele Versuche gleichzeitig starten.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Lücke in einer Krypto-Bibliothek</title>
+      <link>https://maik.io/notes/2024-09-08-luecke-in-einer-krypto-bibliothek/</link>
+      <pubDate>Sun, 08 Sep 2024 07:33:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-09-08-luecke-in-einer-krypto-bibliothek/</guid>
+      <description>&lt;p&gt;Dirk Knop schreibt in »&lt;a href=&#34;https://www.heise.de/news/Yubikey-Cloning-Angriff-Offenbar-moeglich-aber-nicht-trivial-9856972.html?seite=all&#34; title=&#34;Yubikey: Cloning-Angriff über Seitenkanal&#34; target=&#34;_blank&#34; &gt;Yubikey: Cloning-Angriff über Seitenkanal&lt;/a&gt;« für heise.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Der Hersteller Yubico hat eine Sicherheitsmitteilung zu der Schwachstelle herausgegeben und ordnet sie darin ein. Der Fehler geht auf eine Lücke in einer Krypto-Bibliothek von Infineon zurück, die Yubico in den alten Firmware-Versionen einsetzt. &amp;ldquo;Angreifer können das Problem ausnutzen als Teil eines fortschrittlichen und gezielten Angriffs, um private Schlüssel wiederherzustellen&amp;rdquo;, erklären die Entwickler von Yubico.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Dirk Knop schreibt in »<a href="https://www.heise.de/news/Yubikey-Cloning-Angriff-Offenbar-moeglich-aber-nicht-trivial-9856972.html?seite=all" title="Yubikey: Cloning-Angriff über Seitenkanal" target="_blank" >Yubikey: Cloning-Angriff über Seitenkanal</a>« für heise.de</p>
+<blockquote>
+<p>Der Hersteller Yubico hat eine Sicherheitsmitteilung zu der Schwachstelle herausgegeben und ordnet sie darin ein. Der Fehler geht auf eine Lücke in einer Krypto-Bibliothek von Infineon zurück, die Yubico in den alten Firmware-Versionen einsetzt. &ldquo;Angreifer können das Problem ausnutzen als Teil eines fortschrittlichen und gezielten Angriffs, um private Schlüssel wiederherzustellen&rdquo;, erklären die Entwickler von Yubico.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Selbstwert mancher Menschen</title>
+      <link>https://maik.io/notes/2024-06-20-selbstwert-mancher-menschen/</link>
+      <pubDate>Thu, 20 Jun 2024 21:14:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-06-20-selbstwert-mancher-menschen/</guid>
+      <description>&lt;p&gt;Tom Kroll schreibt in »&lt;a href=&#34;https://www.zeit.de/gesellschaft/zeitgeschehen/2024-06/grevesmuehlen-mecklenburg-vorpommern-rassistischer-angriff&#34; title=&#34;Die marschieren immer durch den Ort. Jeder kennt sie  | ZEIT ONLINE&#34; target=&#34;_blank&#34; &gt;Die marschieren immer durch den Ort. Jeder kennt sie&lt;/a&gt;« für zeit.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Die Polizei wird später in nüchternen Worten bekannt geben, was passiert sein soll: &amp;ldquo;Dem jüngeren Mädchen soll unter anderem ins Gesicht getreten worden sein.&amp;rdquo; Die Täter, offenbar Männer und Jungen, wie Zeugen der Tat ZEIT ONLINE schildern, sollen nicht nur geprügelt haben, sondern die Mädchen auch &amp;ldquo;fremdenfeindlich&amp;rdquo; beleidigt haben. Das teilt auch die Polizei mit. Und die Anzahl der mutmaßlichen Täter: 20.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Tom Kroll schreibt in »<a href="https://www.zeit.de/gesellschaft/zeitgeschehen/2024-06/grevesmuehlen-mecklenburg-vorpommern-rassistischer-angriff" title="Die marschieren immer durch den Ort. Jeder kennt sie  | ZEIT ONLINE" target="_blank" >Die marschieren immer durch den Ort. Jeder kennt sie</a>« für zeit.de:</p>
+<blockquote>
+<p>Die Polizei wird später in nüchternen Worten bekannt geben, was passiert sein soll: &ldquo;Dem jüngeren Mädchen soll unter anderem ins Gesicht getreten worden sein.&rdquo; Die Täter, offenbar Männer und Jungen, wie Zeugen der Tat ZEIT ONLINE schildern, sollen nicht nur geprügelt haben, sondern die Mädchen auch &ldquo;fremdenfeindlich&rdquo; beleidigt haben. Das teilt auch die Polizei mit. Und die Anzahl der mutmaßlichen Täter: 20.</p>
+</blockquote>
+<p>Es ist bedauerlich und befremdlich zugleich, wie klein der Selbstwert mancher Menschen sein muss, dass sie Rassismus praktizieren und dabei noch in der Überzahl agieren, um zwei wehrlose Mädchen zu belästigen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

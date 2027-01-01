@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>patch on maik.io</title>
+    <link>https://maik.io/tags/patch/</link>
+    <description>Recent content in patch on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Tue, 22 Jul 2025 07:54:03 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/patch/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>access to keys</title>
+      <link>https://maik.io/notes/2025-07-22-access-to-keys/</link>
+      <pubDate>Tue, 22 Jul 2025 07:54:03 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-07-22-access-to-keys/</guid>
+      <description>&lt;p&gt;Ellen Nakashima, Yvonne Wingett Sanchez und Joseph Menn schreiben in »&lt;a href=&#34;https://www.washingtonpost.com/technology/2025/07/20/microsoft-sharepoint-hack/&#34; title=&#34;Global hack on Microsoft product hits U.S., state agencies, researchers say - The Washington Post&#34; target=&#34;_blank&#34; &gt;Global hack on Microsoft product hits U.S., state agencies, researchers say&lt;/a&gt;« für washingtonpost.com:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;What’s also alarming, researchers said, is that the hackers have gained access to keys that may allow them to regain entry even after a system is patched.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Mal wieder wurde eine Sicherheitslücke in Microsofts Software ausgenutzt. Und natürlich gilt: Kein System ist völlig sicher. Aber wenn fast alle dieselbe Software verwenden, wird aus einem Fehler ein flächendeckendes Risiko. Genau das ist bei Microsoft Office, Sharepoint oder Windows der Fall.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Ellen Nakashima, Yvonne Wingett Sanchez und Joseph Menn schreiben in »<a href="https://www.washingtonpost.com/technology/2025/07/20/microsoft-sharepoint-hack/" title="Global hack on Microsoft product hits U.S., state agencies, researchers say - The Washington Post" target="_blank" >Global hack on Microsoft product hits U.S., state agencies, researchers say</a>« für washingtonpost.com:</p>
+<blockquote>
+<p>What’s also alarming, researchers said, is that the hackers have gained access to keys that may allow them to regain entry even after a system is patched.</p>
+</blockquote>
+<p>Mal wieder wurde eine Sicherheitslücke in Microsofts Software ausgenutzt. Und natürlich gilt: Kein System ist völlig sicher. Aber wenn fast alle dieselbe Software verwenden, wird aus einem Fehler ein flächendeckendes Risiko. Genau das ist bei Microsoft Office, Sharepoint oder Windows der Fall.</p>
+<p>Dass eine so dominante Software ein Sicherheitsproblem darstellt, ist kein Zufall, sondern eine direkte Folge der Marktkonzentration. Ein Monokultur-System ist effizient, aber fragil. Microsofts Stellung auf dem Markt ist nicht Ergebnis überlegener Technik, sondern jahrzehntelanger Abhängigkeiten.</p>
+<p>Digitale Souveränität beginnt mit Vielfalt. Wer ernsthaft über Sicherheit spricht, muss auch über Alternativen sprechen und sie einsetzen. Denn nur ein diverser Markt erschwert Angriffe wirklich.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

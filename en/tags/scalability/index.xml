@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>scalability on maik.io</title>
+    <link>https://maik.io/en/tags/scalability/</link>
+    <description>Recent content in scalability on maik.io</description>
+    <generator>maik.io</generator>
+    <language>en</language>
+    <lastBuildDate>Thu, 25 Sep 2025 20:11:49 +0000</lastBuildDate>
+    <atom:link href="https://maik.io/en/tags/scalability/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Not free</title>
+      <link>https://maik.io/en/notes/2025-09-25-nicht-kostenlos/</link>
+      <pubDate>Thu, 25 Sep 2025 20:11:49 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2025-09-25-nicht-kostenlos/</guid>
+      <description>&lt;p&gt;On September 23, 2025, several open-source organizations published the open letter »&lt;a href=&#34;https://openssf.org/blog/2025/09/23/open-infrastructure-is-not-free-a-joint-statement-on-sustainable-stewardship/&#34; title=&#34;Open Infrastructure is Not Free: A Joint Statement on Sustainable Stewardship - Open Source Security Foundation&#34; target=&#34;_blank&#34; &gt;Open Infrastructure is Not Free: A Joint Statement on Sustainable Stewardship&lt;/a&gt;«. The message is that public software infrastructure is fundamental to the digital economy, but it is not free.&lt;/p&gt;
+&lt;p&gt;What&amp;rsquo;s at stake&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Public package registries like Maven Central, PyPI, crates.io, or Packagist underpin the software supply chains&lt;/li&gt;
+&lt;li&gt;Running them requires people, hosting, and security — costs that have so far often been borne by a few organizations or volunteers&lt;/li&gt;
+&lt;li&gt;Expectations are rising, for example around availability, signing, compliance, and protection against abuse&lt;/li&gt;
+&lt;li&gt;What’s being called for are models where large users contribute more, without restricting openness&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;I can empathize with the pain described and at the same time see the dilemma. Those who invest time or money take on responsibility, but by doing so also put themselves at a competitive disadvantage compared with those who use everything for free. That’s manageable for large companies, but barely feasible for small firms in fierce competition. Still, it remains indisputable that the infrastructure — and the ecosystem — will not be sustainable in the long run without contributions.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>On September 23, 2025, several open-source organizations published the open letter »<a href="https://openssf.org/blog/2025/09/23/open-infrastructure-is-not-free-a-joint-statement-on-sustainable-stewardship/" title="Open Infrastructure is Not Free: A Joint Statement on Sustainable Stewardship - Open Source Security Foundation" target="_blank" >Open Infrastructure is Not Free: A Joint Statement on Sustainable Stewardship</a>«. The message is that public software infrastructure is fundamental to the digital economy, but it is not free.</p>
+<p>What&rsquo;s at stake</p>
+<ul>
+<li>Public package registries like Maven Central, PyPI, crates.io, or Packagist underpin the software supply chains</li>
+<li>Running them requires people, hosting, and security — costs that have so far often been borne by a few organizations or volunteers</li>
+<li>Expectations are rising, for example around availability, signing, compliance, and protection against abuse</li>
+<li>What’s being called for are models where large users contribute more, without restricting openness</li>
+</ul>
+<p>I can empathize with the pain described and at the same time see the dilemma. Those who invest time or money take on responsibility, but by doing so also put themselves at a competitive disadvantage compared with those who use everything for free. That’s manageable for large companies, but barely feasible for small firms in fierce competition. Still, it remains indisputable that the infrastructure — and the ecosystem — will not be sustainable in the long run without contributions.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

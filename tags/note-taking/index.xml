@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>note-taking on maik.io</title>
+    <link>https://maik.io/tags/note-taking/</link>
+    <description>Recent content in note-taking on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Sat, 21 Dec 2024 12:06:55 +0000</lastBuildDate>
+    <atom:link href="https://maik.io/tags/note-taking/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Textpod</title>
+      <link>https://maik.io/notes/2024-12-21-textpod/</link>
+      <pubDate>Sat, 21 Dec 2024 12:06:55 +0000</pubDate>
+      <guid>https://maik.io/notes/2024-12-21-textpod/</guid>
+      <description>&lt;p&gt;Vor kurzem bin ich auf die quelloffene Anwendung »&lt;a href=&#34;https://github.com/freetonik/textpod?tab=readme-ov-file&#34; title=&#34;freetonik/textpod: Extremely simple note-taking app inspired by One Big Text File&#34; target=&#34;_blank&#34; &gt;textpod&lt;/a&gt;« gestoßen. Diese äußerst einfache Notiz-App speichert alle Informationen in einer einzigen Textdatei. Dieses minimale Konzept gefällt mir sehr.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Vor kurzem bin ich auf die quelloffene Anwendung »<a href="https://github.com/freetonik/textpod?tab=readme-ov-file" title="freetonik/textpod: Extremely simple note-taking app inspired by One Big Text File" target="_blank" >textpod</a>« gestoßen. Diese äußerst einfache Notiz-App speichert alle Informationen in einer einzigen Textdatei. Dieses minimale Konzept gefällt mir sehr.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

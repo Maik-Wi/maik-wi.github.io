@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>felix reda on maik.io</title>
+    <link>https://maik.io/tags/felix-reda/</link>
+    <description>Recent content in felix reda on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Thu, 24 Jul 2025 19:14:11 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/felix-reda/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>8.8 trillion</title>
+      <link>https://maik.io/notes/2025-07-19-8-8-trillion/</link>
+      <pubDate>Thu, 24 Jul 2025 19:14:11 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-07-19-8-8-trillion/</guid>
+      <description>&lt;p&gt;GitHub spricht sich für einen Sovereign Tech Fund aus. Ein solches Fördermodell wird auch von der Sovereign Tech Agency genutzt.&lt;/p&gt;
+&lt;p&gt;Felix Reda schreibt in »&lt;a href=&#34;https://github.blog/open-source/maintainers/we-need-a-european-sovereign-tech-fund/&#34; title=&#34;We need a European Sovereign Tech Fund&#34; target=&#34;_blank&#34; &gt;We need a European Sovereign Tech Fund&lt;/a&gt;« für github.blog:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;There is a profound mismatch between the importance of open source maintenance and the public attention it receives. The demand-side value of open source software to the global economy is estimated at $8.8 trillion, and the European Commission’s own research shows that OSS contributes a minimum of €65-95 billion to the EU economy annually. Basic open source technologies, such as libraries, programming languages, or software development tools, are used in all sectors of the economy, society, and public administrations.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>GitHub spricht sich für einen Sovereign Tech Fund aus. Ein solches Fördermodell wird auch von der Sovereign Tech Agency genutzt.</p>
+<p>Felix Reda schreibt in »<a href="https://github.blog/open-source/maintainers/we-need-a-european-sovereign-tech-fund/" title="We need a European Sovereign Tech Fund" target="_blank" >We need a European Sovereign Tech Fund</a>« für github.blog:</p>
+<blockquote>
+<p>There is a profound mismatch between the importance of open source maintenance and the public attention it receives. The demand-side value of open source software to the global economy is estimated at $8.8 trillion, and the European Commission’s own research shows that OSS contributes a minimum of €65-95 billion to the EU economy annually. Basic open source technologies, such as libraries, programming languages, or software development tools, are used in all sectors of the economy, society, and public administrations.</p>
+</blockquote>
+<p>Die folgende Tabelle habe ich übernommen, weil ich die Zahlen interessant fand.</p>
+<table>
+	<thead>
+			<tr>
+					<th>Open source is everywhere</th>
+					<th>Open source is valuable</th>
+					<th>Open source is underfinanced</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>96% of all code bases contain OSS</td>
+					<td>$8.8T demand-side value to global economy</td>
+					<td>1/3 of OSS maintainers are unpaid</td>
+			</tr>
+			<tr>
+					<td>77% of a given code base is OSS</td>
+					<td>€65-95M minimum contribution to annual EU GDP</td>
+					<td>1/3 are the only maintainer of their OSS project</td>
+			</tr>
+	</tbody>
+</table>
+<p>GitHub beruft sich dabei auf eine Studie, die sie selbst in Auftrag gegeben haben.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

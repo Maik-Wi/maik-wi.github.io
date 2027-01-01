@@ -1,0 +1,597 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>python on maik.io</title>
+    <link>https://maik.io/tags/python/</link>
+    <description>Recent content in python on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Mon, 12 Oct 2026 20:26:21 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/python/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Fünf Prozent</title>
+      <link>https://maik.io/notes/2026-10-12-fuenf-prozent/</link>
+      <pubDate>Mon, 12 Oct 2026 20:26:21 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-10-12-fuenf-prozent/</guid>
+      <description>&lt;p&gt;Marcel Lotz schreibt in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/warum-ki-souveraenitaet-bei-open-source-maintainern-beginnt&#34; title=&#34;Wer sichert das Fundament? : Warum KI-Souveränität bei Open-Source-Maintainern beginnt&#34; target=&#34;_blank&#34; &gt;Wer sichert das Fundament? : Warum KI-Souveränität bei Open-Source-Maintainern beginnt&lt;/a&gt;« für tagesspiegel.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Dieses Fundament hängt an erstaunlich wenigen Menschen. Laut einer Studie der Harvard Business School gehen 96 Prozent des wirtschaftlichen Werts von Open Source auf nur fünf Prozent der Entwickler:innen zurück, wenige tausend Personen weltweit. Die Nutzung dagegen explodiert: Das Python-Paketverzeichnis PyPI verzeichnete 2025 rund 805 Milliarden Downloads, die Hälfte mehr als im Vorjahr, getrieben durch KI. Python ist eine zentrale Sprache der KI-Entwicklung; über PyPI beziehen Forschung, Unternehmen und zunehmend KI-Agenten selbst die Bausteine, mit denen Modelle trainiert und betrieben werden.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Marcel Lotz schreibt in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/warum-ki-souveraenitaet-bei-open-source-maintainern-beginnt" title="Wer sichert das Fundament? : Warum KI-Souveränität bei Open-Source-Maintainern beginnt" target="_blank" >Wer sichert das Fundament? : Warum KI-Souveränität bei Open-Source-Maintainern beginnt</a>« für tagesspiegel.de:</p>
+<blockquote>
+<p>Dieses Fundament hängt an erstaunlich wenigen Menschen. Laut einer Studie der Harvard Business School gehen 96 Prozent des wirtschaftlichen Werts von Open Source auf nur fünf Prozent der Entwickler:innen zurück, wenige tausend Personen weltweit. Die Nutzung dagegen explodiert: Das Python-Paketverzeichnis PyPI verzeichnete 2025 rund 805 Milliarden Downloads, die Hälfte mehr als im Vorjahr, getrieben durch KI. Python ist eine zentrale Sprache der KI-Entwicklung; über PyPI beziehen Forschung, Unternehmen und zunehmend KI-Agenten selbst die Bausteine, mit denen Modelle trainiert und betrieben werden.</p>
+</blockquote>
+<p>Marcel Lotz ist Leiter des Sovereign Tech Fund der Sovereign Tech Agency. Sein Artikel ist daher nicht neutral, aber dennoch gut.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>markitdown</title>
+      <link>https://maik.io/notes/2024-12-14-markitdown-index/</link>
+      <pubDate>Sun, 15 Dec 2024 14:14:10 +0000</pubDate>
+      <guid>https://maik.io/notes/2024-12-14-markitdown-index/</guid>
+      <description>&lt;p&gt;Für alle, die es verpasst haben: Die Hölle hat offiziell Minusgrade erreicht – Microsoft hat tatsächlich ein Tool unter einer freien Lizenz veröffentlicht! Und nicht nur das, es ermöglicht den Export von Inhalten aus ihrem proprietären Format in die offene Syntax Markdown. Die in Python geschriebene Software heißt »&lt;a href=&#34;https://github.com/microsoft/markitdown&#34; title=&#34;markitdown&#34; target=&#34;_blank&#34; &gt;markitdown&lt;/a&gt;« und ist im &lt;a href=&#34;https://github.com/microsoft/&#34; target=&#34;_blank&#34; &gt;GitHub-Account von Microsoft&lt;/a&gt; zu finden. Das ist schon ein historischer Moment, wenn man bedenkt, wie sehr Microsoft in den letzten Jahrzehnten auf Open Source gepfiffen hat und alles daransetzte, Nutzer in ihrem goldenen Käfig (a.k.a. Login-Effekt) einzusperren. Na ja, vielleicht haben sie ja doch ein paar gute Vorsätze fürs nächste Jahr.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Für alle, die es verpasst haben: Die Hölle hat offiziell Minusgrade erreicht – Microsoft hat tatsächlich ein Tool unter einer freien Lizenz veröffentlicht! Und nicht nur das, es ermöglicht den Export von Inhalten aus ihrem proprietären Format in die offene Syntax Markdown. Die in Python geschriebene Software heißt »<a href="https://github.com/microsoft/markitdown" title="markitdown" target="_blank" >markitdown</a>« und ist im <a href="https://github.com/microsoft/" target="_blank" >GitHub-Account von Microsoft</a> zu finden. Das ist schon ein historischer Moment, wenn man bedenkt, wie sehr Microsoft in den letzten Jahrzehnten auf Open Source gepfiffen hat und alles daransetzte, Nutzer in ihrem goldenen Käfig (a.k.a. Login-Effekt) einzusperren. Na ja, vielleicht haben sie ja doch ein paar gute Vorsätze fürs nächste Jahr.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Audnexus.bundle</title>
+      <link>https://maik.io/notes/2024-05-23-audnexus/</link>
+      <pubDate>Thu, 23 May 2024 11:06:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-05-23-audnexus/</guid>
+      <description>&lt;p&gt;Als begeisterter Nutzer der Software Plex, finde ich sie ideal zur zentralen Verwaltung von Filmen, Serien und Hörbüchern auf meinem Homeserver. Allerdings stoße ich auf ein kleines Problem, nämlich dass Hörbücher nicht so gut indiziert werden&lt;sup id=&#34;fnref:1&#34;&gt;&lt;a href=&#34;#fn:1&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;1&lt;/a&gt;&lt;/sup&gt;. Aber dank des Plugins &lt;a href=&#34;https://github.com/djdembeck/Audnexus.bundle&#34; title=&#34;GitHub - djdembeck/Audnexus.bundle: An Audnexus client proof of concept for Plex, providing rich author and audiobook data. Developed in Python, offering enhanced user experiences via Plex&amp;#39;s legacy plugin agent system.&#34; target=&#34;_blank&#34; &gt;Audnexus&lt;/a&gt; kann ich dieses Problem umschiffen. Es läuft hier ungefähr ein halbes Jahr und erfüllt seine Aufgabe zur vollsten Zufriedenheit. Daher meine eindeutige Empfehlung an alle, die ihre Hörbücher auf ähnliche Weise zentralisieren möchten.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Als begeisterter Nutzer der Software Plex, finde ich sie ideal zur zentralen Verwaltung von Filmen, Serien und Hörbüchern auf meinem Homeserver. Allerdings stoße ich auf ein kleines Problem, nämlich dass Hörbücher nicht so gut indiziert werden<sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup>. Aber dank des Plugins <a href="https://github.com/djdembeck/Audnexus.bundle" title="GitHub - djdembeck/Audnexus.bundle: An Audnexus client proof of concept for Plex, providing rich author and audiobook data. Developed in Python, offering enhanced user experiences via Plex&#39;s legacy plugin agent system." target="_blank" >Audnexus</a> kann ich dieses Problem umschiffen. Es läuft hier ungefähr ein halbes Jahr und erfüllt seine Aufgabe zur vollsten Zufriedenheit. Daher meine eindeutige Empfehlung an alle, die ihre Hörbücher auf ähnliche Weise zentralisieren möchten.</p>
+<p>Ein kleiner Exkurs am Rande: Obwohl die Standardfunktionen von Plex durchaus ausreichen, um Hörbücher zu genießen, kann ich es nicht lassen, auf die charmante App <a href="https://prologue.audio" title="Prologue - Audiobooks for Plex" target="_blank" >Prolog</a> hinzuweisen. Ein Must-Have für alle Hörbuch-Enthusiasten.</p>
+<div class="footnotes" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn:1">
+<p>Einen guten Guide gibt es übrigens in folgendem Repository <a href="https://github.com/seanap/Plex-Audiobook-Guide" target="_blank" >https://github.com/seanap/Plex-Audiobook-Guide</a>&#160;<a href="#fnref:1" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+</ol>
+</div>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Just 11%</title>
+      <link>https://maik.io/notes/2023-11-02-just-11-percent/</link>
+      <pubDate>Thu, 02 Nov 2023 21:56:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2023-11-02-just-11-percent/</guid>
+      <description>&lt;p&gt;Tom McKay schreibt in »&lt;a href=&#34;https://www.itbrew.com/stories/2023/11/01/just-11-of-open-source-packages-are-still-being-maintained-report&#34; title=&#34;Nur einen Moment…&#34; target=&#34;_blank&#34; &gt;Just 11% of open-source packages are still being maintained: report&lt;/a&gt;« für itbrew.com:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Just 11%, or around 118,000, of nearly 1.2 million Go, Java, JavaScript, .NET, and Python projects were receiving active support in the latest version of the survey. What’s more, 18.6% of the Java and JavaScript projects, which Sonatype listed as maintained in the 2022 version of the survey, no longer have maintainers.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Tom McKay schreibt in »<a href="https://www.itbrew.com/stories/2023/11/01/just-11-of-open-source-packages-are-still-being-maintained-report" title="Nur einen Moment…" target="_blank" >Just 11% of open-source packages are still being maintained: report</a>« für itbrew.com:</p>
+<blockquote>
+<p>Just 11%, or around 118,000, of nearly 1.2 million Go, Java, JavaScript, .NET, and Python projects were receiving active support in the latest version of the survey. What’s more, 18.6% of the Java and JavaScript projects, which Sonatype listed as maintained in the 2022 version of the survey, no longer have maintainers.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Rumps</title>
+      <link>https://maik.io/notes/2023-09-27-rumps/</link>
+      <pubDate>Wed, 27 Sep 2023 11:55:59 +0100</pubDate>
+      <guid>https://maik.io/notes/2023-09-27-rumps/</guid>
+      <description>&lt;p&gt;&lt;a href=&#34;https://github.com/jaredks/rumps/tree/master&#34; title=&#34;GitHub - jaredks/rumps: Ridiculously Uncomplicated macOS Python Statusbar apps&#34; target=&#34;_blank&#34; &gt;rumps&lt;/a&gt; steht für »Ridiculously Uncomplicated macOS Python Statusbar Apps« und ist eine macOS Application die es ermöglicht Pythonscripte aus der Menübar auszuführen.
+Sie ist Open Source und wird von &lt;a href=&#34;https://github.com/jaredks&#34; target=&#34;_blank&#34; &gt;Jared Suttles&lt;/a&gt; entwickelte.&lt;/p&gt;
+&lt;p&gt;Wer immer mal wieder Pythonscripte ausführt, sollte sich die Anwendung mal ansehen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><a href="https://github.com/jaredks/rumps/tree/master" title="GitHub - jaredks/rumps: Ridiculously Uncomplicated macOS Python Statusbar apps" target="_blank" >rumps</a> steht für »Ridiculously Uncomplicated macOS Python Statusbar Apps« und ist eine macOS Application die es ermöglicht Pythonscripte aus der Menübar auszuführen.
+Sie ist Open Source und wird von <a href="https://github.com/jaredks" target="_blank" >Jared Suttles</a> entwickelte.</p>
+<p>Wer immer mal wieder Pythonscripte ausführt, sollte sich die Anwendung mal ansehen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Python in Excel</title>
+      <link>https://maik.io/notes/2023-08-23-python-in-excel/</link>
+      <pubDate>Wed, 23 Aug 2023 20:28:47 +0200</pubDate>
+      <guid>https://maik.io/notes/2023-08-23-python-in-excel/</guid>
+      <description>&lt;p&gt;Oliver Nickel schreibt in »&lt;a href=&#34;https://www.golem.de/news/office-microsoft-bringt-python-fuer-excel-2308-176999.html&#34; title=&#34;Golem.de: IT-News für Profis - Microsoft bringt Python für Excel&#34; target=&#34;_blank&#34; &gt;Microsoft bringt Python für Excel&lt;/a&gt;« für golem.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Die beliebte Programmiersprache wird über Microsoft 365 und Azure direkt in Excel nutzbar sein – ohne Zusatzsoftware.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Das ist aus zwei Gründen beeindruckend. Zum einen weil Microsoft damit einen weiteren Schritt auf die Open Source Community zugeht und zum anderen weil Python die Möglichkeiten mit Daten in Excel umzugehen – aus meiner Sicht – vereinfacht und die Möglichkeiten vervielfacht.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Oliver Nickel schreibt in »<a href="https://www.golem.de/news/office-microsoft-bringt-python-fuer-excel-2308-176999.html" title="Golem.de: IT-News für Profis - Microsoft bringt Python für Excel" target="_blank" >Microsoft bringt Python für Excel</a>« für golem.de:</p>
+<blockquote>
+<p>Die beliebte Programmiersprache wird über Microsoft 365 und Azure direkt in Excel nutzbar sein – ohne Zusatzsoftware.</p>
+</blockquote>
+<p>Das ist aus zwei Gründen beeindruckend. Zum einen weil Microsoft damit einen weiteren Schritt auf die Open Source Community zugeht und zum anderen weil Python die Möglichkeiten mit Daten in Excel umzugehen – aus meiner Sicht – vereinfacht und die Möglichkeiten vervielfacht.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Apple Store Notifier</title>
+      <link>https://maik.io/notes/2022-03-19-apple-store-notifier/</link>
+      <pubDate>Sat, 19 Mar 2022 23:00:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2022-03-19-apple-store-notifier/</guid>
+      <description>&lt;p&gt;Apple hat vor einigen Tagen neue Produkte angekündigt. Wie immer sind die Artikel in den Stores nur bedingt vorrätig. Wer schlau ist, schaut online, ob das gewünschte Produkt im örtlichen Apple Store vorrätig ist. Wer faul ist, nutzt dazu das folgende Python Script, um das automatisiert zu machen. Achtung &lt;a href=&#34;https://pushover.net&#34; target=&#34;_blank&#34; &gt;Pushover&lt;/a&gt; wird vorausgesetzt.&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-python&#34; data-lang=&#34;python&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;ch&#34;&gt;#!/usr/bin/env python3&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;kn&#34;&gt;import&lt;/span&gt; &lt;span class=&#34;nn&#34;&gt;requests&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;kn&#34;&gt;import&lt;/span&gt; &lt;span class=&#34;nn&#34;&gt;os&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;kn&#34;&gt;import&lt;/span&gt; &lt;span class=&#34;nn&#34;&gt;time&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;k&#34;&gt;def&lt;/span&gt; &lt;span class=&#34;nf&#34;&gt;fetch_availability&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;(&lt;/span&gt;&lt;span class=&#34;n&#34;&gt;product_number&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;store_id&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;):&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;    &lt;span class=&#34;n&#34;&gt;payload&lt;/span&gt; &lt;span class=&#34;o&#34;&gt;=&lt;/span&gt; &lt;span class=&#34;p&#34;&gt;{&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;        &lt;span class=&#34;s2&#34;&gt;&amp;#34;store&amp;#34;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;:&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;store_id&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;,&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;        &lt;span class=&#34;s2&#34;&gt;&amp;#34;little&amp;#34;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;:&lt;/span&gt; &lt;span class=&#34;kc&#34;&gt;False&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;,&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;        &lt;span class=&#34;s2&#34;&gt;&amp;#34;mt&amp;#34;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;:&lt;/span&gt; &lt;span class=&#34;s2&#34;&gt;&amp;#34;regular&amp;#34;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;,&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;        &lt;span class=&#34;s2&#34;&gt;&amp;#34;parts.0&amp;#34;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;:&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;product_number&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;,&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;        &lt;span class=&#34;s2&#34;&gt;&amp;#34;fts&amp;#34;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;:&lt;/span&gt; &lt;span class=&#34;kc&#34;&gt;True&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;,&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;    &lt;span class=&#34;p&#34;&gt;}&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;    &lt;span class=&#34;n&#34;&gt;url&lt;/span&gt; &lt;span class=&#34;o&#34;&gt;=&lt;/span&gt; &lt;span class=&#34;s2&#34;&gt;&amp;#34;https://www.apple.com/de/shop/fulfillment-messages&amp;#34;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;    &lt;span class=&#34;n&#34;&gt;r&lt;/span&gt; &lt;span class=&#34;o&#34;&gt;=&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;requests&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;.&lt;/span&gt;&lt;span class=&#34;n&#34;&gt;get&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;(&lt;/span&gt;&lt;span class=&#34;n&#34;&gt;url&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;params&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;=&lt;/span&gt;&lt;span class=&#34;n&#34;&gt;payload&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;)&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;    &lt;span class=&#34;n&#34;&gt;data&lt;/span&gt; &lt;span class=&#34;o&#34;&gt;=&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;r&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;.&lt;/span&gt;&lt;span class=&#34;n&#34;&gt;json&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;()&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;    &lt;span class=&#34;n&#34;&gt;stores&lt;/span&gt; &lt;span class=&#34;o&#34;&gt;=&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;data&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;[&lt;/span&gt;&lt;span class=&#34;s2&#34;&gt;&amp;#34;body&amp;#34;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;][&lt;/span&gt;&lt;span class=&#34;s2&#34;&gt;&amp;#34;content&amp;#34;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;][&lt;/span&gt;&lt;span class=&#34;s2&#34;&gt;&amp;#34;pickupMessage&amp;#34;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;][&lt;/span&gt;&lt;span class=&#34;s2&#34;&gt;&amp;#34;stores&amp;#34;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;]&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;    &lt;span class=&#34;n&#34;&gt;store&lt;/span&gt; &lt;span class=&#34;o&#34;&gt;=&lt;/span&gt; &lt;span class=&#34;nb&#34;&gt;next&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;(&lt;/span&gt;&lt;span class=&#34;n&#34;&gt;store&lt;/span&gt; &lt;span class=&#34;k&#34;&gt;for&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;store&lt;/span&gt; &lt;span class=&#34;ow&#34;&gt;in&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;stores&lt;/span&gt; &lt;span class=&#34;k&#34;&gt;if&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;store&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;[&lt;/span&gt;&lt;span class=&#34;s2&#34;&gt;&amp;#34;storeNumber&amp;#34;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;]&lt;/span&gt; &lt;span class=&#34;o&#34;&gt;==&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;store_id&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;)&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;    &lt;span class=&#34;n&#34;&gt;avail&lt;/span&gt; &lt;span class=&#34;o&#34;&gt;=&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;store&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;[&lt;/span&gt;&lt;span class=&#34;s2&#34;&gt;&amp;#34;partsAvailability&amp;#34;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;][&lt;/span&gt;&lt;span class=&#34;n&#34;&gt;product_number&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;]&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;    &lt;span class=&#34;k&#34;&gt;return&lt;/span&gt; &lt;span class=&#34;p&#34;&gt;{&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;        &lt;span class=&#34;s2&#34;&gt;&amp;#34;store_name&amp;#34;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;:&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;store&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;.&lt;/span&gt;&lt;span class=&#34;n&#34;&gt;get&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;(&lt;/span&gt;&lt;span class=&#34;s2&#34;&gt;&amp;#34;storeName&amp;#34;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;),&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;        &lt;span class=&#34;s2&#34;&gt;&amp;#34;available&amp;#34;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;:&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;avail&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;.&lt;/span&gt;&lt;span class=&#34;n&#34;&gt;get&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;(&lt;/span&gt;&lt;span class=&#34;s2&#34;&gt;&amp;#34;pickupDisplay&amp;#34;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;)&lt;/span&gt; &lt;span class=&#34;o&#34;&gt;!=&lt;/span&gt; &lt;span class=&#34;s2&#34;&gt;&amp;#34;ineligible&amp;#34;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;,&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;        &lt;span class=&#34;s2&#34;&gt;&amp;#34;store_pickup_quote&amp;#34;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;:&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;avail&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;.&lt;/span&gt;&lt;span class=&#34;n&#34;&gt;get&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;(&lt;/span&gt;&lt;span class=&#34;s2&#34;&gt;&amp;#34;storePickupQuote&amp;#34;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;),&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;        &lt;span class=&#34;s2&#34;&gt;&amp;#34;pickup_search_quote&amp;#34;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;:&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;avail&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;.&lt;/span&gt;&lt;span class=&#34;n&#34;&gt;get&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;(&lt;/span&gt;&lt;span class=&#34;s2&#34;&gt;&amp;#34;pickupSearchQuote&amp;#34;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;),&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;        &lt;span class=&#34;s2&#34;&gt;&amp;#34;pickup_display&amp;#34;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;:&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;avail&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;.&lt;/span&gt;&lt;span class=&#34;n&#34;&gt;get&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;(&lt;/span&gt;&lt;span class=&#34;s2&#34;&gt;&amp;#34;pickupDisplay&amp;#34;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;),&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;    &lt;span class=&#34;p&#34;&gt;}&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;k&#34;&gt;def&lt;/span&gt; &lt;span class=&#34;nf&#34;&gt;assemble_availability_text&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;(&lt;/span&gt;&lt;span class=&#34;n&#34;&gt;product_number&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;store_ids&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;):&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;    &lt;span class=&#34;n&#34;&gt;avail_text&lt;/span&gt; &lt;span class=&#34;o&#34;&gt;=&lt;/span&gt; &lt;span class=&#34;s2&#34;&gt;&amp;#34;&amp;#34;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;    &lt;span class=&#34;k&#34;&gt;for&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;store_id&lt;/span&gt; &lt;span class=&#34;ow&#34;&gt;in&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;store_ids&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;:&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;        &lt;span class=&#34;n&#34;&gt;avail&lt;/span&gt; &lt;span class=&#34;o&#34;&gt;=&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;fetch_availability&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;(&lt;/span&gt;&lt;span class=&#34;n&#34;&gt;product_number&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;store_id&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;)&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;        &lt;span class=&#34;n&#34;&gt;avail_text&lt;/span&gt; &lt;span class=&#34;o&#34;&gt;+=&lt;/span&gt; &lt;span class=&#34;sa&#34;&gt;f&lt;/span&gt;&lt;span class=&#34;s1&#34;&gt;&amp;#39;&lt;/span&gt;&lt;span class=&#34;si&#34;&gt;{&lt;/span&gt;&lt;span class=&#34;n&#34;&gt;avail&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;[&lt;/span&gt;&lt;span class=&#34;s2&#34;&gt;&amp;#34;store_name&amp;#34;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;]&lt;/span&gt;&lt;span class=&#34;si&#34;&gt;}&lt;/span&gt;&lt;span class=&#34;s1&#34;&gt;: &lt;/span&gt;&lt;span class=&#34;si&#34;&gt;{&lt;/span&gt;&lt;span class=&#34;n&#34;&gt;avail&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;[&lt;/span&gt;&lt;span class=&#34;s2&#34;&gt;&amp;#34;store_pickup_quote&amp;#34;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;]&lt;/span&gt;&lt;span class=&#34;si&#34;&gt;}&lt;/span&gt;&lt;span class=&#34;se&#34;&gt;\n&lt;/span&gt;&lt;span class=&#34;s1&#34;&gt;&amp;#39;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;    &lt;span class=&#34;k&#34;&gt;return&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;avail_text&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;k&#34;&gt;def&lt;/span&gt; &lt;span class=&#34;nf&#34;&gt;create_file_if_not_exists&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;(&lt;/span&gt;&lt;span class=&#34;n&#34;&gt;filepath&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;):&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;    &lt;span class=&#34;k&#34;&gt;if&lt;/span&gt; &lt;span class=&#34;ow&#34;&gt;not&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;os&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;.&lt;/span&gt;&lt;span class=&#34;n&#34;&gt;path&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;.&lt;/span&gt;&lt;span class=&#34;n&#34;&gt;exists&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;(&lt;/span&gt;&lt;span class=&#34;n&#34;&gt;filepath&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;):&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;        &lt;span class=&#34;k&#34;&gt;with&lt;/span&gt; &lt;span class=&#34;nb&#34;&gt;open&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;(&lt;/span&gt;&lt;span class=&#34;n&#34;&gt;filepath&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;s2&#34;&gt;&amp;#34;w&amp;#34;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;)&lt;/span&gt; &lt;span class=&#34;k&#34;&gt;as&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;f&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;:&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;            &lt;span class=&#34;n&#34;&gt;f&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;.&lt;/span&gt;&lt;span class=&#34;n&#34;&gt;write&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;(&lt;/span&gt;&lt;span class=&#34;s2&#34;&gt;&amp;#34;&amp;#34;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;)&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;k&#34;&gt;def&lt;/span&gt; &lt;span class=&#34;nf&#34;&gt;do_it&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;(&lt;/span&gt;&lt;span class=&#34;n&#34;&gt;part_no&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;store_ids&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;o&#34;&gt;**&lt;/span&gt;&lt;span class=&#34;n&#34;&gt;kwargs&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;):&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;    &lt;span class=&#34;n&#34;&gt;availability_text&lt;/span&gt; &lt;span class=&#34;o&#34;&gt;=&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;assemble_availability_text&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;(&lt;/span&gt;&lt;span class=&#34;n&#34;&gt;part_no&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;store_ids&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;)&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;    &lt;span class=&#34;n&#34;&gt;create_file_if_not_exists&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;(&lt;/span&gt;&lt;span class=&#34;s2&#34;&gt;&amp;#34;/tmp/cache.txt&amp;#34;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;)&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;    &lt;span class=&#34;k&#34;&gt;with&lt;/span&gt; &lt;span class=&#34;nb&#34;&gt;open&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;(&lt;/span&gt;&lt;span class=&#34;s2&#34;&gt;&amp;#34;/tmp/cache.txt&amp;#34;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;s2&#34;&gt;&amp;#34;r+&amp;#34;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;encoding&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;=&lt;/span&gt;&lt;span class=&#34;s2&#34;&gt;&amp;#34;utf-8&amp;#34;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;)&lt;/span&gt; &lt;span class=&#34;k&#34;&gt;as&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;f&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;:&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;        &lt;span class=&#34;k&#34;&gt;if&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;f&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;.&lt;/span&gt;&lt;span class=&#34;n&#34;&gt;read&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;()&lt;/span&gt; &lt;span class=&#34;o&#34;&gt;==&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;availability_text&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;:&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;            &lt;span class=&#34;nb&#34;&gt;print&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;(&lt;/span&gt;&lt;span class=&#34;s2&#34;&gt;&amp;#34;No Changes&amp;#34;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;flush&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;=&lt;/span&gt;&lt;span class=&#34;kc&#34;&gt;True&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;)&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;        &lt;span class=&#34;k&#34;&gt;else&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;:&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;            &lt;span class=&#34;nb&#34;&gt;print&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;(&lt;/span&gt;&lt;span class=&#34;s2&#34;&gt;&amp;#34;Changes detected&amp;#34;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;availability_text&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;flush&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;=&lt;/span&gt;&lt;span class=&#34;kc&#34;&gt;True&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;)&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;            &lt;span class=&#34;k&#34;&gt;if&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;kwargs&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;[&lt;/span&gt;&lt;span class=&#34;s2&#34;&gt;&amp;#34;pushover_enabled&amp;#34;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;]&lt;/span&gt; &lt;span class=&#34;o&#34;&gt;==&lt;/span&gt; &lt;span class=&#34;s2&#34;&gt;&amp;#34;1&amp;#34;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;:&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;                &lt;span class=&#34;n&#34;&gt;requests&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;.&lt;/span&gt;&lt;span class=&#34;n&#34;&gt;post&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;(&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;                    &lt;span class=&#34;s2&#34;&gt;&amp;#34;https://api.pushover.net/1/messages.json&amp;#34;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;,&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;                    &lt;span class=&#34;n&#34;&gt;data&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;=&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;{&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;                        &lt;span class=&#34;s2&#34;&gt;&amp;#34;token&amp;#34;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;:&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;kwargs&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;[&lt;/span&gt;&lt;span class=&#34;s2&#34;&gt;&amp;#34;pushover_token&amp;#34;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;],&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;                        &lt;span class=&#34;s2&#34;&gt;&amp;#34;user&amp;#34;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;:&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;kwargs&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;[&lt;/span&gt;&lt;span class=&#34;s2&#34;&gt;&amp;#34;pushover_user&amp;#34;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;],&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;                        &lt;span class=&#34;s2&#34;&gt;&amp;#34;message&amp;#34;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;:&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;availability_text&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;,&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;                        &lt;span class=&#34;s2&#34;&gt;&amp;#34;title&amp;#34;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;:&lt;/span&gt; &lt;span class=&#34;s2&#34;&gt;&amp;#34;CHANGES DETECTED&amp;#34;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;,&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;                    &lt;span class=&#34;p&#34;&gt;},&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;                    &lt;span class=&#34;n&#34;&gt;headers&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;=&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;{&lt;/span&gt;&lt;span class=&#34;s2&#34;&gt;&amp;#34;Content-Type&amp;#34;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;:&lt;/span&gt; &lt;span class=&#34;s2&#34;&gt;&amp;#34;application/x-www-form-urlencoded&amp;#34;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;},&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;                &lt;span class=&#34;p&#34;&gt;)&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;            &lt;span class=&#34;n&#34;&gt;f&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;.&lt;/span&gt;&lt;span class=&#34;n&#34;&gt;truncate&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;(&lt;/span&gt;&lt;span class=&#34;mi&#34;&gt;0&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;)&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;            &lt;span class=&#34;n&#34;&gt;f&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;.&lt;/span&gt;&lt;span class=&#34;n&#34;&gt;seek&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;(&lt;/span&gt;&lt;span class=&#34;mi&#34;&gt;0&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;)&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;            &lt;span class=&#34;n&#34;&gt;f&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;.&lt;/span&gt;&lt;span class=&#34;n&#34;&gt;write&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;(&lt;/span&gt;&lt;span class=&#34;n&#34;&gt;availability_text&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;)&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;k&#34;&gt;if&lt;/span&gt; &lt;span class=&#34;vm&#34;&gt;__name__&lt;/span&gt; &lt;span class=&#34;o&#34;&gt;==&lt;/span&gt; &lt;span class=&#34;s2&#34;&gt;&amp;#34;__main__&amp;#34;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;:&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;    &lt;span class=&#34;k&#34;&gt;while&lt;/span&gt; &lt;span class=&#34;kc&#34;&gt;True&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;:&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;        &lt;span class=&#34;n&#34;&gt;do_it&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;(&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;            &lt;span class=&#34;n&#34;&gt;os&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;.&lt;/span&gt;&lt;span class=&#34;n&#34;&gt;environ&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;[&lt;/span&gt;&lt;span class=&#34;s2&#34;&gt;&amp;#34;MONITORED_PART_NO&amp;#34;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;],&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;            &lt;span class=&#34;n&#34;&gt;os&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;.&lt;/span&gt;&lt;span class=&#34;n&#34;&gt;environ&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;[&lt;/span&gt;&lt;span class=&#34;s2&#34;&gt;&amp;#34;MONITORED_STORES&amp;#34;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;]&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;.&lt;/span&gt;&lt;span class=&#34;n&#34;&gt;split&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;(&lt;/span&gt;&lt;span class=&#34;s2&#34;&gt;&amp;#34;,&amp;#34;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;),&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;            &lt;span class=&#34;n&#34;&gt;pushover_enabled&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;=&lt;/span&gt;&lt;span class=&#34;n&#34;&gt;os&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;.&lt;/span&gt;&lt;span class=&#34;n&#34;&gt;environ&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;[&lt;/span&gt;&lt;span class=&#34;s2&#34;&gt;&amp;#34;PUSHOVER_ENABLED&amp;#34;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;],&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;            &lt;span class=&#34;n&#34;&gt;pushover_token&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;=&lt;/span&gt;&lt;span class=&#34;n&#34;&gt;os&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;.&lt;/span&gt;&lt;span class=&#34;n&#34;&gt;environ&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;[&lt;/span&gt;&lt;span class=&#34;s2&#34;&gt;&amp;#34;PUSHOVER_TOKEN&amp;#34;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;],&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;            &lt;span class=&#34;n&#34;&gt;pushover_user&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;=&lt;/span&gt;&lt;span class=&#34;n&#34;&gt;os&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;.&lt;/span&gt;&lt;span class=&#34;n&#34;&gt;environ&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;[&lt;/span&gt;&lt;span class=&#34;s2&#34;&gt;&amp;#34;PUSHOVER_USER&amp;#34;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;],&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;        &lt;span class=&#34;p&#34;&gt;)&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;        &lt;span class=&#34;n&#34;&gt;time&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;.&lt;/span&gt;&lt;span class=&#34;n&#34;&gt;sleep&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;(&lt;/span&gt;&lt;span class=&#34;nb&#34;&gt;int&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;(&lt;/span&gt;&lt;span class=&#34;n&#34;&gt;os&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;.&lt;/span&gt;&lt;span class=&#34;n&#34;&gt;environ&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;[&lt;/span&gt;&lt;span class=&#34;s2&#34;&gt;&amp;#34;POLLING_DELAY_SECONDS&amp;#34;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;]))&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Das Script liegt im Repository &lt;a href=&#34;https://github.com/dstapp/apple-store-notifier&#34; target=&#34;_blank&#34; &gt;dprandzioch/apple-store-notifier&lt;/a&gt; auf GitHub.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Apple hat vor einigen Tagen neue Produkte angekündigt. Wie immer sind die Artikel in den Stores nur bedingt vorrätig. Wer schlau ist, schaut online, ob das gewünschte Produkt im örtlichen Apple Store vorrätig ist. Wer faul ist, nutzt dazu das folgende Python Script, um das automatisiert zu machen. Achtung <a href="https://pushover.net" target="_blank" >Pushover</a> wird vorausgesetzt.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-python" data-lang="python"><span class="line"><span class="cl"><span class="ch">#!/usr/bin/env python3</span>
+</span></span><span class="line"><span class="cl"><span class="kn">import</span> <span class="nn">requests</span>
+</span></span><span class="line"><span class="cl"><span class="kn">import</span> <span class="nn">os</span>
+</span></span><span class="line"><span class="cl"><span class="kn">import</span> <span class="nn">time</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="k">def</span> <span class="nf">fetch_availability</span><span class="p">(</span><span class="n">product_number</span><span class="p">,</span> <span class="n">store_id</span><span class="p">):</span>
+</span></span><span class="line"><span class="cl">    <span class="n">payload</span> <span class="o">=</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">        <span class="s2">&#34;store&#34;</span><span class="p">:</span> <span class="n">store_id</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">        <span class="s2">&#34;little&#34;</span><span class="p">:</span> <span class="kc">False</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">        <span class="s2">&#34;mt&#34;</span><span class="p">:</span> <span class="s2">&#34;regular&#34;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">        <span class="s2">&#34;parts.0&#34;</span><span class="p">:</span> <span class="n">product_number</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">        <span class="s2">&#34;fts&#34;</span><span class="p">:</span> <span class="kc">True</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">    <span class="p">}</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">    <span class="n">url</span> <span class="o">=</span> <span class="s2">&#34;https://www.apple.com/de/shop/fulfillment-messages&#34;</span>
+</span></span><span class="line"><span class="cl">    <span class="n">r</span> <span class="o">=</span> <span class="n">requests</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="n">url</span><span class="p">,</span> <span class="n">params</span><span class="o">=</span><span class="n">payload</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">    <span class="n">data</span> <span class="o">=</span> <span class="n">r</span><span class="o">.</span><span class="n">json</span><span class="p">()</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">    <span class="n">stores</span> <span class="o">=</span> <span class="n">data</span><span class="p">[</span><span class="s2">&#34;body&#34;</span><span class="p">][</span><span class="s2">&#34;content&#34;</span><span class="p">][</span><span class="s2">&#34;pickupMessage&#34;</span><span class="p">][</span><span class="s2">&#34;stores&#34;</span><span class="p">]</span>
+</span></span><span class="line"><span class="cl">    <span class="n">store</span> <span class="o">=</span> <span class="nb">next</span><span class="p">(</span><span class="n">store</span> <span class="k">for</span> <span class="n">store</span> <span class="ow">in</span> <span class="n">stores</span> <span class="k">if</span> <span class="n">store</span><span class="p">[</span><span class="s2">&#34;storeNumber&#34;</span><span class="p">]</span> <span class="o">==</span> <span class="n">store_id</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">    <span class="n">avail</span> <span class="o">=</span> <span class="n">store</span><span class="p">[</span><span class="s2">&#34;partsAvailability&#34;</span><span class="p">][</span><span class="n">product_number</span><span class="p">]</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">    <span class="k">return</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">        <span class="s2">&#34;store_name&#34;</span><span class="p">:</span> <span class="n">store</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">&#34;storeName&#34;</span><span class="p">),</span>
+</span></span><span class="line"><span class="cl">        <span class="s2">&#34;available&#34;</span><span class="p">:</span> <span class="n">avail</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">&#34;pickupDisplay&#34;</span><span class="p">)</span> <span class="o">!=</span> <span class="s2">&#34;ineligible&#34;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">        <span class="s2">&#34;store_pickup_quote&#34;</span><span class="p">:</span> <span class="n">avail</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">&#34;storePickupQuote&#34;</span><span class="p">),</span>
+</span></span><span class="line"><span class="cl">        <span class="s2">&#34;pickup_search_quote&#34;</span><span class="p">:</span> <span class="n">avail</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">&#34;pickupSearchQuote&#34;</span><span class="p">),</span>
+</span></span><span class="line"><span class="cl">        <span class="s2">&#34;pickup_display&#34;</span><span class="p">:</span> <span class="n">avail</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">&#34;pickupDisplay&#34;</span><span class="p">),</span>
+</span></span><span class="line"><span class="cl">    <span class="p">}</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="k">def</span> <span class="nf">assemble_availability_text</span><span class="p">(</span><span class="n">product_number</span><span class="p">,</span> <span class="n">store_ids</span><span class="p">):</span>
+</span></span><span class="line"><span class="cl">    <span class="n">avail_text</span> <span class="o">=</span> <span class="s2">&#34;&#34;</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">    <span class="k">for</span> <span class="n">store_id</span> <span class="ow">in</span> <span class="n">store_ids</span><span class="p">:</span>
+</span></span><span class="line"><span class="cl">        <span class="n">avail</span> <span class="o">=</span> <span class="n">fetch_availability</span><span class="p">(</span><span class="n">product_number</span><span class="p">,</span> <span class="n">store_id</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">        <span class="n">avail_text</span> <span class="o">+=</span> <span class="sa">f</span><span class="s1">&#39;</span><span class="si">{</span><span class="n">avail</span><span class="p">[</span><span class="s2">&#34;store_name&#34;</span><span class="p">]</span><span class="si">}</span><span class="s1">: </span><span class="si">{</span><span class="n">avail</span><span class="p">[</span><span class="s2">&#34;store_pickup_quote&#34;</span><span class="p">]</span><span class="si">}</span><span class="se">\n</span><span class="s1">&#39;</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">    <span class="k">return</span> <span class="n">avail_text</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="k">def</span> <span class="nf">create_file_if_not_exists</span><span class="p">(</span><span class="n">filepath</span><span class="p">):</span>
+</span></span><span class="line"><span class="cl">    <span class="k">if</span> <span class="ow">not</span> <span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">exists</span><span class="p">(</span><span class="n">filepath</span><span class="p">):</span>
+</span></span><span class="line"><span class="cl">        <span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="n">filepath</span><span class="p">,</span> <span class="s2">&#34;w&#34;</span><span class="p">)</span> <span class="k">as</span> <span class="n">f</span><span class="p">:</span>
+</span></span><span class="line"><span class="cl">            <span class="n">f</span><span class="o">.</span><span class="n">write</span><span class="p">(</span><span class="s2">&#34;&#34;</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="k">def</span> <span class="nf">do_it</span><span class="p">(</span><span class="n">part_no</span><span class="p">,</span> <span class="n">store_ids</span><span class="p">,</span> <span class="o">**</span><span class="n">kwargs</span><span class="p">):</span>
+</span></span><span class="line"><span class="cl">    <span class="n">availability_text</span> <span class="o">=</span> <span class="n">assemble_availability_text</span><span class="p">(</span><span class="n">part_no</span><span class="p">,</span> <span class="n">store_ids</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">    <span class="n">create_file_if_not_exists</span><span class="p">(</span><span class="s2">&#34;/tmp/cache.txt&#34;</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">    <span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="s2">&#34;/tmp/cache.txt&#34;</span><span class="p">,</span> <span class="s2">&#34;r+&#34;</span><span class="p">,</span> <span class="n">encoding</span><span class="o">=</span><span class="s2">&#34;utf-8&#34;</span><span class="p">)</span> <span class="k">as</span> <span class="n">f</span><span class="p">:</span>
+</span></span><span class="line"><span class="cl">        <span class="k">if</span> <span class="n">f</span><span class="o">.</span><span class="n">read</span><span class="p">()</span> <span class="o">==</span> <span class="n">availability_text</span><span class="p">:</span>
+</span></span><span class="line"><span class="cl">            <span class="nb">print</span><span class="p">(</span><span class="s2">&#34;No Changes&#34;</span><span class="p">,</span> <span class="n">flush</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">        <span class="k">else</span><span class="p">:</span>
+</span></span><span class="line"><span class="cl">            <span class="nb">print</span><span class="p">(</span><span class="s2">&#34;Changes detected&#34;</span><span class="p">,</span> <span class="n">availability_text</span><span class="p">,</span> <span class="n">flush</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">            <span class="k">if</span> <span class="n">kwargs</span><span class="p">[</span><span class="s2">&#34;pushover_enabled&#34;</span><span class="p">]</span> <span class="o">==</span> <span class="s2">&#34;1&#34;</span><span class="p">:</span>
+</span></span><span class="line"><span class="cl">                <span class="n">requests</span><span class="o">.</span><span class="n">post</span><span class="p">(</span>
+</span></span><span class="line"><span class="cl">                    <span class="s2">&#34;https://api.pushover.net/1/messages.json&#34;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">                    <span class="n">data</span><span class="o">=</span><span class="p">{</span>
+</span></span><span class="line"><span class="cl">                        <span class="s2">&#34;token&#34;</span><span class="p">:</span> <span class="n">kwargs</span><span class="p">[</span><span class="s2">&#34;pushover_token&#34;</span><span class="p">],</span>
+</span></span><span class="line"><span class="cl">                        <span class="s2">&#34;user&#34;</span><span class="p">:</span> <span class="n">kwargs</span><span class="p">[</span><span class="s2">&#34;pushover_user&#34;</span><span class="p">],</span>
+</span></span><span class="line"><span class="cl">                        <span class="s2">&#34;message&#34;</span><span class="p">:</span> <span class="n">availability_text</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">                        <span class="s2">&#34;title&#34;</span><span class="p">:</span> <span class="s2">&#34;CHANGES DETECTED&#34;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">                    <span class="p">},</span>
+</span></span><span class="line"><span class="cl">                    <span class="n">headers</span><span class="o">=</span><span class="p">{</span><span class="s2">&#34;Content-Type&#34;</span><span class="p">:</span> <span class="s2">&#34;application/x-www-form-urlencoded&#34;</span><span class="p">},</span>
+</span></span><span class="line"><span class="cl">                <span class="p">)</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">            <span class="n">f</span><span class="o">.</span><span class="n">truncate</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">            <span class="n">f</span><span class="o">.</span><span class="n">seek</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">            <span class="n">f</span><span class="o">.</span><span class="n">write</span><span class="p">(</span><span class="n">availability_text</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="k">if</span> <span class="vm">__name__</span> <span class="o">==</span> <span class="s2">&#34;__main__&#34;</span><span class="p">:</span>
+</span></span><span class="line"><span class="cl">    <span class="k">while</span> <span class="kc">True</span><span class="p">:</span>
+</span></span><span class="line"><span class="cl">        <span class="n">do_it</span><span class="p">(</span>
+</span></span><span class="line"><span class="cl">            <span class="n">os</span><span class="o">.</span><span class="n">environ</span><span class="p">[</span><span class="s2">&#34;MONITORED_PART_NO&#34;</span><span class="p">],</span>
+</span></span><span class="line"><span class="cl">            <span class="n">os</span><span class="o">.</span><span class="n">environ</span><span class="p">[</span><span class="s2">&#34;MONITORED_STORES&#34;</span><span class="p">]</span><span class="o">.</span><span class="n">split</span><span class="p">(</span><span class="s2">&#34;,&#34;</span><span class="p">),</span>
+</span></span><span class="line"><span class="cl">            <span class="n">pushover_enabled</span><span class="o">=</span><span class="n">os</span><span class="o">.</span><span class="n">environ</span><span class="p">[</span><span class="s2">&#34;PUSHOVER_ENABLED&#34;</span><span class="p">],</span>
+</span></span><span class="line"><span class="cl">            <span class="n">pushover_token</span><span class="o">=</span><span class="n">os</span><span class="o">.</span><span class="n">environ</span><span class="p">[</span><span class="s2">&#34;PUSHOVER_TOKEN&#34;</span><span class="p">],</span>
+</span></span><span class="line"><span class="cl">            <span class="n">pushover_user</span><span class="o">=</span><span class="n">os</span><span class="o">.</span><span class="n">environ</span><span class="p">[</span><span class="s2">&#34;PUSHOVER_USER&#34;</span><span class="p">],</span>
+</span></span><span class="line"><span class="cl">        <span class="p">)</span>
+</span></span><span class="line"><span class="cl">        <span class="n">time</span><span class="o">.</span><span class="n">sleep</span><span class="p">(</span><span class="nb">int</span><span class="p">(</span><span class="n">os</span><span class="o">.</span><span class="n">environ</span><span class="p">[</span><span class="s2">&#34;POLLING_DELAY_SECONDS&#34;</span><span class="p">]))</span>
+</span></span></code></pre></div><p>Das Script liegt im Repository <a href="https://github.com/dstapp/apple-store-notifier" target="_blank" >dprandzioch/apple-store-notifier</a> auf GitHub.</p>
+<p>Quelle: <a href="https://mobile.twitter.com/__davd/status/1504884055917142018" target="_blank" >Unterhaltung von @timohetzel und @davd</a></p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Dropbox auf Uberspace</title>
+      <link>https://maik.io/notes/2021-09-30-dropbox-auf-uberspace/</link>
+      <pubDate>Thu, 30 Sep 2021 19:08:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2021-09-30-dropbox-auf-uberspace/</guid>
+      <description>&lt;p&gt;Dieses Blog und weitere Dienste hoste ich bei &lt;a href=&#34;https://uberspace.de/&#34; target=&#34;_blank&#34; &gt;Uberspace.de&lt;/a&gt;. Vor einigen Jahren konnte man den Dropbox-Client im eigenen Benutzerkonto installieren. Seitdem Uberspace auf &lt;a href=&#34;https://blog.uberspace.de/uberspace-7-episode-1/&#34; target=&#34;_blank&#34; &gt;CentOS 7 gewechselt&lt;/a&gt; ist, geht das leider nicht mehr.&lt;/p&gt;
+&lt;p&gt;Vor einigen Wochen erfuhr ich von &lt;a href=&#34;https://maestral.app&#34; target=&#34;_blank&#34; &gt;Maestral&lt;/a&gt;, einem Dropbox-Client eines Drittanbieters.&lt;/p&gt;
+&lt;p&gt;Zuerst müssen wir die Software &lt;code&gt;pip&lt;/code&gt; aktualisieren. Das geht ganz einfach mit folgendem Befehl:&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;python3 -m pip install --upgrade pip --user
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Jetzt können wir Maestral installieren, das geht ähnlich einfach:&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Dieses Blog und weitere Dienste hoste ich bei <a href="https://uberspace.de/" target="_blank" >Uberspace.de</a>. Vor einigen Jahren konnte man den Dropbox-Client im eigenen Benutzerkonto installieren. Seitdem Uberspace auf <a href="https://blog.uberspace.de/uberspace-7-episode-1/" target="_blank" >CentOS 7 gewechselt</a> ist, geht das leider nicht mehr.</p>
+<p>Vor einigen Wochen erfuhr ich von <a href="https://maestral.app" target="_blank" >Maestral</a>, einem Dropbox-Client eines Drittanbieters.</p>
+<p>Zuerst müssen wir die Software <code>pip</code> aktualisieren. Das geht ganz einfach mit folgendem Befehl:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">python3 -m pip install --upgrade pip --user
+</span></span></code></pre></div><p>Jetzt können wir Maestral installieren, das geht ähnlich einfach:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">python3 -m pip install --upgrade maestral --user
+</span></span></code></pre></div><p>Nun kommen wir schon zu dem Punkt, bei dem ihr Maestral Zugriff auf euer Dropbox-Konto gebt. Das machen wir über folgenden Befehl:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">maestral auth link
+</span></span></code></pre></div><p>Nun wird unter <code>$home/.config/maestral/</code> die Konfigurationsdatei <code>maestral.ini</code> angelegt.</p>
+<p>Außerdem erklärt die Anwendung, was zu tun ist. Ihr bestätigt das und bekommt eine URL angezeigt, die ihr in eurem Browser öffnet. Ihr werdet dazu aufgefordert, euch in eure Dropbox einzuloggen und Maestral die Freigabe zu geben. Nachdem ihr das bestätigt habt, bekommt ihr ein Token angezeigt. Den kopiert ihr und fügt ihn im Terminal ein.</p>
+<p>Nun sollte die Authentifizierung abgeschlossen sein und wir können die letzten Schritte starten.</p>
+<p>Wir wechseln mit folgendem Befehl das Verzeichnis:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl"><span class="nb">cd</span> .config/maestral
+</span></span></code></pre></div><p>Die angelegte Konfigurationsdatei öffnen wir mit dem nachfolgenden Einzeiler:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">nano maestral.ini
+</span></span></code></pre></div><p>Unter <code>path</code> hinterlegt ihr den Ordner, der euer Dropbox-Ordner sein soll. Achtung, der Ordner muss bereits existieren. Es bietet sich an, wenn ihr in eurem Homeverzeichnis einen Ordner namens Dropbox angelegt habt und diesen nutzt.</p>
+<p>Nun sollten wir das <code>notification_level</code> auf <code>100</code> setzen, damit keine Notification erstellt werden.</p>
+<p>Die CPU-Auslastung habe ich von 20 % auf maximal 10 % reduziert. Dann dauert die erste Synchronisierung zwar etwas länger, aber wir dürfen nicht vergessen, wir <a href="https://manual.uberspace.de/basics-resources/" target="_blank" >teilen</a> uns den Host mit anderen Usern.</p>
+<p>Mein <code>maestral.ini</code> sieht wie folgt aus:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-ini" data-lang="ini"><span class="line"><span class="cl"><span class="k">[auth]</span>
+</span></span><span class="line"><span class="cl"><span class="na">account_id</span> <span class="o">=</span> <span class="s">secret_account_id</span>
+</span></span><span class="line"><span class="cl"><span class="na">keyring</span> <span class="o">=</span> <span class="s">keyrings.alt.file.PlaintextKeyring</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="k">[app]</span>
+</span></span><span class="line"><span class="cl"><span class="na">notification_level</span> <span class="o">=</span> <span class="s">100</span>
+</span></span><span class="line"><span class="cl"><span class="na">log_level</span> <span class="o">=</span> <span class="s">20</span>
+</span></span><span class="line"><span class="cl"><span class="na">update_notification_interval</span> <span class="o">=</span> <span class="s">604800</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="k">[sync]</span>
+</span></span><span class="line"><span class="cl"><span class="na">path</span> <span class="o">=</span> <span class="s">/home/maik/Dropbox</span>
+</span></span><span class="line"><span class="cl"><span class="na">excluded_items</span> <span class="o">=</span> <span class="s">[]</span>
+</span></span><span class="line"><span class="cl"><span class="na">reindex_interval</span> <span class="o">=</span> <span class="s">1209600</span>
+</span></span><span class="line"><span class="cl"><span class="na">max_cpu_percent</span> <span class="o">=</span> <span class="s">10.0</span>
+</span></span><span class="line"><span class="cl"><span class="na">keep_history</span> <span class="o">=</span> <span class="s">604800</span>
+</span></span><span class="line"><span class="cl"><span class="na">upload</span> <span class="o">=</span> <span class="s">True</span>
+</span></span><span class="line"><span class="cl"><span class="na">download</span> <span class="o">=</span> <span class="s">True</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="k">[main]</span>
+</span></span><span class="line"><span class="cl"><span class="na">version</span> <span class="o">=</span> <span class="s">16.0.0</span>
+</span></span></code></pre></div><p>Mit Strg + x könnt ihr die Änderungen speichern und Maestral das erste Mal starten:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">maestral start
+</span></span></code></pre></div><p>Ob der Client nun synchronisiert, könnt ihr mit folgendem Befehl checken:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">maestral status
+</span></span></code></pre></div>]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>UnicornHatScroll</title>
+      <link>https://maik.io/notes/2021-03-28-unicornhatscroll/</link>
+      <pubDate>Sun, 28 Mar 2021 16:59:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2021-03-28-unicornhatscroll/</guid>
+      <description>&lt;p&gt;Langsam, aber sicher werde ich warm mit dem UnicornHat. Ich habe mir Bibliotheken wie &lt;a href=&#34;https://github.com/SeanCline/Gif2UnicornHat&#34; target=&#34;_blank&#34; &gt;Gif2UnicornHat&lt;/a&gt; und &lt;a href=&#34;https://github.com/SeanCline/UnicornHatWeather&#34; target=&#34;_blank&#34; &gt;UnicornHatWeather&lt;/a&gt; angesehen.&lt;/p&gt;
+&lt;p&gt;Für meine Idee, Text auf dem kleinen Pixel-Display anzeigen zu können, bin ich über &lt;a href=&#34;https://github.com/topshed/UnicornHatScroll&#34; target=&#34;_blank&#34; &gt;UnicornHatScroll&lt;/a&gt; gestolpert.&lt;br&gt;
+Im Wesentlichen handelt es sich dabei um zwei Python-Skripte, die es ermöglichen, Lauftext auf dem Display anzuzeigen.&lt;/p&gt;
+&lt;p&gt;Neben dem aktuellen Bitcoin-Kurs lasse ich mir auch die Anzahl von ungelesenen E-Mails und die Uhrzeit anzeigen und habe vor, mir anzeigen zu lassen, sobald die Internetbandbreite absinkt.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Langsam, aber sicher werde ich warm mit dem UnicornHat. Ich habe mir Bibliotheken wie <a href="https://github.com/SeanCline/Gif2UnicornHat" target="_blank" >Gif2UnicornHat</a> und <a href="https://github.com/SeanCline/UnicornHatWeather" target="_blank" >UnicornHatWeather</a> angesehen.</p>
+<p>Für meine Idee, Text auf dem kleinen Pixel-Display anzeigen zu können, bin ich über <a href="https://github.com/topshed/UnicornHatScroll" target="_blank" >UnicornHatScroll</a> gestolpert.<br>
+Im Wesentlichen handelt es sich dabei um zwei Python-Skripte, die es ermöglichen, Lauftext auf dem Display anzuzeigen.</p>
+<p>Neben dem aktuellen Bitcoin-Kurs lasse ich mir auch die Anzahl von ungelesenen E-Mails und die Uhrzeit anzeigen und habe vor, mir anzeigen zu lassen, sobald die Internetbandbreite absinkt.</p>
+<p>Hier mal ein kleines Beispiel, wie ich den Bitcoin-Kurs von Coinbase Pro abfrage:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-python" data-lang="python"><span class="line"><span class="cl"><span class="ch">#!/usr/bin/env python</span>
+</span></span><span class="line"><span class="cl"><span class="c1"># -*- coding: utf-8 -*-</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="c1"># Dieses Script zeigt den aktuellen Bitcoinkurs von Coinbase Pro.</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="kn">from</span> <span class="nn">UHScroll</span> <span class="kn">import</span> <span class="o">*</span>
+</span></span><span class="line"><span class="cl"><span class="kn">import</span> <span class="nn">cbpro</span>
+</span></span><span class="line"><span class="cl"><span class="kn">import</span> <span class="nn">datetime</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="n">public_client</span> <span class="o">=</span> <span class="n">cbpro</span><span class="o">.</span><span class="n">PublicClient</span><span class="p">()</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="nb">print</span> <span class="s1">&#39;----------------------------&#39;</span>
+</span></span><span class="line"><span class="cl"><span class="n">data_btc</span> <span class="o">=</span> <span class="n">public_client</span><span class="o">.</span><span class="n">get_product_ticker</span><span class="p">(</span><span class="n">product_id</span><span class="o">=</span><span class="s1">&#39;BTC-EUR&#39;</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl"><span class="n">btc_price</span> <span class="o">=</span> <span class="n">data_btc</span><span class="p">[</span><span class="s1">&#39;price&#39;</span><span class="p">]</span>
+</span></span><span class="line"><span class="cl"><span class="n">btc_time</span> <span class="o">=</span> <span class="n">data_btc</span><span class="p">[</span><span class="s1">&#39;time&#39;</span><span class="p">]</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="n">btc_new_price</span> <span class="o">=</span> <span class="nb">str</span><span class="p">(</span><span class="n">btc_price</span><span class="p">)</span><span class="o">.</span><span class="n">split</span><span class="p">(</span><span class="s1">&#39;.&#39;</span><span class="p">)[</span><span class="mi">0</span><span class="p">]</span>
+</span></span><span class="line"><span class="cl"><span class="n">btc_old_price_temp</span> <span class="o">=</span> <span class="nb">open</span><span class="p">(</span><span class="s2">&#34;.btc&#34;</span><span class="p">,</span> <span class="s2">&#34;r&#34;</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl"><span class="n">btc_old_price</span> <span class="o">=</span> <span class="n">btc_old_price_temp</span><span class="o">.</span><span class="n">readline</span><span class="p">()</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="c1"># Ausgabe im Terminal macht die Fehlersuche leichter</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="nb">print</span> <span class="s1">&#39;Bitcoinkurs von Coinbase Pro&#39;</span>
+</span></span><span class="line"><span class="cl"><span class="nb">print</span> <span class="s1">&#39;Neuer Preis: &#39;</span> <span class="o">+</span> <span class="n">btc_new_price</span> <span class="o">+</span> <span class="s1">&#39; Euro&#39;</span>
+</span></span><span class="line"><span class="cl"><span class="nb">print</span> <span class="s1">&#39;Alter Preis: &#39;</span><span class="o">+</span> <span class="n">btc_old_price</span> <span class="o">+</span> <span class="s1">&#39; Euro&#39;</span>
+</span></span><span class="line"><span class="cl"><span class="nb">print</span> <span class="s1">&#39;----------------------------&#39;</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="c1"># Ich speichere den aktuellen Kurs immer zwischen und gleiche ihn mit dem aktuellen ab.</span>
+</span></span><span class="line"><span class="cl"><span class="c1"># Ist der alte Wert kleiner als der neue, ist der Text grün,</span>
+</span></span><span class="line"><span class="cl"><span class="c1"># ist der alte Wert höher als der neue, ist der Lauftext rot.</span>
+</span></span><span class="line"><span class="cl"><span class="c1"># Bleibt er gleich, ist der Text gelb.</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="k">if</span> <span class="nb">str</span><span class="p">(</span><span class="n">btc_new_price</span><span class="p">)</span> <span class="o">&gt;</span> <span class="nb">str</span><span class="p">(</span><span class="n">btc_old_price</span><span class="p">):</span>
+</span></span><span class="line"><span class="cl">    <span class="n">unicorn_scroll</span><span class="p">(</span><span class="s1">&#39;~bcoin&#39;</span><span class="p">,</span><span class="s1">&#39;white&#39;</span><span class="p">,</span><span class="mi">120</span><span class="p">,</span><span class="mf">0.095</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">    <span class="n">unicorn_scroll</span><span class="p">(</span><span class="n">btc_new_price</span><span class="o">+</span><span class="s1">&#39;~euros&#39;</span><span class="o">+</span><span class="s1">&#39; + + + &#39;</span><span class="o">+</span><span class="n">btc_new_price</span><span class="o">+</span><span class="s1">&#39;~euros&#39;</span><span class="p">,</span><span class="s1">&#39;green&#39;</span><span class="p">,</span><span class="mi">180</span><span class="p">,</span><span class="mf">0.12</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl"><span class="k">elif</span> <span class="nb">str</span><span class="p">(</span><span class="n">btc_new_price</span><span class="p">)</span> <span class="o">&lt;</span> <span class="nb">str</span><span class="p">(</span><span class="n">btc_old_price</span><span class="p">):</span>
+</span></span><span class="line"><span class="cl">    <span class="n">unicorn_scroll</span><span class="p">(</span><span class="s1">&#39;~bcoin&#39;</span><span class="p">,</span><span class="s1">&#39;white&#39;</span><span class="p">,</span><span class="mi">180</span><span class="p">,</span><span class="mf">0.12</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">    <span class="n">unicorn_scroll</span><span class="p">(</span><span class="n">btc_new_price</span><span class="o">+</span><span class="s1">&#39;~euros&#39;</span><span class="o">+</span><span class="s1">&#39; + + + &#39;</span><span class="o">+</span><span class="n">btc_new_price</span><span class="o">+</span><span class="s1">&#39;~euros&#39;</span><span class="p">,</span><span class="s1">&#39;red&#39;</span><span class="p">,</span><span class="mi">120</span><span class="p">,</span><span class="mf">0.095</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl"><span class="k">else</span><span class="p">:</span>
+</span></span><span class="line"><span class="cl">    <span class="n">unicorn_scroll</span><span class="p">(</span><span class="s1">&#39;~bcoin&#39;</span><span class="p">,</span><span class="s1">&#39;white&#39;</span><span class="p">,</span><span class="mi">120</span><span class="p">,</span><span class="mf">0.095</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">    <span class="n">unicorn_scroll</span><span class="p">(</span><span class="n">btc_new_price</span><span class="o">+</span><span class="s1">&#39;~euros&#39;</span><span class="o">+</span><span class="s1">&#39; + + + &#39;</span><span class="o">+</span><span class="n">btc_new_price</span><span class="o">+</span><span class="s1">&#39;~euros&#39;</span><span class="p">,</span><span class="s1">&#39;yellow&#39;</span><span class="p">,</span><span class="mi">120</span><span class="p">,</span><span class="mf">0.095</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="c1"># hier wird der Wert der aktuellen Ausgabe in deine Datei geschrieben</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="n">file</span> <span class="o">=</span> <span class="nb">open</span><span class="p">(</span><span class="s2">&#34;.btc&#34;</span><span class="p">,</span><span class="s2">&#34;w&#34;</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl"><span class="n">file</span><span class="o">.</span><span class="n">write</span><span class="p">(</span><span class="n">btc_new_price</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl"><span class="n">file</span><span class="o">.</span><span class="n">close</span><span class="p">()</span>
+</span></span></code></pre></div><p><a href="https://github.com/Maik-Wi/UnicornHatScroll" target="_blank" >Meine Skripte</a> habe ich auf Github hochgeladen und können von euch beliebig getestet, kopiert und verbessert werden.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>PIP auf dem Raspberry Pi installieren</title>
+      <link>https://maik.io/notes/2017-09-01-pip-auf-dem-raspberry-pi-installieren/</link>
+      <pubDate>Fri, 01 Sep 2017 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2017-09-01-pip-auf-dem-raspberry-pi-installieren/</guid>
+      <description>&lt;p&gt;Die einzige Programmiersprache, die ich rudimentär schreiben kann, ist Python. Beim Schreiben von Scripts oder kleinen Programmen macht es Sinn, auf bereits fertige Bibliotheken zuzugreifen. Um Bibliotheken bequem nutzen zu können, müssen sie in die Python-Umgebung installiert werden. Das kann man wiederum mit der PIP-Bibliothek sehr gut machen.&lt;/p&gt;
+&lt;p&gt;Wenn ich ein Programm schreibe, dann meist für den Raspberry Pi. Standardmäßig kommt der zwar mit Python, aber ohne PIP.&lt;/p&gt;
+&lt;p&gt;Die Installation ist jedoch supereinfach und trotzdem kann ich sie mir nicht merken. Daher schreibe ich diesen kleinen Beitrag als Gedächtnisstütze.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Die einzige Programmiersprache, die ich rudimentär schreiben kann, ist Python. Beim Schreiben von Scripts oder kleinen Programmen macht es Sinn, auf bereits fertige Bibliotheken zuzugreifen. Um Bibliotheken bequem nutzen zu können, müssen sie in die Python-Umgebung installiert werden. Das kann man wiederum mit der PIP-Bibliothek sehr gut machen.</p>
+<p>Wenn ich ein Programm schreibe, dann meist für den Raspberry Pi. Standardmäßig kommt der zwar mit Python, aber ohne PIP.</p>
+<p>Die Installation ist jedoch supereinfach und trotzdem kann ich sie mir nicht merken. Daher schreibe ich diesen kleinen Beitrag als Gedächtnisstütze.</p>
+<p>Ihr müsst euch dazu auf euren Raspberry per SSH einloggen oder in der Desktopumgebung das Programm Terminal öffnen.</p>
+<p>Im Betriebssystem des Raspberrys ist Python 2 standardmäßig voreingestellt. Um PIP nachzuinstallieren, müsst ihr folgenden Befehl eingeben:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">sudo apt-get install python-pip
+</span></span></code></pre></div><p>Nun fragt der Raspberry euch, ob ihr das Paket wirklich installieren wollt. Dies müsst ihr nur mit <strong>y</strong> bestätigen.</p>
+<p>Solltet ihr Python 3 für euch voreingestellt haben, müsst ihr euch mit folgendem Befehl behelfen:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">sudo apt-get install python3-pip
+</span></span></code></pre></div><p>Das war einfach, oder?</p>
+<p>Quelle: <a href="https://www.raspberrypi.org/documentation/linux/software/python.md" target="_blank" >Raspberry Pi Documentation</a></p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>JumpyOctopus.py</title>
+      <link>https://maik.io/notes/2014-02-13-jumpyoctopus-py/</link>
+      <pubDate>Thu, 13 Feb 2014 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2014-02-13-jumpyoctopus-py/</guid>
+      <description>&lt;p&gt;Bashedcrab schreibt im &lt;a href=&#34;http://omz-forums.appspot.com/pythonista/post/5806864235233280&#34; target=&#34;_blank&#34; &gt;Pythonista-Forum&lt;/a&gt;:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;This started out as a Flappy Bird clone (can be done in under 100 lines of Pythonista), but I let my son do a bit of a redesign. He decided an underwater setting involving an Octopus was much more enjoyable. The game play and physics are tuned to replicate the original Flappy Bird as closely as possible, so it is hard! If you want to make it a bit more fun for young kids, make the gap larger (Default is 360. 450 is much easier but still a challenge for young kids).&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Bashedcrab schreibt im <a href="http://omz-forums.appspot.com/pythonista/post/5806864235233280" target="_blank" >Pythonista-Forum</a>:</p>
+<blockquote>
+<p>This started out as a Flappy Bird clone (can be done in under 100 lines of Pythonista), but I let my son do a bit of a redesign. He decided an underwater setting involving an Octopus was much more enjoyable. The game play and physics are tuned to replicate the original Flappy Bird as closely as possible, so it is hard! If you want to make it a bit more fun for young kids, make the gap larger (Default is 360. 450 is much easier but still a challenge for young kids).</p>
+</blockquote>
+<p>Schöner Flappy Bird Clone geschrieben in <a href="https://itunes.apple.com/de/app/pythonista/id528579881" target="_blank" >Pythonista</a>.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Day One automatisch befüllen ohne Mac, dank Uberspace</title>
+      <link>https://maik.io/notes/2013-05-26-day-one-automatisch-befullen-ohne-mac-dank-uberspace/</link>
+      <pubDate>Sun, 26 May 2013 20:53:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2013-05-26-day-one-automatisch-befullen-ohne-mac-dank-uberspace/</guid>
+      <description>&lt;p&gt;&lt;img loading=&#34;lazy&#34; decoding=&#34;async&#34; src=&#34;http://file.maik.io/2013/2013-bild.jpg&#34; alt=&#34;&#34;&gt;
+&lt;/p&gt;
+&lt;p&gt;Tagebuch schreiben klingt für euch altmodisch? Dann schaut euch mal die App Day One an, mit der kann man unterwegs auf dem iPhone, iPad oder auf einem heimischen Mac jeden Tag ein paar kurze Tageshighlights notieren.&lt;/p&gt;
+&lt;p&gt;Für Schreibfaule gibt es auch die Script-Erweiterung &lt;a href=&#34;http://brettterpstra.com/projects/slogger/&#34; target=&#34;_blank&#34; &gt;Slogger&lt;/a&gt;, welches eure Aktivitäten auf Twitter, App.net, Foursquare &amp;amp; Co. sammelt und in Day One notiert.&lt;/p&gt;
+&lt;p&gt;Dank dieser Weise erhält man ein Archiv seiner Netzaktivitäten, das man zu einem späteren Zeitpunkt durchsuchen kann oder einfach nur stöbern, was man vor geraumer Zeit so getrieben hat.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><img loading="lazy" decoding="async" src="http://file.maik.io/2013/2013-bild.jpg" alt="">
+</p>
+<p>Tagebuch schreiben klingt für euch altmodisch? Dann schaut euch mal die App Day One an, mit der kann man unterwegs auf dem iPhone, iPad oder auf einem heimischen Mac jeden Tag ein paar kurze Tageshighlights notieren.</p>
+<p>Für Schreibfaule gibt es auch die Script-Erweiterung <a href="http://brettterpstra.com/projects/slogger/" target="_blank" >Slogger</a>, welches eure Aktivitäten auf Twitter, App.net, Foursquare &amp; Co. sammelt und in Day One notiert.</p>
+<p>Dank dieser Weise erhält man ein Archiv seiner Netzaktivitäten, das man zu einem späteren Zeitpunkt durchsuchen kann oder einfach nur stöbern, was man vor geraumer Zeit so getrieben hat.</p>
+<p>Um das Ganze zu automatisieren, haben die meisten das Script im Hintergrund auf ihrem Mac laufen.
+Für mich ist dies unpraktikabel, weil ich mehrere Macs habe und nicht jeden Tag einer läuft.
+Da Slogger in <a href="http://www.ruby-lang.org/de/" target="_blank" >Ruby</a> geschrieben ist und eigentlich nichts anderes macht, als den Feed sozialer Netzwerke abzuschnorcheln, kann es auch prima auf anderen Unix-Systemen laufen.</p>
+<p>Ich habe mir also mal die Mühe gemacht und habe Slogger auf meinem Uberspace-Webserver zum Laufen gebracht und lasse es nun einmal täglich automatisch durchlaufen.</p>
+<p>Wie ich das gemacht habe, möchte ich euch nun beschreiben, damit Interessierte dies nachbauen können.</p>
+<h2 id="voraussetzung">Voraussetzung</h2>
+<ul>
+<li>Day One App (auf <a href="https://itunes.apple.com/de/app/day-one-journal-diary/id421706526?mt=8" target="_blank" >iPad</a>, <a href="https://itunes.apple.com/de/app/day-one-journal-diary/id421706526?mt=8" target="_blank" >iPhone</a> oder <a href="https://itunes.apple.com/de/app/day-one/id422304217?mt=12" target="_blank" >Mac</a>*)</li>
+<li>Dropbox-Account (kostenfreien <a href="http://db.tt/8vjSrmu" target="_blank" >Account anlegen</a>)</li>
+<li><a href="https://github.com/ttscoff/Slogger" target="_blank" >Slogger</a> Script</li>
+<li>Uberspace-Account</li>
+<li>etwas Geduld</li>
+</ul>
+<h2 id="vorgehensweise">Vorgehensweise</h2>
+<ol>
+<li>Dropbox installieren</li>
+<li>Selektive Synchronisation einrichten</li>
+<li>Ruby 1.9 aktivieren und Gems installieren</li>
+<li>Slogger einrichten</li>
+</ol>
+<p>Bevor ihr loslegen könnt, müsst ihr Day One schon einmal gestartet haben und unter Einstellungen eure Dropbox als Sync-Methode hinterlegen.</p>
+<p><img loading="lazy" decoding="async" src="http://file.maik.io/2013/2013-day-one-automatisch-befuellen-ohne-mac-dank-uberspace-slogger-ruby-server-253x150.png" alt="">
+</p>
+<h3 id="dropbox-installieren">Dropbox installieren</h3>
+<p>Als Erstes loggt ihr euch über das Terminal auf eurem Uberspace-Konto ein und wechselt ins Hauptverzeichnis, das könnt ihr mit folgendem Befehl tun.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-sh" data-lang="sh"><span class="line"><span class="cl"><span class="nb">cd</span> ~
+</span></span></code></pre></div><p>Nun landet ihr die Dropbox-Anwendung runter und entpackt sie.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-sh" data-lang="sh"><span class="line"><span class="cl">wget -O - http://www.dropbox.com/download?plat<span class="o">=</span>lnx.x86_64 <span class="p">|</span> tar xzf -
+</span></span></code></pre></div><p>Als nächstes müsst ihr Dropbox einmal manuell starten, damit ihr es mit eurem Account verknüpfen könnt.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-sh" data-lang="sh"><span class="line"><span class="cl">~/.dropbox-dist/dropboxd
+</span></span></code></pre></div><p>Jetzt wird euch eine URL angezeigt, die ihr im Browser aufrufen müsst. Damit die Dropbox nun automatisch läuft, benötigt ihr einen Daemon auf eurem Uberspace. Dazu müsst ihr <a href="http://uberspace.de/dokuwiki/system:daemontools?s%5B%5D=daemon" title="system:daemontools – Uberspace.de Wiki" target="_blank" >Daemontools</a> installieren, falls ihr das noch nicht gemacht habt, das geht mit folgendem Befehl.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-sh" data-lang="sh"><span class="line"><span class="cl">uberspace-setup-svscan
+</span></span></code></pre></div><p>Jetzt legt ihr ein Dropbox-Daemon an, das geht mit folgendem Befehl.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-sh" data-lang="sh"><span class="line"><span class="cl">uberspace-setup-service dropboxd ~/.dropbox-dist/dropboxd
+</span></span></code></pre></div><p>Jetzt habt ihr in eurem Home-Verzeichnis den Dropbox-Ordner.</p>
+<h3 id="selektive-synchronisation-einrichten">Selektive Synchronisation einrichten</h3>
+<p>Unter Umständen wollt ihr gar nicht die ganze Dropbox in eurem Uberspace, also schmeißen wir alle Ordner raus, die Ihr nicht benötigt. Dafür benötigen wir wieder ein kleines Script. Als Erstes legen wir aber noch einen neuen Ordner mit dem Namen bin im Home-Verzeichnis an (sofern das nicht schon existiert).</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-sh" data-lang="sh"><span class="line"><span class="cl">mkdir ~/bin/
+</span></span></code></pre></div><p>Nachdem ihr den neuen Ordner angelegt haben, solltet ihr auch in diesen wechseln.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-sh" data-lang="sh"><span class="line"><span class="cl"><span class="nb">cd</span> ~/bin/
+</span></span></code></pre></div><p>Jetzt ladet ihr das Script von der Dropbox-Seite in den eben angelegten Ordner.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-sh" data-lang="sh"><span class="line"><span class="cl">wget https://www.dropbox.com/download?dl<span class="o">=</span>packages/dropbox.py
+</span></span></code></pre></div><p>Nun ändert ihr die Schreibrechte der Datei, um sie vor Zugriff von Dritten zu schützen.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-sh" data-lang="sh"><span class="line"><span class="cl">chmod <span class="m">700</span> dropbox.py
+</span></span></code></pre></div><p>So jetzt geht es ans Eigentliche rauswerfen. Das Script erfordert mindestens Python 2.6, die Default-Einstellung auf den Uberspace-Server ist aber <a href="http://uberspace.de/dokuwiki/development:python" title="development:python – Uberspace.de Wiki" target="_blank" >Python 2.4</a>. Neben der 2.4er ist aber auch Python 2.7 installiert, was ihr mit <code>python2.7</code> aufrufen können.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-sh" data-lang="sh"><span class="line"><span class="cl">python2.7 dropbox.py exclude add ~/Dropbox/OrdnerDerNicht SynchronisiertWerdenSoll
+</span></span></code></pre></div><p>Das macht ihr jetzt mit jedem Ordner, der nicht synchronisiert werden soll. Achtung, den Ordner <code>/apps/Day One/</code> benötigen wir noch, der sollte also nicht rausgeworfen werden.</p>
+<h3 id="ruby-19-aktivieren-und-gems-installieren">Ruby 1.9 aktivieren und Gems installieren</h3>
+<p>Zurzeit läuft <a href="https://uberspace.de/dokuwiki/development:ruby" title="GLOBAL BEREITGESTELLTE VERSIONEN" target="_blank" >Ruby 1.8</a> Default auf den Uberspace-Server, wir benötigen aber Ruby 1.9, dies könnt ihr in der <code>.bash_profile</code>-Datei entsprechend ändern. Dazu öffnet ihr die im Homeverzeichnis liegende <code>.bash_profile</code> und ändert die zweite Zeile also <code>export PATH=/package/host/localhost/ruby-1.8.5/bin:$PATH</code> in <code>export PATH=/package/host/localhost/ruby-1.9.3/bin:$PATH</code> um. Nach dem ihr das gemacht habt, ladet ihr die Einstellung neu in dem ihr im Terminal folgenden Befehl eingebt.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-sh" data-lang="sh"><span class="line"><span class="cl">. ~/.bash_profile
+</span></span></code></pre></div><p>Nun müssen wir noch ein paar Gems-Plugins nachinstallieren, dazu erleichtern wir uns die Arbeit etwas und legen eine Datei im Home-Verzeichnis mit dem Namen <code>.gemrc</code> an und tragen folgenden Code in die Datei ein.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-sh" data-lang="sh"><span class="line"><span class="cl"><span class="nb">echo</span> <span class="s2">&#34;gem: --user-install --no-rdoc --no-ri&#34;</span> &gt; ~/.gemrc
+</span></span></code></pre></div><p>Nun kann man per <code>gem install</code> auch Plugins installieren. Folgende Plugins sind erforderlich, die wir mit folgenden Befehlen installieren können.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-sh" data-lang="sh"><span class="line"><span class="cl">gem install bundler
+</span></span><span class="line"><span class="cl">gem install faraday
+</span></span><span class="line"><span class="cl">gem install feed-normalizer
+</span></span><span class="line"><span class="cl">gem install json
+</span></span><span class="line"><span class="cl">gem install mime-types
+</span></span><span class="line"><span class="cl">gem install multi_json
+</span></span><span class="line"><span class="cl">gem install multipart-post
+</span></span><span class="line"><span class="cl">gem install oauth
+</span></span><span class="line"><span class="cl">gem install simple-rss
+</span></span><span class="line"><span class="cl">gem install hpricot
+</span></span><span class="line"><span class="cl">gem install simple_oauth
+</span></span><span class="line"><span class="cl">gem install twitter
+</span></span><span class="line"><span class="cl">gem install twitter_oauth
+</span></span></code></pre></div><h3 id="slogger-einrichten">Slogger einrichten</h3>
+<p>Jetzt kommen wir zum eigentlichen Script. Wer Slogger schon im Einsatz hat, muss die Ordner Slogger nur ins Home-Verzeichnis hochladen und ändert dann Pfad in der <code>slogger_config</code>.<br>
+Falls ihr Slogger-Neulinge seid, geht wie folgt vor.</p>
+<p>Als Erstes wechseln wir wieder ins Home-Verzeichnis.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-sh" data-lang="sh"><span class="line"><span class="cl"><span class="nb">cd</span> ~
+</span></span></code></pre></div><p>Zu erst laden wir die aktuelle Version vom Github-Server mit folgendem Befehl.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-sh" data-lang="sh"><span class="line"><span class="cl">git clone git://github.com/ttscoff/Slogger.git Slogger
+</span></span></code></pre></div><p>Nun wechseln wir in den gerade angelegten Ordner Slogger und lassen Slogger das erste Mal durchlaufen.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-sh" data-lang="sh"><span class="line"><span class="cl"><span class="nb">cd</span> ~/Slogger
+</span></span><span class="line"><span class="cl">./slogger --update-config
+</span></span></code></pre></div><p>Jetzt gibt es hier die Datei <code>slogger_config</code> und die wollen wir nun bearbeiten.</p>
+<p>Das machen wir am besten mit folgendem Befehl.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-sh" data-lang="sh"><span class="line"><span class="cl">nano slogger_config
+</span></span></code></pre></div><p>Nun solltet ihr folgenden Text präsentiert bekommen.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-yaml" data-lang="yaml"><span class="line"><span class="cl"><span class="nt">storage</span><span class="p">:</span><span class="w"> </span><span class="l">icloud</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="nt">image_filename_is_title</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="nt">date_format</span><span class="p">:</span><span class="w"> </span><span class="s2">&#34;%F&#34;</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="nt">time_format</span><span class="p">:</span><span class="w"> </span><span class="s2">&#34;%R&#34;</span><span class="w">
+</span></span></span></code></pre></div><p>Bei <code>storage:</code> löscht ihr das iCloud weg und tragt dort folgenden Pfad ein.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-text" data-lang="text"><span class="line"><span class="cl">./Dropbox/Apps/Day One/Journal.Day One
+</span></span></code></pre></div><p>Als nächstes schließt ihr die Datei mit <strong>ctrl + x</strong> und drückt <strong>y</strong> zum Speichern und noch mal <strong>Return</strong>, weil ihr den Dateinamen nicht ändern wollt.</p>
+<p>Jetzt wieder folgenden Befehl aufrufen.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-sh" data-lang="sh"><span class="line"><span class="cl">./slogger --update-config
+</span></span></code></pre></div><p>Damit wurde Slogger vollständig installiert und wir können und erneut die <code>slogger_config</code> ansehen, also erneut folgenden Befehl eingeben.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-sh" data-lang="sh"><span class="line"><span class="cl">nano slogger_config
+</span></span></code></pre></div><p>Hier tragt ihr nun Usernames und Feeds ein, speichern geht wieder über <strong>ctrl + x</strong> dann wieder <strong>y</strong> und wieder <strong>Return</strong>.</p>
+<p>Zu guter letzt legt ihr noch ein Crontab an, damit ihr Slogger automatisch einmal am Tag anläuft.<br>
+Gebt dazu folgenden Befehl ein.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-sh" data-lang="sh"><span class="line"><span class="cl">crontab -e
+</span></span></code></pre></div><p>Nun gibt ihr nur noch Folgendes ein und nicht vergessen, mit <strong>ctrl + x</strong> beenden, <strong>y</strong> zum Speichern und den Namen nicht ändern.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-text" data-lang="text"><span class="line"><span class="cl">57 23 * * * /package/host/localhost/ruby-1.9.3/bin/ruby /home/BENUTZERNAME/Slogger/slogger -s
+</span></span></code></pre></div><p><em>BENUTZERNAME = dein Name bei Uberspace</em></p>
+<p>Ich hoffe, diese Anleitung ist ausführlich genug und ich habe keinen Punkt übersehen.<br>
+Wenn der Artikel euch gefallen bzw. euch geholfen hat, dann teilt ihn doch mit anderen.</p>
+<p>Fragen können gerne per Twitter gestellt werden, ich versuche dann Hilfe zu geben.</p>
+<p>Quellen: <a href="http://www.surfgarden.de/blog/2013-04/day-one-und-slogger-mehr-als-nur-ein-tagebuch-fuer-mac-os-x-und-ios/" target="_blank" >Infos zu Slogger</a>, <a href="http://blog.elmarburke.de/2012/07/25/DropUberJekyll-Jekyll-auf-Uberspace-mit-Dropboxanbindung.html" target="_blank" >Dropbox auf Überspanne</a>, <a href="http://maxhaesslein.de/blog/webentwicklung/1329055694" target="_blank" >selektiver Sync</a>, <a href="https://twitter.com/eller82/status/364295556920647680" title="@Maik_Wi Crontab wie folgt angepasst:
+59 23 * * * /package/host/localhost/ruby-1.9.3/bin/ruby /home/UberspaceName/Slogger/slogger -s" target="_blank" >Korrektur des Cronjobs</a></p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

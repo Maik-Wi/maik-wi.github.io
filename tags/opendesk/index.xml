@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>opendesk on maik.io</title>
+    <link>https://maik.io/tags/opendesk/</link>
+    <description>Recent content in opendesk on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Wed, 23 Sep 2026 17:12:45 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/opendesk/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Approved Sovereign Service Provider</title>
+      <link>https://maik.io/notes/2026-09-23-approved-sovereign-service-provider/</link>
+      <pubDate>Wed, 23 Sep 2026 17:12:45 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-09-23-approved-sovereign-service-provider/</guid>
+      <description>&lt;p&gt;Moritz Förster schreibt in »&lt;a href=&#34;https://www.heise.de/news/Enorme-Nachfrage-nach-openDesk-Partnerprogramm-startet-jetzt-11463168.html?seite=all&#34; title=&#34;Enorme Nachfrage nach openDesk – Partnerprogramm startet jetzt&#34; target=&#34;_blank&#34; &gt;Enorme Nachfrage nach openDesk – Partnerprogramm startet jetzt&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Die Kategorie „Approved Sovereign Service Provider“ richtet sich an Cloud-Service-Provider, die openDesk als Software as a Service (SaaS) anbieten. Das ZenDiS verlangt dafür unter anderem ein BSI-C5-Testat sowie SEAL Level 3 nach dem European Cloud Sovereignty Framework. Damit müssen diese Anbieter definierte Anforderungen an Sicherheit und digitale Souveränität erfüllen.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Moritz Förster schreibt in »<a href="https://www.heise.de/news/Enorme-Nachfrage-nach-openDesk-Partnerprogramm-startet-jetzt-11463168.html?seite=all" title="Enorme Nachfrage nach openDesk – Partnerprogramm startet jetzt" target="_blank" >Enorme Nachfrage nach openDesk – Partnerprogramm startet jetzt</a>« für heise.de:</p>
+<blockquote>
+<p>Die Kategorie „Approved Sovereign Service Provider“ richtet sich an Cloud-Service-Provider, die openDesk als Software as a Service (SaaS) anbieten. Das ZenDiS verlangt dafür unter anderem ein BSI-C5-Testat sowie SEAL Level 3 nach dem European Cloud Sovereignty Framework. Damit müssen diese Anbieter definierte Anforderungen an Sicherheit und digitale Souveränität erfüllen.</p>
+</blockquote>
+<p>Der Vertrieb der Software blieb bei ZenDiS bisher hinter den Erwartungen zurück. Das neue Modell soll mehr Lizenzen verkaufen. Ob das gelingt, ist offen. Ich bin skeptisch, aber gespannt.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Nicht submandantenfähig</title>
+      <link>https://maik.io/notes/2026-06-01-nicht-submandantenfaehig/</link>
+      <pubDate>Mon, 01 Jun 2026 12:26:23 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-06-01-nicht-submandantenfaehig/</guid>
+      <description>&lt;p&gt;Elena Metz schreibt in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/zuerich-plant-praxistest-mit-open-desk&#34; title=&#34;Microsoft-Alternative: Zürich plant Praxistest mit Open Desk - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;Microsoft-Alternative: Zürich plant Praxistest mit Open Desk&lt;/a&gt;« für background.tagesspiegel.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Kritisch sehen die Autor:innen außerdem, dass Open Desk nicht submandantenfähig ist, was bedeutet, dass Unterorganisationen oder Tochtergesellschaften nicht als in sich geschlossene Einheiten in einer einzigen Software-Instanz abgebildet und verwaltet werden können. Das System kann so nicht automatisiert wachsen (skalieren), Onboarding und Wartung werden aufwendiger.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Die Funktion steht seit Langem auf der Roadmap des ZenDiS. Ein erfahrener Softwarearchitekt wies mich darauf hin, dass die Mandantentrennung möglicherweise entbehrlich ist, da Kubernetes die Trennung und das Ressourcenmanagement übernehmen könnte. Mir fehlt allerdings das Know-how, um das seriös bewerten zu können.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Elena Metz schreibt in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/zuerich-plant-praxistest-mit-open-desk" title="Microsoft-Alternative: Zürich plant Praxistest mit Open Desk - Tagesspiegel Background" target="_blank" >Microsoft-Alternative: Zürich plant Praxistest mit Open Desk</a>« für background.tagesspiegel.de:</p>
+<blockquote>
+<p>Kritisch sehen die Autor:innen außerdem, dass Open Desk nicht submandantenfähig ist, was bedeutet, dass Unterorganisationen oder Tochtergesellschaften nicht als in sich geschlossene Einheiten in einer einzigen Software-Instanz abgebildet und verwaltet werden können. Das System kann so nicht automatisiert wachsen (skalieren), Onboarding und Wartung werden aufwendiger.</p>
+</blockquote>
+<p>Die Funktion steht seit Langem auf der Roadmap des ZenDiS. Ein erfahrener Softwarearchitekt wies mich darauf hin, dass die Mandantentrennung möglicherweise entbehrlich ist, da Kubernetes die Trennung und das Ressourcenmanagement übernehmen könnte. Mir fehlt allerdings das Know-how, um das seriös bewerten zu können.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Europaweit</title>
+      <link>https://maik.io/notes/2026-04-15-europaweit/</link>
+      <pubDate>Wed, 15 Apr 2026 20:12:49 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-04-15-europaweit/</guid>
+      <description>&lt;p&gt;In der Pressemeldung »&lt;a href=&#34;https://bmds.bund.de/aktuelles/pressemitteilungen/detail/bund-stellt-zendis-strategisch-neu-auf&#34; title=&#34;Bund stellt ZenDiS strategisch neu auf&#34; target=&#34;_blank&#34; &gt;Bund stellt ZenDiS strategisch neu auf&lt;/a&gt;« des BMDS schreibt man:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;In dem Strategieprozess sollen konkrete Handlungsempfehlungen erarbeitet werden, die eine nachhaltige Skalierung des ZenDiS ermöglichen. Durch die weitere Etablierung des souveränen Arbeitsplatzes openDesk und die Stärkung der Plattform openCode soll das ZenDiS einen wesentlichen Beitrag zur digitalen Souveränität der öffentlichen Verwaltung leisten. Ziel ist es, das Open Source-Ökosystem nicht nur in Deutschland, sondern auch europaweit stärker zu aktivieren.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>In der Pressemeldung »<a href="https://bmds.bund.de/aktuelles/pressemitteilungen/detail/bund-stellt-zendis-strategisch-neu-auf" title="Bund stellt ZenDiS strategisch neu auf" target="_blank" >Bund stellt ZenDiS strategisch neu auf</a>« des BMDS schreibt man:</p>
+<blockquote>
+<p>In dem Strategieprozess sollen konkrete Handlungsempfehlungen erarbeitet werden, die eine nachhaltige Skalierung des ZenDiS ermöglichen. Durch die weitere Etablierung des souveränen Arbeitsplatzes openDesk und die Stärkung der Plattform openCode soll das ZenDiS einen wesentlichen Beitrag zur digitalen Souveränität der öffentlichen Verwaltung leisten. Ziel ist es, das Open Source-Ökosystem nicht nur in Deutschland, sondern auch europaweit stärker zu aktivieren.</p>
+</blockquote>
+<p>Das dürfte der letzte Versuch sein, Dienste des ZenDiS breit zu vermarkten. Ab 2027 soll das ZenDiS finanziell eigenständig arbeiten, ich bleiben aber weiterhin skeptisch.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Faire Wettbewerbsbedingungen</title>
+      <link>https://maik.io/notes/2026-02-16-faire-wettbewerbsbedingungen/</link>
+      <pubDate>Mon, 16 Feb 2026 21:23:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2026-02-16-faire-wettbewerbsbedingungen/</guid>
+      <description>&lt;p&gt;Die Gesellschaft für Informatik (GI) fordert in »&lt;a href=&#34;https://pak-digs.gi.de/mitteilung/offener-brief-an-den-herrn-bundesminister-fuer-digitales-und-staatsmodernisierung-bmds-digitale-souveraenitaet-an-hochschulen-dringender-handlungsbedarf-fuer-eine-faire-marktsituation-opendesk-vs-microsoft&#34; title=&#34;Offener Brief an den Herrn Bundesminister für Digitales und Staatsmodernisierung (BMDS): Digitale Souveränität an Hochschulen – Dringender Handlungsbedarf für eine faire Marktsituation openDesk vs. Microsoft&#34; target=&#34;_blank&#34; &gt;Offener Brief an den Herrn Bundesminister für Digitales und Staatsmodernisierung (BMDS): Digitale Souveränität an Hochschulen – Dringender Handlungsbedarf für eine faire Marktsituation (openDesk vs. Microsoft)&lt;/a&gt;«, dass der Bund Maßnahmen ergreift, um die digitale Souveränität der Hochschulen zu stärken und faire Wettbewerbsbedingungen zwischen Open-Source-Lösungen (wie OpenDesk) und proprietären Anbietern wie Microsoft zu schaffen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Die Gesellschaft für Informatik (GI) fordert in »<a href="https://pak-digs.gi.de/mitteilung/offener-brief-an-den-herrn-bundesminister-fuer-digitales-und-staatsmodernisierung-bmds-digitale-souveraenitaet-an-hochschulen-dringender-handlungsbedarf-fuer-eine-faire-marktsituation-opendesk-vs-microsoft" title="Offener Brief an den Herrn Bundesminister für Digitales und Staatsmodernisierung (BMDS): Digitale Souveränität an Hochschulen – Dringender Handlungsbedarf für eine faire Marktsituation openDesk vs. Microsoft" target="_blank" >Offener Brief an den Herrn Bundesminister für Digitales und Staatsmodernisierung (BMDS): Digitale Souveränität an Hochschulen – Dringender Handlungsbedarf für eine faire Marktsituation (openDesk vs. Microsoft)</a>«, dass der Bund Maßnahmen ergreift, um die digitale Souveränität der Hochschulen zu stärken und faire Wettbewerbsbedingungen zwischen Open-Source-Lösungen (wie OpenDesk) und proprietären Anbietern wie Microsoft zu schaffen.</p>
+<p>Weitere neue Aspekte enthält das Schreiben nicht. Die Argumentation knüpft an bekannte Positionen zur digitalen Souveränität und zur Förderung von Open-Source-Software an.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>openDesk und die Realität digitaler Souveränität</title>
+      <link>https://maik.io/notes/2026-02-16-opendesk-und-die-realitaet-digitaler-souveraenitaet/</link>
+      <pubDate>Mon, 16 Feb 2026 22:01:53 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-02-16-opendesk-und-die-realitaet-digitaler-souveraenitaet/</guid>
+      <description>&lt;p&gt;Seit dem politischen Kurswechsel im Weißen Haus werden die Forderungen nach digitaler Souveränität lauter. Unabhängig davon, wer dort regiert, ist es sinnvoll, dass sich ein Land technisch unabhängig machen kann.&lt;/p&gt;
+&lt;p&gt;In der Debatte fällt häufig der Name »&lt;a href=&#34;https://www.opendesk.eu/de&#34; title=&#34;Die Office-Suite für die Öffentliche Verwaltung | openDesk&#34; target=&#34;_blank&#34; &gt;openDesk&lt;/a&gt;«. Die Suite gilt vielen als Allzweckwaffe gegen Microsoft. Wer die Google Suite kennt, kann sich openDesk ähnlich vorstellen, allerdings mit weniger Funktionen. Das ist kein Mangel, sondern Folge des Konzepts. openDesk wurde für die Anforderungen deutscher Verwaltungen entwickelt, nicht für die private Nutzung.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Seit dem politischen Kurswechsel im Weißen Haus werden die Forderungen nach digitaler Souveränität lauter. Unabhängig davon, wer dort regiert, ist es sinnvoll, dass sich ein Land technisch unabhängig machen kann.</p>
+<p>In der Debatte fällt häufig der Name »<a href="https://www.opendesk.eu/de" title="Die Office-Suite für die Öffentliche Verwaltung | openDesk" target="_blank" >openDesk</a>«. Die Suite gilt vielen als Allzweckwaffe gegen Microsoft. Wer die Google Suite kennt, kann sich openDesk ähnlich vorstellen, allerdings mit weniger Funktionen. Das ist kein Mangel, sondern Folge des Konzepts. openDesk wurde für die Anforderungen deutscher Verwaltungen entwickelt, nicht für die private Nutzung.</p>
+<p>openDesk geht auf die <a href="https://www.youtube.com/watch?v=bpoGLz76-hY" target="_blank" >dPhoenixSuite</a> von Dataport zurück. Diese Suite war nicht vollständig Open Source. Von einer vierstelligen Zahl an Softwareartefakten standen drei nicht unter einer Open-Source-Lizenz. Es handelte sich um Komponenten derselben Hersteller, die heute auch in openDesk vertreten sind. Dafür gab es deutliche <a href="https://www.linux-magazin.de/ausgaben/2023/07/dataport-phoenix/" target="_blank" >Kritik</a>. Trotz <a href="https://www.ndr.de/nachrichten/schleswig-holstein/it-dienstleister-dataport-macht-90-millionen-euro-verlust,dataport-100.html" target="_blank" >hoher Kosten</a> brachte Dataport die dPhoenixSuite auf <a href="https://www.kommune21.de/k21-meldungen/dphoenixsuite-3-0-veroeffentlicht/" target="_blank" >drei</a> Hauptversionen. Zugunsten des openDesk wurde die Entwicklung <a href="https://www.dataport.de/nachricht/abschluss-des-programms-phoenix-dataport-uebergibt-digitalen-arbeitsplatz-an-zendis/" target="_blank" >eingestellt</a>.</p>
+<p>Seit <a href="https://download.fsfe.org/policy/Dataport_BMI_answers.pdf" target="_blank" >Anfang 2024</a> liegt die Weiterentwicklung von openDesk beim Zentrum für Digitale Souveränität der Öffentlichen Verwaltung, kurz Zendis. Bislang wurde <a href="https://opencode.de/de/software/open-desk-1317" target="_blank" >Version 1.12.0</a> veröffentlicht. Für <a href="https://web.archive.org/web/20250519175555/https://www.opendesk.eu/de/roadmap" target="_blank" >Oktober 2025</a> waren weitergehende Pläne angekündigt, darunter Version 2.1, eine mobile Anwendung und Funktionen mit künstlicher Intelligenz.</p>
+<p>Mit <a href="https://www.zendis.de/newsroom/presse/zendis-erteilt-zuschlag-fuer-rahmenvertrag-fuer-opendesk-enterprise-edition-und-saas-angebot" target="_blank" >StackIT und B1 Systems</a> stehen erfahrene Partner an der Seite des Projekts. Es fehlt nicht an fachlicher Kompetenz. Entscheidend sind politischer Wille und eine verlässliche Finanzierung. Diese Finanzierung kann man dem ZenDiS nur weiterhin wünschen.</p>
+<p>Wenn das Digitalministerium eine souveräne Lösung nicht ausreichend finanziert, liegt der Gedanke nahe, dass eine Verwaltungsgemeinschaft die Weiterentwicklung übernimmt. Für ein Open-Source-Projekt wäre das naheliegend. In der Praxis tun sich Verwaltungen damit schwer. Sie sind es gewohnt, Leistungen zu beschaffen. Eigene Entwicklungen entstehen oft isoliert statt in Kooperation. Open Source wird eingekauft, eine substanzielle Beteiligung bleibt selten.</p>
+<p>Das mag negativ klingen, ist jedoch so nicht gemeint. Es reicht nicht, nach openDesk zu rufen und damit digitale Souveränität zu erwarten. Das Problem ist komplex. Verantwortung tragen politische Mandatsträger auf allen Ebenen, vom Bürgermeister bis zum Bundeskanzler. Souveränität lässt sich nicht einkaufen. Sie entsteht durch eigenes Handeln.</p>
+<p>Über Ländergrenzen hinweg betrachtet gilt <a href="https://github.com/suitenumerique" target="_blank" >La Suite numérique</a> als französische Version von openDesk. Der Funktionsumfang ist kleiner, dafür wird die Plattform sehr aktiv weiterentwickelt.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Als SaaS angeboten</title>
+      <link>https://maik.io/notes/2024-08-28-als-saas-angeboten/</link>
+      <pubDate>Wed, 28 Aug 2024 10:07:12 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-08-28-als-saas-angeboten/</guid>
+      <description>&lt;p&gt;Nicola Hauptmann schreibt in »&lt;a href=&#34;https://www.egovernment.de/zendis-vergibt-rahmenvertrag-fuer-opendesk-a-aaaa872b228bc3743fd699fc4f5a01c8/&#34; title=&#34;ZenDiS vergibt Rahmenvertrag für openDesk&#34; target=&#34;_blank&#34; &gt;ZenDiS vergibt Rahmenvertrag für openDesk &lt;/a&gt;« für egovernment.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Der auf Open Source spezialisierte Dienstleister soll als Generalunternehmer für zunächst 2 Jahre die Weiterentwicklung der Lösung koordinieren; Service, Wartung und Qualitätssicherung übernehmen. Geplant ist eine enge Zusammenarbeit mit dem Cloudanbieter der Schwarz Gruppe StacktIT, über dessen Cloud openDesk als SaaS angeboten werden soll.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Definitiv interessant, wie sich B1 Systems bei dieser durchaus komplexen Aufgabe bewähren wird. Ich bin jedoch zuversichtlich, dass ein so renommiertes Systemhaus im Open Source Bereich nicht vollständig versagt.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Nicola Hauptmann schreibt in »<a href="https://www.egovernment.de/zendis-vergibt-rahmenvertrag-fuer-opendesk-a-aaaa872b228bc3743fd699fc4f5a01c8/" title="ZenDiS vergibt Rahmenvertrag für openDesk" target="_blank" >ZenDiS vergibt Rahmenvertrag für openDesk </a>« für egovernment.de:</p>
+<blockquote>
+<p>Der auf Open Source spezialisierte Dienstleister soll als Generalunternehmer für zunächst 2 Jahre die Weiterentwicklung der Lösung koordinieren; Service, Wartung und Qualitätssicherung übernehmen. Geplant ist eine enge Zusammenarbeit mit dem Cloudanbieter der Schwarz Gruppe StacktIT, über dessen Cloud openDesk als SaaS angeboten werden soll.</p>
+</blockquote>
+<p>Definitiv interessant, wie sich B1 Systems bei dieser durchaus komplexen Aufgabe bewähren wird. Ich bin jedoch zuversichtlich, dass ein so renommiertes Systemhaus im Open Source Bereich nicht vollständig versagt.</p>
+<p>Ebenso bemerkenswert ist die Beteiligung der Schwarz Gruppe. Erst kürzlich habe ich gelernt, <a href="https://youtube.com/watch?v=Xqy5xZ2NIco" target="_blank" >wie sich die Unternehmensgruppe - bekannt durch Lidl - zu einem profilierten Akteur in der deutschen IT-Branche entwickelt</a>.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Staatliche Microsoft-Alternative</title>
+      <link>https://maik.io/notes/2024-06-25-staatliche-microsoft-alternative/</link>
+      <pubDate>Tue, 25 Jun 2024 16:38:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-06-25-staatliche-microsoft-alternative/</guid>
+      <description>&lt;p&gt;Den Artikel »&lt;a href=&#34;https://www.heise.de/hintergrund/openDesk-Ob-die-staatliche-Microsoft-Alternative-eine-Chance-hat-9764072.html&#34; title=&#34;openDesk: Hat die staatliche Microsoft-Alternative eine Chance?&#34; target=&#34;_blank&#34; &gt;openDesk: Hat die staatliche Microsoft-Alternative eine Chance?&lt;/a&gt;« von Christian Wölbert lege ich hier ohne jeglichen Kommentar ab.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Den Artikel »<a href="https://www.heise.de/hintergrund/openDesk-Ob-die-staatliche-Microsoft-Alternative-eine-Chance-hat-9764072.html" title="openDesk: Hat die staatliche Microsoft-Alternative eine Chance?" target="_blank" >openDesk: Hat die staatliche Microsoft-Alternative eine Chance?</a>« von Christian Wölbert lege ich hier ohne jeglichen Kommentar ab.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

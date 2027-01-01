@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Update on maik.io</title>
+    <link>https://maik.io/tags/update/</link>
+    <description>Recent content in Update on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Wed, 23 Dec 2026 10:57:32 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/update/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Update Modern MiniFlux Theme</title>
+      <link>https://maik.io/notes/2026-12-23-update-modern-miniflux-theme/</link>
+      <pubDate>Wed, 23 Dec 2026 10:57:32 +0100</pubDate>
+      <guid>https://maik.io/notes/2026-12-23-update-modern-miniflux-theme/</guid>
+      <description>&lt;p&gt;Ich habe mein &lt;a href=&#34;https://github.com/Maik-Wi/modern-mini-flux-theme&#34; target=&#34;_blank&#34; &gt;Modern MiniFlux Theme&lt;/a&gt; aktualisiert und um eine Vorlesefunktion ergänzt. Über das Play-Symbol in der schwebenden Aktionsleiste lässt sich der aktuelle Artikel vorlesen. Das Sprechtempo kann während der Wiedergabe in vier Stufen angepasst werden.&lt;/p&gt;
+&lt;p&gt;Der Browser speichert die Leseposition und das gewählte Tempo lokal. So lässt sich die Wiedergabe auch nach erneutem Öffnen des Artikels fortsetzen. Je nach Systemstimme kann sich dabei der zuletzt begonnene Textabschnitt wiederholen.&lt;/p&gt;
+&lt;p&gt;Die Funktion nutzt die Web Speech API und die verfügbaren Systemstimmen. Ein zusätzlicher Sprachdienst ist nicht eingebunden. Die Sprachverarbeitung hängt vom Browser und der gewählten Stimme ab.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Ich habe mein <a href="https://github.com/Maik-Wi/modern-mini-flux-theme" target="_blank" >Modern MiniFlux Theme</a> aktualisiert und um eine Vorlesefunktion ergänzt. Über das Play-Symbol in der schwebenden Aktionsleiste lässt sich der aktuelle Artikel vorlesen. Das Sprechtempo kann während der Wiedergabe in vier Stufen angepasst werden.</p>
+<p>Der Browser speichert die Leseposition und das gewählte Tempo lokal. So lässt sich die Wiedergabe auch nach erneutem Öffnen des Artikels fortsetzen. Je nach Systemstimme kann sich dabei der zuletzt begonnene Textabschnitt wiederholen.</p>
+<p>Die Funktion nutzt die Web Speech API und die verfügbaren Systemstimmen. Ein zusätzlicher Sprachdienst ist nicht eingebunden. Die Sprachverarbeitung hängt vom Browser und der gewählten Stimme ab.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Business Continuity</title>
+      <link>https://maik.io/notes/2026-11-03-business-continuity/</link>
+      <pubDate>Tue, 03 Nov 2026 21:16:20 +0100</pubDate>
+      <guid>https://maik.io/notes/2026-11-03-business-continuity/</guid>
+      <description>&lt;p&gt;Falk Steiner schreibt in »&lt;a href=&#34;https://www.heise.de/meinung/Kommentar-Merz-hohles-Souveraenitaetsversprechen-11510653.html?seite=all&#34; title=&#34;Google-Cloud sei „sicher“: Kanzler-TÜV gegen Expertenmeinungen&#34; target=&#34;_blank&#34; &gt;Google-Cloud sei „sicher“: Kanzler-TÜV gegen Expertenmeinungen&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Die Auswahl des Cloudanbieters ist keine Herzensangelegenheit, sondern eine nüchterne, rationale Abwägung entlang vorab definierter Kriterien. Eines davon ist die Business Continuity. Also die Fähigkeit, den Betrieb im Krisenfall aufrechtzuerhalten. Genau dies ist aber der Pferdefuß der US-Cloudanbieter. Das ist allen Beteiligten längst bewusst.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Keine neue Erkenntnis aber wahr.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Falk Steiner schreibt in »<a href="https://www.heise.de/meinung/Kommentar-Merz-hohles-Souveraenitaetsversprechen-11510653.html?seite=all" title="Google-Cloud sei „sicher“: Kanzler-TÜV gegen Expertenmeinungen" target="_blank" >Google-Cloud sei „sicher“: Kanzler-TÜV gegen Expertenmeinungen</a>« für heise.de:</p>
+<blockquote>
+<p>Die Auswahl des Cloudanbieters ist keine Herzensangelegenheit, sondern eine nüchterne, rationale Abwägung entlang vorab definierter Kriterien. Eines davon ist die Business Continuity. Also die Fähigkeit, den Betrieb im Krisenfall aufrechtzuerhalten. Genau dies ist aber der Pferdefuß der US-Cloudanbieter. Das ist allen Beteiligten längst bewusst.</p>
+</blockquote>
+<p>Keine neue Erkenntnis aber wahr.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Lösung weiterbauen</title>
+      <link>https://maik.io/notes/2025-11-24-loesung-weiterbauen/</link>
+      <pubDate>Mon, 24 Nov 2025 16:06:50 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-11-24-loesung-weiterbauen/</guid>
+      <description>&lt;p&gt;Marie-Claire Koch schreibt in »&lt;a href=&#34;https://www.heise.de/news/Digitalstrategie-Bayern-setzt-auf-zentrale-Infrastruktur-Microsoft-Bayern-KI-11088687.html?seite=all&#34; title=&#34;Bayern: Kein Verlass allein auf Open Source&#34; target=&#34;_blank&#34; &gt;Bayern: &amp;ldquo;Kein Verlass allein auf Open Source&amp;rdquo;&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Seiner Ansicht nach seien proprietäre Standardsoftwarelösungen in der Regel wirtschaftlicher zu beziehen, solange sie die geforderte Qualität und Sicherheit bieten. Eine staatliche Eigenentwicklung sei nur dort sinnvoll, wo keine passende Lösung vorhanden sei oder besonders hohe Sicherheitsanforderungen bestehen. Auf die Nachfrage nach steigenden Kosten für Lizenzmodelle, wie es etwa bei der Geoinformationssoftware Esri der Fall ist, antwortete Bauer, dass das eine Frage digitaler Souveränität sei. Eine Alternative seien hybride Ansätze mit Open-Source-Komponenten. Da brauche es mehr eigenes Personal und Entwickler, die so eine Lösung weiterbauen, &amp;ldquo;weil da kann ich mich nicht nur auf die Open-Source-Community verlassen, dass alles, was ich an Anforderungen habe, vielleicht auch mal schnell an Sicherheitsanforderungen habe, dass das von so einer Open-Source-Community sofort alles umgesetzt wird.&amp;rdquo;&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Marie-Claire Koch schreibt in »<a href="https://www.heise.de/news/Digitalstrategie-Bayern-setzt-auf-zentrale-Infrastruktur-Microsoft-Bayern-KI-11088687.html?seite=all" title="Bayern: Kein Verlass allein auf Open Source" target="_blank" >Bayern: &ldquo;Kein Verlass allein auf Open Source&rdquo;</a>« für heise.de:</p>
+<blockquote>
+<p>Seiner Ansicht nach seien proprietäre Standardsoftwarelösungen in der Regel wirtschaftlicher zu beziehen, solange sie die geforderte Qualität und Sicherheit bieten. Eine staatliche Eigenentwicklung sei nur dort sinnvoll, wo keine passende Lösung vorhanden sei oder besonders hohe Sicherheitsanforderungen bestehen. Auf die Nachfrage nach steigenden Kosten für Lizenzmodelle, wie es etwa bei der Geoinformationssoftware Esri der Fall ist, antwortete Bauer, dass das eine Frage digitaler Souveränität sei. Eine Alternative seien hybride Ansätze mit Open-Source-Komponenten. Da brauche es mehr eigenes Personal und Entwickler, die so eine Lösung weiterbauen, &ldquo;weil da kann ich mich nicht nur auf die Open-Source-Community verlassen, dass alles, was ich an Anforderungen habe, vielleicht auch mal schnell an Sicherheitsanforderungen habe, dass das von so einer Open-Source-Community sofort alles umgesetzt wird.&rdquo;</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Automatisch ein Transkrip</title>
+      <link>https://maik.io/notes/2024-12-03-automatisch-ein-transkrip/</link>
+      <pubDate>Tue, 03 Dec 2024 20:38:20 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-12-03-automatisch-ein-transkrip/</guid>
+      <description>&lt;p&gt;Sven Festag schreibt in »&lt;a href=&#34;https://www.heise.de/news/Paris-Update-Nextcloud-Talk-jetzt-mit-Desktop-Client-und-KI-10184575.html?seite=all&#34; title=&#34;Nextcloud Talk: Open-Source-Tool will Microsoft Teams ablösen&#34; target=&#34;_blank&#34; &gt;Nextcloud Talk: Open-Source-Tool will Microsoft Teams ablösen&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Parallel zum Desktop-Client integriert Nextcloud Talk eine generative KI. Aus aufgezeichneten Videokonferenzen lässt sich mit ihr automatisch ein Transkript erstellen und dieses zu einem Protokoll zusammenfassen. Auch Nachrichten im Chat kann die KI zusammenfassen. So sollen Nutzer nach Krankheit oder Urlaub schnell auf den neuesten Stand kommen können, ohne hunderte ungelesene Nachrichten durchzulesen.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Sven Festag schreibt in »<a href="https://www.heise.de/news/Paris-Update-Nextcloud-Talk-jetzt-mit-Desktop-Client-und-KI-10184575.html?seite=all" title="Nextcloud Talk: Open-Source-Tool will Microsoft Teams ablösen" target="_blank" >Nextcloud Talk: Open-Source-Tool will Microsoft Teams ablösen</a>« für heise.de:</p>
+<blockquote>
+<p>Parallel zum Desktop-Client integriert Nextcloud Talk eine generative KI. Aus aufgezeichneten Videokonferenzen lässt sich mit ihr automatisch ein Transkript erstellen und dieses zu einem Protokoll zusammenfassen. Auch Nachrichten im Chat kann die KI zusammenfassen. So sollen Nutzer nach Krankheit oder Urlaub schnell auf den neuesten Stand kommen können, ohne hunderte ungelesene Nachrichten durchzulesen.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Keine sicheren Produkte</title>
+      <link>https://maik.io/notes/2024-07-22-keine-sicheren-produkte/</link>
+      <pubDate>Mon, 22 Jul 2024 20:58:43 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-07-22-keine-sicheren-produkte/</guid>
+      <description>&lt;p&gt;Microsoft sagt, dass sie &lt;a href=&#34;https://www.golem.de/news/kernel-zugang-microsoft-gibt-eu-mitschuld-am-crowdstrike-debakel-2407-187296.html&#34; title=&#34;Microsoft gibt EU Mitschuld am Crowdstrike-Debakel von Friedhelm Greis &#34; target=&#34;_blank&#34; &gt;keine sicheren Produkte herstellen können, wenn sie Wettbewerb ermöglichen&lt;/a&gt; müssen. Das kann man sich nicht ausdenken.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Microsoft sagt, dass sie <a href="https://www.golem.de/news/kernel-zugang-microsoft-gibt-eu-mitschuld-am-crowdstrike-debakel-2407-187296.html" title="Microsoft gibt EU Mitschuld am Crowdstrike-Debakel von Friedhelm Greis " target="_blank" >keine sicheren Produkte herstellen können, wenn sie Wettbewerb ermöglichen</a> müssen. Das kann man sich nicht ausdenken.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>With an open source sticker</title>
+      <link>https://maik.io/notes/2024-07-12-with-an-open-source-sticker/</link>
+      <pubDate>Sun, 21 Jul 2024 21:42:23 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-07-12-with-an-open-source-sticker/</guid>
+      <description>&lt;p&gt;Folgende Zusammenfassung kommt von &lt;a href=&#34;https://mstdn.social/@Lokjo/112772496939724214&#34; title=&#34;Lokjo - EU&amp;#39;s Gmaps replacement (@Lokjo@mstdn.social)&#34; target=&#34;_blank&#34; &gt;@Lokjo@mstdn.social&lt;/a&gt;&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Firefox is just another US-corporate product with an &amp;lsquo;open source&amp;rsquo; sticker on it.
+Their version 128 update has auto checked a new little privacy breach setting.
+If you still use a corporate browser, at least do some safety version! We mainly use @librewolf based on firefox. (yes, we know, a stable european or even non-US browser is still considered &amp;lsquo;futuristic&amp;rsquo; in europe)&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Folgende Zusammenfassung kommt von <a href="https://mstdn.social/@Lokjo/112772496939724214" title="Lokjo - EU&#39;s Gmaps replacement (@Lokjo@mstdn.social)" target="_blank" >@Lokjo@mstdn.social</a></p>
+<blockquote>
+<p>Firefox is just another US-corporate product with an &lsquo;open source&rsquo; sticker on it.
+Their version 128 update has auto checked a new little privacy breach setting.
+If you still use a corporate browser, at least do some safety version! We mainly use @librewolf based on firefox. (yes, we know, a stable european or even non-US browser is still considered &lsquo;futuristic&rsquo; in europe)</p>
+</blockquote>
+<p>Danke Mozilla.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Beeindruckende 6000 Tonnen</title>
+      <link>https://maik.io/notes/2024-07-13-beeindruckende-6000-tonnen/</link>
+      <pubDate>Sat, 13 Jul 2024 23:52:26 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-07-13-beeindruckende-6000-tonnen/</guid>
+      <description>&lt;p&gt;&lt;a href=&#34;https://maik.io/notes/2017-05-16-vermeidung-statt-reinigung/&#34; target=&#34;_blank&#34; &gt;Vor sieben Jahren berichtete ich&lt;/a&gt; über das Projekt Ocean Cleanup und war sowohl von der Idee begeistert als auch skeptisch bezüglich ihrer Umsetzbarkeit. Heute entfernt das Team jährlich beeindruckende &lt;a href=&#34;https://www.instagram.com/p/C9U0I0VNq0N/&#34; target=&#34;_blank&#34; &gt;6000 Tonnen&lt;/a&gt; Plastik aus dem Wasser. Wirklich bemerkenswert.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://www.instagram.com/theoceancleanup&#34; target=&#34;_blank&#34; &gt;@theoceancleanup&lt;/a&gt; auf Instagram:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Impact update: we have passed a total of 15,000,000 kg of trash removed from oceans and rivers worldwide. More river deployments coming soon.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><a href="https://maik.io/notes/2017-05-16-vermeidung-statt-reinigung/" target="_blank" >Vor sieben Jahren berichtete ich</a> über das Projekt Ocean Cleanup und war sowohl von der Idee begeistert als auch skeptisch bezüglich ihrer Umsetzbarkeit. Heute entfernt das Team jährlich beeindruckende <a href="https://www.instagram.com/p/C9U0I0VNq0N/" target="_blank" >6000 Tonnen</a> Plastik aus dem Wasser. Wirklich bemerkenswert.</p>
+<p><a href="https://www.instagram.com/theoceancleanup" target="_blank" >@theoceancleanup</a> auf Instagram:</p>
+<blockquote>
+<p>Impact update: we have passed a total of 15,000,000 kg of trash removed from oceans and rivers worldwide. More river deployments coming soon.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>150.000</title>
+      <link>https://maik.io/notes/2024-07-09-150000/</link>
+      <pubDate>Tue, 09 Jul 2024 19:56:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-07-09-150000/</guid>
+      <description>&lt;p&gt;Dirk Knop schreibt in »&lt;a href=&#34;https://www.heise.de/news/Wordpress-Plug-in-mit-150-000-Installation-ermoeglicht-beliebige-Dateiuploads-9794927.html?seite=all&#34; title=&#34;Wordpress-Plug-in mit 150.000 Installation ermöglicht beliebige Dateiuploads&#34; target=&#34;_blank&#34; &gt;Wordpress-Plug-in mit 150.000 Installation ermöglicht beliebige Dateiuploads&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Auf mehr als 150.000 Installationen kommt das Wordpress-Plug-in Modern Events Calendar laut dem IT-Sicherheitsunternehmen Wordfence vor. Darin haben IT-Sicherheitsforscher eine Sicherheitslücke entdeckt, die Angreifern das Hochladen beliebiger Dateien ermöglicht.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Wer WordPress nutzen möchte, sollte weitgehend auf Plugins und umfangreiche Themes verzichten. Diese stellen häufig Sicherheitsrisiken dar, da sie oft Einfallstore für Schwachstellen bieten.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Dirk Knop schreibt in »<a href="https://www.heise.de/news/Wordpress-Plug-in-mit-150-000-Installation-ermoeglicht-beliebige-Dateiuploads-9794927.html?seite=all" title="Wordpress-Plug-in mit 150.000 Installation ermöglicht beliebige Dateiuploads" target="_blank" >Wordpress-Plug-in mit 150.000 Installation ermöglicht beliebige Dateiuploads</a>« für heise.de:</p>
+<blockquote>
+<p>Auf mehr als 150.000 Installationen kommt das Wordpress-Plug-in Modern Events Calendar laut dem IT-Sicherheitsunternehmen Wordfence vor. Darin haben IT-Sicherheitsforscher eine Sicherheitslücke entdeckt, die Angreifern das Hochladen beliebiger Dateien ermöglicht.</p>
+</blockquote>
+<p>Wer WordPress nutzen möchte, sollte weitgehend auf Plugins und umfangreiche Themes verzichten. Diese stellen häufig Sicherheitsrisiken dar, da sie oft Einfallstore für Schwachstellen bieten.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Excessive Bluetooth communication</title>
+      <link>https://maik.io/notes/2024-05-10-excessive-bluetooth-communication/</link>
+      <pubDate>Fri, 10 May 2024 10:05:39 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-05-10-excessive-bluetooth-communication/</guid>
+      <description>&lt;p&gt;Denken wir uns eine Hochglanz-Zukunft aus, in der dein Überleben von der Qualität einer Smartphone-App abhängt. In dieses Szenario umgewandelt, würde ein kleiner Softwarefehler nicht mehr lediglich eine Sicherheitslücke darstellen, sondern zu einer existenziellen Gefahr mutieren. Futuristisch anmutend, ist dies jedoch bereits unsere Realität. So kam es vor, dass die Applikation t:connect den Akku der zugehörigen Insulinpumpe &lt;a href=&#34;https://die-clevere-insulinpumpe.de/&#34; target=&#34;_blank&#34; &gt;t:slim X2&lt;/a&gt; über Nacht entleert und das lebenserhaltende Gerät fast zur Todesfalle wurde.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Denken wir uns eine Hochglanz-Zukunft aus, in der dein Überleben von der Qualität einer Smartphone-App abhängt. In dieses Szenario umgewandelt, würde ein kleiner Softwarefehler nicht mehr lediglich eine Sicherheitslücke darstellen, sondern zu einer existenziellen Gefahr mutieren. Futuristisch anmutend, ist dies jedoch bereits unsere Realität. So kam es vor, dass die Applikation t:connect den Akku der zugehörigen Insulinpumpe <a href="https://die-clevere-insulinpumpe.de/" target="_blank" >t:slim X2</a> über Nacht entleert und das lebenserhaltende Gerät fast zur Todesfalle wurde.</p>
+<p>Matt Novak schreibt in »<a href="https://gizmodo.com/fda-recall-injured-faulty-diabetes-app-insulin-pump-1851467117" target="_blank" >224 Injured After Glitchy Diabetes App Drains Insulin Pump Batteries</a>« für gizmodo.com:</p>
+<blockquote>
+<p>“The reason for the recall is due to an issue with the software that may cause the mobile app to crash and be automatically relaunched by the iOS operating system,” the FDA recall explained. “This cycle intermittently repeats, which leads to excessive Bluetooth communication that may result in pump battery drain and may lead to the pump shutting down sooner than typically expected.”</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Mediathek 2.6.4b</title>
+      <link>https://maik.io/notes/2012-09-20-mediathek-2-6-4b/</link>
+      <pubDate>Thu, 20 Sep 2012 20:28:56 +0000</pubDate>
+      <guid>https://maik.io/notes/2012-09-20-mediathek-2-6-4b/</guid>
+      <description>&lt;p&gt;&lt;img loading=&#34;lazy&#34; decoding=&#34;async&#34; src=&#34;http://file.maik.io/2012/2012-mediathek-2-6-4b-buntepixel-270x160.png&#34; alt=&#34;&#34;&gt;
+&lt;/p&gt;
+&lt;p&gt;Mediathek ist eine Mac-App, mit der man Inhalte aus der ZDF- oder ARD-Mediathek runterladen kann.&lt;/p&gt;
+&lt;p&gt;Ich nutze die App, in dem ich Sendungen wie z.B. &lt;a href=&#34;http://www.rocheundboehmermann.de&#34; title=&#34;Roche &amp;amp; Böhmermann&#34; target=&#34;_blank&#34; &gt;Roche &amp;amp; Böhmermann&lt;/a&gt; auf mein &lt;a href=&#34;http://buntepixel.org/2012/03/09/n_n/&#34; title=&#34;MacBook Air&#34; target=&#34;_blank&#34; &gt;MacBook Air&lt;/a&gt; zu laden und dann mittels der &lt;a href=&#34;http://beamer-app.com&#34; title=&#34;Beamer for Mac&#34; target=&#34;_blank&#34; &gt;Beamerapp&lt;/a&gt; an meinen AppleTV zu senden.&lt;/p&gt;
+&lt;p&gt;Seit OS X 10.8 Lion funktionierte die App ziemlich bescheiden, aber nun gab es endlich ein Update. Damit ist meine Welt ist wieder in Ordnung.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><img loading="lazy" decoding="async" src="http://file.maik.io/2012/2012-mediathek-2-6-4b-buntepixel-270x160.png" alt="">
+</p>
+<p>Mediathek ist eine Mac-App, mit der man Inhalte aus der ZDF- oder ARD-Mediathek runterladen kann.</p>
+<p>Ich nutze die App, in dem ich Sendungen wie z.B. <a href="http://www.rocheundboehmermann.de" title="Roche &amp; Böhmermann" target="_blank" >Roche &amp; Böhmermann</a> auf mein <a href="http://buntepixel.org/2012/03/09/n_n/" title="MacBook Air" target="_blank" >MacBook Air</a> zu laden und dann mittels der <a href="http://beamer-app.com" title="Beamer for Mac" target="_blank" >Beamerapp</a> an meinen AppleTV zu senden.</p>
+<p>Seit OS X 10.8 Lion funktionierte die App ziemlich bescheiden, aber nun gab es endlich ein Update. Damit ist meine Welt ist wieder in Ordnung.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>TextExpander 4 kommt wegen Sandboxing-Richtlinie nicht in den Mac App Store</title>
+      <link>https://maik.io/notes/2012-06-22-textexpander-4-kommt-wegen-sandboxing-richtlinie-nicht-in-den-mac-app-store/</link>
+      <pubDate>Fri, 22 Jun 2012 09:40:42 +0000</pubDate>
+      <guid>https://maik.io/notes/2012-06-22-textexpander-4-kommt-wegen-sandboxing-richtlinie-nicht-in-den-mac-app-store/</guid>
+      <description>&lt;p&gt;maclife.de schreibt in »&lt;a href=&#34;http://www.maclife.de/mac/software/utility/textexpander-4-kommt-wegen-sandboxing-richtlinie-nicht-den-mac-app-store&#34; target=&#34;_blank&#34; &gt;TextExpander 4 kommt wegen Sandboxing-Richtlinie nicht in den Mac App Store&lt;/a&gt;«:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Smile Software hat die Version 4 der beliebten Anwendung TextExpander veröffentlicht, die aber nicht im Mac App Store erscheinen wird: Die Anwendung kann aufgrund ihrer Arbeitsweise nicht an das von Apple geforderte Sandboxing angepasst werden.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;TextExpander 4 erkennt beim Start automatisch, ob eine Version vorhanden ist, die im App Store gekauft wurde und bietet auch diesen Anwendern ein vergünstigtes Update auf die Version 4 an. TextExpander 4 kostet 34,95 US-Dollar, Updates 15 Dollar.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>maclife.de schreibt in »<a href="http://www.maclife.de/mac/software/utility/textexpander-4-kommt-wegen-sandboxing-richtlinie-nicht-den-mac-app-store" target="_blank" >TextExpander 4 kommt wegen Sandboxing-Richtlinie nicht in den Mac App Store</a>«:</p>
+<blockquote>
+<p>Smile Software hat die Version 4 der beliebten Anwendung TextExpander veröffentlicht, die aber nicht im Mac App Store erscheinen wird: Die Anwendung kann aufgrund ihrer Arbeitsweise nicht an das von Apple geforderte Sandboxing angepasst werden.</p>
+</blockquote>
+<blockquote>
+<p>TextExpander 4 erkennt beim Start automatisch, ob eine Version vorhanden ist, die im App Store gekauft wurde und bietet auch diesen Anwendern ein vergünstigtes Update auf die Version 4 an. TextExpander 4 kostet 34,95 US-Dollar, Updates 15 Dollar.</p>
+</blockquote>
+<p>Ist zwar Schade das die App nicht in den Mac App Store kommt, werde das Update auf Version 4 trotzdem machen. Super App!</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

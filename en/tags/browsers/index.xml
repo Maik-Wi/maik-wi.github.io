@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>browsers on maik.io</title>
+    <link>https://maik.io/en/tags/browsers/</link>
+    <description>Recent content in browsers on maik.io</description>
+    <generator>maik.io</generator>
+    <language>en</language>
+    <lastBuildDate>Wed, 17 Sep 2025 15:47:51 +0000</lastBuildDate>
+    <atom:link href="https://maik.io/en/tags/browsers/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Einzeiler für Darkmode in HTML</title>
+      <link>https://maik.io/en/notes/2025-09-17-einzeiler-fuer-darkmode-in-html/</link>
+      <pubDate>Wed, 17 Sep 2025 15:47:51 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2025-09-17-einzeiler-fuer-darkmode-in-html/</guid>
+      <description>&lt;p&gt;Although I&amp;rsquo;m not a developer, I&amp;rsquo;m always fascinated by how much can be improved with very little source code.&lt;/p&gt;
+&lt;p&gt;The following one-liner makes a page&amp;rsquo;s layout automatically switch between light and dark mode even without CSS. It only needs to be inserted into &lt;code&gt;&amp;lt;head&amp;gt;&lt;/code&gt;:&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-html&#34; data-lang=&#34;html&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;p&#34;&gt;&amp;lt;&lt;/span&gt;&lt;span class=&#34;nt&#34;&gt;meta&lt;/span&gt; &lt;span class=&#34;na&#34;&gt;name&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;=&lt;/span&gt;&lt;span class=&#34;s&#34;&gt;&amp;#34;color-scheme&amp;#34;&lt;/span&gt; &lt;span class=&#34;na&#34;&gt;content&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;=&lt;/span&gt;&lt;span class=&#34;s&#34;&gt;&amp;#34;light dark&amp;#34;&lt;/span&gt; &lt;span class=&#34;p&#34;&gt;/&amp;gt;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;I found this at &lt;a href=&#34;https://chaos.social/@scy/115197348154551083&#34; target=&#34;_blank&#34; &gt;@scy&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;The text was automatically translated from German into English. The German quotations were also translated in sense.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Although I&rsquo;m not a developer, I&rsquo;m always fascinated by how much can be improved with very little source code.</p>
+<p>The following one-liner makes a page&rsquo;s layout automatically switch between light and dark mode even without CSS. It only needs to be inserted into <code>&lt;head&gt;</code>:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-html" data-lang="html"><span class="line"><span class="cl"><span class="p">&lt;</span><span class="nt">meta</span> <span class="na">name</span><span class="o">=</span><span class="s">&#34;color-scheme&#34;</span> <span class="na">content</span><span class="o">=</span><span class="s">&#34;light dark&#34;</span> <span class="p">/&gt;</span>
+</span></span></code></pre></div><p>I found this at <a href="https://chaos.social/@scy/115197348154551083" target="_blank" >@scy</a>.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

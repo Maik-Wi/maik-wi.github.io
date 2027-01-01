@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>metatag on maik.io</title>
+    <link>https://maik.io/tags/metatag/</link>
+    <description>Recent content in metatag on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Sat, 11 Jan 2025 18:40:31 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/metatag/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>fediverse:creator</title>
+      <link>https://maik.io/notes/2025-01-11-fediverse-creator/</link>
+      <pubDate>Sat, 11 Jan 2025 18:40:31 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-01-11-fediverse-creator/</guid>
+      <description>&lt;p&gt;Matthias Ott hat vor sechs Monaten den Beitrag »&lt;a href=&#34;https://matthiasott.com/notes/highlighting-blogging-on-mastodon&#34; title=&#34;Highlighting Blogging on Mastodon · Matthias Ott&#34; target=&#34;_blank&#34; &gt;Highlighting Blogging on Mastodon&lt;/a&gt;« geschrieben und heute habe ich das Metatag nun auch in diese kleine Seite eingebaut.&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-html&#34; data-lang=&#34;html&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;p&#34;&gt;&amp;lt;&lt;/span&gt;&lt;span class=&#34;nt&#34;&gt;meta&lt;/span&gt; &lt;span class=&#34;na&#34;&gt;property&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;=&lt;/span&gt;&lt;span class=&#34;s&#34;&gt;&amp;#34;fediverse:creator&amp;#34;&lt;/span&gt; &lt;span class=&#34;na&#34;&gt;content&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;=&lt;/span&gt;&lt;span class=&#34;s&#34;&gt;&amp;#34;@maik@norden.social&amp;#34;&lt;/span&gt; &lt;span class=&#34;p&#34;&gt;/&amp;gt;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Matthias Ott hat vor sechs Monaten den Beitrag »<a href="https://matthiasott.com/notes/highlighting-blogging-on-mastodon" title="Highlighting Blogging on Mastodon · Matthias Ott" target="_blank" >Highlighting Blogging on Mastodon</a>« geschrieben und heute habe ich das Metatag nun auch in diese kleine Seite eingebaut.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-html" data-lang="html"><span class="line"><span class="cl"><span class="p">&lt;</span><span class="nt">meta</span> <span class="na">property</span><span class="o">=</span><span class="s">&#34;fediverse:creator&#34;</span> <span class="na">content</span><span class="o">=</span><span class="s">&#34;@maik@norden.social&#34;</span> <span class="p">/&gt;</span>
+</span></span></code></pre></div>]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

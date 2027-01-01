@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>homebridge on maik.io</title>
+    <link>https://maik.io/tags/homebridge/</link>
+    <description>Recent content in homebridge on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Mon, 25 Feb 2019 08:02:00 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/homebridge/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Auto Updates Homebridge &amp; Pi-Hole</title>
+      <link>https://maik.io/notes/2019-02-25-auto-updates-homebridge-pi-hole/</link>
+      <pubDate>Mon, 25 Feb 2019 08:02:00 +0200</pubDate>
+      <guid>https://maik.io/notes/2019-02-25-auto-updates-homebridge-pi-hole/</guid>
+      <description>&lt;p&gt;Nachdem ich etwas recherchiert habe, habe ich keinen Grund gefunden, warum man seinen Raspberry Pi und die Services &lt;a href=&#34;https://pi-hole.net&#34; target=&#34;_blank&#34; &gt;Pi-Hole&lt;/a&gt; und &lt;a href=&#34;https://homebridge.io&#34; target=&#34;_blank&#34; &gt;Homebridge&lt;/a&gt; nicht automatisch updaten sollte. Das führt zu mehr Sicherheit und außerdem muss man sich dann nicht immer wieder ins System einloggen und kann faktisch &lt;code&gt;SSH&lt;/code&gt; deaktivieren.&lt;/p&gt;
+&lt;p&gt;Ich habe mir folgendes Script geschrieben und lasse es einmal pro Tag per &lt;code&gt;Cron&lt;/code&gt; ausführen.&lt;/p&gt;
+&lt;p&gt;Vielleicht braucht das noch jemand. Wenn du Gründe hast, die gegen ein automatisches Update sprechen, sprich &lt;a href=&#34;https://twitter.com/maik_wi?lang=de&#34; target=&#34;_blank&#34; &gt;mich auf Twitter&lt;/a&gt; an.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Nachdem ich etwas recherchiert habe, habe ich keinen Grund gefunden, warum man seinen Raspberry Pi und die Services <a href="https://pi-hole.net" target="_blank" >Pi-Hole</a> und <a href="https://homebridge.io" target="_blank" >Homebridge</a> nicht automatisch updaten sollte. Das führt zu mehr Sicherheit und außerdem muss man sich dann nicht immer wieder ins System einloggen und kann faktisch <code>SSH</code> deaktivieren.</p>
+<p>Ich habe mir folgendes Script geschrieben und lasse es einmal pro Tag per <code>Cron</code> ausführen.</p>
+<p>Vielleicht braucht das noch jemand. Wenn du Gründe hast, die gegen ein automatisches Update sprechen, sprich <a href="https://twitter.com/maik_wi?lang=de" target="_blank" >mich auf Twitter</a> an.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl"><span class="nb">echo</span> <span class="s2">&#34;####### UPDATE DES SYSTEMS #######&#34;</span>
+</span></span><span class="line"><span class="cl">sudo apt-get update
+</span></span><span class="line"><span class="cl">sudo apt-get upgrade -y
+</span></span><span class="line"><span class="cl">sudo apt-get autoremove -y
+</span></span><span class="line"><span class="cl">sudo apt-get dist-upgrade -y
+</span></span><span class="line"><span class="cl">sudo apt-get autoclean
+</span></span><span class="line"><span class="cl"><span class="nb">echo</span> <span class="s2">&#34;####### UPDATE VON PI-HOLE #######&#34;</span>
+</span></span><span class="line"><span class="cl">pihole -up
+</span></span><span class="line"><span class="cl">pihole updateGravity
+</span></span></code></pre></div><p>Den Homebridge-Teil müsstet ihr auf eure Plugins anpassen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

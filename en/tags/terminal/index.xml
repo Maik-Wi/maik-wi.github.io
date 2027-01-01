@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>terminal on maik.io</title>
+    <link>https://maik.io/en/tags/terminal/</link>
+    <description>Recent content in terminal on maik.io</description>
+    <generator>maik.io</generator>
+    <language>en</language>
+    <lastBuildDate>Sat, 08 Feb 2025 10:50:43 +0000</lastBuildDate>
+    <atom:link href="https://maik.io/en/tags/terminal/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>ghostty</title>
+      <link>https://maik.io/en/notes/2025-02-08-ghostty/</link>
+      <pubDate>Sat, 08 Feb 2025 10:50:43 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2025-02-08-ghostty/</guid>
+      <description>&lt;p&gt;For anyone who likes using tools like &lt;code&gt;tmux&lt;/code&gt; to split their terminal window, a look at the terminal emulator &amp;lsquo;&lt;a href=&#34;https://ghostty.org&#34; target=&#34;_blank&#34; &gt;ghostty&lt;/a&gt;&amp;rsquo; might be of interest. Ghostty not only provides tabs, but also lets you split windows directly within the terminal.&lt;/p&gt;
+&lt;p&gt;But that&amp;rsquo;s only one of many features. Ghostty is fully &lt;a href=&#34;https://github.com/ghostty-org/ghostty&#34; title=&#34;Releases · ghostty-org/ghostty&#34; target=&#34;_blank&#34; &gt;Open Source&lt;/a&gt; and available cross-platform.&lt;/p&gt;
+&lt;p&gt;The text was automatically translated from German into English. The German quotations were also translated in sense.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>For anyone who likes using tools like <code>tmux</code> to split their terminal window, a look at the terminal emulator &lsquo;<a href="https://ghostty.org" target="_blank" >ghostty</a>&rsquo; might be of interest. Ghostty not only provides tabs, but also lets you split windows directly within the terminal.</p>
+<p>But that&rsquo;s only one of many features. Ghostty is fully <a href="https://github.com/ghostty-org/ghostty" title="Releases · ghostty-org/ghostty" target="_blank" >Open Source</a> and available cross-platform.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Don&#39;t start</title>
+      <link>https://maik.io/en/notes/2025-01-31-dont-start-my-macbook/</link>
+      <pubDate>Fri, 31 Jan 2025 17:27:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2025-01-31-dont-start-my-macbook/</guid>
+      <description>&lt;p&gt;The following support document makes life so much better for MacBook owners.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://support.apple.com/de-de/120622&#34; title=&#34;Prevent a Mac laptop from turning on when opening its lid or connecting to power - Apple Support (DE)&#34; target=&#34;_blank&#34; &gt;Prevent a Mac laptop from turning on when opening its lid or connecting to power&lt;/a&gt; on apple.com&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;To prevent startup when opening the lid or connecting to power: sudo nvram BootPreference=%00
+To prevent startup only when opening the lid: sudo nvram BootPreference=%01
+To prevent startup only when connecting to power: sudo nvram BootPreference=%02&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>The following support document makes life so much better for MacBook owners.</p>
+<p><a href="https://support.apple.com/de-de/120622" title="Prevent a Mac laptop from turning on when opening its lid or connecting to power - Apple Support (DE)" target="_blank" >Prevent a Mac laptop from turning on when opening its lid or connecting to power</a> on apple.com</p>
+<blockquote>
+<p>To prevent startup when opening the lid or connecting to power: sudo nvram BootPreference=%00
+To prevent startup only when opening the lid: sudo nvram BootPreference=%01
+To prevent startup only when connecting to power: sudo nvram BootPreference=%02</p>
+</blockquote>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>tldr pages</title>
+      <link>https://maik.io/en/notes/2025-01-25-tldr-pages/</link>
+      <pubDate>Sat, 25 Jan 2025 10:35:02 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2025-01-25-tldr-pages/</guid>
+      <description>&lt;p&gt;For complex command-line tools, traditional &lt;code&gt;man&lt;/code&gt; pages are often indispensable, but they can feel cluttered when you just need a quick answer. That’s where »&lt;a href=&#34;https://tldr.sh&#34; title=&#34;Simplified and community-driven man pages.&#34; target=&#34;_blank&#34; &gt;tldr pages&lt;/a&gt;« comes in: a modern alternative that presents the most important commands concisely and clearly. The content is maintained by an engaged community and is &lt;a href=&#34;https://github.com/tldr-pages/tldr&#34; target=&#34;_blank&#34; &gt;vollständig Open Source&lt;/a&gt;. With options like the &lt;a href=&#34;https://tldr.inbrowser.app/&#34; title=&#34;tldr InBrowser.App&#34; target=&#34;_blank&#34; &gt;Browser-App&lt;/a&gt;, access is always easy, fast, and available offline — ideal when you want your browser and terminal open side by side.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>For complex command-line tools, traditional <code>man</code> pages are often indispensable, but they can feel cluttered when you just need a quick answer. That’s where »<a href="https://tldr.sh" title="Simplified and community-driven man pages." target="_blank" >tldr pages</a>« comes in: a modern alternative that presents the most important commands concisely and clearly. The content is maintained by an engaged community and is <a href="https://github.com/tldr-pages/tldr" target="_blank" >vollständig Open Source</a>. With options like the <a href="https://tldr.inbrowser.app/" title="tldr InBrowser.App" target="_blank" >Browser-App</a>, access is always easy, fast, and available offline — ideal when you want your browser and terminal open side by side.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Root Loops</title>
+      <link>https://maik.io/en/notes/2024-06-17-root-loops/</link>
+      <pubDate>Mon, 17 Jun 2024 18:35:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2024-06-17-root-loops/</guid>
+      <description>&lt;p&gt;It&amp;rsquo;s time to give political discussions a break and turn to the tech enthusiasts. &amp;ldquo;&lt;a href=&#34;https://rootloops.sh/&#34; title=&#34;Root Loops&#34; target=&#34;_blank&#34; &gt;Root Loops&lt;/a&gt;&amp;rdquo; is a terminal color scheme reminiscent of a bowl of Froot Loops®. Of course &lt;a href=&#34;https://github.com/hamvocke/root-loops&#34; target=&#34;_blank&#34; &gt;Open Source&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;The text was automatically translated from German into English. The German quotations were also translated in sense.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>It&rsquo;s time to give political discussions a break and turn to the tech enthusiasts. &ldquo;<a href="https://rootloops.sh/" title="Root Loops" target="_blank" >Root Loops</a>&rdquo; is a terminal color scheme reminiscent of a bowl of Froot Loops®. Of course <a href="https://github.com/hamvocke/root-loops" target="_blank" >Open Source</a>.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

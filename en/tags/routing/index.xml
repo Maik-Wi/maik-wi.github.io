@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>routing on maik.io</title>
+    <link>https://maik.io/en/tags/routing/</link>
+    <description>Recent content in routing on maik.io</description>
+    <generator>maik.io</generator>
+    <language>en</language>
+    <lastBuildDate>Tue, 01 Jan 2019 22:00:00 +0000</lastBuildDate>
+    <atom:link href="https://maik.io/en/tags/routing/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Adguard DNS</title>
+      <link>https://maik.io/en/notes/2019-01-01-adguard-dns/</link>
+      <pubDate>Tue, 01 Jan 2019 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2019-01-01-adguard-dns/</guid>
+      <description>&lt;p&gt;Not yet another DNS.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;code&gt;176.103.130.130&lt;/code&gt; or &lt;code&gt;176.103.130.131&lt;/code&gt; for &amp;ldquo;Default&amp;rdquo;;&lt;/p&gt;
+&lt;p&gt;&lt;code&gt;176.103.130.132&lt;/code&gt; or &lt;code&gt;176.103.130.134&lt;/code&gt; for &amp;ldquo;Family protection&amp;rdquo;.&lt;/p&gt;
+&lt;p&gt;DNS-over-TLS:&lt;br&gt;
+Use &lt;code&gt;dns.adguard.com&lt;/code&gt; string for &amp;ldquo;Default&amp;rdquo; or dns-&lt;code&gt;family.adguard.com&lt;/code&gt; for &amp;ldquo;Family protection&amp;rdquo;.&lt;/p&gt;
+&lt;p&gt;DNS-over-HTTPS:&lt;br&gt;
+Use &lt;code&gt;https://dns.adguard.com/dns-query&lt;/code&gt; for &amp;ldquo;Default&amp;rdquo; and &lt;code&gt;https://dns-family.adguard.com/dns-query&lt;/code&gt; for &amp;ldquo;Family protection&amp;rdquo; mode.&lt;br&gt;
+– Vasily Bagirov on &lt;a href=&#34;https://adguard.com/en/blog/adguard-dns-announcement/&#34; target=&#34;_blank&#34; &gt;18. Dezember 2018&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;The text was automatically translated from German into English. The German quotations were also translated in sense.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Not yet another DNS.</p>
+<blockquote>
+<p><code>176.103.130.130</code> or <code>176.103.130.131</code> for &ldquo;Default&rdquo;;</p>
+<p><code>176.103.130.132</code> or <code>176.103.130.134</code> for &ldquo;Family protection&rdquo;.</p>
+<p>DNS-over-TLS:<br>
+Use <code>dns.adguard.com</code> string for &ldquo;Default&rdquo; or dns-<code>family.adguard.com</code> for &ldquo;Family protection&rdquo;.</p>
+<p>DNS-over-HTTPS:<br>
+Use <code>https://dns.adguard.com/dns-query</code> for &ldquo;Default&rdquo; and <code>https://dns-family.adguard.com/dns-query</code> for &ldquo;Family protection&rdquo; mode.<br>
+– Vasily Bagirov on <a href="https://adguard.com/en/blog/adguard-dns-announcement/" target="_blank" >18. Dezember 2018</a></p>
+</blockquote>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

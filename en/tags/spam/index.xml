@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>spam on maik.io</title>
+    <link>https://maik.io/en/tags/spam/</link>
+    <description>Recent content in spam on maik.io</description>
+    <generator>maik.io</generator>
+    <language>en</language>
+    <lastBuildDate>Tue, 25 May 2010 23:00:00 +0000</lastBuildDate>
+    <atom:link href="https://maik.io/en/tags/spam/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Disable Gmail spam filters</title>
+      <link>https://maik.io/en/notes/2010-05-26-spamfilter-von-gmail-deaktivieren/</link>
+      <pubDate>Tue, 25 May 2010 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2010-05-26-spamfilter-von-gmail-deaktivieren/</guid>
+      <description>&lt;p&gt;I’m often asked how to disable the spam filter in &lt;a href=&#34;http://mail.google.com/mail/?hl=de&#34; target=&#34;_blank&#34; &gt;Google Mail&lt;/a&gt;. It seems this &amp;ldquo;trick&amp;rdquo; isn’t yet widely known, so no worries — I’m happy to share how to bypass the filter.&lt;/p&gt;
+&lt;p&gt;Personally, I sometimes found Google’s spam filter a bit too aggressive. Important emails occasionally ended up in the spam folder, which caused confusion. Instead of accepting that, there is actually a small &amp;ldquo;trick&amp;rdquo; to bypass the filter and regain full control over our emails.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>I’m often asked how to disable the spam filter in <a href="http://mail.google.com/mail/?hl=de" target="_blank" >Google Mail</a>. It seems this &ldquo;trick&rdquo; isn’t yet widely known, so no worries — I’m happy to share how to bypass the filter.</p>
+<p>Personally, I sometimes found Google’s spam filter a bit too aggressive. Important emails occasionally ended up in the spam folder, which caused confusion. Instead of accepting that, there is actually a small &ldquo;trick&rdquo; to bypass the filter and regain full control over our emails.</p>
+<p>Just follow these simple steps:</p>
+<ol>
+<li><strong>Sign in</strong>: Open the Gmail web interface and sign in to your account.</li>
+<li><strong>Open Settings</strong>: Click the &ldquo;Settings&rdquo; button in the top right.</li>
+<li><strong>Open the Filters tab</strong>: Go to the &ldquo;Filters&rdquo; tab.</li>
+<li><strong>Create a new filter</strong>: Click the option to create a new filter.</li>
+<li><strong>Enter filter criteria</strong>: In the &ldquo;Has the words:&rdquo; field enter the command <code>in:spam</code>. Leave the other fields empty.</li>
+<li><strong>Proceed to the next step</strong>: Click &ldquo;Next step&rdquo;.</li>
+<li><strong>Adjust spam behavior</strong>: Check &ldquo;Never mark it as spam&rdquo;.</li>
+<li><strong>Save changes</strong>: Finally, click &ldquo;Save&rdquo;.</li>
+</ol>
+<p>Voilà! Your spam filter is now disabled and you’ll receive all your emails directly in your inbox.</p>
+<p>It’s important to note that you’re now responsible for checking and sorting your emails yourself. Make sure to also configure your email clients like <a href="http://en.wikipedia.org/wiki/Outlook" target="_blank" >Outlook</a>, <a href="http://en.wikipedia.org/wiki/Apple_mail" target="_blank" >Mail</a>, or <a href="http://en.wikipedia.org/wiki/Mozilla_Thunderbird" target="_blank" >Thunderbird</a> to use spam filters as needed.</p>
+<p>If you have any questions or need help, I’m happy to assist. Let’s enjoy a stress-free email experience!</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

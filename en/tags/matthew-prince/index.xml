@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>matthew prince on maik.io</title>
+    <link>https://maik.io/en/tags/matthew-prince/</link>
+    <description>Recent content in matthew prince on maik.io</description>
+    <generator>maik.io</generator>
+    <language>en</language>
+    <lastBuildDate>Wed, 02 Jul 2025 17:51:27 +0000</lastBuildDate>
+    <atom:link href="https://maik.io/en/tags/matthew-prince/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Block AI crawlers</title>
+      <link>https://maik.io/en/notes/2025-07-02-block-ai-crawlers/</link>
+      <pubDate>Wed, 02 Jul 2025 17:51:27 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2025-07-02-block-ai-crawlers/</guid>
+      <description>&lt;p&gt;Matthew Prince writes in »&lt;a href=&#34;https://blog.cloudflare.com/content-independence-day-no-ai-crawl-without-compensation/&#34; title=&#34;Content Independence Day: no AI crawl without compensation!&#34; target=&#34;_blank&#34; &gt;Content Independence Day: no AI crawl without compensation!&lt;/a&gt;« for cloudflare.com:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;That changes today, July 1, what we’re calling Content Independence Day. Cloudflare, along with a majority of the world’s leading publishers and AI companies, is changing the default to block AI crawlers unless they pay creators for their content. That content is the fuel that powers AI engines, and so it’s only fair that content creators are compensated directly for it.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Matthew Prince writes in »<a href="https://blog.cloudflare.com/content-independence-day-no-ai-crawl-without-compensation/" title="Content Independence Day: no AI crawl without compensation!" target="_blank" >Content Independence Day: no AI crawl without compensation!</a>« for cloudflare.com:</p>
+<blockquote>
+<p>That changes today, July 1, what we’re calling Content Independence Day. Cloudflare, along with a majority of the world’s leading publishers and AI companies, is changing the default to block AI crawlers unless they pay creators for their content. That content is the fuel that powers AI engines, and so it’s only fair that content creators are compensated directly for it.</p>
+</blockquote>
+<p>This is interesting, because roughly one fifth of all internet traffic runs through Cloudflare. If it works, other providers will likely follow. For hosting providers this could be a real advantage. Their servers would be under less load and perhaps the whole thing could even be cross-subsidized, provided rights holders go along. It’s possible this will turn into a cat‑and‑mouse game. Either way, it remains interesting.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

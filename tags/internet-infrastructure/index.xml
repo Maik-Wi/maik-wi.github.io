@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>internet infrastructure on maik.io</title>
+    <link>https://maik.io/tags/internet-infrastructure/</link>
+    <description>Recent content in internet infrastructure on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Wed, 01 Apr 2020 22:00:00 +0000</lastBuildDate>
+    <atom:link href="https://maik.io/tags/internet-infrastructure/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>DNS for Families</title>
+      <link>https://maik.io/notes/2020-04-01-dns-for-families/</link>
+      <pubDate>Wed, 01 Apr 2020 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2020-04-01-dns-for-families/</guid>
+      <description>&lt;p&gt;Der DNS-Resolver von Cloudflare ist wirklich ganz hervorragend und kommt in meinem &lt;a href=&#34;https://pi-hole.net&#34; target=&#34;_blank&#34; &gt;Pi-Hole&lt;/a&gt; seit ca. einem Jahr zum Einsatz.&lt;/p&gt;
+&lt;p&gt;Nun gibt es auch DNS-Server, die Malware oder pornografische Inhalte für Erwachsene filtern. Es macht also Sinn, diese DNS-Adresse in den Geräten eurer Kinder zu hinterlegen.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Introducing 1.1.1.1 for Families — the easiest way to add a layer of protection to your home network and protect it from malware and adult content. 1.1.1.1 for Families leverages Cloudflare’s global network to ensure that it is fast and secure around the world. And it includes the same strong privacy guarantees that we committed to when we launched 1.1.1.1 two years ago. And, just like 1.1.1.1, we’re providing it for free and it’s for any home anywhere in the world. – Matthew Prince am &lt;a href=&#34;https://blog.cloudflare.com/introducing-1-1-1-1-for-families/&#34; target=&#34;_blank&#34; &gt;1. April 2020&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Der DNS-Resolver von Cloudflare ist wirklich ganz hervorragend und kommt in meinem <a href="https://pi-hole.net" target="_blank" >Pi-Hole</a> seit ca. einem Jahr zum Einsatz.</p>
+<p>Nun gibt es auch DNS-Server, die Malware oder pornografische Inhalte für Erwachsene filtern. Es macht also Sinn, diese DNS-Adresse in den Geräten eurer Kinder zu hinterlegen.</p>
+<blockquote>
+<p>Introducing 1.1.1.1 for Families — the easiest way to add a layer of protection to your home network and protect it from malware and adult content. 1.1.1.1 for Families leverages Cloudflare’s global network to ensure that it is fast and secure around the world. And it includes the same strong privacy guarantees that we committed to when we launched 1.1.1.1 two years ago. And, just like 1.1.1.1, we’re providing it for free and it’s for any home anywhere in the world. – Matthew Prince am <a href="https://blog.cloudflare.com/introducing-1-1-1-1-for-families/" target="_blank" >1. April 2020</a></p>
+</blockquote>
+<p>Hier auch mal eine Übersicht der Adressen.</p>
+<p><strong>IPv4</strong></p>
+<table>
+	<thead>
+			<tr>
+					<th></th>
+					<th>Primary DNS</th>
+					<th>Secondary DNS</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>ungefiltert</td>
+					<td>1.1.1.1</td>
+					<td>1.0.0.1</td>
+			</tr>
+			<tr>
+					<td>filtert Malware</td>
+					<td>1.1.1.2</td>
+					<td>1.0.0.2</td>
+			</tr>
+			<tr>
+					<td>filtert Erwachseneninhalte</td>
+					<td>1.1.1.3</td>
+					<td>1.0.0.3</td>
+			</tr>
+	</tbody>
+</table>
+<p><strong>IPv6</strong></p>
+<table>
+	<thead>
+			<tr>
+					<th></th>
+					<th>Primary DNS</th>
+					<th>Secondary DNS</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>ungefiltert</td>
+					<td>2606:4700:4700::1111</td>
+					<td>2606:4700:4700::1001</td>
+			</tr>
+			<tr>
+					<td>filtert Malware</td>
+					<td>2606:4700:4700::1112</td>
+					<td>2606:4700:4700::1002</td>
+			</tr>
+			<tr>
+					<td>filtert Erwachseneninhalte</td>
+					<td>2606:4700:4700::1113</td>
+					<td>2606:4700:4700::1003</td>
+			</tr>
+	</tbody>
+</table>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Trafficpriorisierung</title>
+      <link>https://maik.io/notes/2020-03-21-trafficpriorisierung/</link>
+      <pubDate>Sat, 21 Mar 2020 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2020-03-21-trafficpriorisierung/</guid>
+      <description>&lt;p&gt;Fefe &lt;a href=&#34;http://blog.fefe.de/?ts=a08a4c6e&#34; target=&#34;_blank&#34; &gt;erklärt&lt;/a&gt; in seinem Blog ganz gut, warum das Ändern der Bitrate bei den Streaminganbietern eigentlich totaler Quatsch ist.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Trafficpriorisierung funktioniert in der Praxis gerne so, dass lange Bulk-Verbindungen (Downloads, Backups) die kleinste Priorität kriegen, dann Streaming-Dienste, dann Videokonferenzen und Fernwartung, dann DNS und interaktive Dienste wie SSH und die höchste Priorität haben ACKs. – Fefes (Felix von Leitner) am &lt;a href=&#34;http://blog.fefe.de/?ts=a08a4c6e&#34; target=&#34;_blank&#34; &gt;20. März 2020&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Fefe <a href="http://blog.fefe.de/?ts=a08a4c6e" target="_blank" >erklärt</a> in seinem Blog ganz gut, warum das Ändern der Bitrate bei den Streaminganbietern eigentlich totaler Quatsch ist.</p>
+<blockquote>
+<p>Trafficpriorisierung funktioniert in der Praxis gerne so, dass lange Bulk-Verbindungen (Downloads, Backups) die kleinste Priorität kriegen, dann Streaming-Dienste, dann Videokonferenzen und Fernwartung, dann DNS und interaktive Dienste wie SSH und die höchste Priorität haben ACKs. – Fefes (Felix von Leitner) am <a href="http://blog.fefe.de/?ts=a08a4c6e" target="_blank" >20. März 2020</a></p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>1.1.1.1</title>
+      <link>https://maik.io/notes/2018-04-01-1-1-1-1/</link>
+      <pubDate>Sun, 01 Apr 2018 22:00:00 +0200</pubDate>
+      <guid>https://maik.io/notes/2018-04-01-1-1-1-1/</guid>
+      <description>&lt;p&gt;Cloudflare hat nun auch ein eigenen DNS-Resolvern und verspricht damit kein Unfug zu machen und ist dabei noch schneller als Google und das will schon was heißen.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Cloudflare gibt an, sein weltweites Netz von DNS-Resolvern beantworte Anfragen sogar schneller als Googles öffentlicher Resolver unter der Adresse 8.8.8.8. Zudem speichere man keine IP-Daten und lösche alle Logs nach 24 Stunden. Man wolle die Ergebnisse der jährlichen Auditierungen durch eine Prüfgesellschaft veröffentlichen. – &lt;a href=&#34;https://www.heise.de/newsticker/meldung/1-1-1-1-Cloudflare-bietet-datenschutzfreundlichen-und-schnellen-DNS-Dienst-4009673.html&#34; target=&#34;_blank&#34; &gt;Heise&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Cloudflare hat nun auch ein eigenen DNS-Resolvern und verspricht damit kein Unfug zu machen und ist dabei noch schneller als Google und das will schon was heißen.</p>
+<blockquote>
+<p>Cloudflare gibt an, sein weltweites Netz von DNS-Resolvern beantworte Anfragen sogar schneller als Googles öffentlicher Resolver unter der Adresse 8.8.8.8. Zudem speichere man keine IP-Daten und lösche alle Logs nach 24 Stunden. Man wolle die Ergebnisse der jährlichen Auditierungen durch eine Prüfgesellschaft veröffentlichen. – <a href="https://www.heise.de/newsticker/meldung/1-1-1-1-Cloudflare-bietet-datenschutzfreundlichen-und-schnellen-DNS-Dienst-4009673.html" target="_blank" >Heise</a></p>
+</blockquote>
+<p>Neben <a href="https://1.1.1.1" target="_blank" >1.1.1.1</a>, <a href="https://developers.google.com/speed/public-dns/" target="_blank" >8.8.8.8</a> sei noch <a href="http://quad9.net/" target="_blank" >9.9.9.9</a> und die DNS-<a href="https://www.ccc.de/de/censorship/dns-howto" target="_blank" >Server des CCC</a> empfohlen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>DNS Eintrag bei gandi.net</title>
+      <link>https://maik.io/notes/2018-01-13-dns-eintrag-bei-gandi-net/</link>
+      <pubDate>Sat, 13 Jan 2018 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-01-13-dns-eintrag-bei-gandi-net/</guid>
+      <description>&lt;p&gt;Ich habe meine Domain schon seit einiger Zeit bei &lt;a href=&#34;https://www.gandi.net/&#34; target=&#34;_blank&#34; &gt;Gandi&lt;/a&gt; und kann mir nicht merken, wie ich einen DNS-Eintrag für &lt;a href=&#34;https://uberspace.de&#34; target=&#34;_blank&#34; &gt;Uberspace&lt;/a&gt; erstelle.&lt;/p&gt;
+&lt;p&gt;Daher hier eine kleine Anleitung, die eventuell auch für andere interessant sein könnte.&lt;/p&gt;
+&lt;p&gt;Im ersten Schritt legen wir die Domain im Uberspace mit folgendem Befehl an:&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;uberspace-add-domain -d domain.tld -w
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Soll eine Subdomain angelegt werden, muss der Befehl wie folgt aussehen:&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;uberspace-add-domain -d sub.domain.tld -w
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Wenn der Befehl mit Enter bestätigt wurde, erhalten wir folgende Meldung:&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Ich habe meine Domain schon seit einiger Zeit bei <a href="https://www.gandi.net/" target="_blank" >Gandi</a> und kann mir nicht merken, wie ich einen DNS-Eintrag für <a href="https://uberspace.de" target="_blank" >Uberspace</a> erstelle.</p>
+<p>Daher hier eine kleine Anleitung, die eventuell auch für andere interessant sein könnte.</p>
+<p>Im ersten Schritt legen wir die Domain im Uberspace mit folgendem Befehl an:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">uberspace-add-domain -d domain.tld -w
+</span></span></code></pre></div><p>Soll eine Subdomain angelegt werden, muss der Befehl wie folgt aussehen:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">uberspace-add-domain -d sub.domain.tld -w
+</span></span></code></pre></div><p>Wenn der Befehl mit Enter bestätigt wurde, erhalten wir folgende Meldung:</p>
+<pre tabindex="0"><code>The webserver&#39;s configuration is adapted; it will get active within at most 5 minutes. Now you can use the following records for your dns: A -&gt; 12.34.56.78 AAAA -&gt; 2002:0:0:0:0:0:c22:384e
+</code></pre><p>Nun editiert ihr den DNS-Eintrag auf <a href="https://www.gandi.net/" target="_blank" >gandi.net</a>. Das Tool zum Ändern findet man wie folgt:</p>
+<p><code>Domains &gt; domain.tld &gt; DNS Records &gt; Add</code></p>
+<figure>
+
+    <img loading="lazy" src="__GHOST_URL__/content/images/wordpress/2021/12/screenshotgandi-ea009d35.jpg"
+         alt="DNS Eintrag bei gandi.net"/> 
+</figure>
+
+<p>Jetzt auf Add klicken und A für IPv4 wählen. Bei Name muss ein <em>@</em> eingegeben werden, wenn die Domain ohne Subdomain eingetragen werden soll. Wenn eine Subdomain hinterlegt werden soll, dann muss hier nur die Second-Level-Domain rein. Also bei der Subdomain <em><a href="https://www.domain.tld" target="_blank" >www.domain.tld</a></em> nur das <em>www</em>.</p>
+<p>Bei IPv4 Address muss die im Terminal angegebene IP-Adresse rein. In diesem Beispiel also <em>12.34.56.78</em>.</p>
+<p>Jetzt noch den Button Create klicken und fünf bis fünfzehn Minuten warten, und die Domain sollte auf dein Uberspace zeigen.</p>
+<p>Das Ganze wiederholen wir dann mit AAAA für eine IPv6-Umleitung.</p>
+<p>Mehr zum Thema Domains findet man im <a href="https://wiki.uberspace.de/domain:verwalten" target="_blank" >Wiki von Uberspace</a>.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

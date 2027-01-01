@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>static site generators on maik.io</title>
+    <link>https://maik.io/en/tags/static-site-generators/</link>
+    <description>Recent content in static site generators on maik.io</description>
+    <generator>maik.io</generator>
+    <language>en</language>
+    <lastBuildDate>Sun, 17 Dec 2023 08:55:00 +0000</lastBuildDate>
+    <atom:link href="https://maik.io/en/tags/static-site-generators/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Externe Umleitung in Hugo</title>
+      <link>https://maik.io/en/notes/2023-12-17-externe-umleitung-in-hugo/</link>
+      <pubDate>Sun, 17 Dec 2023 08:55:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2023-12-17-externe-umleitung-in-hugo/</guid>
+      <description>&lt;p&gt;As a blogger today, I wanted to redirect URLs that point to a subdirectory to an external destination.&lt;/p&gt;
+&lt;p&gt;In the blog post &amp;lsquo;&lt;a href=&#34;https://dannorth.net/hugo-redirects/#the-solution&#34; title=&#34;Using Hugo as a redirect service&#34; target=&#34;_blank&#34; &gt;Using Hugo as a redirect service&lt;/a&gt;&amp;rsquo; by Daniel Terhorst-North I came across a very lean solution.&lt;/p&gt;
+&lt;p&gt;To achieve this, the following file must be created in the theme folder: &lt;code&gt;/layouts/redirect/single.html&lt;/code&gt;.&lt;/p&gt;
+&lt;p&gt;The following source code must be added to the file:&lt;/p&gt;
+&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;{{- template &amp;#34;_internal/alias.html&amp;#34; (dict &amp;#34;Permalink&amp;#34; .Params.target) -}}
+&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;You can now create a file and define the redirect with the following four lines. The filename also determines the directory of the source URL:&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>As a blogger today, I wanted to redirect URLs that point to a subdirectory to an external destination.</p>
+<p>In the blog post &lsquo;<a href="https://dannorth.net/hugo-redirects/#the-solution" title="Using Hugo as a redirect service" target="_blank" >Using Hugo as a redirect service</a>&rsquo; by Daniel Terhorst-North I came across a very lean solution.</p>
+<p>To achieve this, the following file must be created in the theme folder: <code>/layouts/redirect/single.html</code>.</p>
+<p>The following source code must be added to the file:</p>
+<pre tabindex="0"><code>{{- template &#34;_internal/alias.html&#34; (dict &#34;Permalink&#34; .Params.target) -}}
+</code></pre><p>You can now create a file and define the redirect with the following four lines. The filename also determines the directory of the source URL:</p>
+<pre tabindex="0"><code>---
+type: redirect
+target: https://google.de
+---
+</code></pre><p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

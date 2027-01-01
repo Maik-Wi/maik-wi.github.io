@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>functions on maik.io</title>
+    <link>https://maik.io/tags/functions/</link>
+    <description>Recent content in functions on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Sat, 24 Aug 2024 11:43:00 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/functions/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>.log</title>
+      <link>https://maik.io/notes/2024-08-24--log/</link>
+      <pubDate>Sat, 24 Aug 2024 11:43:00 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-08-24--log/</guid>
+      <description>&lt;p&gt;&lt;a href=&#34;https://www.youtube.com/@ThioJoe&#34; target=&#34;_blank&#34; &gt;Thio Joe&lt;/a&gt; hat ein neues YouTube-Video veröffentlicht: »&lt;a href=&#34;https://www.youtube.com/watch?v=B5C7CH_A8Xo&#34; title=&#34;Secrets of Windows Notepad&#34; target=&#34;_blank&#34; &gt;Secrets of Windows Notepad&lt;/a&gt;«. Darin stellt er einige weniger bekannte Funktionen von Microsofts Notepad vor.&lt;/p&gt;
+&lt;p&gt;Zum Beispiel fügt Notepad automatisch Datum und Uhrzeit hinzu, wenn ein Dokument mit &lt;code&gt;.log&lt;/code&gt; beginnt und geöffnet wird. Die meisten dieser Features waren mir bisher unbekannt.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><a href="https://www.youtube.com/@ThioJoe" target="_blank" >Thio Joe</a> hat ein neues YouTube-Video veröffentlicht: »<a href="https://www.youtube.com/watch?v=B5C7CH_A8Xo" title="Secrets of Windows Notepad" target="_blank" >Secrets of Windows Notepad</a>«. Darin stellt er einige weniger bekannte Funktionen von Microsofts Notepad vor.</p>
+<p>Zum Beispiel fügt Notepad automatisch Datum und Uhrzeit hinzu, wenn ein Dokument mit <code>.log</code> beginnt und geöffnet wird. Die meisten dieser Features waren mir bisher unbekannt.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

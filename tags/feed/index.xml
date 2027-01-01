@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>feed on maik.io</title>
+    <link>https://maik.io/tags/feed/</link>
+    <description>Recent content in feed on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Tue, 19 Aug 2025 19:46:29 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/feed/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Maik-Wi/readlater</title>
+      <link>https://maik.io/notes/2025-08-19-maik-wi-readlater/</link>
+      <pubDate>Tue, 19 Aug 2025 19:46:29 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-08-19-maik-wi-readlater/</guid>
+      <description>&lt;p&gt;Wer Bibbot nutzt und die Funktion „Später lesen“ in der Erweiterung verwenden will, hat jetzt eine einfache Lösung. Ich habe ein kleines Script gebaut. Es nimmt Artikel entgegen und stellt sie als RSS-Feed wieder bereit.&lt;/p&gt;
+&lt;p&gt;Den Code findet ihr hier: »&lt;a href=&#34;https://github.com/Maik-Wi/readlater&#34; title=&#34;Maik-Wi/readlater: This is a small Flask-based web application that provides a simple &amp;#39;read later&amp;#39; service. It allows you to save articles and then access them via an RSS feed.&#34; target=&#34;_blank&#34; &gt;Maik-Wi/readlater&lt;/a&gt;«. Schaut gern rein, probiert es aus, baut weiter daran oder lernt davon. Viel Spaß ♡&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Wer Bibbot nutzt und die Funktion „Später lesen“ in der Erweiterung verwenden will, hat jetzt eine einfache Lösung. Ich habe ein kleines Script gebaut. Es nimmt Artikel entgegen und stellt sie als RSS-Feed wieder bereit.</p>
+<p>Den Code findet ihr hier: »<a href="https://github.com/Maik-Wi/readlater" title="Maik-Wi/readlater: This is a small Flask-based web application that provides a simple &#39;read later&#39; service. It allows you to save articles and then access them via an RSS feed." target="_blank" >Maik-Wi/readlater</a>«. Schaut gern rein, probiert es aus, baut weiter daran oder lernt davon. Viel Spaß ♡</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Style RSS Feeds</title>
+      <link>https://maik.io/notes/2024-02-27-style-rss-feeds/</link>
+      <pubDate>Tue, 27 Feb 2024 07:54:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-02-27-style-rss-feeds/</guid>
+      <description>&lt;p&gt;In seinem Artikel »&lt;a href=&#34;https://bleepbloop.studio/posts/did-you-know-you-can-style-rss-feeds&#34; title=&#34;BLEEPBLOOP.studio | Did you know, that you can style RSS Feeds?&#34; target=&#34;_blank&#34; &gt;Did you know, that you can style RSS Feeds?&lt;/a&gt;« erklärt Nils Riedemann, wie man den eigenen RSS-Feed attraktiver gestalten kann. Obwohl dies für mich momentan nicht relevant ist, wird es hier dennoch vermerkt.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>In seinem Artikel »<a href="https://bleepbloop.studio/posts/did-you-know-you-can-style-rss-feeds" title="BLEEPBLOOP.studio | Did you know, that you can style RSS Feeds?" target="_blank" >Did you know, that you can style RSS Feeds?</a>« erklärt Nils Riedemann, wie man den eigenen RSS-Feed attraktiver gestalten kann. Obwohl dies für mich momentan nicht relevant ist, wird es hier dennoch vermerkt.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Feed Canary</title>
+      <link>https://maik.io/notes/2024-02-12-feed-canary/</link>
+      <pubDate>Mon, 12 Feb 2024 18:42:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-02-12-feed-canary/</guid>
+      <description>&lt;p&gt;Heute bin ich auf den Service &amp;ldquo;&lt;a href=&#34;https://feedcanary.com/&#34; title=&#34;Feed Canary&#34; target=&#34;_blank&#34; &gt;Feed Canary&lt;/a&gt;&amp;rdquo; gestoßen, der die Kontinuität der Verfügbarkeit meines Feeds überwacht und mich im Falle von Fehlern sofort per E-Mail benachrichtigt. Dieses Tool erweist sich als eine einfache, aber äußerst nützliche Lösung, um die Zuverlässigkeit meiner Inhaltsveröffentlichungen sicherzustellen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Heute bin ich auf den Service &ldquo;<a href="https://feedcanary.com/" title="Feed Canary" target="_blank" >Feed Canary</a>&rdquo; gestoßen, der die Kontinuität der Verfügbarkeit meines Feeds überwacht und mich im Falle von Fehlern sofort per E-Mail benachrichtigt. Dieses Tool erweist sich als eine einfache, aber äußerst nützliche Lösung, um die Zuverlässigkeit meiner Inhaltsveröffentlichungen sicherzustellen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>RSS Anything</title>
+      <link>https://maik.io/notes/2024-02-03-rss-anything/</link>
+      <pubDate>Sat, 03 Feb 2024 07:03:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-02-03-rss-anything/</guid>
+      <description>&lt;p&gt;Probier mal &lt;a href=&#34;https://rss.diffbot.com/&#34; title=&#34;RSS Anything&#34; target=&#34;_blank&#34; &gt;RSS Anything&lt;/a&gt; aus – ein praktischer Service von diffbot.com. Mit diesem Tool kannst du mühelos einen RSS-Feed für Seiten erstellen, die selbst keinen bereitstellen. In den letzten Wochen habe ich den Service mit einigen Seiten getestet, und er scheint zuverlässig zu funktionieren.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Probier mal <a href="https://rss.diffbot.com/" title="RSS Anything" target="_blank" >RSS Anything</a> aus – ein praktischer Service von diffbot.com. Mit diesem Tool kannst du mühelos einen RSS-Feed für Seiten erstellen, die selbst keinen bereitstellen. In den letzten Wochen habe ich den Service mit einigen Seiten getestet, und er scheint zuverlässig zu funktionieren.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>siftrss.com</title>
+      <link>https://maik.io/notes/2021-06-01-siftrss-com/</link>
+      <pubDate>Tue, 01 Jun 2021 11:55:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2021-06-01-siftrss-com/</guid>
+      <description>&lt;p&gt;Wer RSS-Feeds nutzt, für den habe ich einen kleinen Tipp. Mit dem Tool &lt;a href=&#34;https://siftrss.com/&#34; target=&#34;_blank&#34; &gt;siftrss&lt;/a&gt; könnt ihr einen RSS-Feed generieren, der Inhalte eines anderen RSS-Feeds ausblendet.&lt;/p&gt;
+&lt;h3 id=&#34;siftrsscom&#34;&gt;&lt;a href=&#34;https://siftrss.com/&#34; title=&#34;siftrss | Filter your RSS feeds and throw away the junk&#34; target=&#34;_blank&#34; &gt;siftrss.com&lt;/a&gt;&lt;/h3&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Add powerful filters to any Atom or RSS feed for free! No registration, no limitations, no ads—just a handy tool to declutter your feeds.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Wollt ihr also den Blog &lt;em&gt;512pixels&lt;/em&gt; lesen, aber die Artikel aus der Reihe &lt;em&gt;Kbase Article of the Week&lt;/em&gt; ausblenden, so ist das mit &lt;code&gt;siftrss&lt;/code&gt; möglich.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Wer RSS-Feeds nutzt, für den habe ich einen kleinen Tipp. Mit dem Tool <a href="https://siftrss.com/" target="_blank" >siftrss</a> könnt ihr einen RSS-Feed generieren, der Inhalte eines anderen RSS-Feeds ausblendet.</p>
+<h3 id="siftrsscom"><a href="https://siftrss.com/" title="siftrss | Filter your RSS feeds and throw away the junk" target="_blank" >siftrss.com</a></h3>
+<blockquote>
+<p>Add powerful filters to any Atom or RSS feed for free! No registration, no limitations, no ads—just a handy tool to declutter your feeds.</p>
+</blockquote>
+<p>Wollt ihr also den Blog <em>512pixels</em> lesen, aber die Artikel aus der Reihe <em>Kbase Article of the Week</em> ausblenden, so ist das mit <code>siftrss</code> möglich.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Remove builtin feed support</title>
+      <link>https://maik.io/notes/2018-07-25-remove-builtin-feed-support/</link>
+      <pubDate>Wed, 25 Jul 2018 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-07-25-remove-builtin-feed-support/</guid>
+      <description>&lt;p&gt;Mozilla plant, die RSS-Reader-Funktionalität aus den kommenden Firefox-Releases zu entfernen.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;After careful consideration of various options (which also included doing nothing, or investing heavily in updating the code), we’ve decided to go ahead and remove builtin feed support from Firefox. This metabug covers both the removal and creating public documentation for users (e.g. on support.mozilla.org ) of alternatives.  –  Gijs am &lt;a href=&#34;https://bugzilla.mozilla.org/show_bug.cgi&#34; target=&#34;_blank&#34; &gt;23. Juli 2018&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Aus meiner Sicht genauso schlimm wie die &lt;a href=&#34;https://maik.io/notes/2018-03-14-digg-reader-is-shutting-down&#34; &gt;Schließung von Digg&lt;/a&gt;. Gar nicht. Ein dedizierter RSS-Reader ist meist die &lt;a href=&#34;__GHOST_URL__/blog/hello-feedbin&#34; &gt;bessere Wahl&lt;/a&gt;.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Mozilla plant, die RSS-Reader-Funktionalität aus den kommenden Firefox-Releases zu entfernen.</p>
+<blockquote>
+<p>After careful consideration of various options (which also included doing nothing, or investing heavily in updating the code), we’ve decided to go ahead and remove builtin feed support from Firefox. This metabug covers both the removal and creating public documentation for users (e.g. on support.mozilla.org ) of alternatives.  –  Gijs am <a href="https://bugzilla.mozilla.org/show_bug.cgi" target="_blank" >23. Juli 2018</a></p>
+</blockquote>
+<p>Aus meiner Sicht genauso schlimm wie die <a href="/notes/2018-03-14-digg-reader-is-shutting-down" >Schließung von Digg</a>. Gar nicht. Ein dedizierter RSS-Reader ist meist die <a href="__GHOST_URL__/blog/hello-feedbin" >bessere Wahl</a>.</p>
+<p>{Thanks <a href="https://stadt-bremerhaven.de/mozilla-firefox-rss-funktionen-werden-entfernt/" target="_blank" >Caschy</a>}</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Hello Feedbin</title>
+      <link>https://maik.io/notes/2018-06-23-hello-feedbin/</link>
+      <pubDate>Sat, 23 Jun 2018 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-06-23-hello-feedbin/</guid>
+      <description>&lt;p&gt;&lt;a href=&#34;https://maik.io/notes/2018-03-14-digg-reader-is-shutting-down&#34; &gt;Nach dem Inoreader&lt;/a&gt; probiere ich nun Feedbin als RSS-Server aus. Mir gefällt die Website einfach besser und die Möglichkeit auch Twitter-Accounts zu abonnieren. Was mir allerdings noch fehlt, ist ein Client, der Videos inline anzeigt und gekürzte Artikel automatisch vollständig darstellen kann.&lt;/p&gt;
+&lt;p&gt;Richtig gut wäre natürlich ein RSS-Client, der auch die Podcastfunktion sinnvoll unterstützen würde, aber das ist wohl Wunschdenken.&lt;/p&gt;
+&lt;p&gt;Neben Twitter abonniere ich auch YouTube-Kanäle &lt;a href=&#34;https://danielmiessler.com/blog/rss-feed-youtube-channel/&#34; target=&#34;_blank&#34; &gt;(Anleitung)&lt;/a&gt; und Reddit &lt;a href=&#34;https://www.reddit.com/wiki/rss&#34; target=&#34;_blank&#34; &gt;(Anleitung)&lt;/a&gt; darüber.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><a href="/notes/2018-03-14-digg-reader-is-shutting-down" >Nach dem Inoreader</a> probiere ich nun Feedbin als RSS-Server aus. Mir gefällt die Website einfach besser und die Möglichkeit auch Twitter-Accounts zu abonnieren. Was mir allerdings noch fehlt, ist ein Client, der Videos inline anzeigt und gekürzte Artikel automatisch vollständig darstellen kann.</p>
+<p>Richtig gut wäre natürlich ein RSS-Client, der auch die Podcastfunktion sinnvoll unterstützen würde, aber das ist wohl Wunschdenken.</p>
+<p>Neben Twitter abonniere ich auch YouTube-Kanäle <a href="https://danielmiessler.com/blog/rss-feed-youtube-channel/" target="_blank" >(Anleitung)</a> und Reddit <a href="https://www.reddit.com/wiki/rss" target="_blank" >(Anleitung)</a> darüber.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Digg Reader is shutting down</title>
+      <link>https://maik.io/notes/2018-03-14-digg-reader-is-shutting-down/</link>
+      <pubDate>Wed, 14 Mar 2018 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-03-14-digg-reader-is-shutting-down/</guid>
+      <description>&lt;p&gt;Wie der ein RSS-Dienst der die Grätsche macht. Diesmal &lt;a href=&#34;https://digg.zendesk.com/hc/en-us/articles/360000678608&#34; target=&#34;_blank&#34; &gt;verabschiedet sich Digg mit seinem kostenfreien Digg Reader&lt;/a&gt;.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Digg Reader is shutting down on March 26, 2018. Bummer, we know. We’d like to thank you for using Digg Reader for the past four years, and we’d also like you to have your feeds and keep reading them where you want. Thankfully, this is pretty easy.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Nach &lt;a href=&#34;https://feedafever.com&#34; target=&#34;_blank&#34; &gt;Fever&lt;/a&gt;, &lt;a href=&#34;https://tt-rss.org&#34; target=&#34;_blank&#34; &gt;TinyTinyRSS&lt;/a&gt; und &lt;a href=&#34;https://miniflux.net&#34; target=&#34;_blank&#34; &gt;Miniflux&lt;/a&gt; bin ich aktuell bei &lt;a href=&#34;https://www.inoreader.com/&#34; target=&#34;_blank&#34; &gt;Inoreader&lt;/a&gt;.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Wie der ein RSS-Dienst der die Grätsche macht. Diesmal <a href="https://digg.zendesk.com/hc/en-us/articles/360000678608" target="_blank" >verabschiedet sich Digg mit seinem kostenfreien Digg Reader</a>.</p>
+<blockquote>
+<p>Digg Reader is shutting down on March 26, 2018. Bummer, we know. We’d like to thank you for using Digg Reader for the past four years, and we’d also like you to have your feeds and keep reading them where you want. Thankfully, this is pretty easy.</p>
+</blockquote>
+<p>Nach <a href="https://feedafever.com" target="_blank" >Fever</a>, <a href="https://tt-rss.org" target="_blank" >TinyTinyRSS</a> und <a href="https://miniflux.net" target="_blank" >Miniflux</a> bin ich aktuell bei <a href="https://www.inoreader.com/" target="_blank" >Inoreader</a>.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>letzten Bastionen gegen Filterblasen</title>
+      <link>https://maik.io/notes/2018-02-15-letzten-bastionen-gegen-filterblasen/</link>
+      <pubDate>Thu, 15 Feb 2018 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-02-15-letzten-bastionen-gegen-filterblasen/</guid>
+      <description>&lt;p&gt;Alex hat &lt;a href=&#34;https://www.iphoneblog.de/2018/02/13/fiery-feeds-20/&#34; target=&#34;_blank&#34; &gt;Fiery Feeds 2.0 für sich entdeckt&lt;/a&gt; und darüber berichtet. Mir gefällt weder das Preismodell noch finde ich die App optisch ansprechend.&lt;/p&gt;
+&lt;p&gt;Ich verlinke den Artikel aber trotzdem, weil der &lt;a href=&#34;https://www.iphoneblog.de/&#34; target=&#34;_blank&#34; &gt;Alex&lt;/a&gt; ein paar sehr passende Worte zum Thema RSS gefunden hat.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Zugegeben: RSS-Text-Feeds waren nie für alle. Durch ihr kostenloses, offenes und (Algorithmen-) freies Wesen bleiben sie aber bis heute eine der besten Informationstechniken (und können gleichzeitig eine der letzten Bastionen gegen Filterblasen und Echokammern sein). – Alex Olma&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Alex hat <a href="https://www.iphoneblog.de/2018/02/13/fiery-feeds-20/" target="_blank" >Fiery Feeds 2.0 für sich entdeckt</a> und darüber berichtet. Mir gefällt weder das Preismodell noch finde ich die App optisch ansprechend.</p>
+<p>Ich verlinke den Artikel aber trotzdem, weil der <a href="https://www.iphoneblog.de/" target="_blank" >Alex</a> ein paar sehr passende Worte zum Thema RSS gefunden hat.</p>
+<blockquote>
+<p>Zugegeben: RSS-Text-Feeds waren nie für alle. Durch ihr kostenloses, offenes und (Algorithmen-) freies Wesen bleiben sie aber bis heute eine der besten Informationstechniken (und können gleichzeitig eine der letzten Bastionen gegen Filterblasen und Echokammern sein). – Alex Olma</p>
+</blockquote>
+<p>Applaus, Applaus!</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>firmware on maik.io</title>
+    <link>https://maik.io/tags/firmware/</link>
+    <description>Recent content in firmware on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Sun, 13 Dec 2026 11:48:22 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/firmware/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Camera hacks</title>
+      <link>https://maik.io/notes/2026-12-13-camera-hacks/</link>
+      <pubDate>Sun, 13 Dec 2026 11:48:22 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-12-13-camera-hacks/</guid>
+      <description>&lt;p&gt;Die Seite »&lt;a href=&#34;https://mirrorlessworld.com/camera-hacks.php&#34; title=&#34;Camera hacks&#34; target=&#34;_blank&#34; &gt;Camera hacks&lt;/a&gt;« muss man im Auge behalten. Für meine Sony Alpha 7 IV wird hier eine Open-Source-Firmeware verlinkt. So lange meine Kamera aber noch  Updates bekommt, bleibe ich beim original. Die anderen Projekte klingen aber auch spannend.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Pick your camera system, then your camera: 256 open hacking projects for 184 cameras, each with the features it adds: RAW video, film looks, no recording limit, focus stacking, remote control and more.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Die Seite »<a href="https://mirrorlessworld.com/camera-hacks.php" title="Camera hacks" target="_blank" >Camera hacks</a>« muss man im Auge behalten. Für meine Sony Alpha 7 IV wird hier eine Open-Source-Firmeware verlinkt. So lange meine Kamera aber noch  Updates bekommt, bleibe ich beim original. Die anderen Projekte klingen aber auch spannend.</p>
+<blockquote>
+<p>Pick your camera system, then your camera: 256 open hacking projects for 184 cameras, each with the features it adds: RAW video, film looks, no recording limit, focus stacking, remote control and more.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>spsgsb auf Github</title>
+      <link>https://maik.io/notes/2024-11-14-spsgsb-auf-github/</link>
+      <pubDate>Thu, 14 Nov 2024 19:54:11 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-11-14-spsgsb-auf-github/</guid>
+      <description>&lt;p&gt;Seit ich erfahren habe, dass Spotify den Car Thing eingestellt hat, hoffe ich darauf, dass man die Hardware dennoch sinnvoll nutzen kann. Spotify hat vorbildlich das nötige Material bereitgestellt, um eine Nachnutzung zu ermöglichen. Es wäre großartig, wenn alle Hersteller so transparent wären.&lt;/p&gt;
+&lt;p&gt;Mike Faust schreibt in »&lt;a href=&#34;https://www.golem.de/news/car-thing-spotify-gadget-dank-open-source-nicht-voellig-nutzlos-2411-190786.html&#34; title=&#34;Golem.de: IT-News für Profis&#34; target=&#34;_blank&#34; &gt;Spotify-Gadget dank Open Source nicht völlig nutzlos&lt;/a&gt;« für golem.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Hinzu kommt, dass Spotify den Uboot- und Kernelcode ohne Ankündigung unter dem Namen spsgsb auf Github veröffentlichte. Als Grund, warum dies nicht öffentlich gemacht wurde, nennt Jeff die Hardware des Car Thing.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Seit ich erfahren habe, dass Spotify den Car Thing eingestellt hat, hoffe ich darauf, dass man die Hardware dennoch sinnvoll nutzen kann. Spotify hat vorbildlich das nötige Material bereitgestellt, um eine Nachnutzung zu ermöglichen. Es wäre großartig, wenn alle Hersteller so transparent wären.</p>
+<p>Mike Faust schreibt in »<a href="https://www.golem.de/news/car-thing-spotify-gadget-dank-open-source-nicht-voellig-nutzlos-2411-190786.html" title="Golem.de: IT-News für Profis" target="_blank" >Spotify-Gadget dank Open Source nicht völlig nutzlos</a>« für golem.de:</p>
+<blockquote>
+<p>Hinzu kommt, dass Spotify den Uboot- und Kernelcode ohne Ankündigung unter dem Namen spsgsb auf Github veröffentlichte. Als Grund, warum dies nicht öffentlich gemacht wurde, nennt Jeff die Hardware des Car Thing.</p>
+</blockquote>
+<p>In der Zwischenzeit halte ich weiterhin Ausschau nach einem solchen Gerät.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>PiFI</title>
+      <link>https://maik.io/notes/2024-10-19-pifi/</link>
+      <pubDate>Sat, 19 Oct 2024 10:54:49 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-10-19-pifi/</guid>
+      <description>&lt;p&gt;Für alle, die nach einer Alternative zu RaspAP suchen, lohnt sich ein Blick auf »&lt;a href=&#34;https://github.com/pifi-org/pifi-openwrt-raspberry-pi&#34; title=&#34;GitHub - pifi-org/pifi-openwrt-raspberry-pi: Firmware Files for Raspberry Pi&#34; target=&#34;_blank&#34; &gt;PiFI&lt;/a&gt;«. Die Router-Konfiguration erfolgt dabei zeitgemäß über eine Smartphone-App. Im Hintergrund arbeitet das leistungsstarke OpenWrt. Die Firmware ist Open Source, allerdings gibt es auch eine kostenpflichtige Version namens &lt;a href=&#34;https://www.pifi.org/pifi-kit&#34; target=&#34;_blank&#34; &gt;PiFi Kid&lt;/a&gt;.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Für alle, die nach einer Alternative zu RaspAP suchen, lohnt sich ein Blick auf »<a href="https://github.com/pifi-org/pifi-openwrt-raspberry-pi" title="GitHub - pifi-org/pifi-openwrt-raspberry-pi: Firmware Files for Raspberry Pi" target="_blank" >PiFI</a>«. Die Router-Konfiguration erfolgt dabei zeitgemäß über eine Smartphone-App. Im Hintergrund arbeitet das leistungsstarke OpenWrt. Die Firmware ist Open Source, allerdings gibt es auch eine kostenpflichtige Version namens <a href="https://www.pifi.org/pifi-kit" target="_blank" >PiFi Kid</a>.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Lücke in einer Krypto-Bibliothek</title>
+      <link>https://maik.io/notes/2024-09-08-luecke-in-einer-krypto-bibliothek/</link>
+      <pubDate>Sun, 08 Sep 2024 07:33:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-09-08-luecke-in-einer-krypto-bibliothek/</guid>
+      <description>&lt;p&gt;Dirk Knop schreibt in »&lt;a href=&#34;https://www.heise.de/news/Yubikey-Cloning-Angriff-Offenbar-moeglich-aber-nicht-trivial-9856972.html?seite=all&#34; title=&#34;Yubikey: Cloning-Angriff über Seitenkanal&#34; target=&#34;_blank&#34; &gt;Yubikey: Cloning-Angriff über Seitenkanal&lt;/a&gt;« für heise.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Der Hersteller Yubico hat eine Sicherheitsmitteilung zu der Schwachstelle herausgegeben und ordnet sie darin ein. Der Fehler geht auf eine Lücke in einer Krypto-Bibliothek von Infineon zurück, die Yubico in den alten Firmware-Versionen einsetzt. &amp;ldquo;Angreifer können das Problem ausnutzen als Teil eines fortschrittlichen und gezielten Angriffs, um private Schlüssel wiederherzustellen&amp;rdquo;, erklären die Entwickler von Yubico.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Dirk Knop schreibt in »<a href="https://www.heise.de/news/Yubikey-Cloning-Angriff-Offenbar-moeglich-aber-nicht-trivial-9856972.html?seite=all" title="Yubikey: Cloning-Angriff über Seitenkanal" target="_blank" >Yubikey: Cloning-Angriff über Seitenkanal</a>« für heise.de</p>
+<blockquote>
+<p>Der Hersteller Yubico hat eine Sicherheitsmitteilung zu der Schwachstelle herausgegeben und ordnet sie darin ein. Der Fehler geht auf eine Lücke in einer Krypto-Bibliothek von Infineon zurück, die Yubico in den alten Firmware-Versionen einsetzt. &ldquo;Angreifer können das Problem ausnutzen als Teil eines fortschrittlichen und gezielten Angriffs, um private Schlüssel wiederherzustellen&rdquo;, erklären die Entwickler von Yubico.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Modchips mit proprietärer Software</title>
+      <link>https://maik.io/notes/2024-07-03-modchips-mit-proprietaerer-software/</link>
+      <pubDate>Wed, 03 Jul 2024 18:41:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-07-03-modchips-mit-proprietaerer-software/</guid>
+      <description>&lt;p&gt;Im Jahr 2006 habe ich meine Xbox mit einem Modchip und einer größeren Festplatte aufgerüstet. Mein Ziel war nicht, gecrackte Spiele darauf zu spielen, sondern das Xbox Media Center (XBMC) zu installieren. Aus dem XBMC ist später das heutige Kodi Media Center entstanden.&lt;/p&gt;
+&lt;p&gt;Der Modchip war notwendig, um Linux und einen benutzerdefinierten Launcher zu installieren. Dadurch wurde es möglich, zwischen dem originalen BIOS und dem XBMC oder einer Homebrew-BIOS zu wechseln.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Im Jahr 2006 habe ich meine Xbox mit einem Modchip und einer größeren Festplatte aufgerüstet. Mein Ziel war nicht, gecrackte Spiele darauf zu spielen, sondern das Xbox Media Center (XBMC) zu installieren. Aus dem XBMC ist später das heutige Kodi Media Center entstanden.</p>
+<p>Der Modchip war notwendig, um Linux und einen benutzerdefinierten Launcher zu installieren. Dadurch wurde es möglich, zwischen dem originalen BIOS und dem XBMC oder einer Homebrew-BIOS zu wechseln.</p>
+<p>Warum erzähle ich das? Damals wusste ich nicht, dass es nur Modchips mit proprietärer Software gab. Erst 2024 entwickelten einige Hacker einen Modchip basierend auf dem Raspberry Pi Pico und einer quelloffenen Firmware. Im Video »<a href="https://www.youtube.com/watch?v=MQKD-ZZeMD8" target="_blank" >Why You Need To Put A Raspberry Pi Pico Inside Your XBOX Right Now!</a>« von <a href="https://www.youtube.com/@MachoNachoProductions" target="_blank" >@MachoNachoProductions</a> wird beschrieben, wie der Einbau funktioniert und warum das wirklich spannend ist.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Speed!Box</title>
+      <link>https://maik.io/notes/2009-09-10-speed-box/</link>
+      <pubDate>Thu, 10 Sep 2009 18:13:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2009-09-10-speed-box/</guid>
+      <description>&lt;p&gt;Ich habe mein Speedport zur Fritzbox gemacht. Aus dem Speedport W 900V und dem Fritzbox OS wird eine Speed!Box.&lt;/p&gt;
+&lt;p&gt;Details sind unter folgendem Link zu finden:&lt;/p&gt;
+&lt;h3 id=&#34;neu-skript-jpascher-link&#34;&gt;&lt;a href=&#34;https://www.ip-phone-forum.de/threads/neu-skript-jpascher-link.155864/&#34; title=&#34;Angepasstes Skript You need a short description in English language? look here Was ist neu? Siehe: Changelog Wie?\nAusführliche Beschreibung im: wiki Aktuellste Anleitung mit VMware: Speedport2Fritz und Freetz - neue Anleitungen\nNEU: Ubuntu 10.04 Abbild zum Herunterladen für VMware oder...&#34; target=&#34;_blank&#34; &gt;NEU Skript Jpascher LINK&lt;/a&gt;&lt;/h3&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Ich habe mein Speedport zur Fritzbox gemacht. Aus dem Speedport W 900V und dem Fritzbox OS wird eine Speed!Box.</p>
+<p>Details sind unter folgendem Link zu finden:</p>
+<h3 id="neu-skript-jpascher-link"><a href="https://www.ip-phone-forum.de/threads/neu-skript-jpascher-link.155864/" title="Angepasstes Skript You need a short description in English language? look here Was ist neu? Siehe: Changelog Wie?\nAusführliche Beschreibung im: wiki Aktuellste Anleitung mit VMware: Speedport2Fritz und Freetz - neue Anleitungen\nNEU: Ubuntu 10.04 Abbild zum Herunterladen für VMware oder..." target="_blank" >NEU Skript Jpascher LINK</a></h3>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

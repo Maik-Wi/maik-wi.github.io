@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>pay on maik.io</title>
+    <link>https://maik.io/tags/pay/</link>
+    <description>Recent content in pay on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Tue, 11 Dec 2018 23:00:00 +0000</lastBuildDate>
+    <atom:link href="https://maik.io/tags/pay/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Apple Pay Demo</title>
+      <link>https://maik.io/notes/2018-12-11-apple-pay-demo/</link>
+      <pubDate>Tue, 11 Dec 2018 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-12-11-apple-pay-demo/</guid>
+      <description>&lt;h4 id=&#34;apple-pay-on-the-web-demo&#34;&gt;&lt;a href=&#34;https://applepaydemo.apple.com&#34; title=&#34;Learn how to enable Apple Pay on the web using Apple Pay JS.&#34; target=&#34;_blank&#34; &gt;Apple Pay on the Web Demo&lt;/a&gt;&lt;/h4&gt;
+&lt;p&gt;Wer Apple Pay mal testen möchte, kann das auf der &lt;a href=&#34;https://applepaydemo.apple.com/&#34; target=&#34;_blank&#34; &gt;Demoseite&lt;/a&gt; ausprobieren. Es werden zwar $1,99 angezeigt, aber die Kreditkarte wird nicht belastet.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<h4 id="apple-pay-on-the-web-demo"><a href="https://applepaydemo.apple.com" title="Learn how to enable Apple Pay on the web using Apple Pay JS." target="_blank" >Apple Pay on the Web Demo</a></h4>
+<p>Wer Apple Pay mal testen möchte, kann das auf der <a href="https://applepaydemo.apple.com/" target="_blank" >Demoseite</a> ausprobieren. Es werden zwar $1,99 angezeigt, aber die Kreditkarte wird nicht belastet.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

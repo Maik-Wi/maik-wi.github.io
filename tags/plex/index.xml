@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>plex on maik.io</title>
+    <link>https://maik.io/tags/plex/</link>
+    <description>Recent content in plex on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Sat, 22 Mar 2025 18:59:27 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/plex/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>PlexDBRepair</title>
+      <link>https://maik.io/notes/2025-03-22-plexdbrepair/</link>
+      <pubDate>Sat, 22 Mar 2025 18:59:27 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-03-22-plexdbrepair/</guid>
+      <description>&lt;p&gt;Seit mehreren Jahren wird Plex genutzt, zunächst auf einem Mac mini und seit einiger Zeit in einem Docker-Container betrieben. In regelmäßigen Abständen tritt ein Problem mit der Datenbank auf. Bisher war es notwendig, in Foren nach Lösungen zur Behebung einer korrupten Datenbank zu suchen. Kürzlich trat dieses Problem erneut auf, und jemand hat den Reparaturprozess durch ein automatisiertes Skript vereinfacht. Das Skript ist unter »&lt;a href=&#34;https://github.com/ChuckPa/PlexDBRepair&#34; title=&#34;ChuckPa/PlexDBRepair: Database repair utility for Plex Media Server databases&#34; target=&#34;_blank&#34; &gt;ChuckPa/PlexDBRepair&lt;/a&gt;« verfügbar. Der Ablauf ist unkompliziert: Das Repository klonen, &lt;code&gt;./DBRepair.sh&lt;/code&gt; ausführen, die Option &lt;code&gt;1&lt;/code&gt; wählen, um den Plex Media Server zu stoppen, und anschließend &lt;code&gt;2&lt;/code&gt; für die automatische Reparatur auswählen. Der Vorgang dauert nur wenige Minuten und erfordert keine weiteren Eingaben, außer am Ende die Option &lt;code&gt;7&lt;/code&gt; zu wählen, um den Plex Media Server neu zu starten.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Seit mehreren Jahren wird Plex genutzt, zunächst auf einem Mac mini und seit einiger Zeit in einem Docker-Container betrieben. In regelmäßigen Abständen tritt ein Problem mit der Datenbank auf. Bisher war es notwendig, in Foren nach Lösungen zur Behebung einer korrupten Datenbank zu suchen. Kürzlich trat dieses Problem erneut auf, und jemand hat den Reparaturprozess durch ein automatisiertes Skript vereinfacht. Das Skript ist unter »<a href="https://github.com/ChuckPa/PlexDBRepair" title="ChuckPa/PlexDBRepair: Database repair utility for Plex Media Server databases" target="_blank" >ChuckPa/PlexDBRepair</a>« verfügbar. Der Ablauf ist unkompliziert: Das Repository klonen, <code>./DBRepair.sh</code> ausführen, die Option <code>1</code> wählen, um den Plex Media Server zu stoppen, und anschließend <code>2</code> für die automatische Reparatur auswählen. Der Vorgang dauert nur wenige Minuten und erfordert keine weiteren Eingaben, außer am Ende die Option <code>7</code> zu wählen, um den Plex Media Server neu zu starten.</p>
+<p>Wunderbares Stück Software, das mir wieder eine Stunde gespart hat, die ich mit interessanteren Dingen verbinrgen konnte.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Plex: Authentifizierung im lokalen Netzwerk deaktivieren</title>
+      <link>https://maik.io/notes/2024-12-02-plex-authentifizierung-im-lokalen-netzwerk-deaktivieren/</link>
+      <pubDate>Mon, 02 Dec 2024 16:47:20 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-12-02-plex-authentifizierung-im-lokalen-netzwerk-deaktivieren/</guid>
+      <description>&lt;p&gt;Ein interessanter Hinweis, den ich im Artikel »&lt;a href=&#34;https://stadt-bremerhaven.de/plex-authentifizierung-im-lokalen-netzwerk-deaktivieren/&#34; title=&#34;Plex-Authentifizierung im lokalen Netzwerk deaktivieren&#34; target=&#34;_blank&#34; &gt;Plex-Authentifizierung im lokalen Netzwerk deaktivieren&lt;/a&gt;« auf stadt-bremerhaven.de entdeckt habe: In den Plex-Einstellungen gibt es die Möglichkeit, die Authentifizierung im lokalen Netzwerk zu deaktivieren. Navigiere dazu zu &lt;code&gt;Einstellungen&lt;/code&gt; &amp;gt; &lt;code&gt;Netzwerk&lt;/code&gt; und gib unter &lt;code&gt;Liste der IP-Adressen und Netzwerke, die keine Authentifizierung benötigen&lt;/code&gt; die IP &lt;code&gt;192.168.178.1/255.255.255.0&lt;/code&gt; ein, wenn du eine FRITZ!Box als Router verwendest.&lt;/p&gt;
+&lt;p&gt;Zugegeben, dies kann die Sicherheit etwas verringern. Doch mit einer robusten Firewall und einem zuverlässigen Netzwerkscanner behalte ich mein Netzwerk stets im Auge.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Ein interessanter Hinweis, den ich im Artikel »<a href="https://stadt-bremerhaven.de/plex-authentifizierung-im-lokalen-netzwerk-deaktivieren/" title="Plex-Authentifizierung im lokalen Netzwerk deaktivieren" target="_blank" >Plex-Authentifizierung im lokalen Netzwerk deaktivieren</a>« auf stadt-bremerhaven.de entdeckt habe: In den Plex-Einstellungen gibt es die Möglichkeit, die Authentifizierung im lokalen Netzwerk zu deaktivieren. Navigiere dazu zu <code>Einstellungen</code> &gt; <code>Netzwerk</code> und gib unter <code>Liste der IP-Adressen und Netzwerke, die keine Authentifizierung benötigen</code> die IP <code>192.168.178.1/255.255.255.0</code> ein, wenn du eine FRITZ!Box als Router verwendest.</p>
+<p>Zugegeben, dies kann die Sicherheit etwas verringern. Doch mit einer robusten Firewall und einem zuverlässigen Netzwerkscanner behalte ich mein Netzwerk stets im Auge.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Audnexus.bundle</title>
+      <link>https://maik.io/notes/2024-05-23-audnexus/</link>
+      <pubDate>Thu, 23 May 2024 11:06:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-05-23-audnexus/</guid>
+      <description>&lt;p&gt;Als begeisterter Nutzer der Software Plex, finde ich sie ideal zur zentralen Verwaltung von Filmen, Serien und Hörbüchern auf meinem Homeserver. Allerdings stoße ich auf ein kleines Problem, nämlich dass Hörbücher nicht so gut indiziert werden&lt;sup id=&#34;fnref:1&#34;&gt;&lt;a href=&#34;#fn:1&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;1&lt;/a&gt;&lt;/sup&gt;. Aber dank des Plugins &lt;a href=&#34;https://github.com/djdembeck/Audnexus.bundle&#34; title=&#34;GitHub - djdembeck/Audnexus.bundle: An Audnexus client proof of concept for Plex, providing rich author and audiobook data. Developed in Python, offering enhanced user experiences via Plex&amp;#39;s legacy plugin agent system.&#34; target=&#34;_blank&#34; &gt;Audnexus&lt;/a&gt; kann ich dieses Problem umschiffen. Es läuft hier ungefähr ein halbes Jahr und erfüllt seine Aufgabe zur vollsten Zufriedenheit. Daher meine eindeutige Empfehlung an alle, die ihre Hörbücher auf ähnliche Weise zentralisieren möchten.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Als begeisterter Nutzer der Software Plex, finde ich sie ideal zur zentralen Verwaltung von Filmen, Serien und Hörbüchern auf meinem Homeserver. Allerdings stoße ich auf ein kleines Problem, nämlich dass Hörbücher nicht so gut indiziert werden<sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup>. Aber dank des Plugins <a href="https://github.com/djdembeck/Audnexus.bundle" title="GitHub - djdembeck/Audnexus.bundle: An Audnexus client proof of concept for Plex, providing rich author and audiobook data. Developed in Python, offering enhanced user experiences via Plex&#39;s legacy plugin agent system." target="_blank" >Audnexus</a> kann ich dieses Problem umschiffen. Es läuft hier ungefähr ein halbes Jahr und erfüllt seine Aufgabe zur vollsten Zufriedenheit. Daher meine eindeutige Empfehlung an alle, die ihre Hörbücher auf ähnliche Weise zentralisieren möchten.</p>
+<p>Ein kleiner Exkurs am Rande: Obwohl die Standardfunktionen von Plex durchaus ausreichen, um Hörbücher zu genießen, kann ich es nicht lassen, auf die charmante App <a href="https://prologue.audio" title="Prologue - Audiobooks for Plex" target="_blank" >Prolog</a> hinzuweisen. Ein Must-Have für alle Hörbuch-Enthusiasten.</p>
+<div class="footnotes" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn:1">
+<p>Einen guten Guide gibt es übrigens in folgendem Repository <a href="https://github.com/seanap/Plex-Audiobook-Guide" target="_blank" >https://github.com/seanap/Plex-Audiobook-Guide</a>&#160;<a href="#fnref:1" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+</ol>
+</div>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

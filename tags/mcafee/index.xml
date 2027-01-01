@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>mcafee on maik.io</title>
+    <link>https://maik.io/tags/mcafee/</link>
+    <description>Recent content in mcafee on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Thu, 07 Nov 2024 18:38:00 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/mcafee/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Deepfake-Detektor</title>
+      <link>https://maik.io/notes/2024-11-07-deepfake-detektor/</link>
+      <pubDate>Thu, 07 Nov 2024 18:38:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-11-07-deepfake-detektor/</guid>
+      <description>&lt;p&gt;KI-Detektoren sind die modernen Antivirenprogramme. Sie bieten wenig echten Nutzen und nutzen oft die Angst und Unwissenheit der Menschen aus. Zudem führt der ständige Wettlauf zwischen der Erkennung von KI und der Entwicklung neuer Methoden zur Verbesserung der Ergebnisse zu einer scheinbar endlosen Spirale.&lt;/p&gt;
+&lt;p&gt;Udo Seidel schreibt in »&lt;a href=&#34;https://www.heise.de/news/Deepfake-oder-nicht-McAfee-macht-s-am-Ton-fest-10006016.html?seite=all&#34; title=&#34;McAfee bringt Deepfake-Detektor: Ton und nicht Video sind entscheidend&#34; target=&#34;_blank&#34; &gt;McAfee bringt Deepfake-Detektor: Ton und nicht Video sind entscheidend&lt;/a&gt;« für heise.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Um den Deepfake-Detektor zu nutzen, müssen Anwender McAfee Total Protection oder LiveSafe installieren. Das Werkzeug ist dort integriert und zeigt Statistiken über geprüfte und für gefährlich eingestufte Videos. Zum Start funktioniert das mit dem Webbrowser. Ruft man eine Webseite mit Videomaterial auf, überprüft der Deepfake-Detektor die damit verbundene Audiospur. Ist diese mit KI verändert, erfolgt eine Benachrichtigung an den Anwender. Hinzu kommt ein entsprechender Vermerk in McAfee Total Protection oder LiveSafe.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>KI-Detektoren sind die modernen Antivirenprogramme. Sie bieten wenig echten Nutzen und nutzen oft die Angst und Unwissenheit der Menschen aus. Zudem führt der ständige Wettlauf zwischen der Erkennung von KI und der Entwicklung neuer Methoden zur Verbesserung der Ergebnisse zu einer scheinbar endlosen Spirale.</p>
+<p>Udo Seidel schreibt in »<a href="https://www.heise.de/news/Deepfake-oder-nicht-McAfee-macht-s-am-Ton-fest-10006016.html?seite=all" title="McAfee bringt Deepfake-Detektor: Ton und nicht Video sind entscheidend" target="_blank" >McAfee bringt Deepfake-Detektor: Ton und nicht Video sind entscheidend</a>« für heise.de</p>
+<blockquote>
+<p>Um den Deepfake-Detektor zu nutzen, müssen Anwender McAfee Total Protection oder LiveSafe installieren. Das Werkzeug ist dort integriert und zeigt Statistiken über geprüfte und für gefährlich eingestufte Videos. Zum Start funktioniert das mit dem Webbrowser. Ruft man eine Webseite mit Videomaterial auf, überprüft der Deepfake-Detektor die damit verbundene Audiospur. Ist diese mit KI verändert, erfolgt eine Benachrichtigung an den Anwender. Hinzu kommt ein entsprechender Vermerk in McAfee Total Protection oder LiveSafe.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

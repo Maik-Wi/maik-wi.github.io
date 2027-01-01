@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>gpt on maik.io</title>
+    <link>https://maik.io/tags/gpt/</link>
+    <description>Recent content in gpt on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Fri, 23 Aug 2024 18:31:58 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/gpt/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Output wird zunehmend unsinniger</title>
+      <link>https://maik.io/notes/2024-08-23-output-wird-zunehmend-unsinniger/</link>
+      <pubDate>Fri, 23 Aug 2024 18:31:58 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-08-23-output-wird-zunehmend-unsinniger/</guid>
+      <description>&lt;p&gt;Diese Studie »&lt;a href=&#34;https://www.nature.com/articles/s41586-024-07566-y&#34; title=&#34;AI models collapse when trained on recursively generated data - Nature&#34; target=&#34;_blank&#34; &gt;AI models collapse when trained on recursively generated data&lt;/a&gt;« zeigt auf spannende Weise, was passiert, wenn eine KI ihre eigenen Texte als Grundlage verwendet. Wird dieser Prozess mehrfach wiederholt, also die KI immer wieder mit ihren eigenen generierten Texten gefüttert, zeigt sich spätestens beim neunten Durchlauf ein deutliches Muster: Der Output wird zunehmend unsinniger.&lt;/p&gt;
+&lt;p&gt;Deshalb müssen Entwickler von KI-Modellen genau abwägen, welche Quellen wirklich wertvoll sind und welche besser vermieden werden sollten. In diesem Zusammenhang könnte der Einsatz digitaler Fingerabdrücke in Texten sinnvoll, wenn nicht sogar zwingend notwendig werden, um zu verhindern, dass KIs ihre eigenen Ergüsse fressen&lt;sup id=&#34;fnref:1&#34;&gt;&lt;a href=&#34;#fn:1&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;1&lt;/a&gt;&lt;/sup&gt;. Technisch gesehen wird dies jedoch keinen vollständigen Schutz bieten können, da diese Mechanismen durch den Einsatz verschiedener GPT-Modelle umgangen werden könnten. Selbst wenn sich Anbieter von KIs auf gemeinsame Methoden für Fingerabdrücke einigen, werden wirklich freie Chatbots, die auf lokaler Hardware laufen, diese Maßnahmen immer umgehen können.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Diese Studie »<a href="https://www.nature.com/articles/s41586-024-07566-y" title="AI models collapse when trained on recursively generated data - Nature" target="_blank" >AI models collapse when trained on recursively generated data</a>« zeigt auf spannende Weise, was passiert, wenn eine KI ihre eigenen Texte als Grundlage verwendet. Wird dieser Prozess mehrfach wiederholt, also die KI immer wieder mit ihren eigenen generierten Texten gefüttert, zeigt sich spätestens beim neunten Durchlauf ein deutliches Muster: Der Output wird zunehmend unsinniger.</p>
+<p>Deshalb müssen Entwickler von KI-Modellen genau abwägen, welche Quellen wirklich wertvoll sind und welche besser vermieden werden sollten. In diesem Zusammenhang könnte der Einsatz digitaler Fingerabdrücke in Texten sinnvoll, wenn nicht sogar zwingend notwendig werden, um zu verhindern, dass KIs ihre eigenen Ergüsse fressen<sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup>. Technisch gesehen wird dies jedoch keinen vollständigen Schutz bieten können, da diese Mechanismen durch den Einsatz verschiedener GPT-Modelle umgangen werden könnten. Selbst wenn sich Anbieter von KIs auf gemeinsame Methoden für Fingerabdrücke einigen, werden wirklich freie Chatbots, die auf lokaler Hardware laufen, diese Maßnahmen immer umgehen können.</p>
+<p>Vielleicht ist diese Technologie auch zum Scheitern verurteilt – das wird die Zukunft zeigen.</p>
+<div class="footnotes" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn:1">
+<p>Das Sprichwort &ldquo;eat your own dog food&rdquo; trifft hier besser denn je.&#160;<a href="#fnref:1" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+</ol>
+</div>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Human creativity</title>
+      <link>https://maik.io/notes/2024-08-20-human-creativity/</link>
+      <pubDate>Tue, 20 Aug 2024 21:42:02 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-08-20-human-creativity/</guid>
+      <description>&lt;p&gt;Die Entwickler von Procreate® haben eine klare Haltung zu generativer KI: Sie lehnen deren Einsatz in ihren Produkten entschieden ab. In einem &lt;a href=&#34;https://procreate.com/ai&#34; title=&#34;Creativity is made, not generated -- Procreate®&#34; target=&#34;_blank&#34; &gt;Statement&lt;/a&gt; betonen sie:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Generative AI is ripping the humanity out of things. Built on a foundation of theft, the technology is steering us toward a barren future. We think machine learning is a compelling technology with a lot of merit, but the path generative AI is on is wrong for us.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Die Entwickler von Procreate® haben eine klare Haltung zu generativer KI: Sie lehnen deren Einsatz in ihren Produkten entschieden ab. In einem <a href="https://procreate.com/ai" title="Creativity is made, not generated -- Procreate®" target="_blank" >Statement</a> betonen sie:</p>
+<blockquote>
+<p>Generative AI is ripping the humanity out of things. Built on a foundation of theft, the technology is steering us toward a barren future. We think machine learning is a compelling technology with a lot of merit, but the path generative AI is on is wrong for us.</p>
+</blockquote>
+<blockquote>
+<p>We&rsquo;re here for the humans. We&rsquo;re not chasing a technology that is a moral threat to our greatest jewel: human creativity. In this technological rush, this might make us an exception or seem at risk of being left behind. But we see this road less travelled as the more exciting and fruitful one for our community.</p>
+</blockquote>
+<p>Ein mutiges Statement, das meiner Meinung nach gut ist. KI wird zweifellos viele Prozesse verändern, doch wahre Kreativität bleibt etwas, das nur wir Menschen schaffen können.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

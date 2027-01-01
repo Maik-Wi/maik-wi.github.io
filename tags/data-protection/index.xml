@@ -1,0 +1,402 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>data protection on maik.io</title>
+    <link>https://maik.io/tags/data-protection/</link>
+    <description>Recent content in data protection on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Wed, 03 Jun 2026 06:50:40 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/data-protection/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Souveränität in sechs Dimensionen</title>
+      <link>https://maik.io/notes/2026-06-03-souveranitat-in-sechs-dimensionen/</link>
+      <pubDate>Wed, 03 Jun 2026 06:50:40 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-06-03-souveranitat-in-sechs-dimensionen/</guid>
+      <description>&lt;p&gt;Tagesspiegel Background schreibt in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/bmds-definiert-souveraenitaet-in-sechs-dimensionen&#34; title=&#34;Digitale Souveränität: BMDS definiert Souveränität in sechs Dimensionen - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;Digitale Souveränität: BMDS definiert Souveränität in sechs Dimensionen&lt;/a&gt;«:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;ul&gt;
+&lt;li&gt;Durchsetzungsfähigkeit&lt;/li&gt;
+&lt;li&gt;Fähigkeit zur Entwicklung, Bereitstellung und Nutzung von Technologien&lt;/li&gt;
+&lt;li&gt;Fähigkeit und Kapazität zur wirtschaftlichen Wertschöpfung&lt;/li&gt;
+&lt;li&gt;Schutz sensibler Daten&lt;/li&gt;
+&lt;li&gt;Substituierbarkeit und Interoperabilität von Systemen&lt;/li&gt;
+&lt;li&gt;Resilienz der Infrastruktur&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Der Stand ist noch vorläufig, bietet aber interessante Einblicke.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Tagesspiegel Background schreibt in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/bmds-definiert-souveraenitaet-in-sechs-dimensionen" title="Digitale Souveränität: BMDS definiert Souveränität in sechs Dimensionen - Tagesspiegel Background" target="_blank" >Digitale Souveränität: BMDS definiert Souveränität in sechs Dimensionen</a>«:</p>
+<blockquote>
+<ul>
+<li>Durchsetzungsfähigkeit</li>
+<li>Fähigkeit zur Entwicklung, Bereitstellung und Nutzung von Technologien</li>
+<li>Fähigkeit und Kapazität zur wirtschaftlichen Wertschöpfung</li>
+<li>Schutz sensibler Daten</li>
+<li>Substituierbarkeit und Interoperabilität von Systemen</li>
+<li>Resilienz der Infrastruktur</li>
+</ul>
+</blockquote>
+<p>Der Stand ist noch vorläufig, bietet aber interessante Einblicke.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Nicht submandantenfähig</title>
+      <link>https://maik.io/notes/2026-06-01-nicht-submandantenfaehig/</link>
+      <pubDate>Mon, 01 Jun 2026 12:26:23 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-06-01-nicht-submandantenfaehig/</guid>
+      <description>&lt;p&gt;Elena Metz schreibt in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/zuerich-plant-praxistest-mit-open-desk&#34; title=&#34;Microsoft-Alternative: Zürich plant Praxistest mit Open Desk - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;Microsoft-Alternative: Zürich plant Praxistest mit Open Desk&lt;/a&gt;« für background.tagesspiegel.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Kritisch sehen die Autor:innen außerdem, dass Open Desk nicht submandantenfähig ist, was bedeutet, dass Unterorganisationen oder Tochtergesellschaften nicht als in sich geschlossene Einheiten in einer einzigen Software-Instanz abgebildet und verwaltet werden können. Das System kann so nicht automatisiert wachsen (skalieren), Onboarding und Wartung werden aufwendiger.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Die Funktion steht seit Langem auf der Roadmap des ZenDiS. Ein erfahrener Softwarearchitekt wies mich darauf hin, dass die Mandantentrennung möglicherweise entbehrlich ist, da Kubernetes die Trennung und das Ressourcenmanagement übernehmen könnte. Mir fehlt allerdings das Know-how, um das seriös bewerten zu können.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Elena Metz schreibt in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/zuerich-plant-praxistest-mit-open-desk" title="Microsoft-Alternative: Zürich plant Praxistest mit Open Desk - Tagesspiegel Background" target="_blank" >Microsoft-Alternative: Zürich plant Praxistest mit Open Desk</a>« für background.tagesspiegel.de:</p>
+<blockquote>
+<p>Kritisch sehen die Autor:innen außerdem, dass Open Desk nicht submandantenfähig ist, was bedeutet, dass Unterorganisationen oder Tochtergesellschaften nicht als in sich geschlossene Einheiten in einer einzigen Software-Instanz abgebildet und verwaltet werden können. Das System kann so nicht automatisiert wachsen (skalieren), Onboarding und Wartung werden aufwendiger.</p>
+</blockquote>
+<p>Die Funktion steht seit Langem auf der Roadmap des ZenDiS. Ein erfahrener Softwarearchitekt wies mich darauf hin, dass die Mandantentrennung möglicherweise entbehrlich ist, da Kubernetes die Trennung und das Ressourcenmanagement übernehmen könnte. Mir fehlt allerdings das Know-how, um das seriös bewerten zu können.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Wie sehr wir uns binden</title>
+      <link>https://maik.io/notes/2026-01-23-wie-sehr-wir-uns-binden/</link>
+      <pubDate>Fri, 23 Jan 2026 19:00:09 +0100</pubDate>
+      <guid>https://maik.io/notes/2026-01-23-wie-sehr-wir-uns-binden/</guid>
+      <description>&lt;p&gt;Esther Menhard schreibt in »&lt;a href=&#34;https://netzpolitik.org/2026/bayerischer-landtag-streit-um-microsoft-eskaliert/&#34; title=&#34;Bayerischer Landtag: Streit um Microsoft eskaliert&#34; target=&#34;_blank&#34; &gt;Bayerischer Landtag: Streit um Microsoft eskaliert&lt;/a&gt;« für netzpolitik.org:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Gleichzeitig greifen die Unternehmen gezielt in die Debatte darum ein, was digitale Souveränität bedeutet. „Sie eignen sich die Bedeutungen des zivilgesellschaftlichen Konzepts gezielt an und höhlen es aus“, sagt Thiel gegenüber netzpolitik.org. In der Folge entkämen sie auch einer schärferen Kontrolle und Regulierung durch die Politik.&lt;/p&gt;
+&lt;p&gt;„Wir sollten daher nicht danach fragen, ob das betreffende IT-Produkt nach Standard XY souverän ist“, sagt Thiel. Viel wichtiger sei die Frage, wie sehr wir uns binden, wenn wir eine bestimmte Software in der öffentlichen Verwaltung einsetzen.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Esther Menhard schreibt in »<a href="https://netzpolitik.org/2026/bayerischer-landtag-streit-um-microsoft-eskaliert/" title="Bayerischer Landtag: Streit um Microsoft eskaliert" target="_blank" >Bayerischer Landtag: Streit um Microsoft eskaliert</a>« für netzpolitik.org:</p>
+<blockquote>
+<p>Gleichzeitig greifen die Unternehmen gezielt in die Debatte darum ein, was digitale Souveränität bedeutet. „Sie eignen sich die Bedeutungen des zivilgesellschaftlichen Konzepts gezielt an und höhlen es aus“, sagt Thiel gegenüber netzpolitik.org. In der Folge entkämen sie auch einer schärferen Kontrolle und Regulierung durch die Politik.</p>
+<p>„Wir sollten daher nicht danach fragen, ob das betreffende IT-Produkt nach Standard XY souverän ist“, sagt Thiel. Viel wichtiger sei die Frage, wie sehr wir uns binden, wenn wir eine bestimmte Software in der öffentlichen Verwaltung einsetzen.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Fast vollständig</title>
+      <link>https://maik.io/notes/2025-11-14-fast-vollstaendig/</link>
+      <pubDate>Fri, 14 Nov 2025 18:29:42 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-11-14-fast-vollstaendig/</guid>
+      <description>&lt;p&gt;Der Hessische Beauftragte für Datenschutz und Informationsfreiheit schreibt in der Pressemeldung »&lt;a href=&#34;https://datenschutz.hessen.de/presse/hbdi-microsoft-365-kann-datenschutzkonform-genutzt-werden&#34; title=&#34;HBDI: Microsoft 365 kann datenschutzkonform genutzt werden | datenschutz.hessen.de&#34; target=&#34;_blank&#34; &gt;HBDI: Microsoft 365 kann datenschutzkonform genutzt werden&lt;/a&gt;«:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Drittens behalte sich MS im DPA im Ergebnis umfangreiche Befugnisse vor, Daten ohne Weisung des Auftraggebers zu verarbeiten und Daten – auch gegenüber Drittstaaten – offenzulegen. – MS hat sich im DPA verpflichtet, personenbezogene Daten nur auf dokumentierte Anweisung des Kunden zu verarbeiten und hinsichtlich Offenlegungen sich der DS-GVO zu unterwerfen.
+[&amp;hellip;]
+Siebtens übermittle MS für den Betrieb von M365 personenbezogene Daten unzulässiger Weise in die USA und in andere Staaten. – Inzwischen verarbeitet MS die Daten fast vollständig im Europäischen Wirtschaftsraum. Die verbleibenden Datenübermittlungen in die USA und andere Staaten sind durch Angemessenheitsbeschlüsse der Europäischen Kommission und Standardvertragsklauseln gedeckt.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Der Hessische Beauftragte für Datenschutz und Informationsfreiheit schreibt in der Pressemeldung »<a href="https://datenschutz.hessen.de/presse/hbdi-microsoft-365-kann-datenschutzkonform-genutzt-werden" title="HBDI: Microsoft 365 kann datenschutzkonform genutzt werden | datenschutz.hessen.de" target="_blank" >HBDI: Microsoft 365 kann datenschutzkonform genutzt werden</a>«:</p>
+<blockquote>
+<p>Drittens behalte sich MS im DPA im Ergebnis umfangreiche Befugnisse vor, Daten ohne Weisung des Auftraggebers zu verarbeiten und Daten – auch gegenüber Drittstaaten – offenzulegen. – MS hat sich im DPA verpflichtet, personenbezogene Daten nur auf dokumentierte Anweisung des Kunden zu verarbeiten und hinsichtlich Offenlegungen sich der DS-GVO zu unterwerfen.
+[&hellip;]
+Siebtens übermittle MS für den Betrieb von M365 personenbezogene Daten unzulässiger Weise in die USA und in andere Staaten. – Inzwischen verarbeitet MS die Daten fast vollständig im Europäischen Wirtschaftsraum. Die verbleibenden Datenübermittlungen in die USA und andere Staaten sind durch Angemessenheitsbeschlüsse der Europäischen Kommission und Standardvertragsklauseln gedeckt.</p>
+</blockquote>
+<p>Ich bin kein Jurist und kein Datenschutzexperte. Deshalb kann ich schwer beurteilen, ob die Verpflichtungserklärungen zwischen Hessen und Microsoft tatsächlich geeignet sind, die gesetzlichen Vorgaben des Cloud Act auszuhebeln. Am Ende wird sich das möglicherweise nur im Einzelfall zeigen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Sehr begrenztem Umfang</title>
+      <link>https://maik.io/notes/2025-01-13-sehr-begrenztem-umfang/</link>
+      <pubDate>Mon, 13 Jan 2025 22:21:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-01-13-sehr-begrenztem-umfang/</guid>
+      <description>&lt;p&gt;Das ist in zweierlei Hinsicht bemerkenswert: Zum einen misstraut die EU-Kommission offenbar ihrem eigenen Datenschutzbeauftragten, der versucht, die von der EU selbst geschaffenen Datenschutzvorschriften konsequent anzuwenden. Zum anderen scheint die Kommission selbst nicht an die digitale Souveränität der EU zu glauben.&lt;/p&gt;
+&lt;p&gt;Stefan Krempl schreibt in »&lt;a href=&#34;https://www.heise.de/news/EU-Datenschuetzer-und-Kommission-im-Clinch-ueber-Einsatz-von-Microsoft-365-10241029.html?seite=all&#34; title=&#34;EU-Datenschützer und Kommission im Clinch über Einsatz von Microsoft 365&#34; target=&#34;_blank&#34; &gt;EU-Datenschützer und Kommission im Clinch über Einsatz von Microsoft 365&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Die Generaldirektion lobt laut Euractiv zugleich Initiativen der Mitgliedstaaten zur Entwicklung offener und souveräner Alternativen zu Microsoft im Streben nach digitaler Souveränität. Sie bewerte dies intern aber nur als &amp;ldquo;mögliche Ergänzung&amp;rdquo; für kleine IT-Vorhaben mit &amp;ldquo;sehr begrenztem Umfang&amp;rdquo;.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Das ist in zweierlei Hinsicht bemerkenswert: Zum einen misstraut die EU-Kommission offenbar ihrem eigenen Datenschutzbeauftragten, der versucht, die von der EU selbst geschaffenen Datenschutzvorschriften konsequent anzuwenden. Zum anderen scheint die Kommission selbst nicht an die digitale Souveränität der EU zu glauben.</p>
+<p>Stefan Krempl schreibt in »<a href="https://www.heise.de/news/EU-Datenschuetzer-und-Kommission-im-Clinch-ueber-Einsatz-von-Microsoft-365-10241029.html?seite=all" title="EU-Datenschützer und Kommission im Clinch über Einsatz von Microsoft 365" target="_blank" >EU-Datenschützer und Kommission im Clinch über Einsatz von Microsoft 365</a>« für heise.de:</p>
+<blockquote>
+<p>Die Generaldirektion lobt laut Euractiv zugleich Initiativen der Mitgliedstaaten zur Entwicklung offener und souveräner Alternativen zu Microsoft im Streben nach digitaler Souveränität. Sie bewerte dies intern aber nur als &ldquo;mögliche Ergänzung&rdquo; für kleine IT-Vorhaben mit &ldquo;sehr begrenztem Umfang&rdquo;.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Sind verpflichtet</title>
+      <link>https://maik.io/notes/2024-08-23-sind-verpflichtet/</link>
+      <pubDate>Fri, 23 Aug 2024 07:11:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-08-23-sind-verpflichtet/</guid>
+      <description>&lt;p&gt;Katharina Scholl beschreibt in ihrem Artikel »&lt;a href=&#34;https://www.dr-datenschutz.de/aufsichtsbehoerde-zum-taetigwerden-verurteilt/&#34; title=&#34;Aufsichtsbehörde zum Tätigwerden verurteilt | Artikel von Katharina Scholl·21. August 2024&#34; target=&#34;_blank&#34; &gt;Aufsichtsbehörde zum Tätigwerden verurteilt&lt;/a&gt;« für dr-datenschutz.de einen äußerst interessanten Fall. Zwei wesentliche Punkte sind dabei besonders hervorzuheben:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;Unternehmen können sich ihrer Auskunftspflicht nach der DSGVO nicht dadurch entziehen, dass sie die betreffenden Daten einfach löschen.&lt;/li&gt;
+&lt;li&gt;Aufsichtsbehörden sind verpflichtet, bei Kenntnis von Verstößen tätig zu werden.&lt;/li&gt;
+&lt;/ol&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Katharina Scholl beschreibt in ihrem Artikel »<a href="https://www.dr-datenschutz.de/aufsichtsbehoerde-zum-taetigwerden-verurteilt/" title="Aufsichtsbehörde zum Tätigwerden verurteilt | Artikel von Katharina Scholl·21. August 2024" target="_blank" >Aufsichtsbehörde zum Tätigwerden verurteilt</a>« für dr-datenschutz.de einen äußerst interessanten Fall. Zwei wesentliche Punkte sind dabei besonders hervorzuheben:</p>
+<ol>
+<li>Unternehmen können sich ihrer Auskunftspflicht nach der DSGVO nicht dadurch entziehen, dass sie die betreffenden Daten einfach löschen.</li>
+<li>Aufsichtsbehörden sind verpflichtet, bei Kenntnis von Verstößen tätig zu werden.</li>
+</ol>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Nicht mit dem öffentlichen Internet verbunden</title>
+      <link>https://maik.io/notes/2024-04-02-nicht-mit-dem-oeffentlichen-internet-verbunden/</link>
+      <pubDate>Tue, 02 Apr 2024 10:14:00 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-04-02-nicht-mit-dem-oeffentlichen-internet-verbunden/</guid>
+      <description>&lt;p&gt;tagesschau.de schreibt in »&lt;a href=&#34;https://www.tagesschau.de/wirtschaft/ionos-cloud-bund-100.html&#34; title=&#34;Digitalisierung: Bund lässt sichere Cloud von Ionos aufbauen&#34; target=&#34;_blank&#34; &gt;Digitalisierung: Bund lässt sichere Cloud von Ionos aufbauen&lt;/a&gt;«:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Die &amp;ldquo;private Enterprise-Cloud&amp;rdquo;, die unter anderem vom Bundesamt für Sicherheit in der Informationstechnik (BSI) zertifiziert wurde, soll in den Rechenzentren des Informationstechnikzentrums Bund (ITZBund) betrieben werden. Das Besondere an der Ionos-Lösung ist, dass diese Plattform nicht mit dem öffentlichen Internet verbunden ist. Dabei wird ein Konzept verwendet, das als &amp;ldquo;Air Gapping&amp;rdquo; bekannt ist. Das soll es für Außenstehende nahezu unmöglich machen, auf sensible Informationen zuzugreifen.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>tagesschau.de schreibt in »<a href="https://www.tagesschau.de/wirtschaft/ionos-cloud-bund-100.html" title="Digitalisierung: Bund lässt sichere Cloud von Ionos aufbauen" target="_blank" >Digitalisierung: Bund lässt sichere Cloud von Ionos aufbauen</a>«:</p>
+<blockquote>
+<p>Die &ldquo;private Enterprise-Cloud&rdquo;, die unter anderem vom Bundesamt für Sicherheit in der Informationstechnik (BSI) zertifiziert wurde, soll in den Rechenzentren des Informationstechnikzentrums Bund (ITZBund) betrieben werden. Das Besondere an der Ionos-Lösung ist, dass diese Plattform nicht mit dem öffentlichen Internet verbunden ist. Dabei wird ein Konzept verwendet, das als &ldquo;Air Gapping&rdquo; bekannt ist. Das soll es für Außenstehende nahezu unmöglich machen, auf sensible Informationen zuzugreifen.</p>
+</blockquote>
+<p>Auch das Air-Gap-Konzept ist nicht komplett sicher vor Angriffen. Ein Angreifer könnte physischen Zugriff auf einen Computer bekommen und das System manipulieren oder Daten kopieren. Zudem gibt es Möglichkeiten, eine Air Gap durch Seitenkanalattacken zu überwinden, zum Beispiel durch das Erfassen von <a href="https://arxiv.org/abs/1608.03431" target="_blank" >Geräuschen der Festplatte</a> oder <a href="https://www.heise.de/news/Cyber-Angriffe-durch-Stoerstrahlen-1785145.html" target="_blank" >elektromagnetischer Abstrahlung</a>.
+Das größte Risiko geht jedoch oft vom Menschen aus. Sollte ein physischer Datenträger einmal in ein anderes System eingesteckt worden sein, muss das ganze System als infiziert betrachtet. Was zunächst nach Science-Fiction klingt, wurde mit dem Wurm <a href="https://de.m.wikipedia.org/wiki/Stuxnet" target="_blank" >Stuxnet</a> bereits Realität.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Schufa-Scorings</title>
+      <link>https://maik.io/notes/2023-12-07-schufa-scorings/</link>
+      <pubDate>Thu, 07 Dec 2023 19:06:32 +0100</pubDate>
+      <guid>https://maik.io/notes/2023-12-07-schufa-scorings/</guid>
+      <description>&lt;p&gt;Der Einsatz des Schufa-Scorings für automatische oder teilautomatische Entscheidungen bezüglich Vertragsabschlüssen ist &lt;a href=&#34;https://www.zeit.de/wirtschaft/2023-12/schufa-europaeischer-gerichtshof-auskunftei-datenschutz-faq&#34; title=&#34;EuGH-Urteil zur Schufa: Schufa-Scoring nur unter bestimmten Voraussetzungen erlaubt&#34; target=&#34;_blank&#34; &gt;nach DSGVO unzulässig &lt;/a&gt;. Eine effektive Kontrolle ist kaum möglich. Verstöße gegen die DSGVO können Unternehmen mit Geldstrafen von bis zu 20 Millionen Euro oder bis zu vier Prozent ihres weltweiten Jahresumsatzes belegt werden.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Der Einsatz des Schufa-Scorings für automatische oder teilautomatische Entscheidungen bezüglich Vertragsabschlüssen ist <a href="https://www.zeit.de/wirtschaft/2023-12/schufa-europaeischer-gerichtshof-auskunftei-datenschutz-faq" title="EuGH-Urteil zur Schufa: Schufa-Scoring nur unter bestimmten Voraussetzungen erlaubt" target="_blank" >nach DSGVO unzulässig </a>. Eine effektive Kontrolle ist kaum möglich. Verstöße gegen die DSGVO können Unternehmen mit Geldstrafen von bis zu 20 Millionen Euro oder bis zu vier Prozent ihres weltweiten Jahresumsatzes belegt werden.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Do-Not-Track</title>
+      <link>https://maik.io/notes/2023-10-30-do-not-track/</link>
+      <pubDate>Mon, 30 Oct 2023 19:46:33 +0100</pubDate>
+      <guid>https://maik.io/notes/2023-10-30-do-not-track/</guid>
+      <description>&lt;p&gt;Kürzlich wurde ich bei der Entwicklung einer Software gefragt, ob es akzeptabel ist, die Do-Not-Track-Funktion eines Browsers zu ignorieren, um genauer zu bestimmen, woher die Benutzer stammen, die diese Anwendung nutzen. Obwohl ich kein Experte für Datenschutz bin, stieß dieses Vorgehen bei mir negativ auf. Schließlich verwendet der Benutzer oder das Unternehmen, das die Browserkonfiguration setzt, diese Einstellung bewusst, und das kann man mit einer Ablehnung von Tracking gleichsetzen. Dieser Standpunkt wird auch &lt;a href=&#34;https://www.vzbv.de/urteile/gericht-untersagt-datenschutzverstoesse-von-linkedin&#34; title=&#34;Gericht untersagt Datenschutzverstöße von LinkedIn&#34; target=&#34;_blank&#34; &gt;vom Landgericht Berlin geteilt&lt;/a&gt;.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Kürzlich wurde ich bei der Entwicklung einer Software gefragt, ob es akzeptabel ist, die Do-Not-Track-Funktion eines Browsers zu ignorieren, um genauer zu bestimmen, woher die Benutzer stammen, die diese Anwendung nutzen. Obwohl ich kein Experte für Datenschutz bin, stieß dieses Vorgehen bei mir negativ auf. Schließlich verwendet der Benutzer oder das Unternehmen, das die Browserkonfiguration setzt, diese Einstellung bewusst, und das kann man mit einer Ablehnung von Tracking gleichsetzen. Dieser Standpunkt wird auch <a href="https://www.vzbv.de/urteile/gericht-untersagt-datenschutzverstoesse-von-linkedin" title="Gericht untersagt Datenschutzverstöße von LinkedIn" target="_blank" >vom Landgericht Berlin geteilt</a>.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Datenschutz ist Menschenschutz</title>
+      <link>https://maik.io/notes/2023-05-23-datenschutz-ist-menschenschutz/</link>
+      <pubDate>Tue, 23 May 2023 07:12:45 +0200</pubDate>
+      <guid>https://maik.io/notes/2023-05-23-datenschutz-ist-menschenschutz/</guid>
+      <description>&lt;p&gt;Richard Gutjahr schreibt in »&lt;a href=&#34;https://www.gutjahr.biz/2023/05/datenschutz-ist-menschenschutz/&#34; title=&#34;Datenschutz ist Menschenschutz | G! gutjahrs blog&#34; target=&#34;_blank&#34; &gt;Datenschutz ist Menschenschutz | G! gutjahrs blog&lt;/a&gt;«:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Datenschutz ist Menschenschutz. Das zu begreifen, ist der erste Schritt. Machen Sie den Test: Ersetzen Sie für ein paar Tage den Begriff „Daten“ durch „Menschen“, wo immer er ihnen begegnet.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Richard Gutjahr schreibt in »<a href="https://www.gutjahr.biz/2023/05/datenschutz-ist-menschenschutz/" title="Datenschutz ist Menschenschutz | G! gutjahrs blog" target="_blank" >Datenschutz ist Menschenschutz | G! gutjahrs blog</a>«:</p>
+<blockquote>
+<p>Datenschutz ist Menschenschutz. Das zu begreifen, ist der erste Schritt. Machen Sie den Test: Ersetzen Sie für ein paar Tage den Begriff „Daten“ durch „Menschen“, wo immer er ihnen begegnet.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Sechs Plätze</title>
+      <link>https://maik.io/notes/2023-05-22-sechs-plaetze/</link>
+      <pubDate>Mon, 22 May 2023 20:10:53 +0200</pubDate>
+      <guid>https://maik.io/notes/2023-05-22-sechs-plaetze/</guid>
+      <description>&lt;p&gt;Das Facebook mal wieder eine Strafe wegen Verletzung der DSGVO bekommen hat, beeindruckt kaum noch. Die folgende Information hingegen schon.&lt;/p&gt;
+&lt;p&gt;Martin Hollandschreibt in &lt;a href=&#34;https://www.heise.de/news/DSGVO-Rekordstrafe-gegen-Facebook-Meta-soll-1-2-Milliarden-Euro-Bussgeld-zahlen-9061436.html&#34; title=&#34;DSGVO-Rekordstrafe gegen Facebook: Meta soll 1,2 Milliarden Euro Bußgeld zahlen&#34; target=&#34;_blank&#34; &gt;DSGVO-Rekordstrafe gegen Facebook: Meta soll 1,2 Milliarden Euro Bußgeld zahlen&lt;/a&gt; für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;In der Liste der zehn höchsten DSGVO-Strafen nimmt die Facebook-Mutter Meta damit inzwischen sechs Plätze in den Top 10 ein, insgesamt summieren sich diese Strafen für den US-Konzern auf 2,5 Milliarden Euro.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Das Facebook mal wieder eine Strafe wegen Verletzung der DSGVO bekommen hat, beeindruckt kaum noch. Die folgende Information hingegen schon.</p>
+<p>Martin Hollandschreibt in <a href="https://www.heise.de/news/DSGVO-Rekordstrafe-gegen-Facebook-Meta-soll-1-2-Milliarden-Euro-Bussgeld-zahlen-9061436.html" title="DSGVO-Rekordstrafe gegen Facebook: Meta soll 1,2 Milliarden Euro Bußgeld zahlen" target="_blank" >DSGVO-Rekordstrafe gegen Facebook: Meta soll 1,2 Milliarden Euro Bußgeld zahlen</a> für heise.de:</p>
+<blockquote>
+<p>In der Liste der zehn höchsten DSGVO-Strafen nimmt die Facebook-Mutter Meta damit inzwischen sechs Plätze in den Top 10 ein, insgesamt summieren sich diese Strafen für den US-Konzern auf 2,5 Milliarden Euro.</p>
+</blockquote>
+<p>Was tun wir, wenn Konzerne immer wieder gegen geltendes Recht verstoße und Bußgelder nutzlos erscheinen?</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Selbstbestimmte digitale Identitäten</title>
+      <link>https://maik.io/notes/2022-05-14-selbstbestimmte-digitale-identitaeten/</link>
+      <pubDate>Sat, 14 May 2022 21:22:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2022-05-14-selbstbestimmte-digitale-identitaeten/</guid>
+      <description>&lt;p&gt;Ich finde den Artikel »&lt;a href=&#34;https://lilithwittmann.medium.com/mit-dem-personalausweis-zum-onlineshopping-wie-selbstbestimmt-sind-selbstbestimmte-identit%C3%A4ten-f096a5bdd55a&#34; title=&#34;Mit dem Personalausweis zum Onlineshopping: Wie selbstbestimmt sind “selbstbestimmte Identitäten”?&#34; target=&#34;_blank&#34; &gt;Mit dem Personalausweis zum Onlineshopping: Wie selbstbestimmt sind “selbstbestimmte Identitäten”?&lt;/a&gt;« von Lilith Wittmann besonders spannend, da er sehr anschaulich zusammenfasst, worüber in der öffentlichen Diskussion oft weniger klar kommuniziert wird. Er beleuchtet die Debatte um &amp;ldquo;selbstbestimmte digitale Identitäten&amp;rdquo; in Deutschland und der EU, erklärt die Funktionsweise der Technologie und zeigt deutlich auf, welche Risiken und Bedenken damit verbunden sind, insbesondere im Hinblick auf Datenschutz und individuelle Freiheiten im Internet. Der Text verdeutlicht, dass die Einführung dieser Identitäten zu einer umfassenden Überwachung führen könnte, was oft nicht ausreichend thematisiert wird.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Ich finde den Artikel »<a href="https://lilithwittmann.medium.com/mit-dem-personalausweis-zum-onlineshopping-wie-selbstbestimmt-sind-selbstbestimmte-identit%C3%A4ten-f096a5bdd55a" title="Mit dem Personalausweis zum Onlineshopping: Wie selbstbestimmt sind “selbstbestimmte Identitäten”?" target="_blank" >Mit dem Personalausweis zum Onlineshopping: Wie selbstbestimmt sind “selbstbestimmte Identitäten”?</a>« von Lilith Wittmann besonders spannend, da er sehr anschaulich zusammenfasst, worüber in der öffentlichen Diskussion oft weniger klar kommuniziert wird. Er beleuchtet die Debatte um &ldquo;selbstbestimmte digitale Identitäten&rdquo; in Deutschland und der EU, erklärt die Funktionsweise der Technologie und zeigt deutlich auf, welche Risiken und Bedenken damit verbunden sind, insbesondere im Hinblick auf Datenschutz und individuelle Freiheiten im Internet. Der Text verdeutlicht, dass die Einführung dieser Identitäten zu einer umfassenden Überwachung führen könnte, was oft nicht ausreichend thematisiert wird.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Das Richtige tun</title>
+      <link>https://maik.io/notes/2022-01-01-das-richtige-tun/</link>
+      <pubDate>Sat, 01 Jan 2022 17:56:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2022-01-01-das-richtige-tun/</guid>
+      <description>&lt;p&gt;Schon Vorsätze für das neue Jahr? Wie wäre es, wenn man Google ein paar weniger Daten von sich preisgibt?&lt;/p&gt;
+&lt;p&gt;Moritz Tremmel schrieb bereits am 11. Oktober 2021, wie man sich von Google-Diensten trennen kann.&lt;/p&gt;
+&lt;p&gt;Ein paar nützliche Tipps sind dabei.&lt;/p&gt;
+&lt;p&gt;Moritz Tremmel schreibt für &lt;a href=&#34;https://www.golem.de/news/datenschutz-google-weiss-fast-alles-aber-nicht-ueber-mich-2110-160155.html&#34; target=&#34;_blank&#34; &gt;Golem.de&lt;/a&gt;&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&amp;ldquo;2018 hat Google sein Motto geändert in &amp;lsquo;Do the Right Thing&amp;rsquo; - &amp;lsquo;Tu das Richtige&amp;rsquo;. Klingt eigentlich ganz nett. Bis man fünf Sekunden darüber nachdenkt. Das Richtige für wen?&amp;rdquo;, fragt Maximilian Mundt als Moritz Zimmermann in der Serie How to Sell Drugs Online (Fast). Damit trifft er den Punkt. Das Richtige tun &amp;hellip; für die Google-Nutzer? Für die Werbekunden? Oder für Leute, die künstliche Intelligenz für Kampfdrohnen brauchen?&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Schon Vorsätze für das neue Jahr? Wie wäre es, wenn man Google ein paar weniger Daten von sich preisgibt?</p>
+<p>Moritz Tremmel schrieb bereits am 11. Oktober 2021, wie man sich von Google-Diensten trennen kann.</p>
+<p>Ein paar nützliche Tipps sind dabei.</p>
+<p>Moritz Tremmel schreibt für <a href="https://www.golem.de/news/datenschutz-google-weiss-fast-alles-aber-nicht-ueber-mich-2110-160155.html" target="_blank" >Golem.de</a></p>
+<blockquote>
+<p>&ldquo;2018 hat Google sein Motto geändert in &lsquo;Do the Right Thing&rsquo; - &lsquo;Tu das Richtige&rsquo;. Klingt eigentlich ganz nett. Bis man fünf Sekunden darüber nachdenkt. Das Richtige für wen?&rdquo;, fragt Maximilian Mundt als Moritz Zimmermann in der Serie How to Sell Drugs Online (Fast). Damit trifft er den Punkt. Das Richtige tun &hellip; für die Google-Nutzer? Für die Werbekunden? Oder für Leute, die künstliche Intelligenz für Kampfdrohnen brauchen?</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Keinerlei Sicherungsmaßnahmen</title>
+      <link>https://maik.io/notes/2021-05-10-keinerlei-sicherungsmasnahmen/</link>
+      <pubDate>Mon, 10 May 2021 21:05:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2021-05-10-keinerlei-sicherungsmasnahmen/</guid>
+      <description>&lt;p&gt;Nachdem sich der Bundestag von den meisten Faxgeräten &lt;a href=&#34;https://www.sueddeutsche.de/politik/faxgeraete-bundestag-abschaffung-1.5175642&#34; target=&#34;_blank&#34; &gt;trennt&lt;/a&gt;, hat die Landesbeauftragte für Datenschutz der freien Hansestadt Bremen die Datenschutzeinstufung des Faxes &lt;a href=&#34;https://www.datenschutz.bremen.de/datenschutztipps/orientierungshilfen_und_handlungshilfen/telefax_ist_nicht_datenschutz_konform-16111&#34; target=&#34;_blank&#34; &gt;herabgesetzt&lt;/a&gt;.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Aufgrund dieser Umstände hat ein Fax hinsichtlich der Vertraulichkeit das gleiche Sicherheitsniveau wie eine unverschlüsselte E-Mail (welche oftmals mit der offen einsehbaren Postkarte verglichen wird). Fax-Dienste enthalten keinerlei Sicherungsmaßnahmen, um die Vertraulichkeit der Daten zu gewährleisten. Sie sind daher in der Regel nicht für die Übertragung personenbezogener Daten geeignet.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Nachdem sich der Bundestag von den meisten Faxgeräten <a href="https://www.sueddeutsche.de/politik/faxgeraete-bundestag-abschaffung-1.5175642" target="_blank" >trennt</a>, hat die Landesbeauftragte für Datenschutz der freien Hansestadt Bremen die Datenschutzeinstufung des Faxes <a href="https://www.datenschutz.bremen.de/datenschutztipps/orientierungshilfen_und_handlungshilfen/telefax_ist_nicht_datenschutz_konform-16111" target="_blank" >herabgesetzt</a>.</p>
+<blockquote>
+<p>Aufgrund dieser Umstände hat ein Fax hinsichtlich der Vertraulichkeit das gleiche Sicherheitsniveau wie eine unverschlüsselte E-Mail (welche oftmals mit der offen einsehbaren Postkarte verglichen wird). Fax-Dienste enthalten keinerlei Sicherungsmaßnahmen, um die Vertraulichkeit der Daten zu gewährleisten. Sie sind daher in der Regel nicht für die Übertragung personenbezogener Daten geeignet.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Nie Alexa genutzt</title>
+      <link>https://maik.io/notes/2018-12-20-nie-alexa-genutzt/</link>
+      <pubDate>Thu, 20 Dec 2018 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-12-20-nie-alexa-genutzt/</guid>
+      <description>&lt;p&gt;Nicht zum ersten Mal macht Amazons Alexa durch Sicherheitslecks auf sich aufmerksam. Diesmal tauchten fremde Aufnahmen in einer Datenauskunft aufgrund der DSGVO auf.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Das Problem: Der Kunde hat noch nie Alexa genutzt. Er teilte Amazon.de mit, dass die ZIP-Datei offensichtlich Alexa-Sprachaufzeichnungen eines ihm fremden Amazon-Kontos enthielt und bat um Auskunft dazu. Eine Antwort auf diese Mail erhielt er nie, allerdings führte kurze Zeit später der Download-Link ins Leere.  – Holger Bleich am &lt;a href=&#34;https://www.heise.de/newsticker/meldung/Amazon-gibt-intime-Sprachdateien-preis-4254716.html&#34; target=&#34;_blank&#34; &gt;20. Dezember 2018&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Nicht zum ersten Mal macht Amazons Alexa durch Sicherheitslecks auf sich aufmerksam. Diesmal tauchten fremde Aufnahmen in einer Datenauskunft aufgrund der DSGVO auf.</p>
+<blockquote>
+<p>Das Problem: Der Kunde hat noch nie Alexa genutzt. Er teilte Amazon.de mit, dass die ZIP-Datei offensichtlich Alexa-Sprachaufzeichnungen eines ihm fremden Amazon-Kontos enthielt und bat um Auskunft dazu. Eine Antwort auf diese Mail erhielt er nie, allerdings führte kurze Zeit später der Download-Link ins Leere.  – Holger Bleich am <a href="https://www.heise.de/newsticker/meldung/Amazon-gibt-intime-Sprachdateien-preis-4254716.html" target="_blank" >20. Dezember 2018</a></p>
+</blockquote>
+<p>Gruselig und gleichzeitig mahnend, öfter von seinem Recht auf Auskunft Gebrauch zu machen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Bekanntes Muster</title>
+      <link>https://maik.io/notes/2018-12-14-bekanntes-muster/</link>
+      <pubDate>Fri, 14 Dec 2018 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-12-14-bekanntes-muster/</guid>
+      <description>&lt;blockquote&gt;
+&lt;p&gt;Bekanntes Muster: Facebook sagt sorry und verspricht Verbesserung. Verbesserungen sind nicht zu sehen. – Markus Beckedahl am &lt;a href=&#34;https://twitter.com/netzpolitik/status/1073591729733976064&#34; target=&#34;_blank&#34; &gt;14. Dezember 2018&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<blockquote>
+<p>Bekanntes Muster: Facebook sagt sorry und verspricht Verbesserung. Verbesserungen sind nicht zu sehen. – Markus Beckedahl am <a href="https://twitter.com/netzpolitik/status/1073591729733976064" target="_blank" >14. Dezember 2018</a></p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Hintertüren in SuperMicro-Servern zurückzuziehen</title>
+      <link>https://maik.io/notes/2018-10-22-hinterturen-in-supermicro-servern-zuruckzuziehen/</link>
+      <pubDate>Mon, 22 Oct 2018 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-10-22-hinterturen-in-supermicro-servern-zuruckzuziehen/</guid>
+      <description>&lt;p&gt;Scheinbar ist an der Story mit den Spionagechips wirklich nichts dran. Nachdem die Führungsetage der betroffenen Unternehmen Bloomberg zum Dementi aufgefordert hat, liefert die Story noch mehr Potenzial für Verschwörungstheorien.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Apple-CEO Tim Cook machte den Anfang, nun springen ihm Amazons Cloudsparten-Chef Andy Jassy und SuperMicros-Vorstandsvorsitzender Charles Liang bei: Alle drei fordern die Finanznachrichtenagentur Bloomberg auf, ihre Story über angebliche Hardware-Hintertüren in SuperMicro-Servern zurückzuziehen. – Patrick Beuth am &lt;a href=&#34;http://www.spiegel.de/netzwelt/web/apple-amazon-supermicro-bloomberg-soll-spionage-story-zurueckziehen-a-1234648.html&#34; target=&#34;_blank&#34; &gt;23. Oktober 2018&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Scheinbar ist an der Story mit den Spionagechips wirklich nichts dran. Nachdem die Führungsetage der betroffenen Unternehmen Bloomberg zum Dementi aufgefordert hat, liefert die Story noch mehr Potenzial für Verschwörungstheorien.</p>
+<blockquote>
+<p>Apple-CEO Tim Cook machte den Anfang, nun springen ihm Amazons Cloudsparten-Chef Andy Jassy und SuperMicros-Vorstandsvorsitzender Charles Liang bei: Alle drei fordern die Finanznachrichtenagentur Bloomberg auf, ihre Story über angebliche Hardware-Hintertüren in SuperMicro-Servern zurückzuziehen. – Patrick Beuth am <a href="http://www.spiegel.de/netzwelt/web/apple-amazon-supermicro-bloomberg-soll-spionage-story-zurueckziehen-a-1234648.html" target="_blank" >23. Oktober 2018</a></p>
+</blockquote>
+<p><strong>Andere Beiträge zum Thema</strong></p>
+<ul>
+<li><a href="__GHOST_URL__/blog/direkt-auf-die-mainboards-geloetet" >Direkt auf die Mainboards gelötet</a></li>
+<li><a href="__GHOST_URL__/blog/fertigung-einzelner-chips" >Fertigung einzelner Chips</a></li>
+</ul>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>DSGVO-konforme WordPress-Website</title>
+      <link>https://maik.io/notes/2018-08-21-dsgvo-konformen-wordpresswebsite/</link>
+      <pubDate>Tue, 21 Aug 2018 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-08-21-dsgvo-konformen-wordpresswebsite/</guid>
+      <description>&lt;p&gt;Auf &lt;a href=&#34;https://www.heise.de/ix/meldung/DSGVO-Checkliste-WordPress-datenschutzkonform-einsetzen-4138135.html&#34; title=&#34;DSGVO-Checkliste: WordPress datenschutzkonform einsetzen&#34; target=&#34;_blank&#34; &gt;Heise&lt;/a&gt; gibt es eine wirklich gute Checkliste für WordPress-Blogs, die ihre Seite immer noch nicht DSGVO-konform bekommen haben, oder eine neue Seite anlegen wollen.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Bei all dem Aufwand, den der Betrieb einer DSGVO-konformen WordPress-Website verursacht, darf man nicht vergessen: &lt;strong&gt;Besserer Datenschutz hat seinen Preis.&lt;/strong&gt; Und wenn erst die DSGVO den einen oder anderen Webmaster dazu zwingt, sich damit auseinanderzusetzen, wohin seine Webseite welche Besucherdaten schickt, dann ist das gewiss kein Nachteil. – Ritchie Pettauer am &lt;a href=&#34;https://www.heise.de/ix/meldung/DSGVO-Checkliste-WordPress-datenschutzkonform-einsetzen-4138135.html&#34; target=&#34;_blank&#34; &gt;22.08.2018&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Auf <a href="https://www.heise.de/ix/meldung/DSGVO-Checkliste-WordPress-datenschutzkonform-einsetzen-4138135.html" title="DSGVO-Checkliste: WordPress datenschutzkonform einsetzen" target="_blank" >Heise</a> gibt es eine wirklich gute Checkliste für WordPress-Blogs, die ihre Seite immer noch nicht DSGVO-konform bekommen haben, oder eine neue Seite anlegen wollen.</p>
+<blockquote>
+<p>Bei all dem Aufwand, den der Betrieb einer DSGVO-konformen WordPress-Website verursacht, darf man nicht vergessen: <strong>Besserer Datenschutz hat seinen Preis.</strong> Und wenn erst die DSGVO den einen oder anderen Webmaster dazu zwingt, sich damit auseinanderzusetzen, wohin seine Webseite welche Besucherdaten schickt, dann ist das gewiss kein Nachteil. – Ritchie Pettauer am <a href="https://www.heise.de/ix/meldung/DSGVO-Checkliste-WordPress-datenschutzkonform-einsetzen-4138135.html" target="_blank" >22.08.2018</a></p>
+</blockquote>
+<p>Hier nun zum späteren Teilen oder erneuten Nachschlagen verewigt.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Automatisierte Eingabe von Befehlen</title>
+      <link>https://maik.io/notes/2018-08-20-automatisierte-eingabe-von-befehlen/</link>
+      <pubDate>Mon, 20 Aug 2018 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-08-20-automatisierte-eingabe-von-befehlen/</guid>
+      <description>&lt;p&gt;Der Sicherheitsforscher Vincent Yiu demonstriert eine Sicherheitslücke, bei der sich ein USB-Kabel zum Aufladen von Smartphones oder anderen Geräten als Tastatur an einem Computer anmeldet und beliebige Tastaturbefehle ausführen kann.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Die Kabel verfügen über eine alternative Firmware und melden sich als Eingabeinterface (HID) an Computern an. Anschließend könnte eine automatisierte Eingabe von Befehlen einen Trojaner installieren, führt Yiu in einem Blogeintrag aus. – Dennis Schirrmacher am &lt;a href=&#34;https://www.heise.de/security/meldung/USBHarpoon-Gefaehrliche-USB-Ladekabel-vorgestellt-4142285.html&#34; target=&#34;_blank&#34; &gt;21.08.2018&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;In &lt;a href=&#34;https://vincentyiu.co.uk/usbninja/&#34; target=&#34;_blank&#34; &gt;seinem Blogpost&lt;/a&gt; demonstriert er das Ganze auch noch mal in einem Video.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Der Sicherheitsforscher Vincent Yiu demonstriert eine Sicherheitslücke, bei der sich ein USB-Kabel zum Aufladen von Smartphones oder anderen Geräten als Tastatur an einem Computer anmeldet und beliebige Tastaturbefehle ausführen kann.</p>
+<blockquote>
+<p>Die Kabel verfügen über eine alternative Firmware und melden sich als Eingabeinterface (HID) an Computern an. Anschließend könnte eine automatisierte Eingabe von Befehlen einen Trojaner installieren, führt Yiu in einem Blogeintrag aus. – Dennis Schirrmacher am <a href="https://www.heise.de/security/meldung/USBHarpoon-Gefaehrliche-USB-Ladekabel-vorgestellt-4142285.html" target="_blank" >21.08.2018</a></p>
+</blockquote>
+<p>In <a href="https://vincentyiu.co.uk/usbninja/" target="_blank" >seinem Blogpost</a> demonstriert er das Ganze auch noch mal in einem Video.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Mitschneiden von Bluetooth-Low-Energy-Verbindungen</title>
+      <link>https://maik.io/notes/2018-08-14-mitschneiden-von-bluetooth-low-energy-verbindungen/</link>
+      <pubDate>Tue, 14 Aug 2018 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-08-14-mitschneiden-von-bluetooth-low-energy-verbindungen/</guid>
+      <description>&lt;p&gt;Bluetooth ist unsicher. Einfache Software macht es noch mal unsicherer.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Der französische Hacker Damien Cauquil hat mit Btlejack ein neues, leistungsfähigeres Open-Source-Tool zum Mitschneiden von Bluetooth-Low-Energy-Verbindungen (BLE) vorgestellt. – Uli Ries am &lt;a href=&#34;https://www.heise.de/newsticker/meldung/Btlejack-Neues-Gratis-Tool-zum-Belauschen-von-Bluetooth-Verbindungen-4134142.html&#34; target=&#34;_blank&#34; &gt;13. Aug 2018&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Bluetooth ist unsicher. Einfache Software macht es noch mal unsicherer.</p>
+<blockquote>
+<p>Der französische Hacker Damien Cauquil hat mit Btlejack ein neues, leistungsfähigeres Open-Source-Tool zum Mitschneiden von Bluetooth-Low-Energy-Verbindungen (BLE) vorgestellt. – Uli Ries am <a href="https://www.heise.de/newsticker/meldung/Btlejack-Neues-Gratis-Tool-zum-Belauschen-von-Bluetooth-Verbindungen-4134142.html" target="_blank" >13. Aug 2018</a></p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

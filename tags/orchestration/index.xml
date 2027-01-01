@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>orchestration on maik.io</title>
+    <link>https://maik.io/tags/orchestration/</link>
+    <description>Recent content in orchestration on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Thu, 15 Jan 2026 21:45:30 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/orchestration/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Too complex</title>
+      <link>https://maik.io/notes/2026-01-15-too-complex/</link>
+      <pubDate>Thu, 15 Jan 2026 21:45:30 +0100</pubDate>
+      <guid>https://maik.io/notes/2026-01-15-too-complex/</guid>
+      <description>&lt;p&gt;Der Text bezieht sich auf eine Studie, die zeigt, dass die meisten Unternehmen ihre Prozesse mit KI nicht optimieren konnten.&lt;/p&gt;
+&lt;p&gt;O&amp;rsquo;Ryan Johnson schreibt in »&lt;a href=&#34;https://www.theregister.com/2026/01/15/half_ai_projects_shelved/&#34; title=&#34;Over half of enterprise AI stalls on infrastructure mess&#34; target=&#34;_blank&#34; &gt;Over half of enterprise AI stalls on infrastructure mess&lt;/a&gt;« für theregister.com:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;About two-thirds of the 600 IT and business decision-makers surveyed at US enterprises with 1,000 or more employees said their AI environments are too complex to manage.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Der Text bezieht sich auf eine Studie, die zeigt, dass die meisten Unternehmen ihre Prozesse mit KI nicht optimieren konnten.</p>
+<p>O&rsquo;Ryan Johnson schreibt in »<a href="https://www.theregister.com/2026/01/15/half_ai_projects_shelved/" title="Over half of enterprise AI stalls on infrastructure mess" target="_blank" >Over half of enterprise AI stalls on infrastructure mess</a>« für theregister.com:</p>
+<blockquote>
+<p>About two-thirds of the 600 IT and business decision-makers surveyed at US enterprises with 1,000 or more employees said their AI environments are too complex to manage.</p>
+</blockquote>
+<p>[…]</p>
+<blockquote>
+<p>This isn’t the first study that has found AI projects coming up short in the enterprise. MIT’s widely cited Project NANDA found 95 percent of organizations are seeing zero measurable return from their generative AI investments. Gartner predicted that more than 40 percent of agentic AI projects will be canceled by the end of 2027. Forrester found that 25 percent of planned AI spend would be delayed into 2027, as only 15 percent of AI decision-makers reported an EBITDA lift for their organization.</p>
+</blockquote>
+<p>KI lässt sich an einzelnen Stellen sinnvoll einsetzen. Das erfordert einen sehr gezielten Einsatz und laufende Gegenprüfungen. Der Ansatz, alle Prozesse einzubeziehen und nur das gewünschte Ergebnis zu formulieren, funktioniert nicht. Die Technologie ist von ihrem Aufbau her nicht vollständig kontrollierbar.</p>
+<p>Vor diesem Hintergrund stellt sich die Frage nach einer tragfähigen Antwort auf den Fachkräftemangel neu. Migration rückt dabei erneut in den Fokus.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Huge source of technical debt</title>
+      <link>https://maik.io/notes/2025-07-13-huge-source-of-technical-debt/</link>
+      <pubDate>Sun, 13 Jul 2025 19:05:02 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-07-13-huge-source-of-technical-debt/</guid>
+      <description>&lt;p&gt;Darryl K. Taft zitiert in »&lt;a href=&#34;https://thenewstack.io/no-code-is-dead/&#34; title=&#34;No Code Is Dead&#34; target=&#34;_blank&#34; &gt;No Code Is Dead&lt;/a&gt;« David Mytton, CEO von Arcjet für thenewstack.io&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;I expect GenAI to make building these apps a lot faster and easier, but it’s still going to make a technical mess. Vibe coding internal apps is going to be a huge source of technical debt in the coming years!&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;In der öffentlichen Verwaltung gilt Low-Code und No-Code oft als Heilsbringer für den zunehmende Notwendigkeit zur Automatisierung um den demographischen Wandel etwas entgegen setzen zu können. Doch dieser Ansatz ist schon jetzt nicht mehr zeitgemäß. Der Artikel zeigt, warum No-Code schon heute überholt ist und welche Herausforderungen in Zukunft auf uns warten.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Darryl K. Taft zitiert in »<a href="https://thenewstack.io/no-code-is-dead/" title="No Code Is Dead" target="_blank" >No Code Is Dead</a>« David Mytton, CEO von Arcjet für thenewstack.io</p>
+<blockquote>
+<p>I expect GenAI to make building these apps a lot faster and easier, but it’s still going to make a technical mess. Vibe coding internal apps is going to be a huge source of technical debt in the coming years!</p>
+</blockquote>
+<p>In der öffentlichen Verwaltung gilt Low-Code und No-Code oft als Heilsbringer für den zunehmende Notwendigkeit zur Automatisierung um den demographischen Wandel etwas entgegen setzen zu können. Doch dieser Ansatz ist schon jetzt nicht mehr zeitgemäß. Der Artikel zeigt, warum No-Code schon heute überholt ist und welche Herausforderungen in Zukunft auf uns warten.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

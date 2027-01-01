@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>injection on maik.io</title>
+    <link>https://maik.io/tags/injection/</link>
+    <description>Recent content in injection on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Fri, 07 Nov 2025 20:57:28 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/injection/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>92 %</title>
+      <link>https://maik.io/notes/2025-11-07-92-prozent/</link>
+      <pubDate>Fri, 07 Nov 2025 20:57:28 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-11-07-92-prozent/</guid>
+      <description>&lt;p&gt;Die Untersuchung »&lt;a href=&#34;https://arxiv.org/pdf/2511.03247&#34; target=&#34;_blank&#34; &gt;Death by a Thousand Prompts: Open Model Vulnerability Analysis&lt;/a&gt;« von Cisco zeigt, dass sogenannte Multi-Turn-Jailbreaks bei offenen KI-Modellen (Open-Weight-LLMs) in bis zu 92 % der Fälle erfolgreich sind und damit gravierende Sicherheitslücken in deren Architektur offenlegen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Die Untersuchung »<a href="https://arxiv.org/pdf/2511.03247" target="_blank" >Death by a Thousand Prompts: Open Model Vulnerability Analysis</a>« von Cisco zeigt, dass sogenannte Multi-Turn-Jailbreaks bei offenen KI-Modellen (Open-Weight-LLMs) in bis zu 92 % der Fälle erfolgreich sind und damit gravierende Sicherheitslücken in deren Architektur offenlegen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

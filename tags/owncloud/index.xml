@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>owncloud on maik.io</title>
+    <link>https://maik.io/tags/owncloud/</link>
+    <description>Recent content in owncloud on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Sat, 21 Mar 2026 11:09:55 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/owncloud/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>DietPi</title>
+      <link>https://maik.io/notes/2026-03-21-dietpi/</link>
+      <pubDate>Sat, 21 Mar 2026 11:09:55 +0100</pubDate>
+      <guid>https://maik.io/notes/2026-03-21-dietpi/</guid>
+      <description>&lt;p&gt;»&lt;a href=&#34;https://dietpi.com/&#34; title=&#34;DietPi - Lightweight justice for your SBC!&#34; target=&#34;_blank&#34; &gt;DietPi&lt;/a&gt;« kannte ich schon aus den frühen Tagen des Raspberry Pi und war mir zwischenzeitlich nicht mehr präsent. Daher  soll hier noch einmal erwähnt werden. Es handelt sich um eine schlanke Linux-Distribution, die ursprünglich für den Raspberry Pi entwickelt wurde. Inzwischen läuft sie auch auf anderer Hardware.&lt;/p&gt;
+&lt;p&gt;DietPi ermöglicht es, verbreitete Dienste schnell zu installieren. Das ist besonders dort sinnvoll, wo webbasierte Open-Source-Software in kleinen Organisationen oder im privaten Umfeld eingesetzt wird.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>»<a href="https://dietpi.com/" title="DietPi - Lightweight justice for your SBC!" target="_blank" >DietPi</a>« kannte ich schon aus den frühen Tagen des Raspberry Pi und war mir zwischenzeitlich nicht mehr präsent. Daher  soll hier noch einmal erwähnt werden. Es handelt sich um eine schlanke Linux-Distribution, die ursprünglich für den Raspberry Pi entwickelt wurde. Inzwischen läuft sie auch auf anderer Hardware.</p>
+<p>DietPi ermöglicht es, verbreitete Dienste schnell zu installieren. Das ist besonders dort sinnvoll, wo webbasierte Open-Source-Software in kleinen Organisationen oder im privaten Umfeld eingesetzt wird.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

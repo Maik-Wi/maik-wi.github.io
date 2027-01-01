@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>anne-béatrice clasmann on maik.io</title>
+    <link>https://maik.io/tags/anne-b%C3%A9atrice-clasmann/</link>
+    <description>Recent content in anne-béatrice clasmann on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Tue, 12 Aug 2025 18:28:45 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/anne-b%C3%A9atrice-clasmann/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Kontrollfrage nicht trivial</title>
+      <link>https://maik.io/notes/2025-08-12-kontrollfrage-nicht-trivial/</link>
+      <pubDate>Tue, 12 Aug 2025 18:28:45 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-08-12-kontrollfrage-nicht-trivial/</guid>
+      <description>&lt;p&gt;Anne-Béatrice Clasmann schreibt in »&lt;a href=&#34;https://www.heise.de/news/BSI-Praesidentin-Digitale-Souveraenitaet-fuer-Deutschland-vorerst-unerreichbar-10517756.html?seite=all&#34; title=&#34;BSI-Präsidentin: Digitale Souveränität für Deutschland vorerst unerreichbar&#34; target=&#34;_blank&#34; &gt;BSI-Präsidentin: Digitale Souveränität für Deutschland vorerst unerreichbar&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Gleichzeitig gehe es darum, zu kontrollieren, was an Steuerbefehlen hineinkommt. „Denn theoretisch wäre es ja sonst möglich, alle Clouds, alle Solarpanels oder alle Elektrofahrzeuge eines Herstellers auf einen Schlag abzustellen.“ Da es aber sehr wohl Zugänge für Updates geben müsse, sei die Kontrollfrage nicht trivial. Das BSI kümmere sich daher intensiv um dieses Thema.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Anne-Béatrice Clasmann schreibt in »<a href="https://www.heise.de/news/BSI-Praesidentin-Digitale-Souveraenitaet-fuer-Deutschland-vorerst-unerreichbar-10517756.html?seite=all" title="BSI-Präsidentin: Digitale Souveränität für Deutschland vorerst unerreichbar" target="_blank" >BSI-Präsidentin: Digitale Souveränität für Deutschland vorerst unerreichbar</a>« für heise.de:</p>
+<blockquote>
+<p>Gleichzeitig gehe es darum, zu kontrollieren, was an Steuerbefehlen hineinkommt. „Denn theoretisch wäre es ja sonst möglich, alle Clouds, alle Solarpanels oder alle Elektrofahrzeuge eines Herstellers auf einen Schlag abzustellen.“ Da es aber sehr wohl Zugänge für Updates geben müsse, sei die Kontrollfrage nicht trivial. Das BSI kümmere sich daher intensiv um dieses Thema.</p>
+</blockquote>
+<p>Es stimmt, Europa kann nicht von heute auf morgen vollständige digitale Souveränität erreichen. Dafür haben wir uns zu lange in Abhängigkeiten begeben und oft nicht über die Folgen nachgedacht.</p>
+<p>Es geht nicht darum, alle außereuropäischen Lösungen zu verbannen. Entscheidend ist, ein funktionierendes Fallback zu haben, um nicht erpressbar zu sein. Wir müssen jederzeit schnell und unkompliziert von Anbieter A zu Anbieter B wechseln können. Daten müssen sich problemlos exportieren lassen, besonders dann, wenn ein Handelspartner untragbare Bedingungen stellt oder die politische Lage es erzwingt.</p>
+<p>Wenn das gegeben ist, kann man abwägen, welchen Anbieter man wählt und ob das Risiko eines nicht europäischen Dienstes den Preis wert ist.</p>
+<p>Mein Lieblingsbeispiel dafür, wie es nicht laufen sollte, ist Delos. Die Server stehen zwar in Deutschland und vielleicht bekommt man sogar Quellcode und Zugangsrechte. Trotzdem lässt sich nicht sicherstellen, wer wirklich Zugriff hat. Außerdem ist es nur mit unverhältnismäßigem Aufwand möglich, die eigenen Daten herauszubekommen.</p>
+<p>Am Ende bedeutet digitale Souveränität fast immer offene Datenformate. Open Source bringt diese automatisch mit und ist deshalb ein zentraler Baustein für digitale Unabhängigkeit.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

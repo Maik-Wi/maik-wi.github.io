@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>engine on maik.io</title>
+    <link>https://maik.io/tags/engine/</link>
+    <description>Recent content in engine on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Tue, 13 Oct 2026 19:20:19 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/engine/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Ein Experiment</title>
+      <link>https://maik.io/notes/2026-10-13-ein-xperiment/</link>
+      <pubDate>Tue, 13 Oct 2026 19:20:19 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-10-13-ein-xperiment/</guid>
+      <description>&lt;p&gt;Udo M. schreibt in »&lt;a href=&#34;https://gnulinux.ch/artcraft-baut-mit-ki-und-viel-momentum-eine-offene-anwendungssuite&#34; title=&#34;ArtCraft baut mit KI und viel Momentum eine offene Anwendungssuite&#34; target=&#34;_blank&#34; &gt;ArtCraft baut mit KI und viel Momentum eine offene Anwendungssuite&lt;/a&gt;« für gnulinux.ch:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;ArtCraft ist damit weniger ein fertiger Adobe-Ersatz als ein Experiment über die neue Ökonomie der Softwareentwicklung. Die These lautet: Wenn KI-Agenten den Großteil der ersten Implementierung übernehmen, verschiebt sich der Engpass von „Code schreiben“ zu Spezifikation, Architektur, Testabdeckung, Wartung und dem ausdauernden Testen ungewöhnlicher Anwendungsfälle.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Udo M. schreibt in »<a href="https://gnulinux.ch/artcraft-baut-mit-ki-und-viel-momentum-eine-offene-anwendungssuite" title="ArtCraft baut mit KI und viel Momentum eine offene Anwendungssuite" target="_blank" >ArtCraft baut mit KI und viel Momentum eine offene Anwendungssuite</a>« für gnulinux.ch:</p>
+<blockquote>
+<p>ArtCraft ist damit weniger ein fertiger Adobe-Ersatz als ein Experiment über die neue Ökonomie der Softwareentwicklung. Die These lautet: Wenn KI-Agenten den Großteil der ersten Implementierung übernehmen, verschiebt sich der Engpass von „Code schreiben“ zu Spezifikation, Architektur, Testabdeckung, Wartung und dem ausdauernden Testen ungewöhnlicher Anwendungsfälle.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Graphite</title>
+      <link>https://maik.io/notes/2025-11-08-graphite/</link>
+      <pubDate>Sat, 08 Nov 2025 11:45:16 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-11-08-graphite/</guid>
+      <description>&lt;p&gt;Lange keine Open-Source-Software hier notiert. Das will ich künftig wieder regelmäßiger tun. Den anfangt macht der Grafikeditor »&lt;a href=&#34;https://github.com/GraphiteEditor/Graphite&#34; title=&#34;GitHub - GraphiteEditor/Graphite: An open source graphics editor for 2025: comprehensive 2D content creation tool suite for graphic design, digital art, and interactive real-time motion graphics — featuring node-based procedural editing&#34; target=&#34;_blank&#34; &gt;Graphite&lt;/a&gt;«.&lt;/p&gt;
+&lt;p&gt;Graphite ist eine freie Software für Grafikbearbeitung. Sie unterstützt sowohl Vektor- als auch Rastergrafiken und eignet sich auch für die Erstellung von Animationen. Das Besondere an Graphite ist der nicht-destruktive Arbeitsablauf. Änderungen lassen sich jederzeit anpassen, ohne das Original zu verändern. Die Bearbeitung erfolgt über ein nodebasiertes System, bei dem grafische Elemente über Verbindungen gesteuert und kombiniert werden. Damit verfolgt das Projekt das Ziel, mehr als ein klassischer Grafikeditor zu sein und Werkzeuge für Design, Malerei, Animation und Effekte in einer Plattform zu vereinen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Lange keine Open-Source-Software hier notiert. Das will ich künftig wieder regelmäßiger tun. Den anfangt macht der Grafikeditor »<a href="https://github.com/GraphiteEditor/Graphite" title="GitHub - GraphiteEditor/Graphite: An open source graphics editor for 2025: comprehensive 2D content creation tool suite for graphic design, digital art, and interactive real-time motion graphics — featuring node-based procedural editing" target="_blank" >Graphite</a>«.</p>
+<p>Graphite ist eine freie Software für Grafikbearbeitung. Sie unterstützt sowohl Vektor- als auch Rastergrafiken und eignet sich auch für die Erstellung von Animationen. Das Besondere an Graphite ist der nicht-destruktive Arbeitsablauf. Änderungen lassen sich jederzeit anpassen, ohne das Original zu verändern. Die Bearbeitung erfolgt über ein nodebasiertes System, bei dem grafische Elemente über Verbindungen gesteuert und kombiniert werden. Damit verfolgt das Projekt das Ziel, mehr als ein klassischer Grafikeditor zu sein und Werkzeuge für Design, Malerei, Animation und Effekte in einer Plattform zu vereinen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>oh my Posh</title>
+      <link>https://maik.io/notes/2024-07-10-oh-my-posh/</link>
+      <pubDate>Wed, 10 Jul 2024 17:42:33 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-07-10-oh-my-posh/</guid>
+      <description>&lt;p&gt;Wer mit &lt;code&gt;starship&lt;/code&gt;&lt;sup id=&#34;fnref:1&#34;&gt;&lt;a href=&#34;#fn:1&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;1&lt;/a&gt;&lt;/sup&gt; oder &lt;code&gt;oh my zsh&lt;/code&gt;&lt;sup id=&#34;fnref:2&#34;&gt;&lt;a href=&#34;#fn:2&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;2&lt;/a&gt;&lt;/sup&gt; nichts anfangen kann, findet vielleicht mit &lt;code&gt;oh my Posh&lt;/code&gt;&lt;sup id=&#34;fnref:3&#34;&gt;&lt;a href=&#34;#fn:3&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;3&lt;/a&gt;&lt;/sup&gt; eine bessere Alternative.&lt;/p&gt;
+&lt;p&gt;Es gibt mehrere vordefinierte Themes, mit denen der Prompt in wenigen Sekunden angepasst werden kann. Das Programm ist kompatibel mit &lt;code&gt;BASH&lt;/code&gt;, &lt;code&gt;PowerShell&lt;/code&gt;, &lt;code&gt;CMD&lt;/code&gt;, &lt;code&gt;Fish&lt;/code&gt;, &lt;code&gt;Zsh&lt;/code&gt; und &lt;code&gt;nushell&lt;/code&gt;. Es ist in &lt;code&gt;Go&lt;/code&gt; geschrieben und kann auf GNU/Linux, macOS, Windows und Termux (Android) installiert werden.&lt;/p&gt;
+&lt;p&gt;Natürlich &lt;a href=&#34;https://github.com/jandedobbeleer/oh-my-posh&#34; target=&#34;_blank&#34; &gt;ist auch diese engine open source&lt;/a&gt;.&lt;/p&gt;
+&lt;div class=&#34;footnotes&#34; role=&#34;doc-endnotes&#34;&gt;
+&lt;hr&gt;
+&lt;ol&gt;
+&lt;li id=&#34;fn:1&#34;&gt;
+&lt;p&gt;&lt;a href=&#34;https://starship.rs/&#34; target=&#34;_blank&#34; &gt;https://starship.rs/&lt;/a&gt;&amp;#160;&lt;a href=&#34;#fnref:1&#34; class=&#34;footnote-backref&#34; role=&#34;doc-backlink&#34;&gt;&amp;#x21a9;&amp;#xfe0e;&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li id=&#34;fn:2&#34;&gt;
+&lt;p&gt;&lt;a href=&#34;https://ohmyz.sh&#34; target=&#34;_blank&#34; &gt;https://ohmyz.sh&lt;/a&gt;&amp;#160;&lt;a href=&#34;#fnref:2&#34; class=&#34;footnote-backref&#34; role=&#34;doc-backlink&#34;&gt;&amp;#x21a9;&amp;#xfe0e;&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li id=&#34;fn:3&#34;&gt;
+&lt;p&gt;&lt;a href=&#34;https://ohmyposh.dev/&#34; target=&#34;_blank&#34; &gt;https://ohmyposh.dev/&lt;/a&gt;&amp;#160;&lt;a href=&#34;#fnref:3&#34; class=&#34;footnote-backref&#34; role=&#34;doc-backlink&#34;&gt;&amp;#x21a9;&amp;#xfe0e;&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ol&gt;
+&lt;/div&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Wer mit <code>starship</code><sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup> oder <code>oh my zsh</code><sup id="fnref:2"><a href="#fn:2" class="footnote-ref" role="doc-noteref">2</a></sup> nichts anfangen kann, findet vielleicht mit <code>oh my Posh</code><sup id="fnref:3"><a href="#fn:3" class="footnote-ref" role="doc-noteref">3</a></sup> eine bessere Alternative.</p>
+<p>Es gibt mehrere vordefinierte Themes, mit denen der Prompt in wenigen Sekunden angepasst werden kann. Das Programm ist kompatibel mit <code>BASH</code>, <code>PowerShell</code>, <code>CMD</code>, <code>Fish</code>, <code>Zsh</code> und <code>nushell</code>. Es ist in <code>Go</code> geschrieben und kann auf GNU/Linux, macOS, Windows und Termux (Android) installiert werden.</p>
+<p>Natürlich <a href="https://github.com/jandedobbeleer/oh-my-posh" target="_blank" >ist auch diese engine open source</a>.</p>
+<div class="footnotes" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn:1">
+<p><a href="https://starship.rs/" target="_blank" >https://starship.rs/</a>&#160;<a href="#fnref:1" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+<li id="fn:2">
+<p><a href="https://ohmyz.sh" target="_blank" >https://ohmyz.sh</a>&#160;<a href="#fnref:2" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+<li id="fn:3">
+<p><a href="https://ohmyposh.dev/" target="_blank" >https://ohmyposh.dev/</a>&#160;<a href="#fnref:3" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+</ol>
+</div>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

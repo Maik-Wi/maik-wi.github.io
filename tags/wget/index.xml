@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>wget on maik.io</title>
+    <link>https://maik.io/tags/wget/</link>
+    <description>Recent content in wget on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Thu, 22 Apr 2021 19:04:00 +0000</lastBuildDate>
+    <atom:link href="https://maik.io/tags/wget/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>wget</title>
+      <link>https://maik.io/notes/2021-04-22-wget/</link>
+      <pubDate>Thu, 22 Apr 2021 19:04:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2021-04-22-wget/</guid>
+      <description>&lt;p&gt;Wie legt man beim Terminalbefehl &lt;code&gt;wget&lt;/code&gt; den Dateinamen fest?&lt;br&gt;
+Einfach ein &lt;code&gt;-O dateiname.txt&lt;/code&gt; an den Befehl hängen.&lt;/p&gt;
+&lt;p&gt;Beispiel:&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-sh&#34; data-lang=&#34;sh&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;wget http://example.com/file.txt -O dateinamen.txt
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;small&gt;Thank you &lt;a href=&#34;https://stackoverflow.com/questions/16678487/wget-command-to-download-a-file-and-save-as-a-different-filename&#34; target=&#34;_blank&#34; &gt;Mechanical snail&lt;/a&gt;&lt;/small&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Wie legt man beim Terminalbefehl <code>wget</code> den Dateinamen fest?<br>
+Einfach ein <code>-O dateiname.txt</code> an den Befehl hängen.</p>
+<p>Beispiel:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-sh" data-lang="sh"><span class="line"><span class="cl">wget http://example.com/file.txt -O dateinamen.txt
+</span></span></code></pre></div><small>Thank you <a href="https://stackoverflow.com/questions/16678487/wget-command-to-download-a-file-and-save-as-a-different-filename" target="_blank" >Mechanical snail</a></small>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

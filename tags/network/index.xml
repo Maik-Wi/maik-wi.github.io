@@ -1,0 +1,419 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>network on maik.io</title>
+    <link>https://maik.io/tags/network/</link>
+    <description>Recent content in network on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Fri, 27 Feb 2026 19:12:21 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/network/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Magenta AI Call</title>
+      <link>https://maik.io/notes/2026-02-27-magenta-ai-call/</link>
+      <pubDate>Fri, 27 Feb 2026 19:12:21 +0100</pubDate>
+      <guid>https://maik.io/notes/2026-02-27-magenta-ai-call/</guid>
+      <description>&lt;p&gt;Mike Faust schreibt in »&lt;a href=&#34;https://www.golem.de/news/magenta-ai-call-assistant-telekom-plant-ki-assistenten-im-mobilfunknetz-2602-205930.html&#34; title=&#34;Magenta AI Call Assistant: Telekom plant KI-Assistenten im Mobilfunknetz - Golem.de - Golem&#34; target=&#34;_blank&#34; &gt;Magenta AI Call Assistant: Telekom plant KI-Assistenten im Mobilfunknetz - Golem.de&lt;/a&gt;« für golem.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Der Magenta AI Call Assistant soll im Gespräch durch den Sprachbefehl Hey Magenta aktiviert werden und Fragen der Teilnehmer beantworten können. Da die KI-Funktion ins Mobilfunknetz integriert werde, sei keine App nötig, hieß es weiter. Dies garantiere, dass der Assistent geräteunabhängig funktioniere und auch kein Smartphone benötigt werde, solange das Gespräch im Telekom-Netz stattfinde.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Mike Faust schreibt in »<a href="https://www.golem.de/news/magenta-ai-call-assistant-telekom-plant-ki-assistenten-im-mobilfunknetz-2602-205930.html" title="Magenta AI Call Assistant: Telekom plant KI-Assistenten im Mobilfunknetz - Golem.de - Golem" target="_blank" >Magenta AI Call Assistant: Telekom plant KI-Assistenten im Mobilfunknetz - Golem.de</a>« für golem.de:</p>
+<blockquote>
+<p>Der Magenta AI Call Assistant soll im Gespräch durch den Sprachbefehl Hey Magenta aktiviert werden und Fragen der Teilnehmer beantworten können. Da die KI-Funktion ins Mobilfunknetz integriert werde, sei keine App nötig, hieß es weiter. Dies garantiere, dass der Assistent geräteunabhängig funktioniere und auch kein Smartphone benötigt werde, solange das Gespräch im Telekom-Netz stattfinde.</p>
+</blockquote>
+<p>Das kann nur funktionieren, wenn keine KI dauerhaft zuhört. Zum einen frage ich mich wie das mit dem Telekommunikationsgesetzt einhergehen soll und anderseits wo ich dem widersprechen kann.
+In jedenfalls ist das wieder eine Schnapsidee die viel Geld verbrennt.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Feature File</title>
+      <link>https://maik.io/notes/2025-11-20-feature-file/</link>
+      <pubDate>Thu, 20 Nov 2025 13:47:16 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-11-20-feature-file/</guid>
+      <description>&lt;p&gt;Die Lage der digitalen Souveränität ist absurder, als man denkt. Ein Teil der Infrastruktur großer Techkonzerne läuft nicht nur über Cloudflare, sondern hängt faktisch an einem einzelnen Menschen, der die Updates einspielt. Ein globales System mit Milliarden Nutzern, gestützt von genau einer Datei.&lt;/p&gt;
+&lt;p&gt;Tagesspiegel Background schreibt in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/update-fehler-legte-cloudflare-lahm&#34; title=&#34;Ausfall am Dienstag: Update-Fehler legte Cloudflare lahm - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;Ausfall am Dienstag: Update-Fehler legte Cloudflare lahm&lt;/a&gt;«:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Das sogenannte „Feature File“ verdoppelte sich in der Größe und wurde anschließend auf alle Server des globalen Cloudflare-Netzes verteilt. Die Software, die den Datenverkehr durch das Netzwerk leitet, konnte die unerwartet große Datei jedoch nicht verarbeiten und stürzte ab. In der Folge kam es zu weitreichenden Störungen – unter anderem bei X, ChatGPT, Energie- und Verkehrsbehörden in den USA sowie bei zahlreichen Konzernen und öffentlichen Diensten.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Die Lage der digitalen Souveränität ist absurder, als man denkt. Ein Teil der Infrastruktur großer Techkonzerne läuft nicht nur über Cloudflare, sondern hängt faktisch an einem einzelnen Menschen, der die Updates einspielt. Ein globales System mit Milliarden Nutzern, gestützt von genau einer Datei.</p>
+<p>Tagesspiegel Background schreibt in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/update-fehler-legte-cloudflare-lahm" title="Ausfall am Dienstag: Update-Fehler legte Cloudflare lahm - Tagesspiegel Background" target="_blank" >Ausfall am Dienstag: Update-Fehler legte Cloudflare lahm</a>«:</p>
+<blockquote>
+<p>Das sogenannte „Feature File“ verdoppelte sich in der Größe und wurde anschließend auf alle Server des globalen Cloudflare-Netzes verteilt. Die Software, die den Datenverkehr durch das Netzwerk leitet, konnte die unerwartet große Datei jedoch nicht verarbeiten und stürzte ab. In der Folge kam es zu weitreichenden Störungen – unter anderem bei X, ChatGPT, Energie- und Verkehrsbehörden in den USA sowie bei zahlreichen Konzernen und öffentlichen Diensten.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Zunehmender gesellschaftlicher Spaltung</title>
+      <link>https://maik.io/notes/2025-10-29-zunehmender-gesellschaftlicher-spaltung/</link>
+      <pubDate>Wed, 29 Oct 2025 08:35:53 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-10-29-zunehmender-gesellschaftlicher-spaltung/</guid>
+      <description>&lt;p&gt;Das Complexity Science Hub in Wien hat eine Studie vorgestellt, die einen Zusammenhang zwischen größeren Freundeskreisen und zunehmender gesellschaftlicher Spaltung sieht. Die Forschenden vermuten, dass mehr soziale Kontakte auch mehr Konflikte bedeuten können – weil wir weniger tolerant werden, wenn es genug Alternativen gibt. Ich habe die Studie selbst nicht gelesen, nur die &lt;a href=&#34;https://csh.ac.at/news/researchers-find-possible-cause-for-increasing-polarization/&#34; title=&#34;Researchers Find Possible Cause For Increasing Polarization&#34; target=&#34;_blank&#34; &gt;Pressemitteilung&lt;/a&gt; und den Bericht bei &lt;a href=&#34;https://www.golem.de/news/studie-sind-mehr-freunde-schuld-an-gesellschaftlicher-spaltung-2510-201592.html&#34; title=&#34;Sind mehr Freunde schuld an gesellschaftlicher Spaltung?&#34; target=&#34;_blank&#34; &gt;Golem.de&lt;/a&gt;. Ganz überzeugt bin ich noch nicht, aber der Gedanke ist interessant.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Das Complexity Science Hub in Wien hat eine Studie vorgestellt, die einen Zusammenhang zwischen größeren Freundeskreisen und zunehmender gesellschaftlicher Spaltung sieht. Die Forschenden vermuten, dass mehr soziale Kontakte auch mehr Konflikte bedeuten können – weil wir weniger tolerant werden, wenn es genug Alternativen gibt. Ich habe die Studie selbst nicht gelesen, nur die <a href="https://csh.ac.at/news/researchers-find-possible-cause-for-increasing-polarization/" title="Researchers Find Possible Cause For Increasing Polarization" target="_blank" >Pressemitteilung</a> und den Bericht bei <a href="https://www.golem.de/news/studie-sind-mehr-freunde-schuld-an-gesellschaftlicher-spaltung-2510-201592.html" title="Sind mehr Freunde schuld an gesellschaftlicher Spaltung?" target="_blank" >Golem.de</a>. Ganz überzeugt bin ich noch nicht, aber der Gedanke ist interessant.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Als Community-Manager versteht</title>
+      <link>https://maik.io/notes/2025-08-06-als-community-manager-versteht/</link>
+      <pubDate>Wed, 06 Aug 2025 17:05:02 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-08-06-als-community-manager-versteht/</guid>
+      <description>&lt;p&gt;Man sagt mir nach, dass ich einen modernen Führungsstil habe. Trotzdem setze ich mich weiterhin mit dem Thema auseinander und lese gerne, wie andere Führung verstehen und erfolgreich umsetzen.&lt;/p&gt;
+&lt;p&gt;Spannend fand ich den Gedanken von Felix Appel, Führung als eine Form von Community Management zu betrachten. Er hat dazu den Artikel »&lt;a href=&#34;https://www.egovernment.de/fuehrungskraefte-als-community-manager-a-6d345ee36b37623f97bc8512932aa161/&#34; target=&#34;_blank&#34; &gt;Führungskräfte als Community-Manager&lt;/a&gt;« auf egovernment.de veröffentlicht.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Führung ist nicht mehr nur das, was in Organigrammen steht. Sondern das, was zwischen Menschen entsteht. Wer sich selbst als Community-Manager versteht, führt wirksamer – ob im kleinen Team oder auf der großen Bühne. Es braucht mehr davon. Und es beginnt bei dir.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Man sagt mir nach, dass ich einen modernen Führungsstil habe. Trotzdem setze ich mich weiterhin mit dem Thema auseinander und lese gerne, wie andere Führung verstehen und erfolgreich umsetzen.</p>
+<p>Spannend fand ich den Gedanken von Felix Appel, Führung als eine Form von Community Management zu betrachten. Er hat dazu den Artikel »<a href="https://www.egovernment.de/fuehrungskraefte-als-community-manager-a-6d345ee36b37623f97bc8512932aa161/" target="_blank" >Führungskräfte als Community-Manager</a>« auf egovernment.de veröffentlicht.</p>
+<blockquote>
+<p>Führung ist nicht mehr nur das, was in Organigrammen steht. Sondern das, was zwischen Menschen entsteht. Wer sich selbst als Community-Manager versteht, führt wirksamer – ob im kleinen Team oder auf der großen Bühne. Es braucht mehr davon. Und es beginnt bei dir.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Beachtliches Netzwerk</title>
+      <link>https://maik.io/notes/2025-07-22-beachtliches-netzwerk/</link>
+      <pubDate>Tue, 22 Jul 2025 19:33:00 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-07-22-beachtliches-netzwerk/</guid>
+      <description>&lt;p&gt;Jens Spahn hat ein &lt;a href=&#34;https://correctiv.org/aktuelles/gesundheit/2025/07/22/netzwerk-mit-nebenwirkungen-jens-spahn-und-der-milliardaer/&#34; title=&#34;Netzwerk mit Nebenwirkungen: Jens Spahn und der Milliardär&#34; target=&#34;_blank&#34; &gt;beachtliches Netzwerk&lt;/a&gt;.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Jens Spahn hat ein <a href="https://correctiv.org/aktuelles/gesundheit/2025/07/22/netzwerk-mit-nebenwirkungen-jens-spahn-und-der-milliardaer/" title="Netzwerk mit Nebenwirkungen: Jens Spahn und der Milliardär" target="_blank" >beachtliches Netzwerk</a>.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Marktanteil von 96 Prozent</title>
+      <link>https://maik.io/notes/2025-06-05-marktanteil-von-96-prozent/</link>
+      <pubDate>Thu, 05 Jun 2025 07:55:42 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-06-05-marktanteil-von-96-prozent/</guid>
+      <description>&lt;p&gt;Achim Sawall schreibt in »&lt;a href=&#34;https://www.golem.de/news/anga-expertin-telekom-nutzt-ihr-glasfasernetz-zu-96-prozent-selbst-2506-196857.html&#34; title=&#34;ANGA-EXPERTIN: Telekom nutzt ihr Glasfasernetz zu 96 Prozent selbst&#34; target=&#34;_blank&#34; &gt;Telekom nutzt ihr Glasfasernetz zu 96 Prozent selbst&lt;/a&gt;« für golem.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Die Deutsche Telekom lässt offenbar kaum Konkurrenten ihr eigenes Glasfasernetz mitnutzen. „Im eigenen Glasfasernetz hat die Telekom einen Marktanteil von 96 Prozent“, sagte Franziska Löw, Leiterin Regulierung beim Branchenverband Anga, am 4. Juni 2025 auf der Messe Anga Com in Köln. Dazu in Widerspruch stehen die häufigen Bekanntgaben der Telekom über Kooperationen mit anderen Marktteilnehmern bei Glasfaser.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Achim Sawall schreibt in »<a href="https://www.golem.de/news/anga-expertin-telekom-nutzt-ihr-glasfasernetz-zu-96-prozent-selbst-2506-196857.html" title="ANGA-EXPERTIN: Telekom nutzt ihr Glasfasernetz zu 96 Prozent selbst" target="_blank" >Telekom nutzt ihr Glasfasernetz zu 96 Prozent selbst</a>« für golem.de:</p>
+<blockquote>
+<p>Die Deutsche Telekom lässt offenbar kaum Konkurrenten ihr eigenes Glasfasernetz mitnutzen. „Im eigenen Glasfasernetz hat die Telekom einen Marktanteil von 96 Prozent“, sagte Franziska Löw, Leiterin Regulierung beim Branchenverband Anga, am 4. Juni 2025 auf der Messe Anga Com in Köln. Dazu in Widerspruch stehen die häufigen Bekanntgaben der Telekom über Kooperationen mit anderen Marktteilnehmern bei Glasfaser.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>MacsyZones</title>
+      <link>https://maik.io/notes/2025-03-29-macsyzones/</link>
+      <pubDate>Sat, 29 Mar 2025 11:12:32 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-03-29-macsyzones/</guid>
+      <description>&lt;p&gt;Sollten die integrierten Funktionen für das Fenstermanagement von macOS nicht ausreichen, bietet &lt;a href=&#34;https://macsyzones.com/&#34; title=&#34;MacsyZones, FancyZones for macOS&#34; target=&#34;_blank&#34; &gt;MacsyZones&lt;/a&gt;, eine vielversprechende Alternative. Dieser Open-Source-Fenstermanager ermöglicht die Organisation von Fenstern ähnlich wie unter Windows, jedoch mit erweiterten Anpassungsmöglichkeiten. Der Quellcode ist &lt;a href=&#34;https://github.com/rohanrhu/MacsyZones&#34; target=&#34;_blank&#34; &gt;öffentlich zugänglich&lt;/a&gt;, und die Software kann erworben werden, um die Weiterentwicklung zu unterstützen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Sollten die integrierten Funktionen für das Fenstermanagement von macOS nicht ausreichen, bietet <a href="https://macsyzones.com/" title="MacsyZones, FancyZones for macOS" target="_blank" >MacsyZones</a>, eine vielversprechende Alternative. Dieser Open-Source-Fenstermanager ermöglicht die Organisation von Fenstern ähnlich wie unter Windows, jedoch mit erweiterten Anpassungsmöglichkeiten. Der Quellcode ist <a href="https://github.com/rohanrhu/MacsyZones" target="_blank" >öffentlich zugänglich</a>, und die Software kann erworben werden, um die Weiterentwicklung zu unterstützen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Ausbauauflagen</title>
+      <link>https://maik.io/notes/2025-03-25-ausbauauflagen/</link>
+      <pubDate>Tue, 25 Mar 2025 06:47:52 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-03-25-ausbauauflagen/</guid>
+      <description>&lt;p&gt;Volker Briegleb schreibt in »&lt;a href=&#34;https://www.heise.de/news/Beschlossen-Bundesnetzagentur-verlaengert-Nutzungsrechte-fuer-Mobilfunkfrequenzen-10326962.html?seite=all&#34; title=&#34;Beschlossen: Bundesnetzagentur verlängert Nutzungsrechte für Mobilfunkfrequenzen&#34; target=&#34;_blank&#34; &gt;Beschlossen: Bundesnetzagentur verlängert Nutzungsrechte für Mobilfunkfrequenzen&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Die Verlängerung ist an weitere Ausbauauflagen geknüpft. „Wir verbessern die Mobilfunkversorgung für alle Verbraucherinnen und Verbraucher und fördern den Wettbewerb“, sagt Bundesnetzagentur-Präsident Klaus Müller und betont, dass die Versorgungsauflagen ambitioniert seien.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Ich halte die Entscheidung für akzeptabel und sehe Argumente für beide Optionen. Wichtig ist nun, dass bei dieser Verlängerung Konsequenzen folgen, wenn Versprechen nicht eingehalten werden. 1&amp;amp;1 profitiert seit Jahren von seinem Geschäftsmodell ohne eigene Infrastruktur. Die Privatisierung der Telekom sollte ursprünglich Wettbewerb fördern, doch bisher bauen nur Vodafone und Telekom eigene Netzwerke auf.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Volker Briegleb schreibt in »<a href="https://www.heise.de/news/Beschlossen-Bundesnetzagentur-verlaengert-Nutzungsrechte-fuer-Mobilfunkfrequenzen-10326962.html?seite=all" title="Beschlossen: Bundesnetzagentur verlängert Nutzungsrechte für Mobilfunkfrequenzen" target="_blank" >Beschlossen: Bundesnetzagentur verlängert Nutzungsrechte für Mobilfunkfrequenzen</a>« für heise.de:</p>
+<blockquote>
+<p>Die Verlängerung ist an weitere Ausbauauflagen geknüpft. „Wir verbessern die Mobilfunkversorgung für alle Verbraucherinnen und Verbraucher und fördern den Wettbewerb“, sagt Bundesnetzagentur-Präsident Klaus Müller und betont, dass die Versorgungsauflagen ambitioniert seien.</p>
+</blockquote>
+<p>Ich halte die Entscheidung für akzeptabel und sehe Argumente für beide Optionen. Wichtig ist nun, dass bei dieser Verlängerung Konsequenzen folgen, wenn Versprechen nicht eingehalten werden. 1&amp;1 profitiert seit Jahren von seinem Geschäftsmodell ohne eigene Infrastruktur. Die Privatisierung der Telekom sollte ursprünglich Wettbewerb fördern, doch bisher bauen nur Vodafone und Telekom eigene Netzwerke auf.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Plex: Authentifizierung im lokalen Netzwerk deaktivieren</title>
+      <link>https://maik.io/notes/2024-12-02-plex-authentifizierung-im-lokalen-netzwerk-deaktivieren/</link>
+      <pubDate>Mon, 02 Dec 2024 16:47:20 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-12-02-plex-authentifizierung-im-lokalen-netzwerk-deaktivieren/</guid>
+      <description>&lt;p&gt;Ein interessanter Hinweis, den ich im Artikel »&lt;a href=&#34;https://stadt-bremerhaven.de/plex-authentifizierung-im-lokalen-netzwerk-deaktivieren/&#34; title=&#34;Plex-Authentifizierung im lokalen Netzwerk deaktivieren&#34; target=&#34;_blank&#34; &gt;Plex-Authentifizierung im lokalen Netzwerk deaktivieren&lt;/a&gt;« auf stadt-bremerhaven.de entdeckt habe: In den Plex-Einstellungen gibt es die Möglichkeit, die Authentifizierung im lokalen Netzwerk zu deaktivieren. Navigiere dazu zu &lt;code&gt;Einstellungen&lt;/code&gt; &amp;gt; &lt;code&gt;Netzwerk&lt;/code&gt; und gib unter &lt;code&gt;Liste der IP-Adressen und Netzwerke, die keine Authentifizierung benötigen&lt;/code&gt; die IP &lt;code&gt;192.168.178.1/255.255.255.0&lt;/code&gt; ein, wenn du eine FRITZ!Box als Router verwendest.&lt;/p&gt;
+&lt;p&gt;Zugegeben, dies kann die Sicherheit etwas verringern. Doch mit einer robusten Firewall und einem zuverlässigen Netzwerkscanner behalte ich mein Netzwerk stets im Auge.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Ein interessanter Hinweis, den ich im Artikel »<a href="https://stadt-bremerhaven.de/plex-authentifizierung-im-lokalen-netzwerk-deaktivieren/" title="Plex-Authentifizierung im lokalen Netzwerk deaktivieren" target="_blank" >Plex-Authentifizierung im lokalen Netzwerk deaktivieren</a>« auf stadt-bremerhaven.de entdeckt habe: In den Plex-Einstellungen gibt es die Möglichkeit, die Authentifizierung im lokalen Netzwerk zu deaktivieren. Navigiere dazu zu <code>Einstellungen</code> &gt; <code>Netzwerk</code> und gib unter <code>Liste der IP-Adressen und Netzwerke, die keine Authentifizierung benötigen</code> die IP <code>192.168.178.1/255.255.255.0</code> ein, wenn du eine FRITZ!Box als Router verwendest.</p>
+<p>Zugegeben, dies kann die Sicherheit etwas verringern. Doch mit einer robusten Firewall und einem zuverlässigen Netzwerkscanner behalte ich mein Netzwerk stets im Auge.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Bjorn CyberViking</title>
+      <link>https://maik.io/notes/2024-11-19-bjorn-cyberviking/</link>
+      <pubDate>Tue, 19 Nov 2024 19:45:58 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-11-19-bjorn-cyberviking/</guid>
+      <description>&lt;p&gt;Vor etwa &lt;a href=&#34;https://www.reddit.com/r/pwnagotchi/comments/1d76chf/bjorn_cyberviking_updates_teasing/?show=original&#34; target=&#34;_blank&#34; &gt;sechs Monaten&lt;/a&gt; wurde das Projekt angekündigt, und seitdem verfolge ich gespannt das &lt;a href=&#34;https://www.reddit.com/r/Bjorn_CyberViking/&#34; target=&#34;_blank&#34; &gt;Reddit von Bjorn Cyberviking&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Gestern war es endlich so weit: Ich hatte alle Teile beisammen, um die &lt;a href=&#34;https://github.com/infinition/Bjorn&#34; target=&#34;_blank&#34; &gt;Alpha-Version&lt;/a&gt; seines kleinen Wikingers zu installieren.&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; decoding=&#34;async&#34; src=&#34;https://images.unsplash.com/photo-1732038096162-d7b3dcfbeb35?crop=entropy&amp;amp;cs=tinysrgb&amp;amp;fit=max&amp;amp;fm=jpg&amp;amp;ixid=M3w2NjYyNTZ8MHwxfGFsbHwxfHx8fHx8Mnx8MTczMjAzODM1M3w&amp;amp;ixlib=rb-4.0.3&amp;amp;q=80&amp;amp;w=1080&#34; alt=&#34;Bjorn CyberViking&#34;&gt;
+&lt;/p&gt;
+&lt;p&gt;Das Gadget bietet schon eine reihe an Funktionen. Es kann aktive Hosts und offene Ports im Netzwerk erkennen, Schwachstellen-Scans mit Tools wie Nmap durchführen und sogar Brute-Force-Angriffe auf Dienste wie FTP, SSH, SMB, RDP, Telnet und SQL starten. Außerdem ermöglicht es das Extrahieren von Daten aus angreifbaren Diensten.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Vor etwa <a href="https://www.reddit.com/r/pwnagotchi/comments/1d76chf/bjorn_cyberviking_updates_teasing/?show=original" target="_blank" >sechs Monaten</a> wurde das Projekt angekündigt, und seitdem verfolge ich gespannt das <a href="https://www.reddit.com/r/Bjorn_CyberViking/" target="_blank" >Reddit von Bjorn Cyberviking</a>.</p>
+<p>Gestern war es endlich so weit: Ich hatte alle Teile beisammen, um die <a href="https://github.com/infinition/Bjorn" target="_blank" >Alpha-Version</a> seines kleinen Wikingers zu installieren.</p>
+<p><img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1732038096162-d7b3dcfbeb35?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3w2NjYyNTZ8MHwxfGFsbHwxfHx8fHx8Mnx8MTczMjAzODM1M3w&amp;ixlib=rb-4.0.3&amp;q=80&amp;w=1080" alt="Bjorn CyberViking">
+</p>
+<p>Das Gadget bietet schon eine reihe an Funktionen. Es kann aktive Hosts und offene Ports im Netzwerk erkennen, Schwachstellen-Scans mit Tools wie Nmap durchführen und sogar Brute-Force-Angriffe auf Dienste wie FTP, SSH, SMB, RDP, Telnet und SQL starten. Außerdem ermöglicht es das Extrahieren von Daten aus angreifbaren Diensten.</p>
+<p>Alle Aktionen werden in Echtzeit sowohl auf einem e-Paper-Display als auch über ein Webinterface angezeigt.</p>
+<p>Die Weihnachtszeit steht vor der Tür – die Zeit, in der die Nerds traditionell die IT-Probleme der Familie lösen. Warum also nicht den kleinen Wikinger gleich mitlaufen lassen? Während man Druckerprobleme behebt und veraltete Router neu konfiguriert, kann das Gadget unauffällig das Heimnetzwerk scannen, Schwachstellen aufspüren und potenzielle Sicherheitslücken sichtbar machen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Selbstheilung</title>
+      <link>https://maik.io/notes/2024-11-01-selbstheilung/</link>
+      <pubDate>Fri, 01 Nov 2024 12:07:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-11-01-selbstheilung/</guid>
+      <description>&lt;p&gt;Achim Sawall schreibt in »&lt;a href=&#34;https://www.golem.de/news/huawei-kein-festnetzbetreiber-kommt-mehr-ohne-ai-aus-2410-190376.html&#34; title=&#34;Huawei: Kein Festnetzbetreiber kommt mehr ohne AI aus&#34; target=&#34;_blank&#34; &gt;Huawei: Kein Festnetzbetreiber kommt mehr ohne AI aus&lt;/a&gt;« für golem.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Dem Festnetzbetreiber helfe die AI laut Wang mit Selbstheilung und autonomem Netzbetrieb.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Ich habe diese Aussage schon so oft gehört, dass ich langsam daran zweifle, ob es jemals autonome Netze mit Selbstheilungsfähigkeiten geben wird.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Achim Sawall schreibt in »<a href="https://www.golem.de/news/huawei-kein-festnetzbetreiber-kommt-mehr-ohne-ai-aus-2410-190376.html" title="Huawei: Kein Festnetzbetreiber kommt mehr ohne AI aus" target="_blank" >Huawei: Kein Festnetzbetreiber kommt mehr ohne AI aus</a>« für golem.de</p>
+<blockquote>
+<p>Dem Festnetzbetreiber helfe die AI laut Wang mit Selbstheilung und autonomem Netzbetrieb.</p>
+</blockquote>
+<p>Ich habe diese Aussage schon so oft gehört, dass ich langsam daran zweifle, ob es jemals autonome Netze mit Selbstheilungsfähigkeiten geben wird.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Alarmglocken schrillen</title>
+      <link>https://maik.io/notes/2024-10-31-alarmglocken-schrillen/</link>
+      <pubDate>Thu, 31 Oct 2024 16:08:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-10-31-alarmglocken-schrillen/</guid>
+      <description>&lt;p&gt;Martin Gerhard Loschwitz schreibt in »&lt;a href=&#34;https://www.heise.de/meinung/Kommentar-IPv6-obsolet-Ich-glaub-ich-steh-im-Wald-9999396.html?seite=all&#34; title=&#34;Kommentar: Natürlich ist IPv6 notwendig – und zwar pronto!&#34; target=&#34;_blank&#34; &gt;Kommentar: Natürlich ist IPv6 notwendig – und zwar pronto!&lt;/a&gt;« für heise.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Längst hätten (nicht nur) bei europäischen Institutionen und Behörden alle Alarmglocken schrillen müssen, nähme man die selbst so vollmundig versprochene digitale Souveränität ernst und trachtete man tatsächlich nach ihr. Ganz grundsätzlich kann schließlich keiner wollen, dass Manager in den Hinterzimmern in San Francisco, Mountain View, Redmond, Seattle oder sonst wo darüber entscheiden, welche Inhalte an wen irgendwo auf der Welt wie ausgeliefert werden. Genau das wird aber passieren, sobald die jeweiligen Anbieter die technische Möglichkeit dazu haben.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Martin Gerhard Loschwitz schreibt in »<a href="https://www.heise.de/meinung/Kommentar-IPv6-obsolet-Ich-glaub-ich-steh-im-Wald-9999396.html?seite=all" title="Kommentar: Natürlich ist IPv6 notwendig – und zwar pronto!" target="_blank" >Kommentar: Natürlich ist IPv6 notwendig – und zwar pronto!</a>« für heise.de</p>
+<blockquote>
+<p>Längst hätten (nicht nur) bei europäischen Institutionen und Behörden alle Alarmglocken schrillen müssen, nähme man die selbst so vollmundig versprochene digitale Souveränität ernst und trachtete man tatsächlich nach ihr. Ganz grundsätzlich kann schließlich keiner wollen, dass Manager in den Hinterzimmern in San Francisco, Mountain View, Redmond, Seattle oder sonst wo darüber entscheiden, welche Inhalte an wen irgendwo auf der Welt wie ausgeliefert werden. Genau das wird aber passieren, sobald die jeweiligen Anbieter die technische Möglichkeit dazu haben.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Datenmaut für Internet-Riesen</title>
+      <link>https://maik.io/notes/2024-10-30-datenmaut-fuer-internet-riesen/</link>
+      <pubDate>Thu, 31 Oct 2024 10:44:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-10-30-datenmaut-fuer-internet-riesen/</guid>
+      <description>&lt;p&gt;Stefan Krempl schreibt in »&lt;a href=&#34;https://www.heise.de/news/Zivilgesellschaft-Neue-Digitalkommissarin-soll-EU-Datenmaut-fallen-lassen-10000304.html?seite=all&#34; title=&#34;Zivilgesellschaft: Neue Digitalkommissarin soll EU-Datenmaut fallen lassen&#34; target=&#34;_blank&#34; &gt;Zivilgesellschaft: Neue Digitalkommissarin soll EU-Datenmaut fallen lassen&lt;/a&gt;« für heise.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Am 12. November wird das EU-Parlament als letzte Anwärterin der neuen Kommission die designierte Digitalkommissarin Henna Virkkunen in die Mangel nehmen. Mehrere zivilgesellschaftliche Organisationen wie die Internet Society, der Chaos Computer Club (CCC), die Electronic Frontier Foundation (EFF), Epicenter.works und European Digital Rights (EDRi) rufen die Finnin vorab auf, sich klar gegen Pläne zur Einführung einer Datenmaut für Internet-Riesen zu positionieren.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Stefan Krempl schreibt in »<a href="https://www.heise.de/news/Zivilgesellschaft-Neue-Digitalkommissarin-soll-EU-Datenmaut-fallen-lassen-10000304.html?seite=all" title="Zivilgesellschaft: Neue Digitalkommissarin soll EU-Datenmaut fallen lassen" target="_blank" >Zivilgesellschaft: Neue Digitalkommissarin soll EU-Datenmaut fallen lassen</a>« für heise.de</p>
+<blockquote>
+<p>Am 12. November wird das EU-Parlament als letzte Anwärterin der neuen Kommission die designierte Digitalkommissarin Henna Virkkunen in die Mangel nehmen. Mehrere zivilgesellschaftliche Organisationen wie die Internet Society, der Chaos Computer Club (CCC), die Electronic Frontier Foundation (EFF), Epicenter.works und European Digital Rights (EDRi) rufen die Finnin vorab auf, sich klar gegen Pläne zur Einführung einer Datenmaut für Internet-Riesen zu positionieren.</p>
+</blockquote>
+<p>Ich bin bei diesem Thema zwiegespalten. In der physischen Welt erheben wir Mautgebühren für die Nutzung von Straßen. Warum sollten wir dann nicht auch für Netzwerke Gebühren einführen? Eine wichtige Frage zur Diskussion wäre jedoch, wer die Einnahmen erhalten sollte. Soll die EU das Geld bekommen, oder sollten es die Länder erhalten, die den Netzausbau mit erheblichen finanziellen Mitteln unterstützen? Oder vielleicht die Telekommunikationsunternehmen, die ohnehin schon umfangreiche Förderungen erhalten? Dazu habe ich noch keine klare meinung, dentiere aber zu den Ländern oder der EU.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Weiter geheim</title>
+      <link>https://maik.io/notes/2024-08-26-weiter-geheim/</link>
+      <pubDate>Mon, 26 Aug 2024 06:33:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-08-26-weiter-geheim/</guid>
+      <description>&lt;p&gt;Achim Sawall schreibt in »&lt;a href=&#34;https://www.golem.de/news/bsi-pruefung-der-sicherheit-von-huawei-bleibt-ein-staatsgeheimnis-2408-188365.html&#34; title=&#34;BSI: Prüfung der Sicherheit von Huawei bleibt ein Staatsgeheimnis&#34; target=&#34;_blank&#34; &gt;Prüfung der Sicherheit von Huawei bleibt ein Staatsgeheimnis&lt;/a&gt;« für golem.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Das BSI (Bundesamt für Sicherheit in der Informationstechnik) muss seine technisch-fachliche Bewertung vermeintlicher Sicherheitsprobleme von Huawei 5G-Technik in deutschen Mobilfunknetzen weiter geheim halten.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Dass die Bewertung so lange geheim bleiben muss und Huawei komplett aus den Netzen der drei Mobilfunkanbieter verschwunden ist, kann ich nachvollziehen, wenn die Risiken so hoch sind. Ich hoffe jedoch, dass alles offengelegt wird, sobald Huawei raus ist – &lt;a href=&#34;https://www.tagesschau.de/inland/huawei-5g-verboten-100.html&#34; target=&#34;_blank&#34; &gt;voraussichtlich 2030&lt;/a&gt;. Dann können alle Technologieanbieter Maßnahmen für die zukünftige Zusammenarbeit ableiten.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Achim Sawall schreibt in »<a href="https://www.golem.de/news/bsi-pruefung-der-sicherheit-von-huawei-bleibt-ein-staatsgeheimnis-2408-188365.html" title="BSI: Prüfung der Sicherheit von Huawei bleibt ein Staatsgeheimnis" target="_blank" >Prüfung der Sicherheit von Huawei bleibt ein Staatsgeheimnis</a>« für golem.de:</p>
+<blockquote>
+<p>Das BSI (Bundesamt für Sicherheit in der Informationstechnik) muss seine technisch-fachliche Bewertung vermeintlicher Sicherheitsprobleme von Huawei 5G-Technik in deutschen Mobilfunknetzen weiter geheim halten.</p>
+</blockquote>
+<p>Dass die Bewertung so lange geheim bleiben muss und Huawei komplett aus den Netzen der drei Mobilfunkanbieter verschwunden ist, kann ich nachvollziehen, wenn die Risiken so hoch sind. Ich hoffe jedoch, dass alles offengelegt wird, sobald Huawei raus ist – <a href="https://www.tagesschau.de/inland/huawei-5g-verboten-100.html" target="_blank" >voraussichtlich 2030</a>. Dann können alle Technologieanbieter Maßnahmen für die zukünftige Zusammenarbeit ableiten.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Nur noch ein 2G-Netz</title>
+      <link>https://maik.io/notes/2024-08-25--nur-noch-ein-2g-netz/</link>
+      <pubDate>Sun, 25 Aug 2024 18:42:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-08-25--nur-noch-ein-2g-netz/</guid>
+      <description>&lt;p&gt;Achim Sawall schreibt in »&lt;a href=&#34;https://www.golem.de/news/telefonica-2g-als-basisnetz-bleibt-vorerst-bestehen-2408-188360.html&#34; title=&#34;Telefónica: 2G als Basisnetz bleibt vorerst bestehen&#34; target=&#34;_blank&#34; &gt;Telefónica: 2G als Basisnetz &amp;ldquo;bleibt vorerst bestehen&amp;rdquo;&lt;/a&gt;« für golem.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Auch die Bundesnetzagentur ist offen für Pläne der Betreiber, künftig nur noch ein 2G-Netz in Deutschland zu haben. Das sagte Behördensprecherin Judith Henke Ende Juni 2023. &amp;ldquo;Aus Sicht der Bundesnetzagentur ist es zukünftig denkbar, dass die auf GSM angewiesenen Anwendungen über ein gemeinsames oder von einem Netzbetreiber zur Verfügung gestelltes GSM-Netz bedient werden könnten.&amp;rdquo;&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Achim Sawall schreibt in »<a href="https://www.golem.de/news/telefonica-2g-als-basisnetz-bleibt-vorerst-bestehen-2408-188360.html" title="Telefónica: 2G als Basisnetz bleibt vorerst bestehen" target="_blank" >Telefónica: 2G als Basisnetz &ldquo;bleibt vorerst bestehen&rdquo;</a>« für golem.de:</p>
+<blockquote>
+<p>Auch die Bundesnetzagentur ist offen für Pläne der Betreiber, künftig nur noch ein 2G-Netz in Deutschland zu haben. Das sagte Behördensprecherin Judith Henke Ende Juni 2023. &ldquo;Aus Sicht der Bundesnetzagentur ist es zukünftig denkbar, dass die auf GSM angewiesenen Anwendungen über ein gemeinsames oder von einem Netzbetreiber zur Verfügung gestelltes GSM-Netz bedient werden könnten.&rdquo;</p>
+</blockquote>
+<p>Ich verstehe nicht, warum die Bundesnetzagentur das nicht einfach anweisen kann. Oder zumindest eine Drohung nach dem Motto: Wenn ihr euch nicht einigt, fallen die Lizenzen zurück an den Staat, der sich dann um die Infrastruktur kümmert oder den Prozess erneut ausschreibt.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>0.0.0.0 Day</title>
+      <link>https://maik.io/notes/2024-08-10-0-0-0-0-day/</link>
+      <pubDate>Sat, 10 Aug 2024 11:21:41 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-08-10-0-0-0-0-day/</guid>
+      <description>&lt;p&gt;Marc Stöckel schreibt in »&lt;a href=&#34;https://www.golem.de/news/chrome-firefox-und-safari-18-jahre-alte-browser-luecke-wird-aktiv-ausgenutzt-2408-187882.html&#34; title=&#34;Chrome, Firefox und Safari: 18 Jahre alte Browser-Lücke wird aktiv ausgenutzt&#34; target=&#34;_blank&#34; &gt;Chrome, Firefox und Safari: 18 Jahre alte Browser-Lücke wird aktiv ausgenutzt&lt;/a&gt;« für golem.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Betroffen sind laut Oligo alle Webbrowser, die auf Chromium basieren, sowie Firefox und Safari. Die Sicherheitslücke beschränkt sich jedoch auf Geräte mit Linux und MacOS. Windows-Systeme sind von dem Problem nicht betroffen.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Der Zugriff auf die lokalen Dienste erfolgt dabei über die IP-Adresse 0.0.0.0. Passend dazu, dass es sich aufgrund der aktiven Ausnutzung vor der Verfügbarkeit von Patches um eine Zero-Day-Schwachstelle handelt, bezeichnen die Forscher die Lücke als 0.0.0.0 Day.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Marc Stöckel schreibt in »<a href="https://www.golem.de/news/chrome-firefox-und-safari-18-jahre-alte-browser-luecke-wird-aktiv-ausgenutzt-2408-187882.html" title="Chrome, Firefox und Safari: 18 Jahre alte Browser-Lücke wird aktiv ausgenutzt" target="_blank" >Chrome, Firefox und Safari: 18 Jahre alte Browser-Lücke wird aktiv ausgenutzt</a>« für golem.de:</p>
+<blockquote>
+<p>Betroffen sind laut Oligo alle Webbrowser, die auf Chromium basieren, sowie Firefox und Safari. Die Sicherheitslücke beschränkt sich jedoch auf Geräte mit Linux und MacOS. Windows-Systeme sind von dem Problem nicht betroffen.</p>
+</blockquote>
+<blockquote>
+<p>Der Zugriff auf die lokalen Dienste erfolgt dabei über die IP-Adresse 0.0.0.0. Passend dazu, dass es sich aufgrund der aktiven Ausnutzung vor der Verfügbarkeit von Patches um eine Zero-Day-Schwachstelle handelt, bezeichnen die Forscher die Lücke als 0.0.0.0 Day.</p>
+</blockquote>
+<p>Erstaunlicherweise ist Microsoft diesmal nicht betroffen - und das, obwohl die Sicherheitslücke bereits seit 18 Jahren bekannt und ausgenutzt wird.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>netbeep</title>
+      <link>https://maik.io/notes/2024-08-10-netbeep/</link>
+      <pubDate>Sat, 10 Aug 2024 07:53:32 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-08-10-netbeep/</guid>
+      <description>&lt;p&gt;»&lt;a href=&#34;https://github.com/combatwombat/netbeep?tab=readme-ov-file&#34; title=&#34;GitHub - combatwombat/netbeep: Chrome and Firefox extension to play sounds on network requests, depending on request type and file size. vom &#34; target=&#34;_blank&#34; &gt;netbeep&lt;/a&gt;« ist eine unterhaltsame und unnützliche Browsererweiterung für Chrome und Firefox. Sie gibt Töne wieder, sobald Netzwerkverkehr beim Laden einer Seite entsteht. Allerdings stellt sich die Frage, warum man nicht die nostalgischen Klänge alter Modems integriert hat.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>»<a href="https://github.com/combatwombat/netbeep?tab=readme-ov-file" title="GitHub - combatwombat/netbeep: Chrome and Firefox extension to play sounds on network requests, depending on request type and file size. vom " target="_blank" >netbeep</a>« ist eine unterhaltsame und unnützliche Browsererweiterung für Chrome und Firefox. Sie gibt Töne wieder, sobald Netzwerkverkehr beim Laden einer Seite entsteht. Allerdings stellt sich die Frage, warum man nicht die nostalgischen Klänge alter Modems integriert hat.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>49,9 Prozent</title>
+      <link>https://maik.io/notes/2024-07-17-499-prozent/</link>
+      <pubDate>Wed, 17 Jul 2024 22:51:24 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-07-17-499-prozent/</guid>
+      <description>&lt;p&gt;»&lt;a href=&#34;https://www.mopo.de/hamburg/schnelles-internet-fuer-100-000-haushalte-mehr-hamburg-steigt-bei-glasfaser-ein/&#34; title=&#34;Hamburg übernimmt Willy.tel zu 49,9 Prozent – Millionendeal für mehr Glasfaser vom &#34; target=&#34;_blank&#34; &gt;Hamburg übernimmt Willy.tel zu 49,9 Prozent&lt;/a&gt;.« Auch wenn ich Willy.tel zu den faireren Telekommunikationsanbietern zähle, ich halte es für kritisch, wenn Steuergelder in ein Privatunternehmen fließen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>»<a href="https://www.mopo.de/hamburg/schnelles-internet-fuer-100-000-haushalte-mehr-hamburg-steigt-bei-glasfaser-ein/" title="Hamburg übernimmt Willy.tel zu 49,9 Prozent – Millionendeal für mehr Glasfaser vom " target="_blank" >Hamburg übernimmt Willy.tel zu 49,9 Prozent</a>.« Auch wenn ich Willy.tel zu den faireren Telekommunikationsanbietern zähle, ich halte es für kritisch, wenn Steuergelder in ein Privatunternehmen fließen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Die Basis</title>
+      <link>https://maik.io/notes/2022-09-13-die-basis/</link>
+      <pubDate>Tue, 13 Sep 2022 14:38:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2022-09-13-die-basis/</guid>
+      <description>&lt;blockquote&gt;
+&lt;p&gt;Die Basis der Ethik bildet die Tugend. - »&lt;a href=&#34;https://word.undeadnetwork.de/die-dialektik-der-freiheit&#34; title=&#34;Die Dialektik der Freiheit&#34; target=&#34;_blank&#34; &gt;Die Dialektik der Freiheit&lt;/a&gt;«&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<blockquote>
+<p>Die Basis der Ethik bildet die Tugend. - »<a href="https://word.undeadnetwork.de/die-dialektik-der-freiheit" title="Die Dialektik der Freiheit" target="_blank" >Die Dialektik der Freiheit</a>«</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>DNS for Families</title>
+      <link>https://maik.io/notes/2020-04-01-dns-for-families/</link>
+      <pubDate>Wed, 01 Apr 2020 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2020-04-01-dns-for-families/</guid>
+      <description>&lt;p&gt;Der DNS-Resolver von Cloudflare ist wirklich ganz hervorragend und kommt in meinem &lt;a href=&#34;https://pi-hole.net&#34; target=&#34;_blank&#34; &gt;Pi-Hole&lt;/a&gt; seit ca. einem Jahr zum Einsatz.&lt;/p&gt;
+&lt;p&gt;Nun gibt es auch DNS-Server, die Malware oder pornografische Inhalte für Erwachsene filtern. Es macht also Sinn, diese DNS-Adresse in den Geräten eurer Kinder zu hinterlegen.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Introducing 1.1.1.1 for Families — the easiest way to add a layer of protection to your home network and protect it from malware and adult content. 1.1.1.1 for Families leverages Cloudflare’s global network to ensure that it is fast and secure around the world. And it includes the same strong privacy guarantees that we committed to when we launched 1.1.1.1 two years ago. And, just like 1.1.1.1, we’re providing it for free and it’s for any home anywhere in the world. – Matthew Prince am &lt;a href=&#34;https://blog.cloudflare.com/introducing-1-1-1-1-for-families/&#34; target=&#34;_blank&#34; &gt;1. April 2020&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Der DNS-Resolver von Cloudflare ist wirklich ganz hervorragend und kommt in meinem <a href="https://pi-hole.net" target="_blank" >Pi-Hole</a> seit ca. einem Jahr zum Einsatz.</p>
+<p>Nun gibt es auch DNS-Server, die Malware oder pornografische Inhalte für Erwachsene filtern. Es macht also Sinn, diese DNS-Adresse in den Geräten eurer Kinder zu hinterlegen.</p>
+<blockquote>
+<p>Introducing 1.1.1.1 for Families — the easiest way to add a layer of protection to your home network and protect it from malware and adult content. 1.1.1.1 for Families leverages Cloudflare’s global network to ensure that it is fast and secure around the world. And it includes the same strong privacy guarantees that we committed to when we launched 1.1.1.1 two years ago. And, just like 1.1.1.1, we’re providing it for free and it’s for any home anywhere in the world. – Matthew Prince am <a href="https://blog.cloudflare.com/introducing-1-1-1-1-for-families/" target="_blank" >1. April 2020</a></p>
+</blockquote>
+<p>Hier auch mal eine Übersicht der Adressen.</p>
+<p><strong>IPv4</strong></p>
+<table>
+	<thead>
+			<tr>
+					<th></th>
+					<th>Primary DNS</th>
+					<th>Secondary DNS</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>ungefiltert</td>
+					<td>1.1.1.1</td>
+					<td>1.0.0.1</td>
+			</tr>
+			<tr>
+					<td>filtert Malware</td>
+					<td>1.1.1.2</td>
+					<td>1.0.0.2</td>
+			</tr>
+			<tr>
+					<td>filtert Erwachseneninhalte</td>
+					<td>1.1.1.3</td>
+					<td>1.0.0.3</td>
+			</tr>
+	</tbody>
+</table>
+<p><strong>IPv6</strong></p>
+<table>
+	<thead>
+			<tr>
+					<th></th>
+					<th>Primary DNS</th>
+					<th>Secondary DNS</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>ungefiltert</td>
+					<td>2606:4700:4700::1111</td>
+					<td>2606:4700:4700::1001</td>
+			</tr>
+			<tr>
+					<td>filtert Malware</td>
+					<td>2606:4700:4700::1112</td>
+					<td>2606:4700:4700::1002</td>
+			</tr>
+			<tr>
+					<td>filtert Erwachseneninhalte</td>
+					<td>2606:4700:4700::1113</td>
+					<td>2606:4700:4700::1003</td>
+			</tr>
+	</tbody>
+</table>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

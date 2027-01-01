@@ -1,0 +1,372 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>app on maik.io</title>
+    <link>https://maik.io/tags/app/</link>
+    <description>Recent content in app on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Sat, 19 Oct 2024 10:54:49 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/app/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>PiFI</title>
+      <link>https://maik.io/notes/2024-10-19-pifi/</link>
+      <pubDate>Sat, 19 Oct 2024 10:54:49 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-10-19-pifi/</guid>
+      <description>&lt;p&gt;Für alle, die nach einer Alternative zu RaspAP suchen, lohnt sich ein Blick auf »&lt;a href=&#34;https://github.com/pifi-org/pifi-openwrt-raspberry-pi&#34; title=&#34;GitHub - pifi-org/pifi-openwrt-raspberry-pi: Firmware Files for Raspberry Pi&#34; target=&#34;_blank&#34; &gt;PiFI&lt;/a&gt;«. Die Router-Konfiguration erfolgt dabei zeitgemäß über eine Smartphone-App. Im Hintergrund arbeitet das leistungsstarke OpenWrt. Die Firmware ist Open Source, allerdings gibt es auch eine kostenpflichtige Version namens &lt;a href=&#34;https://www.pifi.org/pifi-kit&#34; target=&#34;_blank&#34; &gt;PiFi Kid&lt;/a&gt;.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Für alle, die nach einer Alternative zu RaspAP suchen, lohnt sich ein Blick auf »<a href="https://github.com/pifi-org/pifi-openwrt-raspberry-pi" title="GitHub - pifi-org/pifi-openwrt-raspberry-pi: Firmware Files for Raspberry Pi" target="_blank" >PiFI</a>«. Die Router-Konfiguration erfolgt dabei zeitgemäß über eine Smartphone-App. Im Hintergrund arbeitet das leistungsstarke OpenWrt. Die Firmware ist Open Source, allerdings gibt es auch eine kostenpflichtige Version namens <a href="https://www.pifi.org/pifi-kit" target="_blank" >PiFi Kid</a>.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>findPWA</title>
+      <link>https://maik.io/notes/2024-09-14-findpwa/</link>
+      <pubDate>Sat, 14 Sep 2024 12:16:17 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-09-14-findpwa/</guid>
+      <description>&lt;p&gt;»&lt;a href=&#34;https://www.findpwa.com/&#34; title=&#34;findPWA - Directory of Progressive Web Apps&#34; target=&#34;_blank&#34; &gt;findPWA&lt;/a&gt;« könnte man als App Store für Progressive Web Apps bezeichnen.&lt;/p&gt;
+&lt;p&gt;Progressive Web Apps sind Anwendungen, die mittels Browsertechnologie sowohl auf Smartphones als auch auf Desktops laufen können. Dabei wird ihnen der Zugriff auf bestimmte APIs gewährt, sodass sie beispielsweise das Mikrofon oder die Push-Benachrichtigungen des Betriebssystems nutzen können. Diese Prozesse laufen weiter, auch wenn der Desktop ausgeschaltet ist, und können deutlich ressourcenschonender sein als herkömmliche Web-Apps im Browser.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>»<a href="https://www.findpwa.com/" title="findPWA - Directory of Progressive Web Apps" target="_blank" >findPWA</a>« könnte man als App Store für Progressive Web Apps bezeichnen.</p>
+<p>Progressive Web Apps sind Anwendungen, die mittels Browsertechnologie sowohl auf Smartphones als auch auf Desktops laufen können. Dabei wird ihnen der Zugriff auf bestimmte APIs gewährt, sodass sie beispielsweise das Mikrofon oder die Push-Benachrichtigungen des Betriebssystems nutzen können. Diese Prozesse laufen weiter, auch wenn der Desktop ausgeschaltet ist, und können deutlich ressourcenschonender sein als herkömmliche Web-Apps im Browser.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Excessive Bluetooth communication</title>
+      <link>https://maik.io/notes/2024-05-10-excessive-bluetooth-communication/</link>
+      <pubDate>Fri, 10 May 2024 10:05:39 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-05-10-excessive-bluetooth-communication/</guid>
+      <description>&lt;p&gt;Denken wir uns eine Hochglanz-Zukunft aus, in der dein Überleben von der Qualität einer Smartphone-App abhängt. In dieses Szenario umgewandelt, würde ein kleiner Softwarefehler nicht mehr lediglich eine Sicherheitslücke darstellen, sondern zu einer existenziellen Gefahr mutieren. Futuristisch anmutend, ist dies jedoch bereits unsere Realität. So kam es vor, dass die Applikation t:connect den Akku der zugehörigen Insulinpumpe &lt;a href=&#34;https://die-clevere-insulinpumpe.de/&#34; target=&#34;_blank&#34; &gt;t:slim X2&lt;/a&gt; über Nacht entleert und das lebenserhaltende Gerät fast zur Todesfalle wurde.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Denken wir uns eine Hochglanz-Zukunft aus, in der dein Überleben von der Qualität einer Smartphone-App abhängt. In dieses Szenario umgewandelt, würde ein kleiner Softwarefehler nicht mehr lediglich eine Sicherheitslücke darstellen, sondern zu einer existenziellen Gefahr mutieren. Futuristisch anmutend, ist dies jedoch bereits unsere Realität. So kam es vor, dass die Applikation t:connect den Akku der zugehörigen Insulinpumpe <a href="https://die-clevere-insulinpumpe.de/" target="_blank" >t:slim X2</a> über Nacht entleert und das lebenserhaltende Gerät fast zur Todesfalle wurde.</p>
+<p>Matt Novak schreibt in »<a href="https://gizmodo.com/fda-recall-injured-faulty-diabetes-app-insulin-pump-1851467117" target="_blank" >224 Injured After Glitchy Diabetes App Drains Insulin Pump Batteries</a>« für gizmodo.com:</p>
+<blockquote>
+<p>“The reason for the recall is due to an issue with the software that may cause the mobile app to crash and be automatically relaunched by the iOS operating system,” the FDA recall explained. “This cycle intermittently repeats, which leads to excessive Bluetooth communication that may result in pump battery drain and may lead to the pump shutting down sooner than typically expected.”</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Eine einfache App</title>
+      <link>https://maik.io/notes/2024-05-06-eine-einfache-app/</link>
+      <pubDate>Mon, 06 May 2024 22:33:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-05-06-eine-einfache-app/</guid>
+      <description>&lt;p&gt;Im Jahr 2009 führte Apple die Kampagne »There&amp;rsquo;s An App For That«&lt;sup id=&#34;fnref:1&#34;&gt;&lt;a href=&#34;#fn:1&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;1&lt;/a&gt;&lt;/sup&gt; durch. Dieser Slogan passt sicherlich auch auf moderne KI-Geräte. Der hochgelobte Rabbit R1 entpuppte sich letztlich als herkömmliches Android-Smartphone. Die ganze KI-Unterstützung? Nicht mehr als eine einfache App.&lt;/p&gt;
+&lt;p&gt;Tobias Költzsch schreibt in »&lt;a href=&#34;https://www.golem.de/news/ki-handheld-rabbit-r1-funktioniert-tatsaechlich-komplett-auf-smartphone-2405-184833.html&#34; title=&#34;Rabbit R1 funktioniert tatsächlich komplett auf Smartphone - Golem.de: IT-News für Profis&#34; target=&#34;_blank&#34; &gt;Rabbit R1 funktioniert tatsächlich komplett auf Smartphone&lt;/a&gt;« für golem.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Wie in einem Video zu sehen ist, lassen sich alle Funktionen problemlos in der Rabbit-App auf dem Smartphone mit Stock-Android verwenden. Die Einrichtung läuft komplett auf dem Xiaomi-Gerät, anschließend wird die Volume-Taste als Eingabebutton für die Sprachkommandos und für den Start der Kamera verwendet.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Im Jahr 2009 führte Apple die Kampagne »There&rsquo;s An App For That«<sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup> durch. Dieser Slogan passt sicherlich auch auf moderne KI-Geräte. Der hochgelobte Rabbit R1 entpuppte sich letztlich als herkömmliches Android-Smartphone. Die ganze KI-Unterstützung? Nicht mehr als eine einfache App.</p>
+<p>Tobias Költzsch schreibt in »<a href="https://www.golem.de/news/ki-handheld-rabbit-r1-funktioniert-tatsaechlich-komplett-auf-smartphone-2405-184833.html" title="Rabbit R1 funktioniert tatsächlich komplett auf Smartphone - Golem.de: IT-News für Profis" target="_blank" >Rabbit R1 funktioniert tatsächlich komplett auf Smartphone</a>« für golem.de:</p>
+<blockquote>
+<p>Wie in einem Video zu sehen ist, lassen sich alle Funktionen problemlos in der Rabbit-App auf dem Smartphone mit Stock-Android verwenden. Die Einrichtung läuft komplett auf dem Xiaomi-Gerät, anschließend wird die Volume-Taste als Eingabebutton für die Sprachkommandos und für den Start der Kamera verwendet.</p>
+</blockquote>
+<p>Aus meiner Sicht ist das nicht wirklich schlimm. Zwar ist das Gerät nicht so innovativ wie im behauptet, doch es nutzt eine preiswerte, gängige Lösung. Die rasche Entwicklung hätte uns stutzig machen können.</p>
+<p>Bedauernswert ist jedoch, dass der CEO immer wieder durch das verbreiten von vermeintlich schadensbegrenzenden aber dennoch  falsche Informationen auffällt.</p>
+<div class="footnotes" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn:1">
+<p>Auf YouTube lässt sich der Clip noch finden. <a href="https://youtube.com/watch?v=szrsfeyLzyg" target="_blank" >https://youtube.com/watch?v=szrsfeyLzyg</a>&#160;<a href="#fnref:1" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+</ol>
+</div>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>KI-Funktionen</title>
+      <link>https://maik.io/notes/2023-06-13-ki-funktionen/</link>
+      <pubDate>Tue, 13 Jun 2023 22:22:40 +0200</pubDate>
+      <guid>https://maik.io/notes/2023-06-13-ki-funktionen/</guid>
+      <description>&lt;p&gt;Sebastian Grüner schreibt in »&lt;a href=&#34;https://www.golem.de/news/open-source-nextcloud-will-ki-gesteuerten-digitalen-arbeitsplatz-2306-174912.html&#34; title=&#34;Golem.de: IT-News für Profis&#34; target=&#34;_blank&#34; &gt;Golem.de: IT-News für Profis&lt;/a&gt;« für golem.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Zu den neuen KI-Funktionen gehören eine Gesichts- und Objekterkennung in Nextcloud Photos, generierte Hintergrundbilder in der Videochatkomponente Nextcloud Talk, eine Bildgenerierung mittels Stable Diffusion. Und es können komplette Transkripte von Videokonferenzen erstellt werden. Nextcloud bietet außerdem automatische Übersetzungen, einen intelligenten Posteingang für E-Mails oder einer Spracherkennung zum Diktieren von Texten. Weitere KI-Funktionen sollen im Laufe dieses Jahres folgen.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Sebastian Grüner schreibt in »<a href="https://www.golem.de/news/open-source-nextcloud-will-ki-gesteuerten-digitalen-arbeitsplatz-2306-174912.html" title="Golem.de: IT-News für Profis" target="_blank" >Golem.de: IT-News für Profis</a>« für golem.de:</p>
+<blockquote>
+<p>Zu den neuen KI-Funktionen gehören eine Gesichts- und Objekterkennung in Nextcloud Photos, generierte Hintergrundbilder in der Videochatkomponente Nextcloud Talk, eine Bildgenerierung mittels Stable Diffusion. Und es können komplette Transkripte von Videokonferenzen erstellt werden. Nextcloud bietet außerdem automatische Übersetzungen, einen intelligenten Posteingang für E-Mails oder einer Spracherkennung zum Diktieren von Texten. Weitere KI-Funktionen sollen im Laufe dieses Jahres folgen.</p>
+</blockquote>
+<p>Auch Nextcloud springt auf dem KI-Hype auf. Es wird sich zeigen welche KI-Funktionen auch langfristig nützlich sein werden.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Apollo&#39;s last day</title>
+      <link>https://maik.io/notes/2023-06-08-apollos-last-day/</link>
+      <pubDate>Thu, 08 Jun 2023 21:06:32 +0200</pubDate>
+      <guid>https://maik.io/notes/2023-06-08-apollos-last-day/</guid>
+      <description>&lt;p&gt;Nach dem die API von Reddit &lt;a href=&#34;https://www.heise.de/news/Reddit-Beliebte-Drittanbieter-Apps-werden-kostenpflichtig-8971931.html&#34; target=&#34;_blank&#34; &gt;kostenpflichtig&lt;/a&gt; wird, muss der Entwickler der besten Reddit-App dicht machen.&lt;/p&gt;
+&lt;p&gt;Christian Selig schreibt in »&lt;a href=&#34;https://www.reddit.com/r/apolloapp/comments/144f6xm/apollo_will_close_down_on_june_30th_reddits/?s=8&#34; title=&#34;📣 Apollo will close down on June 30th. Reddit’s recent decisions and actions have unfortunately made it impossible for Apollo to continue. Thank you so, so much for all the support over the years. ❤️ : r/apolloapp&#34; target=&#34;_blank&#34; &gt;r/apolloapp&lt;/a&gt;« auf Reddit:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Today&amp;rsquo;s a much sadder post than that initial one eight years ago. June 30th will be Apollo&amp;rsquo;s last day.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Nach dem die API von Reddit <a href="https://www.heise.de/news/Reddit-Beliebte-Drittanbieter-Apps-werden-kostenpflichtig-8971931.html" target="_blank" >kostenpflichtig</a> wird, muss der Entwickler der besten Reddit-App dicht machen.</p>
+<p>Christian Selig schreibt in »<a href="https://www.reddit.com/r/apolloapp/comments/144f6xm/apollo_will_close_down_on_june_30th_reddits/?s=8" title="📣 Apollo will close down on June 30th. Reddit’s recent decisions and actions have unfortunately made it impossible for Apollo to continue. Thank you so, so much for all the support over the years. ❤️ : r/apolloapp" target="_blank" >r/apolloapp</a>« auf Reddit:</p>
+<blockquote>
+<p>Today&rsquo;s a much sadder post than that initial one eight years ago. June 30th will be Apollo&rsquo;s last day.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>iPad Calculator</title>
+      <link>https://maik.io/notes/2023-05-04-ipad-calculator/</link>
+      <pubDate>Thu, 04 May 2023 14:27:58 +0200</pubDate>
+      <guid>https://maik.io/notes/2023-05-04-ipad-calculator/</guid>
+      <description>&lt;p&gt;Bis heute gibt es die Taschenrechnerapp vom iPhone nicht auf dem iPad. Das hat Lake Edwards zum Anlass genutzt, eine Web-App namens &lt;a href=&#34;https://lake-e.github.io/iPad-Calculator/about&#34; title=&#34;iPad Calculator&#34; target=&#34;_blank&#34; &gt;iPad Calculator&lt;/a&gt; zu bauen. Sie besitzt nicht alle Funktionen der originalen Taschenrechnerapp, sieht aber identisch aus. Good Job!&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Bis heute gibt es die Taschenrechnerapp vom iPhone nicht auf dem iPad. Das hat Lake Edwards zum Anlass genutzt, eine Web-App namens <a href="https://lake-e.github.io/iPad-Calculator/about" title="iPad Calculator" target="_blank" >iPad Calculator</a> zu bauen. Sie besitzt nicht alle Funktionen der originalen Taschenrechnerapp, sieht aber identisch aus. Good Job!</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Die Bahn-App</title>
+      <link>https://maik.io/notes/2023-05-02-die-bahn-app/</link>
+      <pubDate>Tue, 02 May 2023 00:12:53 +0200</pubDate>
+      <guid>https://maik.io/notes/2023-05-02-die-bahn-app/</guid>
+      <description>&lt;p&gt;Der &lt;a href=&#34;https://www.bahn.de/service/mobile/db-navigator&#34; title=&#34;Der DB Navigator: Immer aktuell informiert&#34; target=&#34;_blank&#34; &gt;DB Navigator&lt;/a&gt; hat zurzeit keinen Filter verlässlich nur Verbindungen, die mit dem Deutschlandticket gefahren werden würden, anzuzeigen. Die App &lt;a href=&#34;https://diebahn.app/&#34; title=&#34;Die Bahn-App | Entspannt Bahnfahren mit Deutschlands beliebtester Bahn-App&#34; target=&#34;_blank&#34; &gt;Die Bahn-App&lt;/a&gt; bietet die Funktion und ist deutlich aufgeräumter als die offizielle App der Bahn.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Der <a href="https://www.bahn.de/service/mobile/db-navigator" title="Der DB Navigator: Immer aktuell informiert" target="_blank" >DB Navigator</a> hat zurzeit keinen Filter verlässlich nur Verbindungen, die mit dem Deutschlandticket gefahren werden würden, anzuzeigen. Die App <a href="https://diebahn.app/" title="Die Bahn-App | Entspannt Bahnfahren mit Deutschlands beliebtester Bahn-App" target="_blank" >Die Bahn-App</a> bietet die Funktion und ist deutlich aufgeräumter als die offizielle App der Bahn.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>PiXel ScaLer</title>
+      <link>https://maik.io/notes/2022-01-22-pixel-scaler/</link>
+      <pubDate>Sat, 22 Jan 2022 08:44:23 +0200</pubDate>
+      <guid>https://maik.io/notes/2022-01-22-pixel-scaler/</guid>
+      <description>&lt;p&gt;Hier eine kleine Empfehlung für Pixelkünstler. Das Tool &lt;a href=&#34;https://irokaru.github.io/pixel-scaler/&#34; title=&#34;ぴくせる すけゐらぁ&#34; target=&#34;_blank&#34; &gt;PiXel ScaLer&lt;/a&gt; vergrößert kleine Pixelgrafiken um ein vielfaches hält die Pixelstruktur aber bei.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;PiXel ScaLer is a scaling application that provides a relatively easy way to convert pixel art to illustration style art using xBRjs. You may use the converted pixel art for personal or commercial use within the limits of your conscience.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Hier eine kleine Empfehlung für Pixelkünstler. Das Tool <a href="https://irokaru.github.io/pixel-scaler/" title="ぴくせる すけゐらぁ" target="_blank" >PiXel ScaLer</a> vergrößert kleine Pixelgrafiken um ein vielfaches hält die Pixelstruktur aber bei.</p>
+<blockquote>
+<p>PiXel ScaLer is a scaling application that provides a relatively easy way to convert pixel art to illustration style art using xBRjs. You may use the converted pixel art for personal or commercial use within the limits of your conscience.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>BestPhotos</title>
+      <link>https://maik.io/notes/2021-07-21-bestphotos/</link>
+      <pubDate>Wed, 21 Jul 2021 19:07:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2021-07-21-bestphotos/</guid>
+      <description>&lt;p&gt;Mit der App &lt;a href=&#34;https://apps.apple.com/de/app/bestphotos-library-manager/id1168605247&#34; target=&#34;_blank&#34; &gt;BestPhotos - Library Manager&lt;/a&gt; habe ich in den letzten Wochen meine Fotobibliothek ausgemistet und aufgeräumt.&lt;/p&gt;
+&lt;p&gt;Jetzt bräuchte ich nur noch ein Tool, das Ortsangaben clever herausfindet. Nicht selten habe ich Fotos mit iPhone und Digitalkamera am selben Ort gemacht. Sicher kann man mit künstlicher Intelligenz Orte clever ergänzen, da gewisse Motive Tausende Male fotografiert wurden und deren Koordinaten daher auch leicht zu ermitteln wären.&lt;/p&gt;
+&lt;p&gt;Über Hinweise bin ich sehr dankbar.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Mit der App <a href="https://apps.apple.com/de/app/bestphotos-library-manager/id1168605247" target="_blank" >BestPhotos - Library Manager</a> habe ich in den letzten Wochen meine Fotobibliothek ausgemistet und aufgeräumt.</p>
+<p>Jetzt bräuchte ich nur noch ein Tool, das Ortsangaben clever herausfindet. Nicht selten habe ich Fotos mit iPhone und Digitalkamera am selben Ort gemacht. Sicher kann man mit künstlicher Intelligenz Orte clever ergänzen, da gewisse Motive Tausende Male fotografiert wurden und deren Koordinaten daher auch leicht zu ermitteln wären.</p>
+<p>Über Hinweise bin ich sehr dankbar.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Exifshot App</title>
+      <link>https://maik.io/notes/2020-03-30-exifshot-app/</link>
+      <pubDate>Mon, 30 Mar 2020 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2020-03-30-exifshot-app/</guid>
+      <description>&lt;p&gt;Vielleicht will man hin und wieder mal ein Foto teilen, auf dem auch die Metadaten eines Fotos abgedruckt sind. Für diesen einen Anwendungsfall ist &lt;a href=&#34;https://exifshot.com/app/&#34; target=&#34;_blank&#34; &gt;Exifshot App&lt;/a&gt; echt nützlich.&lt;/p&gt;
+&lt;p&gt;Aber Achtung, wirklich gut läuft das nur im Chrome oder Firefox.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Vielleicht will man hin und wieder mal ein Foto teilen, auf dem auch die Metadaten eines Fotos abgedruckt sind. Für diesen einen Anwendungsfall ist <a href="https://exifshot.com/app/" target="_blank" >Exifshot App</a> echt nützlich.</p>
+<p>Aber Achtung, wirklich gut läuft das nur im Chrome oder Firefox.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Zugriff auf die Anrufhistorie und die SMS</title>
+      <link>https://maik.io/notes/2018-12-05-zugriff-auf-die-anrufhistorie-und-die-sms/</link>
+      <pubDate>Wed, 05 Dec 2018 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-12-05-zugriff-auf-die-anrufhistorie-und-die-sms/</guid>
+      <description>&lt;p&gt;Es ist schon harter Tobak, Sicherheitslücken zu suchen, auszunutzen und das noch mit dem besseren Nutzererlebnis zu verargumentieren.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Facebook wollte demnach den Zugriff auf die Anrufhistorie und die SMS der Nutzer, die es Berichten vom März zufolge dazu nutzen wollte, die eigenen Algorithmen und die Funktion vorgeschlagener Freunde zu verbessern. – Jan Weisensee am &lt;a href=&#34;https://www.golem.de/news/datenskandal-facebook-wollte-anruflisten-und-sms-ohne-einwilligung-1812-138113.html&#34; target=&#34;_blank&#34; &gt;6. Dezember 2018&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Die einen Verstoß gegen die &lt;a href=&#34;__GHOST_URL__/blog/dsgvo&#34; &gt;DSGVO&lt;/a&gt; wird man hier wohl nicht geltend machen können, aber als Nutzer kann man reagieren. App löschen oder besser noch den ganzen Account!&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Es ist schon harter Tobak, Sicherheitslücken zu suchen, auszunutzen und das noch mit dem besseren Nutzererlebnis zu verargumentieren.</p>
+<blockquote>
+<p>Facebook wollte demnach den Zugriff auf die Anrufhistorie und die SMS der Nutzer, die es Berichten vom März zufolge dazu nutzen wollte, die eigenen Algorithmen und die Funktion vorgeschlagener Freunde zu verbessern. – Jan Weisensee am <a href="https://www.golem.de/news/datenskandal-facebook-wollte-anruflisten-und-sms-ohne-einwilligung-1812-138113.html" target="_blank" >6. Dezember 2018</a></p>
+</blockquote>
+<p>Die einen Verstoß gegen die <a href="__GHOST_URL__/blog/dsgvo" >DSGVO</a> wird man hier wohl nicht geltend machen können, aber als Nutzer kann man reagieren. App löschen oder besser noch den ganzen Account!</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Now an Apple Watch app</title>
+      <link>https://maik.io/notes/2018-11-02-now-an-apple-watch-app/</link>
+      <pubDate>Fri, 02 Nov 2018 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-11-02-now-an-apple-watch-app/</guid>
+      <description>&lt;blockquote&gt;
+&lt;p&gt;Just updated the TestFlight build, and there’s now an Apple Watch app. Right now it’s limited to controlling playback on the phone, however (no offline support). –  am &lt;a href=&#34;https://www.reddit.com/r/apple/comments/9tkawq/its_happening_spotify_is_testing_an_apple_watch/&#34; target=&#34;_blank&#34; &gt;03. November 2018&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Oh, das ist krass! Ich hoffe, die Steuerung ist nur der Anfang und die Offlinefunktionalität wird nachgereicht.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<blockquote>
+<p>Just updated the TestFlight build, and there’s now an Apple Watch app. Right now it’s limited to controlling playback on the phone, however (no offline support). –  am <a href="https://www.reddit.com/r/apple/comments/9tkawq/its_happening_spotify_is_testing_an_apple_watch/" target="_blank" >03. November 2018</a></p>
+</blockquote>
+<p>Oh, das ist krass! Ich hoffe, die Steuerung ist nur der Anfang und die Offlinefunktionalität wird nachgereicht.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Spotify-App für die Apple Watch</title>
+      <link>https://maik.io/notes/2018-03-26-spotify-app-fur-die-apple-watch/</link>
+      <pubDate>Mon, 26 Mar 2018 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-03-26-spotify-app-fur-die-apple-watch/</guid>
+      <description>&lt;p&gt;Mit Watch OS 5 &lt;a href=&#34;https://stadt-bremerhaven.de/watchos-5-soll-streamkit-beinhalten-und-spotify-direkt-auf-die-apple-watch-streamen-lassen/&#34; target=&#34;_blank&#34; &gt;soll StreamKit auf die Uhr kommen&lt;/a&gt;. Das soll es Anbietern erleichtern, ihren Content direkt von der Watch abzuspielen. Spotify möchte gleich als Erster dabei sein.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Typisch Apple ist diese Funktion erst einmal nur für den eigenen Musikdienst Apple Music vorhanden, wer Spotify oder einen anderen Anbieter nutzt, muss sich wie bisher behelfen. Das könnte sich zur WWDC dieses Jahr ändern, dann soll mit watchOS 5 nämlich nicht nur StreamKit eingeführt werden, sondern auch gleich eine Spotify-App für die Apple Watch zur Verfügung stehen.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Mit Watch OS 5 <a href="https://stadt-bremerhaven.de/watchos-5-soll-streamkit-beinhalten-und-spotify-direkt-auf-die-apple-watch-streamen-lassen/" target="_blank" >soll StreamKit auf die Uhr kommen</a>. Das soll es Anbietern erleichtern, ihren Content direkt von der Watch abzuspielen. Spotify möchte gleich als Erster dabei sein.</p>
+<blockquote>
+<p>Typisch Apple ist diese Funktion erst einmal nur für den eigenen Musikdienst Apple Music vorhanden, wer Spotify oder einen anderen Anbieter nutzt, muss sich wie bisher behelfen. Das könnte sich zur WWDC dieses Jahr ändern, dann soll mit watchOS 5 nämlich nicht nur StreamKit eingeführt werden, sondern auch gleich eine Spotify-App für die Apple Watch zur Verfügung stehen.</p>
+</blockquote>
+<p>Gerade beim Joggen vermisse ich die fehlende App von Spotify schon sehr.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>URL Scheme in IFTTT Notifications</title>
+      <link>https://maik.io/notes/2018-02-23-url-scheme-in-ifttt-notifications/</link>
+      <pubDate>Fri, 23 Feb 2018 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-02-23-url-scheme-in-ifttt-notifications/</guid>
+      <description>&lt;p&gt;jordanmerrick.com schreibt in »&lt;a href=&#34;https://www.jordanmerrick.com/posts/ifttt-rich-notifications&#34; target=&#34;_blank&#34; &gt;IFTTT Rich Notifications&lt;/a&gt;«:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;It’s also possible to use app URL schemes in notification URLs, so that tapping a notification opens an iOS app—even passing information into it.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Ein Feature, das ich mir bereits seit Erscheinen der iOS-App gewünscht habe.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>jordanmerrick.com schreibt in »<a href="https://www.jordanmerrick.com/posts/ifttt-rich-notifications" target="_blank" >IFTTT Rich Notifications</a>«:</p>
+<blockquote>
+<p>It’s also possible to use app URL schemes in notification URLs, so that tapping a notification opens an iOS app—even passing information into it.</p>
+</blockquote>
+<p>Ein Feature, das ich mir bereits seit Erscheinen der iOS-App gewünscht habe.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>111 unsichere Apps</title>
+      <link>https://maik.io/notes/2017-10-31-111-unsichere-apps/</link>
+      <pubDate>Tue, 31 Oct 2017 23:00:00 +0200</pubDate>
+      <guid>https://maik.io/notes/2017-10-31-111-unsichere-apps/</guid>
+      <description>&lt;p&gt;zeit.de schreibt in »&lt;a href=&#34;http://www.zeit.de/digital/datenschutz/2017-10/iphone-ios-apps-hacker-verschluesselung&#34; target=&#34;_blank&#34; &gt;Populäre Apps gefährden ihre Nutzer&lt;/a&gt;«:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Um genauer zu sein: Er hat diese und ganz ähnliche Lücken in mehr als der Hälfte der 200 in Deutschland beliebtesten kostenlosen iOS-Apps (Stand: Ende September) gefunden. In 111, um genau zu sein.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>zeit.de schreibt in »<a href="http://www.zeit.de/digital/datenschutz/2017-10/iphone-ios-apps-hacker-verschluesselung" target="_blank" >Populäre Apps gefährden ihre Nutzer</a>«:</p>
+<blockquote>
+<p>Um genauer zu sein: Er hat diese und ganz ähnliche Lücken in mehr als der Hälfte der 200 in Deutschland beliebtesten kostenlosen iOS-Apps (Stand: Ende September) gefunden. In 111, um genau zu sein.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Lautes Plumpsen, Glucksen und Spritzen</title>
+      <link>https://maik.io/notes/2017-07-18-lautes-plumpsen-glucksen-und-spritzen/</link>
+      <pubDate>Tue, 18 Jul 2017 22:00:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2017-07-18-lautes-plumpsen-glucksen-und-spritzen/</guid>
+      <description>&lt;p&gt;indiskretionehrensache.de schreibt in »&lt;a href=&#34;http://www.indiskretionehrensache.de/2017/06/instagram-influencer-marketing/&#34; target=&#34;_blank&#34; &gt;Influencer Marketing: die Blasenbildung auf Instagram, die allen schadet&lt;/a&gt;«:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Wer in den Sumpf der Instagram-Influencer einen Stein wirft, der wird ein lautes Plumpsen, Glucksen und Spritzen bekommen, das er dem Werbetreibenden dann als Erfolg verkauft.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Ich denke, dass dies nicht nur auf Instagram stattfindet, sondern sich auch in anderen Bereichen verstärkt hat.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>indiskretionehrensache.de schreibt in »<a href="http://www.indiskretionehrensache.de/2017/06/instagram-influencer-marketing/" target="_blank" >Influencer Marketing: die Blasenbildung auf Instagram, die allen schadet</a>«:</p>
+<blockquote>
+<p>Wer in den Sumpf der Instagram-Influencer einen Stein wirft, der wird ein lautes Plumpsen, Glucksen und Spritzen bekommen, das er dem Werbetreibenden dann als Erfolg verkauft.</p>
+</blockquote>
+<p>Ich denke, dass dies nicht nur auf Instagram stattfindet, sondern sich auch in anderen Bereichen verstärkt hat.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Schönes Schlachtfeld</title>
+      <link>https://maik.io/notes/2017-07-12-schones-schlachtfeld/</link>
+      <pubDate>Wed, 12 Jul 2017 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2017-07-12-schones-schlachtfeld/</guid>
+      <description>&lt;p&gt;philippsteuer.de schreibt in »&lt;a href=&#34;http://philippsteuer.de/status-quo-snapchat-lohnt-sich-der-spass-fuer-unternehmen/&#34; target=&#34;_blank&#34; &gt;Status Quo Snapchat – Lohnt sich der Spaß überhaupt noch für Unternehmen?&lt;/a&gt;«:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Es ist der 11.04.2017 und kaum einer meiner Freunde nutzt noch Snapchat. Hätte mir das einer vor &amp;rsquo;nem Jahr gesagt, ich hätte ihm vermutlich nicht geglaubt. Zu gut waren die Features, die den Messenger ausmachten. Stories? Killer. Verspieltheit der App? Super. Doch dann kam, sah und katapultierte sich Instagram mit seinen Stories an die Spitze und hinterließ dabei hinten sich ein schönes Schlachtfeld.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>philippsteuer.de schreibt in »<a href="http://philippsteuer.de/status-quo-snapchat-lohnt-sich-der-spass-fuer-unternehmen/" target="_blank" >Status Quo Snapchat – Lohnt sich der Spaß überhaupt noch für Unternehmen?</a>«:</p>
+<blockquote>
+<p>Es ist der 11.04.2017 und kaum einer meiner Freunde nutzt noch Snapchat. Hätte mir das einer vor &rsquo;nem Jahr gesagt, ich hätte ihm vermutlich nicht geglaubt. Zu gut waren die Features, die den Messenger ausmachten. Stories? Killer. Verspieltheit der App? Super. Doch dann kam, sah und katapultierte sich Instagram mit seinen Stories an die Spitze und hinterließ dabei hinten sich ein schönes Schlachtfeld.</p>
+</blockquote>
+<p>Den Hype um die Plattform habe ich ohnehin nie verstanden. Die App war für mich immer zu unintuitiv, und das Konzept „Content, der sich selbst löscht“, erklärt sich mir auch noch nicht wirklich.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>30 iOS Anwendungen</title>
+      <link>https://maik.io/notes/2014-02-13-30-ios-anwendungen/</link>
+      <pubDate>Thu, 13 Feb 2014 23:00:00 +0200</pubDate>
+      <guid>https://maik.io/notes/2014-02-13-30-ios-anwendungen/</guid>
+      <description>&lt;p&gt;Alex Olma schreibt in »&lt;a href=&#34;http://www.iphoneblog.de/2014/02/11/google-apps-von-ios-aus-verwalten/&#34; target=&#34;_blank&#34; &gt;Google Apps von iOS aus verwalten&lt;/a&gt;« für iphoneblog.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Google = 22 Apps; Apple = 18 Apps. Microsoft zählt übrigens 30 einzelne iOS-Anwendungen im deutschen App Store&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Ich frage mich gerade wie viele Anwendungen Microsoft für &lt;a href=&#34;http://www.windowsphone.com/&#34; target=&#34;_blank&#34; &gt;Windows Phone&lt;/a&gt; anbietet…&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Alex Olma schreibt in »<a href="http://www.iphoneblog.de/2014/02/11/google-apps-von-ios-aus-verwalten/" target="_blank" >Google Apps von iOS aus verwalten</a>« für iphoneblog.de:</p>
+<blockquote>
+<p>Google = 22 Apps; Apple = 18 Apps. Microsoft zählt übrigens 30 einzelne iOS-Anwendungen im deutschen App Store</p>
+</blockquote>
+<p>Ich frage mich gerade wie viele Anwendungen Microsoft für <a href="http://www.windowsphone.com/" target="_blank" >Windows Phone</a> anbietet…</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Austauschen von Nutzerdaten</title>
+      <link>https://maik.io/notes/2012-12-16-austauschen-von-nutzerdaten/</link>
+      <pubDate>Sun, 16 Dec 2012 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2012-12-16-austauschen-von-nutzerdaten/</guid>
+      <description>&lt;p&gt;heise.de schreibt in »&lt;a href=&#34;http://heise.de/-1770816/ftw&#34; target=&#34;_blank&#34; &gt;Instagram will Nutzerdaten mit Facebook teilen&lt;/a&gt;«:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Das Austauschen von Informationen mit Facebook ermögliche ein „besseres Erlebnis“ für die eigenen Nutzer, glaubt Instagram und verspricht, die „Kern-Funktionen der App“ nicht zu ändern.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Schon seit dem Kauf durch Facebook habe ich zunehmend das Gefühl, meinen Account dort löschen zu wollen.&lt;/p&gt;
+&lt;p&gt;Aber welche Alternativen gibt es? Das bewährte &lt;a href=&#34;http://www.flickr.com/&#34; target=&#34;_blank&#34; &gt;Flickr&lt;/a&gt; oder das stark gehypte &lt;a href=&#34;http://500px.com/&#34; target=&#34;_blank&#34; &gt;500px&lt;/a&gt;?&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>heise.de schreibt in »<a href="http://heise.de/-1770816/ftw" target="_blank" >Instagram will Nutzerdaten mit Facebook teilen</a>«:</p>
+<blockquote>
+<p>Das Austauschen von Informationen mit Facebook ermögliche ein „besseres Erlebnis“ für die eigenen Nutzer, glaubt Instagram und verspricht, die „Kern-Funktionen der App“ nicht zu ändern.</p>
+</blockquote>
+<p>Schon seit dem Kauf durch Facebook habe ich zunehmend das Gefühl, meinen Account dort löschen zu wollen.</p>
+<p>Aber welche Alternativen gibt es? Das bewährte <a href="http://www.flickr.com/" target="_blank" >Flickr</a> oder das stark gehypte <a href="http://500px.com/" target="_blank" >500px</a>?</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

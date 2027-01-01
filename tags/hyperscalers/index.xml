@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>hyperscalers on maik.io</title>
+    <link>https://maik.io/tags/hyperscalers/</link>
+    <description>Recent content in hyperscalers on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Sun, 31 May 2026 19:34:08 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/hyperscalers/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Eine Orientierung bietet</title>
+      <link>https://maik.io/notes/2026-05-31-eine-orientierung-bietet/</link>
+      <pubDate>Sun, 31 May 2026 19:34:08 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-05-31-eine-orientierung-bietet/</guid>
+      <description>&lt;p&gt;Stefan Krempl schreibt in »&lt;a href=&#34;https://www.heise.de/news/Kritik-an-BSI-Rahmen-Scheinsouveraenitaet-fuer-die-europaeische-Cloud-11312411.html?seite=all&#34; title=&#34;Kritik an BSI-Rahmen: Scheinsouveränität für die europäische Cloud?&#34; target=&#34;_blank&#34; &gt;Kritik an BSI-Rahmen: Scheinsouveränität für die europäische Cloud?&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Die heise online vorliegende CISPE-Analyse macht große Schlupflöcher im C3A-Katalog aus. So sehe das Framework zwar vor, dass der primäre Cloud-Anbieter unter europäischer Kontrolle stehen müsse. Bei den weitaus wichtigeren Subunternehmern weiche das BSI diese Linie aber drastisch auf: Für sie wird lediglich eine registrierte Hauptniederlassung in Deutschland oder der EU verlangt.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Stefan Krempl schreibt in »<a href="https://www.heise.de/news/Kritik-an-BSI-Rahmen-Scheinsouveraenitaet-fuer-die-europaeische-Cloud-11312411.html?seite=all" title="Kritik an BSI-Rahmen: Scheinsouveränität für die europäische Cloud?" target="_blank" >Kritik an BSI-Rahmen: Scheinsouveränität für die europäische Cloud?</a>« für heise.de:</p>
+<blockquote>
+<p>Die heise online vorliegende CISPE-Analyse macht große Schlupflöcher im C3A-Katalog aus. So sehe das Framework zwar vor, dass der primäre Cloud-Anbieter unter europäischer Kontrolle stehen müsse. Bei den weitaus wichtigeren Subunternehmern weiche das BSI diese Linie aber drastisch auf: Für sie wird lediglich eine registrierte Hauptniederlassung in Deutschland oder der EU verlangt.</p>
+</blockquote>
+<p>Anfangs habe ich den Katalog ebenfalls kritisch gesehen. Nachdem ich aber viele Definitionen und Vorgaben zur Souveränität gelesen habe, die von Akteuren aus der öffentlichen Verwaltung stammen, bin ich zu einer anderen Einschätzung gekommen. Definitionen lassen sich zwar einmal festlegen, doch der politische Diskurs entwickelt sich weiter und überholt sie. Wer zurückblickt, erkennt, dass Souveränität über die Jahre immer wieder einen anderen Schwerpunkt bekommen hat. Ich halte all diese Definitionen für sinnvoll, weil sie ein gemeinsames Ziel verfolgen. Sie sollen helfen, neues Wissen aufzubauen, bestehendes zu sichern und Entscheidungen bewusst zu treffen.</p>
+<p>Der C3A kann nur ein Leitfaden sein und keine feste Vorgabe oder Verordnung. Die Welt verändert sich zu schnell, und die Abhängigkeiten sind zu groß. Ähnlich wie bei der IT-Sicherheit können Entscheidungsträger vor allem Risiken abwägen und minimieren. Vollständige Souveränität wird es ebenso wenig geben wie vollständige Sicherheit. Aus diesem Grund halte ich den C3A als Leitfaden für gut, weil er Entscheidungsträgern eine Orientierung bietet.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Langfristig eine Baustelle</title>
+      <link>https://maik.io/notes/2026-05-29-langfristig-eine-baustelle/</link>
+      <pubDate>Fri, 29 May 2026 09:41:06 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-05-29-langfristig-eine-baustelle/</guid>
+      <description>&lt;p&gt;Achim Sawall schreibt in »&lt;a href=&#34;https://www.golem.de/news/cloud-eu-will-us-hyperscaler-bei-sensiblen-daten-ausschliessen-2605-209160.html&#34; title=&#34;EU will US-Hyperscaler bei sensiblen Daten ausschließen - Golem&#34; target=&#34;_blank&#34; &gt;EU will US-Hyperscaler bei sensiblen Daten ausschließen&lt;/a&gt;« für golem.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Bekannt ist, dass alle US-Cloudanbieter nach dem Patriot Act und dem Cloud Act auch im Ausland zur Zusammenarbeit mit der US-Regierung, dem FBI und anderen US-Geheimdiensten verpflichtet sind. Dazu kommt auch bei eigenem Hosting mit US-Cloudsoftware und Tools wie bei der Delos Cloud die Gefahr eines langsamen Abschaltens der Cloudversorgung, indem es auf US-Anordnung keine Updates mehr gibt. Ein deutscher Experte sagte Golem dazu: &amp;ldquo;Das kann man zum Teil managen, aber wenn man dauerhaft keine BMS Updates (Firmware der Server) kriegt, ist das langfristig eine Baustelle.&amp;rdquo;&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Achim Sawall schreibt in »<a href="https://www.golem.de/news/cloud-eu-will-us-hyperscaler-bei-sensiblen-daten-ausschliessen-2605-209160.html" title="EU will US-Hyperscaler bei sensiblen Daten ausschließen - Golem" target="_blank" >EU will US-Hyperscaler bei sensiblen Daten ausschließen</a>« für golem.de:</p>
+<blockquote>
+<p>Bekannt ist, dass alle US-Cloudanbieter nach dem Patriot Act und dem Cloud Act auch im Ausland zur Zusammenarbeit mit der US-Regierung, dem FBI und anderen US-Geheimdiensten verpflichtet sind. Dazu kommt auch bei eigenem Hosting mit US-Cloudsoftware und Tools wie bei der Delos Cloud die Gefahr eines langsamen Abschaltens der Cloudversorgung, indem es auf US-Anordnung keine Updates mehr gibt. Ein deutscher Experte sagte Golem dazu: &ldquo;Das kann man zum Teil managen, aber wenn man dauerhaft keine BMS Updates (Firmware der Server) kriegt, ist das langfristig eine Baustelle.&rdquo;</p>
+</blockquote>
+<p>Das ist nicht neu und wurde hier bereits mehrfach verlinkt. Der Patriot Act und der Cloud Act sind nicht das Ausschlusskriterium. Ausschlaggebend ist das Risiko, das durch ausbleibende Updates entsteht.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Kaum außerhalb der USA und Chinas erreichen</title>
+      <link>https://maik.io/notes/2026-05-13-kaum-ausserhalb-der-usa-und-chinas-erreichen/</link>
+      <pubDate>Wed, 13 May 2026 15:29:28 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-05-13-kaum-ausserhalb-der-usa-und-chinas-erreichen/</guid>
+      <description>&lt;p&gt;Moritz Förster schreibt in »&lt;a href=&#34;https://www.heise.de/news/Gartner-Souveraene-Cloud-nur-in-USA-und-China-moeglich-11292520.html?seite=all&#34; title=&#34;Gartner: Souveräne Cloud nur in USA und China möglich&#34; target=&#34;_blank&#34; &gt;Gartner: Souveräne Cloud nur in USA und China möglich&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Vollständige technologische oder digitale Souveränität lässt sich nach Einschätzung von Gartner derzeit kaum außerhalb der USA und Chinas erreichen. Ursachen dafür sind die Dominanz der großen Hyperscaler sowie anhaltende Abhängigkeiten bei Infrastruktur, Plattformdiensten und Lieferketten. Darauf wies Gartner-VP-Analyst Douglas Toombs auf der Konferenz „IT Infrastructure, Operations &amp;amp; Cloud Strategies“ in Sydney hin.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Moritz Förster schreibt in »<a href="https://www.heise.de/news/Gartner-Souveraene-Cloud-nur-in-USA-und-China-moeglich-11292520.html?seite=all" title="Gartner: Souveräne Cloud nur in USA und China möglich" target="_blank" >Gartner: Souveräne Cloud nur in USA und China möglich</a>« für heise.de:</p>
+<blockquote>
+<p>Vollständige technologische oder digitale Souveränität lässt sich nach Einschätzung von Gartner derzeit kaum außerhalb der USA und Chinas erreichen. Ursachen dafür sind die Dominanz der großen Hyperscaler sowie anhaltende Abhängigkeiten bei Infrastruktur, Plattformdiensten und Lieferketten. Darauf wies Gartner-VP-Analyst Douglas Toombs auf der Konferenz „IT Infrastructure, Operations &amp; Cloud Strategies“ in Sydney hin.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Wirklich explodiert</title>
+      <link>https://maik.io/notes/2026-03-05-wirklich-explodiert/</link>
+      <pubDate>Thu, 05 Mar 2026 06:28:45 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-03-05-wirklich-explodiert/</guid>
+      <description>&lt;p&gt;Tagesspiegel Background schreibt in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/die-lizenzkosten-sind-wirklich-explodiert&#34; title=&#34;BMDS-Staatssekretär Jarzombek: „Die Lizenzkosten sind wirklich explodiert“ - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;BMDS-Staatssekretär Jarzombek: „Die Lizenzkosten sind wirklich explodiert“&lt;/a&gt;«:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Thomas Jarzombek (CDU) will die Lizenzkosten für Hyperscaler runterbringen. „Die Lizenzkosten, gerade bei den großen Anbietern, sind wirklich explodiert über die letzte Zeit“, sagte der Parlamentarische Staatssekretär aus dem Digitalministerium am Mittwoch beim Fachkongress „Digitaler Staat“ in Berlin. Konkrete Anbieter nannte Jarzombek explizit nicht. „Wir müssen gucken, wie wir hier ein paar Posten reduzieren“, fuhr Jarzombek fort.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Tagesspiegel Background schreibt in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/die-lizenzkosten-sind-wirklich-explodiert" title="BMDS-Staatssekretär Jarzombek: „Die Lizenzkosten sind wirklich explodiert“ - Tagesspiegel Background" target="_blank" >BMDS-Staatssekretär Jarzombek: „Die Lizenzkosten sind wirklich explodiert“</a>«:</p>
+<blockquote>
+<p>Thomas Jarzombek (CDU) will die Lizenzkosten für Hyperscaler runterbringen. „Die Lizenzkosten, gerade bei den großen Anbietern, sind wirklich explodiert über die letzte Zeit“, sagte der Parlamentarische Staatssekretär aus dem Digitalministerium am Mittwoch beim Fachkongress „Digitaler Staat“ in Berlin. Konkrete Anbieter nannte Jarzombek explizit nicht. „Wir müssen gucken, wie wir hier ein paar Posten reduzieren“, fuhr Jarzombek fort.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Wir sind verwöhnt</title>
+      <link>https://maik.io/notes/2026-01-30-wir-sind-verwoehnt/</link>
+      <pubDate>Fri, 30 Jan 2026 06:13:02 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-01-30-wir-sind-verwoehnt/</guid>
+      <description>&lt;p&gt;Anna Ströbele Romero hat für tagesspiegel.de den Artikel »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/europaeische-loesungen-muessen-besser-zusammenkleben&#34; title=&#34;Alternativen zu Big Tech: Europäische Lösungen müssen besser „zusammenkleben“ - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;Alternativen zu Big Tech: Europäische Lösungen müssen besser „zusammenkleben“&lt;/a&gt;« geschrieben. Darin geht es um europäische Digitalangebote und ihre Chancen jenseits der großen US-Konzerne. Aus dem Text greife ich drei Absätze heraus, die besonders aufschlussreich sind.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;„Wir sind verwöhnt. Wir sind es gewohnt, das beste Produkt zu dem niedrigsten Preis zu beschaffen“, warf Philippe van Damme bei der Veranstaltung am Mittwoch ein. Als stellvertretender Generaldirektor der DG Digitale Dienste (DIGIT) ist er für die IT der Kommission verantwortlich. In öffentlichen Ausschreibungen explizit europäische Unternehmen zu bevorzugen sei nicht so einfach, sagte er. Schließlich seien die US-Hyperscaler auch in Europa ansässig und damit europäische Unternehmen. „Gegen sie zu diskriminieren ist nach unseren eigenen Regeln verboten“, mahnte van Damme.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Anna Ströbele Romero hat für tagesspiegel.de den Artikel »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/europaeische-loesungen-muessen-besser-zusammenkleben" title="Alternativen zu Big Tech: Europäische Lösungen müssen besser „zusammenkleben“ - Tagesspiegel Background" target="_blank" >Alternativen zu Big Tech: Europäische Lösungen müssen besser „zusammenkleben“</a>« geschrieben. Darin geht es um europäische Digitalangebote und ihre Chancen jenseits der großen US-Konzerne. Aus dem Text greife ich drei Absätze heraus, die besonders aufschlussreich sind.</p>
+<blockquote>
+<p>„Wir sind verwöhnt. Wir sind es gewohnt, das beste Produkt zu dem niedrigsten Preis zu beschaffen“, warf Philippe van Damme bei der Veranstaltung am Mittwoch ein. Als stellvertretender Generaldirektor der DG Digitale Dienste (DIGIT) ist er für die IT der Kommission verantwortlich. In öffentlichen Ausschreibungen explizit europäische Unternehmen zu bevorzugen sei nicht so einfach, sagte er. Schließlich seien die US-Hyperscaler auch in Europa ansässig und damit europäische Unternehmen. „Gegen sie zu diskriminieren ist nach unseren eigenen Regeln verboten“, mahnte van Damme.</p>
+</blockquote>
+<p>[&hellip;]</p>
+<blockquote>
+<p>Am 25. März plant die Kommission außerdem, ein „Paket für die digitale Souveränität“ vorzustellen. Dieses umfasst eine Open-Source-Strategie, den Chips Act 2 und den „Cloud and AI Development Act“. Ziel ist, das europäische Ökosystem und die Kapazitäten zu stärken.</p>
+</blockquote>
+<p>[&hellip;]</p>
+<blockquote>
+<p>Doch eine Eigenschaft mache Microsofts Produkte besonders attraktiv – sie seien wie eine Schüssel Spaghetti: „Man nimmt eine hoch und alles klebt daran.“ Damit meint sie, dass die Dienste sehr gut ineinandergreifen. In Europa fehlten hingegen gut integrierte Software-Pakete für Endnutzer.</p>
+<p>Tim Hoffmann, Leiter für digitale Souveränität bei Mercedes Benz, griff dieses Bild auf. Europäische Tech-Lösungen verglich er mit einer Tasse ungekochtem Reis: Man nehme ein Korn raus und es sei überhaupt nicht mit dem Rest verbunden. Kunden wie Mercedes bräuchten hingegen eine verknüpfte Lösung: „Das ist die wahre Magie für die Konzerne“, meinte Hoffmann.</p>
+</blockquote>
+<p>Am Ende zählt, was auf dem Teller liegt. Wer integrierte Lösungen will, muss sie zubereiten und nicht nur bestellen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Die bestehenden Bedenken</title>
+      <link>https://maik.io/notes/2026-01-15-die-bestehenden-bedenken/</link>
+      <pubDate>Thu, 15 Jan 2026 07:01:22 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-01-15-die-bestehenden-bedenken/</guid>
+      <description>&lt;p&gt;In »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/das-jahr-der-souveraenen-clouds&#34; title=&#34;Delos, AWS und Google : Das Jahr der souveränen Clouds - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;Delos, AWS und Google : Das Jahr der souveränen Clouds&lt;/a&gt;« fassen Bastian Hosan und Benjamin Hilbricht gut zusammen, welche Lösungen als scheinbar souverän gelten und wie sie Souveränität herstellen sollen. Der Artikel liegt hinter einer Paywall, ist aber in frei zugänglichen Archiven zu finden.&lt;/p&gt;
+&lt;p&gt;Die Zusammenfassung ist gelungen. Sie zeigt, dass AWS, Google und Microsoft sich mit den Erwartungen an eine souveräne Cloud auseinandergesetzt haben. Vollständig ausräumen lassen sich die bestehenden Bedenken jedoch weiterhin nicht.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>In »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/das-jahr-der-souveraenen-clouds" title="Delos, AWS und Google : Das Jahr der souveränen Clouds - Tagesspiegel Background" target="_blank" >Delos, AWS und Google : Das Jahr der souveränen Clouds</a>« fassen Bastian Hosan und Benjamin Hilbricht gut zusammen, welche Lösungen als scheinbar souverän gelten und wie sie Souveränität herstellen sollen. Der Artikel liegt hinter einer Paywall, ist aber in frei zugänglichen Archiven zu finden.</p>
+<p>Die Zusammenfassung ist gelungen. Sie zeigt, dass AWS, Google und Microsoft sich mit den Erwartungen an eine souveräne Cloud auseinandergesetzt haben. Vollständig ausräumen lassen sich die bestehenden Bedenken jedoch weiterhin nicht.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>The goal is freedom</title>
+      <link>https://maik.io/notes/2026-01-08-the-goal-is-freedom/</link>
+      <pubDate>Thu, 08 Jan 2026 21:02:43 +0100</pubDate>
+      <guid>https://maik.io/notes/2026-01-08-the-goal-is-freedom/</guid>
+      <description>&lt;p&gt;Jos Poortvliet schreibt in »&lt;a href=&#34;https://nextcloud.com/blog/digital-sovereignty-in-europe-what-still-lies-ahead/&#34; title=&#34;Digital sovereignty in Europe: what still lies ahead - Nextcloud&#34; target=&#34;_blank&#34; &gt;Digital sovereignty in Europe: what still lies ahead&lt;/a&gt;« für nextcloud.com:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Digital sovereignty is not about replacing Microsoft or Google overnight. Handelsblatt is right on that. The goal is freedom of action: the ability to switch, negotiate, and operate without geopolitical single points of failure.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Jos Poortvliet schreibt in »<a href="https://nextcloud.com/blog/digital-sovereignty-in-europe-what-still-lies-ahead/" title="Digital sovereignty in Europe: what still lies ahead - Nextcloud" target="_blank" >Digital sovereignty in Europe: what still lies ahead</a>« für nextcloud.com:</p>
+<blockquote>
+<p>Digital sovereignty is not about replacing Microsoft or Google overnight. Handelsblatt is right on that. The goal is freedom of action: the ability to switch, negotiate, and operate without geopolitical single points of failure.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>very vulnerable</title>
+      <link>https://maik.io/notes/2025-11-01-very-vulnerable/</link>
+      <pubDate>Sat, 01 Nov 2025 23:05:00 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-11-01-very-vulnerable/</guid>
+      <description>&lt;p&gt;Richard Speed schreibt in »&lt;a href=&#34;https://www.theregister.com/2025/10/31/resilience_openinfra_summit/&#34; title=&#34;OpenStack community finds new strength in resilience • The Register&#34; target=&#34;_blank&#34; &gt;OpenStack community finds new strength in resilience&lt;/a&gt;« für theregister.com:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&amp;ldquo;Europe has a very strong dependency on US hyperscale providers, services&amp;hellip; and they realize now that that dependency is potentially going to be leveraged against them, and so they want more local capacity.&amp;rdquo;&lt;/p&gt;
+&lt;p&gt;&amp;ldquo;We spent a decade telling developers to ignore infrastructure because &amp;rsquo;those hyperscalers are going to solve that for us,&amp;rsquo; and now we realize that makes us very vulnerable to a lot of non-desirable outcomes.&amp;rdquo;&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Richard Speed schreibt in »<a href="https://www.theregister.com/2025/10/31/resilience_openinfra_summit/" title="OpenStack community finds new strength in resilience • The Register" target="_blank" >OpenStack community finds new strength in resilience</a>« für theregister.com:</p>
+<blockquote>
+<p>&ldquo;Europe has a very strong dependency on US hyperscale providers, services&hellip; and they realize now that that dependency is potentially going to be leveraged against them, and so they want more local capacity.&rdquo;</p>
+<p>&ldquo;We spent a decade telling developers to ignore infrastructure because &rsquo;those hyperscalers are going to solve that for us,&rsquo; and now we realize that makes us very vulnerable to a lot of non-desirable outcomes.&rdquo;</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

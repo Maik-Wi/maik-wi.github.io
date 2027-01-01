@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>open hardware on maik.io</title>
+    <link>https://maik.io/en/tags/open-hardware/</link>
+    <description>Recent content in open hardware on maik.io</description>
+    <generator>maik.io</generator>
+    <language>en</language>
+    <lastBuildDate>Thu, 22 Aug 2024 15:05:53 +0000</lastBuildDate>
+    <atom:link href="https://maik.io/en/tags/open-hardware/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Hackberry</title>
+      <link>https://maik.io/en/notes/2024-08-22-hackberry/</link>
+      <pubDate>Thu, 22 Aug 2024 15:05:53 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2024-08-22-hackberry/</guid>
+      <description>&lt;p&gt;While going through my notes I realized I hadn&amp;rsquo;t linked to the project &amp;ldquo;&lt;a href=&#34;https://github.com/ZitaoTech/Hackberry-Pi_Zero&#34; target=&#34;_blank&#34; &gt;Hackberry-Pi_Zero&lt;/a&gt;&amp;rdquo; by &lt;a href=&#34;https://github.com/ZitaoTech/&#34; target=&#34;_blank&#34; &gt;ZitaoTech&lt;/a&gt; here yet.&lt;/p&gt;
+&lt;p&gt;As the name suggests, it&amp;rsquo;s a project that integrates a Raspberry Pi Zero with a 720×720-pixel display into a case reminiscent of a BlackBerry and includes a keyboard. The device is an extremely portable, full-fledged Linux system that can be taken anywhere like a smartphone.&lt;/p&gt;
+&lt;p&gt;The text was automatically translated from German into English. The German quotations were also translated in sense.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>While going through my notes I realized I hadn&rsquo;t linked to the project &ldquo;<a href="https://github.com/ZitaoTech/Hackberry-Pi_Zero" target="_blank" >Hackberry-Pi_Zero</a>&rdquo; by <a href="https://github.com/ZitaoTech/" target="_blank" >ZitaoTech</a> here yet.</p>
+<p>As the name suggests, it&rsquo;s a project that integrates a Raspberry Pi Zero with a 720×720-pixel display into a case reminiscent of a BlackBerry and includes a keyboard. The device is an extremely portable, full-fledged Linux system that can be taken anywhere like a smartphone.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

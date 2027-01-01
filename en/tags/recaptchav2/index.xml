@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>recaptchav2 on maik.io</title>
+    <link>https://maik.io/en/tags/recaptchav2/</link>
+    <description>Recent content in recaptchav2 on maik.io</description>
+    <generator>maik.io</generator>
+    <language>en</language>
+    <lastBuildDate>Wed, 24 Jul 2024 20:44:07 +0000</lastBuildDate>
+    <atom:link href="https://maik.io/en/tags/recaptchav2/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Cost and security of reCAPTCHAv2</title>
+      <link>https://maik.io/en/notes/2024-07-24-cost-and-security-of-recapcha-v2/</link>
+      <pubDate>Wed, 24 Jul 2024 20:44:07 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2024-07-24-cost-and-security-of-recapcha-v2/</guid>
+      <description>&lt;p&gt;In their study »&lt;a href=&#34;https://arxiv.org/abs/2311.10911&#34; target=&#34;_blank&#34; &gt;Dazed &amp;amp; Confused: A Large-Scale Real-World User Study of reCAPTCHA v2&lt;/a&gt;«, the authors Andrew Searles, Renascence Tarafder Prapty and Gene Tsudik argue for discontinuing the service. They justify this by generally poor user acceptance. They also criticize the significant resource demands in terms of time and data centers. Added to this is a troubling susceptibility to bots — a stark contradiction of its intended purpose.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;We explore the cost and security of reCAPTCHAv2 and conclude that it has an immense cost and no security. Overall, we believe that this study&amp;rsquo;s results prompt a natural conclusion: reCAPTCHAv2 and similar reCAPTCHA technology should be deprecated.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>In their study »<a href="https://arxiv.org/abs/2311.10911" target="_blank" >Dazed &amp; Confused: A Large-Scale Real-World User Study of reCAPTCHA v2</a>«, the authors Andrew Searles, Renascence Tarafder Prapty and Gene Tsudik argue for discontinuing the service. They justify this by generally poor user acceptance. They also criticize the significant resource demands in terms of time and data centers. Added to this is a troubling susceptibility to bots — a stark contradiction of its intended purpose.</p>
+<blockquote>
+<p>We explore the cost and security of reCAPTCHAv2 and conclude that it has an immense cost and no security. Overall, we believe that this study&rsquo;s results prompt a natural conclusion: reCAPTCHAv2 and similar reCAPTCHA technology should be deprecated.</p>
+</blockquote>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

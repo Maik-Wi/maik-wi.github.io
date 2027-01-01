@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>mozilla on maik.io</title>
+    <link>https://maik.io/tags/mozilla/</link>
+    <description>Recent content in mozilla on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Sat, 30 Nov 2024 19:55:13 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/mozilla/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Längst überfällige</title>
+      <link>https://maik.io/notes/2024-11-30-laengst-ueberfaellige/</link>
+      <pubDate>Sat, 30 Nov 2024 19:55:13 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-11-30-laengst-ueberfaellige/</guid>
+      <description>&lt;p&gt;Der folgende Abschnitt verdeutlicht, warum es klug und angemessen wäre, Chrome von Alphabet Inc. zu separieren.&lt;/p&gt;
+&lt;p&gt;Jürgen Schmidt schreibt in »&lt;a href=&#34;https://www.heise.de/meinung/Kommentar-Das-Chrome-Dilemma-10183322.html?seite=all&#34; title=&#34;Kommentar: Das Chrome-Dilemma&#34; target=&#34;_blank&#34; &gt;Kommentar: Das Chrome-Dilemma&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Und Google nutzt das schamlos aus, etwa indem sie die längst überfällige Ächtung von Third-Party-Cookies endlos hinauszögern. Oder indem sie Browser-interne APIs gezielt so verändern, dass Adblocker unter Chrome ihre Aufgabe nicht mehr vernünftig erledigen können. Da gibt es nichts zu diskutieren: Google missbraucht Chrome ganz offensichtlich, um das Anzeigengeschäft als seine munter sprudelnde Einnahmequelle zu schützen. Und es ist Aufgabe des Staates, dagegen etwas zu unternehmen.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Der folgende Abschnitt verdeutlicht, warum es klug und angemessen wäre, Chrome von Alphabet Inc. zu separieren.</p>
+<p>Jürgen Schmidt schreibt in »<a href="https://www.heise.de/meinung/Kommentar-Das-Chrome-Dilemma-10183322.html?seite=all" title="Kommentar: Das Chrome-Dilemma" target="_blank" >Kommentar: Das Chrome-Dilemma</a>« für heise.de:</p>
+<blockquote>
+<p>Und Google nutzt das schamlos aus, etwa indem sie die längst überfällige Ächtung von Third-Party-Cookies endlos hinauszögern. Oder indem sie Browser-interne APIs gezielt so verändern, dass Adblocker unter Chrome ihre Aufgabe nicht mehr vernünftig erledigen können. Da gibt es nichts zu diskutieren: Google missbraucht Chrome ganz offensichtlich, um das Anzeigengeschäft als seine munter sprudelnde Einnahmequelle zu schützen. Und es ist Aufgabe des Staates, dagegen etwas zu unternehmen.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Wie eine Kantine</title>
+      <link>https://maik.io/notes/2018-08-12-wie-eine-kantine/</link>
+      <pubDate>Sun, 12 Aug 2018 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-08-12-wie-eine-kantine/</guid>
+      <description>&lt;p&gt;Nach dem &lt;a href=&#34;__GHOST_URL__/blog/remove-builtin-feed-support&#34; &gt;Mozilla RSS aus dem Firefox geworfen&lt;/a&gt; hat, gab es viele Artikel für das Für uns wieder von RSS. Eine super Analogie zum Newskonsum auf Facebook habe ich in der Süddeutschen Zeitung gelesen.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Facebook ist wie eine Kantine: Indem Sie bestimmten Seiten folgen und Ihre Freunde selbst auswählen, können Sie zumindest die Grundzutaten Ihres Medienmenüs selbst bestimmen. Sie haben die Wahl zwischen Fleisch, Vegetarisch und Salat. Manchmal schmeckt es, manchmal ist es versalzen. Wer RSS-Reader nutzt, kocht selbst: Er weiß genau, was in den Topf kommt, und kann jeden Tag neu entscheiden, worauf er Lust hat.  – Simon Hurtz am &lt;a href=&#34;https://www.sueddeutsche.de/digital/rss-reader-nachrichten-1.4091261&#34; target=&#34;_blank&#34; &gt;13. Aug 2018&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Nach dem <a href="__GHOST_URL__/blog/remove-builtin-feed-support" >Mozilla RSS aus dem Firefox geworfen</a> hat, gab es viele Artikel für das Für uns wieder von RSS. Eine super Analogie zum Newskonsum auf Facebook habe ich in der Süddeutschen Zeitung gelesen.</p>
+<blockquote>
+<p>Facebook ist wie eine Kantine: Indem Sie bestimmten Seiten folgen und Ihre Freunde selbst auswählen, können Sie zumindest die Grundzutaten Ihres Medienmenüs selbst bestimmen. Sie haben die Wahl zwischen Fleisch, Vegetarisch und Salat. Manchmal schmeckt es, manchmal ist es versalzen. Wer RSS-Reader nutzt, kocht selbst: Er weiß genau, was in den Topf kommt, und kann jeden Tag neu entscheiden, worauf er Lust hat.  – Simon Hurtz am <a href="https://www.sueddeutsche.de/digital/rss-reader-nachrichten-1.4091261" target="_blank" >13. Aug 2018</a></p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>19,78 Euro</title>
+      <link>https://maik.io/notes/2014-03-06-1978-euro/</link>
+      <pubDate>Thu, 06 Mar 2014 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2014-03-06-1978-euro/</guid>
+      <description>&lt;p&gt;&lt;a href=&#34;http://stadt-bremerhaven.de/dell-verlangte-geld-fuer-firefox-installationen/&#34; target=&#34;_blank&#34; &gt;Caschy für Caschys Blog:&lt;/a&gt;&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Der Computer-Hersteller Dell verlangte für gekaufte Computer in seinem Online-Store eine Gebühr für die Vorinstallation des Browsers Firefox. Im UK-Shop des Anbieters konnten Kunden für die Summe von 16,25 Pfund – umgerechnet 19,78 Euro – die Vorinstallation des Browsers in Auftrag geben. Mozilla wurde auf diesen Umstand angesprochen und sah darin die Markenrechte verletzt, da niemand Firefox verkaufen dürfe.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Unfassbar, wie schäbig man versucht, mit null Aufwand dem Verbraucher Geld aus den Taschen zu ziehen. Es hätte nur noch getoppt werden können, wenn der Haken auf &amp;ldquo;Default&amp;rdquo; gesetzt wäre.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><a href="http://stadt-bremerhaven.de/dell-verlangte-geld-fuer-firefox-installationen/" target="_blank" >Caschy für Caschys Blog:</a></p>
+<blockquote>
+<p>Der Computer-Hersteller Dell verlangte für gekaufte Computer in seinem Online-Store eine Gebühr für die Vorinstallation des Browsers Firefox. Im UK-Shop des Anbieters konnten Kunden für die Summe von 16,25 Pfund – umgerechnet 19,78 Euro – die Vorinstallation des Browsers in Auftrag geben. Mozilla wurde auf diesen Umstand angesprochen und sah darin die Markenrechte verletzt, da niemand Firefox verkaufen dürfe.</p>
+</blockquote>
+<p>Unfassbar, wie schäbig man versucht, mit null Aufwand dem Verbraucher Geld aus den Taschen zu ziehen. Es hätte nur noch getoppt werden können, wenn der Haken auf &ldquo;Default&rdquo; gesetzt wäre.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

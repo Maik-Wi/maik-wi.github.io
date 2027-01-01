@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>startup sound on maik.io</title>
+    <link>https://maik.io/tags/startup-sound/</link>
+    <description>Recent content in startup sound on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Thu, 20 Feb 2020 23:00:00 +0000</lastBuildDate>
+    <atom:link href="https://maik.io/tags/startup-sound/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>StartupMute</title>
+      <link>https://maik.io/notes/2020-02-20-startupmute/</link>
+      <pubDate>Thu, 20 Feb 2020 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2020-02-20-startupmute/</guid>
+      <description>&lt;p&gt;Ich erinnere mich noch genau daran, wie ich meinen ersten Mac eingeschaltet habe. Der epische Gong beim Hochfahren sagte: Schau her, hier kommt was Großes. Der Gong wurde dann über die Jahre &lt;a href=&#34;https://en.wikipedia.org/wiki/Macintosh_startup&#34; target=&#34;_blank&#34; &gt;immer mal wieder angepasst&lt;/a&gt;. Im Jahr 2016 ist er aus den dünnen Macs endgültig rausgeflogen.&lt;/p&gt;
+&lt;p&gt;Wer wie ich den Sound gerne zurückhaben möchte, gibt im Terminal folgenden Befehl ein:&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;sudo nvram &lt;span class=&#34;nv&#34;&gt;StartupMute&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;=&lt;/span&gt;%00
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Wenn man den Sound wieder deaktivieren möchte, gibt man folgenden Befehl ein:&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Ich erinnere mich noch genau daran, wie ich meinen ersten Mac eingeschaltet habe. Der epische Gong beim Hochfahren sagte: Schau her, hier kommt was Großes. Der Gong wurde dann über die Jahre <a href="https://en.wikipedia.org/wiki/Macintosh_startup" target="_blank" >immer mal wieder angepasst</a>. Im Jahr 2016 ist er aus den dünnen Macs endgültig rausgeflogen.</p>
+<p>Wer wie ich den Sound gerne zurückhaben möchte, gibt im Terminal folgenden Befehl ein:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">sudo nvram <span class="nv">StartupMute</span><span class="o">=</span>%00
+</span></span></code></pre></div><p>Wenn man den Sound wieder deaktivieren möchte, gibt man folgenden Befehl ein:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">sudo nvram <span class="nv">StartupMute</span><span class="o">=</span>%01
+</span></span></code></pre></div><p>Thank you <a href="https://mrmacintosh.com/how-to-enable-the-mac-startup-chime-on-your-2016-macbook-pro/" target="_blank" >Mr. Macintosh</a></p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

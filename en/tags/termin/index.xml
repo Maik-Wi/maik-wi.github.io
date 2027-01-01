@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>termin on maik.io</title>
+    <link>https://maik.io/en/tags/termin/</link>
+    <description>Recent content in termin on maik.io</description>
+    <generator>maik.io</generator>
+    <language>en</language>
+    <lastBuildDate>Wed, 10 Jul 2024 15:42:33 +0000</lastBuildDate>
+    <atom:link href="https://maik.io/en/tags/termin/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>oh my Posh</title>
+      <link>https://maik.io/en/notes/2024-07-10-oh-my-posh/</link>
+      <pubDate>Wed, 10 Jul 2024 15:42:33 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2024-07-10-oh-my-posh/</guid>
+      <description>&lt;p&gt;If you can&amp;rsquo;t make much use of &lt;code&gt;starship&lt;/code&gt;&lt;sup id=&#34;fnref:1&#34;&gt;&lt;a href=&#34;#fn:1&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;1&lt;/a&gt;&lt;/sup&gt; or &lt;code&gt;oh my zsh&lt;/code&gt;&lt;sup id=&#34;fnref:2&#34;&gt;&lt;a href=&#34;#fn:2&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;2&lt;/a&gt;&lt;/sup&gt;, you might find a better alternative in &lt;code&gt;oh my Posh&lt;/code&gt;&lt;sup id=&#34;fnref:3&#34;&gt;&lt;a href=&#34;#fn:3&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;3&lt;/a&gt;&lt;/sup&gt;.&lt;/p&gt;
+&lt;p&gt;There are several predefined themes that let you adjust the prompt in seconds. The program is compatible with &lt;code&gt;BASH&lt;/code&gt;, &lt;code&gt;PowerShell&lt;/code&gt;, &lt;code&gt;CMD&lt;/code&gt;, &lt;code&gt;Fish&lt;/code&gt;, &lt;code&gt;Zsh&lt;/code&gt; and &lt;code&gt;nushell&lt;/code&gt;. It is written in &lt;code&gt;Go&lt;/code&gt; and can be installed on GNU/Linux, macOS, Windows and Termux (Android).&lt;/p&gt;
+&lt;p&gt;Of course, &lt;a href=&#34;https://github.com/jandedobbeleer/oh-my-posh&#34; target=&#34;_blank&#34; &gt;ist auch diese engine open source&lt;/a&gt;.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>If you can&rsquo;t make much use of <code>starship</code><sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup> or <code>oh my zsh</code><sup id="fnref:2"><a href="#fn:2" class="footnote-ref" role="doc-noteref">2</a></sup>, you might find a better alternative in <code>oh my Posh</code><sup id="fnref:3"><a href="#fn:3" class="footnote-ref" role="doc-noteref">3</a></sup>.</p>
+<p>There are several predefined themes that let you adjust the prompt in seconds. The program is compatible with <code>BASH</code>, <code>PowerShell</code>, <code>CMD</code>, <code>Fish</code>, <code>Zsh</code> and <code>nushell</code>. It is written in <code>Go</code> and can be installed on GNU/Linux, macOS, Windows and Termux (Android).</p>
+<p>Of course, <a href="https://github.com/jandedobbeleer/oh-my-posh" target="_blank" >ist auch diese engine open source</a>.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+<div class="footnotes" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn:1">
+<p><a href="https://starship.rs/" target="_blank" >https://starship.rs/</a>&#160;<a href="#fnref:1" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+<li id="fn:2">
+<p><a href="https://ohmyz.sh" target="_blank" >https://ohmyz.sh</a>&#160;<a href="#fnref:2" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+<li id="fn:3">
+<p><a href="https://ohmyposh.dev/" target="_blank" >https://ohmyposh.dev/</a>&#160;<a href="#fnref:3" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+</ol>
+</div>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

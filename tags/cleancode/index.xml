@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>cleancode on maik.io</title>
+    <link>https://maik.io/tags/cleancode/</link>
+    <description>Recent content in cleancode on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Wed, 11 Dec 2024 16:24:00 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/cleancode/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Fachlichen Zweck</title>
+      <link>https://maik.io/notes/2024-12-11-fachlichen-zweck/</link>
+      <pubDate>Wed, 11 Dec 2024 16:24:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-12-11-fachlichen-zweck/</guid>
+      <description>&lt;p&gt;Golo Roden schreibt in »&lt;a href=&#34;https://www.heise.de/blog/Architektur-ist-ueberbewertet-und-was-wir-daraus-lernen-koennen-10191624.html?seite=all&#34; title=&#34;Architektur ist überbewertet – und was wir daraus lernen können&#34; target=&#34;_blank&#34; &gt;Architektur ist überbewertet – und was wir daraus lernen können&lt;/a&gt;« für heise.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Die Entscheidungen müssen ein höheres Ziel unterstützen: die Fachlichkeit. Denn genau darum geht es in der Softwareentwicklung. Wir entwickeln nicht deshalb Software, weil es Spaß macht (auch wenn es tatsächlich Spaß macht), sondern um ein tieferliegendes fachliches Problem zu lösen. Software ist kein Selbstzweck, sondern ein Werkzeug, um einen fachlichen Zweck zu erfüllen. Und Architektur muss sich daran messen lassen.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Golo Roden schreibt in »<a href="https://www.heise.de/blog/Architektur-ist-ueberbewertet-und-was-wir-daraus-lernen-koennen-10191624.html?seite=all" title="Architektur ist überbewertet – und was wir daraus lernen können" target="_blank" >Architektur ist überbewertet – und was wir daraus lernen können</a>« für heise.de</p>
+<blockquote>
+<p>Die Entscheidungen müssen ein höheres Ziel unterstützen: die Fachlichkeit. Denn genau darum geht es in der Softwareentwicklung. Wir entwickeln nicht deshalb Software, weil es Spaß macht (auch wenn es tatsächlich Spaß macht), sondern um ein tieferliegendes fachliches Problem zu lösen. Software ist kein Selbstzweck, sondern ein Werkzeug, um einen fachlichen Zweck zu erfüllen. Und Architektur muss sich daran messen lassen.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

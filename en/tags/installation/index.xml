@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>installation on maik.io</title>
+    <link>https://maik.io/en/tags/installation/</link>
+    <description>Recent content in installation on maik.io</description>
+    <generator>maik.io</generator>
+    <language>en</language>
+    <lastBuildDate>Sat, 15 Mar 2025 10:46:48 +0000</lastBuildDate>
+    <atom:link href="https://maik.io/en/tags/installation/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>NeoHtop</title>
+      <link>https://maik.io/en/notes/2025-03-15-neohtop/</link>
+      <pubDate>Sat, 15 Mar 2025 10:46:48 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2025-03-15-neohtop/</guid>
+      <description>&lt;p&gt;Command-line tools like &lt;code&gt;top&lt;/code&gt; and &lt;code&gt;htop&lt;/code&gt; enable monitoring of system resources such as CPU and memory usage. As a standalone, nice-looking graphical user interface, &amp;ldquo;&lt;a href=&#34;https://abdenasser.github.io/neohtop/&#34; title=&#34;Monitor Your System With Style - A beautiful, lightning-fast cross-platform system monitor.&#34; target=&#34;_blank&#34; &gt;NeoHtop&lt;/a&gt;&amp;rdquo; offers an appealing and informative alternative, similar to the features of &lt;code&gt;htop&lt;/code&gt;.&lt;/p&gt;
+&lt;p&gt;NeoHtop is &lt;a href=&#34;https://github.com/Abdenasser/neohtop&#34; title=&#34;Abdenasser/neohtop: 💪🏻 system monitoring on steroids&#34; target=&#34;_blank&#34; &gt;Open Source&lt;/a&gt; and compatible with Unix-based systems.&lt;/p&gt;
+&lt;p&gt;The text was automatically translated from German into English. The German quotations were also translated in sense.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Command-line tools like <code>top</code> and <code>htop</code> enable monitoring of system resources such as CPU and memory usage. As a standalone, nice-looking graphical user interface, &ldquo;<a href="https://abdenasser.github.io/neohtop/" title="Monitor Your System With Style - A beautiful, lightning-fast cross-platform system monitor." target="_blank" >NeoHtop</a>&rdquo; offers an appealing and informative alternative, similar to the features of <code>htop</code>.</p>
+<p>NeoHtop is <a href="https://github.com/Abdenasser/neohtop" title="Abdenasser/neohtop: 💪🏻 system monitoring on steroids" target="_blank" >Open Source</a> and compatible with Unix-based systems.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>syft</title>
+      <link>https://maik.io/en/notes/2025-01-11-syft/</link>
+      <pubDate>Sat, 11 Jan 2025 11:18:55 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2025-01-11-syft/</guid>
+      <description>&lt;p&gt;Creating a Software Bill of Materials (SBOM) for container images is no longer an issue. The handy tool &amp;ldquo;&lt;a href=&#34;https://github.com/anchore/syft&#34; title=&#34;syft&#34; target=&#34;_blank&#34; &gt;syft&lt;/a&gt;&amp;rdquo; lets you easily generate an SBOM in your desired format. This process can also be fully automated.&lt;/p&gt;
+&lt;p&gt;Installation is very simple, and running it is straightforward as well.&lt;/p&gt;
+&lt;p&gt;The text was automatically translated from German into English. The German quotations were also translated in sense.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Creating a Software Bill of Materials (SBOM) for container images is no longer an issue. The handy tool &ldquo;<a href="https://github.com/anchore/syft" title="syft" target="_blank" >syft</a>&rdquo; lets you easily generate an SBOM in your desired format. This process can also be fully automated.</p>
+<p>Installation is very simple, and running it is straightforward as well.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

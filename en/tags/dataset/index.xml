@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>dataset on maik.io</title>
+    <link>https://maik.io/en/tags/dataset/</link>
+    <description>Recent content in dataset on maik.io</description>
+    <generator>maik.io</generator>
+    <language>en</language>
+    <lastBuildDate>Thu, 16 Oct 2025 04:24:20 +0000</lastBuildDate>
+    <atom:link href="https://maik.io/en/tags/dataset/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>250 manipulated documents</title>
+      <link>https://maik.io/en/notes/2025-10-16-250-manipulierte-dokumente/</link>
+      <pubDate>Thu, 16 Oct 2025 04:24:20 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2025-10-16-250-manipulierte-dokumente/</guid>
+      <description>&lt;p&gt;The study &amp;ldquo;&lt;a href=&#34;https://arxiv.org/abs/2510.07192&#34; title=&#34;Poisoning Attacks on LLMs Require a Near-constant Number of Poison Samples&#34; target=&#34;_blank&#34; &gt;Poisoning Attacks on LLMs Require a Near-constant Number of Poison Samples&lt;/a&gt;&amp;rdquo; shows that as few as about 250 manipulated documents are enough to poison even large language models with false information.&lt;/p&gt;
+&lt;p&gt;With comparatively little effort, propaganda can be injected or faulty code generated when AI is used in software development.&lt;/p&gt;
+&lt;p&gt;This turns artificial intelligence into the largest black box in IT.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>The study &ldquo;<a href="https://arxiv.org/abs/2510.07192" title="Poisoning Attacks on LLMs Require a Near-constant Number of Poison Samples" target="_blank" >Poisoning Attacks on LLMs Require a Near-constant Number of Poison Samples</a>&rdquo; shows that as few as about 250 manipulated documents are enough to poison even large language models with false information.</p>
+<p>With comparatively little effort, propaganda can be injected or faulty code generated when AI is used in software development.</p>
+<p>This turns artificial intelligence into the largest black box in IT.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>gait on maik.io</title>
+    <link>https://maik.io/tags/gait/</link>
+    <description>Recent content in gait on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Wed, 17 Sep 2025 16:09:11 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/gait/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Gangerkennung per Software</title>
+      <link>https://maik.io/notes/2025-09-17-gangerkennung-per-software/</link>
+      <pubDate>Wed, 17 Sep 2025 16:09:11 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-09-17-gangerkennung-per-software/</guid>
+      <description>&lt;p&gt;Karoline Tanck schreibt in »&lt;a href=&#34;https://netzpolitik.org/2025/biometrische-gangerkennung-zeige-mir-wie-du-gehst-und-ich-sage-dir-wer-du-bist/&#34; title=&#34;Biometrische Gangerkennung: Zeige mir, wie du gehst, und ich sage dir, wer du bist&#34; target=&#34;_blank&#34; &gt;Biometrische Gangerkennung: Zeige mir, wie du gehst, und ich sage dir, wer du bist&lt;/a&gt;« für netzpolitik.org:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Im Gespräch mit netzpolitik.org beschreibt er eine Art, wie Gangerkennung per Software heutzutage funktionieren kann: Zuerst zerlegt die Software das Video einer laufenden Person in einzelne Frames, also Momentaufnahmen. So lassen sich etwa die Phasen eines Schritts nachvollziehen, die Bewegungen von Armen und Beinen. Danach stellt die Software die Umrisse der Person frei. Sie sieht dann so ähnlich aus wie ein Ampelmännchen. Schließlich legt die Software die Umrisse aus mehreren Frames in Graustufen übereinander. Das sieht dann aus wie ein Ampelmännchen mit vielen Armen und Beinen.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Karoline Tanck schreibt in »<a href="https://netzpolitik.org/2025/biometrische-gangerkennung-zeige-mir-wie-du-gehst-und-ich-sage-dir-wer-du-bist/" title="Biometrische Gangerkennung: Zeige mir, wie du gehst, und ich sage dir, wer du bist" target="_blank" >Biometrische Gangerkennung: Zeige mir, wie du gehst, und ich sage dir, wer du bist</a>« für netzpolitik.org:</p>
+<blockquote>
+<p>Im Gespräch mit netzpolitik.org beschreibt er eine Art, wie Gangerkennung per Software heutzutage funktionieren kann: Zuerst zerlegt die Software das Video einer laufenden Person in einzelne Frames, also Momentaufnahmen. So lassen sich etwa die Phasen eines Schritts nachvollziehen, die Bewegungen von Armen und Beinen. Danach stellt die Software die Umrisse der Person frei. Sie sieht dann so ähnlich aus wie ein Ampelmännchen. Schließlich legt die Software die Umrisse aus mehreren Frames in Graustufen übereinander. Das sieht dann aus wie ein Ampelmännchen mit vielen Armen und Beinen.</p>
+</blockquote>
+<p>Bereits 2008 hat Cory Doctorow in seinem Roman »<a href="https://de.m.wikipedia.org/wiki/Little_Brother_%28Roman%29" target="_blank" >Little Brother</a>« darüber geschrieben.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

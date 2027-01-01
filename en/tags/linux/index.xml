@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>linux on maik.io</title>
+    <link>https://maik.io/en/tags/linux/</link>
+    <description>Recent content in linux on maik.io</description>
+    <generator>maik.io</generator>
+    <language>en</language>
+    <lastBuildDate>Tue, 17 Dec 2024 19:12:44 +0000</lastBuildDate>
+    <atom:link href="https://maik.io/en/tags/linux/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>overworked and volunteer maintainers</title>
+      <link>https://maik.io/en/notes/2024-12-17-overworked-and-volunteer-maintainers/</link>
+      <pubDate>Tue, 17 Dec 2024 19:12:44 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2024-12-17-overworked-and-volunteer-maintainers/</guid>
+      <description>&lt;p&gt;Although Randy Bias&amp;rsquo;s article, titled &amp;ldquo;&lt;a href=&#34;https://thenewstack.io/avoiding-a-geopolitical-open-source-apocalypse/&#34; title=&#34;Avoiding a Geopolitical Open Source Apocalypse&#34; target=&#34;_blank&#34; &gt;Avoiding a Geopolitical Open Source Apocalypse&lt;/a&gt;&amp;rdquo;, is a bit dated — it was published in October 2024 — it remains relevant. The piece appears on thenewstack.io and provides useful food for thought about cooperation between East and West for a shared, secure open-source ecosystem.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Some think that open source software is generally more secure, but is it? Open source software mainly made in the West has well-documented security issues of its own, due in part to its heavy reliance on overworked and volunteer maintainers.  Securing open source software requires time, energy and diligence. Unfortunately, many projects are very thinly resourced and lack the expertise required to look for security risks diligently.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Although Randy Bias&rsquo;s article, titled &ldquo;<a href="https://thenewstack.io/avoiding-a-geopolitical-open-source-apocalypse/" title="Avoiding a Geopolitical Open Source Apocalypse" target="_blank" >Avoiding a Geopolitical Open Source Apocalypse</a>&rdquo;, is a bit dated — it was published in October 2024 — it remains relevant. The piece appears on thenewstack.io and provides useful food for thought about cooperation between East and West for a shared, secure open-source ecosystem.</p>
+<blockquote>
+<p>Some think that open source software is generally more secure, but is it? Open source software mainly made in the West has well-documented security issues of its own, due in part to its heavy reliance on overworked and volunteer maintainers.  Securing open source software requires time, energy and diligence. Unfortunately, many projects are very thinly resourced and lack the expertise required to look for security risks diligently.</p>
+</blockquote>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Waydroid</title>
+      <link>https://maik.io/en/notes/2024-08-31-waydroid/</link>
+      <pubDate>Sat, 31 Aug 2024 11:43:07 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2024-08-31-waydroid/</guid>
+      <description>&lt;p&gt;&amp;ldquo;&lt;a href=&#34;https://waydro.id/&#34; title=&#34;Waydroid | Android in a Linux container&#34; target=&#34;_blank&#34; &gt;Waydroid&lt;/a&gt;&amp;rdquo; is an exciting project that provides a full Android system in a Linux container. It runs on ARM, ARM64, x86, and x86_64 CPUs and has direct access to the hardware, since it is not a virtual machine (VM).&lt;/p&gt;
+&lt;p&gt;Although it may seem obvious, I still want to mention it: this project is &lt;a href=&#34;https://github.com/waydroid&#34; target=&#34;_blank&#34; &gt;Open Source&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;The text was automatically translated from German into English. The German quotations were also translated in sense.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>&ldquo;<a href="https://waydro.id/" title="Waydroid | Android in a Linux container" target="_blank" >Waydroid</a>&rdquo; is an exciting project that provides a full Android system in a Linux container. It runs on ARM, ARM64, x86, and x86_64 CPUs and has direct access to the hardware, since it is not a virtual machine (VM).</p>
+<p>Although it may seem obvious, I still want to mention it: this project is <a href="https://github.com/waydroid" target="_blank" >Open Source</a>.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Schöne Fensteranimationen</title>
+      <link>https://maik.io/en/notes/2024-07-04-schoene-fensteranimationen/</link>
+      <pubDate>Thu, 04 Jul 2024 18:51:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2024-07-04-schoene-fensteranimationen/</guid>
+      <description>&lt;p&gt;Linux users should take a look at &amp;ldquo;&lt;a href=&#34;https://github.com/Schneegans/Burn-My-Windows&#34; title=&#34;Schneegans/Burn-My-Windows: 🔥 Disintegrate your windows with style.&#34; target=&#34;_blank&#34; &gt;Burn-My-Windows&lt;/a&gt;&amp;rdquo; by Simon Schneegans. This extension offers nice window animations. It&amp;rsquo;s also worth checking out Simon&amp;rsquo;s repositories in general.&lt;/p&gt;
+&lt;p&gt;The text was automatically translated from German into English. The German quotations were also translated in sense.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Linux users should take a look at &ldquo;<a href="https://github.com/Schneegans/Burn-My-Windows" title="Schneegans/Burn-My-Windows: 🔥 Disintegrate your windows with style." target="_blank" >Burn-My-Windows</a>&rdquo; by Simon Schneegans. This extension offers nice window animations. It&rsquo;s also worth checking out Simon&rsquo;s repositories in general.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Modchips mit proprietärer Software</title>
+      <link>https://maik.io/en/notes/2024-07-03-modchips-mit-proprietaerer-software/</link>
+      <pubDate>Wed, 03 Jul 2024 17:41:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2024-07-03-modchips-mit-proprietaerer-software/</guid>
+      <description>&lt;p&gt;In 2006 I upgraded my Xbox with a modchip and a larger hard drive. My goal wasn&amp;rsquo;t to play cracked games on it, but to install the Xbox Media Center (XBMC). XBMC later evolved into today&amp;rsquo;s Kodi Media Center.&lt;/p&gt;
+&lt;p&gt;The modchip was necessary to install Linux and a custom launcher. That made it possible to switch between the original BIOS and XBMC or a homebrew BIOS.&lt;/p&gt;
+&lt;p&gt;Why am I telling you this? Back then I didn&amp;rsquo;t know there were only modchips with proprietary software. It wasn&amp;rsquo;t until 2024 that some hackers developed a modchip based on the Raspberry Pi Pico with open-source firmware. The video &amp;ldquo;&lt;a href=&#34;https://www.youtube.com/watch?v=MQKD-ZZeMD8&#34; target=&#34;_blank&#34; &gt;Why You Need To Put A Raspberry Pi Pico Inside Your XBOX Right Now!&lt;/a&gt;&amp;rdquo; by &lt;a href=&#34;https://www.youtube.com/@MachoNachoProductions&#34; target=&#34;_blank&#34; &gt;@MachoNachoProductions&lt;/a&gt; explains how the installation works and why it&amp;rsquo;s really exciting.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>In 2006 I upgraded my Xbox with a modchip and a larger hard drive. My goal wasn&rsquo;t to play cracked games on it, but to install the Xbox Media Center (XBMC). XBMC later evolved into today&rsquo;s Kodi Media Center.</p>
+<p>The modchip was necessary to install Linux and a custom launcher. That made it possible to switch between the original BIOS and XBMC or a homebrew BIOS.</p>
+<p>Why am I telling you this? Back then I didn&rsquo;t know there were only modchips with proprietary software. It wasn&rsquo;t until 2024 that some hackers developed a modchip based on the Raspberry Pi Pico with open-source firmware. The video &ldquo;<a href="https://www.youtube.com/watch?v=MQKD-ZZeMD8" target="_blank" >Why You Need To Put A Raspberry Pi Pico Inside Your XBOX Right Now!</a>&rdquo; by <a href="https://www.youtube.com/@MachoNachoProductions" target="_blank" >@MachoNachoProductions</a> explains how the installation works and why it&rsquo;s really exciting.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>LocalSend</title>
+      <link>https://maik.io/en/notes/2024-04-29-localsend/</link>
+      <pubDate>Mon, 29 Apr 2024 15:32:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2024-04-29-localsend/</guid>
+      <description>&lt;p&gt;Apple has developed an innovative technology with &lt;a href=&#34;https://de.wikipedia.org/wiki/AirDrop&#34; title=&#34;AirDrop&#34; target=&#34;_blank&#34; &gt;AirDrop&lt;/a&gt; that allows users to seamlessly exchange links or files offline between compatible devices. This feature is exclusive to Apple devices and ensures smooth content transfer. Although there are hacky methods&lt;sup id=&#34;fnref:1&#34;&gt;&lt;a href=&#34;#fn:1&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;1&lt;/a&gt;&lt;/sup&gt; to use AirDrop from the command line, they prove impractical.&lt;/p&gt;
+&lt;p&gt;A recommended alternative is the tool &lt;a href=&#34;https://localsend.org/&#34; title=&#34;LocalSend Share files to nearby devices. Free, open-source, cross-platform.&#34; target=&#34;_blank&#34; &gt;LocalSend&lt;/a&gt;, which is available for a variety of operating systems. It also lets you share links or files between one or more devices. My personal tests on iOS, iPadOS, and Fedora have shown that LocalSend works reliably and provides an effective solution for cross-platform file sharing.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Apple has developed an innovative technology with <a href="https://de.wikipedia.org/wiki/AirDrop" title="AirDrop" target="_blank" >AirDrop</a> that allows users to seamlessly exchange links or files offline between compatible devices. This feature is exclusive to Apple devices and ensures smooth content transfer. Although there are hacky methods<sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup> to use AirDrop from the command line, they prove impractical.</p>
+<p>A recommended alternative is the tool <a href="https://localsend.org/" title="LocalSend Share files to nearby devices. Free, open-source, cross-platform." target="_blank" >LocalSend</a>, which is available for a variety of operating systems. It also lets you share links or files between one or more devices. My personal tests on iOS, iPadOS, and Fedora have shown that LocalSend works reliably and provides an effective solution for cross-platform file sharing.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+<div class="footnotes" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn:1">
+<p><a href="https://github.com/vldmrkl/airdrop-cli" target="_blank" >https://github.com/vldmrkl/airdrop-cli</a>&#160;<a href="#fnref:1" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+</ol>
+</div>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Zed</title>
+      <link>https://maik.io/en/notes/2024-01-27-zed/</link>
+      <pubDate>Sat, 27 Jan 2024 07:17:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2024-01-27-zed/</guid>
+      <description>&lt;p&gt;The code editor &lt;a href=&#34;https://zed.dev/&#34; target=&#34;_blank&#34; &gt;Zed&lt;/a&gt;, which was initially only available for macOS, has now been released as open source by its developers. That means the source code is accessible to everyone, and anyone can now use, modify, and further develop the editor. Zed is a powerful editor built by the creators of Atom and Tree-sitter. It enables multiple users to work on a code project simultaneously.
+It remains to be seen whether there are Linux enthusiasts who will be interested and willing to take on the work.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>The code editor <a href="https://zed.dev/" target="_blank" >Zed</a>, which was initially only available for macOS, has now been released as open source by its developers. That means the source code is accessible to everyone, and anyone can now use, modify, and further develop the editor. Zed is a powerful editor built by the creators of Atom and Tree-sitter. It enables multiple users to work on a code project simultaneously.
+It remains to be seen whether there are Linux enthusiasts who will be interested and willing to take on the work.</p>
+<p><strong>Update July 10, 2024</strong>
+Zed is now also available for Linux as of 2024.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Digitale Souveränität</title>
+      <link>https://maik.io/en/notes/2023-05-01-digitale-souveraenitaet/</link>
+      <pubDate>Sun, 30 Apr 2023 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2023-05-01-digitale-souveraenitaet/</guid>
+      <description>Was ist digitale Souveränität und was haben Verwaltungen und Open Source damit zu tun?</description>
+      <content:encoded>
+      <![CDATA[<p><img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1732037809399-2db97d5f6267?fm=jpg&amp;q=60&amp;w=2000&amp;&amp;ixlib=rb-4.1.0&amp;ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Digital screen displaying an article titled Digitale Souveränität" title="The image shows a digital screen displaying an article titled Digitale Souveränität (Digital Sovereignty) in German. The screen includes a graphic of Germany connected by a network of nodes and an outline of topics in the table of contents below the title. The device is set on a wooden surface.">
+</p>
+<p>Digital sovereignty. Two words that at first glance sound harmless, almost technocratic. But a closer look reveals they lie at the heart of a quiet power struggle. It’s about control. About independence. And ultimately about nothing less than the ability of a state and its citizens to act autonomously in a digital world.</p>
+<p>What does that mean in concrete terms? A sovereign actor decides for themselves which technologies to use, whom to trust, where their data is stored and who has access to it. A digitally sovereign state doesn’t run critical infrastructure on software from Silicon Valley, but on systems it understands, controls and can repair if necessary. No backdoors, no forced updates, no dependencies on multinationals whose main interest is hitting quarterly numbers.</p>
+<p>And this is where public administration comes in.</p>
+<p>Because there, in agencies, ministries, town halls and offices, millions of decisions are made every day, data are collected, stored and processed. They are the digital backbone of democracy. When administrations choose software, it’s not a purely technical decision; it’s a political one. Adopting Microsoft Office brings the U.S. into your institutions. Using cloud services from China hands over control. Deploying SAP, Oracle or Google doesn’t just cost license fees—it costs independence.</p>
+<p>It sounds harsh, but it’s the reality: Europe’s public institutions run on foreign operating systems, foreign software and foreign standards. Digital serfdom bought for the price of convenience.</p>
+<p>There are alternatives.</p>
+<p>Open Source is one of them. The idea behind it is as simple as it is revolutionary: software whose source code is open. Software anyone can inspect, modify and improve. Software maintained by communities, not shareholders. Open Source means transparency, adaptability, control. And yes: security too. Because many eyes see what many hands can fix.</p>
+<p>Open Source is no silver bullet. But it is a step toward independence. Many municipalities in Germany (Munich, Dortmund, Schleswig-Holstein) have recognized this and are experimenting with Linux desktops, LibreOffice, and open sector-specific applications. Some fail, others learn. It’s a stubborn path. But one that must be taken if Europe does not want to be digitally colonized in the 21st century.</p>
+<p>In the end, digital sovereignty is not a question of technology. It’s a question of political will. Those who make themselves dependent lose room to maneuver. Those who control their digital tools can shape the future. For a democracy that doesn’t rely on foreign servers but on its own strength.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Netbook with Ubuntu</title>
+      <link>https://maik.io/en/notes/2012-01-27-netbook-mit-umbuntu/</link>
+      <pubDate>Thu, 26 Jan 2012 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2012-01-27-netbook-mit-umbuntu/</guid>
+      <description>&lt;p&gt;&lt;img loading=&#34;lazy&#34; decoding=&#34;async&#34; src=&#34;https://file.maik.io/2012/2012-01-hp-netbook.jpg&#34; alt=&#34;HP Netbook mit Ubuntu&#34;&gt;
+&lt;/p&gt;
+&lt;p&gt;Over the past few days I tried out Ubuntu on a netbook and have come to the conclusion that Linux is becoming a real alternative.&lt;/p&gt;
+&lt;p&gt;The text was automatically translated from German into English. The German quotations were also translated in sense.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><img loading="lazy" decoding="async" src="https://file.maik.io/2012/2012-01-hp-netbook.jpg" alt="HP Netbook mit Ubuntu">
+</p>
+<p>Over the past few days I tried out Ubuntu on a netbook and have come to the conclusion that Linux is becoming a real alternative.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

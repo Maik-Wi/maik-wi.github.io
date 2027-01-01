@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>firmware on maik.io</title>
+    <link>https://maik.io/en/tags/firmware/</link>
+    <description>Recent content in firmware on maik.io</description>
+    <generator>maik.io</generator>
+    <language>en</language>
+    <lastBuildDate>Wed, 03 Jul 2024 17:41:00 +0000</lastBuildDate>
+    <atom:link href="https://maik.io/en/tags/firmware/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Modchips mit proprietärer Software</title>
+      <link>https://maik.io/en/notes/2024-07-03-modchips-mit-proprietaerer-software/</link>
+      <pubDate>Wed, 03 Jul 2024 17:41:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2024-07-03-modchips-mit-proprietaerer-software/</guid>
+      <description>&lt;p&gt;In 2006 I upgraded my Xbox with a modchip and a larger hard drive. My goal wasn&amp;rsquo;t to play cracked games on it, but to install the Xbox Media Center (XBMC). XBMC later evolved into today&amp;rsquo;s Kodi Media Center.&lt;/p&gt;
+&lt;p&gt;The modchip was necessary to install Linux and a custom launcher. That made it possible to switch between the original BIOS and XBMC or a homebrew BIOS.&lt;/p&gt;
+&lt;p&gt;Why am I telling you this? Back then I didn&amp;rsquo;t know there were only modchips with proprietary software. It wasn&amp;rsquo;t until 2024 that some hackers developed a modchip based on the Raspberry Pi Pico with open-source firmware. The video &amp;ldquo;&lt;a href=&#34;https://www.youtube.com/watch?v=MQKD-ZZeMD8&#34; target=&#34;_blank&#34; &gt;Why You Need To Put A Raspberry Pi Pico Inside Your XBOX Right Now!&lt;/a&gt;&amp;rdquo; by &lt;a href=&#34;https://www.youtube.com/@MachoNachoProductions&#34; target=&#34;_blank&#34; &gt;@MachoNachoProductions&lt;/a&gt; explains how the installation works and why it&amp;rsquo;s really exciting.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>In 2006 I upgraded my Xbox with a modchip and a larger hard drive. My goal wasn&rsquo;t to play cracked games on it, but to install the Xbox Media Center (XBMC). XBMC later evolved into today&rsquo;s Kodi Media Center.</p>
+<p>The modchip was necessary to install Linux and a custom launcher. That made it possible to switch between the original BIOS and XBMC or a homebrew BIOS.</p>
+<p>Why am I telling you this? Back then I didn&rsquo;t know there were only modchips with proprietary software. It wasn&rsquo;t until 2024 that some hackers developed a modchip based on the Raspberry Pi Pico with open-source firmware. The video &ldquo;<a href="https://www.youtube.com/watch?v=MQKD-ZZeMD8" target="_blank" >Why You Need To Put A Raspberry Pi Pico Inside Your XBOX Right Now!</a>&rdquo; by <a href="https://www.youtube.com/@MachoNachoProductions" target="_blank" >@MachoNachoProductions</a> explains how the installation works and why it&rsquo;s really exciting.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

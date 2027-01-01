@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>features on maik.io</title>
+    <link>https://maik.io/en/tags/features/</link>
+    <description>Recent content in features on maik.io</description>
+    <generator>maik.io</generator>
+    <language>en</language>
+    <lastBuildDate>Sat, 08 Feb 2025 10:50:43 +0000</lastBuildDate>
+    <atom:link href="https://maik.io/en/tags/features/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>ghostty</title>
+      <link>https://maik.io/en/notes/2025-02-08-ghostty/</link>
+      <pubDate>Sat, 08 Feb 2025 10:50:43 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2025-02-08-ghostty/</guid>
+      <description>&lt;p&gt;For anyone who likes using tools like &lt;code&gt;tmux&lt;/code&gt; to split their terminal window, a look at the terminal emulator &amp;lsquo;&lt;a href=&#34;https://ghostty.org&#34; target=&#34;_blank&#34; &gt;ghostty&lt;/a&gt;&amp;rsquo; might be of interest. Ghostty not only provides tabs, but also lets you split windows directly within the terminal.&lt;/p&gt;
+&lt;p&gt;But that&amp;rsquo;s only one of many features. Ghostty is fully &lt;a href=&#34;https://github.com/ghostty-org/ghostty&#34; title=&#34;Releases · ghostty-org/ghostty&#34; target=&#34;_blank&#34; &gt;Open Source&lt;/a&gt; and available cross-platform.&lt;/p&gt;
+&lt;p&gt;The text was automatically translated from German into English. The German quotations were also translated in sense.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>For anyone who likes using tools like <code>tmux</code> to split their terminal window, a look at the terminal emulator &lsquo;<a href="https://ghostty.org" target="_blank" >ghostty</a>&rsquo; might be of interest. Ghostty not only provides tabs, but also lets you split windows directly within the terminal.</p>
+<p>But that&rsquo;s only one of many features. Ghostty is fully <a href="https://github.com/ghostty-org/ghostty" title="Releases · ghostty-org/ghostty" target="_blank" >Open Source</a> and available cross-platform.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

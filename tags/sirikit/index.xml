@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>sirikit on maik.io</title>
+    <link>https://maik.io/tags/sirikit/</link>
+    <description>Recent content in sirikit on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Sun, 05 Jan 2025 10:04:37 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/sirikit/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Privaten Frameworks</title>
+      <link>https://maik.io/notes/2025-01-05-privaten-frameworks/</link>
+      <pubDate>Sun, 05 Jan 2025 10:04:37 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-01-05-privaten-frameworks/</guid>
+      <description>&lt;p&gt;In den letzten Jahren hat sich Microsoft zunehmend geöffnet, während macOS scheinbar immer mehr verschlossen wirkt.&lt;/p&gt;
+&lt;p&gt;Malte Kirchner schreibt in »&lt;a href=&#34;https://www.heise.de/news/Immer-verschlossener-Anteil-privater-Frameworks-in-macOS-deutlich-gestiegen-10224427.html?seite=all&#34; title=&#34;Dateianalyse: Apple schottet macOS-Funktionen systematisch ab&#34; target=&#34;_blank&#34; &gt;Dateianalyse: Apple schottet macOS-Funktionen systematisch ab&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Apple agiert bei seinem Mac-Betriebssystem immer verschlossener: Eine Analyse der Systemdateien verschiedener Versionen von macOS, die in den vergangenen fünf Jahren erschienen sind, zeigt eine klare Verschiebung hin zu privaten Frameworks. Deren Anzahl hat sich mit einer Steigerung auf 245 Prozent mehr als verdoppelt, während die Zahl öffentlicher Frameworks zwar auch anstieg, aber nur auf 147 Prozent.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>In den letzten Jahren hat sich Microsoft zunehmend geöffnet, während macOS scheinbar immer mehr verschlossen wirkt.</p>
+<p>Malte Kirchner schreibt in »<a href="https://www.heise.de/news/Immer-verschlossener-Anteil-privater-Frameworks-in-macOS-deutlich-gestiegen-10224427.html?seite=all" title="Dateianalyse: Apple schottet macOS-Funktionen systematisch ab" target="_blank" >Dateianalyse: Apple schottet macOS-Funktionen systematisch ab</a>« für heise.de:</p>
+<blockquote>
+<p>Apple agiert bei seinem Mac-Betriebssystem immer verschlossener: Eine Analyse der Systemdateien verschiedener Versionen von macOS, die in den vergangenen fünf Jahren erschienen sind, zeigt eine klare Verschiebung hin zu privaten Frameworks. Deren Anzahl hat sich mit einer Steigerung auf 245 Prozent mehr als verdoppelt, während die Zahl öffentlicher Frameworks zwar auch anstieg, aber nur auf 147 Prozent.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

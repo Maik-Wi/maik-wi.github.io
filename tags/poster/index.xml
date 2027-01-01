@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>poster on maik.io</title>
+    <link>https://maik.io/tags/poster/</link>
+    <description>Recent content in poster on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Tue, 17 Feb 2026 18:36:28 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/poster/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>MapToPoster</title>
+      <link>https://maik.io/notes/2026-02-17-maptoposter/</link>
+      <pubDate>Tue, 17 Feb 2026 18:36:28 +0100</pubDate>
+      <guid>https://maik.io/notes/2026-02-17-maptoposter/</guid>
+      <description>&lt;p&gt;Das Webtool »&lt;a href=&#34;https://poster.54gradsoftware.de/&#34; title=&#34;MapToPoster&#34; target=&#34;_blank&#34; &gt;MapToPoster&lt;/a&gt;« ermöglicht es, im Browser Poster oder Postkarten basierend auf OpenStreetMap-Daten zu generieren. Alexander Reichel von 54gradsoftware hat das Tool am Wochenende entwickelt.&lt;/p&gt;
+&lt;p&gt;Je nach Serverauslastung kann die Erstellung etwas dauern. Das Team plant, den Server für die nächsten Monate zu betreiben.&lt;/p&gt;
+&lt;p&gt;Das Tool basiert auf dem GitHub-Projekt maptoposter von originalankur. Es bietet mehr Einstellmöglichkeiten und eine Weboberfläche.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Das Webtool »<a href="https://poster.54gradsoftware.de/" title="MapToPoster" target="_blank" >MapToPoster</a>« ermöglicht es, im Browser Poster oder Postkarten basierend auf OpenStreetMap-Daten zu generieren. Alexander Reichel von 54gradsoftware hat das Tool am Wochenende entwickelt.</p>
+<p>Je nach Serverauslastung kann die Erstellung etwas dauern. Das Team plant, den Server für die nächsten Monate zu betreiben.</p>
+<p>Das Tool basiert auf dem GitHub-Projekt maptoposter von originalankur. Es bietet mehr Einstellmöglichkeiten und eine Weboberfläche.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

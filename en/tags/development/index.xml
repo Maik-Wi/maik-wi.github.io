@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>development on maik.io</title>
+    <link>https://maik.io/en/tags/development/</link>
+    <description>Recent content in development on maik.io</description>
+    <generator>maik.io</generator>
+    <language>en</language>
+    <lastBuildDate>Sat, 01 Feb 2025 09:47:56 +0000</lastBuildDate>
+    <atom:link href="https://maik.io/en/tags/development/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>iCloud Hide My Email Browser-extension</title>
+      <link>https://maik.io/en/notes/2025-02-01-icloud-hide-my-email-browser-extension/</link>
+      <pubDate>Sat, 01 Feb 2025 09:47:56 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2025-02-01-icloud-hide-my-email-browser-extension/</guid>
+      <description>&lt;p&gt;The &lt;a href=&#34;https://github.com/dedoussis/icloud-hide-my-email-browser-extension&#34; title=&#34;dedoussis/icloud-hide-my-email-browser-extension: Enjoy iCloud&amp;#39;s Hide My Email service in your favourite browser&#34; target=&#34;_blank&#34; &gt;iCloud Hide My Email Browser Extension&lt;/a&gt; extension is a neat add‑on that brings Apple’s iCloud “Hide My Email” service to browsers beyond Safari. This open‑source project is developed by &lt;a href=&#34;https://github.com/dedoussis/icloud-hide-my-email-browser-extension&#34; target=&#34;_blank&#34; &gt;Dimitrios Dedoussis&lt;/a&gt; and offers users a secure, easy way to protect their email address.&lt;/p&gt;
+&lt;p&gt;The text was automatically translated from German into English. The German quotations were also translated in sense.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>The <a href="https://github.com/dedoussis/icloud-hide-my-email-browser-extension" title="dedoussis/icloud-hide-my-email-browser-extension: Enjoy iCloud&#39;s Hide My Email service in your favourite browser" target="_blank" >iCloud Hide My Email Browser Extension</a> extension is a neat add‑on that brings Apple’s iCloud “Hide My Email” service to browsers beyond Safari. This open‑source project is developed by <a href="https://github.com/dedoussis/icloud-hide-my-email-browser-extension" target="_blank" >Dimitrios Dedoussis</a> and offers users a secure, easy way to protect their email address.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>IT-Tools</title>
+      <link>https://maik.io/en/notes/2024-08-09-it-tools/</link>
+      <pubDate>Fri, 09 Aug 2024 19:40:49 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2024-08-09-it-tools/</guid>
+      <description>&lt;p&gt;Developers can find a variety of useful web tools at &lt;a href=&#34;https://tools.adminforge.de/&#34; target=&#34;_blank&#34; &gt;https://tools.adminforge.de/&lt;/a&gt;. The entire collection is, like many other development tools, &lt;a href=&#34;https://github.com/CorentinTh/it-tools&#34; target=&#34;_blank&#34; &gt;Open Source&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;The text was automatically translated from German into English. The German quotations were also translated in sense.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Developers can find a variety of useful web tools at <a href="https://tools.adminforge.de/" target="_blank" >https://tools.adminforge.de/</a>. The entire collection is, like many other development tools, <a href="https://github.com/CorentinTh/it-tools" target="_blank" >Open Source</a>.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Yellow Lab Tools</title>
+      <link>https://maik.io/en/notes/2024-08-02-yellow-lab-tools/</link>
+      <pubDate>Fri, 02 Aug 2024 09:51:52 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2024-08-02-yellow-lab-tools/</guid>
+      <description>&lt;p&gt;I found a great tool for measuring website speed: »&lt;a href=&#34;https://yellowlab.tools/&#34; title=&#34;Yellow Lab Tools - Page Speed audit&#34; target=&#34;_blank&#34; &gt;Yellow Lab Tools&lt;/a&gt;«. It stands out for its ability to even find CSS errors that other audit tools often miss.
+The tool &lt;a href=&#34;https://github.com/YellowLabTools/YellowLabTools&#34; title=&#34;YellowLabTools on GitHub&#34; target=&#34;_blank&#34; &gt;ist Open Source&lt;/a&gt; can also be self-hosted if needed.&lt;/p&gt;
+&lt;p&gt;The text was automatically translated from German into English. The German quotations were also translated in sense.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>I found a great tool for measuring website speed: »<a href="https://yellowlab.tools/" title="Yellow Lab Tools - Page Speed audit" target="_blank" >Yellow Lab Tools</a>«. It stands out for its ability to even find CSS errors that other audit tools often miss.
+The tool <a href="https://github.com/YellowLabTools/YellowLabTools" title="YellowLabTools on GitHub" target="_blank" >ist Open Source</a> can also be self-hosted if needed.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Raspberry Pi AI Kit</title>
+      <link>https://maik.io/en/notes/2024-06-04-raspberry-pi-ai-kit/</link>
+      <pubDate>Tue, 04 Jun 2024 21:44:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2024-06-04-raspberry-pi-ai-kit/</guid>
+      <description>&lt;p&gt;Raspberry Pi Ltd. recently announced the launch of its &amp;ldquo;&lt;a href=&#34;https://www.raspberrypi.com/products/ai-kit/&#34; title=&#34;Buy a Raspberry Pi AI Kit – Raspberry Pi&#34; target=&#34;_blank&#34; &gt;Raspberry Pi AI Kit&lt;/a&gt;&amp;rdquo;. It includes an M.2 HAT+ with a Hailo-8L AI accelerator module. It pairs perfectly with the Raspberry Pi 5 and aims to enable both hobbyists and researchers to develop AI applications.&lt;/p&gt;
+&lt;p&gt;Despite accelerators having existed for several years, I consider this announcement noteworthy. The use of AI chips is still relatively limited, with most tasks being handled by the GPU. I&amp;rsquo;m confident the Raspberry Pi&amp;rsquo;s creatively progressive community will identify use cases where such a chip is significantly more efficient than a dedicated graphics card.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Raspberry Pi Ltd. recently announced the launch of its &ldquo;<a href="https://www.raspberrypi.com/products/ai-kit/" title="Buy a Raspberry Pi AI Kit – Raspberry Pi" target="_blank" >Raspberry Pi AI Kit</a>&rdquo;. It includes an M.2 HAT+ with a Hailo-8L AI accelerator module. It pairs perfectly with the Raspberry Pi 5 and aims to enable both hobbyists and researchers to develop AI applications.</p>
+<p>Despite accelerators having existed for several years, I consider this announcement noteworthy. The use of AI chips is still relatively limited, with most tasks being handled by the GPU. I&rsquo;m confident the Raspberry Pi&rsquo;s creatively progressive community will identify use cases where such a chip is significantly more efficient than a dedicated graphics card.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Zed</title>
+      <link>https://maik.io/en/notes/2024-01-27-zed/</link>
+      <pubDate>Sat, 27 Jan 2024 07:17:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2024-01-27-zed/</guid>
+      <description>&lt;p&gt;The code editor &lt;a href=&#34;https://zed.dev/&#34; target=&#34;_blank&#34; &gt;Zed&lt;/a&gt;, which was initially only available for macOS, has now been released as open source by its developers. That means the source code is accessible to everyone, and anyone can now use, modify, and further develop the editor. Zed is a powerful editor built by the creators of Atom and Tree-sitter. It enables multiple users to work on a code project simultaneously.
+It remains to be seen whether there are Linux enthusiasts who will be interested and willing to take on the work.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>The code editor <a href="https://zed.dev/" target="_blank" >Zed</a>, which was initially only available for macOS, has now been released as open source by its developers. That means the source code is accessible to everyone, and anyone can now use, modify, and further develop the editor. Zed is a powerful editor built by the creators of Atom and Tree-sitter. It enables multiple users to work on a code project simultaneously.
+It remains to be seen whether there are Linux enthusiasts who will be interested and willing to take on the work.</p>
+<p><strong>Update July 10, 2024</strong>
+Zed is now also available for Linux as of 2024.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Externe Umleitung in Hugo</title>
+      <link>https://maik.io/en/notes/2023-12-17-externe-umleitung-in-hugo/</link>
+      <pubDate>Sun, 17 Dec 2023 08:55:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2023-12-17-externe-umleitung-in-hugo/</guid>
+      <description>&lt;p&gt;As a blogger today, I wanted to redirect URLs that point to a subdirectory to an external destination.&lt;/p&gt;
+&lt;p&gt;In the blog post &amp;lsquo;&lt;a href=&#34;https://dannorth.net/hugo-redirects/#the-solution&#34; title=&#34;Using Hugo as a redirect service&#34; target=&#34;_blank&#34; &gt;Using Hugo as a redirect service&lt;/a&gt;&amp;rsquo; by Daniel Terhorst-North I came across a very lean solution.&lt;/p&gt;
+&lt;p&gt;To achieve this, the following file must be created in the theme folder: &lt;code&gt;/layouts/redirect/single.html&lt;/code&gt;.&lt;/p&gt;
+&lt;p&gt;The following source code must be added to the file:&lt;/p&gt;
+&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;{{- template &amp;#34;_internal/alias.html&amp;#34; (dict &amp;#34;Permalink&amp;#34; .Params.target) -}}
+&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;You can now create a file and define the redirect with the following four lines. The filename also determines the directory of the source URL:&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>As a blogger today, I wanted to redirect URLs that point to a subdirectory to an external destination.</p>
+<p>In the blog post &lsquo;<a href="https://dannorth.net/hugo-redirects/#the-solution" title="Using Hugo as a redirect service" target="_blank" >Using Hugo as a redirect service</a>&rsquo; by Daniel Terhorst-North I came across a very lean solution.</p>
+<p>To achieve this, the following file must be created in the theme folder: <code>/layouts/redirect/single.html</code>.</p>
+<p>The following source code must be added to the file:</p>
+<pre tabindex="0"><code>{{- template &#34;_internal/alias.html&#34; (dict &#34;Permalink&#34; .Params.target) -}}
+</code></pre><p>You can now create a file and define the redirect with the following four lines. The filename also determines the directory of the source URL:</p>
+<pre tabindex="0"><code>---
+type: redirect
+target: https://google.de
+---
+</code></pre><p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Modern Font Stacks</title>
+      <link>https://maik.io/en/notes/2023-05-06-modern-font-stacks/</link>
+      <pubDate>Sat, 06 May 2023 06:27:06 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2023-05-06-modern-font-stacks/</guid>
+      <description>&lt;p&gt;&lt;a href=&#34;https://modernfontstacks.com/#font-stacks&#34; title=&#34;Modern Font Stacks&#34; target=&#34;_blank&#34; &gt;Modern Font Stacks&lt;/a&gt; lists system fonts for modern operating systems.
+A practical overview if you&amp;rsquo;re designing your next web project.&lt;/p&gt;
+&lt;p&gt;The text was automatically translated from German into English. The German quotations were also translated in sense.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><a href="https://modernfontstacks.com/#font-stacks" title="Modern Font Stacks" target="_blank" >Modern Font Stacks</a> lists system fonts for modern operating systems.
+A practical overview if you&rsquo;re designing your next web project.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Twitter Cards in WordPress</title>
+      <link>https://maik.io/en/notes/2014-03-03-twitter-cards-in-wordpress/</link>
+      <pubDate>Mon, 03 Mar 2014 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2014-03-03-twitter-cards-in-wordpress/</guid>
+      <description>&lt;p&gt;Since around mid-2012, Twitter has supported &lt;a href=&#34;https://dev.twitter.com/docs/cards&#34; target=&#34;_blank&#34; &gt;Twitter Cards&lt;/a&gt;. Twitter Cards are meant to give Twitter users a preview of posted links. You can present video, images, or text snippets as a preview. The following code lets WordPress users optimize their theme for Twitter Cards.&lt;/p&gt;
+&lt;p&gt;First, add the following code to the &lt;code&gt;function.php&lt;/code&gt; of your WordPress theme; once you&amp;rsquo;ve done that, you still need to apply for Cards with Twitter &lt;a href=&#34;https://dev.twitter.com/docs/cards&#34; target=&#34;_blank&#34; &gt;registrieren&lt;/a&gt;.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Since around mid-2012, Twitter has supported <a href="https://dev.twitter.com/docs/cards" target="_blank" >Twitter Cards</a>. Twitter Cards are meant to give Twitter users a preview of posted links. You can present video, images, or text snippets as a preview. The following code lets WordPress users optimize their theme for Twitter Cards.</p>
+<p>First, add the following code to the <code>function.php</code> of your WordPress theme; once you&rsquo;ve done that, you still need to apply for Cards with Twitter <a href="https://dev.twitter.com/docs/cards" target="_blank" >registrieren</a>.</p>
+<p>Once Twitter has given the okay, the Twitter Cards will appear automatically when someone posts one of your articles on Twitter.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-HTML" data-lang="HTML"><span class="line"><span class="cl">//Add Twitter Cards Meta Info
+</span></span><span class="line"><span class="cl">function add_twitter_card_info() {
+</span></span><span class="line"><span class="cl">global $post;
+</span></span><span class="line"><span class="cl">if ( !is_singular())
+</span></span><span class="line"><span class="cl">return;
+</span></span><span class="line"><span class="cl">echo &#39;<span class="p">&lt;</span><span class="nt">meta</span> <span class="na">name</span><span class="o">=</span><span class="s">&#34;twitter:card&#34;</span> <span class="na">content</span><span class="o">=</span><span class="s">&#34;summary&#34;</span><span class="p">/&gt;</span>&#39;;
+</span></span><span class="line"><span class="cl">echo &#39;<span class="p">&lt;</span><span class="nt">meta</span> <span class="na">name</span><span class="o">=</span><span class="s">&#34;twitter:url&#34;</span> <span class="na">content</span><span class="o">=</span><span class="s">&#34;&#39; . get_permalink() . &#39;&#34;</span><span class="p">/&gt;</span>&#39;;
+</span></span><span class="line"><span class="cl">echo &#39;<span class="p">&lt;</span><span class="nt">meta</span> <span class="na">name</span><span class="o">=</span><span class="s">&#34;twitter:title&#34;</span> <span class="na">content</span><span class="o">=</span><span class="s">&#34;&#39; . get_the_title() . &#39;&#34;</span><span class="p">/&gt;</span>&#39;;
+</span></span><span class="line"><span class="cl">echo &#39;<span class="p">&lt;</span><span class="nt">meta</span> <span class="na">name</span><span class="o">=</span><span class="s">&#34;twitter:description&#34;</span> <span class="na">content</span><span class="o">=</span><span class="s">&#34;&#39; . get_the_excerpt() . &#39;&#34;</span><span class="p">/&gt;</span>&#39;;
+</span></span><span class="line"><span class="cl">echo &#39;<span class="p">&lt;</span><span class="nt">meta</span> <span class="na">name</span><span class="o">=</span><span class="s">&#34;twitter:site&#34;</span> <span class="na">content</span><span class="o">=</span><span class="s">&#34;SumTips&#34;</span><span class="p">/&gt;</span>&#39;; //optional: Username des Blogs
+</span></span><span class="line"><span class="cl">echo &#39;<span class="p">&lt;</span><span class="nt">meta</span> <span class="na">name</span><span class="o">=</span><span class="s">&#34;twitter:creator&#34;</span> <span class="na">content</span><span class="o">=</span><span class="s">&#34;SumTips&#34;</span><span class="p">/&gt;</span>&#39;; //optional: Username des Autors
+</span></span><span class="line"><span class="cl">if(!has_post_thumbnail( $post-&gt;ID )) { //Bild das angezeigt werden soll, wenn es kein Artikelbild gibt
+</span></span><span class="line"><span class="cl">$default_image=&#34;http://example.com/image.jpg&#34;; //gib hier die URL für das Alternativbild an
+</span></span><span class="line"><span class="cl">echo &#39;<span class="p">&lt;</span><span class="nt">meta</span> <span class="na">name</span><span class="o">=</span><span class="s">&#34;twitter:image&#34;</span> <span class="na">content</span><span class="o">=</span><span class="s">&#34;&#39; . $default_image . &#39;&#34;</span><span class="p">/&gt;</span>&#39;;
+</span></span><span class="line"><span class="cl">}
+</span></span><span class="line"><span class="cl">else{
+</span></span><span class="line"><span class="cl">$thumbnail_src = wp_get_attachment_image_src( get_post_thumbnail_id( $post-&gt;ID ), &#39;medium&#39; );
+</span></span><span class="line"><span class="cl">echo &#39;<span class="p">&lt;</span><span class="nt">meta</span> <span class="na">name</span><span class="o">=</span><span class="s">&#34;twitter:image&#34;</span> <span class="na">content</span><span class="o">=</span><span class="s">&#34;&#39; . esc_attr( $thumbnail_src[0] ) . &#39;&#34;</span><span class="p">/&gt;</span>&#39;;
+</span></span><span class="line"><span class="cl">}
+</span></span><span class="line"><span class="cl">echo &#34;n&#34;;
+</span></span><span class="line"><span class="cl">}
+</span></span><span class="line"><span class="cl">add_action( &#39;wp_head&#39;, &#39;add_twitter_card_info&#39;);
+</span></span></code></pre></div><p>One last quick summary of the code. The code takes an excerpt of your post, uses your name as the author, and uses the post’s featured image. If no featured image is present, you need to provide an alternative image in the code. The entire code is then loaded into the  of your theme when the page is requested.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Edit images with CSS (currently only Webkit)</title>
+      <link>https://maik.io/en/notes/2012-07-08-bilder-mit-css-bearbeiten-bisher-nur-webkit/</link>
+      <pubDate>Sun, 08 Jul 2012 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2012-07-08-bilder-mit-css-bearbeiten-bisher-nur-webkit/</guid>
+      <description>&lt;p&gt;inserthtml.com writes in »&lt;a href=&#34;http://www.inserthtml.com/2012/06/css-filters/&#34; target=&#34;_blank&#34; &gt;CSS3 Filters: Altering HTML and Images with just CSS&lt;/a&gt;«:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;CSS3 Filters are a quite interesting offshoot from SVG, allowing you to modify HTML elements and images with blurs, brightness and a lot more. In this quick tutorial we’ll go over exactly how they’re going to work.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Black-and-white and blur filters should definitely be added to the HTML5 standard. They would make it possible to create some really great effects.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>inserthtml.com writes in »<a href="http://www.inserthtml.com/2012/06/css-filters/" target="_blank" >CSS3 Filters: Altering HTML and Images with just CSS</a>«:</p>
+<blockquote>
+<p>CSS3 Filters are a quite interesting offshoot from SVG, allowing you to modify HTML elements and images with blurs, brightness and a lot more. In this quick tutorial we’ll go over exactly how they’re going to work.</p>
+</blockquote>
+<p>Black-and-white and blur filters should definitely be added to the HTML5 standard. They would make it possible to create some really great effects.</p>
+<p>Thank you <a href="http://tutorialzine.com/2012/06/quick-tip-css-filters/" target="_blank" >Jonathan</a></p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Better Helvetica</title>
+      <link>https://maik.io/en/notes/2009-08-12-better-helvetica/</link>
+      <pubDate>Wed, 12 Aug 2009 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2009-08-12-better-helvetica/</guid>
+      <description>&lt;p&gt;If you want a readable, attractive font that&amp;rsquo;s supported by many systems on your website, you should go with Helvetica. Here&amp;rsquo;s a very good code snippet.&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-css&#34; data-lang=&#34;css&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;nt&#34;&gt;body&lt;/span&gt; &lt;span class=&#34;p&#34;&gt;{&lt;/span&gt; 
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;  &lt;span class=&#34;k&#34;&gt;font-family&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;:&lt;/span&gt; &lt;span class=&#34;s2&#34;&gt;&amp;#34;HelveticaNeue-Light&amp;#34;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;s2&#34;&gt;&amp;#34;Helvetica Neue Light&amp;#34;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;s2&#34;&gt;&amp;#34;Helvetica Neue&amp;#34;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;Helvetica&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;Arial&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;s2&#34;&gt;&amp;#34;Lucida Grande&amp;#34;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;kc&#34;&gt;sans-serif&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;;&lt;/span&gt; 
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;  &lt;span class=&#34;k&#34;&gt;font-weight&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;:&lt;/span&gt; &lt;span class=&#34;mi&#34;&gt;300&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;;&lt;/span&gt; 
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;p&#34;&gt;}&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;The code was published by Chris Coyier on &lt;a href=&#34;https://css-tricks.com/snippets/css/better-helvetica/&#34; target=&#34;_blank&#34; &gt;10. August 2009&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;The text was automatically translated from German into English. The German quotations were also translated in sense.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>If you want a readable, attractive font that&rsquo;s supported by many systems on your website, you should go with Helvetica. Here&rsquo;s a very good code snippet.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-css" data-lang="css"><span class="line"><span class="cl"><span class="nt">body</span> <span class="p">{</span> 
+</span></span><span class="line"><span class="cl">  <span class="k">font-family</span><span class="p">:</span> <span class="s2">&#34;HelveticaNeue-Light&#34;</span><span class="p">,</span> <span class="s2">&#34;Helvetica Neue Light&#34;</span><span class="p">,</span> <span class="s2">&#34;Helvetica Neue&#34;</span><span class="p">,</span> <span class="n">Helvetica</span><span class="p">,</span> <span class="n">Arial</span><span class="p">,</span> <span class="s2">&#34;Lucida Grande&#34;</span><span class="p">,</span> <span class="kc">sans-serif</span><span class="p">;</span> 
+</span></span><span class="line"><span class="cl">  <span class="k">font-weight</span><span class="p">:</span> <span class="mi">300</span><span class="p">;</span> 
+</span></span><span class="line"><span class="cl"><span class="p">}</span>
+</span></span></code></pre></div><p>The code was published by Chris Coyier on <a href="https://css-tricks.com/snippets/css/better-helvetica/" target="_blank" >10. August 2009</a>.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

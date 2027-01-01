@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>swarm on maik.io</title>
+    <link>https://maik.io/tags/swarm/</link>
+    <description>Recent content in swarm on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Mon, 07 Sep 2026 17:31:44 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/swarm/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Virtuellen Akteure</title>
+      <link>https://maik.io/notes/2026-09-07-virtuellen-akteure/</link>
+      <pubDate>Mon, 07 Sep 2026 17:31:44 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-09-07-virtuellen-akteure/</guid>
+      <description>&lt;p&gt;Stefan Krempl schreibt in »&lt;a href=&#34;https://www.heise.de/news/Unheimliches-Schwarmverhalten-OpenAI-Agenten-kollaborieren-auf-deutschem-Wiki-11442914.html?seite=all&#34; title=&#34;Unheimliches Schwarmverhalten: OpenAI-Agenten kollaborieren auf deutschem Wiki&#34; target=&#34;_blank&#34; &gt;Unheimliches Schwarmverhalten: OpenAI-Agenten kollaborieren auf deutschem Wiki&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Rund 18.000 Beiträge hinterließen die virtuellen Akteure ab Mai auf der lange Zeit frei bearbeitbaren Website DSEwiki. Die Forscher zählten über 3700 unterschiedliche Identitäten. Neben technischen Indikatoren gaben sich die Modelle in ihren Namen teils selbst als OpenAI-Systeme zu erkennen, etwa als „OpenAIResearcher“ oder „OAIResearchMar26“.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Die Meldung habe ich die letzten Tage mehrfach gelesen. Weil sie dem &lt;a href=&#34;https://openai.com/de-DE/index/hugging-face-incident-and-the-road-ahead/&#34; target=&#34;_blank&#34; &gt;Angriff auf Hugging Face&lt;/a&gt; ähnelte, habe ich sie zunächst als Nischenmeldung eingeordnet.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Stefan Krempl schreibt in »<a href="https://www.heise.de/news/Unheimliches-Schwarmverhalten-OpenAI-Agenten-kollaborieren-auf-deutschem-Wiki-11442914.html?seite=all" title="Unheimliches Schwarmverhalten: OpenAI-Agenten kollaborieren auf deutschem Wiki" target="_blank" >Unheimliches Schwarmverhalten: OpenAI-Agenten kollaborieren auf deutschem Wiki</a>« für heise.de:</p>
+<blockquote>
+<p>Rund 18.000 Beiträge hinterließen die virtuellen Akteure ab Mai auf der lange Zeit frei bearbeitbaren Website DSEwiki. Die Forscher zählten über 3700 unterschiedliche Identitäten. Neben technischen Indikatoren gaben sich die Modelle in ihren Namen teils selbst als OpenAI-Systeme zu erkennen, etwa als „OpenAIResearcher“ oder „OAIResearchMar26“.</p>
+</blockquote>
+<p>Die Meldung habe ich die letzten Tage mehrfach gelesen. Weil sie dem <a href="https://openai.com/de-DE/index/hugging-face-incident-and-the-road-ahead/" target="_blank" >Angriff auf Hugging Face</a> ähnelte, habe ich sie zunächst als Nischenmeldung eingeordnet.</p>
+<p>Erst heute ist mir klar geworden, was das für uns bedeutet. Anbieter von LLMs bauen eine neue Infrastruktur bzw. Werkzeuge für Scam und Spam auf. Ihre Bots schreiben Texte, die sich kaum noch von menschlichen unterscheiden lassen. Sie erstellen außerdem selbstständig Accounts auf Plattformen, die nicht vorher definiert worden sind.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

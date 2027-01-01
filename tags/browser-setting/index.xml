@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>browser setting on maik.io</title>
+    <link>https://maik.io/tags/browser-setting/</link>
+    <description>Recent content in browser setting on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Mon, 30 Oct 2023 19:46:33 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/browser-setting/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Do-Not-Track</title>
+      <link>https://maik.io/notes/2023-10-30-do-not-track/</link>
+      <pubDate>Mon, 30 Oct 2023 19:46:33 +0100</pubDate>
+      <guid>https://maik.io/notes/2023-10-30-do-not-track/</guid>
+      <description>&lt;p&gt;Kürzlich wurde ich bei der Entwicklung einer Software gefragt, ob es akzeptabel ist, die Do-Not-Track-Funktion eines Browsers zu ignorieren, um genauer zu bestimmen, woher die Benutzer stammen, die diese Anwendung nutzen. Obwohl ich kein Experte für Datenschutz bin, stieß dieses Vorgehen bei mir negativ auf. Schließlich verwendet der Benutzer oder das Unternehmen, das die Browserkonfiguration setzt, diese Einstellung bewusst, und das kann man mit einer Ablehnung von Tracking gleichsetzen. Dieser Standpunkt wird auch &lt;a href=&#34;https://www.vzbv.de/urteile/gericht-untersagt-datenschutzverstoesse-von-linkedin&#34; title=&#34;Gericht untersagt Datenschutzverstöße von LinkedIn&#34; target=&#34;_blank&#34; &gt;vom Landgericht Berlin geteilt&lt;/a&gt;.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Kürzlich wurde ich bei der Entwicklung einer Software gefragt, ob es akzeptabel ist, die Do-Not-Track-Funktion eines Browsers zu ignorieren, um genauer zu bestimmen, woher die Benutzer stammen, die diese Anwendung nutzen. Obwohl ich kein Experte für Datenschutz bin, stieß dieses Vorgehen bei mir negativ auf. Schließlich verwendet der Benutzer oder das Unternehmen, das die Browserkonfiguration setzt, diese Einstellung bewusst, und das kann man mit einer Ablehnung von Tracking gleichsetzen. Dieser Standpunkt wird auch <a href="https://www.vzbv.de/urteile/gericht-untersagt-datenschutzverstoesse-von-linkedin" title="Gericht untersagt Datenschutzverstöße von LinkedIn" target="_blank" >vom Landgericht Berlin geteilt</a>.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

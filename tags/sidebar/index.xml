@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>sidebar on maik.io</title>
+    <link>https://maik.io/tags/sidebar/</link>
+    <description>Recent content in sidebar on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Sat, 18 Oct 2025 10:32:58 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/sidebar/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Liquid Glass Fix</title>
+      <link>https://maik.io/notes/2025-10-18-liquid-glass-fix/</link>
+      <pubDate>Sat, 18 Oct 2025 10:32:58 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-10-18-liquid-glass-fix/</guid>
+      <description>&lt;p&gt;Der folgende Befehl macht macOS 26 wieder benutzbar&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-sh&#34; data-lang=&#34;sh&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;defaults write -g com.apple.SwiftUI.DisableSolarium -bool YES
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Danke Adam Engst für deinen Beitrag »&lt;a href=&#34;https://tidbits.com/2025/10/09/how-to-turn-liquid-glass-into-a-solid-interface/&#34; title=&#34;How to Turn Liquid Glass into a Solid Interface - TidBITS&#34; target=&#34;_blank&#34; &gt;How to Turn Liquid Glass into a Solid Interface&lt;/a&gt;«&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Der folgende Befehl macht macOS 26 wieder benutzbar</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-sh" data-lang="sh"><span class="line"><span class="cl">defaults write -g com.apple.SwiftUI.DisableSolarium -bool YES
+</span></span></code></pre></div><p>Danke Adam Engst für deinen Beitrag »<a href="https://tidbits.com/2025/10/09/how-to-turn-liquid-glass-into-a-solid-interface/" title="How to Turn Liquid Glass into a Solid Interface - TidBITS" target="_blank" >How to Turn Liquid Glass into a Solid Interface</a>«</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

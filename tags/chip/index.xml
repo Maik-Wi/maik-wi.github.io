@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>chip on maik.io</title>
+    <link>https://maik.io/tags/chip/</link>
+    <description>Recent content in chip on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Mon, 22 Oct 2018 22:00:00 +0000</lastBuildDate>
+    <atom:link href="https://maik.io/tags/chip/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Hintertüren in SuperMicro-Servern zurückzuziehen</title>
+      <link>https://maik.io/notes/2018-10-22-hinterturen-in-supermicro-servern-zuruckzuziehen/</link>
+      <pubDate>Mon, 22 Oct 2018 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-10-22-hinterturen-in-supermicro-servern-zuruckzuziehen/</guid>
+      <description>&lt;p&gt;Scheinbar ist an der Story mit den Spionagechips wirklich nichts dran. Nachdem die Führungsetage der betroffenen Unternehmen Bloomberg zum Dementi aufgefordert hat, liefert die Story noch mehr Potenzial für Verschwörungstheorien.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Apple-CEO Tim Cook machte den Anfang, nun springen ihm Amazons Cloudsparten-Chef Andy Jassy und SuperMicros-Vorstandsvorsitzender Charles Liang bei: Alle drei fordern die Finanznachrichtenagentur Bloomberg auf, ihre Story über angebliche Hardware-Hintertüren in SuperMicro-Servern zurückzuziehen. – Patrick Beuth am &lt;a href=&#34;http://www.spiegel.de/netzwelt/web/apple-amazon-supermicro-bloomberg-soll-spionage-story-zurueckziehen-a-1234648.html&#34; target=&#34;_blank&#34; &gt;23. Oktober 2018&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Scheinbar ist an der Story mit den Spionagechips wirklich nichts dran. Nachdem die Führungsetage der betroffenen Unternehmen Bloomberg zum Dementi aufgefordert hat, liefert die Story noch mehr Potenzial für Verschwörungstheorien.</p>
+<blockquote>
+<p>Apple-CEO Tim Cook machte den Anfang, nun springen ihm Amazons Cloudsparten-Chef Andy Jassy und SuperMicros-Vorstandsvorsitzender Charles Liang bei: Alle drei fordern die Finanznachrichtenagentur Bloomberg auf, ihre Story über angebliche Hardware-Hintertüren in SuperMicro-Servern zurückzuziehen. – Patrick Beuth am <a href="http://www.spiegel.de/netzwelt/web/apple-amazon-supermicro-bloomberg-soll-spionage-story-zurueckziehen-a-1234648.html" target="_blank" >23. Oktober 2018</a></p>
+</blockquote>
+<p><strong>Andere Beiträge zum Thema</strong></p>
+<ul>
+<li><a href="__GHOST_URL__/blog/direkt-auf-die-mainboards-geloetet" >Direkt auf die Mainboards gelötet</a></li>
+<li><a href="__GHOST_URL__/blog/fertigung-einzelner-chips" >Fertigung einzelner Chips</a></li>
+</ul>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Direkt auf die Mainboards gelötet</title>
+      <link>https://maik.io/notes/2018-10-05-direkt-auf-die-mainboards-gelotet/</link>
+      <pubDate>Fri, 05 Oct 2018 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-10-05-direkt-auf-die-mainboards-gelotet/</guid>
+      <description>&lt;p&gt;Aktuell gibt es ein Gerücht, das besagt, dass zusätzliche Mikrochips auf Mainboards gelötet wurden, um Daten von Unternehmen abzusaugen. Caschy von &lt;a href=&#34;https://stadt-bremerhaven.de/&#34; target=&#34;_blank&#34; &gt;Caschys Blog (aka stadt-bremerhaven.de)&lt;/a&gt; fasst es wie folgt zusammen.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Chinesische Mini-Chips, aufgelötet auf den Cloud-Servern dieser Unternehmen, die vermutlich den absoluten Lauschangriff ermöglichen. Definitiv Stoff für einen Film, wenn es denn so wäre, wie von Bloomberg behauptet. Die Chips wurden bei Zulieferern des Server-Herstellers Supermicro direkt auf die Mainboards gelötet und sollen dann u.a. bei Amazon und Apple zum Einsatz gekommen sein. Seit 2015 soll nach Entdeckung eine groß angelegte Ermittlung der US-Geheimdienste laufen. – caschy am &lt;a href=&#34;https://stadt-bremerhaven.de/unfassbare-geschichte-mini-chips-aus-china-sollen-apple-und-amazon-ausspioniert-haben/&#34; target=&#34;_blank&#34; &gt;05. Oktober 2018&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Aktuell gibt es ein Gerücht, das besagt, dass zusätzliche Mikrochips auf Mainboards gelötet wurden, um Daten von Unternehmen abzusaugen. Caschy von <a href="https://stadt-bremerhaven.de/" target="_blank" >Caschys Blog (aka stadt-bremerhaven.de)</a> fasst es wie folgt zusammen.</p>
+<blockquote>
+<p>Chinesische Mini-Chips, aufgelötet auf den Cloud-Servern dieser Unternehmen, die vermutlich den absoluten Lauschangriff ermöglichen. Definitiv Stoff für einen Film, wenn es denn so wäre, wie von Bloomberg behauptet. Die Chips wurden bei Zulieferern des Server-Herstellers Supermicro direkt auf die Mainboards gelötet und sollen dann u.a. bei Amazon und Apple zum Einsatz gekommen sein. Seit 2015 soll nach Entdeckung eine groß angelegte Ermittlung der US-Geheimdienste laufen. – caschy am <a href="https://stadt-bremerhaven.de/unfassbare-geschichte-mini-chips-aus-china-sollen-apple-und-amazon-ausspioniert-haben/" target="_blank" >05. Oktober 2018</a></p>
+</blockquote>
+<p>Bin gespannt, was dazu noch veröffentlicht wird.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

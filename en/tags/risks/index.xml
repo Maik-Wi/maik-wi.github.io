@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>risks on maik.io</title>
+    <link>https://maik.io/en/tags/risks/</link>
+    <description>Recent content in risks on maik.io</description>
+    <generator>maik.io</generator>
+    <language>en</language>
+    <lastBuildDate>Wed, 17 Jul 2024 19:52:32 +0000</lastBuildDate>
+    <atom:link href="https://maik.io/en/tags/risks/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Botshit</title>
+      <link>https://maik.io/en/notes/2024-07-17-botshit/</link>
+      <pubDate>Wed, 17 Jul 2024 19:52:32 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2024-07-17-botshit/</guid>
+      <description>&lt;p&gt;The article »&lt;a href=&#34;https://hbr.org/2024/07/the-risks-of-botshit&#34; title=&#34;The Risks of Botshit&#34; target=&#34;_blank&#34; &gt;The Risks of Botshit&lt;/a&gt;« by Ian P. McCarthy, Timothy R. Hannigan, and André Spicer examines the risks and potential applications of chatbots within organizations. In summary, the following recommendation can be drawn:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;In these contexts, this risk can be managed through training and limiting the range of responses and vocabulary of the chatbot’s LLM model. To ensure reliability and avoid botshit risks, the scope of chatbot use should be more confined and the guardrails (i.e., rules, guidelines, or limitations for chatbot use) more restrictive.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>The article »<a href="https://hbr.org/2024/07/the-risks-of-botshit" title="The Risks of Botshit" target="_blank" >The Risks of Botshit</a>« by Ian P. McCarthy, Timothy R. Hannigan, and André Spicer examines the risks and potential applications of chatbots within organizations. In summary, the following recommendation can be drawn:</p>
+<blockquote>
+<p>In these contexts, this risk can be managed through training and limiting the range of responses and vocabulary of the chatbot’s LLM model. To ensure reliability and avoid botshit risks, the scope of chatbot use should be more confined and the guardrails (i.e., rules, guidelines, or limitations for chatbot use) more restrictive.</p>
+</blockquote>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

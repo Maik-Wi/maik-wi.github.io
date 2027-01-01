@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>css on maik.io</title>
+    <link>https://maik.io/en/tags/css/</link>
+    <description>Recent content in css on maik.io</description>
+    <generator>maik.io</generator>
+    <language>en</language>
+    <lastBuildDate>Tue, 10 Nov 2026 18:24:35 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/en/tags/css/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Modern Miniflux Theme</title>
+      <link>https://maik.io/en/notes/2026-11-10-modern-miniflux-theme/</link>
+      <pubDate>Tue, 10 Nov 2026 18:24:35 +0200</pubDate>
+      <guid>https://maik.io/en/notes/2026-11-10-modern-miniflux-theme/</guid>
+      <description>&lt;p&gt;Since I cancelled my Feedbin subscription, I have been using Miniflux as a backend. It is lightweight, and its focus is on reading content. That is exactly what I like about it.&lt;/p&gt;
+&lt;p&gt;What bothered me was the design. The interface seemed neither modern nor focused on the content.&lt;/p&gt;
+&lt;p&gt;Fortunately, Miniflux supports custom CSS. I made extensive use of it and substantially reworked the theme.&lt;/p&gt;
+&lt;p&gt;The new theme offers the following advantages.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Since I cancelled my Feedbin subscription, I have been using Miniflux as a backend. It is lightweight, and its focus is on reading content. That is exactly what I like about it.</p>
+<p>What bothered me was the design. The interface seemed neither modern nor focused on the content.</p>
+<p>Fortunately, Miniflux supports custom CSS. I made extensive use of it and substantially reworked the theme.</p>
+<p>The new theme offers the following advantages.</p>
+<ul>
+<li>The look is based on Feedbin, in both light and dark mode.</li>
+<li>The switch happens automatically based on the system setting.</li>
+<li>The main navigation is centered as an icon bar, and labels appear only for the active menu item or on mouse hover.</li>
+<li>Articles are limited to a fixed reading width, the body text uses a serif font, and the title is centered.</li>
+<li>The article action bar floats at the bottom of the screen.</li>
+<li>The selected entry in the list is marked by a thin accent edge.</li>
+<li>Settings, tables, and forms follow consistent spacing and corner radii.</li>
+<li>Below a screen width of 600 pixels, the navigation, tables, and dialogs adapt.</li>
+<li>Favicons, tags, enclosures, and the category and reading time details in the article header are hidden.</li>
+<li>If the system requests reduced motion, the animations are disabled.</li>
+</ul>
+<p>Here are a few preview images:</p>
+<p><img loading="lazy" decoding="async" src="https://file.maik.io/2026/miniflux_theme_article_view_unread.png" alt="">
+
+<img loading="lazy" decoding="async" src="https://file.maik.io/2026/miniflux_theme_settings_article_with_images.png" alt="">
+
+<img loading="lazy" decoding="async" src="https://file.maik.io/2026/miniflux_theme_browser.png" alt="">
+</p>
+<p>The CSS code and a bit of JavaScript are in a GitHub repository, so I can apply changes quickly when needed. I welcome suggestions for improvement via GitHub. You can find the repo here: <a href="https://github.com/Maik-Wi/modern-mini-flux-theme" target="_blank" >Maik-Wi/modern-mini-flux-theme</a></p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Better Monospace</title>
+      <link>https://maik.io/en/notes/2026-01-20-better-monospace/</link>
+      <pubDate>Tue, 20 Jan 2026 18:07:08 +0200</pubDate>
+      <guid>https://maik.io/en/notes/2026-01-20-better-monospace/</guid>
+      <description>&lt;p&gt;A &lt;a href=&#34;https://maik.io/notes/2009-08-12-better-helvetica/&#34; title=&#34;Better Helvetica | maik.io&#34; target=&#34;_blank&#34; &gt;long time ago&lt;/a&gt;, I once noted down some CSS code that uses Helvetica or similar typefaces if they are locally available on the respective system. Recently, I needed something comparable for code—that is, typefaces with a fixed character width. After doing some research, I came up with the following code.&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-css&#34; data-lang=&#34;css&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;nt&#34;&gt;font-family&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;:&lt;/span&gt; &lt;span class=&#34;nt&#34;&gt;ui-monospace&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;nt&#34;&gt;SFMono-Regular&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;s2&#34;&gt;&amp;#34;SF Mono&amp;#34;&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;,&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;             &lt;span class=&#34;nt&#34;&gt;Menlo&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;nt&#34;&gt;Monaco&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;,&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;             &lt;span class=&#34;nt&#34;&gt;Consolas&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;s2&#34;&gt;&amp;#34;Cascadia Mono&amp;#34;&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;,&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;             &lt;span class=&#34;s2&#34;&gt;&amp;#34;Liberation Mono&amp;#34;&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;s2&#34;&gt;&amp;#34;DejaVu Sans Mono&amp;#34;&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;,&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;             &lt;span class=&#34;s2&#34;&gt;&amp;#34;Courier New&amp;#34;&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;nt&#34;&gt;monospace&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;The text was automatically translated from German into English. The German quotations were also translated in sense.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>A <a href="https://maik.io/notes/2009-08-12-better-helvetica/" title="Better Helvetica | maik.io" target="_blank" >long time ago</a>, I once noted down some CSS code that uses Helvetica or similar typefaces if they are locally available on the respective system. Recently, I needed something comparable for code—that is, typefaces with a fixed character width. After doing some research, I came up with the following code.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-css" data-lang="css"><span class="line"><span class="cl"><span class="nt">font-family</span><span class="o">:</span> <span class="nt">ui-monospace</span><span class="o">,</span> <span class="nt">SFMono-Regular</span><span class="o">,</span> <span class="s2">&#34;SF Mono&#34;</span><span class="o">,</span>
+</span></span><span class="line"><span class="cl">             <span class="nt">Menlo</span><span class="o">,</span> <span class="nt">Monaco</span><span class="o">,</span>
+</span></span><span class="line"><span class="cl">             <span class="nt">Consolas</span><span class="o">,</span> <span class="s2">&#34;Cascadia Mono&#34;</span><span class="o">,</span>
+</span></span><span class="line"><span class="cl">             <span class="s2">&#34;Liberation Mono&#34;</span><span class="o">,</span> <span class="s2">&#34;DejaVu Sans Mono&#34;</span><span class="o">,</span>
+</span></span><span class="line"><span class="cl">             <span class="s2">&#34;Courier New&#34;</span><span class="o">,</span> <span class="nt">monospace</span><span class="o">;</span>
+</span></span></code></pre></div><p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>CSS Brighter</title>
+      <link>https://maik.io/en/notes/2020-08-06-css-brighter/</link>
+      <pubDate>Thu, 06 Aug 2020 03:05:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2020-08-06-css-brighter/</guid>
+      <description>&lt;p&gt;Like &lt;a href=&#34;https://twitter.com/missmatsuko/status/1264033342317449216&#34; target=&#34;_blank&#34; &gt;Matsuko&lt;/a&gt;, I also sometimes find videos too dark when watching Netflix or YouTube in the evening. Usually I just turn up my screen brightness, but I’d prefer to brighten only the video itself. The following code snippet lets you do exactly that.&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-css&#34; data-lang=&#34;css&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;c&#34;&gt;/* Brighter Netflix and YouTube videos */&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;nt&#34;&gt;video&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;[&lt;/span&gt;&lt;span class=&#34;nt&#34;&gt;src&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;^=&lt;/span&gt;&lt;span class=&#34;s2&#34;&gt;&amp;#34;blob:https://www.netflix.com/&amp;#34;&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;],&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;nt&#34;&gt;video&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;[&lt;/span&gt;&lt;span class=&#34;nt&#34;&gt;src&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;^=&lt;/span&gt;&lt;span class=&#34;s2&#34;&gt;&amp;#34;blob:https://www.youtube.com/&amp;#34;&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;]&lt;/span&gt; &lt;span class=&#34;p&#34;&gt;{&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;  &lt;span class=&#34;k&#34;&gt;filter&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;:&lt;/span&gt; &lt;span class=&#34;nb&#34;&gt;brightness&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;(&lt;/span&gt;&lt;span class=&#34;mf&#34;&gt;1.4&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;);&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;p&#34;&gt;}&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;The text was automatically translated from German into English. The German quotations were also translated in sense.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Like <a href="https://twitter.com/missmatsuko/status/1264033342317449216" target="_blank" >Matsuko</a>, I also sometimes find videos too dark when watching Netflix or YouTube in the evening. Usually I just turn up my screen brightness, but I’d prefer to brighten only the video itself. The following code snippet lets you do exactly that.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-css" data-lang="css"><span class="line"><span class="cl"><span class="c">/* Brighter Netflix and YouTube videos */</span>
+</span></span><span class="line"><span class="cl"><span class="nt">video</span><span class="o">[</span><span class="nt">src</span><span class="o">^=</span><span class="s2">&#34;blob:https://www.netflix.com/&#34;</span><span class="o">],</span>
+</span></span><span class="line"><span class="cl"><span class="nt">video</span><span class="o">[</span><span class="nt">src</span><span class="o">^=</span><span class="s2">&#34;blob:https://www.youtube.com/&#34;</span><span class="o">]</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">  <span class="k">filter</span><span class="p">:</span> <span class="nb">brightness</span><span class="p">(</span><span class="mf">1.4</span><span class="p">);</span>
+</span></span><span class="line"><span class="cl"><span class="p">}</span>
+</span></span></code></pre></div><p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Hello Darkness</title>
+      <link>https://maik.io/en/notes/2020-03-31-hello-darkness/</link>
+      <pubDate>Tue, 31 Mar 2020 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2020-03-31-hello-darkness/</guid>
+      <description>&lt;p&gt;If you&amp;rsquo;re using a device that supports dark mode, this little blog will now adapt its appearance to match your system settings.&lt;/p&gt;
+&lt;p&gt;With the help of &lt;a href=&#34;https://adactio.com/journal/15941&#34; target=&#34;_blank&#34; &gt;Jeremy Keith’s description&lt;/a&gt;, I was able to implement this very quickly.&lt;/p&gt;
+&lt;p&gt;It’s actually incredibly simple. Just drop the following code into your &lt;code&gt;style.css&lt;/code&gt; and define whichever CSS properties you want to apply in dark mode.&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-css&#34; data-lang=&#34;css&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;p&#34;&gt;@&lt;/span&gt;&lt;span class=&#34;k&#34;&gt;media&lt;/span&gt; &lt;span class=&#34;o&#34;&gt;(&lt;/span&gt;&lt;span class=&#34;nt&#34;&gt;prefers-color-scheme&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;:&lt;/span&gt; &lt;span class=&#34;nt&#34;&gt;dark&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;)&lt;/span&gt; &lt;span class=&#34;p&#34;&gt;{&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;  &lt;span class=&#34;c&#34;&gt;/* Dark mode CSS properties go here */&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;p&#34;&gt;}&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;You might also consider adding a switch to the blog so users can override the default setting. Thomas Steiner explains this quite well here￼.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>If you&rsquo;re using a device that supports dark mode, this little blog will now adapt its appearance to match your system settings.</p>
+<p>With the help of <a href="https://adactio.com/journal/15941" target="_blank" >Jeremy Keith’s description</a>, I was able to implement this very quickly.</p>
+<p>It’s actually incredibly simple. Just drop the following code into your <code>style.css</code> and define whichever CSS properties you want to apply in dark mode.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-css" data-lang="css"><span class="line"><span class="cl"><span class="p">@</span><span class="k">media</span> <span class="o">(</span><span class="nt">prefers-color-scheme</span><span class="o">:</span> <span class="nt">dark</span><span class="o">)</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">  <span class="c">/* Dark mode CSS properties go here */</span>
+</span></span><span class="line"><span class="cl"><span class="p">}</span>
+</span></span></code></pre></div><p>You might also consider adding a switch to the blog so users can override the default setting. Thomas Steiner explains this quite well here￼.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>CSS Shadows</title>
+      <link>https://maik.io/en/notes/2020-01-17-css-shadows/</link>
+      <pubDate>Fri, 17 Jan 2020 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2020-01-17-css-shadows/</guid>
+      <description>&lt;p&gt;Writing shadows in CSS by hand is possible, but it&amp;rsquo;s a pain. There have been various tools for years to visually create nice-looking shadows. Another tool is from &lt;a href=&#34;https://brumm.af/&#34; target=&#34;_blank&#34; &gt;Philipp Brumm&lt;/a&gt;.&lt;/p&gt;
+&lt;h3 id=&#34;smooth-shadow&#34;&gt;&lt;a href=&#34;https://brumm.af/shadows&#34; title=&#34;Make a smooth css shadow&#34; target=&#34;_blank&#34; &gt;Smooth Shadow&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;For anyone who doesn&amp;rsquo;t know what I mean, a simple shadow in CSS can look like this:&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-css&#34; data-lang=&#34;css&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;nt&#34;&gt;box-shadow&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;:&lt;/span&gt; &lt;span class=&#34;nt&#34;&gt;0&lt;/span&gt; &lt;span class=&#34;nt&#34;&gt;2&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;.&lt;/span&gt;&lt;span class=&#34;nc&#34;&gt;8px&lt;/span&gt; &lt;span class=&#34;nt&#34;&gt;2&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;.&lt;/span&gt;&lt;span class=&#34;nc&#34;&gt;2px&lt;/span&gt; &lt;span class=&#34;nt&#34;&gt;rgba&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;(&lt;/span&gt;&lt;span class=&#34;nt&#34;&gt;0&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;nt&#34;&gt;0&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;nt&#34;&gt;0&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;nt&#34;&gt;0&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;.&lt;/span&gt;&lt;span class=&#34;nc&#34;&gt;02&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;),&lt;/span&gt; &lt;span class=&#34;nt&#34;&gt;0&lt;/span&gt; &lt;span class=&#34;nt&#34;&gt;6&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;.&lt;/span&gt;&lt;span class=&#34;nc&#34;&gt;7px&lt;/span&gt; &lt;span class=&#34;nt&#34;&gt;5&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;.&lt;/span&gt;&lt;span class=&#34;nc&#34;&gt;3px&lt;/span&gt; &lt;span class=&#34;nt&#34;&gt;rgba&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;(&lt;/span&gt;&lt;span class=&#34;nt&#34;&gt;0&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;nt&#34;&gt;0&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;nt&#34;&gt;0&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;nt&#34;&gt;0&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;.&lt;/span&gt;&lt;span class=&#34;nc&#34;&gt;028&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;),&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;The text was automatically translated from German into English. The German quotations were also translated in sense.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Writing shadows in CSS by hand is possible, but it&rsquo;s a pain. There have been various tools for years to visually create nice-looking shadows. Another tool is from <a href="https://brumm.af/" target="_blank" >Philipp Brumm</a>.</p>
+<h3 id="smooth-shadow"><a href="https://brumm.af/shadows" title="Make a smooth css shadow" target="_blank" >Smooth Shadow</a></h3>
+<p>For anyone who doesn&rsquo;t know what I mean, a simple shadow in CSS can look like this:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-css" data-lang="css"><span class="line"><span class="cl"><span class="nt">box-shadow</span><span class="o">:</span> <span class="nt">0</span> <span class="nt">2</span><span class="p">.</span><span class="nc">8px</span> <span class="nt">2</span><span class="p">.</span><span class="nc">2px</span> <span class="nt">rgba</span><span class="o">(</span><span class="nt">0</span><span class="o">,</span> <span class="nt">0</span><span class="o">,</span> <span class="nt">0</span><span class="o">,</span> <span class="nt">0</span><span class="p">.</span><span class="nc">02</span><span class="o">),</span> <span class="nt">0</span> <span class="nt">6</span><span class="p">.</span><span class="nc">7px</span> <span class="nt">5</span><span class="p">.</span><span class="nc">3px</span> <span class="nt">rgba</span><span class="o">(</span><span class="nt">0</span><span class="o">,</span> <span class="nt">0</span><span class="o">,</span> <span class="nt">0</span><span class="o">,</span> <span class="nt">0</span><span class="p">.</span><span class="nc">028</span><span class="o">),</span>
+</span></span></code></pre></div><p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>A Single Div</title>
+      <link>https://maik.io/en/notes/2018-01-11-a-single-div/</link>
+      <pubDate>Thu, 11 Jan 2018 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2018-01-11-a-single-div/</guid>
+      <description>&lt;p&gt;What you can do these days with pure CSS is pretty astonishing. The page &lt;a href=&#34;http://a.singlediv.com&#34; target=&#34;_blank&#34; &gt;A Single Div&lt;/a&gt; by &lt;a href=&#34;https://twitter.com/lynnandtonic&#34; target=&#34;_blank&#34; &gt;Lynn Fisher&lt;/a&gt; shows what can be packed into a single &lt;code&gt;div&lt;/code&gt;.&lt;/p&gt;
+&lt;p&gt;Everything’s there — from heads and candy to cartoon characters and lovely icons. Really an impressive bit of fun.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://eay.cc/2017/a-single-div/&#34; target=&#34;_blank&#34; &gt;Thank you Stefan&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;The text was automatically translated from German into English. The German quotations were also translated in sense.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>What you can do these days with pure CSS is pretty astonishing. The page <a href="http://a.singlediv.com" target="_blank" >A Single Div</a> by <a href="https://twitter.com/lynnandtonic" target="_blank" >Lynn Fisher</a> shows what can be packed into a single <code>div</code>.</p>
+<p>Everything’s there — from heads and candy to cartoon characters and lovely icons. Really an impressive bit of fun.</p>
+<p><a href="https://eay.cc/2017/a-single-div/" target="_blank" >Thank you Stefan</a></p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Edit images with CSS (currently only Webkit)</title>
+      <link>https://maik.io/en/notes/2012-07-08-bilder-mit-css-bearbeiten-bisher-nur-webkit/</link>
+      <pubDate>Sun, 08 Jul 2012 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2012-07-08-bilder-mit-css-bearbeiten-bisher-nur-webkit/</guid>
+      <description>&lt;p&gt;inserthtml.com writes in »&lt;a href=&#34;http://www.inserthtml.com/2012/06/css-filters/&#34; target=&#34;_blank&#34; &gt;CSS3 Filters: Altering HTML and Images with just CSS&lt;/a&gt;«:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;CSS3 Filters are a quite interesting offshoot from SVG, allowing you to modify HTML elements and images with blurs, brightness and a lot more. In this quick tutorial we’ll go over exactly how they’re going to work.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Black-and-white and blur filters should definitely be added to the HTML5 standard. They would make it possible to create some really great effects.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>inserthtml.com writes in »<a href="http://www.inserthtml.com/2012/06/css-filters/" target="_blank" >CSS3 Filters: Altering HTML and Images with just CSS</a>«:</p>
+<blockquote>
+<p>CSS3 Filters are a quite interesting offshoot from SVG, allowing you to modify HTML elements and images with blurs, brightness and a lot more. In this quick tutorial we’ll go over exactly how they’re going to work.</p>
+</blockquote>
+<p>Black-and-white and blur filters should definitely be added to the HTML5 standard. They would make it possible to create some really great effects.</p>
+<p>Thank you <a href="http://tutorialzine.com/2012/06/quick-tip-css-filters/" target="_blank" >Jonathan</a></p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Another new theme</title>
+      <link>https://maik.io/en/notes/2012-06-13-wieder-ein-neues-theme/</link>
+      <pubDate>Wed, 13 Jun 2012 22:20:56 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2012-06-13-wieder-ein-neues-theme/</guid>
+      <description>&lt;p&gt;Maybe you&amp;rsquo;ve noticed that over the past few days I&amp;rsquo;ve repeatedly installed and reworked new themes. I was never really satisfied, but I really like the current one.&lt;/p&gt;
+&lt;p&gt;Simple yet a bit playful. Admittedly, the design is borrowed — it&amp;rsquo;s based on the design from &lt;a href=&#34;https://svbtle.com/&#34; target=&#34;_blank&#34; &gt;Svbtle&lt;/a&gt; — but it will surely continue to change over time.&lt;/p&gt;
+&lt;p&gt;There&amp;rsquo;s also a great new feature for my readers: the &amp;ldquo;Kudos&amp;rdquo; feature. You can loosely translate &amp;ldquo;kudos&amp;rdquo; as &amp;ldquo;to praise.&amp;rdquo; In short, it&amp;rsquo;s an &amp;ldquo;I like this&amp;rdquo; feature. So go on, use it.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Maybe you&rsquo;ve noticed that over the past few days I&rsquo;ve repeatedly installed and reworked new themes. I was never really satisfied, but I really like the current one.</p>
+<p>Simple yet a bit playful. Admittedly, the design is borrowed — it&rsquo;s based on the design from <a href="https://svbtle.com/" target="_blank" >Svbtle</a> — but it will surely continue to change over time.</p>
+<p>There&rsquo;s also a great new feature for my readers: the &ldquo;Kudos&rdquo; feature. You can loosely translate &ldquo;kudos&rdquo; as &ldquo;to praise.&rdquo; In short, it&rsquo;s an &ldquo;I like this&rdquo; feature. So go on, use it.</p>
+<p>PS: Some bits of the CSS and a few WordPress functions still aren&rsquo;t working — I&rsquo;ll be reworking those.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Better Helvetica</title>
+      <link>https://maik.io/en/notes/2009-08-12-better-helvetica/</link>
+      <pubDate>Wed, 12 Aug 2009 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2009-08-12-better-helvetica/</guid>
+      <description>&lt;p&gt;If you want a readable, attractive font that&amp;rsquo;s supported by many systems on your website, you should go with Helvetica. Here&amp;rsquo;s a very good code snippet.&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-css&#34; data-lang=&#34;css&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;nt&#34;&gt;body&lt;/span&gt; &lt;span class=&#34;p&#34;&gt;{&lt;/span&gt; 
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;  &lt;span class=&#34;k&#34;&gt;font-family&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;:&lt;/span&gt; &lt;span class=&#34;s2&#34;&gt;&amp;#34;HelveticaNeue-Light&amp;#34;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;s2&#34;&gt;&amp;#34;Helvetica Neue Light&amp;#34;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;s2&#34;&gt;&amp;#34;Helvetica Neue&amp;#34;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;Helvetica&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;Arial&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;s2&#34;&gt;&amp;#34;Lucida Grande&amp;#34;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;kc&#34;&gt;sans-serif&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;;&lt;/span&gt; 
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;  &lt;span class=&#34;k&#34;&gt;font-weight&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;:&lt;/span&gt; &lt;span class=&#34;mi&#34;&gt;300&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;;&lt;/span&gt; 
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;p&#34;&gt;}&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;The code was published by Chris Coyier on &lt;a href=&#34;https://css-tricks.com/snippets/css/better-helvetica/&#34; target=&#34;_blank&#34; &gt;10. August 2009&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;The text was automatically translated from German into English. The German quotations were also translated in sense.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>If you want a readable, attractive font that&rsquo;s supported by many systems on your website, you should go with Helvetica. Here&rsquo;s a very good code snippet.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-css" data-lang="css"><span class="line"><span class="cl"><span class="nt">body</span> <span class="p">{</span> 
+</span></span><span class="line"><span class="cl">  <span class="k">font-family</span><span class="p">:</span> <span class="s2">&#34;HelveticaNeue-Light&#34;</span><span class="p">,</span> <span class="s2">&#34;Helvetica Neue Light&#34;</span><span class="p">,</span> <span class="s2">&#34;Helvetica Neue&#34;</span><span class="p">,</span> <span class="n">Helvetica</span><span class="p">,</span> <span class="n">Arial</span><span class="p">,</span> <span class="s2">&#34;Lucida Grande&#34;</span><span class="p">,</span> <span class="kc">sans-serif</span><span class="p">;</span> 
+</span></span><span class="line"><span class="cl">  <span class="k">font-weight</span><span class="p">:</span> <span class="mi">300</span><span class="p">;</span> 
+</span></span><span class="line"><span class="cl"><span class="p">}</span>
+</span></span></code></pre></div><p>The code was published by Chris Coyier on <a href="https://css-tricks.com/snippets/css/better-helvetica/" target="_blank" >10. August 2009</a>.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

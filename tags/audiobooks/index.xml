@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>audiobooks on maik.io</title>
+    <link>https://maik.io/tags/audiobooks/</link>
+    <description>Recent content in audiobooks on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Thu, 23 May 2024 11:06:00 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/audiobooks/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Audnexus.bundle</title>
+      <link>https://maik.io/notes/2024-05-23-audnexus/</link>
+      <pubDate>Thu, 23 May 2024 11:06:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-05-23-audnexus/</guid>
+      <description>&lt;p&gt;Als begeisterter Nutzer der Software Plex, finde ich sie ideal zur zentralen Verwaltung von Filmen, Serien und Hörbüchern auf meinem Homeserver. Allerdings stoße ich auf ein kleines Problem, nämlich dass Hörbücher nicht so gut indiziert werden&lt;sup id=&#34;fnref:1&#34;&gt;&lt;a href=&#34;#fn:1&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;1&lt;/a&gt;&lt;/sup&gt;. Aber dank des Plugins &lt;a href=&#34;https://github.com/djdembeck/Audnexus.bundle&#34; title=&#34;GitHub - djdembeck/Audnexus.bundle: An Audnexus client proof of concept for Plex, providing rich author and audiobook data. Developed in Python, offering enhanced user experiences via Plex&amp;#39;s legacy plugin agent system.&#34; target=&#34;_blank&#34; &gt;Audnexus&lt;/a&gt; kann ich dieses Problem umschiffen. Es läuft hier ungefähr ein halbes Jahr und erfüllt seine Aufgabe zur vollsten Zufriedenheit. Daher meine eindeutige Empfehlung an alle, die ihre Hörbücher auf ähnliche Weise zentralisieren möchten.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Als begeisterter Nutzer der Software Plex, finde ich sie ideal zur zentralen Verwaltung von Filmen, Serien und Hörbüchern auf meinem Homeserver. Allerdings stoße ich auf ein kleines Problem, nämlich dass Hörbücher nicht so gut indiziert werden<sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup>. Aber dank des Plugins <a href="https://github.com/djdembeck/Audnexus.bundle" title="GitHub - djdembeck/Audnexus.bundle: An Audnexus client proof of concept for Plex, providing rich author and audiobook data. Developed in Python, offering enhanced user experiences via Plex&#39;s legacy plugin agent system." target="_blank" >Audnexus</a> kann ich dieses Problem umschiffen. Es läuft hier ungefähr ein halbes Jahr und erfüllt seine Aufgabe zur vollsten Zufriedenheit. Daher meine eindeutige Empfehlung an alle, die ihre Hörbücher auf ähnliche Weise zentralisieren möchten.</p>
+<p>Ein kleiner Exkurs am Rande: Obwohl die Standardfunktionen von Plex durchaus ausreichen, um Hörbücher zu genießen, kann ich es nicht lassen, auf die charmante App <a href="https://prologue.audio" title="Prologue - Audiobooks for Plex" target="_blank" >Prolog</a> hinzuweisen. Ein Must-Have für alle Hörbuch-Enthusiasten.</p>
+<div class="footnotes" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn:1">
+<p>Einen guten Guide gibt es übrigens in folgendem Repository <a href="https://github.com/seanap/Plex-Audiobook-Guide" target="_blank" >https://github.com/seanap/Plex-Audiobook-Guide</a>&#160;<a href="#fnref:1" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+</ol>
+</div>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

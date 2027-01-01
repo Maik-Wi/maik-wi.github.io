@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>ide on maik.io</title>
+    <link>https://maik.io/en/tags/ide/</link>
+    <description>Recent content in ide on maik.io</description>
+    <generator>maik.io</generator>
+    <language>en</language>
+    <lastBuildDate>Sat, 27 Jan 2024 07:17:00 +0000</lastBuildDate>
+    <atom:link href="https://maik.io/en/tags/ide/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Zed</title>
+      <link>https://maik.io/en/notes/2024-01-27-zed/</link>
+      <pubDate>Sat, 27 Jan 2024 07:17:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2024-01-27-zed/</guid>
+      <description>&lt;p&gt;The code editor &lt;a href=&#34;https://zed.dev/&#34; target=&#34;_blank&#34; &gt;Zed&lt;/a&gt;, which was initially only available for macOS, has now been released as open source by its developers. That means the source code is accessible to everyone, and anyone can now use, modify, and further develop the editor. Zed is a powerful editor built by the creators of Atom and Tree-sitter. It enables multiple users to work on a code project simultaneously.
+It remains to be seen whether there are Linux enthusiasts who will be interested and willing to take on the work.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>The code editor <a href="https://zed.dev/" target="_blank" >Zed</a>, which was initially only available for macOS, has now been released as open source by its developers. That means the source code is accessible to everyone, and anyone can now use, modify, and further develop the editor. Zed is a powerful editor built by the creators of Atom and Tree-sitter. It enables multiple users to work on a code project simultaneously.
+It remains to be seen whether there are Linux enthusiasts who will be interested and willing to take on the work.</p>
+<p><strong>Update July 10, 2024</strong>
+Zed is now also available for Linux as of 2024.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

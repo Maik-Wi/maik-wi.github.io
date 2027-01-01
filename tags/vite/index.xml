@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>vite on maik.io</title>
+    <link>https://maik.io/tags/vite/</link>
+    <description>Recent content in vite on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Sun, 15 Mar 2026 11:07:27 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/vite/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>image-compressor</title>
+      <link>https://maik.io/notes/2026-03-15-image-compressor/</link>
+      <pubDate>Sun, 15 Mar 2026 11:07:27 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-03-15-image-compressor/</guid>
+      <description>&lt;p&gt;Auf GitHub bin ich auf »&lt;a href=&#34;https://img-compress.pages.dev&#34; target=&#34;_blank&#34; &gt;image-compressor&lt;/a&gt;« (&lt;a href=&#34;https://github.com/Sethispr/image-compressor&#34; title=&#34;Sethispr/image-compressor at opensourceprojects.dev&#34; target=&#34;_blank&#34; &gt;source code&lt;/a&gt;) gestoßen. Der Dienst verarbeitet Bilder direkt im Browser und verkleinert sie lokal. Das stärkt die Privatsphäre und spart Serverressourcen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Auf GitHub bin ich auf »<a href="https://img-compress.pages.dev" target="_blank" >image-compressor</a>« (<a href="https://github.com/Sethispr/image-compressor" title="Sethispr/image-compressor at opensourceprojects.dev" target="_blank" >source code</a>) gestoßen. Der Dienst verarbeitet Bilder direkt im Browser und verkleinert sie lokal. Das stärkt die Privatsphäre und spart Serverressourcen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

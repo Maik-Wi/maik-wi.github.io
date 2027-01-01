@@ -1,0 +1,893 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>dependency on maik.io</title>
+    <link>https://maik.io/tags/dependency/</link>
+    <description>Recent content in dependency on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Sun, 25 Oct 2026 18:07:04 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/dependency/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Formatierungsprobleme</title>
+      <link>https://maik.io/notes/2026-10-25-formatierungsprobleme/</link>
+      <pubDate>Sun, 25 Oct 2026 18:07:04 +0100</pubDate>
+      <guid>https://maik.io/notes/2026-10-25-formatierungsprobleme/</guid>
+      <description>&lt;p&gt;Andreas Donath schreibt in »&lt;a href=&#34;https://www.golem.de/news/keine-abloesung-von-microsoft-office-daenemark-beendet-collabora-test-2610-214483.html&#34; title=&#34;Keine Ablösung von Microsoft Office: Dänemark beendet Collabora-Test - Golem&#34; target=&#34;_blank&#34; &gt;Keine Ablösung von Microsoft Office: Dänemark beendet Collabora-Test&lt;/a&gt;« für golem.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Möglicherweise erschwerten Formatierungsprobleme den Test. Bereits Ende vergangenen Jahres wurde berichtet, dass beim Öffnen von Microsoft-Office-Dokumenten in Collabora unter anderem leere Seiten erschienen. Ähnliche Schwierigkeiten soll es auch beim umgekehrten Austausch gegeben haben.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Die Meldung wirkt ungewöhnlich, der Wechsel der Office-Software ist noch am einfachsten, bei Mail wird es anspruchsvoller und bei den Fachanwendungen noch schwieriger.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Andreas Donath schreibt in »<a href="https://www.golem.de/news/keine-abloesung-von-microsoft-office-daenemark-beendet-collabora-test-2610-214483.html" title="Keine Ablösung von Microsoft Office: Dänemark beendet Collabora-Test - Golem" target="_blank" >Keine Ablösung von Microsoft Office: Dänemark beendet Collabora-Test</a>« für golem.de:</p>
+<blockquote>
+<p>Möglicherweise erschwerten Formatierungsprobleme den Test. Bereits Ende vergangenen Jahres wurde berichtet, dass beim Öffnen von Microsoft-Office-Dokumenten in Collabora unter anderem leere Seiten erschienen. Ähnliche Schwierigkeiten soll es auch beim umgekehrten Austausch gegeben haben.</p>
+</blockquote>
+<p>Die Meldung wirkt ungewöhnlich, der Wechsel der Office-Software ist noch am einfachsten, bei Mail wird es anspruchsvoller und bei den Fachanwendungen noch schwieriger.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Kategorie Hobbyentwickler</title>
+      <link>https://maik.io/notes/2026-06-07-kategorie-hobbyentwickler/</link>
+      <pubDate>Sun, 07 Jun 2026 12:42:53 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-06-07-kategorie-hobbyentwickler/</guid>
+      <description>&lt;p&gt;Falk Steiner schreibt in »&lt;a href=&#34;https://www.heise.de/hintergrund/Missing-Link-Europa-im-Souveraenitaetsdreieck-11320648.html?seite=all&#34; title=&#34;Missing Link: Europa im Souveränitätsdreieck&#34; target=&#34;_blank&#34; &gt;Missing Link: Europa im Souveränitätsdreieck&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Und immer wieder stellt sich heraus, dass auch Riesen auf den Schultern von Zwergen stehen. Wer sich die „Software Bill of Materials“, die Abhängigkeiten einiger bekannter Anbieter anschaut, wird erstaunt sein, wie oft Bestandteile integriert sind, die eher der Kategorie Hobbyentwickler zuzuordnen sind.&lt;/p&gt;
+&lt;p&gt;Oder von Entwicklern, die weit jenseits des eigenen Rechtskreises agieren.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Das Streben nach Souveränität lässt sich ähnlich betrachten wie das Streben nach Sicherheit. So wie Software immer Sicherheitslücken haben wird, wird es auch immer Abhängigkeiten geben. Entscheidend ist, wie man handelt, wenn solche Lücken oder kritische Abhängigkeiten bekannt werden. Bislang akzeptieren wir sie oder lassen uns von Versprechen beruhigen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Falk Steiner schreibt in »<a href="https://www.heise.de/hintergrund/Missing-Link-Europa-im-Souveraenitaetsdreieck-11320648.html?seite=all" title="Missing Link: Europa im Souveränitätsdreieck" target="_blank" >Missing Link: Europa im Souveränitätsdreieck</a>« für heise.de:</p>
+<blockquote>
+<p>Und immer wieder stellt sich heraus, dass auch Riesen auf den Schultern von Zwergen stehen. Wer sich die „Software Bill of Materials“, die Abhängigkeiten einiger bekannter Anbieter anschaut, wird erstaunt sein, wie oft Bestandteile integriert sind, die eher der Kategorie Hobbyentwickler zuzuordnen sind.</p>
+<p>Oder von Entwicklern, die weit jenseits des eigenen Rechtskreises agieren.</p>
+</blockquote>
+<p>Das Streben nach Souveränität lässt sich ähnlich betrachten wie das Streben nach Sicherheit. So wie Software immer Sicherheitslücken haben wird, wird es auch immer Abhängigkeiten geben. Entscheidend ist, wie man handelt, wenn solche Lücken oder kritische Abhängigkeiten bekannt werden. Bislang akzeptieren wir sie oder lassen uns von Versprechen beruhigen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Auf amerikanischer Infrastruktur skaliert</title>
+      <link>https://maik.io/notes/2026-06-01-auf-amerikanischer-infrastruktur-skaliert/</link>
+      <pubDate>Mon, 01 Jun 2026 23:05:28 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-06-01-auf-amerikanischer-infrastruktur-skaliert/</guid>
+      <description>&lt;p&gt;Bernd Korz schreibt in »&lt;a href=&#34;https://t3n.de/news/deepl-kooperiert-mit-aws-digitale-souveraenitaet-darf-nicht-aus-bequemlichkeit-auf-der-strecke-bleiben-1744786/&#34; title=&#34;DeepL kooperiert mit AWS: Digitale Souveränität darf nicht aus Bequemlichkeit auf der Strecke bleiben | t3n&#34; target=&#34;_blank&#34; &gt;DeepL kooperiert mit AWS: Digitale Souveränität darf nicht aus Bequemlichkeit auf der Strecke bleiben&lt;/a&gt;« für t3n.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Denn die Zukunft der KI entscheidet sich nicht nur daran, wer das größte Modell baut. Sie entscheidet darüber, wem Unternehmen, Behörden und Menschen ihre sensibelsten Informationen anvertrauen. DeepL hat lange gezeigt, dass Europa bei KI nicht nur regulieren, sondern auch liefern kann. Jetzt muss DeepL zeigen, dass europäisches Vertrauen nicht zur austauschbaren Cloud-Option wird. Sonst bleibt am Ende nur ein bitterer Satz: Wir wollten eine europäische Alternative bauen – und haben sie auf amerikanischer Infrastruktur skaliert.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Bernd Korz schreibt in »<a href="https://t3n.de/news/deepl-kooperiert-mit-aws-digitale-souveraenitaet-darf-nicht-aus-bequemlichkeit-auf-der-strecke-bleiben-1744786/" title="DeepL kooperiert mit AWS: Digitale Souveränität darf nicht aus Bequemlichkeit auf der Strecke bleiben | t3n" target="_blank" >DeepL kooperiert mit AWS: Digitale Souveränität darf nicht aus Bequemlichkeit auf der Strecke bleiben</a>« für t3n.de:</p>
+<blockquote>
+<p>Denn die Zukunft der KI entscheidet sich nicht nur daran, wer das größte Modell baut. Sie entscheidet darüber, wem Unternehmen, Behörden und Menschen ihre sensibelsten Informationen anvertrauen. DeepL hat lange gezeigt, dass Europa bei KI nicht nur regulieren, sondern auch liefern kann. Jetzt muss DeepL zeigen, dass europäisches Vertrauen nicht zur austauschbaren Cloud-Option wird. Sonst bleibt am Ende nur ein bitterer Satz: Wir wollten eine europäische Alternative bauen – und haben sie auf amerikanischer Infrastruktur skaliert.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Deutlich weniger Geld</title>
+      <link>https://maik.io/notes/2026-05-13-deutlich-weniger-geld/</link>
+      <pubDate>Wed, 13 May 2026 17:53:40 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-05-13-deutlich-weniger-geld/</guid>
+      <description>&lt;p&gt;Im Tagesspiegel Background hat Benjamin Hilbricht aufgearbeitet, wie stark die Kosten für Oracle gestiegen sind. Häufig wird Microsoft als Beispiel für wachsende Lizenzkosten und Lock-in-Effekte genannt. Oracle schneidet in dieser Hinsicht nur geringfügig besser ab.&lt;/p&gt;
+&lt;p&gt;Der Artikel ist hinter einer Paywall. Zwei Zitate daraus sind besonders prägnant.&lt;/p&gt;
+&lt;p&gt;Benjamin Hilbricht schreibt in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/was-die-bundeslaender-fuer-oracle-ausgegeben-haben&#34; title=&#34;Digitale Abhängigkeiten der Länder: Was die Bundesländer für Oracle ausgegeben haben - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;Digitale Abhängigkeiten der Länder: Was die Bundesländer für Oracle ausgegeben haben&lt;/a&gt;« für tagesspiegel.de:&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Im Tagesspiegel Background hat Benjamin Hilbricht aufgearbeitet, wie stark die Kosten für Oracle gestiegen sind. Häufig wird Microsoft als Beispiel für wachsende Lizenzkosten und Lock-in-Effekte genannt. Oracle schneidet in dieser Hinsicht nur geringfügig besser ab.</p>
+<p>Der Artikel ist hinter einer Paywall. Zwei Zitate daraus sind besonders prägnant.</p>
+<p>Benjamin Hilbricht schreibt in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/was-die-bundeslaender-fuer-oracle-ausgegeben-haben" title="Digitale Abhängigkeiten der Länder: Was die Bundesländer für Oracle ausgegeben haben - Tagesspiegel Background" target="_blank" >Digitale Abhängigkeiten der Länder: Was die Bundesländer für Oracle ausgegeben haben</a>« für tagesspiegel.de:</p>
+<blockquote>
+<p>So kam es zwischen 2022 und 2023 zu einem Kostensprung von 42,2 Prozent für die Länder. Danach stiegen die Kosten aber nur noch leicht und sanken 2025 sogar wieder.</p>
+</blockquote>
+<p>und</p>
+<blockquote>
+<p>Verglichen mit Microsoft zahlen die Länder noch deutlich weniger Geld für Oracle-Lizenzen. Rund 191,7 Millionen Euro waren es im vergangenen Jahr für Microsoft. Dem stehen nur 44,8 Millionen Euro für Oracle gegenüber.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Mehr als acht Milliarden Euro</title>
+      <link>https://maik.io/notes/2026-04-24-mehr-als-acht-milliarden-euro/</link>
+      <pubDate>Fri, 24 Apr 2026 06:04:22 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-04-24-mehr-als-acht-milliarden-euro/</guid>
+      <description>&lt;p&gt;In der &lt;a href=&#34;https://dserver.bundestag.de/btd/21/054/2105413.pdf&#34; title=&#34;Lizenzkosten der Bundesverwaltung für Produkte von Microsoft und anderen US-amerikanischen Techkonzernen&#34; target=&#34;_blank&#34; &gt;Drucksache 21/5413&lt;/a&gt; geht es um die Frage, wie viel der Bund für Software von US‑Firmen ausgegeben hat. Eine klare Summe nennt die Antwort nicht. Im Raum stehen mehr als acht Milliarden Euro, möglicherweise deutlich mehr. Eine genaue Zahl bleibt offen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>In der <a href="https://dserver.bundestag.de/btd/21/054/2105413.pdf" title="Lizenzkosten der Bundesverwaltung für Produkte von Microsoft und anderen US-amerikanischen Techkonzernen" target="_blank" >Drucksache 21/5413</a> geht es um die Frage, wie viel der Bund für Software von US‑Firmen ausgegeben hat. Eine klare Summe nennt die Antwort nicht. Im Raum stehen mehr als acht Milliarden Euro, möglicherweise deutlich mehr. Eine genaue Zahl bleibt offen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Digitale Souveränität messbar machen</title>
+      <link>https://maik.io/notes/2026-03-26-kriterien-fur-digitale-souveranitaet/</link>
+      <pubDate>Thu, 26 Mar 2026 07:31:40 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-03-26-kriterien-fur-digitale-souveranitaet/</guid>
+      <description>&lt;p&gt;Das ZenDiS hat ein Diskussionspapier »&lt;a href=&#34;https://www.zendis.de/media/pages/newsroom/publikationen/konsultationsprozesskriterien/97c259289f-1774439296/zendis_diskussionspapier-kriterien-bewertung-digitaler-souveraenitaet.pdf&#34; target=&#34;_blank&#34; &gt;Kriterien für Digitale Souveränität&lt;/a&gt;« veröffentlicht, das Kriterien zur Bewertung digitaler Souveränität für die öffentliche Verwaltung festlegen soll. Vorgesehen sind ein Kriterienkatalog, ein Souveränitätscheck und eine risikobasierte Methodik. Die Konsultationsphase läuft bis Mai 2026.&lt;/p&gt;
+&lt;p&gt;Zwei Details im Papier fallen auf. Als Plattform für den Konsultationsprozess empfiehlt das Papier openCode. Betrieben wird openCode vom ZenDiS selbst. Außerdem soll es für KI eine gesonderte Regelung geben. Warum, erklärt das Papier nicht.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Das ZenDiS hat ein Diskussionspapier »<a href="https://www.zendis.de/media/pages/newsroom/publikationen/konsultationsprozesskriterien/97c259289f-1774439296/zendis_diskussionspapier-kriterien-bewertung-digitaler-souveraenitaet.pdf" target="_blank" >Kriterien für Digitale Souveränität</a>« veröffentlicht, das Kriterien zur Bewertung digitaler Souveränität für die öffentliche Verwaltung festlegen soll. Vorgesehen sind ein Kriterienkatalog, ein Souveränitätscheck und eine risikobasierte Methodik. Die Konsultationsphase läuft bis Mai 2026.</p>
+<p>Zwei Details im Papier fallen auf. Als Plattform für den Konsultationsprozess empfiehlt das Papier openCode. Betrieben wird openCode vom ZenDiS selbst. Außerdem soll es für KI eine gesonderte Regelung geben. Warum, erklärt das Papier nicht.</p>
+<p>Beides muss kein Problem sein. Erklärungsbedarf besteht trotzdem, denn solche Diskussionspapiere beeinflussen Beschaffungsentscheidungen in Behörden.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Suchmaschinen als strategische öffentliche Infrastruktur</title>
+      <link>https://maik.io/notes/2026-03-18-suchmaschinen-als-strategische-oeffentliche-infrastruktur/</link>
+      <pubDate>Thu, 12 Mar 2026 07:57:16 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-03-18-suchmaschinen-als-strategische-oeffentliche-infrastruktur/</guid>
+      <description>&lt;p&gt;Tagesspiegel Background schreibt in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/souveraene-suchindizes-fuer-eu-staaten-gefordert&#34; title=&#34;Digitale Souveränität: Souveräne Suchindizes für EU-Staaten gefordert - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;Digitale Souveränität: Souveräne Suchindizes für EU-Staaten gefordert&lt;/a&gt;«:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Die Organisation schlägt vor, dass die EU-Mitgliedstaaten entweder selbst in den Aufbau souveräner Suchinfrastrukturen investieren oder bestehende europäische Suchmaschinen als Standard in der öffentlichen Verwaltung einführen. Aktuell werde bereits an souveränen Suchindizes für Frankreich und Deutschland gearbeitet. Die Initiative betont, dass Suchmaschinen als strategische öffentliche Infrastruktur zu behandeln seien – vergleichbar mit Energie- oder Telekommunikationsnetzen.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Tagesspiegel Background schreibt in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/souveraene-suchindizes-fuer-eu-staaten-gefordert" title="Digitale Souveränität: Souveräne Suchindizes für EU-Staaten gefordert - Tagesspiegel Background" target="_blank" >Digitale Souveränität: Souveräne Suchindizes für EU-Staaten gefordert</a>«:</p>
+<blockquote>
+<p>Die Organisation schlägt vor, dass die EU-Mitgliedstaaten entweder selbst in den Aufbau souveräner Suchinfrastrukturen investieren oder bestehende europäische Suchmaschinen als Standard in der öffentlichen Verwaltung einführen. Aktuell werde bereits an souveränen Suchindizes für Frankreich und Deutschland gearbeitet. Die Initiative betont, dass Suchmaschinen als strategische öffentliche Infrastruktur zu behandeln seien – vergleichbar mit Energie- oder Telekommunikationsnetzen.</p>
+</blockquote>
+<p>Ich halte das für eine nutzlose Forderung. Es ist fraglich, ob neue Suchmaschinen in absehbarer Zeit mit der Qualität bestehender Angebote mithalten können, ohne enorme Summen zu investieren. Zugleich verändert Künstliche Intelligenz den Markt grundlegend.</p>
+<p>Wer langfristig denkt, sollte an Lösungen für ein Web3 arbeiten, in dem es keinen zentralen Zugangspunkt für Suchanfragen gibt. Das wäre ein souveräner Ansatz. Alles andere wirkt wie Symbolpolitik.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Die teuerste Wette der Geschichte</title>
+      <link>https://maik.io/notes/2026-03-10-wette/</link>
+      <pubDate>Tue, 10 Mar 2026 19:31:24 +0100</pubDate>
+      <guid>https://maik.io/notes/2026-03-10-wette/</guid>
+      <description>KI verspricht die Lösung für alles. Krebs. Armut. Klimawandel. Universellen Wohlstand. Der folgende Text versucht zu erklären, warum ich das für eine der teuersten und riskantesten Wetten der Geschichte halte, und warum ihr Platzen kaum zu vermeiden ist.</description>
+      <content:encoded>
+      <![CDATA[
+
+
+<div class="goat svg-container ">
+  
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      font-family="ui-monospace, SFMono-Regular, 'SF Mono',Menlo, Monaco, Consolas, monospace;"
+      
+        viewBox="0 0 704 537"
+      >
+      <g transform='translate(8,16)'>
+<circle cx='0' cy='304' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='0' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='16' cy='304' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='16' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='32' cy='304' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='32' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='48' cy='288' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='48' cy='304' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='48' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='48' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='64' cy='272' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='64' cy='320' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='64' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='64' cy='384' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='80' cy='272' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='80' cy='288' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='80' cy='304' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='80' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='80' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='80' cy='384' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='96' cy='320' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='96' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='96' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='96' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='96' cy='384' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='112' cy='320' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='112' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='112' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='112' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='112' cy='384' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='112' cy='400' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='128' cy='320' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='128' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='128' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='128' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='128' cy='384' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='128' cy='400' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='144' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='144' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='144' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='144' cy='384' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='144' cy='400' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='160' cy='224' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='160' cy='240' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='160' cy='256' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='160' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='160' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='160' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='160' cy='384' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='160' cy='400' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='160' cy='416' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='176' cy='96' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='176' cy='112' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='176' cy='208' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='176' cy='224' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='176' cy='256' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='176' cy='272' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='176' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='176' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='176' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='176' cy='384' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='176' cy='400' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='176' cy='416' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='192' cy='80' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='192' cy='128' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='192' cy='144' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='192' cy='192' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='192' cy='208' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='192' cy='272' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='192' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='192' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='192' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='192' cy='384' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='192' cy='400' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='192' cy='416' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='208' cy='64' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='208' cy='80' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='208' cy='96' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='208' cy='112' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='208' cy='160' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='208' cy='176' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='208' cy='192' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='208' cy='240' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='208' cy='256' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='208' cy='272' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='208' cy='288' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='208' cy='304' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='208' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='208' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='208' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='208' cy='384' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='208' cy='400' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='208' cy='416' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='208' cy='464' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='208' cy='480' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='224' cy='64' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='224' cy='80' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='224' cy='96' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='224' cy='112' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='224' cy='128' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='224' cy='144' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='224' cy='192' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='224' cy='224' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='224' cy='240' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='224' cy='256' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='224' cy='272' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='224' cy='320' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='224' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='224' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='224' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='224' cy='384' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='224' cy='400' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='224' cy='416' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='224' cy='432' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='224' cy='448' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='224' cy='464' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='224' cy='480' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='240' cy='48' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='240' cy='64' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='240' cy='80' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='240' cy='96' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='240' cy='112' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='240' cy='128' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='240' cy='144' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='240' cy='160' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='240' cy='176' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='240' cy='192' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='240' cy='208' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='240' cy='224' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='240' cy='272' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='240' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='240' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='240' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='240' cy='384' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='240' cy='400' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='240' cy='416' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='240' cy='432' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='240' cy='448' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='240' cy='464' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='240' cy='480' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='256' cy='48' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='256' cy='96' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='256' cy='112' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='256' cy='128' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='256' cy='144' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='256' cy='160' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='256' cy='176' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='256' cy='192' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='256' cy='208' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='256' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='256' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='256' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='256' cy='384' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='256' cy='400' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='256' cy='416' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='256' cy='432' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='256' cy='448' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='256' cy='464' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='256' cy='480' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='272' cy='48' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='272' cy='128' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='272' cy='144' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='272' cy='160' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='272' cy='176' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='272' cy='192' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='272' cy='208' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='272' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='272' cy='384' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='272' cy='400' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='272' cy='416' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='272' cy='432' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='272' cy='448' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='272' cy='464' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='272' cy='480' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='288' cy='32' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='288' cy='144' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='288' cy='160' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='288' cy='176' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='288' cy='192' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='288' cy='320' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='288' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='288' cy='384' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='288' cy='400' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='288' cy='416' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='288' cy='432' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='288' cy='448' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='288' cy='464' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='288' cy='480' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='304' cy='32' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='304' cy='128' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='304' cy='160' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='304' cy='176' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='304' cy='192' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='304' cy='240' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='304' cy='256' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='304' cy='320' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='304' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='304' cy='400' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='304' cy='416' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='304' cy='432' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='304' cy='448' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='320' cy='32' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='320' cy='48' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='320' cy='128' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='320' cy='160' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='320' cy='176' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='320' cy='240' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='320' cy='256' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='320' cy='320' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='320' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='320' cy='400' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='336' cy='32' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='336' cy='48' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='336' cy='64' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='336' cy='80' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='336' cy='128' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='336' cy='160' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='336' cy='176' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='336' cy='320' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='336' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='336' cy='400' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='336' cy='416' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='336' cy='432' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='352' cy='32' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='352' cy='48' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='352' cy='64' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='352' cy='80' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='352' cy='96' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='352' cy='112' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='352' cy='160' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='352' cy='176' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='352' cy='304' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='352' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='352' cy='400' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='352' cy='432' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='368' cy='32' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='368' cy='48' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='368' cy='64' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='368' cy='80' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='368' cy='96' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='368' cy='112' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='368' cy='128' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='368' cy='144' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='368' cy='160' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='368' cy='176' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='368' cy='288' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='368' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='368' cy='400' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='368' cy='416' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='368' cy='464' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='384' cy='64' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='384' cy='80' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='384' cy='96' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='384' cy='112' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='384' cy='128' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='384' cy='144' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='384' cy='160' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='384' cy='176' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='384' cy='256' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='384' cy='288' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='384' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='384' cy='400' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='384' cy='432' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='400' cy='96' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='400' cy='112' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='400' cy='128' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='400' cy='144' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='400' cy='160' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='400' cy='176' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='400' cy='272' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='400' cy='288' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='400' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='400' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='400' cy='400' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='400' cy='416' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='416' cy='128' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='416' cy='144' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='416' cy='160' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='416' cy='176' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='416' cy='224' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='416' cy='240' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='416' cy='288' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='416' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='416' cy='384' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='416' cy='464' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='416' cy='480' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='432' cy='144' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='432' cy='160' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='432' cy='176' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='432' cy='224' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='432' cy='240' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='432' cy='288' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='432' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='432' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='432' cy='384' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='432' cy='400' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='432' cy='416' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='432' cy='432' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='432' cy='448' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='432' cy='464' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='432' cy='480' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='448' cy='144' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='448' cy='160' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='448' cy='192' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='448' cy='208' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='448' cy='304' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='448' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='448' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='448' cy='384' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='448' cy='400' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='448' cy='416' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='448' cy='432' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='448' cy='448' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='448' cy='464' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='448' cy='480' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='464' cy='128' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='464' cy='144' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='464' cy='160' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='464' cy='224' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='464' cy='240' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='464' cy='256' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='464' cy='272' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='464' cy='288' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='464' cy='304' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='464' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='464' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='464' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='464' cy='384' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='464' cy='400' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='464' cy='416' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='464' cy='432' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='480' cy='128' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='480' cy='144' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='480' cy='304' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='480' cy='320' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='480' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='480' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='480' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='480' cy='384' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='480' cy='400' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='496' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='496' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='496' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='496' cy='384' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='496' cy='400' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='512' cy='320' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='512' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='512' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='512' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='512' cy='384' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='512' cy='400' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='528' cy='320' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='528' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='528' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='528' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='528' cy='384' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='544' cy='304' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='544' cy='320' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='544' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='544' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='544' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='544' cy='384' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='560' cy='304' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='560' cy='320' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='560' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='560' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='560' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='560' cy='384' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='576' cy='112' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='576' cy='128' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='576' cy='144' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='576' cy='288' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='576' cy='304' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='576' cy='320' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='576' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='576' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='576' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='592' cy='96' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='592' cy='160' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='592' cy='176' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='592' cy='288' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='592' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='592' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='592' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='608' cy='96' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='608' cy='128' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='608' cy='144' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='608' cy='192' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='608' cy='208' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='608' cy='256' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='608' cy='272' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='608' cy='288' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='608' cy='304' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='608' cy='320' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='608' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='624' cy='96' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='624' cy='128' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='624' cy='160' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='624' cy='176' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='624' cy='224' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='624' cy='240' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='624' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='624' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='640' cy='96' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='640' cy='144' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='640' cy='192' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='640' cy='208' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='640' cy='224' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='640' cy='272' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='640' cy='288' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='640' cy='304' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='640' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='656' cy='112' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='656' cy='128' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='656' cy='144' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='656' cy='224' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='656' cy='256' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='656' cy='320' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='656' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='672' cy='224' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='672' cy='240' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='672' cy='256' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='672' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='672' cy='352' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='688' cy='256' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='688' cy='320' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='688' cy='336' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='688' cy='368' r='6' stroke='currentColor' fill='currentColor'></circle>
+<circle cx='688' cy='384' r='6' stroke='currentColor' fill='currentColor'></circle>
+</g>
+
+      
+
+      <style>
+        svg circle[fill="#fff"] {
+          fill: none;
+          stroke: var(--primary);
+        }
+        svg circle[fill="currentColor"] {
+          fill: var(--primary);
+          stroke: var(--primary);
+        }
+      </style>
+    </svg>
+  
+</div>
+<p>Es ist der 30. November 2022. In Deutschland läuft die Fußball-WM. Donald Trump hat zwei Wochen zuvor seine Kandidatur angekündigt. Und ein kleines Unternehmen namens OpenAI bringt ein Produkt auf den Markt, das sich niemand wirklich erklären kann.</p>
+<p>Fünf Tage später hat <a href="https://openai.com/de-DE/index/chatgpt/" target="_blank" >ChatGPT</a> <a href="https://finance.yahoo.com/news/chatgpt-gained-1-million-followers-224523258.html?guccounter=1" target="_blank" >eine Million Nutzer</a>. Nach zwei Monaten sind es <a href="https://www.reuters.com/technology/chatgpt-sets-record-fastest-growing-user-base-analyst-note-2023-02-01/" target="_blank" >hundert Millionen</a>. Kein Produkt in der Geschichte der Menschheit hat sich so schnell verbreitet. OpenAIs Bewertung springt von 30 auf <a href="https://www.handelsblatt.com/technik/it-internet/bewertung-openai-nach-deal-wohl-mit-80-milliarden-dollar-bewertet/100015708.html" target="_blank" >80 Milliarden Dollar</a>, zeitweise auf 90. Das entspricht ungefähr dem <a href="https://companiesmarketcap.com/mercedes-benz-group/marketcap/" target="_blank" >Börsenwert von Mercedes-Benz</a>. Für ein Unternehmen, das bis dahin keinen Cent Umsatz gemacht hatte.</p>
+<p>Seitdem fließen Hunderte Milliarden Dollar in KI-Infrastruktur. Im Januar 2025 kündigt Donald Trump das Projekt Stargate an, <a href="https://www1.wdr.de/nachrichten/trump-ki-entwicklung-stargate-100.html" target="_blank" >500 Milliarden Dollar</a> privates Kapital für KI. Beim KI-Gipfel in Paris einen Monat später werden weitere 109 Milliarden Euro allein für Frankreich <a href="https://www.zeit.de/digital/2025-02/frankreich-ki-gipfel-investitionen-109-milliarden-euro" target="_blank" >zugesagt</a>. Die EU plant 200 Milliarden über ihre Initiative <a href="https://ec.europa.eu/commission/presscorner/detail/de/ip_25_467" target="_blank" >InvestAI</a>. Fast alles soll in Rechenzentren und Chips fließen.</p>
+<p>Die Wette dahinter ist simpel: Wenn wir jetzt genug investieren, holen wir es später rein. Ob das stimmt, weiß niemand. Was man weiß, sind die Kosten.</p>
+<h2 id="was-der-boom-schon-heute-kostet">Was der Boom schon heute kostet</h2>
+<p>Wer eine externe Festplatte kaufen will, zahlt heute deutlich mehr als noch vor einem Jahr. Nicht weil Festplatten schlechter geworden wären. Sondern weil Amazon, Google, Microsoft, Meta und OpenAI gerade alles aufkaufen, was Speicher hat.</p>
+<p>Western Digital und Seagate, zwei der drei noch verbliebenen großen Festplattenhersteller, haben ihr gesamtes Produktionskontingent für 2026 bereits <a href="https://www.heise.de/news/WD-und-Seagate-bestaetigen-Festplatten-fuers-Jahr-2026-ausverkauft-11178815.html" target="_blank" >verkauft</a>. Mit Verträgen bis 2028. Laut dem deutschen Preisvergleichsportal Heise sind die Preise für Festplatten seit Mitte 2025 um 20 bis 50 Prozent gestiegen. Einzelne SSD-Modelle haben sich zwei- bis dreifach verteuert.</p>
+<p>Noch deutlicher trifft es den Arbeitsspeicher. Samsung und SK Hynix kontrollieren gemeinsam rund 70 Prozent des weltweiten DRAM-Marktes. Beide haben ihre Produktion auf hochmargigen KI-Speicher umgestellt. Für normalen Verbraucher-RAM bleibt weniger übrig. Ein DDR5-Kit, das im August 2025 noch 129 Euro kostete, lag im November bei 237 Euro. Das Marktforschungsunternehmen TrendForce prognostiziert für das erste Quartal 2026 weitere Steigerungen von bis zu <a href="https://winfuture.de/news,156616.html" target="_blank" >110 Prozent</a> gegenüber dem Vorjahr.</p>
+<p>Das betrifft nicht nur Unternehmen. Marktforscher von Gartner und IDC rechnen für 2026 mit einem Rückgang der PC-Auslieferungen um knapp <a href="https://www.hardwareluxx.de/index.php/news/allgemein/wirtschaft/68010-trotz-gutem-2025-speicherkrise-k%c3%b6nnte-laut-idc-2026-zum-bremsklotz-f%c3%bcr-pc-verk%c3%a4ufe-werden.html" target="_blank" >zehn Prozent</a>. Das Einsteigersegment unter 500 Euro könnte bis 2028 verschwinden. Der KI-Boom hat einen Effekt, den seine Befürworter selten erwähnen: Er verteuert Alltagstechnik für alle, auch für die, die KI nie benutzen.</p>
+<h2 id="was-er-bringen-soll">Was er bringen soll</h2>
+<p>Die Investitionen rechtfertigen ihre Befürworter mit Produktivitätsversprechen. Das Institut der deutschen Wirtschaft hat im Februar 2025 eine umfangreiche <a href="https://www.iwkoeln.de/fileadmin/user_upload/Studien/Gutachten/PDF/2025/Gutachten_2025-Produktivit%c3%a4t-KI-barrierefrei.pdf" target="_blank" >Studie vorgelegt</a>. Das Ergebnis ist nüchtern. KI wird die Produktivität in Deutschland von 0,4 Prozent jährlich auf 0,9 Prozent bis 2030 und 1,2 Prozent bis 2040 steigern. Die Forscher schreiben ausdrücklich: Ein Produktivitätswunder wird nicht gesehen.</p>
+<p>Zum Vergleich: In den 1990er Jahren wuchs die Arbeitsproduktivität in Deutschland um rund zwei Prozent jährlich. KI bringt uns also bestenfalls auf das schwache Niveau der 2000er Jahre zurück.</p>
+<p>Auf der anderen Seite stehen Investitionen, die damit kaum in Einklang zu bringen sind. OpenAI macht trotz Milliardenbewertung jedes Jahr Verlust. Das Geld kommt von Investoren, die es fast vollständig an dieselben Investoren zurückfließen lassen. Microsoft investierte über 13 Milliarden Dollar in OpenAI, Geld das OpenAI für Microsoft-Produkte ausgibt. Nvidia kündigte 100 Milliarden Dollar an, Geld das OpenAI für Nvidia-Chips ausgeben wird. Oracle berichtet von einem 300-Milliarden-Dollar-Fünfjahresvertrag ab 2027. Es ist ein <a href="https://graceblakeley.substack.com/p/the-ai-circular-economy" target="_blank" >Kreislauf</a>, der nach außen wie Wachstum aussieht und nach innen wie gegenseitige Abhängigkeit funktioniert.</p>
+<h2 id="männer-die-versprechen-verkaufen">Männer, die Versprechen verkaufen</h2>
+<p>Um zu verstehen, wie es so weit kommen konnte, muss man die Männer verstehen, die diesen Boom antreiben. Denn das Muster, das sich dabei zeigt, ist nicht neu.</p>
+<p>Sam Altman, CEO von OpenAI, hat KI als Lösung für nahezu jedes menschliche Problem beschrieben. Krebs. Klimawandel. Armut. Psychische Gesundheit. Demokratie. Universelles Grundeinkommen. Energiekosten gegen null. Universeller extremer Wohlstand für alle. Diese Versprechen sind in zahlreichen Interviews auf Youtube dokumentiert.</p>
+<p>Es ist nicht das erste Mal, dass Altman so vorgeht.</p>
+<p>Vor OpenAI gründete er Loopt, einen standortbasierten Dienst zum Auffinden von Freunden. Er <a href="https://techtonicshifts.blog/2025/12/26/the-dealmaker-who-promised-us-utopia-and-solt-the-world-a-trillion-dollar-bubble/" target="_blank" >vermarktete</a> ihn mit der Sprache von Reichweite und Allgegenwärtigkeit und sammelte insgesamt rund 17 Millionen Dollar ein. Die Plattform habe 50.000 tägliche Nutzer, behauptete er. Als Reuters die tatsächlichen Zahlen recherchierte, waren es rund 500. Altman bestand darauf, die Zahl sei um den Faktor 100 falsch, und versprach Beweise. Die Beweise kamen nie. Loopt wurde verkauft, die Technologie sofort eingestellt, Altman verließ das Unternehmen mit Millionen, sobald er es rechtlich durfte. Investoren warfen dem Deal vor, primär dazu gedient zu haben, Sequoia Capital zu bereichern, das Anteile an Loopt hielt und zwei Vorstandsmitglieder bei Green Dot hatte, dem Käufer.</p>
+<p>Später, als Präsident von Y Combinator, versprach Altman öffentlich, nicht in YC-Unternehmen zu investieren. Recherchen zeigten später, dass bis zu 75 Prozent seines Fonds in YC-Unternehmen flossen.</p>
+<p>Das Muster ist konsistent. Ein großes Versprechen. Eine Zahl, die nicht stimmt. Ein Beweis, der nie kommt. Ein Ausstieg mit Gewinn.</p>
+<p>Altman ist damit nicht allein.</p>
+<p>Elon Musk <a href="https://techtonicshifts.blog/2025/12/26/the-dealmaker-who-promised-us-utopia-and-solt-the-world-a-trillion-dollar-bubble/" target="_blank" >versprach</a> 2015, Tesla-Fahrer würden bald vollständig autonom fahren. Das Versprechen wiederholt er seitdem jährlich, mit immer neuen Zieldaten, die dann verfehlt werden. Teslas eigener Direktor für Autopilot-Software teilte der kalifornischen Kraftfahrzeugbehörde 2021 in einem internen Memo mit, Musks Einschätzung entspreche nicht der technischen Realität. Das System war bis dahin in Hunderte Unfälle verwickelt, die zu schweren Verletzungen und 17 Todesfällen führten. Für einen Mars-Flug nannte Musk 2017 das Jahr 2024. Daraus wurde 2026, dann 2029. Seinen Plan, Tesla zu privatisieren, musste er nach einer SEC-Klage wegen Betrugs mit 20 Millionen Dollar beilegen. Der zuständige Richter schrieb, an der Finanzierung sei nichts Konkretes gewesen.</p>
+<p>Mark Zuckerberg <a href="https://www.theguardian.com/commentisfree/2025/jan/07/new-era-of-lies-mark-zuckerberg-meta-social-media" target="_blank" >kündigte Anfang 2025 an</a>, Facebooks unabhängige Faktenprüfer abzuschaffen. Als Begründung nannte er die Rückkehr zu freier Meinungsäußerung. Die Entscheidung fiel zwei Wochen vor Donald Trumps Rückkehr ins Weiße Haus, nachdem Zuckerberg Dana White, einen engen Trump-Vertrauten, in den Meta-Vorstand berufen und seinen bisherigen Politikchef durch einen republikanisch orientierten Nachfolger ersetzt hatte. Der Real Facebook Oversight Board nannte den Schritt einen Rückzug von jedem vernünftigen Ansatz zur Inhaltsmoderation.</p>
+<p>Drei der mächtigsten Männer im Technologiesektor. Drei Männer, die Versprechen machen, selektiv liefern und längst weitergezogen sind, bevor die Abrechnung kommt.</p>
+<h2 id="wie-openai-sein-versprechen-aufgab">Wie OpenAI sein Versprechen aufgab</h2>
+<p>OpenAI wurde 2015 gegründet, unter anderem von Sam Altman, Elon Musk und Greg Brockman. Die Idee war ungewöhnlich. KI könnte gefährlich werden, wenn Großkonzerne sie kontrollieren. Also gründeten sie eine gemeinnützige Organisation, die ihre Ergebnisse offen teilt. Das Mission Statement von 2016 lautete sinngemäß: Das Ziel ist es, digitale Intelligenz auf eine Weise voranzutreiben, die der Menschheit als Ganzes zugute kommt, ohne durch finanzielle Interessen eingeschränkt zu sein.</p>
+<p>Dann begann das Statement zu schrumpfen.</p>
+<p>2018 fiel der Satz über offenes Teilen weg. 2020 verschwand der Zusatz, dass es der Menschheit als Ganzes dienen solle. 2022 lautete die Mission nur noch: Sicherstellen, dass AGI der ganzen Menschheit nützt. Der Hinweis auf fehlende finanzielle Interessen existiert nicht mehr.</p>
+<p>Parallel dazu veränderte sich die Struktur. 2019 gründete OpenAI eine Capped-Profit-Tochtergesellschaft. Microsoft stieg ein. Im Gegenzug laufen OpenAIs Modelle auf Microsofts Cloud-Infrastruktur. Ein Unternehmen, das gegründet wurde um zu verhindern, dass KI von Großkonzernen kontrolliert wird, ist damit selbst von einem Großkonzern abhängig. Im vergangenen Jahr wurde die Tochtergesellschaft vollständig profitorientiert umgewandelt, ohne Gewinndeckel.</p>
+<h2 id="was-agi-wirklich-bedeutet">Was AGI wirklich bedeutet</h2>
+<p>Im Zentrum von OpenAIs Strategie steht ein Begriff: Artificial General Intelligence, kurz AGI. Eine KI, die in vielen oder allen Bereichen mindestens so leistungsfähig ist wie ein Mensch. OpenAI und Microsoft haben sich intern auf eine konkrete Definition <a href="https://t3n.de/news/agi-definition-openai-microsoft-100-milliarden-benchmark-1665582/" target="_blank" >geeinigt</a>. AGI gilt als erreicht, wenn ein Modell 100 Milliarden Dollar Gewinn erwirtschaftet.</p>
+<p>Das ist eine rein wirtschaftliche Definition. Heruntergebrochen bedeutet das, dass das Modell etwa 1,5 Millionen Arbeitsplätze ersetzen müsste, gerechnet mit durchschnittlichen Arbeitskosten von 60.000 Dollar pro Jahr.</p>
+<p>Das erklärt vieles. OpenAI muss plötzlich sehr viel Geld verdienen, weil genau das darüber entscheidet, ob man nach der eigenen Definition als erstes Unternehmen AGI erreicht hat. Einnahmen sollen aus mehreren Quellen kommen: private Nutzer, Unternehmen, und zunehmend Staaten. Die Klausel, die militärische Verwendung untersagte, wurde aus den Nutzungsbedingungen gestrichen.</p>
+<p>Parallel dazu führte OpenAI Werbung im kostenlosen Abo ein, personalisiert auf Basis früherer Chats. Ein Modell, das einst darauf ausgelegt war, Nutzer möglichst direkt zu einer Antwort zu bringen, entwickelt sich zu einer Plattform, die möglichst viel Zeit in der App halten soll. Das erinnert mehr an TikTok als an das ursprüngliche Versprechen, der Menschheit zu helfen.</p>
+<p>Um politische Rückendeckung zu sichern, spendeten OpenAI-Führungskräfte 26 Millionen Dollar an Trumps Unterstützerorganisationen. Greg Brockman, Vizepräsident von OpenAI, war mit 25 Millionen dabei. Sam Altman mit einer Million. Die Trump-Regierung erließ daraufhin eine Executive Order, die KI-Unternehmen weitgehend von Regulierung freistellt. Das US-Verkehrsministerium lässt inzwischen Gesetze von KI entwerfen. Chefjurist Gregory Zerzan erklärte dazu, die Gesetze müssten nicht perfekt sein, nicht einmal sehr gut. Nur gut genug.</p>
+<h2 id="was-mit-den-modellen-passiert">Was mit den Modellen passiert</h2>
+<p>Wer ChatGPT regelmäßig nutzt, hat vermutlich bemerkt, dass die Qualität schwankt. Auffällig oft kurz bevor ein neues Modell erscheint. Das ist kein Zufall.</p>
+<p>Moderne Sprachmodelle durchlaufen nach dem Training ein Verfahren namens Reinforcement Learning. Das Modell bekommt eine Richtung vorgegeben, welche Antworten es bevorzugen soll, welche Themen es meiden. Das verbessert es in manchen Bereichen, macht es in anderen schlechter. Dazu kommen laufende Anpassungen der internen Anweisungen, nach denen das Modell arbeitet. Auch das kostet Kapazität.</p>
+<p>Dazu kommt das sogenannte Reasoning. Neuere Modelle können vor einer Antwort intern nachdenken. Je länger dieser Prozess, desto präziser die Antwort, aber desto teurer die Berechnung. OpenAI bietet verschiedene Stufen an. In der Praxis gibt es Hinweise, dass das System <a href="https://www.youtube.com/watch?v=GUiKWVLRjrw" target="_blank" >nicht immer liefert</a>, was eingestellt wurde. Wer Extended Thinking auswählt, bekommt manchmal trotzdem eine Antwort ohne sichtbaren Denkblock, fast sofort. In der mobilen App passiert das seit Monaten, mittlerweile auch in der Webversion. OpenAI erklärte, man habe Wartezeiten verkürzen wollen. Dass das auf Kosten der Genauigkeit geht, wurde erst Tage später kommuniziert.</p>
+<p>Es gibt außerdem die begründete Vermutung, dass OpenAI seine Modelle intern vereinfacht, um Rechenkapazität freizumachen. Bei diesem Verfahren, Quantisierung genannt, werden die Parameter des Modells mit geringerer Präzision gespeichert. Ein Modell, das normalerweise 1,5 Terabyte benötigt, lässt sich so auf 180 Gigabyte reduzieren. In standardisierten Tests fällt der Qualitätsverlust kaum auf, ein bis zwei Prozent. In der realen Nutzung kann er erheblich sein. OpenAI kündigte Anfang des Jahres an, GPT-5.2 um 40 Prozent beschleunigt zu haben, ohne ein neues Modell oder reduziertes Reasoning als Ursache zu nennen. Eine andere Erklärung hat das Unternehmen nicht geliefert.</p>
+<p>Das Ergebnis ist vorhersehbar. Modelle werden schlechter. Kurz vor dem Launch des Nachfolgers am deutlichsten, damit der Sprung möglichst groß wirkt. Dann kommt das neue Modell, alles fühlt sich wieder besser an. Der Zyklus beginnt von vorn. Es ist dasselbe Prinzip wie bei Loopt. Das Produkt wird etwas besser verkauft als es ist, und man ist längst weiter, bevor die Realität aufholt.</p>
+<h2 id="wer-am-ende-zahlt">Wer am Ende zahlt</h2>
+<p>Nur fünf Prozent der Nutzer zahlen für ein Abo. Der Rest des Geldes kommt von Investoren, deren Kapital fast vollständig für die Infrastruktur derselben Investoren ausgegeben wird.</p>
+<p>Das Institut der deutschen Wirtschaft kommt nach umfangreicher Analyse zu dem Schluss, dass der versprochene Produktivitätsdurchbruch ausbleibt. Selbst unter optimistischen Annahmen steigt die Produktivität um weniger als ein Prozent pro Jahr. Das rechtfertigt nicht, was gerade ausgegeben wird.</p>
+<p>Währenddessen steigen die Hardwarepreise für alle. Jobs werden abgebaut. Infrastrukturen umgestellt. Alles auf die Wette, dass sich die Aufwände irgendwann rechnen. Die Männer, die diese Wette platziert haben, sind dieselben, die seit Jahren Versprechen machen, Beweise schuldig bleiben und mit Gewinn aussteigen, bevor die Rechnung kommt.</p>
+<p>Das ist keine neue Geschichte. Es ist immer dieselbe.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Wirklich explodiert</title>
+      <link>https://maik.io/notes/2026-03-05-wirklich-explodiert/</link>
+      <pubDate>Thu, 05 Mar 2026 06:28:45 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-03-05-wirklich-explodiert/</guid>
+      <description>&lt;p&gt;Tagesspiegel Background schreibt in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/die-lizenzkosten-sind-wirklich-explodiert&#34; title=&#34;BMDS-Staatssekretär Jarzombek: „Die Lizenzkosten sind wirklich explodiert“ - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;BMDS-Staatssekretär Jarzombek: „Die Lizenzkosten sind wirklich explodiert“&lt;/a&gt;«:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Thomas Jarzombek (CDU) will die Lizenzkosten für Hyperscaler runterbringen. „Die Lizenzkosten, gerade bei den großen Anbietern, sind wirklich explodiert über die letzte Zeit“, sagte der Parlamentarische Staatssekretär aus dem Digitalministerium am Mittwoch beim Fachkongress „Digitaler Staat“ in Berlin. Konkrete Anbieter nannte Jarzombek explizit nicht. „Wir müssen gucken, wie wir hier ein paar Posten reduzieren“, fuhr Jarzombek fort.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Tagesspiegel Background schreibt in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/die-lizenzkosten-sind-wirklich-explodiert" title="BMDS-Staatssekretär Jarzombek: „Die Lizenzkosten sind wirklich explodiert“ - Tagesspiegel Background" target="_blank" >BMDS-Staatssekretär Jarzombek: „Die Lizenzkosten sind wirklich explodiert“</a>«:</p>
+<blockquote>
+<p>Thomas Jarzombek (CDU) will die Lizenzkosten für Hyperscaler runterbringen. „Die Lizenzkosten, gerade bei den großen Anbietern, sind wirklich explodiert über die letzte Zeit“, sagte der Parlamentarische Staatssekretär aus dem Digitalministerium am Mittwoch beim Fachkongress „Digitaler Staat“ in Berlin. Konkrete Anbieter nannte Jarzombek explizit nicht. „Wir müssen gucken, wie wir hier ein paar Posten reduzieren“, fuhr Jarzombek fort.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Ebenfalls kostenfrei</title>
+      <link>https://maik.io/notes/2026-02-16-ebenfalls-kostenfrei/</link>
+      <pubDate>Mon, 16 Feb 2026 07:25:58 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-02-16-ebenfalls-kostenfrei/</guid>
+      <description>&lt;p&gt;tagesspiegel.de schreibt in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/gi-kritisiert-microsoft-bevorzugung-an-hochschulen&#34; title=&#34;Brief an Digitalminister: GI kritisiert Microsoft-Bevorzugung an Hochschulen - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;Brief an Digitalminister: GI kritisiert Microsoft-Bevorzugung an Hochschulen&lt;/a&gt;«:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;In der Diskussion um digitale Souveränität und Abhängigkeit von US-Herstellern rücken nun auch die Hochschulen in den Blick. Während Microsoft 365 für Studierende kostenlos angeboten werde, werde für die deutsche Open-Source-Alternative Open Desk 45 Euro netto pro Nutzer und Jahr berechnet, kritisieren drei Sprecher der Gesellschaft für Informatik (GI) in einem Offenen Brief an Bundesdigitalminister Karsten Wildberger (CDU).&lt;/p&gt;
+&lt;p&gt;„Die digitale Ausbildung einer ganzen Generation wird heute in einem von US-Technologien geprägten Ökosystem geprägt, das für Deutschlands digitale Souveränität zu einer strategischen Sackgasse wird“, heißt es in dem auf Donnerstag datierten Schreiben, das Tagesspiegel Background vorliegt. Wildberger müsse sich dafür einsetzen, Open Desk ebenfalls kostenfrei für alle Studierenden verfügbar zu machen.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>tagesspiegel.de schreibt in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/gi-kritisiert-microsoft-bevorzugung-an-hochschulen" title="Brief an Digitalminister: GI kritisiert Microsoft-Bevorzugung an Hochschulen - Tagesspiegel Background" target="_blank" >Brief an Digitalminister: GI kritisiert Microsoft-Bevorzugung an Hochschulen</a>«:</p>
+<blockquote>
+<p>In der Diskussion um digitale Souveränität und Abhängigkeit von US-Herstellern rücken nun auch die Hochschulen in den Blick. Während Microsoft 365 für Studierende kostenlos angeboten werde, werde für die deutsche Open-Source-Alternative Open Desk 45 Euro netto pro Nutzer und Jahr berechnet, kritisieren drei Sprecher der Gesellschaft für Informatik (GI) in einem Offenen Brief an Bundesdigitalminister Karsten Wildberger (CDU).</p>
+<p>„Die digitale Ausbildung einer ganzen Generation wird heute in einem von US-Technologien geprägten Ökosystem geprägt, das für Deutschlands digitale Souveränität zu einer strategischen Sackgasse wird“, heißt es in dem auf Donnerstag datierten Schreiben, das Tagesspiegel Background vorliegt. Wildberger müsse sich dafür einsetzen, Open Desk ebenfalls kostenfrei für alle Studierenden verfügbar zu machen.</p>
+</blockquote>
+<p>Ich lache mich schlapp. Wenn Wildberger das ernsthaft gewollt hätte, hätte er das ZenDiS nicht derart <a href="https://osb-alliance.de/pressemitteilungen/100-tage-bundesregierung-wo-bleibt-die-strategische-ausrichtung-auf-open-source-software" target="_blank" >ausgetrocknet</a>. Selbst wenn Wildberger sich darauf einließe, ist fraglich, ob die Hochschulen das flächendeckend einsetzen würden. Was hält sie derzeit davon ab, auf LibreOffice umzusteigen? Was hindert sie daran, ein OX aufzusetzen? Nichts. Es fehlt allein am Willen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>481,4 Millionen Euro</title>
+      <link>https://maik.io/notes/2026-02-09-481-4-millionen-euro/</link>
+      <pubDate>Mon, 09 Feb 2026 18:11:18 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-02-09-481-4-millionen-euro/</guid>
+      <description>&lt;p&gt;Svenja Bergt schreibt in »&lt;a href=&#34;https://taz.de/Digitale-Abhaengigkeit-von-den-USA/!6152601/&#34; title=&#34;Digitale Abhängigkeit von den USA: Bund zahlt mehr für Microsoft-Lizenzen | taz.de&#34; target=&#34;_blank&#34; &gt;Digitale Abhängigkeit von den USA: Bund zahlt mehr für Microsoft-Lizenzen&lt;/a&gt;« für taz.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Trotz der Pläne, Deutschland digital unabhängiger von den USA zu machen, sind die Ausgaben des Bundes für Lizenzen des US-Softwarekonzerns Microsoft im vergangenen Jahr erneut gestiegen. 481,4 Millionen Euro zahlten die Bundesverwaltung sowie Zuwendungsempfänger des Bundes 2025 an Microsoft, so die Antwort auf eine schriftliche Anfrage der Grünen-Bundestagsabgeordneten Rebecca Lenhard, über die zuerst die Süddeutsche Zeitung Dossier berichtete.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Svenja Bergt schreibt in »<a href="https://taz.de/Digitale-Abhaengigkeit-von-den-USA/!6152601/" title="Digitale Abhängigkeit von den USA: Bund zahlt mehr für Microsoft-Lizenzen | taz.de" target="_blank" >Digitale Abhängigkeit von den USA: Bund zahlt mehr für Microsoft-Lizenzen</a>« für taz.de:</p>
+<blockquote>
+<p>Trotz der Pläne, Deutschland digital unabhängiger von den USA zu machen, sind die Ausgaben des Bundes für Lizenzen des US-Softwarekonzerns Microsoft im vergangenen Jahr erneut gestiegen. 481,4 Millionen Euro zahlten die Bundesverwaltung sowie Zuwendungsempfänger des Bundes 2025 an Microsoft, so die Antwort auf eine schriftliche Anfrage der Grünen-Bundestagsabgeordneten Rebecca Lenhard, über die zuerst die Süddeutsche Zeitung Dossier berichtete.</p>
+</blockquote>
+<p>Die Ausgaben für Microsoft-Lizenzen sind auch 2025 erneut gestiegen, wie in jedem Jahr. Die Behauptung, das sei notwendig und es gebe keine Alternativen, hält einer nüchternen Betrachtung nicht stand. Entscheidend fehlt es am politischen Willen.</p>
+<p>Zwar lassen sich Ziele in Koalitionsvereinbarungen und Strategiepapiere schreiben. Werden sie jedoch nicht umgesetzt, bleiben sie folgenlos. Dann sind es am Ende nur Texte auf Papier oder digitale Ablage, wenn sie als PDF enden.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Abhängigkeiten tatsächlich reduzieren</title>
+      <link>https://maik.io/notes/2026-02-09-abhaengigkeiten-tatsaechlich-reduzieren/</link>
+      <pubDate>Mon, 09 Feb 2026 12:13:30 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-02-09-abhaengigkeiten-tatsaechlich-reduzieren/</guid>
+      <description>&lt;p&gt;Frank Karlitschek schreibt in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/europas-digitale-zukunft-braucht-einen-souveraenen-plan-a&#34; title=&#34;Digitale Souveränität: Europas digitale Zukunft braucht einen souveränen Plan A - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;Digitale Souveränität: Europas digitale Zukunft braucht einen souveränen Plan A&lt;/a&gt;« für tagesspiegel.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Digitale Souveränität entsteht nicht dadurch, dass Alternativen bereitliegen. Sie entsteht dadurch, dass sie im Regelbetrieb genutzt werden. Nur so lassen sich Abhängigkeiten tatsächlich reduzieren, Kostenstrukturen verändern und eigene technologische Kompetenzen aufbauen. Eine Definition, die Nutzung ausdrücklich offenlässt, erklärt Stillstand zur souveränen Option.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Frank Karlitschek schreibt in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/europas-digitale-zukunft-braucht-einen-souveraenen-plan-a" title="Digitale Souveränität: Europas digitale Zukunft braucht einen souveränen Plan A - Tagesspiegel Background" target="_blank" >Digitale Souveränität: Europas digitale Zukunft braucht einen souveränen Plan A</a>« für tagesspiegel.de:</p>
+<blockquote>
+<p>Digitale Souveränität entsteht nicht dadurch, dass Alternativen bereitliegen. Sie entsteht dadurch, dass sie im Regelbetrieb genutzt werden. Nur so lassen sich Abhängigkeiten tatsächlich reduzieren, Kostenstrukturen verändern und eigene technologische Kompetenzen aufbauen. Eine Definition, die Nutzung ausdrücklich offenlässt, erklärt Stillstand zur souveränen Option.</p>
+</blockquote>
+<p>Genau so ist es. Ergänzend gilt: Digitale Souveränität entsteht nur dort, wo Wissen vorhanden ist und kontinuierlich weiterentwickelt wird. Angebote von Big Tech wie „as a Service“, Cloud und Containertechnologien haben dazu geführt, dass Wissen und praktische Erfahrung nicht mehr in ausreichendem Maß aufgebaut und gehalten werden. Für souveränes Handeln wären sie jedoch notwendig. Kein Plan B und ebenso reicht der bloße Zukauf von Open-Source-Software nicht aus.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Zwei Anwendungen</title>
+      <link>https://maik.io/notes/2026-01-27-zwei-anwendungen/</link>
+      <pubDate>Tue, 27 Jan 2026 06:38:24 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-01-27-zwei-anwendungen/</guid>
+      <description>&lt;p&gt;Viola Heeger schreibt in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/wie-digital-souveraen-ist-der-bundestag&#34; title=&#34;Digitale Verwaltung: Wie digital souverän ist der Bundestag? - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;Digitale Verwaltung: Wie digital souverän ist der Bundestag?&lt;/a&gt;« hinter einer Paywall von tagesspiegel.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Als Alternative zu Microsoft Office bietet die Bundestagsverwaltung den Büros die Open Desk Suite des Zentrums für Digitale Souveränität (Zendis) an. Die Suite bündelt verschiedene Open-Source-Anwendungen für Textverarbeitung, Zusammenarbeit und Dateiverwaltung. Im Sommer 2025 löste die Suite die Phoenix Suite als Open Source Angebot im Bundestag ab.&lt;/p&gt;
+&lt;p&gt;Bislang sind allerdings nur zwei Anwendungen der Open Desk Suite verfügbar: die Dokumentenbearbeitung Collabora und eine Dateiablagelösung. Wie die Bundestagsverwaltung auf Anfrage mitteilt, werden aktuell das Projektmanagementtool Open Project und die Aufgabenverwaltung getestet und sollen in Kürze „allen Interessierten zur Verwendung freigegeben“ werden. Die Tests von weiteren Anwendungen seien geplant. Konkrete Daten nannte die Verwaltung nicht.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Viola Heeger schreibt in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/wie-digital-souveraen-ist-der-bundestag" title="Digitale Verwaltung: Wie digital souverän ist der Bundestag? - Tagesspiegel Background" target="_blank" >Digitale Verwaltung: Wie digital souverän ist der Bundestag?</a>« hinter einer Paywall von tagesspiegel.de:</p>
+<blockquote>
+<p>Als Alternative zu Microsoft Office bietet die Bundestagsverwaltung den Büros die Open Desk Suite des Zentrums für Digitale Souveränität (Zendis) an. Die Suite bündelt verschiedene Open-Source-Anwendungen für Textverarbeitung, Zusammenarbeit und Dateiverwaltung. Im Sommer 2025 löste die Suite die Phoenix Suite als Open Source Angebot im Bundestag ab.</p>
+<p>Bislang sind allerdings nur zwei Anwendungen der Open Desk Suite verfügbar: die Dokumentenbearbeitung Collabora und eine Dateiablagelösung. Wie die Bundestagsverwaltung auf Anfrage mitteilt, werden aktuell das Projektmanagementtool Open Project und die Aufgabenverwaltung getestet und sollen in Kürze „allen Interessierten zur Verwendung freigegeben“ werden. Die Tests von weiteren Anwendungen seien geplant. Konkrete Daten nannte die Verwaltung nicht.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>We offer all</title>
+      <link>https://maik.io/notes/2026-01-09-we-offer-all/</link>
+      <pubDate>Fri, 09 Jan 2026 13:39:58 +0100</pubDate>
+      <guid>https://maik.io/notes/2026-01-09-we-offer-all/</guid>
+      <description>&lt;p&gt;Lionel Dricot berichtet in »&lt;a href=&#34;https://ploum.net/2026-01-05-unteaching_github.html&#34; title=&#34;How Github monopoly is destroying the open source ecosystem&#34; target=&#34;_blank&#34; &gt;How Github monopoly is destroying the open source ecosystem&lt;/a&gt;« über seine Erfahrungen mit GitHub als de facto Monopolist im Open Source Ökosystem.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Worst: as long as we are not locked out, we offer all our secrets to a country that could arbitrarily decide to attack yours and kidnap your president. I wonder how much Venezuelan sensitive information was in fact stored on Google/Microsoft services and accessed by the US military to prepare their recent strike.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Lionel Dricot berichtet in »<a href="https://ploum.net/2026-01-05-unteaching_github.html" title="How Github monopoly is destroying the open source ecosystem" target="_blank" >How Github monopoly is destroying the open source ecosystem</a>« über seine Erfahrungen mit GitHub als de facto Monopolist im Open Source Ökosystem.</p>
+<blockquote>
+<p>Worst: as long as we are not locked out, we offer all our secrets to a country that could arbitrarily decide to attack yours and kidnap your president. I wonder how much Venezuelan sensitive information was in fact stored on Google/Microsoft services and accessed by the US military to prepare their recent strike.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Souveränitätsbarometer</title>
+      <link>https://maik.io/notes/2026-01-08-souveraenitaetsbarometer/</link>
+      <pubDate>Thu, 08 Jan 2026 21:28:43 +0100</pubDate>
+      <guid>https://maik.io/notes/2026-01-08-souveraenitaetsbarometer/</guid>
+      <description>&lt;p&gt;Die Next:Public GmbH hat gemeinsam mit Partnern aus der öffentlichen Verwaltung den »&lt;a href=&#34;https://nextpublic.de/studie/souveraenitaetsbarometer/&#34; title=&#34;Souveränitätsbarometer der öffentlichen IT&#34; target=&#34;_blank&#34; &gt;Souveränitätsbarometer der öffentlichen IT&lt;/a&gt;« veröffentlicht. Grundlage sind Befragungen in Bundes-, Landes- und Kommunalverwaltungen sowie bei öffentlichen IT-Dienstleistern und an Universitäten und Hochschulen.&lt;/p&gt;
+&lt;p&gt;Zentrale Erkenntnis der Studie ist die starke Abhängigkeit weiter Teile der Verwaltung von internationalen IT-Anbietern. Rund zwei Drittel der befragten Organisationen sind insbesondere bei Bürosoftware und Betriebssystemen auf solche Anbieter angewiesen. Wechselmöglichkeiten gelten häufig als begrenzt, die Cloud-Transformation wird zugleich als möglicher Ansatzpunkt gesehen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Die Next:Public GmbH hat gemeinsam mit Partnern aus der öffentlichen Verwaltung den »<a href="https://nextpublic.de/studie/souveraenitaetsbarometer/" title="Souveränitätsbarometer der öffentlichen IT" target="_blank" >Souveränitätsbarometer der öffentlichen IT</a>« veröffentlicht. Grundlage sind Befragungen in Bundes-, Landes- und Kommunalverwaltungen sowie bei öffentlichen IT-Dienstleistern und an Universitäten und Hochschulen.</p>
+<p>Zentrale Erkenntnis der Studie ist die starke Abhängigkeit weiter Teile der Verwaltung von internationalen IT-Anbietern. Rund zwei Drittel der befragten Organisationen sind insbesondere bei Bürosoftware und Betriebssystemen auf solche Anbieter angewiesen. Wechselmöglichkeiten gelten häufig als begrenzt, die Cloud-Transformation wird zugleich als möglicher Ansatzpunkt gesehen.</p>
+<p>Ein Detail der Ergebnisse verdeutlicht die Struktur dieser Abhängigkeiten:</p>
+<blockquote>
+<p><strong>Standardsoftware als Nadelöhr</strong>
+Die größten Abhängigkeiten bestehen dort, wo alltägliche Arbeit passiert: bei Bürosoft­ware (81 %), Betriebssystemen (77 %) und Kollaborationstools (47 %). Fachverfahren<br>
+bilden mit nur 19 % die Ausnahme – hier greifen Verwaltungen häufiger auf nationale<br>
+oder selbst entwickelte Lösungen zurück.</p>
+</blockquote>
+<p>Die Ergebnisse zeigen, dass nicht Fachanwendungen das Hauptproblem darstellen, sondern weit verbreitete Standardlösungen, die von nahezu allen Verwaltungen genutzt werden. Damit wird deutlich, dass gemeinsame Ansätze auf europäischer Ebene grundsätzlich möglich wären, etwa bei der Nutzung einheitlicher Standards für Bürosoftware und Betriebssysteme.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>The goal is freedom</title>
+      <link>https://maik.io/notes/2026-01-08-the-goal-is-freedom/</link>
+      <pubDate>Thu, 08 Jan 2026 21:02:43 +0100</pubDate>
+      <guid>https://maik.io/notes/2026-01-08-the-goal-is-freedom/</guid>
+      <description>&lt;p&gt;Jos Poortvliet schreibt in »&lt;a href=&#34;https://nextcloud.com/blog/digital-sovereignty-in-europe-what-still-lies-ahead/&#34; title=&#34;Digital sovereignty in Europe: what still lies ahead - Nextcloud&#34; target=&#34;_blank&#34; &gt;Digital sovereignty in Europe: what still lies ahead&lt;/a&gt;« für nextcloud.com:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Digital sovereignty is not about replacing Microsoft or Google overnight. Handelsblatt is right on that. The goal is freedom of action: the ability to switch, negotiate, and operate without geopolitical single points of failure.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Jos Poortvliet schreibt in »<a href="https://nextcloud.com/blog/digital-sovereignty-in-europe-what-still-lies-ahead/" title="Digital sovereignty in Europe: what still lies ahead - Nextcloud" target="_blank" >Digital sovereignty in Europe: what still lies ahead</a>« für nextcloud.com:</p>
+<blockquote>
+<p>Digital sovereignty is not about replacing Microsoft or Google overnight. Handelsblatt is right on that. The goal is freedom of action: the ability to switch, negotiate, and operate without geopolitical single points of failure.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Augenwischerei</title>
+      <link>https://maik.io/notes/2025-12-15-augenwischerei/</link>
+      <pubDate>Mon, 15 Dec 2025 06:45:43 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-12-15-augenwischerei/</guid>
+      <description>&lt;p&gt;Sheila Beladinejad schreibt in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/roaming-free-europas-paradoxon-der-ki-souveraenitaet&#34; title=&#34;KI-Souveränität: Roaming Free: Europas Paradoxon der KI-Souveränität - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;KI-Souveränität: Roaming Free: Europas Paradoxon der KI-Souveränität&lt;/a&gt;« für tagesspiegel.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;In Deutschland steht die Partnerschaft „Open AI for Germany” von SAP für den öffentlichen Sektor exemplarisch für dieses Problem. Vermarktet als Souveränität – „gebaut in Deutschland, für Deutschland” – entpuppt sich der Deal als Augenwischerei. Abhängigkeit von Anbietern wird als Unabhängigkeit verkauft. Der öffentliche Sektor wird aus Steuergeldern finanziert. Wenn er KI-Dienste einkauft, bezahlt er damit unmittelbar den Aufbau der Infrastruktur. Deshalb müssen auch die Vertragsbedingungen offengelegt werden – etwa die Regelungen zu Ausstiegsrechten, Interoperabilität und den Umweltauswirkungen.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Sheila Beladinejad schreibt in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/roaming-free-europas-paradoxon-der-ki-souveraenitaet" title="KI-Souveränität: Roaming Free: Europas Paradoxon der KI-Souveränität - Tagesspiegel Background" target="_blank" >KI-Souveränität: Roaming Free: Europas Paradoxon der KI-Souveränität</a>« für tagesspiegel.de:</p>
+<blockquote>
+<p>In Deutschland steht die Partnerschaft „Open AI for Germany” von SAP für den öffentlichen Sektor exemplarisch für dieses Problem. Vermarktet als Souveränität – „gebaut in Deutschland, für Deutschland” – entpuppt sich der Deal als Augenwischerei. Abhängigkeit von Anbietern wird als Unabhängigkeit verkauft. Der öffentliche Sektor wird aus Steuergeldern finanziert. Wenn er KI-Dienste einkauft, bezahlt er damit unmittelbar den Aufbau der Infrastruktur. Deshalb müssen auch die Vertragsbedingungen offengelegt werden – etwa die Regelungen zu Ausstiegsrechten, Interoperabilität und den Umweltauswirkungen.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Marktbeherrschenden LLM-Anbietern</title>
+      <link>https://maik.io/notes/2025-12-07-marktbeherrschenden-llm-anbietern/</link>
+      <pubDate>Sun, 07 Dec 2025 20:30:41 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-12-07-marktbeherrschenden-llm-anbietern/</guid>
+      <description>&lt;p&gt;Die Studie »&lt;a href=&#34;https://bmds.bund.de/fileadmin/BMDS/Dokumente/Publikationen/CDR_Anlage_1_Digitale_Souveraenitaet_LLMs_final.pdf&#34; target=&#34;_blank&#34; &gt;Digitale Souveränität und große Sprachmodelle in der Bundesverwaltung&lt;/a&gt;« des Bundesministeriums des Innern und für Heimat (BMI) und ÖFIT zeigt, wie LLMs souverän genutzt werden können. Ziel ist es, Abhängigkeiten zu reduzieren und europäische KI zu stärken.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Ziel sollte sein, eine dauerhafte Unabhängigkeit von marktbeherrschenden LLM-Anbietern zu erreichen und die Leistungsfähigkeit der europäischen KI-Landschaft zu präsentieren.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Die Studie zeigt, dass digitale Souveränität auch bei KI-Modellen erreichbar ist. Voraussetzung dafür sind politischer Wille und die Einsicht, dass dafür Ausgaben notwendig werden.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Die Studie »<a href="https://bmds.bund.de/fileadmin/BMDS/Dokumente/Publikationen/CDR_Anlage_1_Digitale_Souveraenitaet_LLMs_final.pdf" target="_blank" >Digitale Souveränität und große Sprachmodelle in der Bundesverwaltung</a>« des Bundesministeriums des Innern und für Heimat (BMI) und ÖFIT zeigt, wie LLMs souverän genutzt werden können. Ziel ist es, Abhängigkeiten zu reduzieren und europäische KI zu stärken.</p>
+<blockquote>
+<p>Ziel sollte sein, eine dauerhafte Unabhängigkeit von marktbeherrschenden LLM-Anbietern zu erreichen und die Leistungsfähigkeit der europäischen KI-Landschaft zu präsentieren.</p>
+</blockquote>
+<p>Die Studie zeigt, dass digitale Souveränität auch bei KI-Modellen erreichbar ist. Voraussetzung dafür sind politischer Wille und die Einsicht, dass dafür Ausgaben notwendig werden.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Einem politischen Werkzeug</title>
+      <link>https://maik.io/notes/2025-11-30-einem-politischen-werkzeug/</link>
+      <pubDate>Sun, 30 Nov 2025 19:54:54 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-11-30-einem-politischen-werkzeug/</guid>
+      <description>&lt;p&gt;Stefan Krempl schreibt in »&lt;a href=&#34;https://www.heise.de/news/Weg-von-Microsoft-Abgeordnete-fordern-digitale-Souveraenitaet-im-EU-Parlament-11097460.html?seite=all&#34; title=&#34;Weg von Microsoft: Abgeordnete fordern digitale Souveränität im EU-Parlament&#34; target=&#34;_blank&#34; &gt;Weg von Microsoft: Abgeordnete fordern digitale Souveränität im EU-Parlament&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&amp;ldquo;Mit seinen Tausenden von Mitarbeitern und seinen enormen Ressourcen ist das Europäische Parlament am besten positioniert, um den Vorstoß für technologische Souveränität voranzutreiben&amp;rdquo;, heißt es in dem Schreiben den Berichten zufolge. Die Volksvertreter betonen demnach, dass sich selbst &amp;ldquo;alte Freunde in Feinde verwandeln und deren Unternehmen zu einem politischen Werkzeug werden&amp;rdquo; könnten. Deshalb dürfte sich die EU &amp;ldquo;diese Abhängigkeit von ausländischer Technologie nicht leisten&amp;rdquo;. Sie solle auch nicht weiter &amp;ldquo;Milliarden von Steuergeldern ins Ausland&amp;rdquo; überweisen.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Stefan Krempl schreibt in »<a href="https://www.heise.de/news/Weg-von-Microsoft-Abgeordnete-fordern-digitale-Souveraenitaet-im-EU-Parlament-11097460.html?seite=all" title="Weg von Microsoft: Abgeordnete fordern digitale Souveränität im EU-Parlament" target="_blank" >Weg von Microsoft: Abgeordnete fordern digitale Souveränität im EU-Parlament</a>« für heise.de:</p>
+<blockquote>
+<p>&ldquo;Mit seinen Tausenden von Mitarbeitern und seinen enormen Ressourcen ist das Europäische Parlament am besten positioniert, um den Vorstoß für technologische Souveränität voranzutreiben&rdquo;, heißt es in dem Schreiben den Berichten zufolge. Die Volksvertreter betonen demnach, dass sich selbst &ldquo;alte Freunde in Feinde verwandeln und deren Unternehmen zu einem politischen Werkzeug werden&rdquo; könnten. Deshalb dürfte sich die EU &ldquo;diese Abhängigkeit von ausländischer Technologie nicht leisten&rdquo;. Sie solle auch nicht weiter &ldquo;Milliarden von Steuergeldern ins Ausland&rdquo; überweisen.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>12 Monate überleben</title>
+      <link>https://maik.io/notes/2025-11-13-12-monate-ueberleben/</link>
+      <pubDate>Thu, 13 Nov 2025 16:54:27 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-11-13-12-monate-ueberleben/</guid>
+      <description>&lt;p&gt;Axel Kannenberg schreibt in »&lt;a href=&#34;https://www.heise.de/news/Digitale-Souveraenitaet-Fehlanzeige-Abhaengigkeit-von-USA-und-China-steigt-11077217.html?seite=all&#34; title=&#34;Digitale Souveränität Fehlanzeige: Abhängigkeit von USA und China steigt&#34; target=&#34;_blank&#34; &gt;Digitale Souveränität Fehlanzeige: Abhängigkeit von USA und China steigt&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Trotz der Debatte um digitale Souveränität bleibt die deutsche Wirtschaft stark von IT aus den USA und China abhängig. Das geht aus einer Umfrage des Digitalverbands Bitkom hervor, laut der sich 9 von 10 der befragten Unternehmen als abhängig von IT aus dem Ausland bezeichnen.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Folgende Aussage ist auch interessant.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Axel Kannenberg schreibt in »<a href="https://www.heise.de/news/Digitale-Souveraenitaet-Fehlanzeige-Abhaengigkeit-von-USA-und-China-steigt-11077217.html?seite=all" title="Digitale Souveränität Fehlanzeige: Abhängigkeit von USA und China steigt" target="_blank" >Digitale Souveränität Fehlanzeige: Abhängigkeit von USA und China steigt</a>« für heise.de:</p>
+<blockquote>
+<p>Trotz der Debatte um digitale Souveränität bleibt die deutsche Wirtschaft stark von IT aus den USA und China abhängig. Das geht aus einer Umfrage des Digitalverbands Bitkom hervor, laut der sich 9 von 10 der befragten Unternehmen als abhängig von IT aus dem Ausland bezeichnen.</p>
+</blockquote>
+<p>Folgende Aussage ist auch interessant.</p>
+<blockquote>
+<p>Die deutschen Unternehmen könnten nach eigenen Angaben derzeit im Durchschnitt lediglich 12 Monate überleben, sollten sie die Technologien oder Services nicht mehr aus den USA beziehen können – mit Blick auf China wären es sogar nur 11 Monate.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

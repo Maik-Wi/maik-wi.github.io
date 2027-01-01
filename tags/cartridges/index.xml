@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>cartridges on maik.io</title>
+    <link>https://maik.io/tags/cartridges/</link>
+    <description>Recent content in cartridges on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Sun, 07 Jan 2024 21:50:00 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/cartridges/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Lose data</title>
+      <link>https://maik.io/notes/2024-01-07-lost-data/</link>
+      <pubDate>Sun, 07 Jan 2024 21:50:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-01-07-lost-data/</guid>
+      <description>&lt;p&gt;Es wurde festgestellt, dass die Spielekarten des Nintendo 3DS und der Nintendo Switch aufgrund ihres Architekturdesigns über einen längeren Zeitraum hinweg Daten verlieren können.&lt;/p&gt;
+&lt;p&gt;Wir und warum beschreibt &lt;a href=&#34;https://dragon.style/@kistaro/111706733652061084&#34; title=&#34;Kistaro Windrider (@kistaro@dragon.style)&#34; target=&#34;_blank&#34; &gt;Kistaro Windrider auf Mastodon&lt;/a&gt; wie folgt:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Nintendo Switch and Nintendo 3DS cartridges use NAND flash for storage , not mask ROMs. Like all Flash memory, they &amp;ldquo;leak&amp;rdquo; charge over time and eventually lose data.
+The Switch and 3DS card reader tells game cards to &amp;ldquo;refresh&amp;rdquo; themselves periodically. gbatemp.net/threads/nintendo-s…
+But, some users are reporting cartridges already dying, especially ones they haven&amp;rsquo;t used for years. I wonder which of mine already don&amp;rsquo;t work.
+Just a reminder that you don&amp;rsquo;t own any data you can&amp;rsquo;t back up. Buying physical cartridges and game cards isn&amp;rsquo;t enough if they&amp;rsquo;re using technology that inevitably deteriorates over time.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Es wurde festgestellt, dass die Spielekarten des Nintendo 3DS und der Nintendo Switch aufgrund ihres Architekturdesigns über einen längeren Zeitraum hinweg Daten verlieren können.</p>
+<p>Wir und warum beschreibt <a href="https://dragon.style/@kistaro/111706733652061084" title="Kistaro Windrider (@kistaro@dragon.style)" target="_blank" >Kistaro Windrider auf Mastodon</a> wie folgt:</p>
+<blockquote>
+<p>Nintendo Switch and Nintendo 3DS cartridges use NAND flash for storage , not mask ROMs. Like all Flash memory, they &ldquo;leak&rdquo; charge over time and eventually lose data.
+The Switch and 3DS card reader tells game cards to &ldquo;refresh&rdquo; themselves periodically. gbatemp.net/threads/nintendo-s…
+But, some users are reporting cartridges already dying, especially ones they haven&rsquo;t used for years. I wonder which of mine already don&rsquo;t work.
+Just a reminder that you don&rsquo;t own any data you can&rsquo;t back up. Buying physical cartridges and game cards isn&rsquo;t enough if they&rsquo;re using technology that inevitably deteriorates over time.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>watermark on maik.io</title>
+    <link>https://maik.io/tags/watermark/</link>
+    <description>Recent content in watermark on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Thu, 24 Oct 2024 11:12:00 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/watermark/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>SynthID</title>
+      <link>https://maik.io/notes/2024-10-24-synthid/</link>
+      <pubDate>Thu, 24 Oct 2024 11:12:00 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-10-24-synthid/</guid>
+      <description>&lt;p&gt;Google hat als erster KI-Anbieter ein System zur Erkennung von KI-generierten Inhalten mittels unsichbaren Fingerabdruck eingeführt.&lt;/p&gt;
+&lt;p&gt;Eva-Maria Weiß schreibt in »&lt;a href=&#34;https://www.heise.de/news/SynthID-Google-macht-sein-Wasserzeichen-fuer-KI-Inhalte-verfuegbar-9992511.html?seite=all&#34; title=&#34;SynthID: Google macht sein Wasserzeichen für KI-Inhalte verfügbar&#34; target=&#34;_blank&#34; &gt;SynthID: Google macht sein Wasserzeichen für KI-Inhalte verfügbar&lt;/a&gt;« für heise.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;In einem kurzen Beitrag bei X kündigt Google DeepMind an, SynthID Open-Source zur Verfügung stellen zu wollen. Dabei handelt es sich um eine Art Wasserzeichen für KI-Inhalte – sowohl Texte als auch Bilder, Videos und Audio können so gekennzeichnet werden. SynthID ist kostenlos für Entwickler und Unternehmen. Neben dem Schaffen von Wasserzeichen soll es auch helfen können, KI-Inhalte zu entdecken.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Google hat als erster KI-Anbieter ein System zur Erkennung von KI-generierten Inhalten mittels unsichbaren Fingerabdruck eingeführt.</p>
+<p>Eva-Maria Weiß schreibt in »<a href="https://www.heise.de/news/SynthID-Google-macht-sein-Wasserzeichen-fuer-KI-Inhalte-verfuegbar-9992511.html?seite=all" title="SynthID: Google macht sein Wasserzeichen für KI-Inhalte verfügbar" target="_blank" >SynthID: Google macht sein Wasserzeichen für KI-Inhalte verfügbar</a>« für heise.de</p>
+<blockquote>
+<p>In einem kurzen Beitrag bei X kündigt Google DeepMind an, SynthID Open-Source zur Verfügung stellen zu wollen. Dabei handelt es sich um eine Art Wasserzeichen für KI-Inhalte – sowohl Texte als auch Bilder, Videos und Audio können so gekennzeichnet werden. SynthID ist kostenlos für Entwickler und Unternehmen. Neben dem Schaffen von Wasserzeichen soll es auch helfen können, KI-Inhalte zu entdecken.</p>
+</blockquote>
+<p>Ich bin überzeugt, dass es bald ein Tool geben wird, das erkennen kann, welche möglicherweise unlizenzierten Medien als Quellenmaterial zum Trainieren eines Modells genutzt wurden.</p>
+<p>Warum bin ich mir so sicher? Weil in diesem Bereich viel Geld steckt. Es eröffnen sich Möglichkeiten, Abmahnungen auszusprechen und Urheberrechtsverletzungen geltend zu machen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

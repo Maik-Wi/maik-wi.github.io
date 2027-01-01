@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>certainty on maik.io</title>
+    <link>https://maik.io/tags/certainty/</link>
+    <description>Recent content in certainty on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Sat, 20 Apr 2024 08:02:00 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/certainty/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Fiduziarische Pflichten</title>
+      <link>https://maik.io/notes/2024-04-20-fiduziarische-pflichten/</link>
+      <pubDate>Sat, 20 Apr 2024 08:02:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-04-20-fiduziarische-pflichten/</guid>
+      <description>&lt;p&gt;Die Debatte über die Haftung von Free-Software-Entwicklern ist durch eine laufende Klage in Großbritannien aufgekommen. Dr. Craig Wright verklagt die Entwickler von Bitcoin, da er behauptet, durch einen Hack £3 Milliarden an Bitcoin verloren zu haben. Die Klage wirft Fragen nach den Verantwortlichkeiten der Entwickler auf. Während das High Court entschied, dass die Entwickler keine rechtlichen Pflichten haben, argumentierte das Court of Appeal, dass sie fiduziarische Pflichten gegenüber den Besitzern von Kryptowährungen haben könnten. Diese Entscheidung könnte weitreichende Auswirkungen auf die Freiheit der Softwareentwicklung haben.&lt;sup id=&#34;fnref:1&#34;&gt;&lt;a href=&#34;#fn:1&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;1&lt;/a&gt;&lt;/sup&gt;&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Die Debatte über die Haftung von Free-Software-Entwicklern ist durch eine laufende Klage in Großbritannien aufgekommen. Dr. Craig Wright verklagt die Entwickler von Bitcoin, da er behauptet, durch einen Hack £3 Milliarden an Bitcoin verloren zu haben. Die Klage wirft Fragen nach den Verantwortlichkeiten der Entwickler auf. Während das High Court entschied, dass die Entwickler keine rechtlichen Pflichten haben, argumentierte das Court of Appeal, dass sie fiduziarische Pflichten gegenüber den Besitzern von Kryptowährungen haben könnten. Diese Entscheidung könnte weitreichende Auswirkungen auf die Freiheit der Softwareentwicklung haben.<sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup></p>
+<p>Jedoch halte ich persönlich dieses Verfahren für fehlerhaft. Der Kläger scheint nicht zu verstehen, was er mit Bitcoin erworben hat, und die Risiken, die mit solchen Investitionen verbunden sind. Die Verantwortung sollte meiner Meinung nach bei den Handelspartnern liegen, nicht bei den Entwicklern.
+Wenn wir Entwickler für die Handlungen der Nutzer haftbar machen, könnten wir ebenso gut Forscher und Ingenieure der Fraunhofer-Gesellschaft für Unglücke verklagen. Diese Risiken könnten durch Versicherungen abgedeckt werden, und die Freiheit der Softwareentwicklung sollte nicht durch unbegründete rechtliche Ansprüche beeinträchtigt werden.</p>
+<div class="footnotes" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn:1">
+<p>Quelle: <a href="https://fsfe.org/news/2024/news-20240417-01.de.html" title="Are Free Software developers at risk? - FSFE" target="_blank" >https://fsfe.org/news/2024/news-20240417-01.de.html</a>&#160;<a href="#fnref:1" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+</ol>
+</div>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Selbstbestimmte digitale Identitäten</title>
+      <link>https://maik.io/notes/2022-05-14-selbstbestimmte-digitale-identitaeten/</link>
+      <pubDate>Sat, 14 May 2022 21:22:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2022-05-14-selbstbestimmte-digitale-identitaeten/</guid>
+      <description>&lt;p&gt;Ich finde den Artikel »&lt;a href=&#34;https://lilithwittmann.medium.com/mit-dem-personalausweis-zum-onlineshopping-wie-selbstbestimmt-sind-selbstbestimmte-identit%C3%A4ten-f096a5bdd55a&#34; title=&#34;Mit dem Personalausweis zum Onlineshopping: Wie selbstbestimmt sind “selbstbestimmte Identitäten”?&#34; target=&#34;_blank&#34; &gt;Mit dem Personalausweis zum Onlineshopping: Wie selbstbestimmt sind “selbstbestimmte Identitäten”?&lt;/a&gt;« von Lilith Wittmann besonders spannend, da er sehr anschaulich zusammenfasst, worüber in der öffentlichen Diskussion oft weniger klar kommuniziert wird. Er beleuchtet die Debatte um &amp;ldquo;selbstbestimmte digitale Identitäten&amp;rdquo; in Deutschland und der EU, erklärt die Funktionsweise der Technologie und zeigt deutlich auf, welche Risiken und Bedenken damit verbunden sind, insbesondere im Hinblick auf Datenschutz und individuelle Freiheiten im Internet. Der Text verdeutlicht, dass die Einführung dieser Identitäten zu einer umfassenden Überwachung führen könnte, was oft nicht ausreichend thematisiert wird.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Ich finde den Artikel »<a href="https://lilithwittmann.medium.com/mit-dem-personalausweis-zum-onlineshopping-wie-selbstbestimmt-sind-selbstbestimmte-identit%C3%A4ten-f096a5bdd55a" title="Mit dem Personalausweis zum Onlineshopping: Wie selbstbestimmt sind “selbstbestimmte Identitäten”?" target="_blank" >Mit dem Personalausweis zum Onlineshopping: Wie selbstbestimmt sind “selbstbestimmte Identitäten”?</a>« von Lilith Wittmann besonders spannend, da er sehr anschaulich zusammenfasst, worüber in der öffentlichen Diskussion oft weniger klar kommuniziert wird. Er beleuchtet die Debatte um &ldquo;selbstbestimmte digitale Identitäten&rdquo; in Deutschland und der EU, erklärt die Funktionsweise der Technologie und zeigt deutlich auf, welche Risiken und Bedenken damit verbunden sind, insbesondere im Hinblick auf Datenschutz und individuelle Freiheiten im Internet. Der Text verdeutlicht, dass die Einführung dieser Identitäten zu einer umfassenden Überwachung führen könnte, was oft nicht ausreichend thematisiert wird.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

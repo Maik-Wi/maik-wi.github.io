@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>profiling on maik.io</title>
+    <link>https://maik.io/tags/profiling/</link>
+    <description>Recent content in profiling on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Sun, 25 Jan 2026 10:51:52 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/profiling/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Software-Lizenzierung reduzieren</title>
+      <link>https://maik.io/notes/2026-01-25-software-lizenzierung-reduzieren/</link>
+      <pubDate>Sun, 25 Jan 2026 10:51:52 +0100</pubDate>
+      <guid>https://maik.io/notes/2026-01-25-software-lizenzierung-reduzieren/</guid>
+      <description>&lt;p&gt;Andreas Donath schreibt in »&lt;a href=&#34;https://www.golem.de/news/ki-frisst-software-warum-aktien-von-microsoft-sap-und-adobe-an-wert-verlieren-2601-204577.html&#34; title=&#34;KI frisst Software: Warum Aktien von Microsoft, SAP und Adobe an Wert verlieren Golem.de: IT-News für Profis&#34; target=&#34;_blank&#34; &gt;KI frisst Software: Warum Aktien von Microsoft, SAP und Adobe an Wert verlieren&lt;/a&gt;« für golem.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Die Börse reagiert damit auf ein Narrativ, das an der Wall Street als &amp;ldquo;AI eats Software&amp;rdquo; bezeichnet wird. Investoren befürchten, dass KI-gestützte Agenten menschliche Arbeit ersetzen und damit die Nachfrage nach klassischer Software-Lizenzierung reduzieren könnten. Die Ankündigung von Claude Cowork durch Anthropic im Januar hat diese Sorgen verstärkt. Das Tool erstellt Berichte, verarbeitet Tabellen und extrahiert Informationen aus Screenshots.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Andreas Donath schreibt in »<a href="https://www.golem.de/news/ki-frisst-software-warum-aktien-von-microsoft-sap-und-adobe-an-wert-verlieren-2601-204577.html" title="KI frisst Software: Warum Aktien von Microsoft, SAP und Adobe an Wert verlieren Golem.de: IT-News für Profis" target="_blank" >KI frisst Software: Warum Aktien von Microsoft, SAP und Adobe an Wert verlieren</a>« für golem.de:</p>
+<blockquote>
+<p>Die Börse reagiert damit auf ein Narrativ, das an der Wall Street als &ldquo;AI eats Software&rdquo; bezeichnet wird. Investoren befürchten, dass KI-gestützte Agenten menschliche Arbeit ersetzen und damit die Nachfrage nach klassischer Software-Lizenzierung reduzieren könnten. Die Ankündigung von Claude Cowork durch Anthropic im Januar hat diese Sorgen verstärkt. Das Tool erstellt Berichte, verarbeitet Tabellen und extrahiert Informationen aus Screenshots.</p>
+</blockquote>
+<p>Auch das ist eine Wendung, die so nicht absehbar war. Aktienanleger reagieren nervös darauf, dass Softwarehersteller zunehmend KI-Funktionen integrieren. Die Automatisierung senkt in vielen Unternehmen den Personalbedarf. Weniger Beschäftigte bedeuten weniger Nutzerkonten und damit weniger Softwarelizenzen. In der Folge geraten die Gewinne der Anbieter unter Druck, wenn auch zeitlich verzögert.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Verbot von Tracking</title>
+      <link>https://maik.io/notes/2024-11-21-verbot-von-tracking/</link>
+      <pubDate>Thu, 21 Nov 2024 07:58:17 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-11-21-verbot-von-tracking/</guid>
+      <description>&lt;p&gt;Vor kurzem notierte ich noch, dass ich den Einsatz von Werbung als ziemlich überzogen empfinde. Gestern, publizierten der Chaos Computer Club und Wikimedia Deutschland, zusammen mit FifF, Germanwatch und dem Konzeptwerk Neue Ökonomie, &lt;a href=&#34;https://www.ccc.de/de/updates/2024/tracking-verbot&#34; title=&#34;CCC | Verbot von Tracking und personalisierter Werbung&#34; target=&#34;_blank&#34; &gt;ein ausführliches Positionspapier&lt;/a&gt;. Die Hauptforderung dieses Schreibens: Ein Verbot von Tracking und personalisierter Werbung - beides als potentielles Gefahrenpotenzial für Demokratie, Privatsphäre, Klima und soziale Gerechtigkeit gesehen.&lt;/p&gt;
+&lt;p&gt;Anstelle dieser Praktiken setzen die Organisationen auf die Förderung von kontextbasierten Werbemodellen. Diese sollen manipulative und energieintensive Datenverarbeitungen eliminieren und digitale Grundrechte garantieren. Sie appellieren dabei an die EU-Kommission, durch den Digital Fairness Act die Basis für eben dieses Verbot zu schaffen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Vor kurzem notierte ich noch, dass ich den Einsatz von Werbung als ziemlich überzogen empfinde. Gestern, publizierten der Chaos Computer Club und Wikimedia Deutschland, zusammen mit FifF, Germanwatch und dem Konzeptwerk Neue Ökonomie, <a href="https://www.ccc.de/de/updates/2024/tracking-verbot" title="CCC | Verbot von Tracking und personalisierter Werbung" target="_blank" >ein ausführliches Positionspapier</a>. Die Hauptforderung dieses Schreibens: Ein Verbot von Tracking und personalisierter Werbung - beides als potentielles Gefahrenpotenzial für Demokratie, Privatsphäre, Klima und soziale Gerechtigkeit gesehen.</p>
+<p>Anstelle dieser Praktiken setzen die Organisationen auf die Förderung von kontextbasierten Werbemodellen. Diese sollen manipulative und energieintensive Datenverarbeitungen eliminieren und digitale Grundrechte garantieren. Sie appellieren dabei an die EU-Kommission, durch den Digital Fairness Act die Basis für eben dieses Verbot zu schaffen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

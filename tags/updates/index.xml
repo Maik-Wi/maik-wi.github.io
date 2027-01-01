@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>updates on maik.io</title>
+    <link>https://maik.io/tags/updates/</link>
+    <description>Recent content in updates on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Tue, 12 Aug 2025 18:28:45 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/updates/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Kontrollfrage nicht trivial</title>
+      <link>https://maik.io/notes/2025-08-12-kontrollfrage-nicht-trivial/</link>
+      <pubDate>Tue, 12 Aug 2025 18:28:45 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-08-12-kontrollfrage-nicht-trivial/</guid>
+      <description>&lt;p&gt;Anne-Béatrice Clasmann schreibt in »&lt;a href=&#34;https://www.heise.de/news/BSI-Praesidentin-Digitale-Souveraenitaet-fuer-Deutschland-vorerst-unerreichbar-10517756.html?seite=all&#34; title=&#34;BSI-Präsidentin: Digitale Souveränität für Deutschland vorerst unerreichbar&#34; target=&#34;_blank&#34; &gt;BSI-Präsidentin: Digitale Souveränität für Deutschland vorerst unerreichbar&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Gleichzeitig gehe es darum, zu kontrollieren, was an Steuerbefehlen hineinkommt. „Denn theoretisch wäre es ja sonst möglich, alle Clouds, alle Solarpanels oder alle Elektrofahrzeuge eines Herstellers auf einen Schlag abzustellen.“ Da es aber sehr wohl Zugänge für Updates geben müsse, sei die Kontrollfrage nicht trivial. Das BSI kümmere sich daher intensiv um dieses Thema.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Anne-Béatrice Clasmann schreibt in »<a href="https://www.heise.de/news/BSI-Praesidentin-Digitale-Souveraenitaet-fuer-Deutschland-vorerst-unerreichbar-10517756.html?seite=all" title="BSI-Präsidentin: Digitale Souveränität für Deutschland vorerst unerreichbar" target="_blank" >BSI-Präsidentin: Digitale Souveränität für Deutschland vorerst unerreichbar</a>« für heise.de:</p>
+<blockquote>
+<p>Gleichzeitig gehe es darum, zu kontrollieren, was an Steuerbefehlen hineinkommt. „Denn theoretisch wäre es ja sonst möglich, alle Clouds, alle Solarpanels oder alle Elektrofahrzeuge eines Herstellers auf einen Schlag abzustellen.“ Da es aber sehr wohl Zugänge für Updates geben müsse, sei die Kontrollfrage nicht trivial. Das BSI kümmere sich daher intensiv um dieses Thema.</p>
+</blockquote>
+<p>Es stimmt, Europa kann nicht von heute auf morgen vollständige digitale Souveränität erreichen. Dafür haben wir uns zu lange in Abhängigkeiten begeben und oft nicht über die Folgen nachgedacht.</p>
+<p>Es geht nicht darum, alle außereuropäischen Lösungen zu verbannen. Entscheidend ist, ein funktionierendes Fallback zu haben, um nicht erpressbar zu sein. Wir müssen jederzeit schnell und unkompliziert von Anbieter A zu Anbieter B wechseln können. Daten müssen sich problemlos exportieren lassen, besonders dann, wenn ein Handelspartner untragbare Bedingungen stellt oder die politische Lage es erzwingt.</p>
+<p>Wenn das gegeben ist, kann man abwägen, welchen Anbieter man wählt und ob das Risiko eines nicht europäischen Dienstes den Preis wert ist.</p>
+<p>Mein Lieblingsbeispiel dafür, wie es nicht laufen sollte, ist Delos. Die Server stehen zwar in Deutschland und vielleicht bekommt man sogar Quellcode und Zugangsrechte. Trotzdem lässt sich nicht sicherstellen, wer wirklich Zugriff hat. Außerdem ist es nur mit unverhältnismäßigem Aufwand möglich, die eigenen Daten herauszubekommen.</p>
+<p>Am Ende bedeutet digitale Souveränität fast immer offene Datenformate. Open Source bringt diese automatisch mit und ist deshalb ein zentraler Baustein für digitale Unabhängigkeit.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Open RSS</title>
+      <link>https://maik.io/notes/2025-01-02-open-rss/</link>
+      <pubDate>Thu, 02 Jan 2025 22:44:34 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-01-02-open-rss/</guid>
+      <description>&lt;p&gt;Ein neuer Dienst sorgt derzeit für Aufsehen: »&lt;a href=&#34;https://openrss.org/&#34; target=&#34;_blank&#34; &gt;Open RSS&lt;/a&gt;«. Er wurde ins Leben gerufen, um das Web zugänglicher zu machen. Der Dienst ermöglicht es, RSS-Feeds auch für Websites zu abonnieren, die von Haus aus keine Feeds anbieten. Hinter dem Service steht eine gemeinnützige Organisation, die sich durch Spenden finanziert.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Ein neuer Dienst sorgt derzeit für Aufsehen: »<a href="https://openrss.org/" target="_blank" >Open RSS</a>«. Er wurde ins Leben gerufen, um das Web zugänglicher zu machen. Der Dienst ermöglicht es, RSS-Feeds auch für Websites zu abonnieren, die von Haus aus keine Feeds anbieten. Hinter dem Service steht eine gemeinnützige Organisation, die sich durch Spenden finanziert.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Acquired by Apple</title>
+      <link>https://maik.io/notes/2024-11-01-acquired-by-apple/</link>
+      <pubDate>Fri, 01 Nov 2024 17:45:34 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-11-01-acquired-by-apple/</guid>
+      <description>&lt;p&gt;Apple will das Team hinter Pixelmator übernehmen. Die Apps werden vorerst unverändert bleiben, aber es bleibt spannend zu sehen, was die Zukunft bringt.&lt;/p&gt;
+&lt;p&gt;Pixelmator Team schreibt in »&lt;a href=&#34;https://www.pixelmator.com/blog/2024/11/01/a-new-home-for-pixelmator/&#34; title=&#34;A new home for Pixelmator - Pixelmator Blog&#34; target=&#34;_blank&#34; &gt;A new home for Pixelmator&lt;/a&gt;«:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Pixelmator has signed an agreement to be acquired by Apple, subject to regulatory approval. There will be no material changes to the Pixelmator Pro, Pixelmator for iOS, and Photomator apps at this time. Stay tuned for exciting updates to come.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Apple will das Team hinter Pixelmator übernehmen. Die Apps werden vorerst unverändert bleiben, aber es bleibt spannend zu sehen, was die Zukunft bringt.</p>
+<p>Pixelmator Team schreibt in »<a href="https://www.pixelmator.com/blog/2024/11/01/a-new-home-for-pixelmator/" title="A new home for Pixelmator - Pixelmator Blog" target="_blank" >A new home for Pixelmator</a>«:</p>
+<blockquote>
+<p>Pixelmator has signed an agreement to be acquired by Apple, subject to regulatory approval. There will be no material changes to the Pixelmator Pro, Pixelmator for iOS, and Photomator apps at this time. Stay tuned for exciting updates to come.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Von ElevenLabs übernommen</title>
+      <link>https://maik.io/notes/2024-10-29-von-elevenlabs-uebernommen/</link>
+      <pubDate>Tue, 29 Oct 2024 18:58:09 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-10-29-von-elevenlabs-uebernommen/</guid>
+      <description>&lt;p&gt;Ich habe eben eine E-Mail von Omnivore erhalten. Sie wurden von ElevenLabs übernommen. Omnivore bleibt zwar &lt;a href=&#34;https://github.com/omnivore-app&#34; target=&#34;_blank&#34; &gt;Open Source&lt;/a&gt;, wird jedoch nicht mehr aktiv weiterentwickelt.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Hi all-&lt;/p&gt;
+&lt;p&gt;We’re excited to share that Omnivore is joining forces with ElevenLabs, the leading AI audio research and technology company. Our team is joining ElevenLabs to help drive the future of accessible reading and listening with their new ElevenReader app.&lt;/p&gt;
+&lt;p&gt;As part of the ElevenLabs team, we’ll have an even larger platform to create accessible and engaging experiences for serious readers. We came to know ElevenLabs by integrating their ultra realistic AI voices into Omnivore&amp;ndash;soon enough, listening to articles and books with ElevenLabs voices became one of our most popular features in Omnivore. We’re thrilled about this opportunity, and we wanted to share some info that’s important for you to know.&lt;/p&gt;
+&lt;p&gt;First, all Omnivore users are invited to create a free account with ElevenReader. Our team has already shipped valuable updates to the ElevenReader app, and it’s incredibly powerful as a go-to reader and audio listening app that’s free:&lt;/p&gt;
+&lt;p&gt;Download for iOS |   Download for Android&lt;/p&gt;
+&lt;p&gt;Next, all Omnivore users will be able to export their information from the service through November 15 2024, after which all information will be deleted.&lt;/p&gt;
+&lt;p&gt;Lastly, ElevenLabs is committed to the developer community and the Omnivore codebase will remain 100% open-source for all users. This decision ensures that the broader development community can continue to build upon and improve Omnivore’s technology.&lt;/p&gt;
+&lt;p&gt;For more information about ElevenLabs and the ElevenReader app, or to experience the power of AI-driven Text to Speech technology, visit elevenlabs.io.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Ich habe eben eine E-Mail von Omnivore erhalten. Sie wurden von ElevenLabs übernommen. Omnivore bleibt zwar <a href="https://github.com/omnivore-app" target="_blank" >Open Source</a>, wird jedoch nicht mehr aktiv weiterentwickelt.</p>
+<blockquote>
+<p>Hi all-</p>
+<p>We’re excited to share that Omnivore is joining forces with ElevenLabs, the leading AI audio research and technology company. Our team is joining ElevenLabs to help drive the future of accessible reading and listening with their new ElevenReader app.</p>
+<p>As part of the ElevenLabs team, we’ll have an even larger platform to create accessible and engaging experiences for serious readers. We came to know ElevenLabs by integrating their ultra realistic AI voices into Omnivore&ndash;soon enough, listening to articles and books with ElevenLabs voices became one of our most popular features in Omnivore. We’re thrilled about this opportunity, and we wanted to share some info that’s important for you to know.</p>
+<p>First, all Omnivore users are invited to create a free account with ElevenReader. Our team has already shipped valuable updates to the ElevenReader app, and it’s incredibly powerful as a go-to reader and audio listening app that’s free:</p>
+<p>Download for iOS |   Download for Android</p>
+<p>Next, all Omnivore users will be able to export their information from the service through November 15 2024, after which all information will be deleted.</p>
+<p>Lastly, ElevenLabs is committed to the developer community and the Omnivore codebase will remain 100% open-source for all users. This decision ensures that the broader development community can continue to build upon and improve Omnivore’s technology.</p>
+<p>For more information about ElevenLabs and the ElevenReader app, or to experience the power of AI-driven Text to Speech technology, visit elevenlabs.io.</p>
+</blockquote>
+<p>Omnivore ist ein großartiger Dienst, um Inhalte wie Artikel und Newsletter für späteres Lesen oder Hören zu speichern. Ich hoffe, jemand nimmt den Code und entwickelt den Dienst weiter.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Elektroschrott im Gehirn</title>
+      <link>https://maik.io/notes/2024-05-09-elektroschrott-im-gehirn/</link>
+      <pubDate>Thu, 09 May 2024 11:02:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-05-09-elektroschrott-im-gehirn/</guid>
+      <description>&lt;p&gt;Sarah Kohler schreibt in »&lt;a href=&#34;https://www.zeit.de/digital/2024-05/neuralink-musk-elon-gehirn-implantat-schach&#34; title=&#34;Hirn-Computer-Technologie: Neuralink räumt Problem mit erstem implantierten Gehirnchip ein&#34; target=&#34;_blank&#34; &gt;Hirn-Computer-Technologie: Neuralink räumt Problem mit erstem implantierten Gehirnchip ein&lt;/a&gt;« für zeit.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Das Neurotechnologieunternehmen Neuralink des US-Unternehmers Elon Musk hat Probleme mit dem Gehirnimplantat ihres ersten Patienten eingeräumt. In den Wochen nach der Operation hätten sich mehrere Elektroden im Gehirn des Mannes wieder gelöst, schrieb das Unternehmen in einem Blogeintrag. Neuralink habe dann die Software angepasst und so das Problem wieder aufgefangen. Das Unternehmen machte den Vorfall jedoch erst öffentlich, nachdem das Wall Street Journal davon erfahren und eine Anfrage an die Firma gestellt hatte.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Sarah Kohler schreibt in »<a href="https://www.zeit.de/digital/2024-05/neuralink-musk-elon-gehirn-implantat-schach" title="Hirn-Computer-Technologie: Neuralink räumt Problem mit erstem implantierten Gehirnchip ein" target="_blank" >Hirn-Computer-Technologie: Neuralink räumt Problem mit erstem implantierten Gehirnchip ein</a>« für zeit.de:</p>
+<blockquote>
+<p>Das Neurotechnologieunternehmen Neuralink des US-Unternehmers Elon Musk hat Probleme mit dem Gehirnimplantat ihres ersten Patienten eingeräumt. In den Wochen nach der Operation hätten sich mehrere Elektroden im Gehirn des Mannes wieder gelöst, schrieb das Unternehmen in einem Blogeintrag. Neuralink habe dann die Software angepasst und so das Problem wieder aufgefangen. Das Unternehmen machte den Vorfall jedoch erst öffentlich, nachdem das Wall Street Journal davon erfahren und eine Anfrage an die Firma gestellt hatte.</p>
+</blockquote>
+<p>Warte mal, die Hardware löst sich und das lässt man mit Softwareupdates? Das klingt für mich als wenn der Patient demnächst elektroschrott im Hirn hat. Schöne neue welt</p>
+<p>Dies wirft Fragen bei mir auf. Ernsthafte Hardware-Probleme löst Neuralink mit Softwareupdates? Es klingt für mich, als würde der Patient bald Elektroschrott im Gehirn haben. Willkommen in der Zukunft.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

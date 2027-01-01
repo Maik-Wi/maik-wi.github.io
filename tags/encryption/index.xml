@@ -1,0 +1,401 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>encryption on maik.io</title>
+    <link>https://maik.io/tags/encryption/</link>
+    <description>Recent content in encryption on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Wed, 17 Jun 2026 19:19:28 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/encryption/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Bewusste Entscheidung</title>
+      <link>https://maik.io/notes/2026-06-17-bewusste-entscheidung/</link>
+      <pubDate>Wed, 17 Jun 2026 19:19:28 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-06-17-bewusste-entscheidung/</guid>
+      <description>&lt;p&gt;Golo Roden schreibt in »&lt;a href=&#34;https://www.heise.de/blog/Die-souveraene-Cloud-die-keine-ist-ein-Etikett-fuer-die-falsche-Ebene-11320242.html?seite=all&#34; title=&#34;Die souveräne Cloud, die keine ist: ein Etikett für die falsche Ebene&#34; target=&#34;_blank&#34; &gt;Die souveräne Cloud, die keine ist: ein Etikett für die falsche Ebene&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Souveränität bedeutet seit jeher die höchste Entscheidungsgewalt, also die Frage, wer am Ende das letzte Wort hat. Übertragen auf die Cloud heißt das: Souverän ist nicht, wessen Daten in der EU liegen, sondern wer im Streitfall bestimmen kann, was mit ihnen geschieht. Alles andere ist Komfort, nicht Kontrolle.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Golo Roden schreibt in »<a href="https://www.heise.de/blog/Die-souveraene-Cloud-die-keine-ist-ein-Etikett-fuer-die-falsche-Ebene-11320242.html?seite=all" title="Die souveräne Cloud, die keine ist: ein Etikett für die falsche Ebene" target="_blank" >Die souveräne Cloud, die keine ist: ein Etikett für die falsche Ebene</a>« für heise.de:</p>
+<blockquote>
+<p>Souveränität bedeutet seit jeher die höchste Entscheidungsgewalt, also die Frage, wer am Ende das letzte Wort hat. Übertragen auf die Cloud heißt das: Souverän ist nicht, wessen Daten in der EU liegen, sondern wer im Streitfall bestimmen kann, was mit ihnen geschieht. Alles andere ist Komfort, nicht Kontrolle.</p>
+</blockquote>
+<p>Ich bin anderer Meinung. Für mich ist Souveränität die bewusste Entscheidung, sich in eine Abhängigkeit zu begeben. Entscheidend ist allein das Wissen und die bewusste Entscheidung.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Customer-Managed Encryption Keys</title>
+      <link>https://maik.io/notes/2026-05-12-customer-managed-encryption-keys/</link>
+      <pubDate>Tue, 12 May 2026 21:03:09 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-05-12-customer-managed-encryption-keys/</guid>
+      <description>&lt;p&gt;Ben Schwan schreibt in »&lt;a href=&#34;https://www.heise.de/hintergrund/Google-Cloud-Wenn-Anthropic-das-richtige-LLM-hat-sollen-Kunden-Claude-nutzen-11291278.html?seite=all&#34; title=&#34;Google Cloud: „Wenn Anthropic das richtige LLM hat, sollen Kunden Claude nutzen“&#34; target=&#34;_blank&#34; &gt;Google Cloud: „Wenn Anthropic das richtige LLM hat, sollen Kunden Claude nutzen“&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Das heißt: im eigenen Rechenzentrum oder im jeweiligen Land – und weiterhin verschlüsselt?&lt;/p&gt;
+&lt;p&gt;Alle Daten sind verschlüsselt: in transit, at rest und in process.&lt;/p&gt;
+&lt;p&gt;Also so, dass Google Cloud nicht hineinschauen kann?&lt;/p&gt;
+&lt;p&gt;Wir haben Verfahren wie Customer-Managed Encryption Keys. Dafür braucht es zwei Schlüssel. Google hält einen im Auftrag des Kunden, der Kunde hält den anderen. Solange nicht beide Schlüssel zusammenkommen, werden die Daten nicht offengelegt.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Ben Schwan schreibt in »<a href="https://www.heise.de/hintergrund/Google-Cloud-Wenn-Anthropic-das-richtige-LLM-hat-sollen-Kunden-Claude-nutzen-11291278.html?seite=all" title="Google Cloud: „Wenn Anthropic das richtige LLM hat, sollen Kunden Claude nutzen“" target="_blank" >Google Cloud: „Wenn Anthropic das richtige LLM hat, sollen Kunden Claude nutzen“</a>« für heise.de:</p>
+<blockquote>
+<p>Das heißt: im eigenen Rechenzentrum oder im jeweiligen Land – und weiterhin verschlüsselt?</p>
+<p>Alle Daten sind verschlüsselt: in transit, at rest und in process.</p>
+<p>Also so, dass Google Cloud nicht hineinschauen kann?</p>
+<p>Wir haben Verfahren wie Customer-Managed Encryption Keys. Dafür braucht es zwei Schlüssel. Google hält einen im Auftrag des Kunden, der Kunde hält den anderen. Solange nicht beide Schlüssel zusammenkommen, werden die Daten nicht offengelegt.</p>
+</blockquote>
+<p>Auch wenn die politische Lage im Weißen Haus weiterhin für Unruhe sorgt, wird deutlich, dass US-Hyperscaler den Wunsch nach mehr digitaler Souveränität zunehmend ernst nehmen. Statt unverbindlicher Ankündigungen stellen sie langsam konkrete technische Lösungen vor.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Digitale Souveränität – vom Risiko zur Resilienz</title>
+      <link>https://maik.io/notes/2026-03-25-digitale-souveranitat-vom-risiko-zur-resilienz/</link>
+      <pubDate>Wed, 25 Mar 2026 19:18:57 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-03-25-digitale-souveranitat-vom-risiko-zur-resilienz/</guid>
+      <description>&lt;p&gt;Die Studie »&lt;a href=&#34;https://www.msg.group/de/trend/digitale-souveraenitaet/studie-digitale-souveraenitaet&#34; title=&#34;Studie: Digitale Souveränität – vom Risiko zur Resilienz - msg&#34; target=&#34;_blank&#34; &gt;Digitale Souveränität – vom Risiko zur Resilienz&lt;/a&gt;« von Lünendonk &amp;amp; Hossenfelder GmbH zeigt, dass digitale Souveränität für Unternehmen längst ein strategisches Kernthema ist. 87 Prozent sehen den Schutz vor extraterritorialen Gesetzen und unberechtigten Datenzugriffen als zentral an, 83 Prozent halten Exit-Fähigkeit für entscheidend, also die Möglichkeit, Anbieter mit vertretbarem Aufwand zu wechseln. Juristische Kontrolle und echte Wahlfreiheit gelten damit als Kernelemente digitaler Souveränität. Gleichzeitig wird deutlich, dass europäische Anbieter im Wettbewerb mit globalen Hyperscalern strukturelle Nachteile bei Innovationsgeschwindigkeit, Funktionsumfang und Reichweite haben. Die zentrale Aussage der Studie lautet daher, dass digitale Souveränität hohe Management-Relevanz besitzt, ihre praktische Umsetzung jedoch von klaren strategischen Entscheidungen und realistischen Marktbedingungen abhängt.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Die Studie »<a href="https://www.msg.group/de/trend/digitale-souveraenitaet/studie-digitale-souveraenitaet" title="Studie: Digitale Souveränität – vom Risiko zur Resilienz - msg" target="_blank" >Digitale Souveränität – vom Risiko zur Resilienz</a>« von Lünendonk &amp; Hossenfelder GmbH zeigt, dass digitale Souveränität für Unternehmen längst ein strategisches Kernthema ist. 87 Prozent sehen den Schutz vor extraterritorialen Gesetzen und unberechtigten Datenzugriffen als zentral an, 83 Prozent halten Exit-Fähigkeit für entscheidend, also die Möglichkeit, Anbieter mit vertretbarem Aufwand zu wechseln. Juristische Kontrolle und echte Wahlfreiheit gelten damit als Kernelemente digitaler Souveränität. Gleichzeitig wird deutlich, dass europäische Anbieter im Wettbewerb mit globalen Hyperscalern strukturelle Nachteile bei Innovationsgeschwindigkeit, Funktionsumfang und Reichweite haben. Die zentrale Aussage der Studie lautet daher, dass digitale Souveränität hohe Management-Relevanz besitzt, ihre praktische Umsetzung jedoch von klaren strategischen Entscheidungen und realistischen Marktbedingungen abhängt.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Sicherheitsvorfall in XZ-Utils</title>
+      <link>https://maik.io/notes/2026-02-26-sicherheitsvorfall-in-xz-utils/</link>
+      <pubDate>Thu, 26 Feb 2026 19:09:18 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-02-26-sicherheitsvorfall-in-xz-utils/</guid>
+      <description>&lt;p&gt;Das Video »&lt;a href=&#34;https://www.youtube.com/watch?v=aoag03mSuXQ&#34; title=&#34;Das Internet stand nur Wochen vor einer Katastrophe und niemand wusste davon - YouTube&#34; target=&#34;_blank&#34; &gt;Das Internet stand nur Wochen vor einer Katastrophe und niemand wusste davon&lt;/a&gt;« von &lt;a href=&#34;https://www.youtube.com/@veritasium&#34; target=&#34;_blank&#34; &gt;Veritasium&lt;/a&gt; auf YouTube liefert eine fundierte und zugleich verständliche Einordnung des &lt;a href=&#34;https://de.wikipedia.org/wiki/XZ_Utils_Backdoor&#34; target=&#34;_blank&#34; &gt;Sicherheitsvorfalls rund um XZ-Utils&lt;/a&gt;. Es zeigt, wie komplex der Angriff aufgebaut war, und erklärt zugleich die Grundlagen von Verschlüsselung und Datenkomprimierung. Die Inhalte werden klar und niedrigschwellig vermittelt.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Das Video »<a href="https://www.youtube.com/watch?v=aoag03mSuXQ" title="Das Internet stand nur Wochen vor einer Katastrophe und niemand wusste davon - YouTube" target="_blank" >Das Internet stand nur Wochen vor einer Katastrophe und niemand wusste davon</a>« von <a href="https://www.youtube.com/@veritasium" target="_blank" >Veritasium</a> auf YouTube liefert eine fundierte und zugleich verständliche Einordnung des <a href="https://de.wikipedia.org/wiki/XZ_Utils_Backdoor" target="_blank" >Sicherheitsvorfalls rund um XZ-Utils</a>. Es zeigt, wie komplex der Angriff aufgebaut war, und erklärt zugleich die Grundlagen von Verschlüsselung und Datenkomprimierung. Die Inhalte werden klar und niedrigschwellig vermittelt.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Is the least important thing.</title>
+      <link>https://maik.io/notes/2026-01-21-nadella-talks-ai-sovereignty-at-the-world-economic-forum-the-register/</link>
+      <pubDate>Wed, 21 Jan 2026 21:04:26 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-01-21-nadella-talks-ai-sovereignty-at-the-world-economic-forum-the-register/</guid>
+      <description>&lt;p&gt;Richard Speed schreibt in »&lt;a href=&#34;https://www.theregister.com/2026/01/21/nadella_ai_sovereignty_wef/&#34; title=&#34;Nadella talks AI sovereignty at the World Economic Forum • The Register&#34; target=&#34;_blank&#34; &gt;Nadella talks AI sovereignty at the World Economic Forum&lt;/a&gt;« für theregister.com:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;He added: &amp;ldquo;In fact, the datacenter, where it runs, is the least important thing.&amp;rdquo;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Bemerkenswert ist, wie Microsoft gemeinsam mit SAP Delos ein souveränes Office aus einem deutschen Rechenzentrum vermarktet, während der eigene CEO an anderer Stelle erklärt, dass dies nichts mit Souveränität zu tun hat.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Richard Speed schreibt in »<a href="https://www.theregister.com/2026/01/21/nadella_ai_sovereignty_wef/" title="Nadella talks AI sovereignty at the World Economic Forum • The Register" target="_blank" >Nadella talks AI sovereignty at the World Economic Forum</a>« für theregister.com:</p>
+<blockquote>
+<p>He added: &ldquo;In fact, the datacenter, where it runs, is the least important thing.&rdquo;</p>
+</blockquote>
+<p>Bemerkenswert ist, wie Microsoft gemeinsam mit SAP Delos ein souveränes Office aus einem deutschen Rechenzentrum vermarktet, während der eigene CEO an anderer Stelle erklärt, dass dies nichts mit Souveränität zu tun hat.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Erschwert werden</title>
+      <link>https://maik.io/notes/2026-01-16-erschwert-werden/</link>
+      <pubDate>Fri, 16 Jan 2026 07:01:05 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-01-16-erschwert-werden/</guid>
+      <description>&lt;p&gt;Oliver Voß schreibt in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/so-souveraen-ist-amazons-europacloud&#34; title=&#34;Start in Potsdam: So souverän ist Amazons Europacloud - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;Start in Potsdam: So souverän ist Amazons Europacloud&lt;/a&gt;« hinter einer Paywalll von tagesspiegel.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Neben der Sorge vor Datenabflüssen soll auch ein „Kill-Switch-Szenario“ ausgeschlossen werden, also das Abschalten von Diensten auf politischen Druck. „Wir können alles auf unbegrenzte Zeit weiterbetreiben und können auch Software im Extremfall selbst weiterentwickeln“, sagte Michael Hanisch, Technologiechef bei AWS Deutschland. Eine aktuelle Kopie der Quellcodes werde in hiesigen Rechenzentren gespeichert. Die Programme könnten in den europäischen AWS-Entwicklungszentren bei Bedarf gewartet oder ergänzt werden.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Oliver Voß schreibt in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/so-souveraen-ist-amazons-europacloud" title="Start in Potsdam: So souverän ist Amazons Europacloud - Tagesspiegel Background" target="_blank" >Start in Potsdam: So souverän ist Amazons Europacloud</a>« hinter einer Paywalll von tagesspiegel.de:</p>
+<blockquote>
+<p>Neben der Sorge vor Datenabflüssen soll auch ein „Kill-Switch-Szenario“ ausgeschlossen werden, also das Abschalten von Diensten auf politischen Druck. „Wir können alles auf unbegrenzte Zeit weiterbetreiben und können auch Software im Extremfall selbst weiterentwickeln“, sagte Michael Hanisch, Technologiechef bei AWS Deutschland. Eine aktuelle Kopie der Quellcodes werde in hiesigen Rechenzentren gespeichert. Die Programme könnten in den europäischen AWS-Entwicklungszentren bei Bedarf gewartet oder ergänzt werden.</p>
+</blockquote>
+<p>Ich bin weiterhin skeptisch gegenüber den vermeintlich souveränen Lösungen der US-Konzerne. Zwar ist davon auszugehen, dass AWS Deutschland über ausreichend Personal und Fachwissen verfügt, um ein solches Angebot weiterzuentwickeln. Offen bleibt in der Berichterstattung jedoch eine zentrale Frage: Wie aktuell ist die zugrunde liegende Kopie des Quellcodes überhaupt? Sollte im Ernstfall auf Basis einer stark veralteten Version weitergearbeitet werden müssen, wäre damit wenig gewonnen. Im folgenden Zitat wird meine Skepsis erneut unterstrichen.</p>
+<blockquote>
+<p>Durch die deutschen Gesellschaften soll auch der Zugriff von US-Behörden auf Grundlage des Cloud Acts erschwert werden. „Alle Anfragen von Gerichten werden innerhalb der EU beantwortet“, sagt Hanisch. Damit sei man nur an EU-Recht gebunden und die Haftungsfrage in Streitfällen anders. Der AWS-Manager weist aber auch darauf hin, dass auf Grundlage des Cloud Acts noch nie Daten von Kunden außerhalb der USA herausgeben werden mussten – zumindest seit dem Jahr 2020, in dem entsprechende Dokumentationen begonnen wurden.</p>
+</blockquote>
+<p>Beim Lesen entsteht der Eindruck, dass selbst der Autor nicht davon ausgeht, die souveräne deutsche Amazon-Cloud sei tatsächlich vor dem Cloud Act geschützt. Schließlich ist lediglich davon die Rede, der Zugriff werde erschwert, nicht ausgeschlossen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Reichweite der US-Gesetze</title>
+      <link>https://maik.io/notes/2025-12-11-reichweite-der-us-gesetze/</link>
+      <pubDate>Thu, 11 Dec 2025 07:17:56 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-12-11-reichweite-der-us-gesetze/</guid>
+      <description>&lt;p&gt;Stefan Krempl schreibt in »&lt;a href=&#34;https://www.heise.de/news/Gutachten-US-Behoerden-haben-weitreichenden-Zugriff-auf-europaeische-Cloud-Daten-11111043.html?seite=all&#34; title=&#34;Gutachten: US-Behörden haben weitreichenden Zugriff auf europäische Cloud-Daten&#34; target=&#34;_blank&#34; &gt;Gutachten: US-Behörden haben weitreichenden Zugriff auf europäische Cloud-Daten&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Die Reichweite der US-Gesetze endet hier jedoch nicht. Die Jurisdiktion der Vereinigten Staaten kann laut dem Gutachten nicht nur europäische Tochtergesellschaften US-amerikanischer Unternehmen erfassen. Sie hat auch das Potenzial, rein europäische Unternehmen zu treffen, sofern diese relevante geschäftliche Verbindungen in die USA unterhalten. Damit wird die Gefahr eines indirekten oder direkten Datenzugriffs auf einen weiten Kreis von Unternehmen ausgedehnt, die im europäischen Binnenmarkt operieren.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Stefan Krempl schreibt in »<a href="https://www.heise.de/news/Gutachten-US-Behoerden-haben-weitreichenden-Zugriff-auf-europaeische-Cloud-Daten-11111043.html?seite=all" title="Gutachten: US-Behörden haben weitreichenden Zugriff auf europäische Cloud-Daten" target="_blank" >Gutachten: US-Behörden haben weitreichenden Zugriff auf europäische Cloud-Daten</a>« für heise.de:</p>
+<blockquote>
+<p>Die Reichweite der US-Gesetze endet hier jedoch nicht. Die Jurisdiktion der Vereinigten Staaten kann laut dem Gutachten nicht nur europäische Tochtergesellschaften US-amerikanischer Unternehmen erfassen. Sie hat auch das Potenzial, rein europäische Unternehmen zu treffen, sofern diese relevante geschäftliche Verbindungen in die USA unterhalten. Damit wird die Gefahr eines indirekten oder direkten Datenzugriffs auf einen weiten Kreis von Unternehmen ausgedehnt, die im europäischen Binnenmarkt operieren.</p>
+</blockquote>
+<p>Golem berichtet in »<a href="https://www.golem.de/news/bundesinnenministerium-fuer-us-zugriff-auf-deutsche-firmen-genuegt-us-niederlassung-2512-203104.html" target="_blank" >Bundesinnenministerium: Für US-Zugriff auf deutsche Firmen genügt US-Niederlassung</a>« ebenfalls und etwas ausführlicher.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>3,5 Milliarden</title>
+      <link>https://maik.io/notes/2025-11-18-3-5-milliarden/</link>
+      <pubDate>Tue, 18 Nov 2025 21:33:08 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-11-18-3-5-milliarden/</guid>
+      <description>&lt;p&gt;Ob Meta aus dem Datenmissbrauch durch Cambridge Analytica auf Facebook gelernt hat, lässt sich klar verneinen. Das Unternehmen ermöglicht weiterhin das massenhafte Abrufen von Nutzerdaten über eigene, von Meta bereitgestellte APIs.&lt;/p&gt;
+&lt;p&gt;Daniel AJ Sokolov schreibt in »&lt;a href=&#34;https://www.heise.de/news/3-5-Milliarden-Konten-Komplettes-Whatsapp-Verzeichnis-abgerufen-und-ausgewertet-11082660.html?seite=all&#34; title=&#34;3,5 Milliarden User: Gesamtes WhatsApp-Verzeichnis abgeschnorchelt&#34; target=&#34;_blank&#34; &gt;3,5 Milliarden User: Gesamtes WhatsApp-Verzeichnis abgeschnorchelt&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Das gesamte Mitgliederverzeichnis von WhatsApp stand online ungeschützt zum Abruf bereit. Österreichische Forscher konnten sich deshalb alle Telefonnummern und weitere Profildaten – darunter öffentliche Schlüssel – herunterladen, ohne auf ein Hindernis zu stoßen. Sie fanden mehr als 3,5 Milliarden Konten. Gemessen an der Zahl Betroffener ist es der wohl größte Datenabfluss aller Zeiten.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Ob Meta aus dem Datenmissbrauch durch Cambridge Analytica auf Facebook gelernt hat, lässt sich klar verneinen. Das Unternehmen ermöglicht weiterhin das massenhafte Abrufen von Nutzerdaten über eigene, von Meta bereitgestellte APIs.</p>
+<p>Daniel AJ Sokolov schreibt in »<a href="https://www.heise.de/news/3-5-Milliarden-Konten-Komplettes-Whatsapp-Verzeichnis-abgerufen-und-ausgewertet-11082660.html?seite=all" title="3,5 Milliarden User: Gesamtes WhatsApp-Verzeichnis abgeschnorchelt" target="_blank" >3,5 Milliarden User: Gesamtes WhatsApp-Verzeichnis abgeschnorchelt</a>« für heise.de:</p>
+<blockquote>
+<p>Das gesamte Mitgliederverzeichnis von WhatsApp stand online ungeschützt zum Abruf bereit. Österreichische Forscher konnten sich deshalb alle Telefonnummern und weitere Profildaten – darunter öffentliche Schlüssel – herunterladen, ohne auf ein Hindernis zu stoßen. Sie fanden mehr als 3,5 Milliarden Konten. Gemessen an der Zahl Betroffener ist es der wohl größte Datenabfluss aller Zeiten.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Nicht die Postleitzahl des Rechenzentrums</title>
+      <link>https://maik.io/notes/2025-10-07-nicht-die-postleitzahl-des-rechenzentrums/</link>
+      <pubDate>Tue, 07 Oct 2025 06:10:29 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-10-07-nicht-die-postleitzahl-des-rechenzentrums/</guid>
+      <description>&lt;p&gt;Elias Schneider schreibt in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/digitale-souveraenitaet-ist-kein-selbstlaeufer&#34; title=&#34;Verschlüsselung und Datensicherheit: Digitale Souveränität ist kein Selbstläufer - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;Verschlüsselung und Datensicherheit: Digitale Souveränität ist kein Selbstläufer&lt;/a&gt;« für tagesspiegel.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Server können mitten in Deutschland stehen und dennoch außerhalb unserer Kontrolle sein. Zwar gilt auf Servern in Europa europäisches Datenschutzrecht, gleichzeitig aber greifen extraterritoriale Vorschriften wie der US Cloud Act oder Chinas Data Security Law. Sie verpflichten Anbieter, auf Anforderung der eigenen Behörden Daten herauszugeben, inklusive der Schlüssel, wenn diese beim Anbieter liegen. So entsteht eine paradoxe Situation: Die Daten stehen in Frankfurt oder Paris, aber die Kontrolle darüber kann in Washington oder Peking liegen. Das Problem ist nicht die Postleitzahl des Rechenzentrums, sondern fehlende technische Selbstbestimmung.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Elias Schneider schreibt in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/digitale-souveraenitaet-ist-kein-selbstlaeufer" title="Verschlüsselung und Datensicherheit: Digitale Souveränität ist kein Selbstläufer - Tagesspiegel Background" target="_blank" >Verschlüsselung und Datensicherheit: Digitale Souveränität ist kein Selbstläufer</a>« für tagesspiegel.de:</p>
+<blockquote>
+<p>Server können mitten in Deutschland stehen und dennoch außerhalb unserer Kontrolle sein. Zwar gilt auf Servern in Europa europäisches Datenschutzrecht, gleichzeitig aber greifen extraterritoriale Vorschriften wie der US Cloud Act oder Chinas Data Security Law. Sie verpflichten Anbieter, auf Anforderung der eigenen Behörden Daten herauszugeben, inklusive der Schlüssel, wenn diese beim Anbieter liegen. So entsteht eine paradoxe Situation: Die Daten stehen in Frankfurt oder Paris, aber die Kontrolle darüber kann in Washington oder Peking liegen. Das Problem ist nicht die Postleitzahl des Rechenzentrums, sondern fehlende technische Selbstbestimmung.</p>
+</blockquote>
+<p>Starke Zusammenfassung, und auch die Schlussworte treffen genau ins Schwarze.</p>
+<blockquote>
+<p>Digitale Souveränität ist kein politisches Schlagwort, sondern ein technischer Zustand. Sie entsteht nicht durch Standortpolitik, sondern durch Verschlüsselung, offene Standards und den Mut, eigene Lösungen einzusetzen.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Yes</title>
+      <link>https://maik.io/notes/2025-08-17-yes/</link>
+      <pubDate>Sun, 17 Aug 2025 18:03:52 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-08-17-yes/</guid>
+      <description>&lt;p&gt;Alexander Rudolph schreibt in »&lt;a href=&#34;https://www.digitaljournal.com/tech-science/microsoft-says-u-s-law-takes-precedence-over-canadian-data-sovereignty/article&#34; title=&#34;Microsoft says U.S. law takes precedence over Canadian data sovereignty&#34; target=&#34;_blank&#34; &gt;Microsoft says U.S. law takes precedence over Canadian data sovereignty&lt;/a&gt;« für digitaljournal.com:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;Does this affect the federal government and military?&lt;/strong&gt;
+Yes.&lt;/p&gt;
+&lt;p&gt;It appears that it does not matter if the target is an individual, organization, or government. As long as the legal request is considered valid in the United States, the target or location of the data does not matter.&lt;/p&gt;
+&lt;p&gt;As an example, the Department of National Defence and Canadian Armed Forces make significant use of Microsoft 365. They have their own defence-tailored instance called Defence 365, which serves as a common cloud infrastructure for collaboration across DND/CAF, with stakeholders and other government departments.&lt;/p&gt;
+&lt;p&gt;In theory, any data on or using Microsoft or a U.S.-based organization’s products and infrastructure which is not isolated from the Internet could be subpoenaed by the United States government.&lt;/p&gt;
+&lt;p&gt;The current United States administration has shown to base a significant amount of its foreign and economic policy on dubious or false pretenses with little basis in rational, informed evidence or reality. As a result, we cannot expect that all legal requests received by Microsoft or other tech giants will be evidence-based or rational.&lt;/p&gt;
+&lt;p&gt;Thus, this revelation represents a significant risk to the Government of Canada and its military.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Alexander Rudolph schreibt in »<a href="https://www.digitaljournal.com/tech-science/microsoft-says-u-s-law-takes-precedence-over-canadian-data-sovereignty/article" title="Microsoft says U.S. law takes precedence over Canadian data sovereignty" target="_blank" >Microsoft says U.S. law takes precedence over Canadian data sovereignty</a>« für digitaljournal.com:</p>
+<blockquote>
+<p><strong>Does this affect the federal government and military?</strong>
+Yes.</p>
+<p>It appears that it does not matter if the target is an individual, organization, or government. As long as the legal request is considered valid in the United States, the target or location of the data does not matter.</p>
+<p>As an example, the Department of National Defence and Canadian Armed Forces make significant use of Microsoft 365. They have their own defence-tailored instance called Defence 365, which serves as a common cloud infrastructure for collaboration across DND/CAF, with stakeholders and other government departments.</p>
+<p>In theory, any data on or using Microsoft or a U.S.-based organization’s products and infrastructure which is not isolated from the Internet could be subpoenaed by the United States government.</p>
+<p>The current United States administration has shown to base a significant amount of its foreign and economic policy on dubious or false pretenses with little basis in rational, informed evidence or reality. As a result, we cannot expect that all legal requests received by Microsoft or other tech giants will be evidence-based or rational.</p>
+<p>Thus, this revelation represents a significant risk to the Government of Canada and its military.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>access to keys</title>
+      <link>https://maik.io/notes/2025-07-22-access-to-keys/</link>
+      <pubDate>Tue, 22 Jul 2025 07:54:03 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-07-22-access-to-keys/</guid>
+      <description>&lt;p&gt;Ellen Nakashima, Yvonne Wingett Sanchez und Joseph Menn schreiben in »&lt;a href=&#34;https://www.washingtonpost.com/technology/2025/07/20/microsoft-sharepoint-hack/&#34; title=&#34;Global hack on Microsoft product hits U.S., state agencies, researchers say - The Washington Post&#34; target=&#34;_blank&#34; &gt;Global hack on Microsoft product hits U.S., state agencies, researchers say&lt;/a&gt;« für washingtonpost.com:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;What’s also alarming, researchers said, is that the hackers have gained access to keys that may allow them to regain entry even after a system is patched.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Mal wieder wurde eine Sicherheitslücke in Microsofts Software ausgenutzt. Und natürlich gilt: Kein System ist völlig sicher. Aber wenn fast alle dieselbe Software verwenden, wird aus einem Fehler ein flächendeckendes Risiko. Genau das ist bei Microsoft Office, Sharepoint oder Windows der Fall.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Ellen Nakashima, Yvonne Wingett Sanchez und Joseph Menn schreiben in »<a href="https://www.washingtonpost.com/technology/2025/07/20/microsoft-sharepoint-hack/" title="Global hack on Microsoft product hits U.S., state agencies, researchers say - The Washington Post" target="_blank" >Global hack on Microsoft product hits U.S., state agencies, researchers say</a>« für washingtonpost.com:</p>
+<blockquote>
+<p>What’s also alarming, researchers said, is that the hackers have gained access to keys that may allow them to regain entry even after a system is patched.</p>
+</blockquote>
+<p>Mal wieder wurde eine Sicherheitslücke in Microsofts Software ausgenutzt. Und natürlich gilt: Kein System ist völlig sicher. Aber wenn fast alle dieselbe Software verwenden, wird aus einem Fehler ein flächendeckendes Risiko. Genau das ist bei Microsoft Office, Sharepoint oder Windows der Fall.</p>
+<p>Dass eine so dominante Software ein Sicherheitsproblem darstellt, ist kein Zufall, sondern eine direkte Folge der Marktkonzentration. Ein Monokultur-System ist effizient, aber fragil. Microsofts Stellung auf dem Markt ist nicht Ergebnis überlegener Technik, sondern jahrzehntelanger Abhängigkeiten.</p>
+<p>Digitale Souveränität beginnt mit Vielfalt. Wer ernsthaft über Sicherheit spricht, muss auch über Alternativen sprechen und sie einsetzen. Denn nur ein diverser Markt erschwert Angriffe wirklich.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Verschlüsselung temporär aufbrechen</title>
+      <link>https://maik.io/notes/2025-07-19-verschluesselung-temporaer-aufbrechen/</link>
+      <pubDate>Sat, 19 Jul 2025 19:42:05 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-07-19-verschluesselung-temporaer-aufbrechen/</guid>
+      <description>&lt;p&gt;Heute habe ich etwas Neues gelernt. CDN-Anbieter können verschlüsselte Verbindungen öffnen.&lt;/p&gt;
+&lt;p&gt;Katharina M. Schwarz schreibt in »&lt;a href=&#34;https://www.egovernment.de/unsere-daten-sind-ein-koffer-doch-wer-hat-den-schluessel-a-25c967c60fce0b78455d32a6c73aed83/&#34; title=&#34;Unsere Daten sind ein Koffer – doch wer hat den Schlüssel?&#34; target=&#34;_blank&#34; &gt;Unsere Daten sind ein Koffer – doch wer hat den Schlüssel?&lt;/a&gt;« für egovernment.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Damit Content Delivery Networks (CDNs) oder Schutzsysteme für Webapplikationen Angriffe im verschlüsselten Datenverkehr abwehren können, müssen sie die Verschlüsselung temporär aufbrechen. Nur so können die Dienste erkennen, ob eine eingehende Datenanfrage schädlich ist oder nicht. Dafür dekodiert der Anbieter den Datenstrom – mit einem Zertifikatsschlüssel, den er zuvor vom Seitenbetreiber erhalten hat. Dieser Vorgang nennt sich SSL/TLS-Terminierung.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Heute habe ich etwas Neues gelernt. CDN-Anbieter können verschlüsselte Verbindungen öffnen.</p>
+<p>Katharina M. Schwarz schreibt in »<a href="https://www.egovernment.de/unsere-daten-sind-ein-koffer-doch-wer-hat-den-schluessel-a-25c967c60fce0b78455d32a6c73aed83/" title="Unsere Daten sind ein Koffer – doch wer hat den Schlüssel?" target="_blank" >Unsere Daten sind ein Koffer – doch wer hat den Schlüssel?</a>« für egovernment.de:</p>
+<blockquote>
+<p>Damit Content Delivery Networks (CDNs) oder Schutzsysteme für Webapplikationen Angriffe im verschlüsselten Datenverkehr abwehren können, müssen sie die Verschlüsselung temporär aufbrechen. Nur so können die Dienste erkennen, ob eine eingehende Datenanfrage schädlich ist oder nicht. Dafür dekodiert der Anbieter den Datenstrom – mit einem Zertifikatsschlüssel, den er zuvor vom Seitenbetreiber erhalten hat. Dieser Vorgang nennt sich SSL/TLS-Terminierung.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Fehlende Transparenz beim Schutz</title>
+      <link>https://maik.io/notes/2025-06-23-fehlende-transparenz-beim-schutz/</link>
+      <pubDate>Mon, 23 Jun 2025 19:22:33 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-06-23-fehlende-transparenz-beim-schutz/</guid>
+      <description>&lt;p&gt;Malte Kirchner schreibt in »&lt;a href=&#34;https://www.heise.de/news/WhatsApp-Verbot-US-Kongressmitarbeiter-muessen-den-Messenger-loeschen-10456589.html?seite=all&#34; target=&#34;_blank&#34; &gt;Kein WhatsApp mehr: US-Kongressmitarbeiter müssen den Messenger wechseln&lt;/a&gt;«:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;In der Begründung führt das Office of Cybersecurity drei zentrale Kritikpunkte an: die fehlende Transparenz beim Schutz von Nutzerdaten, das Fehlen einer Verschlüsselung gespeicherter Daten sowie potenzielle Sicherheitsrisiken bei der Verwendung der Anwendung.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Selbst die US-Regierung misstraut Big Tech. Warum vertrauen wir ihnen eigentlich noch?&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Malte Kirchner schreibt in »<a href="https://www.heise.de/news/WhatsApp-Verbot-US-Kongressmitarbeiter-muessen-den-Messenger-loeschen-10456589.html?seite=all" target="_blank" >Kein WhatsApp mehr: US-Kongressmitarbeiter müssen den Messenger wechseln</a>«:</p>
+<blockquote>
+<p>In der Begründung führt das Office of Cybersecurity drei zentrale Kritikpunkte an: die fehlende Transparenz beim Schutz von Nutzerdaten, das Fehlen einer Verschlüsselung gespeicherter Daten sowie potenzielle Sicherheitsrisiken bei der Verwendung der Anwendung.</p>
+</blockquote>
+<p>Selbst die US-Regierung misstraut Big Tech. Warum vertrauen wir ihnen eigentlich noch?</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Unverzichtbares Fundament</title>
+      <link>https://maik.io/notes/2025-06-16-unverzichtbares-fundament/</link>
+      <pubDate>Mon, 16 Jun 2025 19:55:00 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-06-16-unverzichtbares-fundament/</guid>
+      <description>&lt;p&gt;erdgeist schreibt in »&lt;a href=&#34;https://www.ccc.de/de/updates/2025/ccc-fordert-von-dobrindt-klare-kante-gegen-chatkontrolle&#34; title=&#34;CCC fordert von Dobrindt klare Kante gegen Chatkontrolle&#34; target=&#34;_blank&#34; &gt;CCC fordert von Dobrindt klare Kante gegen Chatkontrolle&lt;/a&gt;«:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Die Ende-zu-Ende-Verschlüsselung ist ein unverzichtbares Fundament für die digitale Sicherheit. Sie schützt die vertrauliche Kommunikation aller Menschen, Unternehmen und Behörden und sichert die Integrität demokratischer Institutionen. Wer die Verschlüsselung absichtlich schwächt, untergräbt das Vertrauen in digitale Infrastrukturen – und öffnet Angriffsvektoren für staatliche und kriminelle Akteure.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>erdgeist schreibt in »<a href="https://www.ccc.de/de/updates/2025/ccc-fordert-von-dobrindt-klare-kante-gegen-chatkontrolle" title="CCC fordert von Dobrindt klare Kante gegen Chatkontrolle" target="_blank" >CCC fordert von Dobrindt klare Kante gegen Chatkontrolle</a>«:</p>
+<blockquote>
+<p>Die Ende-zu-Ende-Verschlüsselung ist ein unverzichtbares Fundament für die digitale Sicherheit. Sie schützt die vertrauliche Kommunikation aller Menschen, Unternehmen und Behörden und sichert die Integrität demokratischer Institutionen. Wer die Verschlüsselung absichtlich schwächt, untergräbt das Vertrauen in digitale Infrastrukturen – und öffnet Angriffsvektoren für staatliche und kriminelle Akteure.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Bullshit-Bingo-Republik</title>
+      <link>https://maik.io/notes/2025-03-28-bullshit-bingo-republik/</link>
+      <pubDate>Fri, 28 Mar 2025 21:35:19 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-03-28-bullshit-bingo-republik/</guid>
+      <description>&lt;p&gt;Falk Steiner schreibt in »&lt;a href=&#34;https://www.heise.de/meinung/Kommentar-zur-Schwarz-Roten-Digitalpolitik-Bullshit-Bingo-reloadad-10331650.html?seite=all&#34; title=&#34;Kommentar zur Schwarz-Roten Digitalpolitik: Bullshit-Bingo reloaded&#34; target=&#34;_blank&#34; &gt;Kommentar zur Schwarz-Roten Digitalpolitik: Bullshit-Bingo reloaded&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Statt echter Digitalpolitik segelt Deutschland mit Schwarz-Rot weiter durch die Bullshit-Bingo-Republik der Reallabor-Leuchttürme.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Falk Steiner schreibt in »<a href="https://www.heise.de/meinung/Kommentar-zur-Schwarz-Roten-Digitalpolitik-Bullshit-Bingo-reloadad-10331650.html?seite=all" title="Kommentar zur Schwarz-Roten Digitalpolitik: Bullshit-Bingo reloaded" target="_blank" >Kommentar zur Schwarz-Roten Digitalpolitik: Bullshit-Bingo reloaded</a>« für heise.de:</p>
+<blockquote>
+<p>Statt echter Digitalpolitik segelt Deutschland mit Schwarz-Rot weiter durch die Bullshit-Bingo-Republik der Reallabor-Leuchttürme.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Open-Source-Anteil von 50%</title>
+      <link>https://maik.io/notes/2025-03-25-open-source-anteil-von-50-prozent/</link>
+      <pubDate>Tue, 25 Mar 2025 19:52:07 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-03-25-open-source-anteil-von-50-prozent/</guid>
+      <description>&lt;p&gt;Ingo Dachwitz, Chris Köver und Daniel Leisegang schreiben in »&lt;a href=&#34;https://netzpolitik.org/2025/koalitionsverhandlungen-wo-union-und-spd-bei-der-digitalpolitik-streiten/&#34; title=&#34;Koalitionsverhandlungen: Wo Union und SPD bei der Digitalpolitik streiten&#34; target=&#34;_blank&#34; &gt;Koalitionsverhandlungen: Wo Union und SPD bei der Digitalpolitik streiten&lt;/a&gt;« für netzpolitik.org:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Bei IT-Sicherheit und Open Source will die SPD offenbar ambitioniertere Ziele festlegen, als es der Union lieb ist. So wollen die Sozialdemokrat:innen bei der Bundes-IT gerne „bis 2029 einen Open-Source-Anteil von 50%&amp;quot; erreichen, während die Union nur vage über „ambitionierte Zielmarken&amp;quot; schreiben will.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Ingo Dachwitz, Chris Köver und Daniel Leisegang schreiben in »<a href="https://netzpolitik.org/2025/koalitionsverhandlungen-wo-union-und-spd-bei-der-digitalpolitik-streiten/" title="Koalitionsverhandlungen: Wo Union und SPD bei der Digitalpolitik streiten" target="_blank" >Koalitionsverhandlungen: Wo Union und SPD bei der Digitalpolitik streiten</a>« für netzpolitik.org:</p>
+<blockquote>
+<p>Bei IT-Sicherheit und Open Source will die SPD offenbar ambitioniertere Ziele festlegen, als es der Union lieb ist. So wollen die Sozialdemokrat:innen bei der Bundes-IT gerne „bis 2029 einen Open-Source-Anteil von 50%&quot; erreichen, während die Union nur vage über „ambitionierte Zielmarken&quot; schreiben will.</p>
+</blockquote>
+<p>In der Tat wäre das ein ehrgeiziges Ziel und wahrscheinlich nicht bis 2029 erreichbar. Zukünftige Themen liegen der Union ohnehin nicht besonders.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Autarkie ist dafür nicht notwendig</title>
+      <link>https://maik.io/notes/2025-03-21-autarkie-ist-dafuer-nicht-notwendig/</link>
+      <pubDate>Fri, 21 Mar 2025 19:47:39 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-03-21-autarkie-ist-dafuer-nicht-notwendig/</guid>
+      <description>&lt;p&gt;Das Bundesamt für Sicherheit in der Informationstechnik macht in seiner &lt;a href=&#34;https://www.bsi.bund.de/DE/Service-Navi/Presse/Alle-Meldungen-News/Blog/Digitale_Souveraenitaet_250319.html&#34; title=&#34;BSI - Presse - Positionierung des BSI zu Digitaler Souveränität in Zeiten von Cyber Dominance&#34; target=&#34;_blank&#34; &gt;Presseerklärung&lt;/a&gt; deutlich, dass es Cybersicherheit als Voraussetzung staatlicher Handlungsfähigkeit und digitaler Souveränität versteht. Es beschreibt eine neue Bedrohungslage, die aus der technischen Kontrolle und dem Datenzugriff digitaler Produkte und Dienste entsteht, die überwiegend von außereuropäischen Anbietern stammen. Daraus leitet das Amt den Auftrag ab, Technologien verlässlich bewertbar zu machen, verbindliche Anforderungen festzulegen und deren Einhaltung zu kontrollieren. Ziel ist es, internationale Produkte weiterhin nutzen zu können, ohne unkontrollierte Einflussnahme oder den Abfluss sensibler Daten zuzulassen. Das BSI sieht seine Rolle dabei nicht als Beschaffer, sondern als prüfende und normsetzende Instanz. Es will die Grundlage für souveräne Entscheidungen in Verwaltung, Wirtschaft und Gesellschaft schaffen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Das Bundesamt für Sicherheit in der Informationstechnik macht in seiner <a href="https://www.bsi.bund.de/DE/Service-Navi/Presse/Alle-Meldungen-News/Blog/Digitale_Souveraenitaet_250319.html" title="BSI - Presse - Positionierung des BSI zu Digitaler Souveränität in Zeiten von Cyber Dominance" target="_blank" >Presseerklärung</a> deutlich, dass es Cybersicherheit als Voraussetzung staatlicher Handlungsfähigkeit und digitaler Souveränität versteht. Es beschreibt eine neue Bedrohungslage, die aus der technischen Kontrolle und dem Datenzugriff digitaler Produkte und Dienste entsteht, die überwiegend von außereuropäischen Anbietern stammen. Daraus leitet das Amt den Auftrag ab, Technologien verlässlich bewertbar zu machen, verbindliche Anforderungen festzulegen und deren Einhaltung zu kontrollieren. Ziel ist es, internationale Produkte weiterhin nutzen zu können, ohne unkontrollierte Einflussnahme oder den Abfluss sensibler Daten zuzulassen. Das BSI sieht seine Rolle dabei nicht als Beschaffer, sondern als prüfende und normsetzende Instanz. Es will die Grundlage für souveräne Entscheidungen in Verwaltung, Wirtschaft und Gesellschaft schaffen.</p>
+<p>Digitale Souveränität versteht das BSI dabei nicht als Frage von Herkunft oder Besitz von Technologie, sondern als Fähigkeit zur Kontrolle. Souverän ist, wer digitale Systeme selbstbestimmt, sicher und dauerhaft steuern kann. Maßgeblich sind die technische Kontrolle über Funktionen, Updates und Daten sowie die Möglichkeit, Einflussnahme durch Dritte auszuschließen. Autarkie ist dafür nicht notwendig. Es genügt, internationale Produkte so einzubinden, dass Steuerung, Transparenz und Schutz vor Datenabfluss gewährleistet sind. Digitale Souveränität ist damit eine Frage überprüfbarer Sicherheitsmechanismen und verfügbarer Handlungsoptionen, nicht der nationalen Herkunft der eingesetzten Technologie.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Schon lange</title>
+      <link>https://maik.io/notes/2025-03-18-schon-lange/</link>
+      <pubDate>Tue, 18 Mar 2025 21:31:25 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-03-18-schon-lange/</guid>
+      <description>&lt;p&gt;Susanne Ehneß schreibt in »&lt;a href=&#34;https://www.egovernment.de/bsi-und-schwarz-digits-arbeiten-zusammen-a-79b02d9d56e3e23496a598ec27696b0e/&#34; title=&#34;BSI und Schwarz Digits arbeiten zusammen&#34; target=&#34;_blank&#34; &gt;BSI und Schwarz Digits arbeiten zusammen&lt;/a&gt;« für egovernment.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Mit STACKIT von Schwarz Digits haben wir einen Kooperationspartner an unserer Seite, der das Thema Souveränität schon lange erfolgreich und zuverlässig adressiert&amp;quot;, erläutert Plattner.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Lange ist dabei sehr relativ.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Susanne Ehneß schreibt in »<a href="https://www.egovernment.de/bsi-und-schwarz-digits-arbeiten-zusammen-a-79b02d9d56e3e23496a598ec27696b0e/" title="BSI und Schwarz Digits arbeiten zusammen" target="_blank" >BSI und Schwarz Digits arbeiten zusammen</a>« für egovernment.de:</p>
+<blockquote>
+<p>Mit STACKIT von Schwarz Digits haben wir einen Kooperationspartner an unserer Seite, der das Thema Souveränität schon lange erfolgreich und zuverlässig adressiert&quot;, erläutert Plattner.</p>
+</blockquote>
+<p>Lange ist dabei sehr relativ.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Nachfrage mangelt</title>
+      <link>https://maik.io/notes/2025-03-12-nachfrage-mangelt/</link>
+      <pubDate>Wed, 12 Mar 2025 20:49:33 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-03-12-nachfrage-mangelt/</guid>
+      <description>&lt;p&gt;Vas Panagiotopoulos schreibt in »&lt;a href=&#34;https://www.euractiv.de/section/innovation/interview/proton-ceo-tech-sovereignty-requires-demand-for-european-services/&#34; title=&#34;Proton CEO: Europas technologische Unabhängigkeit erfordert europäische Nachfrage&#34; target=&#34;_blank&#34; &gt;Proton CEO: Europas technologische Unabhängigkeit erfordert europäische Nachfrage&lt;/a&gt;« für euractiv.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Unser Problem hier in Europa ist nicht, dass es uns an Angebot fehlt. Unser Problem ist, dass es uns an Nachfrage mangelt. Amerikanische Unternehmen können die gleiche Leistung auch billiger anbieten. Wir müssen eine Nachfrage nach europäischen Produkten schaffen. Wenn es eine Nachfrage nach europäischen Produkten gibt, werden die Unternehmen anfangen, erfolgreich zu sein. Sie werden anfangen, höhere Einnahmen zu erzielen und Investitionen anzuziehen.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Vas Panagiotopoulos schreibt in »<a href="https://www.euractiv.de/section/innovation/interview/proton-ceo-tech-sovereignty-requires-demand-for-european-services/" title="Proton CEO: Europas technologische Unabhängigkeit erfordert europäische Nachfrage" target="_blank" >Proton CEO: Europas technologische Unabhängigkeit erfordert europäische Nachfrage</a>« für euractiv.de:</p>
+<blockquote>
+<p>Unser Problem hier in Europa ist nicht, dass es uns an Angebot fehlt. Unser Problem ist, dass es uns an Nachfrage mangelt. Amerikanische Unternehmen können die gleiche Leistung auch billiger anbieten. Wir müssen eine Nachfrage nach europäischen Produkten schaffen. Wenn es eine Nachfrage nach europäischen Produkten gibt, werden die Unternehmen anfangen, erfolgreich zu sein. Sie werden anfangen, höhere Einnahmen zu erzielen und Investitionen anzuziehen.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Verliert die Kontrolle</title>
+      <link>https://maik.io/notes/2025-03-11-verliert-die-kontrolle/</link>
+      <pubDate>Tue, 11 Mar 2025 08:31:39 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-03-11-verliert-die-kontrolle/</guid>
+      <description>&lt;p&gt;Josefine Kulbatzki schreibt in &lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/vermeintliche-sicherheit-durch-vorratsdatenspeicherung-und-hintertueren&#34; title=&#34;Vermeintliche Sicherheit durch Vorratsdatenspeicherung und Hintertüren - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;Vermeintliche Sicherheit durch Vorratsdatenspeicherung und Hintertüren&lt;/a&gt; für tagesspiegel.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Die Digitalexpertinnen und Digitalexperten des Cep bewerten die Entwicklungen kritisch. Durch den Ansatz seien die Grundrechte und der Datenschutz in Europa gefährdet, außerdem würde durch Lücken allgemein die Cybersicherheit geschwächt. „Wer einmal eine Hintertür einbaut, verliert die Kontrolle darüber, wer sie nutzt“, sagt Anselm Küsters.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Josefine Kulbatzki schreibt in <a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/vermeintliche-sicherheit-durch-vorratsdatenspeicherung-und-hintertueren" title="Vermeintliche Sicherheit durch Vorratsdatenspeicherung und Hintertüren - Tagesspiegel Background" target="_blank" >Vermeintliche Sicherheit durch Vorratsdatenspeicherung und Hintertüren</a> für tagesspiegel.de:</p>
+<blockquote>
+<p>Die Digitalexpertinnen und Digitalexperten des Cep bewerten die Entwicklungen kritisch. Durch den Ansatz seien die Grundrechte und der Datenschutz in Europa gefährdet, außerdem würde durch Lücken allgemein die Cybersicherheit geschwächt. „Wer einmal eine Hintertür einbaut, verliert die Kontrolle darüber, wer sie nutzt“, sagt Anselm Küsters.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

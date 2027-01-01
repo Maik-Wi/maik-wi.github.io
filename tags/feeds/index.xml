@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>feeds on maik.io</title>
+    <link>https://maik.io/tags/feeds/</link>
+    <description>Recent content in feeds on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Thu, 02 Jan 2025 22:44:34 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/feeds/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Open RSS</title>
+      <link>https://maik.io/notes/2025-01-02-open-rss/</link>
+      <pubDate>Thu, 02 Jan 2025 22:44:34 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-01-02-open-rss/</guid>
+      <description>&lt;p&gt;Ein neuer Dienst sorgt derzeit für Aufsehen: »&lt;a href=&#34;https://openrss.org/&#34; target=&#34;_blank&#34; &gt;Open RSS&lt;/a&gt;«. Er wurde ins Leben gerufen, um das Web zugänglicher zu machen. Der Dienst ermöglicht es, RSS-Feeds auch für Websites zu abonnieren, die von Haus aus keine Feeds anbieten. Hinter dem Service steht eine gemeinnützige Organisation, die sich durch Spenden finanziert.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Ein neuer Dienst sorgt derzeit für Aufsehen: »<a href="https://openrss.org/" target="_blank" >Open RSS</a>«. Er wurde ins Leben gerufen, um das Web zugänglicher zu machen. Der Dienst ermöglicht es, RSS-Feeds auch für Websites zu abonnieren, die von Haus aus keine Feeds anbieten. Hinter dem Service steht eine gemeinnützige Organisation, die sich durch Spenden finanziert.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

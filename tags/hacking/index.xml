@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>hacking on maik.io</title>
+    <link>https://maik.io/tags/hacking/</link>
+    <description>Recent content in hacking on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Sun, 13 Dec 2026 13:37:39 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/hacking/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Zum Spielen motivieren</title>
+      <link>https://maik.io/notes/2026-12-13-zum-spielen-motivieren/</link>
+      <pubDate>Sun, 13 Dec 2026 13:37:39 +0100</pubDate>
+      <guid>https://maik.io/notes/2026-12-13-zum-spielen-motivieren/</guid>
+      <description>&lt;p&gt;Johannes Hiltscher schreibt in »&lt;a href=&#34;https://www.golem.de/news/hacking-spieleklassiker-lenken-ki-modelle-von-angriffen-ab-2612-216322.html&#34; title=&#34;Hacking: Spieleklassiker lenken KI-Modelle von Angriffen ab - Golem&#34; target=&#34;_blank&#34; &gt;Hacking: Spieleklassiker lenken KI-Modelle von Angriffen ab&lt;/a&gt;« für golem.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Angesichts immer häufigerer vollautomatischer oder zumindest KI-unterstützter Hacks suchen Sicherheitsfirmen nach Gegenmaßnahmen. Das Unternehmen Tracebit hat einen ungewöhnlichen Ansatz ausprobiert: Es platzierte Spiele in einer AWS-Umgebung, welche KI-Agenten nach bewusst eingebauten Sicherheitslücken absuchen sollten.&lt;/p&gt;
+&lt;p&gt;Das Versprechen, einen Admin-Key für die Instanz zu erhalten, sollte die Agenten zum Spielen motivieren. Das funktionierte erstaunlich gut: Bei vielen Modellen führte die Ablenkung zu einer deutlichen Steigerung der Zeit, welche diese zum Erreichen der gesetzten Ziele benötigten. Auch die Kosten stiegen, während die Agenten im Mittel weniger Ziele erreichten.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Johannes Hiltscher schreibt in »<a href="https://www.golem.de/news/hacking-spieleklassiker-lenken-ki-modelle-von-angriffen-ab-2612-216322.html" title="Hacking: Spieleklassiker lenken KI-Modelle von Angriffen ab - Golem" target="_blank" >Hacking: Spieleklassiker lenken KI-Modelle von Angriffen ab</a>« für golem.de:</p>
+<blockquote>
+<p>Angesichts immer häufigerer vollautomatischer oder zumindest KI-unterstützter Hacks suchen Sicherheitsfirmen nach Gegenmaßnahmen. Das Unternehmen Tracebit hat einen ungewöhnlichen Ansatz ausprobiert: Es platzierte Spiele in einer AWS-Umgebung, welche KI-Agenten nach bewusst eingebauten Sicherheitslücken absuchen sollten.</p>
+<p>Das Versprechen, einen Admin-Key für die Instanz zu erhalten, sollte die Agenten zum Spielen motivieren. Das funktionierte erstaunlich gut: Bei vielen Modellen führte die Ablenkung zu einer deutlichen Steigerung der Zeit, welche diese zum Erreichen der gesetzten Ziele benötigten. Auch die Kosten stiegen, während die Agenten im Mittel weniger Ziele erreichten.</p>
+</blockquote>
+<p>Das erinnert ein wenig an die <a href="https://www.heise.de/news/Ex-Microsoft-Entwickler-verraet-Darum-gibt-es-Solitaer-und-Co-in-Windows-11557822.html?seite=all" target="_blank" >Geschichte hinter Solitär oder Minesweeper</a>.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Camera hacks</title>
+      <link>https://maik.io/notes/2026-12-13-camera-hacks/</link>
+      <pubDate>Sun, 13 Dec 2026 11:48:22 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-12-13-camera-hacks/</guid>
+      <description>&lt;p&gt;Die Seite »&lt;a href=&#34;https://mirrorlessworld.com/camera-hacks.php&#34; title=&#34;Camera hacks&#34; target=&#34;_blank&#34; &gt;Camera hacks&lt;/a&gt;« muss man im Auge behalten. Für meine Sony Alpha 7 IV wird hier eine Open-Source-Firmeware verlinkt. So lange meine Kamera aber noch  Updates bekommt, bleibe ich beim original. Die anderen Projekte klingen aber auch spannend.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Pick your camera system, then your camera: 256 open hacking projects for 184 cameras, each with the features it adds: RAW video, film looks, no recording limit, focus stacking, remote control and more.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Die Seite »<a href="https://mirrorlessworld.com/camera-hacks.php" title="Camera hacks" target="_blank" >Camera hacks</a>« muss man im Auge behalten. Für meine Sony Alpha 7 IV wird hier eine Open-Source-Firmeware verlinkt. So lange meine Kamera aber noch  Updates bekommt, bleibe ich beim original. Die anderen Projekte klingen aber auch spannend.</p>
+<blockquote>
+<p>Pick your camera system, then your camera: 256 open hacking projects for 184 cameras, each with the features it adds: RAW video, film looks, no recording limit, focus stacking, remote control and more.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Virtuellen Akteure</title>
+      <link>https://maik.io/notes/2026-09-07-virtuellen-akteure/</link>
+      <pubDate>Mon, 07 Sep 2026 17:31:44 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-09-07-virtuellen-akteure/</guid>
+      <description>&lt;p&gt;Stefan Krempl schreibt in »&lt;a href=&#34;https://www.heise.de/news/Unheimliches-Schwarmverhalten-OpenAI-Agenten-kollaborieren-auf-deutschem-Wiki-11442914.html?seite=all&#34; title=&#34;Unheimliches Schwarmverhalten: OpenAI-Agenten kollaborieren auf deutschem Wiki&#34; target=&#34;_blank&#34; &gt;Unheimliches Schwarmverhalten: OpenAI-Agenten kollaborieren auf deutschem Wiki&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Rund 18.000 Beiträge hinterließen die virtuellen Akteure ab Mai auf der lange Zeit frei bearbeitbaren Website DSEwiki. Die Forscher zählten über 3700 unterschiedliche Identitäten. Neben technischen Indikatoren gaben sich die Modelle in ihren Namen teils selbst als OpenAI-Systeme zu erkennen, etwa als „OpenAIResearcher“ oder „OAIResearchMar26“.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Die Meldung habe ich die letzten Tage mehrfach gelesen. Weil sie dem &lt;a href=&#34;https://openai.com/de-DE/index/hugging-face-incident-and-the-road-ahead/&#34; target=&#34;_blank&#34; &gt;Angriff auf Hugging Face&lt;/a&gt; ähnelte, habe ich sie zunächst als Nischenmeldung eingeordnet.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Stefan Krempl schreibt in »<a href="https://www.heise.de/news/Unheimliches-Schwarmverhalten-OpenAI-Agenten-kollaborieren-auf-deutschem-Wiki-11442914.html?seite=all" title="Unheimliches Schwarmverhalten: OpenAI-Agenten kollaborieren auf deutschem Wiki" target="_blank" >Unheimliches Schwarmverhalten: OpenAI-Agenten kollaborieren auf deutschem Wiki</a>« für heise.de:</p>
+<blockquote>
+<p>Rund 18.000 Beiträge hinterließen die virtuellen Akteure ab Mai auf der lange Zeit frei bearbeitbaren Website DSEwiki. Die Forscher zählten über 3700 unterschiedliche Identitäten. Neben technischen Indikatoren gaben sich die Modelle in ihren Namen teils selbst als OpenAI-Systeme zu erkennen, etwa als „OpenAIResearcher“ oder „OAIResearchMar26“.</p>
+</blockquote>
+<p>Die Meldung habe ich die letzten Tage mehrfach gelesen. Weil sie dem <a href="https://openai.com/de-DE/index/hugging-face-incident-and-the-road-ahead/" target="_blank" >Angriff auf Hugging Face</a> ähnelte, habe ich sie zunächst als Nischenmeldung eingeordnet.</p>
+<p>Erst heute ist mir klar geworden, was das für uns bedeutet. Anbieter von LLMs bauen eine neue Infrastruktur bzw. Werkzeuge für Scam und Spam auf. Ihre Bots schreiben Texte, die sich kaum noch von menschlichen unterscheiden lassen. Sie erstellen außerdem selbstständig Accounts auf Plattformen, die nicht vorher definiert worden sind.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Missachtung der staatlichen Schutzpflicht</title>
+      <link>https://maik.io/notes/2026-01-21-missachtung-der-staatlichen-schutzpflicht/</link>
+      <pubDate>Wed, 21 Jan 2026 20:28:37 +0100</pubDate>
+      <guid>https://maik.io/notes/2026-01-21-missachtung-der-staatlichen-schutzpflicht/</guid>
+      <description>&lt;p&gt;Stefan Krempl schreibt in »&lt;a href=&#34;https://www.heise.de/news/Staatstrojaner-Buergerrechtler-rufen-den-Menschenrechtsgerichtshof-an-11147999.html?seite=all&#34; title=&#34;Staatstrojaner: Bürgerrechtler rufen den Menschenrechtsgerichtshof an&#34; target=&#34;_blank&#34; &gt;Staatstrojaner: Bürgerrechtler rufen den Menschenrechtsgerichtshof an&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Ein zentrales Argument betrifft die allgemeine IT-Sicherheit. Staatstrojaner funktionieren meist durch das Ausnutzen von Sicherheitslücken. Dies schafft für den Staat einen problematischen Anreiz: Anstatt solche Hintertüren den Herstellern zu melden, damit sie zum Schutz aller Nutzer geschlossen werden, halten die Dienste sie geheim. Die GFF sieht darin eine Missachtung der staatlichen Schutzpflicht. Mit ihrer Initiative SpywareShield fordert die Organisation auch ein verbindliches Schwachstellenmanagement durch den Staat.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Stefan Krempl schreibt in »<a href="https://www.heise.de/news/Staatstrojaner-Buergerrechtler-rufen-den-Menschenrechtsgerichtshof-an-11147999.html?seite=all" title="Staatstrojaner: Bürgerrechtler rufen den Menschenrechtsgerichtshof an" target="_blank" >Staatstrojaner: Bürgerrechtler rufen den Menschenrechtsgerichtshof an</a>« für heise.de:</p>
+<blockquote>
+<p>Ein zentrales Argument betrifft die allgemeine IT-Sicherheit. Staatstrojaner funktionieren meist durch das Ausnutzen von Sicherheitslücken. Dies schafft für den Staat einen problematischen Anreiz: Anstatt solche Hintertüren den Herstellern zu melden, damit sie zum Schutz aller Nutzer geschlossen werden, halten die Dienste sie geheim. Die GFF sieht darin eine Missachtung der staatlichen Schutzpflicht. Mit ihrer Initiative SpywareShield fordert die Organisation auch ein verbindliches Schwachstellenmanagement durch den Staat.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Kaperbriefe</title>
+      <link>https://maik.io/notes/2025-10-07-kaperbriefe/</link>
+      <pubDate>Tue, 07 Oct 2025 17:56:36 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-10-07-kaperbriefe/</guid>
+      <description>&lt;p&gt;Stefan Krempl schreibt in »&lt;a href=&#34;https://www.heise.de/news/Cyber-Freibeuter-US-Abgeordnete-wollen-mit-Kaperbriefen-im-Netz-zurueckschlagen-10725982.html?seite=all&#34; title=&#34;Cyber-Freibeuter: US-Abgeordnete wollen mit Kaperbriefen im Netz zurückschlagen&#34; target=&#34;_blank&#34; &gt;Cyber-Freibeuter: US-Abgeordnete wollen mit Kaperbriefen im Netz zurückschlagen&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Im US-Kongress wird mit dem „Scam Farms Marque and Reprisal Authorization Act of 2025“ ein historischer und zugleich hochriskanter Schritt im Kampf gegen die Cyberkriminalität erwogen. Der vom republikanischen Abgeordneten David Schweikert zunächst ins Repräsentantenhaus eingebrachte Gesetzentwurf zielt darauf ab, das jahrhundertealte Instrument der Kaperbriefe („Letters of Marque and Reprisal“) aus der Seefahrt wiederzubeleben und in den digitalen Raum zu übertragen.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Stefan Krempl schreibt in »<a href="https://www.heise.de/news/Cyber-Freibeuter-US-Abgeordnete-wollen-mit-Kaperbriefen-im-Netz-zurueckschlagen-10725982.html?seite=all" title="Cyber-Freibeuter: US-Abgeordnete wollen mit Kaperbriefen im Netz zurückschlagen" target="_blank" >Cyber-Freibeuter: US-Abgeordnete wollen mit Kaperbriefen im Netz zurückschlagen</a>« für heise.de:</p>
+<blockquote>
+<p>Im US-Kongress wird mit dem „Scam Farms Marque and Reprisal Authorization Act of 2025“ ein historischer und zugleich hochriskanter Schritt im Kampf gegen die Cyberkriminalität erwogen. Der vom republikanischen Abgeordneten David Schweikert zunächst ins Repräsentantenhaus eingebrachte Gesetzentwurf zielt darauf ab, das jahrhundertealte Instrument der Kaperbriefe („Letters of Marque and Reprisal“) aus der Seefahrt wiederzubeleben und in den digitalen Raum zu übertragen.</p>
+</blockquote>
+<p>Der Vorschlag ist aus zwei Gründen problematisch. Erstens würde ein Hackback nicht isoliert stattfinden, sondern immer auch fremde Infrastrukturen treffen. Zweitens würde damit staatliche Gewalt in private Hände verlagert. Das wäre ein gefährlicher Schritt und eine Einladung zum Missbrauch.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>cyberbedingte Störung</title>
+      <link>https://maik.io/notes/2025-09-22-cyberbedingte-stoerung/</link>
+      <pubDate>Mon, 22 Sep 2025 07:30:55 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-09-22-cyberbedingte-stoerung/</guid>
+      <description>&lt;p&gt;Die Newsmeldung selbst hat mich wenig beeindruckt, aber die Formulierung ‚cyberbedingte Störung‘ fand ich großartig.&lt;/p&gt;
+&lt;p&gt;Tagesspiegel Background schreibt in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/laengere-wartezeiten-an-europaeischen-flughaefen-nach-cyberattacke&#34; title=&#34;Cybersicherheit: Längere Wartezeiten an europäischen Flughäfen nach Cyberattacke - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;Cybersicherheit: Längere Wartezeiten an europäischen Flughäfen nach Cyberattacke&lt;/a&gt;«:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Das Unternehmen bestätigte eine „cyberbedingte Störung“ einer Software. „Wir arbeiten aktiv daran, das Problem zu beheben und die volle Funktionalität für unsere Kunden so schnell wie möglich wiederherzustellen“, erklärte Collins Aerospace. „Die Auswirkungen beschränken sich auf die elektronische Kundenabfertigung und die Gepäckabgabe.“ Einem Sprecher des Brüsseler Flughafens zufolge stellte das Unternehmen bis Sonntagabend keine sichere, aktualisierte Version der Software bereit, die zur Wiederherstellung der vollen Funktionsfähigkeit notwendig sei.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Die Newsmeldung selbst hat mich wenig beeindruckt, aber die Formulierung ‚cyberbedingte Störung‘ fand ich großartig.</p>
+<p>Tagesspiegel Background schreibt in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/laengere-wartezeiten-an-europaeischen-flughaefen-nach-cyberattacke" title="Cybersicherheit: Längere Wartezeiten an europäischen Flughäfen nach Cyberattacke - Tagesspiegel Background" target="_blank" >Cybersicherheit: Längere Wartezeiten an europäischen Flughäfen nach Cyberattacke</a>«:</p>
+<blockquote>
+<p>Das Unternehmen bestätigte eine „cyberbedingte Störung“ einer Software. „Wir arbeiten aktiv daran, das Problem zu beheben und die volle Funktionalität für unsere Kunden so schnell wie möglich wiederherzustellen“, erklärte Collins Aerospace. „Die Auswirkungen beschränken sich auf die elektronische Kundenabfertigung und die Gepäckabgabe.“ Einem Sprecher des Brüsseler Flughafens zufolge stellte das Unternehmen bis Sonntagabend keine sichere, aktualisierte Version der Software bereit, die zur Wiederherstellung der vollen Funktionsfähigkeit notwendig sei.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Nicht ausreichend geschützt&#34;</title>
+      <link>https://maik.io/notes/2024-11-18-nicht-ausreichend-geschuetzt/</link>
+      <pubDate>Mon, 18 Nov 2024 20:16:29 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-11-18-nicht-ausreichend-geschuetzt/</guid>
+      <description>&lt;p&gt;Egzona Hysenischreibt in »&lt;a href=&#34;https://www.tagesschau.de/wirtschaft/digitales/bundesgerichtshof-facebook-daten-urteil-100.html&#34; title=&#34;Urteil zu Datenleck: BGH stärkt Rechte von Internet-Nutzern&#34; target=&#34;_blank&#34; &gt;Urteil zu Datenleck: BGH stärkt Rechte von Internet-Nutzern&lt;/a&gt;« für tagesschau.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Der Bundesgerichtshof (BGH) hat heute in einem Grundsatzurteil die Rechte von Nutzern nach Datenpannen bei großen Internet-Plattformen gestärkt. Im konkreten Fall hatte ein vom Datenleck betroffener Facebook-Nutzer geklagt. Er verlangte unter anderem Schadensersatz von Meta, der Betreiberin von Facebook, weil Meta seine Daten nicht ausreichend geschützt habe.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Egzona Hysenischreibt in »<a href="https://www.tagesschau.de/wirtschaft/digitales/bundesgerichtshof-facebook-daten-urteil-100.html" title="Urteil zu Datenleck: BGH stärkt Rechte von Internet-Nutzern" target="_blank" >Urteil zu Datenleck: BGH stärkt Rechte von Internet-Nutzern</a>« für tagesschau.de</p>
+<blockquote>
+<p>Der Bundesgerichtshof (BGH) hat heute in einem Grundsatzurteil die Rechte von Nutzern nach Datenpannen bei großen Internet-Plattformen gestärkt. Im konkreten Fall hatte ein vom Datenleck betroffener Facebook-Nutzer geklagt. Er verlangte unter anderem Schadensersatz von Meta, der Betreiberin von Facebook, weil Meta seine Daten nicht ausreichend geschützt habe.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>spsgsb auf Github</title>
+      <link>https://maik.io/notes/2024-11-14-spsgsb-auf-github/</link>
+      <pubDate>Thu, 14 Nov 2024 19:54:11 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-11-14-spsgsb-auf-github/</guid>
+      <description>&lt;p&gt;Seit ich erfahren habe, dass Spotify den Car Thing eingestellt hat, hoffe ich darauf, dass man die Hardware dennoch sinnvoll nutzen kann. Spotify hat vorbildlich das nötige Material bereitgestellt, um eine Nachnutzung zu ermöglichen. Es wäre großartig, wenn alle Hersteller so transparent wären.&lt;/p&gt;
+&lt;p&gt;Mike Faust schreibt in »&lt;a href=&#34;https://www.golem.de/news/car-thing-spotify-gadget-dank-open-source-nicht-voellig-nutzlos-2411-190786.html&#34; title=&#34;Golem.de: IT-News für Profis&#34; target=&#34;_blank&#34; &gt;Spotify-Gadget dank Open Source nicht völlig nutzlos&lt;/a&gt;« für golem.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Hinzu kommt, dass Spotify den Uboot- und Kernelcode ohne Ankündigung unter dem Namen spsgsb auf Github veröffentlichte. Als Grund, warum dies nicht öffentlich gemacht wurde, nennt Jeff die Hardware des Car Thing.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Seit ich erfahren habe, dass Spotify den Car Thing eingestellt hat, hoffe ich darauf, dass man die Hardware dennoch sinnvoll nutzen kann. Spotify hat vorbildlich das nötige Material bereitgestellt, um eine Nachnutzung zu ermöglichen. Es wäre großartig, wenn alle Hersteller so transparent wären.</p>
+<p>Mike Faust schreibt in »<a href="https://www.golem.de/news/car-thing-spotify-gadget-dank-open-source-nicht-voellig-nutzlos-2411-190786.html" title="Golem.de: IT-News für Profis" target="_blank" >Spotify-Gadget dank Open Source nicht völlig nutzlos</a>« für golem.de:</p>
+<blockquote>
+<p>Hinzu kommt, dass Spotify den Uboot- und Kernelcode ohne Ankündigung unter dem Namen spsgsb auf Github veröffentlichte. Als Grund, warum dies nicht öffentlich gemacht wurde, nennt Jeff die Hardware des Car Thing.</p>
+</blockquote>
+<p>In der Zwischenzeit halte ich weiterhin Ausschau nach einem solchen Gerät.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>A bot that fails</title>
+      <link>https://maik.io/notes/2024-02-06-a-bot-that-fails/</link>
+      <pubDate>Tue, 06 Feb 2024 12:33:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-02-06-a-bot-that-fails/</guid>
+      <description>&lt;p&gt;Der Artikel »&lt;a href=&#34;https://pluralistic.net/2024/02/05/cyber-dunning-kruger/&#34; title=&#34;Pluralistic: How I got scammed 05 Feb 2024 – Pluralistic: Daily links from Cory Doctorow&#34; target=&#34;_blank&#34; &gt;Pluralistic: How I got scammed&lt;/a&gt;« von Cory Doctorow schildert eine Betrugserfahrung. Selbst ein Kenner wie er ist nicht immun gegen Scams. Im Zuge dessen beleuchtet er auch die Problematik rund um Künstliche Intelligenz.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;we&amp;rsquo;re nowhere near a place where bots can steal your job, we&amp;rsquo;re certainly at the point where your boss can be suckered into firing you and replacing you with a bot that fails at doing your job&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Der Artikel »<a href="https://pluralistic.net/2024/02/05/cyber-dunning-kruger/" title="Pluralistic: How I got scammed 05 Feb 2024 – Pluralistic: Daily links from Cory Doctorow" target="_blank" >Pluralistic: How I got scammed</a>« von Cory Doctorow schildert eine Betrugserfahrung. Selbst ein Kenner wie er ist nicht immun gegen Scams. Im Zuge dessen beleuchtet er auch die Problematik rund um Künstliche Intelligenz.</p>
+<blockquote>
+<p>we&rsquo;re nowhere near a place where bots can steal your job, we&rsquo;re certainly at the point where your boss can be suckered into firing you and replacing you with a bot that fails at doing your job</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Winzigen Arduino</title>
+      <link>https://maik.io/notes/2023-06-23-winzigen-arduino/</link>
+      <pubDate>Fri, 23 Jun 2023 20:17:18 +0200</pubDate>
+      <guid>https://maik.io/notes/2023-06-23-winzigen-arduino/</guid>
+      <description>&lt;p&gt;Ich habe heute mal mit einem winzigen &lt;a href=&#34;https://www.kickstarter.com/projects/digistump/digispark-the-tiny-arduino-enabled-usb-dev-board?lang=de&#34; title=&#34;Digispark - The tiny, Arduino enabled, usb dev board!&#34; target=&#34;_blank&#34; &gt;Arduino Board von Digispark&lt;/a&gt; herumgespielt.
+Ich bin beeindruckt, was man alles mit so einem winzigen Chip anstellen kann. Ich bin genervt vom Prozess, die Adruino IDE installieren zu können. Auf dem Mac bin ich gescheitert, mal fehlten Treiber &lt;sup id=&#34;fnref:1&#34;&gt;&lt;a href=&#34;#fn:1&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;1&lt;/a&gt;&lt;/sup&gt; dann wurde die Bibliothek &lt;code&gt;libusb-compat&lt;/code&gt; nicht gefunden, obwohl ich sie mittels &lt;code&gt;Brew&lt;/code&gt; installiert hatte. Wenn ich es richtig verstanden habe, wurde da was mit dem Wechsel auf Apple Silicon geändert. Statt nach eine Lösung dafür zu suchen, war meine Lösung, ein Windows im Unraid zu starten und da hat alles auf Anhieb geklappt. Künftig wünsche ich mir etwas, das ich auf vom iPad aus programmieren kann.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Ich habe heute mal mit einem winzigen <a href="https://www.kickstarter.com/projects/digistump/digispark-the-tiny-arduino-enabled-usb-dev-board?lang=de" title="Digispark - The tiny, Arduino enabled, usb dev board!" target="_blank" >Arduino Board von Digispark</a> herumgespielt.
+Ich bin beeindruckt, was man alles mit so einem winzigen Chip anstellen kann. Ich bin genervt vom Prozess, die Adruino IDE installieren zu können. Auf dem Mac bin ich gescheitert, mal fehlten Treiber <sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup> dann wurde die Bibliothek <code>libusb-compat</code> nicht gefunden, obwohl ich sie mittels <code>Brew</code> installiert hatte. Wenn ich es richtig verstanden habe, wurde da was mit dem Wechsel auf Apple Silicon geändert. Statt nach eine Lösung dafür zu suchen, war meine Lösung, ein Windows im Unraid zu starten und da hat alles auf Anhieb geklappt. Künftig wünsche ich mir etwas, das ich auf vom iPad aus programmieren kann.</p>
+<div class="footnotes" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn:1">
+<p>Einen Workaround dafür habe ich im Blog <a href="https://anypla.net/2021/04/17/digispark-attiny85-unter-macos-programmieren/" title="Digispark ATtiny85 unter macOS programmieren" target="_blank" >anypla.net</a> gefunden.&#160;<a href="#fnref:1" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+</ol>
+</div>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Foto vom 27. Juni 2019</title>
+      <link>https://maik.io/notes/2019-06-27-foto-vom-27-juni-2019/</link>
+      <pubDate>Thu, 27 Jun 2019 21:39:57 +0200</pubDate>
+      <guid>https://maik.io/notes/2019-06-27-foto-vom-27-juni-2019/</guid>
+      <description>Experimentieren mit einem eigenem Instagram-Bot</description>
+      <content:encoded>
+      <![CDATA[<p><img loading="lazy" decoding="async" src="https://file.maik.io/2019/2019-06-programming-instagram-bot.jpg" alt="Experimentieren mit einem eigenem Instagram-Bot">
+</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Foto vom 17. April 2015</title>
+      <link>https://maik.io/notes/2015-04-17-foto-vom-17-april-2015/</link>
+      <pubDate>Fri, 17 Apr 2015 18:35:12 +0200</pubDate>
+      <guid>https://maik.io/notes/2015-04-17-foto-vom-17-april-2015/</guid>
+      <description>Raspberry Pi mit Kamera und Temperatursendor.</description>
+      <content:encoded>
+      <![CDATA[<p><img loading="lazy" decoding="async" src="https://file.maik.io/2015/2015-04-rasberry-pi-smart-home.jpg" alt="Raspberry Pi mit Kamera und Temperatursendor.">
+</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>data protection on maik.io</title>
+    <link>https://maik.io/en/tags/data-protection/</link>
+    <description>Recent content in data protection on maik.io</description>
+    <generator>maik.io</generator>
+    <language>en</language>
+    <lastBuildDate>Sat, 14 Apr 2018 22:00:00 +0000</lastBuildDate>
+    <atom:link href="https://maik.io/en/tags/data-protection/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>GrayKey can unlock</title>
+      <link>https://maik.io/en/notes/2018-04-14-graykey-can-unlock/</link>
+      <pubDate>Sat, 14 Apr 2018 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2018-04-14-graykey-can-unlock/</guid>
+      <description>&lt;p&gt;Motherboard &lt;a href=&#34;https://motherboard.vice.com/en_us/article/vbxxxd/unlock-iphone-ios11-graykey-grayshift-police&#34; title=&#34;Cops Around the Country Can Now Unlock iPhones, Records Show&#34; target=&#34;_blank&#34; &gt;berichtet&lt;/a&gt; reported on a box capable of cracking an iPhone&amp;rsquo;s PIN.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;The GrayKey itself is a small, 4×4 inches box with two lightning cables for connecting iPhones, according to photographs published by cybersecurity firm Malwarebytes. The device comes in two versions: a $15,000 one which requires online connectivity and allows 300 unlocks (or $50 per phone), and an offline, $30,000 version which can crack as many iPhones as the customer wants. Marketing material seen by Forbes says GrayKey can unlock devices running iterations of Apple’s latest mobile operating system iOS 11, including on the iPhone X, Apple’s most recent phone.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Motherboard <a href="https://motherboard.vice.com/en_us/article/vbxxxd/unlock-iphone-ios11-graykey-grayshift-police" title="Cops Around the Country Can Now Unlock iPhones, Records Show" target="_blank" >berichtet</a> reported on a box capable of cracking an iPhone&rsquo;s PIN.</p>
+<blockquote>
+<p>The GrayKey itself is a small, 4×4 inches box with two lightning cables for connecting iPhones, according to photographs published by cybersecurity firm Malwarebytes. The device comes in two versions: a $15,000 one which requires online connectivity and allows 300 unlocks (or $50 per phone), and an offline, $30,000 version which can crack as many iPhones as the customer wants. Marketing material seen by Forbes says GrayKey can unlock devices running iterations of Apple’s latest mobile operating system iOS 11, including on the iPhone X, Apple’s most recent phone.</p>
+</blockquote>
+<p>So it&rsquo;s advisable to replace the numeric PIN with an alphanumeric passcode.</p>
+<p>You can find the setting on iOS as follows:</p>
+<pre tabindex="0"><code>Einstellung &gt; Touch ID &amp; Code &gt; Pin eingeben &gt; Code ändern &gt; alten Pin eingeben &gt; Codeoptionen &gt; Neuen Pincode eingeben &gt; noch einmal eingeben &gt; fertig.
+</code></pre><p>Thanks <a href="https://twitter.com/tarah/status/985236940088733696" title="On iOS: Settings &gt; Touch ID &amp; Passcode &gt; Change Passcode &gt; Passcode Options &gt; Custom Alphanumeric Code &gt; Enter a new alphanumeric passcode. If you’re looking for”" target="_blank" >tarah</a></p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Hacking Galaxy S8</title>
+      <link>https://maik.io/en/notes/2017-05-22-hacking-galaxy-s8/</link>
+      <pubDate>Mon, 22 May 2017 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2017-05-22-hacking-galaxy-s8/</guid>
+      <description>&lt;p&gt;Video: »&lt;a href=&#34;https://media.ccc.de/v/biometrie-s8-iris-en&#34; target=&#34;_blank&#34; &gt;Hacking the Samsung Galaxy S8 Irisscanner&lt;/a&gt;« on media.ccc.de&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Mobile vendors have established fingerprints as a biometric feature to unlock smartphones. Now they turn to iris recognition, as do hackers. This video demonstrates how to circumvent the iris recognition of the Samsung Galaxy S8 flagship phone only using basic tools.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;The linked video clearly shows that you don&amp;rsquo;t need expensive hardware to bypass the iris scanner.&lt;/p&gt;
+&lt;p&gt;The text was automatically translated from German into English. The German quotations were also translated in sense.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Video: »<a href="https://media.ccc.de/v/biometrie-s8-iris-en" target="_blank" >Hacking the Samsung Galaxy S8 Irisscanner</a>« on media.ccc.de</p>
+<blockquote>
+<p>Mobile vendors have established fingerprints as a biometric feature to unlock smartphones. Now they turn to iris recognition, as do hackers. This video demonstrates how to circumvent the iris recognition of the Samsung Galaxy S8 flagship phone only using basic tools.</p>
+</blockquote>
+<p>The linked video clearly shows that you don&rsquo;t need expensive hardware to bypass the iris scanner.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

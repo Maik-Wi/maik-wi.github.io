@@ -1,0 +1,326 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>video on maik.io</title>
+    <link>https://maik.io/tags/video/</link>
+    <description>Recent content in video on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Sun, 13 Dec 2026 11:48:22 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/video/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Camera hacks</title>
+      <link>https://maik.io/notes/2026-12-13-camera-hacks/</link>
+      <pubDate>Sun, 13 Dec 2026 11:48:22 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-12-13-camera-hacks/</guid>
+      <description>&lt;p&gt;Die Seite »&lt;a href=&#34;https://mirrorlessworld.com/camera-hacks.php&#34; title=&#34;Camera hacks&#34; target=&#34;_blank&#34; &gt;Camera hacks&lt;/a&gt;« muss man im Auge behalten. Für meine Sony Alpha 7 IV wird hier eine Open-Source-Firmeware verlinkt. So lange meine Kamera aber noch  Updates bekommt, bleibe ich beim original. Die anderen Projekte klingen aber auch spannend.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Pick your camera system, then your camera: 256 open hacking projects for 184 cameras, each with the features it adds: RAW video, film looks, no recording limit, focus stacking, remote control and more.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Die Seite »<a href="https://mirrorlessworld.com/camera-hacks.php" title="Camera hacks" target="_blank" >Camera hacks</a>« muss man im Auge behalten. Für meine Sony Alpha 7 IV wird hier eine Open-Source-Firmeware verlinkt. So lange meine Kamera aber noch  Updates bekommt, bleibe ich beim original. Die anderen Projekte klingen aber auch spannend.</p>
+<blockquote>
+<p>Pick your camera system, then your camera: 256 open hacking projects for 184 cameras, each with the features it adds: RAW video, film looks, no recording limit, focus stacking, remote control and more.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>grommunio</title>
+      <link>https://maik.io/notes/2026-09-26-grommunio/</link>
+      <pubDate>Sat, 26 Sep 2026 12:38:07 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-09-26-grommunio/</guid>
+      <description>&lt;p&gt;Neulich lerne ich »&lt;a href=&#34;https://grommunio.com/de/&#34; title=&#34;grommunio - Der native Exchange-Ersatz&#34; target=&#34;_blank&#34; &gt;grommunio&lt;/a&gt;« kennen. Eine quelloffene und native Alternative für Microsoft Exchange. Für das Homelab zu groß aber für kleine Firmen oder Vereine sicherlich eine gute Alternative, wenn man von Outlook nicht loslassen kann oder will.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Neulich lerne ich »<a href="https://grommunio.com/de/" title="grommunio - Der native Exchange-Ersatz" target="_blank" >grommunio</a>« kennen. Eine quelloffene und native Alternative für Microsoft Exchange. Für das Homelab zu groß aber für kleine Firmen oder Vereine sicherlich eine gute Alternative, wenn man von Outlook nicht loslassen kann oder will.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>cobalt</title>
+      <link>https://maik.io/notes/2024-10-05-cobalt/</link>
+      <pubDate>Sat, 05 Oct 2024 09:10:31 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-10-05-cobalt/</guid>
+      <description>&lt;p&gt;Für das Herunterladen von Videos über den Webbrowser gibt es eine interessante Tool-Empfehlung: »&lt;a href=&#34;https://cobalt.tools/&#34; title=&#34;cobalt&#34; target=&#34;_blank&#34; &gt;cobalt&lt;/a&gt;«. Dieses Tool beschreibt sich selbst wie folgt:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;cobalt is your go-to place for downloads from social and media platforms. zero ads, trackers, or other creepy bullshit. simply paste a share link and you&amp;rsquo;re ready to rock!&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;&lt;a href=&#34;https://github.com/imputnet/cobalt&#34; target=&#34;_blank&#34; &gt;Cobalt ist Open Source&lt;/a&gt; und kann auch selbst gehostet werden. Es basiert nicht auf YouTube-dl, sondern verfolgt einen eigenen Ansatz.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Für das Herunterladen von Videos über den Webbrowser gibt es eine interessante Tool-Empfehlung: »<a href="https://cobalt.tools/" title="cobalt" target="_blank" >cobalt</a>«. Dieses Tool beschreibt sich selbst wie folgt:</p>
+<blockquote>
+<p>cobalt is your go-to place for downloads from social and media platforms. zero ads, trackers, or other creepy bullshit. simply paste a share link and you&rsquo;re ready to rock!</p>
+</blockquote>
+<p><a href="https://github.com/imputnet/cobalt" target="_blank" >Cobalt ist Open Source</a> und kann auch selbst gehostet werden. Es basiert nicht auf YouTube-dl, sondern verfolgt einen eigenen Ansatz.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>First governmental sponsor</title>
+      <link>https://maik.io/notes/2024-05-16-first-governmental-sponsor/</link>
+      <pubDate>Thu, 16 May 2024 23:04:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-05-16-first-governmental-sponsor/</guid>
+      <description>&lt;p&gt;Das Projekt-Blog &lt;a href=&#34;https://ffmpeg.org//index.html#stf24&#34; title=&#34;FFmpeg&#34; target=&#34;_blank&#34; &gt;FFmpeg&lt;/a&gt; hat eine fantastische Neuigkeit zu verkünden.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;The FFmpeg community is excited to announce that Germany&amp;rsquo;s Sovereign Tech Fund has become its first governmental sponsor. Their support will help sustain the maintainance of the FFmpeg project, a critical open-source software multimedia component essential to bringing audio and video to billions around the world everyday.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Das Projekt-Blog <a href="https://ffmpeg.org//index.html#stf24" title="FFmpeg" target="_blank" >FFmpeg</a> hat eine fantastische Neuigkeit zu verkünden.</p>
+<blockquote>
+<p>The FFmpeg community is excited to announce that Germany&rsquo;s Sovereign Tech Fund has become its first governmental sponsor. Their support will help sustain the maintainance of the FFmpeg project, a critical open-source software multimedia component essential to bringing audio and video to billions around the world everyday.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Narcotic auf einem Roland D-70</title>
+      <link>https://maik.io/notes/2024-05-06-narcotic-auf-einem-roland-d-70/</link>
+      <pubDate>Mon, 06 May 2024 19:14:02 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-05-06-narcotic-auf-einem-roland-d-70/</guid>
+      <description>&lt;p&gt;Ich liebe es Menschen mit einer gewissen Expertise zuzuhören.&lt;/p&gt;
+&lt;p&gt;Der TikTok-Nutzer &lt;a href=&#34;https://www.tiktok.com/@thortschman&#34; target=&#34;_blank&#34; &gt;@thortschman&lt;/a&gt; erklärt in einem &lt;a href=&#34;https://www.tiktok.com/@thortschman/video/7364434818127498529&#34; title=&#34;Antwort auf @Niklas #synthtok #keyboardist #keyboardplayer #liveband ... | Keyboard | TikTok&#34; target=&#34;_blank&#34; &gt;kurzweiligen Video&lt;/a&gt;, wie man den Song &amp;ldquo;Narcotic&amp;rdquo; auf einem Roland D-70 Keyboard spielt. Das ganze Intro &lt;a href=&#34;https://vm.tiktok.com/ZGex332qD/&#34; target=&#34;_blank&#34; &gt;spielt er hier&lt;/a&gt;.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Ich liebe es Menschen mit einer gewissen Expertise zuzuhören.</p>
+<p>Der TikTok-Nutzer <a href="https://www.tiktok.com/@thortschman" target="_blank" >@thortschman</a> erklärt in einem <a href="https://www.tiktok.com/@thortschman/video/7364434818127498529" title="Antwort auf @Niklas #synthtok #keyboardist #keyboardplayer #liveband ... | Keyboard | TikTok" target="_blank" >kurzweiligen Video</a>, wie man den Song &ldquo;Narcotic&rdquo; auf einem Roland D-70 Keyboard spielt. Das ganze Intro <a href="https://vm.tiktok.com/ZGex332qD/" target="_blank" >spielt er hier</a>.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Kein schönes Wetter</title>
+      <link>https://maik.io/notes/2024-04-19-kein-schoenes-wetter/</link>
+      <pubDate>Fri, 19 Apr 2024 18:57:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-04-19-kein-schoenes-wetter/</guid>
+      <description>&lt;p&gt;Wie es um unser Klima steht? &lt;a href=&#34;https://www.youtube.com/watch?v=QRoHCCR2Rf8&#34; title=&#34;Das ist kein schönes Wetter Umwelt-Messungen, 6. April 2024&#34; target=&#34;_blank&#34; &gt;So schlimm&lt;/a&gt; 🫠&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Mark Benecke: Umwelt-Messungen: Stand 6. Apil 2024, mit Zahlen aus den letzten Jahrtausenden zum Vergleich. Live von der see-conference Wiesbaden 2024.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Wie es um unser Klima steht? <a href="https://www.youtube.com/watch?v=QRoHCCR2Rf8" title="Das ist kein schönes Wetter Umwelt-Messungen, 6. April 2024" target="_blank" >So schlimm</a> 🫠</p>
+<blockquote>
+<p>Mark Benecke: Umwelt-Messungen: Stand 6. Apil 2024, mit Zahlen aus den letzten Jahrtausenden zum Vergleich. Live von der see-conference Wiesbaden 2024.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Brie.fi/ng/</title>
+      <link>https://maik.io/notes/2024-03-11-briefing/</link>
+      <pubDate>Mon, 11 Mar 2024 21:55:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-03-11-briefing/</guid>
+      <description>&lt;p&gt;Die Open-Source-Videolösung &lt;a href=&#34;https://brie.fi/ng&#34; title=&#34;Briefing - Start a secure video chat&#34; target=&#34;_blank&#34; &gt;Briefing&lt;/a&gt; von &lt;a href=&#34;https://holtwick.de/&#34; target=&#34;_blank&#34; &gt;Dirk Holtwick&lt;/a&gt; ist einen Blick wert. Die Anwendung minimiert die Verwendung von Benutzerdaten und ermöglicht Peer-to-Peer-Verbindungen zwischen den Teilnehmern, was die Betreiber der Anwendung entlastet.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Die Open-Source-Videolösung <a href="https://brie.fi/ng" title="Briefing - Start a secure video chat" target="_blank" >Briefing</a> von <a href="https://holtwick.de/" target="_blank" >Dirk Holtwick</a> ist einen Blick wert. Die Anwendung minimiert die Verwendung von Benutzerdaten und ermöglicht Peer-to-Peer-Verbindungen zwischen den Teilnehmern, was die Betreiber der Anwendung entlastet.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Most Famous LED Factory</title>
+      <link>https://maik.io/notes/2023-11-13-most-famous-led-factory/</link>
+      <pubDate>Mon, 13 Nov 2023 22:30:58 +0100</pubDate>
+      <guid>https://maik.io/notes/2023-11-13-most-famous-led-factory/</guid>
+      <description>&lt;p&gt;Fast jeder ist bekannt mit LEDs und die meisten haben auch schon von RGB-LEDs gehört. Es handelt sich hierbei um kleine Leuchtkörper, die ein breites Spektrum an Farben wiedergeben können. Beim genaueren Betrachten ist erkennbar, dass jede einzelne LED mit einem winzigen Microchip ausgestattet ist. Doch wie werden diese Bauteile hergestellt? Scotty Allen, bekannt unter dem Namen @strangeparts auf YouTube, enthüllt den genauen Prozess in seinem faszinierenden Video »&lt;a href=&#34;https://www.youtube.com/watch?v=pMjhJ9kcaU4&#34; title=&#34;China&amp;#39;s Most Famous LED Factory: A Glimpse Inside&#34; target=&#34;_blank&#34; &gt;Inside the World’s Most Famous LED Factory - in China&lt;/a&gt;«.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Fast jeder ist bekannt mit LEDs und die meisten haben auch schon von RGB-LEDs gehört. Es handelt sich hierbei um kleine Leuchtkörper, die ein breites Spektrum an Farben wiedergeben können. Beim genaueren Betrachten ist erkennbar, dass jede einzelne LED mit einem winzigen Microchip ausgestattet ist. Doch wie werden diese Bauteile hergestellt? Scotty Allen, bekannt unter dem Namen @strangeparts auf YouTube, enthüllt den genauen Prozess in seinem faszinierenden Video »<a href="https://www.youtube.com/watch?v=pMjhJ9kcaU4" title="China&#39;s Most Famous LED Factory: A Glimpse Inside" target="_blank" >Inside the World’s Most Famous LED Factory - in China</a>«.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Falschen Frau im Bett</title>
+      <link>https://maik.io/notes/2023-11-11-falschen-frau-im-bett/</link>
+      <pubDate>Sat, 11 Nov 2023 20:33:51 +0100</pubDate>
+      <guid>https://maik.io/notes/2023-11-11-falschen-frau-im-bett/</guid>
+      <description>&lt;p&gt;Der Anwalt Christian Solmecke behandelte in dieser Woche einen fesselnden und außergewöhnlichen Rechtsfall auf dem eigenem Unternehmenskanal. Es handelt sich um einen Mann, der nach einer unglücklichen Abfolge von Ereignissen mit der falschen Frau im Bett gelandet ist. Der Gerichtsprozess ist nun in vollem Gange und in seinem Video »&lt;a href=&#34;https://www.youtube.com/watch?v=4kwxNwHDvus&#34; title=&#34;Verwechslung führt zu Chaos: Mann schläft mit der falschen Frau und wird verprügelt&#34; target=&#34;_blank&#34; &gt;Irre Verwechslung: Mann schläft mit falscher Frau - und wird verprügelt&lt;/a&gt;« erfahrt ihr alles über die Hintergründe und die Konsequenzen, die den Mann erwarten.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Der Anwalt Christian Solmecke behandelte in dieser Woche einen fesselnden und außergewöhnlichen Rechtsfall auf dem eigenem Unternehmenskanal. Es handelt sich um einen Mann, der nach einer unglücklichen Abfolge von Ereignissen mit der falschen Frau im Bett gelandet ist. Der Gerichtsprozess ist nun in vollem Gange und in seinem Video »<a href="https://www.youtube.com/watch?v=4kwxNwHDvus" title="Verwechslung führt zu Chaos: Mann schläft mit der falschen Frau und wird verprügelt" target="_blank" >Irre Verwechslung: Mann schläft mit falscher Frau - und wird verprügelt</a>« erfahrt ihr alles über die Hintergründe und die Konsequenzen, die den Mann erwarten.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Ein Gesicht gegeben</title>
+      <link>https://maik.io/notes/2023-07-01-ein-gesicht-gegeben/</link>
+      <pubDate>Sat, 01 Jul 2023 23:42:17 +0200</pubDate>
+      <guid>https://maik.io/notes/2023-07-01-ein-gesicht-gegeben/</guid>
+      <description>&lt;p&gt;Der YouTuber &lt;em&gt;Workshop Nation&lt;/em&gt; hat ein wunderbares &lt;a href=&#34;https://www.youtube.com/watch?v=bO-DWWFolPw&#34; title=&#34;The coolest robot I&amp;#39;ve ever built!&#34; target=&#34;_blank&#34; &gt;Video&lt;/a&gt; veröffentlicht, in dem er seiner Alexa ein Gesicht gegeben hat.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Der YouTuber <em>Workshop Nation</em> hat ein wunderbares <a href="https://www.youtube.com/watch?v=bO-DWWFolPw" title="The coolest robot I&#39;ve ever built!" target="_blank" >Video</a> veröffentlicht, in dem er seiner Alexa ein Gesicht gegeben hat.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>In Blender nachgebaut</title>
+      <link>https://maik.io/notes/2023-06-26-in-blender-nachgebaut-/</link>
+      <pubDate>Mon, 26 Jun 2023 21:22:21 +0200</pubDate>
+      <guid>https://maik.io/notes/2023-06-26-in-blender-nachgebaut-/</guid>
+      <description>&lt;p&gt;Eine Kamera mit samt seiner Historie und Physik in Blender &lt;a href=&#34;https://youtube.com/watch?v=YE9rEQAGpLw&#34; target=&#34;_blank&#34; &gt;nachgebaut&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Nicht perfekt, aber dennoch beeindruckend.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Eine Kamera mit samt seiner Historie und Physik in Blender <a href="https://youtube.com/watch?v=YE9rEQAGpLw" target="_blank" >nachgebaut</a>.</p>
+<p>Nicht perfekt, aber dennoch beeindruckend.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Billion-Year Lego Clock</title>
+      <link>https://maik.io/notes/2023-06-06-billion-year-lego-clock/</link>
+      <pubDate>Tue, 06 Jun 2023 22:20:36 +0200</pubDate>
+      <guid>https://maik.io/notes/2023-06-06-billion-year-lego-clock/</guid>
+      <description>&lt;p&gt;Der YouTube-Account &lt;a href=&#34;https://www.youtube.com/@BrickTechnology&#34; target=&#34;_blank&#34; &gt;Brick Technology&lt;/a&gt; (955.000 Abonnenten) veröffentlichte am 28. Mai 2023 das Video »&lt;a href=&#34;https://www.youtube.com/watch?v=kRzgCylePjk&#34; target=&#34;_blank&#34; &gt;Making A Billion-Year Lego Clock&lt;/a&gt;« welches mich heute kurz aber gut unterhalten konnte.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Der YouTube-Account <a href="https://www.youtube.com/@BrickTechnology" target="_blank" >Brick Technology</a> (955.000 Abonnenten) veröffentlichte am 28. Mai 2023 das Video »<a href="https://www.youtube.com/watch?v=kRzgCylePjk" target="_blank" >Making A Billion-Year Lego Clock</a>« welches mich heute kurz aber gut unterhalten konnte.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Four-Byte-Burger</title>
+      <link>https://maik.io/notes/2023-04-23-four-byte-burger/</link>
+      <pubDate>Sun, 23 Apr 2023 19:50:00 +0200</pubDate>
+      <guid>https://maik.io/notes/2023-04-23-four-byte-burger/</guid>
+      <description>&lt;p&gt;Ich habe &lt;a href=&#34;http://xboxahoy.com/&#34; target=&#34;_blank&#34; &gt;Ahoy&lt;/a&gt; sehr gerne dabei zugesehen, wie er seinen Four-Byte-Burger rekonstruiert hat. Schaut euch das &lt;a href=&#34;https://youtube.com/watch?v=i4EFkspO5p4&#34; title=&#34;Four-Byte Burger on YouTube&#34; target=&#34;_blank&#34; &gt;Video&lt;/a&gt; an, wenn ihr Pixelgrafiken mögt.&lt;/p&gt;
+&lt;p&gt;Es ist ein wirklich schönes Bild.&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; decoding=&#34;async&#34; src=&#34;http://xboxahoy.com/images/four-byte-burger.png#center&#34; alt=&#34;four-byte-burger&#34;&gt;
+&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Ich habe <a href="http://xboxahoy.com/" target="_blank" >Ahoy</a> sehr gerne dabei zugesehen, wie er seinen Four-Byte-Burger rekonstruiert hat. Schaut euch das <a href="https://youtube.com/watch?v=i4EFkspO5p4" title="Four-Byte Burger on YouTube" target="_blank" >Video</a> an, wenn ihr Pixelgrafiken mögt.</p>
+<p>Es ist ein wirklich schönes Bild.</p>
+<p><img loading="lazy" decoding="async" src="http://xboxahoy.com/images/four-byte-burger.png#center" alt="four-byte-burger">
+</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Möglicherweise fortgeschrittenere Gesellschaft</title>
+      <link>https://maik.io/notes/2023-03-26-moeglicherweise-fortgeschrittenere-gesellschaft/</link>
+      <pubDate>Sun, 26 Mar 2023 20:22:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2023-03-26-moeglicherweise-fortgeschrittenere-gesellschaft/</guid>
+      <description>&lt;p&gt;Im spannenden Video »&lt;a href=&#34;https://www.youtube.com/watch?v=J2haRLDNx84&#34; title=&#34;Gab es eine Zivilisation vor uns auf der Erde? | Quarks: Dimension Ralph&#34; target=&#34;_blank&#34; &gt;Gab es eine Zivilisation vor uns auf der Erde?&lt;/a&gt;« untersucht Ralph Caspers die Frage, ob es vor unserer Zivilisation eine andere, möglicherweise fortgeschrittenere Gesellschaft auf der Erde gab. Er betrachtet die riesige Zeitspanne der Erdgeschichte und sucht nach Indizien für eine vergangene Zivilisation. Dabei vergleicht er unsere modernen Hinterlassenschaften wie Satelliten und Mikroplastik mit potenziellen Spuren einer früheren Kultur.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Im spannenden Video »<a href="https://www.youtube.com/watch?v=J2haRLDNx84" title="Gab es eine Zivilisation vor uns auf der Erde? | Quarks: Dimension Ralph" target="_blank" >Gab es eine Zivilisation vor uns auf der Erde?</a>« untersucht Ralph Caspers die Frage, ob es vor unserer Zivilisation eine andere, möglicherweise fortgeschrittenere Gesellschaft auf der Erde gab. Er betrachtet die riesige Zeitspanne der Erdgeschichte und sucht nach Indizien für eine vergangene Zivilisation. Dabei vergleicht er unsere modernen Hinterlassenschaften wie Satelliten und Mikroplastik mit potenziellen Spuren einer früheren Kultur.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Climate Spiral</title>
+      <link>https://maik.io/notes/2023-02-22-climate-spiral/</link>
+      <pubDate>Wed, 22 Feb 2023 09:36:22 +0200</pubDate>
+      <guid>https://maik.io/notes/2023-02-22-climate-spiral/</guid>
+      <description>&lt;p&gt;Das Video zur &lt;a href=&#34;https://climate.nasa.gov/climate_resources/300/video-climate-spiral-1880-2022/&#34; title=&#34;Video: Climate Spiral (1880-2022) – Climate Change: Vital Signs of the Planet&#34; target=&#34;_blank&#34; &gt;Climate Spiral (1880-2022)&lt;/a&gt; der NASA ist erschreckend beeindruckend.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Das Video zur <a href="https://climate.nasa.gov/climate_resources/300/video-climate-spiral-1880-2022/" title="Video: Climate Spiral (1880-2022) – Climate Change: Vital Signs of the Planet" target="_blank" >Climate Spiral (1880-2022)</a> der NASA ist erschreckend beeindruckend.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Homeoffice hat was verändert</title>
+      <link>https://maik.io/notes/2022-04-09-homeoffice-hat-was-verandert/</link>
+      <pubDate>Sat, 09 Apr 2022 20:40:37 +0000</pubDate>
+      <guid>https://maik.io/notes/2022-04-09-homeoffice-hat-was-verandert/</guid>
+      <description>&lt;p&gt;Dank &lt;a href=&#34;https://vowe.net/2022/04/09/will-hybrid-work-last/&#34; target=&#34;_blank&#34; &gt;Volker&lt;/a&gt; habe ich den Artikel von Mark Bergen für &lt;a href=&#34;https://www.bloomberg.com/news/newsletters/2022-04-01/google-s-ex-hr-chief-says-hybrid-work-won-t-last&#34; target=&#34;_blank&#34; &gt;bloomberg.com&lt;/a&gt; gelesen und möchte zu folgender Aussage ein paar Gedanken loswerden.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Two years into the pandemic, the older generation of executives — even those inside Silicon Valley — aren’t accustomed to managing workforces remotely. “Leaders find it really hard to lead virtually,” Bock said.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Ich selbst bin Führungskraft. Ich selbst muss ein Team aus der Ferne führen. Ich selbst finde das Führen auf Distanz schwieriger. Ich selbst arbeite auch gerne zu Hause. Man sagt mir einen modernen Führungsstil nach und ich gönne es jedem meiner Mitarbeiter, zu Hause arbeiten zu können. Viele sind dort produktiver und können Berufs- und Privatleben besser miteinander vereinbaren.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Dank <a href="https://vowe.net/2022/04/09/will-hybrid-work-last/" target="_blank" >Volker</a> habe ich den Artikel von Mark Bergen für <a href="https://www.bloomberg.com/news/newsletters/2022-04-01/google-s-ex-hr-chief-says-hybrid-work-won-t-last" target="_blank" >bloomberg.com</a> gelesen und möchte zu folgender Aussage ein paar Gedanken loswerden.</p>
+<blockquote>
+<p>Two years into the pandemic, the older generation of executives — even those inside Silicon Valley — aren’t accustomed to managing workforces remotely. “Leaders find it really hard to lead virtually,” Bock said.</p>
+</blockquote>
+<p>Ich selbst bin Führungskraft. Ich selbst muss ein Team aus der Ferne führen. Ich selbst finde das Führen auf Distanz schwieriger. Ich selbst arbeite auch gerne zu Hause. Man sagt mir einen modernen Führungsstil nach und ich gönne es jedem meiner Mitarbeiter, zu Hause arbeiten zu können. Viele sind dort produktiver und können Berufs- und Privatleben besser miteinander vereinbaren.</p>
+<p>Als moderne Führungskraft sieht man nicht nur die reine Arbeitsleistung seiner Mitarbeiter, sondern sieht auch – bewusst oder unbewusst – wie sie sich verhalten und wie sie miteinander arbeiten. Offensichtlich hat das Homeoffice kurzfristige Vorteile. Homeoffice bringt aber auch Nachteile mit sich, die nicht sofort erkennbar sind, weil die Veränderungen schleichend voranschreiten.</p>
+<p><strong>Das Homeoffice hat was verändert!</strong> Auch wenn wir uns täglich austauschen, sind wir distanzierter. Auch wenn wir immer noch lachen, lachen wir weniger. Auch wenn wir uns immer noch gut verstehen, kommt es öfter zu Missverständnissen. Auch wenn es sich nicht jeder eingestehen mag, im Homeoffice sind wir einsamer. Gleichzeitig sind wir im Homeoffice auch gestresster. Wenn die Kinder oder Partner jederzeit mit uns kommunizieren können, werden sie das unabhängig von Absprachen auch tun. Das Büro hilft uns, Privates vom Beruflichen zu trennen. Das Büro schützt ein Stück weit vor Überlastung. Das Büro ist sozialer. Das Büro verbindet Menschen.</p>
+<p>Ich habe keine Ahnung, was nach der Pandemie der bessere Arbeitsort ist. Ich bin aber fest davon überzeugt, dass Homeoffice in der Arbeitsform, wie wir es in den letzten zwei Jahren gelebt haben, uns auf Dauer nicht glücklicher macht.</p>
+<p>Ich denke von Zeit zu Zeit darüber nach, ob mit einem selbstbestimmten Arbeitsort nicht auch ein anderes Arbeitszeitmodell einhergehen muss. Wenn ich entscheiden kann, wo und wann ich arbeite, macht die Bezahlung auf erbrachte Arbeitszeit zunehmend weniger Sinn. Müsste dann nicht eher eine Bezahlung auf erbrachte Arbeitsleistung erfolgen? Eine leistungsorientierte Arbeitswelt macht das Arbeiten in jedem Fall auch strenger, kühler und distanzierter. Wollen wir so eine Arbeitswelt? Ich für meinen Teil kann sagen, das möchte ich nicht. Ich lache gerne mit meinen Kolleginnen und Kollegen. Ich schätze die Erinnerung, auch mal eine Pause einzulegen oder die kurzen inhaltslosen Gespräche an der Kaffeemaschine. Selbst ein einfacher Gruß auf dem Flur ist vertrauter als ein Gespräch in der Videokonferenz. Ich halte den Weg ins Büro für unabdingbar, wenn wir eine gewisse Nähe beibehalten wollen. Verlieren wir die Nähe, verlieren wir die Menschen und die Kultur.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Der wertvolle Teil</title>
+      <link>https://maik.io/notes/2022-02-21-der-wertvolle-teil/</link>
+      <pubDate>Mon, 21 Feb 2022 17:41:10 +0000</pubDate>
+      <guid>https://maik.io/notes/2022-02-21-der-wertvolle-teil/</guid>
+      <description>&lt;p&gt;In meiner Watchliste auf YouTube haben sich eine Reihe von inspirierenden Videos angesammelt. Die besten Clips möchte ich in unregelmäßigen Abständen hier ablegen. Zum einen habt ihr davon etwas, und zum anderen habe ich die Links zu den Videos auch hier gesichert.&lt;/p&gt;
+&lt;p&gt;Den Anfang macht &lt;a href=&#34;https://www.youtube.com/watch?v=FLFyoT7SJFs&#34; target=&#34;_blank&#34; &gt;Professor Peter Kruse zum Thema Veränderung und Erfolg&lt;/a&gt;.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Erfolge kommen nur dann zustande, wenn der Lernübergang eines Menschen mit einer historischen Situation zusammentrifft, wo dieses Muster resonanzfähig ist. Dann entsteht Erfolg, aber der wertvolle Teil ist nicht der Erfolg, der wertvolle Teil ist, dass Menschen sich getraut haben, etwas Neues zu probieren. – Prof. Peter Kruse über Changemanagement&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>In meiner Watchliste auf YouTube haben sich eine Reihe von inspirierenden Videos angesammelt. Die besten Clips möchte ich in unregelmäßigen Abständen hier ablegen. Zum einen habt ihr davon etwas, und zum anderen habe ich die Links zu den Videos auch hier gesichert.</p>
+<p>Den Anfang macht <a href="https://www.youtube.com/watch?v=FLFyoT7SJFs" target="_blank" >Professor Peter Kruse zum Thema Veränderung und Erfolg</a>.</p>
+<blockquote>
+<p>Erfolge kommen nur dann zustande, wenn der Lernübergang eines Menschen mit einer historischen Situation zusammentrifft, wo dieses Muster resonanzfähig ist. Dann entsteht Erfolg, aber der wertvolle Teil ist nicht der Erfolg, der wertvolle Teil ist, dass Menschen sich getraut haben, etwas Neues zu probieren. – Prof. Peter Kruse über Changemanagement</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Whole-body Athletics</title>
+      <link>https://maik.io/notes/2021-08-23-whole-body-athletics/</link>
+      <pubDate>Mon, 23 Aug 2021 20:08:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2021-08-23-whole-body-athletics/</guid>
+      <description>&lt;p&gt;Die Entwickler von Boston Dynamics haben wieder ein neues &lt;a href=&#34;https://www.youtube.com/watch?v=tF4DML7FIWk&amp;amp;t=65s&#34; title=&#34;Atlas | Partners in Parkour&#34; target=&#34;_blank&#34; &gt;Video&lt;/a&gt; veröffentlicht.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Parkour is the perfect sandbox for the Atlas team at Boston Dynamics to experiment with new behaviors. In this video our humanoid robots demonstrate their whole-body athletics, maintaining its balance through a variety of rapidly changing, high-energy activities. Through jumps, balance beams, and vaults, we demonstrate how we push Atlas to its limits to discover the next generation of mobility, perception, and athletic intelligence.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Die Entwickler von Boston Dynamics haben wieder ein neues <a href="https://www.youtube.com/watch?v=tF4DML7FIWk&amp;t=65s" title="Atlas | Partners in Parkour" target="_blank" >Video</a> veröffentlicht.</p>
+<blockquote>
+<p>Parkour is the perfect sandbox for the Atlas team at Boston Dynamics to experiment with new behaviors. In this video our humanoid robots demonstrate their whole-body athletics, maintaining its balance through a variety of rapidly changing, high-energy activities. Through jumps, balance beams, and vaults, we demonstrate how we push Atlas to its limits to discover the next generation of mobility, perception, and athletic intelligence.</p>
+</blockquote>
+<p>Absolut beeindruckend, wie die Atlas-Reihe in kleinen Schritten immer menschlichere Bewegungsabläufe erlernt.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Schulsystem</title>
+      <link>https://maik.io/notes/2021-04-08-schulsystem/</link>
+      <pubDate>Thu, 08 Apr 2021 18:04:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2021-04-08-schulsystem/</guid>
+      <description>&lt;p&gt;Im Video &lt;em&gt;&lt;a href=&#34;https://youtube.com/watch?v=oeH-V3SFMwc&#34; title=&#34;Zum Video Warum das deutsche Schulsystem in der Krise versagt&#34; target=&#34;_blank&#34; &gt;„Warum das deutsche Schulsystem in der Krise versagt“&lt;/a&gt;&lt;/em&gt;, beschreibt &lt;a href=&#34;https://youtube.com/channel/UCKGMHVipEvuZudhHD05FOYA&#34; title=&#34;Link zum Kanal&#34; target=&#34;_blank&#34; &gt;Simplicissimus&lt;/a&gt; die Probleme des deutschen Schulsystems. Ich hätte die vielen Punkte nicht besser zusammenfassen können. Hervorragende Arbeit.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Das deutsche Schulsystem versagt schon seit Jahrzehnten. Nun hat die Pandemie vieles entblößt und auch verschlimmert, eröffnet aber auch ganz neue Chancen.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Im Video <em><a href="https://youtube.com/watch?v=oeH-V3SFMwc" title="Zum Video Warum das deutsche Schulsystem in der Krise versagt" target="_blank" >„Warum das deutsche Schulsystem in der Krise versagt“</a></em>, beschreibt <a href="https://youtube.com/channel/UCKGMHVipEvuZudhHD05FOYA" title="Link zum Kanal" target="_blank" >Simplicissimus</a> die Probleme des deutschen Schulsystems. Ich hätte die vielen Punkte nicht besser zusammenfassen können. Hervorragende Arbeit.</p>
+<blockquote>
+<p>Das deutsche Schulsystem versagt schon seit Jahrzehnten. Nun hat die Pandemie vieles entblößt und auch verschlimmert, eröffnet aber auch ganz neue Chancen.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Das Ei</title>
+      <link>https://maik.io/notes/2020-12-21-das-ei/</link>
+      <pubDate>Mon, 21 Dec 2020 12:33:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2020-12-21-das-ei/</guid>
+      <description>&lt;p&gt;Kurzgesagt präsentiert die Kurzgeschichte &lt;a href=&#34;https://youtube.com/watch?v=VmHAuMGJwe4&#34; target=&#34;_blank&#34; &gt;Das Ei&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Ich bin kein bisschen religiös, aber die Kurzgeschichte von Andy Weir hat mich knapp 7½ Minuten gut unterhalten.&lt;/p&gt;
+&lt;p&gt;Das Original in Textform könnt ihr auf &lt;a href=&#34;http://www.galactanet.com/oneoff/theegg_de_mod.html&#34; target=&#34;_blank&#34; &gt;galactanet.com&lt;/a&gt; nachlesen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Kurzgesagt präsentiert die Kurzgeschichte <a href="https://youtube.com/watch?v=VmHAuMGJwe4" target="_blank" >Das Ei</a>.</p>
+<p>Ich bin kein bisschen religiös, aber die Kurzgeschichte von Andy Weir hat mich knapp 7½ Minuten gut unterhalten.</p>
+<p>Das Original in Textform könnt ihr auf <a href="http://www.galactanet.com/oneoff/theegg_de_mod.html" target="_blank" >galactanet.com</a> nachlesen.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>social engineering on maik.io</title>
+    <link>https://maik.io/tags/social-engineering/</link>
+    <description>Recent content in social engineering on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Sun, 21 Apr 2024 10:55:00 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/social-engineering/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Social Engineering-Übernahmeversuche</title>
+      <link>https://maik.io/notes/2024-04-21-social-engineering-uebernahmeversuche/</link>
+      <pubDate>Sun, 21 Apr 2024 10:55:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-04-21-social-engineering-uebernahmeversuche/</guid>
+      <description>&lt;p&gt;Der kürzliche versuchte Backdoor-Angriff auf XZ Utils (CVE-2024-3094) könnte kein Einzelfall sein, wie ein &lt;a href=&#34;https://openjsf.org/blog/openssf-openjs-alert-social-engineering-takeovers&#34; title=&#34;Open Source Security (OpenSSF) and OpenJS Foundations Issue Alert for Social Engineering Takeovers of Open Source Projects | OpenJS Foundation&#34; target=&#34;_blank&#34; &gt;ähnlicher Übernahmeversuch der OpenJS Foundation zeigt&lt;/a&gt;. Sie rufen Open-Source-Maintainer dazu auf, wachsam zu sein und sich gegen Social Engineering-Übernahmeversuche zu schützen. Verdächtige Muster wie aggressive Anfragen von Unbekannten und undurchsichtige PRs sollten alarmieren. Empfohlene Sicherheitsmaßnahmen umfassen starke Authentifizierung, Sicherheitsrichtlinien und regelmäßige Überprüfungen von Maintainer-Zugriffen. Zudem wird eine verstärkte Unterstützung von Open-Source-Projekten durch öffentliche und private Organisationen wie die Linux Foundation und das Sovereign Tech Fund gefordert, um die Sicherheit und Stabilität der Open-Source-Infrastruktur zu gewährleisten.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Der kürzliche versuchte Backdoor-Angriff auf XZ Utils (CVE-2024-3094) könnte kein Einzelfall sein, wie ein <a href="https://openjsf.org/blog/openssf-openjs-alert-social-engineering-takeovers" title="Open Source Security (OpenSSF) and OpenJS Foundations Issue Alert for Social Engineering Takeovers of Open Source Projects | OpenJS Foundation" target="_blank" >ähnlicher Übernahmeversuch der OpenJS Foundation zeigt</a>. Sie rufen Open-Source-Maintainer dazu auf, wachsam zu sein und sich gegen Social Engineering-Übernahmeversuche zu schützen. Verdächtige Muster wie aggressive Anfragen von Unbekannten und undurchsichtige PRs sollten alarmieren. Empfohlene Sicherheitsmaßnahmen umfassen starke Authentifizierung, Sicherheitsrichtlinien und regelmäßige Überprüfungen von Maintainer-Zugriffen. Zudem wird eine verstärkte Unterstützung von Open-Source-Projekten durch öffentliche und private Organisationen wie die Linux Foundation und das Sovereign Tech Fund gefordert, um die Sicherheit und Stabilität der Open-Source-Infrastruktur zu gewährleisten.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Gleichzeitig kompromittiert</title>
+      <link>https://maik.io/notes/2024-03-16-gleichzeitig-kompromittiert/</link>
+      <pubDate>Sat, 16 Mar 2024 23:24:18 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-03-16-gleichzeitig-kompromittiert/</guid>
+      <description>&lt;p&gt;Stefan Schumacher präsentierte auf den Chemnitzer Linux-Tagen 2024 einen tollen Vortrag mit dem Titel »&lt;a href=&#34;https://chemnitzer.linux-tage.de/2024/de/programm/beitrag/211&#34; target=&#34;_blank&#34; &gt;Sichere Datenhaltung und Backup in der Cloud&lt;/a&gt;«, der mich zum nachdenken brachte.&lt;/p&gt;
+&lt;p&gt;Während Stefan seine Expertise teilte, tauchten in meinem Verstand Fragen auf bezüglich der Sicherheit von Cloud-Backups. Angesichts der unvermeidlichen Existenz von Sicherheitslücken in Software ist es eine berechtigte Sorge, dass jede Verschlüsselung früher oder später geknackt werden könnte. Dieses Risiko ist zwar nicht zu unterschätzen, birgt jedoch auch Potenzial, wie im Falle von Ransomware-Angriffen, bei denen erfolgreiche Entschlüsselungen möglich sind.&lt;sup id=&#34;fnref:1&#34;&gt;&lt;a href=&#34;#fn:1&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;1&lt;/a&gt;&lt;/sup&gt;&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Stefan Schumacher präsentierte auf den Chemnitzer Linux-Tagen 2024 einen tollen Vortrag mit dem Titel »<a href="https://chemnitzer.linux-tage.de/2024/de/programm/beitrag/211" target="_blank" >Sichere Datenhaltung und Backup in der Cloud</a>«, der mich zum nachdenken brachte.</p>
+<p>Während Stefan seine Expertise teilte, tauchten in meinem Verstand Fragen auf bezüglich der Sicherheit von Cloud-Backups. Angesichts der unvermeidlichen Existenz von Sicherheitslücken in Software ist es eine berechtigte Sorge, dass jede Verschlüsselung früher oder später geknackt werden könnte. Dieses Risiko ist zwar nicht zu unterschätzen, birgt jedoch auch Potenzial, wie im Falle von Ransomware-Angriffen, bei denen erfolgreiche Entschlüsselungen möglich sind.<sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup></p>
+<p>Zudem ist das Erraten des richtigen Schlüssels durch Social Engineering eine reale Gefahr. Die alleinige Speicherung von Daten lokal ist ebenfalls keine ideale Lösung, da sie bei Katastrophen wie Bränden oder Naturkatastrophen verloren gehen können.</p>
+<p>Welche Lösung bietet sich also an? Eine vielversprechende Option könnte darin bestehen, eine Festplatte bei vertrauenswürdigen Familienmitgliedern oder Freunden zu lagern. Die Wahrscheinlichkeit, dass gleichzeitig zwei Wohnsitze von einer Katastrophe betroffen sind, ist äußerst gering.
+Für diejenigen, die sich für die Cloud entscheiden, könnte eine doppelte Verschlüsselung mit verschiedenen Algorithmen und Schlüsseln eine sinnvolle Strategie sein. Auch hier ist die Wahrscheinlichkeit gering, dass zwei Algorithmen gleichzeitig kompromittiert werden.</p>
+<p>Ich möchte jedoch betonen, dass ich kein Experte auf dem Gebiet der Informationssicherheit bin. Dies  sind lediglich lose Gedanken nach dem Vortrag von Stefan.</p>
+<div class="footnotes" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn:1">
+<p>bleib-Virenfrei pflegt eine <a href="https://www.bleib-virenfrei.de/it-sicherheit/ransomware/liste/" target="_blank" >Liste</a> mit Entschlüsselungstools&#160;<a href="#fnref:1" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+</ol>
+</div>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

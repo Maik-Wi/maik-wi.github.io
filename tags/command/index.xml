@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>command on maik.io</title>
+    <link>https://maik.io/tags/command/</link>
+    <description>Recent content in command on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Wed, 01 May 2024 09:56:00 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/command/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Hyfetch</title>
+      <link>https://maik.io/notes/2024-05-01-hyfetch/</link>
+      <pubDate>Wed, 01 May 2024 09:56:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-05-01-hyfetch/</guid>
+      <description>&lt;p&gt;Das Tool &lt;code&gt;neofetch‌&lt;/code&gt; stellt Systeminformationen auf der Kommandozeile ansprechend dar. Nachdem die Entwicklung von &lt;a href=&#34;https://github.com/dylanaraps/neofetch&#34; title=&#34;GitHub - dylanaraps/neofetch: A command-line system information tool written in bash 3.2&amp;#43;&#34; target=&#34;_blank&#34; &gt;Neofetch&lt;/a&gt; ins Stocken geraten war, hat der Entwickler am 26. April 2024 das Repository archiviert, was bedeutet, dass das Tool nicht mehr aktiv weiterentwickelt wird. Eine empfehlenswerte Alternative ist &lt;code&gt;hyfetch&lt;/code&gt;, ein Fork von Neofetch, der aktiv weiterentwickelt wird. Weitere Informationen finden Sie unter &lt;a href=&#34;https://github.com/hykilpikonna/hyfetch&#34; target=&#34;_blank&#34; &gt;Hyfetch&lt;/a&gt;.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Das Tool <code>neofetch‌</code> stellt Systeminformationen auf der Kommandozeile ansprechend dar. Nachdem die Entwicklung von <a href="https://github.com/dylanaraps/neofetch" title="GitHub - dylanaraps/neofetch: A command-line system information tool written in bash 3.2&#43;" target="_blank" >Neofetch</a> ins Stocken geraten war, hat der Entwickler am 26. April 2024 das Repository archiviert, was bedeutet, dass das Tool nicht mehr aktiv weiterentwickelt wird. Eine empfehlenswerte Alternative ist <code>hyfetch</code>, ein Fork von Neofetch, der aktiv weiterentwickelt wird. Weitere Informationen finden Sie unter <a href="https://github.com/hykilpikonna/hyfetch" target="_blank" >Hyfetch</a>.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>NSWindowShouldDragOnGesture</title>
+      <link>https://maik.io/notes/2022-01-24-nswindowshoulddragongesture/</link>
+      <pubDate>Mon, 24 Jan 2022 17:20:17 +0100</pubDate>
+      <guid>https://maik.io/notes/2022-01-24-nswindowshoulddragongesture/</guid>
+      <description>&lt;p&gt;Unter dem Titel »&lt;a href=&#34;https://www.geekbitzone.com/posts/2022/macos/hacks/ui-window-shortcuts/click-drag-windows-anywhere/&#34; title=&#34;How to click anywhere in a window to move it around on macOS Monterey&#34; target=&#34;_blank&#34; &gt;How to click anywhere in a window to move it around on macOS Monterey&lt;/a&gt;« beschreibt GeekBitZone eine weitgehend unbekannte Einstellung in macOS.
+Wird im Terminal folgender Befehl eingegeben, lassen sich Fenster verschieben, indem beim Klicken die Tasten Control und Command gedrückt gehalten werden. Dabei ist es egal, an welcher Stelle im Fenster geklickt wird.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Unter dem Titel »<a href="https://www.geekbitzone.com/posts/2022/macos/hacks/ui-window-shortcuts/click-drag-windows-anywhere/" title="How to click anywhere in a window to move it around on macOS Monterey" target="_blank" >How to click anywhere in a window to move it around on macOS Monterey</a>« beschreibt GeekBitZone eine weitgehend unbekannte Einstellung in macOS.
+Wird im Terminal folgender Befehl eingegeben, lassen sich Fenster verschieben, indem beim Klicken die Tasten Control und Command gedrückt gehalten werden. Dabei ist es egal, an welcher Stelle im Fenster geklickt wird.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-sh" data-lang="sh"><span class="line"><span class="cl">defaults write -g NSWindowShouldDragOnGesture -bool <span class="nb">true</span>  
+</span></span><span class="line"><span class="cl"><span class="sb">``</span>
+</span></span></code></pre></div>]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>wget</title>
+      <link>https://maik.io/notes/2021-04-22-wget/</link>
+      <pubDate>Thu, 22 Apr 2021 19:04:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2021-04-22-wget/</guid>
+      <description>&lt;p&gt;Wie legt man beim Terminalbefehl &lt;code&gt;wget&lt;/code&gt; den Dateinamen fest?&lt;br&gt;
+Einfach ein &lt;code&gt;-O dateiname.txt&lt;/code&gt; an den Befehl hängen.&lt;/p&gt;
+&lt;p&gt;Beispiel:&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-sh&#34; data-lang=&#34;sh&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;wget http://example.com/file.txt -O dateinamen.txt
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;small&gt;Thank you &lt;a href=&#34;https://stackoverflow.com/questions/16678487/wget-command-to-download-a-file-and-save-as-a-different-filename&#34; target=&#34;_blank&#34; &gt;Mechanical snail&lt;/a&gt;&lt;/small&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Wie legt man beim Terminalbefehl <code>wget</code> den Dateinamen fest?<br>
+Einfach ein <code>-O dateiname.txt</code> an den Befehl hängen.</p>
+<p>Beispiel:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-sh" data-lang="sh"><span class="line"><span class="cl">wget http://example.com/file.txt -O dateinamen.txt
+</span></span></code></pre></div><small>Thank you <a href="https://stackoverflow.com/questions/16678487/wget-command-to-download-a-file-and-save-as-a-different-filename" target="_blank" >Mechanical snail</a></small>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Terminal Matrix</title>
+      <link>https://maik.io/notes/2018-12-22-terminal-matrix/</link>
+      <pubDate>Sat, 22 Dec 2018 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-12-22-terminal-matrix/</guid>
+      <description>&lt;p&gt;Wer bei seinen &lt;em&gt;Noob&lt;/em&gt;-Freunden mal Eindruck als Hacking im Matrix-Stil erzeugen will, gibt einfach folgenden Befehl ins Terminal ein:&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;nb&#34;&gt;echo&lt;/span&gt; -e &lt;span class=&#34;s2&#34;&gt;&amp;#34;e[1;40m&amp;#34;&lt;/span&gt; &lt;span class=&#34;p&#34;&gt;;&lt;/span&gt; clear &lt;span class=&#34;p&#34;&gt;;&lt;/span&gt; &lt;span class=&#34;k&#34;&gt;while&lt;/span&gt; :&lt;span class=&#34;p&#34;&gt;;&lt;/span&gt; &lt;span class=&#34;k&#34;&gt;do&lt;/span&gt; &lt;span class=&#34;nb&#34;&gt;echo&lt;/span&gt; &lt;span class=&#34;nv&#34;&gt;$LINES&lt;/span&gt; &lt;span class=&#34;nv&#34;&gt;$COLUMNS&lt;/span&gt; &lt;span class=&#34;k&#34;&gt;$((&lt;/span&gt; &lt;span class=&#34;nv&#34;&gt;$RANDOM&lt;/span&gt; &lt;span class=&#34;o&#34;&gt;%&lt;/span&gt; &lt;span class=&#34;nv&#34;&gt;$COLUMNS&lt;/span&gt;&lt;span class=&#34;k&#34;&gt;))&lt;/span&gt; &lt;span class=&#34;k&#34;&gt;$((&lt;/span&gt; &lt;span class=&#34;nv&#34;&gt;$RANDOM&lt;/span&gt; &lt;span class=&#34;o&#34;&gt;%&lt;/span&gt; &lt;span class=&#34;m&#34;&gt;72&lt;/span&gt; &lt;span class=&#34;k&#34;&gt;))&lt;/span&gt; &lt;span class=&#34;p&#34;&gt;;&lt;/span&gt;sleep 0.05&lt;span class=&#34;p&#34;&gt;;&lt;/span&gt; &lt;span class=&#34;k&#34;&gt;done&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;|&lt;/span&gt;gawk &lt;span class=&#34;s1&#34;&gt;&amp;#39;{ letters=&amp;#34;abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789@#$%^&amp;amp;*()&amp;#34;; c=$4; letter=substr(letters,c,1);a[$3]=0;for (x in a) {o=a[x];a[x]=a[x]+1; printf &amp;#34;33[%s;%sH33[2;32m%s&amp;#34;,o,x,letter; printf &amp;#34;33[%s;%sH33[1;37m%s33[0;0H&amp;#34;,a[x],x,letter;if (a[x] &amp;gt;= $1) { a[x]=0; } }}&amp;#39;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;&lt;a href=&#34;http://www.climagic.org/coolstuff/matrix-effect.html&#34; target=&#34;_blank&#34; &gt;source by climagic.org&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Wer bei seinen <em>Noob</em>-Freunden mal Eindruck als Hacking im Matrix-Stil erzeugen will, gibt einfach folgenden Befehl ins Terminal ein:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl"><span class="nb">echo</span> -e <span class="s2">&#34;e[1;40m&#34;</span> <span class="p">;</span> clear <span class="p">;</span> <span class="k">while</span> :<span class="p">;</span> <span class="k">do</span> <span class="nb">echo</span> <span class="nv">$LINES</span> <span class="nv">$COLUMNS</span> <span class="k">$((</span> <span class="nv">$RANDOM</span> <span class="o">%</span> <span class="nv">$COLUMNS</span><span class="k">))</span> <span class="k">$((</span> <span class="nv">$RANDOM</span> <span class="o">%</span> <span class="m">72</span> <span class="k">))</span> <span class="p">;</span>sleep 0.05<span class="p">;</span> <span class="k">done</span><span class="p">|</span>gawk <span class="s1">&#39;{ letters=&#34;abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789@#$%^&amp;*()&#34;; c=$4; letter=substr(letters,c,1);a[$3]=0;for (x in a) {o=a[x];a[x]=a[x]+1; printf &#34;33[%s;%sH33[2;32m%s&#34;,o,x,letter; printf &#34;33[%s;%sH33[1;37m%s33[0;0H&#34;,a[x],x,letter;if (a[x] &gt;= $1) { a[x]=0; } }}&#39;</span>
+</span></span></code></pre></div><p><a href="http://www.climagic.org/coolstuff/matrix-effect.html" target="_blank" >source by climagic.org</a></p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Dropbox auf Uberspace deinstallieren</title>
+      <link>https://maik.io/notes/2018-10-25-dropbox-auf-uberspace-deinstallieren/</link>
+      <pubDate>Thu, 25 Oct 2018 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2018-10-25-dropbox-auf-uberspace-deinstallieren/</guid>
+      <description>&lt;p&gt;Nachdem Dropbox auf dem Uberspace &lt;a href=&#34;https://www.golem.de/news/cloud-dropbox-faehrt-linux-support-zurueck-1808-136009.html&#34; target=&#34;_blank&#34; &gt;nicht mehr läuft&lt;/a&gt; und ich meinen &lt;a href=&#34;__GHOST_URL__/blog/mobiles-blogging-mit-kirby-coda-und-kurzbefehle-fuer-ios&#34; &gt;Blogging-Workflow geändert&lt;/a&gt; habe, will ich Dropbox löschen und alle &lt;code&gt;.dropbox.attr&lt;/code&gt;-Dateien löschen. Das sind Metadateien, die Dropbox in jedem Ordner anlegt.&lt;/p&gt;
+&lt;p&gt;Als Erstes löschen wir Dropbox. Dazu loggen wir uns per &lt;code&gt;SSH&lt;/code&gt; auf dem Uberspace ein.&lt;/p&gt;
+&lt;p&gt;Dann wechseln wir ins &lt;code&gt;Home&lt;/code&gt;-Verzeichnis.&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-shell&#34; data-lang=&#34;shell&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;nb&#34;&gt;cd&lt;/span&gt; ~
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Mit folgendem Befehl löschen wir die Dateien, die nach der Installation angelegt wurden.&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-shell&#34; data-lang=&#34;shell&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;rm -rv Dropbox .dropbox .dropbox-dist
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;rm ~/service/dropboxd
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;svc -dx . log
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;rm -rf ~/etc/run-dropboxd
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Mein Blog lag in der Dropbox, das heißt, ich muss in den öffentlichen Bereich wechseln und auch hier unnötige Dateien löschen.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Nachdem Dropbox auf dem Uberspace <a href="https://www.golem.de/news/cloud-dropbox-faehrt-linux-support-zurueck-1808-136009.html" target="_blank" >nicht mehr läuft</a> und ich meinen <a href="__GHOST_URL__/blog/mobiles-blogging-mit-kirby-coda-und-kurzbefehle-fuer-ios" >Blogging-Workflow geändert</a> habe, will ich Dropbox löschen und alle <code>.dropbox.attr</code>-Dateien löschen. Das sind Metadateien, die Dropbox in jedem Ordner anlegt.</p>
+<p>Als Erstes löschen wir Dropbox. Dazu loggen wir uns per <code>SSH</code> auf dem Uberspace ein.</p>
+<p>Dann wechseln wir ins <code>Home</code>-Verzeichnis.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-shell" data-lang="shell"><span class="line"><span class="cl"><span class="nb">cd</span> ~
+</span></span></code></pre></div><p>Mit folgendem Befehl löschen wir die Dateien, die nach der Installation angelegt wurden.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-shell" data-lang="shell"><span class="line"><span class="cl">rm -rv Dropbox .dropbox .dropbox-dist
+</span></span><span class="line"><span class="cl">rm ~/service/dropboxd
+</span></span><span class="line"><span class="cl">svc -dx . log
+</span></span><span class="line"><span class="cl">rm -rf ~/etc/run-dropboxd
+</span></span></code></pre></div><p>Mein Blog lag in der Dropbox, das heißt, ich muss in den öffentlichen Bereich wechseln und auch hier unnötige Dateien löschen.</p>
+<p>In den meisten Fällen ist das mit folgendem Befehl geschehen.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-shell" data-lang="shell"><span class="line"><span class="cl"><span class="nb">cd</span> ~/html
+</span></span></code></pre></div><p>Nun suchen wir nach den <code>.dropbox.attr</code>-Dateien und löschen sie im selben Zug.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-shell" data-lang="shell"><span class="line"><span class="cl">find . -name <span class="s2">&#34;.dropbox.attr&#34;</span> -exec rm -rf <span class="o">{}</span> <span class="se">\;</span>
+</span></span></code></pre></div><p>Das war es auch schon.</p>
+<p>Quelle:</p>
+<ul>
+<li><a href="https://wiki.uberspace.de/system:daemontools" target="_blank" >Uberspace Wiki</a></li>
+<li><a href="https://www.cyberciti.biz/faq/linux-unix-how-to-find-and-remove-files/" target="_blank" >nixCraft</a></li>
+</ul>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>OS X Systemstatus im Terminal</title>
+      <link>https://maik.io/notes/2014-02-18-os-x-systemstatus-im-terminal/</link>
+      <pubDate>Tue, 18 Feb 2014 23:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2014-02-18-os-x-systemstatus-im-terminal/</guid>
+      <description>&lt;p&gt;Mit OS X Mavericks kamen viele Neuerungen, und die meisten kenne ich auch. Hier aber ein Tipp von Michael, den ich bisher nicht kannte.&lt;/p&gt;
+&lt;p&gt;Michael Preidel schreibt auf &lt;a href=&#34;http://www.qxm.de/digitalewelt/2850/&#34; target=&#34;_blank&#34; &gt;qxm.de&lt;/a&gt;:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Seit Mavericks kann man ohne Drittprogramme einen umfassenden Systemstatus-Report generieren: Im Terminal gibt man den Befehl &lt;code&gt;sudo systemstats&lt;/code&gt; ein.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Feine Sache, da kann man sich bestimmt mit &lt;a href=&#34;http://www.alfredapp.com/&#34; target=&#34;_blank&#34; &gt;Alfred&lt;/a&gt; was Sinnvolles zusammenköppeln.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Mit OS X Mavericks kamen viele Neuerungen, und die meisten kenne ich auch. Hier aber ein Tipp von Michael, den ich bisher nicht kannte.</p>
+<p>Michael Preidel schreibt auf <a href="http://www.qxm.de/digitalewelt/2850/" target="_blank" >qxm.de</a>:</p>
+<blockquote>
+<p>Seit Mavericks kann man ohne Drittprogramme einen umfassenden Systemstatus-Report generieren: Im Terminal gibt man den Befehl <code>sudo systemstats</code> ein.</p>
+</blockquote>
+<p>Feine Sache, da kann man sich bestimmt mit <a href="http://www.alfredapp.com/" target="_blank" >Alfred</a> was Sinnvolles zusammenköppeln.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

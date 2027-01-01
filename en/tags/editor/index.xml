@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>editor on maik.io</title>
+    <link>https://maik.io/en/tags/editor/</link>
+    <description>Recent content in editor on maik.io</description>
+    <generator>maik.io</generator>
+    <language>en</language>
+    <lastBuildDate>Sat, 08 Nov 2025 10:45:16 +0000</lastBuildDate>
+    <atom:link href="https://maik.io/en/tags/editor/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Graphite</title>
+      <link>https://maik.io/en/notes/2025-11-08-graphite/</link>
+      <pubDate>Sat, 08 Nov 2025 10:45:16 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2025-11-08-graphite/</guid>
+      <description>&lt;p&gt;Haven’t written about open-source software here in a long time. I want to do that more regularly again. Kicking things off is the graphics editor &amp;ldquo;&lt;a href=&#34;https://github.com/GraphiteEditor/Graphite&#34; title=&#34;GitHub - GraphiteEditor/Graphite: An open source graphics editor for 2025: comprehensive 2D content creation tool suite for graphic design, digital art, and interactive real-time motion graphics — featuring node-based procedural editing&#34; target=&#34;_blank&#34; &gt;Graphite&lt;/a&gt;&amp;rdquo;.&lt;/p&gt;
+&lt;p&gt;Graphite is free software for graphics editing. It supports both vector and raster graphics and is also suitable for creating animations. What sets Graphite apart is its non-destructive workflow: changes can be adjusted at any time without altering the original. Editing is done via a node-based system in which graphical elements are controlled and combined through connections. The project aims to be more than a traditional graphics editor, bringing tools for design, painting, animation, and effects together on one platform.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Haven’t written about open-source software here in a long time. I want to do that more regularly again. Kicking things off is the graphics editor &ldquo;<a href="https://github.com/GraphiteEditor/Graphite" title="GitHub - GraphiteEditor/Graphite: An open source graphics editor for 2025: comprehensive 2D content creation tool suite for graphic design, digital art, and interactive real-time motion graphics — featuring node-based procedural editing" target="_blank" >Graphite</a>&rdquo;.</p>
+<p>Graphite is free software for graphics editing. It supports both vector and raster graphics and is also suitable for creating animations. What sets Graphite apart is its non-destructive workflow: changes can be adjusted at any time without altering the original. Editing is done via a node-based system in which graphical elements are controlled and combined through connections. The project aims to be more than a traditional graphics editor, bringing tools for design, painting, animation, and effects together on one platform.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>nano 8.0</title>
+      <link>https://maik.io/en/notes/2024-05-02-nano-8-0/</link>
+      <pubDate>Thu, 02 May 2024 05:23:00 +0000</pubDate>
+      <guid>https://maik.io/en/notes/2024-05-02-nano-8-0/</guid>
+      <description>&lt;p&gt;The command-line text editor &lt;code&gt;nano&lt;/code&gt; has been updated to version 8.0. According to &lt;a href=&#34;https://www.nano-editor.org/news.php&#34; title=&#34;GNU nano 8.0 Grus grus&#34; target=&#34;_blank&#34; &gt;Releasenotes&lt;/a&gt;, this update includes significant changes to how it&amp;rsquo;s used.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;By default ^F is bound to starting a forward search, and ^B to starting a backward search, while M-F and M-B repeat the search in the corresponding direction. (See the documentation if you want the old bindings back.)
+Command-line option &amp;ndash;modernbindings (-/) makes ^Q quit, ^X cut, ^C copy, ^V paste, ^Z undo, ^Y redo, ^O open a file, ^W write a file, ^R replace, ^G find again, ^D find again backwards, ^A set the mark, ^T jump to a line, ^P show the position, and ^E execute.
+Above modern bindings are activated also when the name of nano&amp;rsquo;s executable (or a symlink to it) starts with the letter &amp;ldquo;e&amp;rdquo;.
+To open a file at a certain line number, one can now use also nano filename:number, besides nano +number filename.
+&amp;lt;Alt+Home&amp;gt; and &amp;lt;Alt+End&amp;gt; put the cursor on the first and last row in the viewport, while retaining the horizontal position.
+When the three digits in an #RGB color code are all the same, the code is mapped to the xterm grey scale, giving access to fourteen levels of grey instead of just four.
+For easier access, M-&amp;quot; is bound to placing/removing an anchor, and M-&amp;rsquo; to jumping to the next anchor.
+Whenever an error occurs, the keystroke buffer is cleared, thus stopping the execution of a macro or a string bind.
+The mousewheel scrolls the viewport instead of moving the cursor.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>The command-line text editor <code>nano</code> has been updated to version 8.0. According to <a href="https://www.nano-editor.org/news.php" title="GNU nano 8.0 Grus grus" target="_blank" >Releasenotes</a>, this update includes significant changes to how it&rsquo;s used.</p>
+<blockquote>
+<p>By default ^F is bound to starting a forward search, and ^B to starting a backward search, while M-F and M-B repeat the search in the corresponding direction. (See the documentation if you want the old bindings back.)
+Command-line option &ndash;modernbindings (-/) makes ^Q quit, ^X cut, ^C copy, ^V paste, ^Z undo, ^Y redo, ^O open a file, ^W write a file, ^R replace, ^G find again, ^D find again backwards, ^A set the mark, ^T jump to a line, ^P show the position, and ^E execute.
+Above modern bindings are activated also when the name of nano&rsquo;s executable (or a symlink to it) starts with the letter &ldquo;e&rdquo;.
+To open a file at a certain line number, one can now use also nano filename:number, besides nano +number filename.
+&lt;Alt+Home&gt; and &lt;Alt+End&gt; put the cursor on the first and last row in the viewport, while retaining the horizontal position.
+When the three digits in an #RGB color code are all the same, the code is mapped to the xterm grey scale, giving access to fourteen levels of grey instead of just four.
+For easier access, M-&quot; is bound to placing/removing an anchor, and M-&rsquo; to jumping to the next anchor.
+Whenever an error occurs, the keystroke buffer is cleared, thus stopping the execution of a macro or a string bind.
+The mousewheel scrolls the viewport instead of moving the cursor.</p>
+</blockquote>
+<p>I&rsquo;ve always enjoyed using <code>nano</code>, despite its peculiar key combinations, because it always felt more intuitive to me than <code>vi</code>. In recent weeks, however, I&rsquo;ve also developed a strong preference for <code>micro</code>.</p>
+<p>The text was automatically translated from German into English. The German quotations were also translated in sense.</p>
+
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

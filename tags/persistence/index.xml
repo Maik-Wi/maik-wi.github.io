@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>persistence on maik.io</title>
+    <link>https://maik.io/tags/persistence/</link>
+    <description>Recent content in persistence on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Sat, 17 Jan 2026 10:58:05 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/persistence/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Flow</title>
+      <link>https://maik.io/notes/2026-01-17-flow/</link>
+      <pubDate>Sat, 17 Jan 2026 10:58:05 +0100</pubDate>
+      <guid>https://maik.io/notes/2026-01-17-flow/</guid>
+      <description>&lt;p&gt;Wer mit Kanban arbeitet und die Navigation per Tastatur schätzt, sollte sich »&lt;a href=&#34;https://github.com/jsubroto/flow&#34; title=&#34;GitHub - jsubroto/flow: A keyboard-first Kanban board in your terminal&#34; target=&#34;_blank&#34; &gt;flow&lt;/a&gt;« ansehen. Es handelt sich um ein Kanban-Board für die Kommandozeile, das konsequent auf Tastaturbedienung ausgelegt ist und sich entsprechend effizient nutzen lässt.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Wer mit Kanban arbeitet und die Navigation per Tastatur schätzt, sollte sich »<a href="https://github.com/jsubroto/flow" title="GitHub - jsubroto/flow: A keyboard-first Kanban board in your terminal" target="_blank" >flow</a>« ansehen. Es handelt sich um ein Kanban-Board für die Kommandozeile, das konsequent auf Tastaturbedienung ausgelegt ist und sich entsprechend effizient nutzen lässt.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

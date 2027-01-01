@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>power mac on maik.io</title>
+    <link>https://maik.io/tags/power-mac/</link>
+    <description>Recent content in power mac on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Wed, 24 Jan 2024 22:01:00 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/power-mac/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>My First Mac</title>
+      <link>https://maik.io/notes/2024-01-24-my-first-mac/</link>
+      <pubDate>Wed, 24 Jan 2024 22:01:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-01-24-my-first-mac/</guid>
+      <description>&lt;p&gt;&lt;img loading=&#34;lazy&#34; decoding=&#34;async&#34; src=&#34;https://cdsassets.apple.com/live/I2F2FLC5/mac/powermacg4.240x240.png#center&#34; alt=&#34;Power Mac G4&#34;&gt;
+&lt;/p&gt;
+&lt;p&gt;Zum &lt;a href=&#34;https://www.theverge.com/24048479/apple-mac-40-anniversary&#34; title=&#34;The Mac turns 40 — and keeps on moving&#34; target=&#34;_blank&#34; &gt;40. Geburtstag des Apple Macs&lt;/a&gt; haben viele Leute&lt;sup id=&#34;fnref:1&#34;&gt;&lt;a href=&#34;#fn:1&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;1&lt;/a&gt;&lt;/sup&gt; im Internet über ihre ersten Erfahrungen mit dem Mac berichtet. Ich möchte mich dem anschließen und erzählen, wie es bei mir war.&lt;/p&gt;
+&lt;p&gt;Mein erster Mac war ein gebrauchter &lt;a href=&#34;https://en.wikipedia.org/wiki/Power_Mac_G4&#34; target=&#34;_blank&#34; &gt;Power Mac G4&lt;/a&gt;, den ich auf eBay gekauft habe. Eigentlich hatte ich schon einen leistungsstarken PC mit Windows XP. Aber ich war neugierig, was es außer Windows und Linux noch gibt. Nach nur wenigen Monaten habe ich meinen 3.2 GHz schnelleren Windows-PC verkauft und saß nur noch vor meinem Mac mit 400 Megahertz. Dort habe ich gelernt, mit Photoshop umzugehen, und mir einen iPod sowie eine gebrauchte Spiegelreflexkamera zugelegt.
+Das war eine aufregende Zeit, in der ich viel über Unix, die Shell und die Anpassung des Betriebssystems gelernt habe. Ich habe sogar das kleine Apple-Logo oben links in der Ecke gegen ein buntes Retro-Apple-Logo ausgetauscht, ohne dass das System jemals abgestürzt ist.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><img loading="lazy" decoding="async" src="https://cdsassets.apple.com/live/I2F2FLC5/mac/powermacg4.240x240.png#center" alt="Power Mac G4">
+</p>
+<p>Zum <a href="https://www.theverge.com/24048479/apple-mac-40-anniversary" title="The Mac turns 40 — and keeps on moving" target="_blank" >40. Geburtstag des Apple Macs</a> haben viele Leute<sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup> im Internet über ihre ersten Erfahrungen mit dem Mac berichtet. Ich möchte mich dem anschließen und erzählen, wie es bei mir war.</p>
+<p>Mein erster Mac war ein gebrauchter <a href="https://en.wikipedia.org/wiki/Power_Mac_G4" target="_blank" >Power Mac G4</a>, den ich auf eBay gekauft habe. Eigentlich hatte ich schon einen leistungsstarken PC mit Windows XP. Aber ich war neugierig, was es außer Windows und Linux noch gibt. Nach nur wenigen Monaten habe ich meinen 3.2 GHz schnelleren Windows-PC verkauft und saß nur noch vor meinem Mac mit 400 Megahertz. Dort habe ich gelernt, mit Photoshop umzugehen, und mir einen iPod sowie eine gebrauchte Spiegelreflexkamera zugelegt.
+Das war eine aufregende Zeit, in der ich viel über Unix, die Shell und die Anpassung des Betriebssystems gelernt habe. Ich habe sogar das kleine Apple-Logo oben links in der Ecke gegen ein buntes Retro-Apple-Logo ausgetauscht, ohne dass das System jemals abgestürzt ist.</p>
+<p>Vielleicht ist das der Grund, warum ich macOS so liebe. Es ist ein stabiles Unix-basiertes Betriebssystem, das auch noch gut aussieht und einfach zu bedienen ist, ohne mich einzuschränken. Wenn ich erweiterte Einstellungen suche, finde ich sie meistens nicht über die normale Benutzeroberfläche, sondern vielleicht über einen Befehl in der Kommandozeile, aber sie sind vorhanden.
+Keine Windows- oder Linux-Version war in den letzten Jahren so stabil wie macOS. Und selbst wenn mein System mal abgestürzt ist, wusste ich, dass ich immer ein Time Machine-Backup habe – etwas, das kein anderer Betriebssystemhersteller so leicht macht wie Apple.</p>
+<p>Auch wenn ich das Gefühl habe, dass sich macOS in den letzten Jahren mehr und mehr verschließt, bleibt es trotzdem mein bevorzugtes Betriebssystem.
+Ich wünschte mir nur, es gäbe eine Linux-Distribution, die genauso hübsch<sup id="fnref:2"><a href="#fn:2" class="footnote-ref" role="doc-noteref">2</a></sup> und stabil ist wie macOS seit Jahren.</p>
+<div class="footnotes" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn:1">
+<p><a href="https://mastodon.social/@iphoneblog/111812260812155162#" target="_blank" >Alex</a>, <a href="https://wormsandviruses.com/2024/01/my-first-macintosh/" target="_blank" >Jack</a>,
+<a href="https://marcel.io/posts/my-first-mac" target="_blank" >Marcel</a>, <a href="https://niklasbarning.de/2024/01/25/mein-erster-mac/" target="_blank" >Niklas</a>, <a href="https://knuspermagier.de/posts/2024/my-first-mac" target="_blank" >Philipp</a>, <a href="https://christowski.de/blog/2024/01/my-first-mac/" target="_blank" >Christoph</a>, <a href="https://maurice-renck.de/de/blog/2024/40-jahre-mac" target="_blank" >Maurice</a>&#160;<a href="#fnref:1" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+<li id="fn:2">
+<p>Bevor es jemand vorschlägt: Elementary mag zwar schick aussehen, aber ich habe es schon mehrmals zum Absturz gebracht.&#160;<a href="#fnref:2" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+</ol>
+</div>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

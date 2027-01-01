@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>ddos on maik.io</title>
+    <link>https://maik.io/tags/ddos/</link>
+    <description>Recent content in ddos on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Mon, 08 Dec 2025 19:56:59 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/ddos/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Nur den großen Hyperscalern</title>
+      <link>https://maik.io/notes/2025-12-08-nur-den-gro%C3%9Fen-hyperscalern/</link>
+      <pubDate>Mon, 08 Dec 2025 19:56:59 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-12-08-nur-den-gro%C3%9Fen-hyperscalern/</guid>
+      <description>&lt;p&gt;Immer wenn Meldungen wie »&lt;a href=&#34;https://www.heise.de/news/Neuer-DDoS-Spitzenwert-29-7-Terabit-pro-Sekunde-11106956.html?seite=all&#34; title=&#34;Neuer DDoS-Spitzenwert: 29,7 Terabit pro Sekunde&#34; target=&#34;_blank&#34; &gt;Neuer DDoS-Spitzenwert: 29,7 Terabit pro Sekunde&lt;/a&gt;« auftauchen, erinnere ich mich an ein Gespräch, in dem ein Kollege dies als Beleg für die Notwendigkeit digitaler Souveränität deutete. Ich sah das damals anders und notiere die Gedanken dazu noch einmal.&lt;/p&gt;
+&lt;p&gt;Angriffe in dieser Größenordnung können derzeit nicht viele Rechenzentren abwehren. Verlässlich gelingt das nur den großen Hyperscalern. Wer sich von ihnen lösen und dennoch wirksam schützen will, bräuchte andere regulatorische oder strukturelle Voraussetzungen. Zwei Ansätze liegen nahe.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Immer wenn Meldungen wie »<a href="https://www.heise.de/news/Neuer-DDoS-Spitzenwert-29-7-Terabit-pro-Sekunde-11106956.html?seite=all" title="Neuer DDoS-Spitzenwert: 29,7 Terabit pro Sekunde" target="_blank" >Neuer DDoS-Spitzenwert: 29,7 Terabit pro Sekunde</a>« auftauchen, erinnere ich mich an ein Gespräch, in dem ein Kollege dies als Beleg für die Notwendigkeit digitaler Souveränität deutete. Ich sah das damals anders und notiere die Gedanken dazu noch einmal.</p>
+<p>Angriffe in dieser Größenordnung können derzeit nicht viele Rechenzentren abwehren. Verlässlich gelingt das nur den großen Hyperscalern. Wer sich von ihnen lösen und dennoch wirksam schützen will, bräuchte andere regulatorische oder strukturelle Voraussetzungen. Zwei Ansätze liegen nahe.</p>
+<p>Erstens: Angriffe bereits im Backbone zu filtern oder zu blockieren. Das würde allerdings voraussetzen, dass Betreiber ihre <a href="https://www.bundesnetzagentur.de/DE/Vportal/TK/InternetTelefon/Netzneutralitaet/start.html" target="_blank" >Netzneutralität</a> nicht mehr vollständig einhalten und den gesamten Datenverkehr überwachen und unterschiedlich behandeln. Im Extremfall müssten sie sogar verschlüsselte Verbindungen wie HTTPS aufbrechen. Gegen solche Eingriffe wird seit Langem <a href="https://netzpolitik.org/2015/save-the-internet-wieder-einmal-zeit-fuer-die-rettung-der-netzneutralitaet/" target="_blank" >argumentiert</a>.</p>
+<p>Zweitens: Eine grundlegende Weiterentwicklung der Internetarchitektur. Heute greifen viele Nutzer auf die Ressourcen weniger zentraler Anbieter zu, um Webseiten oder Dienste zu erreichen. Das erzeugt ein Trichterprinzip, bei dem die Endpunkte stabiler sein müssen als die Vielzahl möglicher Angreifer. Würde man dieses Prinzip auflösen und stärker auf Peer-to-Peer-Verbindungen setzen, ähnlich dem Bittorrent-Protokoll, ließen sich Ziele breiter verteilen. Anfragen wie DNS oder die Auslieferung von Webseiten könnten dann über viele kleine Knoten laufen und wären schwerer zu überlasten.</p>
+<p>Ob dies tatsächlich die einzigen Wege sind oder technisch überhaupt funktioniert, weiß ich nicht. Ich halte die Überlegungen fest, um sie später mit der tatsächlichen Entwicklung vergleichen zu können.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Autark oder komplett unabhängig</title>
+      <link>https://maik.io/notes/2025-09-19-autark-oder-komplett-unabhaengig/</link>
+      <pubDate>Fri, 19 Sep 2025 07:13:15 +0200</pubDate>
+      <guid>https://maik.io/notes/2025-09-19-autark-oder-komplett-unabhaengig/</guid>
+      <description>&lt;p&gt;Christiane Rebhan schreibt in »&lt;a href=&#34;https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/russland-und-china-deutsche-wirtschaft-meldet-rekordschaden&#34; title=&#34;Sabotage, Spionage, Diebstahl: Russland und China: Deutsche Wirtschaft meldet Rekordschaden - Tagesspiegel Background&#34; target=&#34;_blank&#34; &gt;Sabotage, Spionage, Diebstahl: Russland und China: Deutsche Wirtschaft meldet Rekordschaden&lt;/a&gt;« für tagesspiegel.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Bitkom-Präsident Ralf Wintergerst hält in diesem Zusammenhang die Abhängigkeit deutscher Unternehmen von IT-Dienstleistungen und Produkten aus dem Nicht-EU-Ausland für problematisch (Tagesspiegel Background berichtete). Eine Umfrage des Verbands hatte kürzlich gezeigt, dass deutsche Unternehmen aufgrund der aktuellen geopolitischen Spannungen vor allem Abhängigkeiten von China und den USA fürchten. Auch Wintergerst formulierte das Ziel digitaler Souveränität: Deutsche Unternehmen sollen frei entscheiden können, mit welchen Technologiepartnern sie arbeiten – und im Zweifelsfall zu einem anderen Anbieter wechseln. Auch der Bitkom-Chef rechnet gleichwohl – ähnlich wie BSI-Chefin Claudia Plattner – nicht damit, dass es Deutschland in den nächsten zehn Jahren gelingt, autark oder komplett unabhängig von Techkonzernen aus dem Ausland zu sein.&lt;/p&gt;
+&lt;p&gt;Um hier voranzukommen, brauche es die richtigen politischen Rahmenbedingungen und wirtschaftlichen Mut. Der Bitkom-Präsident appellierte an Unternehmen und Behörden, auch „deutsche Produkte einzusetzen, die vielleicht noch nicht das hundert Prozent gleiche Niveau haben. Denn sonst haben sie nie die Chance, am Ziel anzukommen“. Das gelte sowohl für Unternehmen als auch für staatliche Auftraggeber (Tagesspiegel Background berichtete).&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Christiane Rebhan schreibt in »<a href="https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/russland-und-china-deutsche-wirtschaft-meldet-rekordschaden" title="Sabotage, Spionage, Diebstahl: Russland und China: Deutsche Wirtschaft meldet Rekordschaden - Tagesspiegel Background" target="_blank" >Sabotage, Spionage, Diebstahl: Russland und China: Deutsche Wirtschaft meldet Rekordschaden</a>« für tagesspiegel.de:</p>
+<blockquote>
+<p>Bitkom-Präsident Ralf Wintergerst hält in diesem Zusammenhang die Abhängigkeit deutscher Unternehmen von IT-Dienstleistungen und Produkten aus dem Nicht-EU-Ausland für problematisch (Tagesspiegel Background berichtete). Eine Umfrage des Verbands hatte kürzlich gezeigt, dass deutsche Unternehmen aufgrund der aktuellen geopolitischen Spannungen vor allem Abhängigkeiten von China und den USA fürchten. Auch Wintergerst formulierte das Ziel digitaler Souveränität: Deutsche Unternehmen sollen frei entscheiden können, mit welchen Technologiepartnern sie arbeiten – und im Zweifelsfall zu einem anderen Anbieter wechseln. Auch der Bitkom-Chef rechnet gleichwohl – ähnlich wie BSI-Chefin Claudia Plattner – nicht damit, dass es Deutschland in den nächsten zehn Jahren gelingt, autark oder komplett unabhängig von Techkonzernen aus dem Ausland zu sein.</p>
+<p>Um hier voranzukommen, brauche es die richtigen politischen Rahmenbedingungen und wirtschaftlichen Mut. Der Bitkom-Präsident appellierte an Unternehmen und Behörden, auch „deutsche Produkte einzusetzen, die vielleicht noch nicht das hundert Prozent gleiche Niveau haben. Denn sonst haben sie nie die Chance, am Ziel anzukommen“. Das gelte sowohl für Unternehmen als auch für staatliche Auftraggeber (Tagesspiegel Background berichtete).</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Einer Art DDoS-Angriff</title>
+      <link>https://maik.io/notes/2024-05-01-einer-art-ddos-angriff/</link>
+      <pubDate>Wed, 01 May 2024 20:36:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-05-01-einer-art-ddos-angriff/</guid>
+      <description>&lt;p&gt;Ich habe etwas Neues gelernt: Aufgrund von Schwachstellen im Architekturentwurf von Mastodon können große Accounts Websites &lt;a href=&#34;https://news.itsfoss.com/mastodon-link-problem/&#34; title=&#34;Please Don’t Share Our Links on Mastodon: Here’s Why!&#34; target=&#34;_blank&#34; &gt;für einen kurzen Moment mit einer Art DDoS-Angriff unerreichbar machen&lt;/a&gt;. Danke für die Information. Die Entwickler von Mastodon sind sich des Problems bewusst, aber planen es erst mit Version 4.4.0 zu beheben. Aktuell verwenden wir &lt;a href=&#34;https://github.com/mastodon/mastodon/releases&#34; target=&#34;_blank&#34; &gt;Version 4.2.8&lt;/a&gt;.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Ich habe etwas Neues gelernt: Aufgrund von Schwachstellen im Architekturentwurf von Mastodon können große Accounts Websites <a href="https://news.itsfoss.com/mastodon-link-problem/" title="Please Don’t Share Our Links on Mastodon: Here’s Why!" target="_blank" >für einen kurzen Moment mit einer Art DDoS-Angriff unerreichbar machen</a>. Danke für die Information. Die Entwickler von Mastodon sind sich des Problems bewusst, aber planen es erst mit Version 4.4.0 zu beheben. Aktuell verwenden wir <a href="https://github.com/mastodon/mastodon/releases" target="_blank" >Version 4.2.8</a>.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

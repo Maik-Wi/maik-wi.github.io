@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>router on maik.io</title>
+    <link>https://maik.io/tags/router/</link>
+    <description>Recent content in router on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Sat, 19 Oct 2024 10:54:49 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/router/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>PiFI</title>
+      <link>https://maik.io/notes/2024-10-19-pifi/</link>
+      <pubDate>Sat, 19 Oct 2024 10:54:49 +0200</pubDate>
+      <guid>https://maik.io/notes/2024-10-19-pifi/</guid>
+      <description>&lt;p&gt;Für alle, die nach einer Alternative zu RaspAP suchen, lohnt sich ein Blick auf »&lt;a href=&#34;https://github.com/pifi-org/pifi-openwrt-raspberry-pi&#34; title=&#34;GitHub - pifi-org/pifi-openwrt-raspberry-pi: Firmware Files for Raspberry Pi&#34; target=&#34;_blank&#34; &gt;PiFI&lt;/a&gt;«. Die Router-Konfiguration erfolgt dabei zeitgemäß über eine Smartphone-App. Im Hintergrund arbeitet das leistungsstarke OpenWrt. Die Firmware ist Open Source, allerdings gibt es auch eine kostenpflichtige Version namens &lt;a href=&#34;https://www.pifi.org/pifi-kit&#34; target=&#34;_blank&#34; &gt;PiFi Kid&lt;/a&gt;.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Für alle, die nach einer Alternative zu RaspAP suchen, lohnt sich ein Blick auf »<a href="https://github.com/pifi-org/pifi-openwrt-raspberry-pi" title="GitHub - pifi-org/pifi-openwrt-raspberry-pi: Firmware Files for Raspberry Pi" target="_blank" >PiFI</a>«. Die Router-Konfiguration erfolgt dabei zeitgemäß über eine Smartphone-App. Im Hintergrund arbeitet das leistungsstarke OpenWrt. Die Firmware ist Open Source, allerdings gibt es auch eine kostenpflichtige Version namens <a href="https://www.pifi.org/pifi-kit" target="_blank" >PiFi Kid</a>.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>16 Millionen Euro</title>
+      <link>https://maik.io/notes/2024-07-02-16-millionen-euro/</link>
+      <pubDate>Tue, 02 Jul 2024 18:34:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-07-02-16-millionen-euro/</guid>
+      <description>&lt;p&gt;&lt;a href=&#34;https://stadt-bremerhaven.de/preisabsprachen-millionenstrafe-gegen-avm/&#34; title=&#34;Preisabsprachen: Millionenstrafe gegen AVM&#34; target=&#34;_blank&#34; &gt;AVM erhält vom Bundeskartellamt eine Strafe in Höhe von 16 Millionen Euro&lt;/a&gt; wegen nachgewiesener illegaler Preisabsprachen. Diese Nachricht überrascht mich besonders, da AVM bislang als vorbildlicher Hersteller von Routern galt.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><a href="https://stadt-bremerhaven.de/preisabsprachen-millionenstrafe-gegen-avm/" title="Preisabsprachen: Millionenstrafe gegen AVM" target="_blank" >AVM erhält vom Bundeskartellamt eine Strafe in Höhe von 16 Millionen Euro</a> wegen nachgewiesener illegaler Preisabsprachen. Diese Nachricht überrascht mich besonders, da AVM bislang als vorbildlicher Hersteller von Routern galt.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>AVM steht vor dem Verkauf</title>
+      <link>https://maik.io/notes/2023-09-14-avm-steht-vor-dem-verkauf/</link>
+      <pubDate>Thu, 14 Sep 2023 21:16:13 +0200</pubDate>
+      <guid>https://maik.io/notes/2023-09-14-avm-steht-vor-dem-verkauf/</guid>
+      <description>&lt;p&gt;Arno Schütze und Christof Kerkmann schreiben in »&lt;a href=&#34;https://www.handelsblatt.com/technik/it-internet/elektronik-fritzbox-hersteller-avm-steht-vor-dem-verkauf/29391430.html#09&#34; title=&#34;Elektronik: Fritzbox-Hersteller AVM steht vor dem Verkauf&#34; target=&#34;_blank&#34; &gt;Elektronik: Fritzbox-Hersteller AVM steht vor dem Verkauf&lt;/a&gt;« für handelsblatt.com:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Der Hersteller von Netzwerktechnik erzielte im vergangenen Jahr nach eigenen Angaben einen Umsatz von 620 Millionen Euro, ein Plus von neun Prozent. Der Betriebsgewinn lag nach Einschätzung in Finanzkreisen bei 80 bis 90 Millionen Euro. Die Bewertung des Unternehmens könnte zwischen 750 Millionen und einer Milliarde Euro liegen.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Arno Schütze und Christof Kerkmann schreiben in »<a href="https://www.handelsblatt.com/technik/it-internet/elektronik-fritzbox-hersteller-avm-steht-vor-dem-verkauf/29391430.html#09" title="Elektronik: Fritzbox-Hersteller AVM steht vor dem Verkauf" target="_blank" >Elektronik: Fritzbox-Hersteller AVM steht vor dem Verkauf</a>« für handelsblatt.com:</p>
+<blockquote>
+<p>Der Hersteller von Netzwerktechnik erzielte im vergangenen Jahr nach eigenen Angaben einen Umsatz von 620 Millionen Euro, ein Plus von neun Prozent. Der Betriebsgewinn lag nach Einschätzung in Finanzkreisen bei 80 bis 90 Millionen Euro. Die Bewertung des Unternehmens könnte zwischen 750 Millionen und einer Milliarde Euro liegen.</p>
+</blockquote>
+<p>Ich hoffe der Plan der Gründer geht auf und ACM bleibt als deutsches Produkt eigenständig.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Apple vermissen</title>
+      <link>https://maik.io/notes/2017-06-15-apple-vermissen/</link>
+      <pubDate>Thu, 15 Jun 2017 22:00:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2017-06-15-apple-vermissen/</guid>
+      <description>&lt;p&gt;macnotes.de schreibt in »&lt;a href=&#34;http://www.macnotes.de/2017/06/16/cia-airport-und-time-capsule-sind-zu-sicher-fuer-unsere-hacker/&#34; target=&#34;_blank&#34; &gt;CIA: AirPort und Time Capsule sind zu sicher für unsere Hacker&lt;/a&gt;«:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Was die Hardware betrifft, sind die Tools der CIA wenig wählerisch – Router von Asus, Belkin, Buffalo, Dell, DLink, Linksys, Motorola, Netgear, Senao und US Robotics funktionieren. Wer gut aufgepasst hat, wird vollkommen zurecht Apple vermissen, denn AirPort und die Time Capsule stehen ausdrücklich nicht mit auf der Liste.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;AVM ist übrigens auch nicht dabei.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>macnotes.de schreibt in »<a href="http://www.macnotes.de/2017/06/16/cia-airport-und-time-capsule-sind-zu-sicher-fuer-unsere-hacker/" target="_blank" >CIA: AirPort und Time Capsule sind zu sicher für unsere Hacker</a>«:</p>
+<blockquote>
+<p>Was die Hardware betrifft, sind die Tools der CIA wenig wählerisch – Router von Asus, Belkin, Buffalo, Dell, DLink, Linksys, Motorola, Netgear, Senao und US Robotics funktionieren. Wer gut aufgepasst hat, wird vollkommen zurecht Apple vermissen, denn AirPort und die Time Capsule stehen ausdrücklich nicht mit auf der Liste.</p>
+</blockquote>
+<p>AVM ist übrigens auch nicht dabei.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Router 05/2013</title>
+      <link>https://maik.io/notes/2013-05-23-router-05-2013/</link>
+      <pubDate>Wed, 22 May 2013 22:00:00 +0000</pubDate>
+      <guid>https://maik.io/notes/2013-05-23-router-05-2013/</guid>
+      <description>&lt;p&gt;&lt;img loading=&#34;lazy&#34; decoding=&#34;async&#34; src=&#34;http://file.maik.io/2013/2013-router-05-2013-foto.jpg&#34; alt=&#34;&#34;&gt;
+&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p><img loading="lazy" decoding="async" src="http://file.maik.io/2013/2013-router-05-2013-foto.jpg" alt="">
+</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

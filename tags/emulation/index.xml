@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>emulation on maik.io</title>
+    <link>https://maik.io/tags/emulation/</link>
+    <description>Recent content in emulation on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Sun, 06 Dec 2026 08:00:51 +0200</lastBuildDate>
+    <atom:link href="https://maik.io/tags/emulation/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>unkernel</title>
+      <link>https://maik.io/notes/2026-12-06-unkernel/</link>
+      <pubDate>Sun, 06 Dec 2026 08:00:51 +0200</pubDate>
+      <guid>https://maik.io/notes/2026-12-06-unkernel/</guid>
+      <description>&lt;p&gt;Neulich bin ich auf »&lt;a href=&#34;https://github.com/pithings/unkernel&#34; title=&#34;pithings/unkernel: A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second.&#34; target=&#34;_blank&#34; &gt;pithings/unkernel&lt;/a&gt;« gestoßen. Dabei handelt es sich um ein Linux Kernel der im Browser läuft. Ich habe kein Anwendungsfall dafür, finde es aber spannend.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Neulich bin ich auf »<a href="https://github.com/pithings/unkernel" title="pithings/unkernel: A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second." target="_blank" >pithings/unkernel</a>« gestoßen. Dabei handelt es sich um ein Linux Kernel der im Browser läuft. Ich habe kein Anwendungsfall dafür, finde es aber spannend.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Available iOS Emulators</title>
+      <link>https://maik.io/notes/2024-05-11-available-ios-emulators/</link>
+      <pubDate>Sat, 11 May 2024 14:58:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-05-11-available-ios-emulators/</guid>
+      <description>&lt;p&gt;Für alle, die den Überblick verloren haben: User Makkara126 führt im Beitrag »&lt;a href=&#34;https://www.reddit.com/r/EmulationOniOS/comments/1c5kxyo/available_ios_emulators_megathread/&#34; target=&#34;_blank&#34; &gt;Available iOS Emulators&lt;/a&gt;« eine Liste der verfügbaren Emulatoren auf iOS auf.&lt;/p&gt;
+&lt;p&gt;Das Subreddit &lt;a href=&#34;https://www.reddit.com/r/EmulationOniOS/&#34; target=&#34;_blank&#34; &gt;r/EmulationOniOS&lt;/a&gt; ist generell eine gute Anlaufstelle, wenn man gut informiert sein möchte oder Fragen hat.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Für alle, die den Überblick verloren haben: User Makkara126 führt im Beitrag »<a href="https://www.reddit.com/r/EmulationOniOS/comments/1c5kxyo/available_ios_emulators_megathread/" target="_blank" >Available iOS Emulators</a>« eine Liste der verfügbaren Emulatoren auf iOS auf.</p>
+<p>Das Subreddit <a href="https://www.reddit.com/r/EmulationOniOS/" target="_blank" >r/EmulationOniOS</a> ist generell eine gute Anlaufstelle, wenn man gut informiert sein möchte oder Fragen hat.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Mit anderen Messaging-Apps</title>
+      <link>https://maik.io/notes/2023-10-11-mit-anderen-messaging-apps/</link>
+      <pubDate>Wed, 11 Oct 2023 19:58:24 +0200</pubDate>
+      <guid>https://maik.io/notes/2023-10-11-mit-anderen-messaging-apps/</guid>
+      <description>&lt;p&gt;Leo Becker schreibt in »&lt;a href=&#34;https://www.heise.de/news/Gatekeeper-Apple-EU-prueft-auch-iPadOS-und-iMessage-9331857.html?seite=all&#34; title=&#34;Gatekeeper Apple: EU prüft auch iPadOS und iMessage&#34; target=&#34;_blank&#34; &gt;Gatekeeper Apple: EU prüft auch iPadOS und iMessage&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Sollte dies der Fall sein, muss Apple auch iPadOS für alternative App-Läden sowie Sideloading öffnen und iMessage so gestalten, dass ein Austausch von Nachrichten mit anderen Messaging-Apps respektive Diensten möglich wird.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Ich finde beide Möglichkeiten sehr ansprechend. Erstens würde es bedeuten, dass man den Dienst WhatsApp nicht länger über die eigene App nutzen muss, und zweitens gäbe es möglicherweise Emulatoren auf iOS und iPadOS.&lt;/p&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Leo Becker schreibt in »<a href="https://www.heise.de/news/Gatekeeper-Apple-EU-prueft-auch-iPadOS-und-iMessage-9331857.html?seite=all" title="Gatekeeper Apple: EU prüft auch iPadOS und iMessage" target="_blank" >Gatekeeper Apple: EU prüft auch iPadOS und iMessage</a>« für heise.de:</p>
+<blockquote>
+<p>Sollte dies der Fall sein, muss Apple auch iPadOS für alternative App-Läden sowie Sideloading öffnen und iMessage so gestalten, dass ein Austausch von Nachrichten mit anderen Messaging-Apps respektive Diensten möglich wird.</p>
+</blockquote>
+<p>Ich finde beide Möglichkeiten sehr ansprechend. Erstens würde es bedeuten, dass man den Dienst WhatsApp nicht länger über die eigene App nutzen muss, und zweitens gäbe es möglicherweise Emulatoren auf iOS und iPadOS.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>

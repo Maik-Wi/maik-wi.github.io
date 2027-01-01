@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?> <?xml-stylesheet href="https://maik.io/pretty-feed-v3.xsl" type="text/xsl"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>errors on maik.io</title>
+    <link>https://maik.io/tags/errors/</link>
+    <description>Recent content in errors on maik.io</description>
+    <generator>maik.io</generator>
+    <language>de-de</language>
+    <lastBuildDate>Fri, 10 Jan 2025 19:11:00 +0100</lastBuildDate>
+    <atom:link href="https://maik.io/tags/errors/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Mit einer Geldstrafe</title>
+      <link>https://maik.io/notes/2025-01-10-mit-einer-geldstrafe/</link>
+      <pubDate>Fri, 10 Jan 2025 19:11:00 +0100</pubDate>
+      <guid>https://maik.io/notes/2025-01-10-mit-einer-geldstrafe/</guid>
+      <description>&lt;p&gt;Das ist lustig: Künstliche Intelligenz reagiert auf die Androhung einer Geldstrafe.&lt;/p&gt;
+&lt;p&gt;Sven Festag schreibt in »&lt;a href=&#34;https://www.heise.de/news/KI-als-Programmierhilfe-Effizienterer-Code-aber-mehr-Fehler-10231703.html?seite=all&#34; title=&#34;KI als Programmierhilfe: Effizienterer Code, aber mehr Fehler&#34; target=&#34;_blank&#34; &gt;KI als Programmierhilfe: Effizienterer Code, aber mehr Fehler&lt;/a&gt;« für heise.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;In einem zweiten Durchlauf wies Woolf den Chatbot an, dass der Code vollständig optimiert werden müsse. Zusätzlich nannte er im Prompt Beispiele für die Verbesserungen, etwa die Nutzung von Parallelisierung und Vektorisierung und die Wiederverwertung von Code. Woolf drohte der KI mit einer Geldstrafe, falls der Code nicht vollständig optimiert sein sollte. Das Ergebnis war ein neunmal schnellerer Code. Er wiederholte die Optimierung dreimal und stellte in den letzten beiden Iterationen eine nahezu hundertfach schnellere Codeausführung fest.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Das ist lustig: Künstliche Intelligenz reagiert auf die Androhung einer Geldstrafe.</p>
+<p>Sven Festag schreibt in »<a href="https://www.heise.de/news/KI-als-Programmierhilfe-Effizienterer-Code-aber-mehr-Fehler-10231703.html?seite=all" title="KI als Programmierhilfe: Effizienterer Code, aber mehr Fehler" target="_blank" >KI als Programmierhilfe: Effizienterer Code, aber mehr Fehler</a>« für heise.de:</p>
+<blockquote>
+<p>In einem zweiten Durchlauf wies Woolf den Chatbot an, dass der Code vollständig optimiert werden müsse. Zusätzlich nannte er im Prompt Beispiele für die Verbesserungen, etwa die Nutzung von Parallelisierung und Vektorisierung und die Wiederverwertung von Code. Woolf drohte der KI mit einer Geldstrafe, falls der Code nicht vollständig optimiert sein sollte. Das Ergebnis war ein neunmal schnellerer Code. Er wiederholte die Optimierung dreimal und stellte in den letzten beiden Iterationen eine nahezu hundertfach schnellere Codeausführung fest.</p>
+</blockquote>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>
+    <item>
+      <title>Traditionelle Programmierkenntnisse</title>
+      <link>https://maik.io/notes/2024-11-01-traditionelle-programmierkenntnisse/</link>
+      <pubDate>Fri, 01 Nov 2024 11:14:29 +0100</pubDate>
+      <guid>https://maik.io/notes/2024-11-01-traditionelle-programmierkenntnisse/</guid>
+      <description>&lt;p&gt;Ein spannender Artikel der &amp;ldquo;Zeit&amp;rdquo; beleuchtet die Frage, ob es angesichts des KI-Zeitalters noch sinnvoll ist, Programmieren zu lernen. Die zunehmende Automatisierung und der Einsatz von Künstlicher Intelligenz werfen die Überlegung auf, ob traditionelle Programmierkenntnisse an Bedeutung verlieren.&lt;/p&gt;
+&lt;p&gt;Eva Wolfangel schreibt in »&lt;a href=&#34;https://www.zeit.de/digital/2024-10/programmieren-kuenstliche-intelligenz-technologie/komplettansicht&#34; title=&#34;Programmieren: Programmieren lernen – kann das weg?&#34; target=&#34;_blank&#34; &gt;Programmieren: Programmieren lernen – kann das weg?&lt;/a&gt;« für zeit.de:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Das Sicherheitsdenken beeinflusst auch seine Perspektive auf ChatGPT und Co. Aus seiner Sicht ist es nicht ratsam, Dinge von KI erledigen zu lassen, die man nicht auch selbst kann: &amp;ldquo;Man sollte schon wissen, was man tut&amp;rdquo;, sagt er, &amp;ldquo;sonst ist es fahrlässig: erkläre mal deiner Versicherung, dass du nicht wusstest, was deine Software tut.&amp;rdquo; Schließlich sind sogenannte Supply-Chain-Attacken weit verbreitet, bei denen Angreifer an einer Stelle in eine Software oder ein System eindringen und dadurch überall dort Schaden anrichten können, wo das System eingesetzt wird oder die Software als Baustein verwendet. Von daher könne KI zwar Anfängern helfen, Dinge zu entwickeln, mit denen sie sich nicht auskennen – &amp;ldquo;aber wenn ich das seit zehn Jahren mache, sehe ich sofort die Angriffsmöglichkeiten&amp;rdquo;.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+      <content:encoded>
+      <![CDATA[<p>Ein spannender Artikel der &ldquo;Zeit&rdquo; beleuchtet die Frage, ob es angesichts des KI-Zeitalters noch sinnvoll ist, Programmieren zu lernen. Die zunehmende Automatisierung und der Einsatz von Künstlicher Intelligenz werfen die Überlegung auf, ob traditionelle Programmierkenntnisse an Bedeutung verlieren.</p>
+<p>Eva Wolfangel schreibt in »<a href="https://www.zeit.de/digital/2024-10/programmieren-kuenstliche-intelligenz-technologie/komplettansicht" title="Programmieren: Programmieren lernen – kann das weg?" target="_blank" >Programmieren: Programmieren lernen – kann das weg?</a>« für zeit.de:</p>
+<blockquote>
+<p>Das Sicherheitsdenken beeinflusst auch seine Perspektive auf ChatGPT und Co. Aus seiner Sicht ist es nicht ratsam, Dinge von KI erledigen zu lassen, die man nicht auch selbst kann: &ldquo;Man sollte schon wissen, was man tut&rdquo;, sagt er, &ldquo;sonst ist es fahrlässig: erkläre mal deiner Versicherung, dass du nicht wusstest, was deine Software tut.&rdquo; Schließlich sind sogenannte Supply-Chain-Attacken weit verbreitet, bei denen Angreifer an einer Stelle in eine Software oder ein System eindringen und dadurch überall dort Schaden anrichten können, wo das System eingesetzt wird oder die Software als Baustein verwendet. Von daher könne KI zwar Anfängern helfen, Dinge zu entwickeln, mit denen sie sich nicht auskennen – &ldquo;aber wenn ich das seit zehn Jahren mache, sehe ich sofort die Angriffsmöglichkeiten&rdquo;.</p>
+</blockquote>
+<p>Ein toller Artikel, jedoch wird die Antwort immer &ldquo;Ja&rdquo; lauten, da Modelle immer mit Daten versorgt werden müssen.
+Unabhängig vom Fortschritt der KI bleibt das Verständnis für Programmierung ein fundamentaler Baustein im digitalen Zeitalter.</p>
+]]>    
+      <![CDATA[<br><br><hr><br><small><p>Vielen Dank fürs Lesen! Wenn du Lust auf noch mehr Gedanken, Updates und ab und zu einen Blick hinter die Kulissen hast, folge mir doch gern auf <a href="https://maik.io/mastodon">Mastodon</a> oder <a href="https://maik.io/instagram">Instagram</a>.</p><p>Hast du Fragen oder Feedback? Schreib mir gern eine <a href="https://maik.io/email">E-Mail</a>.</p></small>]]>
+      </content:encoded>  
+    </item>      
+  </channel>
+</rss>
